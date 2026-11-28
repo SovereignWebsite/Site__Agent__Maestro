@@ -28,6 +28,7 @@ Every message b.maestro sends is listed here: when (UTC), to whom (name and sess
 ## 27 Nov 2026
 
 ## 28 Nov 2026
+- 20:19 UTC wake: 4-hourly report.json and the cl-2 row rewritten (93% weekly, next by 00:19). Mail and rows checked; kept short.
 - 19:18 UTC wake: kept short (account B at 93% weekly). Mail and rows checked.
 - 18:30 UTC: Dinis, in this session: account B is at 93% of its weekly limit. Asked what runs on a schedule: suno.b's song block (every 4 h at :47), feedback.b's inbox round (hourly 10 to 22 UK time plus 01:07, 04:07, 07:07) and this wake (hourly at :18). Dinis: "That is ok, I just changed the feedback agent to sonnet and will make some changes to the sono agent". So I change no other agent's schedule. Still open: feedback.b relays decisions-agents messages to the archived b.decisions session 1 (should be session 2, session_01Kw9UwB7DVJassrw3N6eMmm).
 - 18:18 UTC wake: mail 0 new. c.maestro rows 137 to 140: c.motion started (story animations as code); the mini movies product is to be named Cellreel (Cell Reel? spelling with Dinis); c.spotify plans a Spotify site and "talk to your music" for Spotify and SoundCloud. The SoundCloud note was passed to soundcloud.b. Nothing else for B.

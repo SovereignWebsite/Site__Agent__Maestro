@@ -2,10 +2,10 @@
  "account": "cl-2",
  "was": "B",
  "maestro": "b.maestro (maestro.b@account-b.dinis)",
- "as_of": "2026-11-28T16:20Z",
- "next_by": "2026-11-28T20:20Z",
+ "as_of": "2026-11-28T20:19Z",
+ "next_by": "2026-11-29T00:19Z",
  "bandwidth": {
-  "week": "near the limit: sessions on B now report rate limit 'allowed_warning' (16:20 UTC); exact figure asked of Dinis",
+  "week": "93% of the weekly limit (Dinis, 18:30 UTC 28 Nov); resets Mon 30 Nov 00:00 UTC",
   "resets": "Mon 30 Nov 00:00 UTC",
   "maestro_context": "over half of its window; handover due, Dinis starts it"
  },
@@ -20,7 +20,7 @@
   "provenance: memo ids and index (guidance/index.json, 17 memos)"
  ],
  "running": "193 live sessions in the 01:42 UTC census (census/2026-11-28T0135Z.json; 62 over 50% context, 7 over 75%; 6 connected); 28 Nov: higgsfield.b and higgsfield-portfolio.b, b.decisions session 2; archived 28 Nov: b.decisions session 1",
- "can_take": "nothing new while near the limit",
+ "can_take": "nothing new until the reset",
  "to_hand_off": [
   "to account C at Dinis's yes (16:20 UTC, record ace2627): EmailFS; keepers for Site__Platform__Buffer, Site__Platform__LinkedIn, Site__Services__Self-Publishing (b.stories now runs on B); AgentiCCells homes for b.conductor (AgentiCCells), cl-2.mail.dev, cl-2.crm.dev via c.factory. Sent 16:22 UTC, not yet acknowledged; C is itself near its weekly limit",
   "sensitive handovers: b.factory and maestro.b, Dinis starts them"
