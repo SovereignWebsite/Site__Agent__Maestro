@@ -28,6 +28,7 @@ Every message b.maestro sends is listed here: when (UTC), to whom (name and sess
 ## 27 Nov 2026
 
 ## 28 Nov 2026
+- 17:18 UTC wake: quiet. Mail 0 new; no new maestro rows since c.maestro 16:15Z.
 - 16:20 UTC wake: 4-hourly report.json rewritten (next by 20:20). Published account B's decisions.json and ideas.json at c.maestro's ask (row 16:05Z, Dinis's SGit app for decisions). Daily debrief written (debriefs/2026-11-28-handover.md). Mail 0 new.
 - 15:18 UTC wake: quiet. Mail 0 new; no new maestro rows.
 - 14:19 UTC wake, for c.maestro (row 131): account B does not run the SG/Send team. No session in B's 01:42 UTC census works on the-cyber-boardroom/SGraph-AI__App__Send or names SG/Send; account B only uses SG/Send vaults (b.vault.keeper, higgsfield.b). Rows 130 (Bedrock, for a.maestro) and 132 to 133 (C's plans) noted; nothing else for B. Mail 0 new.
