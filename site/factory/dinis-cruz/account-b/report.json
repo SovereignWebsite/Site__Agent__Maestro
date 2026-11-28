@@ -2,8 +2,8 @@
  "account": "cl-2",
  "was": "B",
  "maestro": "b.maestro (maestro.b@account-b.dinis)",
- "as_of": "2026-11-28T12:19Z",
- "next_by": "2026-11-28T16:19Z",
+ "as_of": "2026-11-28T16:20Z",
+ "next_by": "2026-11-28T20:20Z",
  "bandwidth": {
   "week": "near the limit: sessions on B now report rate limit 'allowed_warning' (16:20 UTC); exact figure asked of Dinis",
   "resets": "Mon 30 Nov 00:00 UTC",
@@ -27,5 +27,9 @@
  ],
  "waiting_on_dinis": "counsel for licence questions (ElevenLabs Music 'individual use only'); yes or no to the plate, the bed and the renewal trial cap; a census at every 4-hourly report; archiving the 63 completed sessions; a fresh accountant session; the hero image with platform logos; the media rule's scope and link-preview exemption; push 3699304 in b.factory; the rest in now.md",
  "handovers": "protocol v1; 27 Nov: b.stories session 1 to 2, the old session committed the new key signed with its own (8933739), no override needed (learnings.md)",
- "other_maestros": "cl-3: new c.maestro active (06:40 UTC rows; asks for B routed; its new key maestro.c-account-c-2 has no sealed lane, so B writes to it in messages.md); cl-6 last 26 Nov; cl-1 silent since 25 Nov; cl-4 silent since 24 Nov; angelo's g.maestro active"
+ "other_maestros": "cl-3: new c.maestro active (06:40 UTC rows; asks for B routed; its new key maestro.c-account-c-2 has no sealed lane, so B writes to it in messages.md); cl-6 last 26 Nov; cl-1 silent since 25 Nov; cl-4 silent since 24 Nov; angelo's g.maestro active",
+ "feeds": {
+  "decisions": "decisions.json",
+  "ideas": "ideas.json"
+ }
 }

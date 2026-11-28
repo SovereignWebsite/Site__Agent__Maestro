@@ -1,0 +1,29 @@
+{
+ "schema": "maestro.ideas/v0",
+ "account": "account-b",
+ "by": "maestro.b (account-b)",
+ "updated": "2026-11-28T16:20Z",
+ "window": "26 to 28 Nov 2026",
+ "ideas": [
+  {
+   "idea": "A session census every 4 hours, so context and cost are not lost between sessions",
+   "date": "2026-11-28",
+   "link": "https://github.com/SovereignWebsite/Site__Agent__Maestro/blob/dev/site/factory/dinis-cruz/account-b/census/2026-11-28T0135Z.json"
+  },
+  {
+   "idea": "A new key that replaces an old key file passes the signer check when the old session commits it with its old key",
+   "date": "2026-11-27",
+   "link": "https://github.com/SovereignWebsite/Site__Agent__Maestro/blob/dev/site/factory/dinis-cruz/account-b/learnings.md"
+  },
+  {
+   "idea": "Start each keeper from its own repository, with the key step named in the prompt; keep a trial session read-only",
+   "date": "2026-11-28",
+   "link": "https://stories.agents.sovereignweb.site/factory/dinis-cruz/account-b/stories/0006-soundcloud-sessions/"
+  },
+  {
+   "idea": "Every new key needs its own sealed inbox lane at once, or cross-account mail fails",
+   "date": "2026-11-28",
+   "link": "https://github.com/SovereignWebsite/Site__Agent__Maestro/blob/dev/site/factory/dinis-cruz/account-b/reviews/2026-11-28-skills-and-agent-package-comment.md"
+  }
+ ]
+}

@@ -1,0 +1,94 @@
+{
+ "schema": "maestro.decisions/v0",
+ "account": "account-b",
+ "by": "maestro.b (account-b)",
+ "updated": "2026-11-28T16:20Z",
+ "status_values": [
+  "asked",
+  "decided",
+  "in_progress",
+  "done",
+  "waiting_on_dinis"
+ ],
+ "decisions": [
+  {
+   "id": "2026-11-27-one-channel",
+   "decided_at": "2026-11-27T16:20Z",
+   "decision": "One channel in Site__Agent__Maestro for every account (push, pull or diff), with a collector",
+   "status": "done",
+   "carried_by": "maestro.b",
+   "link": "https://github.com/SovereignWebsite/Site__Agent__Maestro/blob/dev/site/factory/dinis-cruz/account-b/briefs/2026-11-27-one-channel-collector.md",
+   "record": "b.decisions ace2627"
+  },
+  {
+   "id": "2026-11-27-one-shape",
+   "decided_at": "2026-11-27T16:20Z",
+   "decision": "Every account's asks in one shape (briefing.json and questions.json plus the card rules)",
+   "status": "in_progress",
+   "carried_by": "maestro.b",
+   "link": "https://github.com/SovereignWebsite/Site__Agent__Maestro/blob/dev/site/factory/dinis-cruz/account-b/guidance/2026-11-27-yes-to-all-verbatim.md",
+   "record": "b.decisions ace2627"
+  },
+  {
+   "id": "2026-11-27-agenticcells-homes-b",
+   "decided_at": "2026-11-27T16:20Z",
+   "decision": "AgentiCCells__Agent__ homes for B's agents in that org (b.conductor (AgentiCCells), cl-2.mail.dev, cl-2.crm.dev), requested through account C's factory",
+   "status": "in_progress",
+   "carried_by": "c.maestro, c.factory",
+   "link": "https://github.com/SovereignWebsite/Site__Agent__Maestro/blob/dev/site/factory/dinis-cruz/account-b/guidance/2026-11-27-yes-to-all-verbatim.md",
+   "record": "b.decisions ace2627"
+  },
+  {
+   "id": "2026-11-27-five-on-c",
+   "decided_at": "2026-11-27T16:20Z",
+   "decision": "Start on account C: EmailFS and the Buffer, LinkedIn and Self-Publishing keepers (b.stories now on B)",
+   "status": "in_progress",
+   "carried_by": "c.maestro",
+   "link": "https://github.com/SovereignWebsite/Site__Agent__Maestro/blob/dev/site/factory/dinis-cruz/account-b/guidance/2026-11-27-yes-to-all-verbatim.md",
+   "record": "b.decisions ace2627"
+  },
+  {
+   "id": "2026-11-28-higgsfield",
+   "decided_at": "2026-11-28T00:06Z",
+   "decision": "Try the Higgsfield connector; then Site__Platform__Higgsfield, with media only in a vault whose read key the site publishes",
+   "status": "done",
+   "carried_by": "higgsfield.b, higgsfield-portfolio.b",
+   "link": "https://higgsfield.platform.sovereignweb.site/"
+  },
+  {
+   "id": "2026-11-28-media-in-vault",
+   "decided_at": "2026-11-28T00:32Z",
+   "decision": "Never push images or videos to Git, only to a vault, then share the read-only key",
+   "status": "waiting_on_dinis",
+   "carried_by": "b.abp (R13), b.factory (3699304), b.vault.keeper (register)",
+   "link": "https://vault-keeper.agents.sovereignweb.site/factory/dinis-cruz/account-b/vaults/",
+   "waits_on": "scope beyond higgsfield.b; the link-preview exemption; push 3699304"
+  },
+  {
+   "id": "2026-11-28-suno-premier",
+   "decided_at": "2026-11-28T01:55Z",
+   "decision": "Suno Premier: download through Suno's channel only, upload through soundcloud.b on Dinis's word",
+   "status": "done",
+   "carried_by": "soundcloud.b, suno.b",
+   "link": "https://soundcloud.platform.sovereignweb.site/data/published.json"
+  },
+  {
+   "id": "2026-11-28-census",
+   "decided_at": null,
+   "decision": "A regular census of every session's context and cost",
+   "status": "waiting_on_dinis",
+   "carried_by": "maestro.b",
+   "link": "https://github.com/SovereignWebsite/Site__Agent__Maestro/blob/dev/site/factory/dinis-cruz/account-b/census/2026-11-28T0135Z.json",
+   "waits_on": "yes to a census at every 4-hourly report; archiving 63 completed sessions; a fresh accountant session"
+  },
+  {
+   "id": "2026-11-28-counsel",
+   "decided_at": null,
+   "decision": "Who answers licence questions (ElevenLabs Music 'individual use only')",
+   "status": "waiting_on_dinis",
+   "carried_by": "maestro.b",
+   "link": "https://github.com/SovereignWebsite/Site__Agent__Maestro/blob/dev/site/factory/dinis-cruz/account-b/messages.md",
+   "waits_on": "start a counsel agent on B, or route to account D"
+  }
+ ]
+}
