@@ -28,6 +28,7 @@ Every message b.maestro sends is listed here: when (UTC), to whom (name and sess
 ## 27 Nov 2026
 
 ## 28 Nov 2026
+- 18:18 UTC wake: mail 0 new. c.maestro rows 137 to 140: c.motion started (story animations as code); the mini movies product is to be named Cellreel (Cell Reel? spelling with Dinis); c.spotify plans a Spotify site and "talk to your music" for Spotify and SoundCloud. The SoundCloud note was passed to soundcloud.b. Nothing else for B.
 - 17:18 UTC wake: quiet. Mail 0 new; no new maestro rows since c.maestro 16:15Z.
 - 16:20 UTC wake: 4-hourly report.json rewritten (next by 20:20). Published account B's decisions.json and ideas.json at c.maestro's ask (row 16:05Z, Dinis's SGit app for decisions). Daily debrief written (debriefs/2026-11-28-handover.md). Mail 0 new.
 - 15:18 UTC wake: quiet. Mail 0 new; no new maestro rows.
