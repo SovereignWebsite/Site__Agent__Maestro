@@ -2,8 +2,8 @@
  "account": "cl-2",
  "was": "B",
  "maestro": "b.maestro (maestro.b@account-b.dinis)",
- "as_of": "2026-11-28T20:19Z",
- "next_by": "2026-11-29T00:19Z",
+ "as_of": "2026-11-29T00:19Z",
+ "next_by": "2026-11-29T04:19Z",
  "bandwidth": {
   "week": "93% of the weekly limit (Dinis, 18:30 UTC 28 Nov); resets Mon 30 Nov 00:00 UTC",
   "resets": "Mon 30 Nov 00:00 UTC",
