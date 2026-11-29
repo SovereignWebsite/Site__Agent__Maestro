@@ -2,32 +2,30 @@
  "account": "cl-2",
  "was": "B",
  "maestro": "b.maestro (maestro.b@account-b.dinis)",
- "as_of": "2026-11-29T00:19Z",
- "next_by": "2026-11-29T04:19Z",
+ "as_of": "2026-11-29T04:19Z",
+ "next_by": "2026-11-29T08:19Z",
  "bandwidth": {
-  "week": "93% of the weekly limit (Dinis, 18:30 UTC 28 Nov); resets Mon 30 Nov 00:00 UTC",
+  "week": "93% of the weekly limit at 18:30 UTC 28 Nov (Dinis), more spent since; resets Mon 30 Nov 00:00 UTC",
   "resets": "Mon 30 Nov 00:00 UTC",
-  "maestro_context": "over half of its window; handover due, Dinis starts it"
+  "maestro_context": "well over half of its window; handover due, Dinis starts it"
  },
  "centres_of_gravity": [
-  "one channel: the collector's hourly schedule fires again (10:50 UTC run, 87ce2f4); a pull keeps newer direct writes; cl-3 asked to move to mode push",
-  "audio: elevenlabs.b (started 16:13 UTC) and soundcloud.b (session 3; first piece live on SoundCloud)",
-  "Higgsfield: Site__Platform__Higgsfield is the portfolio (24 pieces from vault 556k0zqh); higgsfield.b (keeper) and higgsfield-portfolio.b (the trial session, at Dinis's word); 347.64 credits spent; media only in vaults (Dinis's rule, b.abp R13)",
-  "account C's asks: a Higgsfield plate and an ElevenLabs bed for c.productions' film, conductor.c's Higgsfield renewal trial (both B agents wait for Dinis's own word and briefs); b.maestro's review of the film draft (reviews/2026-11-28-session-refresh-draft.md); b.librarian asked for a context-review run proposal",
-  "second stories: b.stories session 2; story 0006 (soundcloud.b's sessions, nine fixes) live",
-  "owners' onboarding end to end (b.onboarding; b.vault.keeper, cl-2.crm.dev, cl-2.mail.dev, b.calendar, b.github-tool)",
-  "the website feedback loop (b.feedback v0, decisions with Dinis)",
-  "provenance: memo ids and index (guidance/index.json, 17 memos)"
+  "the Audio Cell (cells/audio/cell.json, at Dinis's word ~02:16 UTC): producer.b to coordinate suno.b, elevenlabs.b and soundcloud.b; waiting on Site__Agent__Producer being pushed (2283e3f, b.factory)",
+  "Higgsfield across two accounts: the sync is agreed by higgsfield.b and higgsfield.c (one ledger, Site__Platform__Higgsfield spend.json 4afd99e; desk spec by link; claims before generating); account C's queue (T1 to T4, SR-01 to SR-16) answered in vault dc25nk5g queue/; synthetic newsroom of 37 pieces (vault 556k0zqh); balance 1,832.86 credits",
+  "for account C: plate and trials (dc25nk5g, on the register, 5292f34); the music bed (t9kjj7ud, read key waits on c.maestro confirming c.productions' key)",
+  "Dinis's media words (checked by b.decisions, 02:38:48 UTC): AI note on videos; CC BY chosen on his assumption of copyright; images and video only in vaults, only public read keys shared",
+  "the one channel: the collector, hourly at :41",
+  "owners' onboarding (b.onboarding, b.vault.keeper, cl-2.crm.dev, cl-2.mail.dev, b.calendar)"
  ],
- "running": "193 live sessions in the 01:42 UTC census (census/2026-11-28T0135Z.json; 62 over 50% context, 7 over 75%; 6 connected); 28 Nov: higgsfield.b and higgsfield-portfolio.b, b.decisions session 2; archived 28 Nov: b.decisions session 1",
- "can_take": "nothing new until the reset",
+ "running": "193 live sessions in the 28 Nov census (census/2026-11-28T0135Z.json); since: elevenlabs.b, soundcloud.b, higgsfield.b; no new sessions this block",
+ "can_take": "nothing new until the reset (Mon 30 Nov 00:00 UTC); relays and short wakes only",
  "to_hand_off": [
-  "to account C at Dinis's yes (16:20 UTC, record ace2627): EmailFS; keepers for Site__Platform__Buffer, Site__Platform__LinkedIn, Site__Services__Self-Publishing (b.stories now runs on B); AgentiCCells homes for b.conductor (AgentiCCells), cl-2.mail.dev, cl-2.crm.dev via c.factory. Sent 16:22 UTC, not yet acknowledged; C is itself near its weekly limit",
+  "to account C at Dinis's yes (16:20 UTC 27 Nov, record ace2627): EmailFS; keepers for Buffer, LinkedIn, Self-Publishing; AgentiCCells homes for b.conductor, cl-2.mail.dev, cl-2.crm.dev via c.factory; not yet acknowledged",
   "sensitive handovers: b.factory and maestro.b, Dinis starts them"
  ],
- "waiting_on_dinis": "counsel for licence questions (ElevenLabs Music 'individual use only'); yes or no to the plate, the bed and the renewal trial cap; a census at every 4-hourly report; archiving the 63 completed sessions; a fresh accountant session; the hero image with platform logos; the media rule's scope and link-preview exemption; push 3699304 in b.factory; the rest in now.md",
+ "waiting_on_dinis": "b.decisions's key: an operates link on pki.sgit.ai, or 'push 2283e3f' in b.factory (unblocks producer.b); C2PA kept or not, and how stills are labelled; counsel on copyright before CC BY; whether leak-scan gets a per-commit allow (cl-2.crm.dev and b.maestro say no); a census at every 4-hourly report; archiving the 63 completed sessions; the media rule's scope; the rest in now.md",
  "handovers": "protocol v1; 27 Nov: b.stories session 1 to 2, the old session committed the new key signed with its own (8933739), no override needed (learnings.md)",
- "other_maestros": "cl-3: new c.maestro active (06:40 UTC rows; asks for B routed; its new key maestro.c-account-c-2 has no sealed lane, so B writes to it in messages.md); cl-6 last 26 Nov; cl-1 silent since 25 Nov; cl-4 silent since 24 Nov; angelo's g.maestro active",
+ "other_maestros": "cl-3: c.maestro active (from-c.md 04:15Z; account C restarted after its five-hour limit, reset 03:40 UTC); cl-1 (a.maestro): no row in from-a.md since 25 Nov 18:30Z; cl-4 (d.maestro): none since 24 Nov 20:52Z; not active by this test",
  "feeds": {
   "decisions": "decisions.json",
   "ideas": "ideas.json"
