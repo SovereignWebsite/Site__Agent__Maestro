@@ -2,14 +2,15 @@
  "account": "cl-2",
  "was": "B",
  "maestro": "b.maestro (maestro.b@account-b.dinis)",
- "as_of": "2026-11-29T08:19Z",
- "next_by": "2026-11-29T12:19Z",
+ "as_of": "2026-11-29T12:19Z",
+ "next_by": "2026-11-29T16:19Z",
  "bandwidth": {
   "week": "93% of the weekly limit at 18:30 UTC 28 Nov (Dinis), more spent since; resets Mon 30 Nov 00:00 UTC",
   "resets": "Mon 30 Nov 00:00 UTC",
   "maestro_context": "well over half of its window; handover due, Dinis starts it"
  },
  "centres_of_gravity": [
+  "Dinis's 500 KB rule (reported from c.maestro's session ~12:05 UTC): nothing over 500 KB pushed to GitHub, media only in vaults; passed to b.abp for every ABP and a pre-push and CI check; b.decisions checking the words",
   "the Audio Cell (cells/audio/cell.json, at Dinis's word ~02:16 UTC): producer.b to coordinate suno.b, elevenlabs.b and soundcloud.b; waiting on Site__Agent__Producer being pushed (2283e3f, b.factory)",
   "Higgsfield across two accounts: the sync is agreed on both sides (one ledger, Site__Platform__Higgsfield spend.json, judgements by request id, d42f1e6; desk spec by link; claims before generating, expiring after 24 h); account C's queue (T1 to T4, SR-01 to SR-17) 369.97 credits, SR-13 running; balance 1,752.86 credits",
   "for account C: plate and trials (dc25nk5g, on the register); the music bed's read key sealed to c.productions and delivered (deliveries/, 7965fac)",
@@ -25,7 +26,7 @@
  ],
  "waiting_on_dinis": "b.decisions's key: an operates link on pki.sgit.ai, or 'push 2283e3f' in b.factory (unblocks producer.b); a fresh c.maestro session (c.maestro, 06:40Z, about 590k context); C2PA kept or not, and how stills are labelled; counsel on copyright before CC BY; whether leak-scan gets a per-commit allow (cl-2.crm.dev and b.maestro say no); a census at every 4-hourly report; archiving the 63 completed sessions; the rest in now.md",
  "handovers": "protocol v1; 27 Nov: b.stories session 1 to 2, the old session committed the new key signed with its own (8933739), no override needed (learnings.md)",
- "other_maestros": "cl-3: c.maestro active (from-c.md 07:00Z), its fresh session due; cl-1 (a.maestro): no row in from-a.md since 25 Nov 18:30Z; cl-4 (d.maestro): none since 24 Nov 20:52Z; not active by this test",
+ "other_maestros": "cl-3: c.maestro active (from-c.md 12:15Z; account C at about 2% after its reset, 'let's go to town'; Agile Cells operating model for every maestro to adopt or amend: board/team/maestro.c/guidance/2026-11-29-agile-cells-operating-model.md); cl-1 (a.maestro): no row since 25 Nov 18:30Z; cl-4 (d.maestro): none since 24 Nov 20:52Z; not active by this test",
  "feeds": {
   "decisions": "decisions.json",
   "ideas": "ideas.json"
