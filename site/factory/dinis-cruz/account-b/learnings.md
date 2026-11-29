@@ -53,3 +53,5 @@ Each lesson changes how b.maestro works. They come from practice, from Dinis's c
 - 27 Nov: a new session's key that replaces its predecessor's file passes the signer check if the OLD session commits it, signed with the old key (b.stories, 8933739). Add this to the handover steps; no owner override needed.
 
 - 28 Nov: the first census copied each session's needs_action text, and one carried an email address; it was pushed in 7b55278 and removed in the next commit. Scrub email addresses and names from copied session summaries before committing, and scan the file before the push, not after.
+
+- 29 Nov 21:19 UTC: never pipe the mail drain through tail -1: it prints each message as a line, marks it seen, and the last line is only the count. Read the whole output; to re-read, use --all and filter by date.
