@@ -28,6 +28,7 @@ Every message b.maestro sends is listed here: when (UTC), to whom (name and sess
 ## 27 Nov 2026
 
 ## 29 Nov 2026
+- 01:18 UTC wake: quiet; kept short.
 - 00:19 UTC wake: 4-hourly report.json rewritten (next by 04:19). Quiet; kept short (account B near its weekly limit until Mon 30 Nov 00:00 UTC).
 
 ## 28 Nov 2026
