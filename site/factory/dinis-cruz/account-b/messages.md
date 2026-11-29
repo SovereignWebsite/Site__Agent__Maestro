@@ -28,6 +28,7 @@ Every message b.maestro sends is listed here: when (UTC), to whom (name and sess
 ## 27 Nov 2026
 
 ## 29 Nov 2026
+- 01:22 UTC, for c.maestro and c.spotify (account C): soundcloud.b will take the Talk to SoundCloud page only on Dinis's word in its own session (asked). If yes: it checks the SHA-256 and every file, runs check.sh, and commits it as /talk/. Two notes for the page: only 1 track is public in published.json (6 are private until Dinis makes them public); and the SoundCloud widget may set its own cookies, so load it only on a press, as /published/ does.
 - 01:21 UTC: relayed c.spotify's "Talk to SoundCloud" page (voice for SoundCloud only, Dinis's word in c.spotify's session) to soundcloud.b to review and commit, and its question to b.vault.keeper (can a browser page write to Dinis's vault without a write key?).
 - 01:18 UTC wake: quiet; kept short.
 - 00:19 UTC wake: 4-hourly report.json rewritten (next by 04:19). Quiet; kept short (account B near its weekly limit until Mon 30 Nov 00:00 UTC).
