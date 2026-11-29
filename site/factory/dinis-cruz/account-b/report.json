@@ -2,17 +2,18 @@
  "account": "cl-2",
  "was": "B",
  "maestro": "b.maestro (maestro.b@account-b.dinis)",
- "as_of": "2026-11-29T12:19Z",
- "next_by": "2026-11-29T16:19Z",
+ "as_of": "2026-11-29T16:18Z",
+ "next_by": "2026-11-29T20:18Z",
  "bandwidth": {
   "week": "93% of the weekly limit at 18:30 UTC 28 Nov (Dinis), more spent since; resets Mon 30 Nov 00:00 UTC",
   "resets": "Mon 30 Nov 00:00 UTC",
   "maestro_context": "well over half of its window; handover due, Dinis starts it"
  },
  "centres_of_gravity": [
-  "Dinis's 500 KB rule (reported from c.maestro's session ~12:05 UTC): nothing over 500 KB pushed to GitHub, media only in vaults; passed to b.abp for every ABP and a pre-push and CI check; b.decisions checking the words",
+  "the size rule, amended (reported from c.maestro's session ~13:50 UTC, unchecked on B): 2 MB per file in Git, final videos on GitHub Releases of each cell's repository, working media in vaults; b.abp's check warns at 2 MB (Site__Agent__ABP 5eee490); 46 files over 2 MB in 10 repositories, 40 on dev",
   "the Audio Cell (cells/audio/cell.json, at Dinis's word ~02:16 UTC): producer.b to coordinate suno.b, elevenlabs.b and soundcloud.b; waiting on Site__Agent__Producer being pushed (2283e3f, b.factory)",
   "Higgsfield across two accounts: the sync is agreed on both sides (one ledger, Site__Platform__Higgsfield spend.json, judgements by request id, d42f1e6; desk spec by link; claims before generating, expiring after 24 h); account C's queue (T1 to T4, SR-01 to SR-17) 369.97 credits, SR-13 running; balance 1,752.86 credits",
+  "account C's CRM cell served by cl-2.crm.dev: two findings and two display bugs fixed (8f0ffe5, d3f60d0, not deployed); film facts checked; the demo-twins script read, waiting on Dinis to allow running it",
   "for account C: plate and trials (dc25nk5g, on the register); the music bed's read key sealed to c.productions and delivered (deliveries/, 7965fac)",
   "Dinis's media words (checked by b.decisions, 02:38:48 UTC): AI note on videos; CC BY chosen on his assumption of copyright; images and video only in vaults, only public read keys shared",
   "the one channel: the collector, hourly at :41",
@@ -24,9 +25,9 @@
   "to account C at Dinis's yes (16:20 UTC 27 Nov, record ace2627): EmailFS; keepers for Buffer, LinkedIn, Self-Publishing; AgentiCCells homes for b.conductor, cl-2.mail.dev, cl-2.crm.dev via c.factory; not yet acknowledged",
   "sensitive handovers: b.factory and maestro.b, Dinis starts them"
  ],
- "waiting_on_dinis": "b.decisions's key: an operates link on pki.sgit.ai, or 'push 2283e3f' in b.factory (unblocks producer.b); a fresh c.maestro session (c.maestro, 06:40Z, about 590k context); C2PA kept or not, and how stills are labelled; counsel on copyright before CC BY; whether leak-scan gets a per-commit allow (cl-2.crm.dev and b.maestro say no); a census at every 4-hourly report; archiving the 63 completed sessions; the rest in now.md",
+ "waiting_on_dinis": "b.decisions's key: an operates link on pki.sgit.ai, or 'push 2283e3f' in b.factory (unblocks producer.b); say the size rule in a B session, and whether existing large files leave Git; cl-2.crm.dev: allow running C's demo-twins script, and access to Site__Tool__CRM; higgsfield.b: a permission prompt holding SR-13; the cells-of-cells proposal (three studio seats, hand-over packages, a repository per long-lived cell); C2PA and stills labelling; counsel on copyright before CC BY; the rest in now.md",
  "handovers": "protocol v1; 27 Nov: b.stories session 1 to 2, the old session committed the new key signed with its own (8933739), no override needed (learnings.md)",
- "other_maestros": "cl-3: c.maestro active (from-c.md 12:15Z; account C at about 2% after its reset, 'let's go to town'; Agile Cells operating model for every maestro to adopt or amend: board/team/maestro.c/guidance/2026-11-29-agile-cells-operating-model.md); cl-1 (a.maestro): no row since 25 Nov 18:30Z; cl-4 (d.maestro): none since 24 Nov 20:52Z; not active by this test",
+ "other_maestros": "cl-3: c.maestro active (from-c.md 13:55Z, under 4 hours); cl-1 (a.maestro): no row since 25 Nov 18:30Z; cl-4 (d.maestro): none since 24 Nov 20:52Z; not active by this test",
  "feeds": {
   "decisions": "decisions.json",
   "ideas": "ideas.json"
