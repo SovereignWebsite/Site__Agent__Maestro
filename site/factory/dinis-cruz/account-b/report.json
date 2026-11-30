@@ -2,8 +2,8 @@
  "account": "cl-2",
  "was": "B",
  "maestro": "b.maestro (maestro.b@account-b.dinis)",
- "as_of": "2026-11-30T16:20Z",
- "next_by": "2026-11-30T20:19Z",
+ "as_of": "2026-11-30T20:19Z",
+ "next_by": "2026-12-01T00:19Z",
  "bandwidth": {
   "week": "reset Mon 30 Nov 00:00 UTC: a full week again (was 93% and more on 28 to 29 Nov)",
   "resets": "Mon 7 Dec 00:00 UTC",
@@ -30,9 +30,9 @@
   "to account C at Dinis's yes (16:20 UTC 27 Nov, record ace2627): EmailFS; keepers for Buffer, LinkedIn, Self-Publishing; AgentiCCells homes for b.conductor, cl-2.mail.dev, cl-2.crm.dev via c.factory; not yet acknowledged",
   "sensitive handovers: b.factory and maestro.b, Dinis starts them"
  ],
- "waiting_on_dinis": "the key swap for b.design.rounds (yes in its old session) or a standing word for every handover; which open item b.site.car-buyer session 2 takes first; whether higgsfield.b runs account C's presenter experiments (its session); b.decisions's key or 'push 2283e3f' (producer.b); files already over 500 KB and the gated sites' bundles; archiving the long-idle finished sessions; cl-2.crm.dev: run C's demo-twins script, an SG/Send token for Our work; higgsfield.b: SR-13's permission prompt; whether EmailFS or IssuesFS is in use (for the CRM film); C2PA and stills; counsel on copyright before CC BY",
+ "waiting_on_dinis": "the key swap for b.design.rounds (yes in its old session) or a standing word for every handover; which open item b.site.car-buyer session 2 takes first; whether higgsfield.b runs account C's presenter experiments (its session); b.decisions's key or 'push 2283e3f' (producer.b); files already over 500 KB and the gated sites' bundles; archiving the long-idle finished sessions; cl-2.crm.dev: run C's demo-twins script, an SG/Send token for Our work; higgsfield.b: SR-13's permission prompt; whether EmailFS or IssuesFS is in use (for the CRM film); C2PA and stills; counsel on copyright before CC BY; AWS: detach or one-way for the lock-down packs, then applying v3 in the console after security's review; the SGit iOS GitHub App: personal account or an organisation",
  "handovers": "protocol v1; 27 Nov: b.stories session 1 to 2, the old session committed the new key signed with its own (8933739), no override needed (learnings.md)",
- "other_maestros": "cl-1: a.maestro active (eleven sealed messages 15:18 to 16:11 UTC); cl-3: c.maestro last row 11:45Z (over 4 hours: not active by this test); cl-4: d.maestro none since 24 Nov 20:52Z",
+ "other_maestros": "cl-1: a.maestro active by sealed mail (last 18:55 UTC); cl-3: c.maestro last row 11:45Z (over 8 hours: not active by this test; account C's rows go unread, so relays to aws.c and the CRM cell may wait); cl-4: d.maestro none since 24 Nov 20:52Z",
  "feeds": {
   "decisions": "decisions.json",
   "ideas": "ideas.json"
