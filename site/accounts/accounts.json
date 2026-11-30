@@ -29,7 +29,7 @@
    "session": "https://claude.ai/code/session_01Kw9UwEbwyWMbZ7yCr81Dq9",
    "area": "/factory/dinis-cruz/account-b/",
    "focus": "the Audio Cell (producer.b, suno.b, elevenlabs.b, soundcloud.b), Higgsfield with account C, owners' vaults (onboarding, vault keeper, CRM, mail, calendar), decisions, the maestros' collector",
-   "room": "93% of the weekly limit at 28 Nov 18:30 UTC, more since; resets Mon 30 Nov 00:00 UTC",
+   "room": "weekly limit reset Mon 30 Nov 00:00 UTC; next reset Mon 7 Dec 00:00 UTC",
    "status": "running",
    "report": "/factory/dinis-cruz/account-b/report.json",
    "mode": "push",
