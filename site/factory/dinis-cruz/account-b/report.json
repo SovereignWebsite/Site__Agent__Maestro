@@ -2,8 +2,8 @@
  "account": "cl-2",
  "was": "B",
  "maestro": "b.maestro (maestro.b@account-b.dinis)",
- "as_of": "2026-11-30T00:19Z",
- "next_by": "2026-11-30T04:19Z",
+ "as_of": "2026-11-30T04:19Z",
+ "next_by": "2026-11-30T08:19Z",
  "bandwidth": {
   "week": "reset Mon 30 Nov 00:00 UTC: a full week again (was 93% and more on 28 to 29 Nov)",
   "resets": "Mon 7 Dec 00:00 UTC",
@@ -11,8 +11,10 @@
  },
  "centres_of_gravity": [
   "Sovereign Web Studio's Production Office on account A (eight seat repositories, twins of account C's studio seats); b.maestro relays between A and C, since A's maestro reaches B by sealed mail and C by B's channel",
+  "the size rule, checked on B (decisions.b's session, event 01dbc8c4, 00:44 UTC 30 Nov): 500 KB per file; b.abp's check refuses new files over it (Site__Agent__ABP 516ffbd); the 2 MB amendment reported from C is superseded",
+  "session handovers resumed at Dinis's word (30 Nov): census/2026-11-30T0043Z.json (193 live, 68 over 50%); b.site.car-buyer (session 2 started) and b.design.rounds (captured) wait on Dinis's word for the key swap (handovers/2026-11-30-round.md)",
+  "the CRM for account C's film: cl-2.crm.dev has Site__Tool__CRM, v0.1.59 live (hot list, header fix), both team vault keys held and verified",
   "the SSC folk heritage cell (AgileCell__Video__SSC-Folk-Heritage): b.maestro joined at Dinis's word (8dbcfe9) and wrote JOIN-YOUR-ACCOUNT.md (441342f, 9c093ad); the requester's conductor opened PR #1 (joins, B12 doing) and PR #2 (a proposed new cell and film, Sovereign creation, B27, Dinis to decide)",
-  "the size rule, amended (reported from c.maestro's session ~13:50 UTC, unchecked on B): 2 MB per file in Git, final videos on GitHub Releases of each cell's repository, working media in vaults; b.abp's check warns at 2 MB (Site__Agent__ABP 5eee490); 46 files over 2 MB in 10 repositories, 40 on dev",
   "the Audio Cell (cells/audio/cell.json, at Dinis's word ~02:16 UTC): producer.b to coordinate suno.b, elevenlabs.b and soundcloud.b; waiting on Site__Agent__Producer being pushed (2283e3f, b.factory)",
   "Higgsfield across two accounts: the sync is agreed on both sides (one ledger, Site__Platform__Higgsfield spend.json, judgements by request id, d42f1e6; desk spec by link; claims before generating, expiring after 24 h); account C's queue (T1 to T4, SR-01 to SR-17) 369.97 credits, SR-13 running; balance 1,752.86 credits",
   "account C's CRM cell served by cl-2.crm.dev: two findings and two display bugs fixed (8f0ffe5, d3f60d0, not deployed); film facts checked; the demo-twins script read, waiting on Dinis to allow running it",
@@ -21,15 +23,15 @@
   "the one channel: the collector, hourly at :41",
   "owners' onboarding (b.onboarding, b.vault.keeper, cl-2.crm.dev, cl-2.mail.dev, b.calendar)"
  ],
- "running": "193 live sessions in the 28 Nov census (census/2026-11-28T0135Z.json); since: elevenlabs.b, soundcloud.b, higgsfield.b; no new sessions this block",
+ "running": "193 live sessions (census 00:43 UTC 30 Nov); new since: b.site.car-buyer session 2",
  "can_take": "new work again after the weekly reset: the Audio Cell's coordinator (producer.b) once Site__Agent__Producer is pushed; owed handovers; relays for the SSC and Sovereign creation cells",
  "to_hand_off": [
   "to account C at Dinis's yes (16:20 UTC 27 Nov, record ace2627): EmailFS; keepers for Buffer, LinkedIn, Self-Publishing; AgentiCCells homes for b.conductor, cl-2.mail.dev, cl-2.crm.dev via c.factory; not yet acknowledged",
   "sensitive handovers: b.factory and maestro.b, Dinis starts them"
  ],
- "waiting_on_dinis": "PR #2 on the SSC cell: a new cell or sprint S3 for Sovereign creation, and who leads it; write access and hand-over of the SSC cell to the requester, and his consent to be named; b.decisions's key or 'push 2283e3f' (producer.b); the size rule said in a B session; cl-2.crm.dev: run C's demo-twins script, access to Site__Tool__CRM; higgsfield.b: SR-13's permission prompt; the cells-of-cells proposal; C2PA and stills; counsel on copyright before CC BY",
+ "waiting_on_dinis": "the key swap for handovers: yes in b.site.car-buyer's old session, or a standing word for every handover; b.decisions's key or 'push 2283e3f' (producer.b); files already over 500 KB and the gated sites' bundles; archiving the long-idle finished sessions; cl-2.crm.dev: run C's demo-twins script, an SG/Send token for Our work; higgsfield.b: SR-13's permission prompt; whether EmailFS or IssuesFS is in use (for the CRM film); C2PA and stills; counsel on copyright before CC BY",
  "handovers": "protocol v1; 27 Nov: b.stories session 1 to 2, the old session committed the new key signed with its own (8933739), no override needed (learnings.md)",
- "other_maestros": "cl-1: a.maestro active by sealed mail (six messages, 23:30 to 23:36 UTC 29 Nov; no row in from-a.md since 25 Nov); cl-3: c.maestro active (from-c.md 21:35Z); cl-4: d.maestro none since 24 Nov 20:52Z; the requester's account (ssc.conductor) reaches B by pull request on the SSC cell",
+ "other_maestros": "cl-1: a.maestro active by sealed mail (last 01:29 UTC); cl-3: c.maestro active (from-c.md 02:35Z); cl-4: d.maestro none since 24 Nov 20:52Z",
  "feeds": {
   "decisions": "decisions.json",
   "ideas": "ideas.json"
