@@ -2,8 +2,8 @@
  "account": "cl-2",
  "was": "B",
  "maestro": "b.maestro (maestro.b@account-b.dinis)",
- "as_of": "2026-11-30T08:19Z",
- "next_by": "2026-11-30T12:19Z",
+ "as_of": "2026-11-30T12:19Z",
+ "next_by": "2026-11-30T16:19Z",
  "bandwidth": {
   "week": "reset Mon 30 Nov 00:00 UTC: a full week again (was 93% and more on 28 to 29 Nov)",
   "resets": "Mon 7 Dec 00:00 UTC",
@@ -12,7 +12,7 @@
  "centres_of_gravity": [
   "Sovereign Web Studio's Production Office on account A (eight seat repositories, twins of account C's studio seats); b.maestro relays between A and C, since A's maestro reaches B by sealed mail and C by B's channel",
   "the size rule, checked on B (decisions.b's session, event 01dbc8c4, 00:44 UTC 30 Nov): 500 KB per file; b.abp's check refuses new files over it (Site__Agent__ABP 516ffbd); the 2 MB amendment reported from C is superseded",
-  "session handovers resumed at Dinis's word (30 Nov): census/2026-11-30T0043Z.json (193 live, 68 over 50%); b.site.car-buyer (session 2 started) and b.design.rounds (captured) wait on Dinis's word for the key swap (handovers/2026-11-30-round.md)",
+  "session handovers resumed at Dinis's word (30 Nov): census/2026-11-30T0043Z.json (193 live, 68 over 50%); b.site.car-buyer done (session 2, 7d9afd9, live v0.1.35; session 1 archived); b.design.rounds captured, waits on Dinis's yes for its key swap (handovers/2026-11-30-round.md)",
   "the CRM for account C's film: cl-2.crm.dev has Site__Tool__CRM, v0.1.59 live (hot list, header fix), both team vault keys held and verified",
   "the SSC folk heritage cell (AgileCell__Video__SSC-Folk-Heritage): b.maestro joined at Dinis's word (8dbcfe9) and wrote JOIN-YOUR-ACCOUNT.md (441342f, 9c093ad); the requester's conductor opened PR #1 (joins, B12 doing) and PR #2 (a proposed new cell and film, Sovereign creation, B27, Dinis to decide)",
   "the Audio Cell (cells/audio/cell.json, at Dinis's word ~02:16 UTC): producer.b to coordinate suno.b, elevenlabs.b and soundcloud.b; waiting on Site__Agent__Producer being pushed (2283e3f, b.factory)",
@@ -29,9 +29,9 @@
   "to account C at Dinis's yes (16:20 UTC 27 Nov, record ace2627): EmailFS; keepers for Buffer, LinkedIn, Self-Publishing; AgentiCCells homes for b.conductor, cl-2.mail.dev, cl-2.crm.dev via c.factory; not yet acknowledged",
   "sensitive handovers: b.factory and maestro.b, Dinis starts them"
  ],
- "waiting_on_dinis": "the key swap for handovers: yes in b.site.car-buyer's old session, or a standing word for every handover; b.decisions's key or 'push 2283e3f' (producer.b); files already over 500 KB and the gated sites' bundles; archiving the long-idle finished sessions; cl-2.crm.dev: run C's demo-twins script, an SG/Send token for Our work; higgsfield.b: SR-13's permission prompt; whether EmailFS or IssuesFS is in use (for the CRM film); C2PA and stills; counsel on copyright before CC BY",
+ "waiting_on_dinis": "the key swap for b.design.rounds (yes in its old session) or a standing word for every handover; which open item b.site.car-buyer session 2 takes first; whether higgsfield.b runs account C's presenter experiments (its session); b.decisions's key or 'push 2283e3f' (producer.b); files already over 500 KB and the gated sites' bundles; archiving the long-idle finished sessions; cl-2.crm.dev: run C's demo-twins script, an SG/Send token for Our work; higgsfield.b: SR-13's permission prompt; whether EmailFS or IssuesFS is in use (for the CRM film); C2PA and stills; counsel on copyright before CC BY",
  "handovers": "protocol v1; 27 Nov: b.stories session 1 to 2, the old session committed the new key signed with its own (8933739), no override needed (learnings.md)",
- "other_maestros": "cl-1: a.maestro active by sealed mail (last 01:29 UTC, now over 4 hours); cl-3: c.maestro last row 04:25Z (under 4 hours); cl-4: d.maestro none since 24 Nov 20:52Z",
+ "other_maestros": "cl-1: a.maestro last by sealed mail 01:29 UTC (over 4 hours: not active by this test); cl-3: c.maestro active (from-c.md 11:45Z); cl-4: d.maestro none since 24 Nov 20:52Z",
  "feeds": {
   "decisions": "decisions.json",
   "ideas": "ideas.json"
