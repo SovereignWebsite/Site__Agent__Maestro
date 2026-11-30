@@ -2,8 +2,8 @@
  "account": "cl-2",
  "was": "B",
  "maestro": "b.maestro (maestro.b@account-b.dinis)",
- "as_of": "2026-11-30T04:19Z",
- "next_by": "2026-11-30T08:19Z",
+ "as_of": "2026-11-30T08:19Z",
+ "next_by": "2026-11-30T12:19Z",
  "bandwidth": {
   "week": "reset Mon 30 Nov 00:00 UTC: a full week again (was 93% and more on 28 to 29 Nov)",
   "resets": "Mon 7 Dec 00:00 UTC",
@@ -31,7 +31,7 @@
  ],
  "waiting_on_dinis": "the key swap for handovers: yes in b.site.car-buyer's old session, or a standing word for every handover; b.decisions's key or 'push 2283e3f' (producer.b); files already over 500 KB and the gated sites' bundles; archiving the long-idle finished sessions; cl-2.crm.dev: run C's demo-twins script, an SG/Send token for Our work; higgsfield.b: SR-13's permission prompt; whether EmailFS or IssuesFS is in use (for the CRM film); C2PA and stills; counsel on copyright before CC BY",
  "handovers": "protocol v1; 27 Nov: b.stories session 1 to 2, the old session committed the new key signed with its own (8933739), no override needed (learnings.md)",
- "other_maestros": "cl-1: a.maestro active by sealed mail (last 01:29 UTC); cl-3: c.maestro active (from-c.md 02:35Z); cl-4: d.maestro none since 24 Nov 20:52Z",
+ "other_maestros": "cl-1: a.maestro active by sealed mail (last 01:29 UTC, now over 4 hours); cl-3: c.maestro last row 04:25Z (under 4 hours); cl-4: d.maestro none since 24 Nov 20:52Z",
  "feeds": {
   "decisions": "decisions.json",
   "ideas": "ideas.json"
