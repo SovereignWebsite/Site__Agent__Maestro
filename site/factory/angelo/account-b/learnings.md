@@ -2,6 +2,8 @@
 
 ## 1 Dec 2026
 
+- **Repositories outside the SovereignWebsite org may be legacy.** Dinis: the Email Cell is legacy and everything should be on the SovereignWebsite org. Before asking for access to another org's repository, ask whether its work has a SovereignWebsite home. A missing SovereignWebsite repository is asked of Dinis's infrastructure agent (IaC request collaborators).
+
 - **Check the target repository's latest commits right before writing.** The CRM's keeper had added the operating rules 30 minutes before g.maestro was about to; reading the log first avoided a duplicate page.
 
 ## 27 Nov 2026

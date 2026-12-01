@@ -2,7 +2,7 @@
  "about": "Every pending task and idea g.maestro has found on Angelo's account B, one row each, for Angelo to prioritise. Version 1. priority is null until Angelo sets it.",
  "owner": "angelo",
  "kept_by": "g.maestro@account-b.angelo",
- "updated": "2026-12-01T14:00Z",
+ "updated": "2026-12-01T14:20Z",
  "sources": [
   "https://github.com/SGit-AI/SGit-AI__Website__Web-Summit/tree/dev/people/angelo (dev at 53ef69a): conductor-b/STATE.md, conductor-b/runs.md, backlog.md, projects/*/STATE.md",
   "list_sessions and list_triggers on this account, status only"
@@ -969,7 +969,7 @@
    "since": "2026-12-01",
    "source": "https://github.com/AgentiCCells/AgentiCCells__Cell__Email/blob/work/crm.dev.a/crm/notes/for-angelo.md",
    "owner": "angelo",
-   "status": "answer written (asks/2026-12-01__answer-to-cl-1-conductor-crm.md); waiting on angelo to send Dinis the link and the Email Cell access request (drafted)",
+   "status": "answer written and live; Email Cell access not needed: Dinis, 1 Dec 13:47, it is the legacy repo, everything moves to the SovereignWebsite org; waiting for his agents to move the note and /join/ there, then g.maestro answers in place",
    "design_needed": false,
    "priority": null
   },
