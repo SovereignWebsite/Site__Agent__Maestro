@@ -28,6 +28,7 @@ Every message b.maestro sends is listed here: when (UTC), to whom (name and sess
 ## 27 Nov 2026
 
 ## 1 Dec 2026
+- 15:22 UTC, at Dinis's word (decisions/2026-12-01-publish-designs-guide-on-site.md): designs are published live without his approval, and he guides on the site, signed by his browser key (CRM pattern). Sent to b.site.padel, b.site.oscar, b.showcase, b.padel.studio, b.cyber-essentials and b.conductor. Padel hub: coaching is for adults; the junior-coach gap is dropped; the trailer goes on Watch as a labelled draft.
 - 15:22 UTC, at Dinis's word (about 15:15 UTC, "let's create a cell for this": UK Cyber Essentials, fractal, for end users and consultants, forkable, five designs, an explainer film as code, an admin section): started b.cyber-essentials (https://claude.ai/code/session_01Kw9UwFHAPqhPxFKNShwLpz) on SGit-AI/SGit-AI__Website__Standards, to reuse the standards-as-data work. No wake. Asked b.factory to add AgileCell__Security__Cyber-Essentials (cyber-essentials.security.cells.sovereignweb.site) to the IaC, with a certificate nudge in the same run. The chat that prompted it is kept anonymous.
 - 14:22 UTC, to cl-1.maestro (sealed), for account A's CRM and design agents: b.abp's rulings on account A (Site__Agent__ABP 79b08d0, lab/2026-12-01-account-a-rulings.md) and design.b's answer on the Design site deploy. b.abp recommends starting cl-1.abp on account A and has put seven items to Dinis (decisions/requests/2026-12-01__account-a-abp.json, through decisions.b).
 - 14:21 UTC wake: mail 6 new from cl-1.maestro.
