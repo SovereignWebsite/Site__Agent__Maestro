@@ -23,9 +23,14 @@ Generated from [pipeline.json](pipeline.json); edit the JSON, not this list. No 
 - **AB-17** THE RESTART (WS-208), Angelo's piece on the RiskMandate demos. task. Owner: conductor.b@PrompTugal.angelo. Status: waiting on Angelo: what Dinis said at 09:00 on 10 Nov. [source](https://github.com/SGit-AI/SGit-AI__Website__Web-Summit/blob/dev/people/angelo/conductor-b/STATE.md)
 - **AB-18** Decisions from the desk's hand-over: a team member's demo approve button (recommended yes); drafts gw1 and pr1 and the setup-guide correction; the LinkedIn drafts' three questions. decision. Owner: Angelo. Status: open, one at a time. [source](https://github.com/SGit-AI/SGit-AI__Website__Web-Summit/blob/dev/people/angelo/conductor-b/STATE.md)
 
+## The CRM (Dinis, 1 Dec)
+
+- **CR-01** Add the four security principles to the CRM's operating rules in Site__Tool__CRM. Owner: angelo. Status: waiting on angelo: who writes it. [source](../guidance/2026-12-01-crm-rules-and-first-vault-verbatim.md)
+- **CR-02** Create a first CRM vault with internal users and use cases, using only data that is already public. Owner: angelo. Status: waiting on angelo: what goes in it. [source](../guidance/2026-12-01-crm-rules-and-first-vault-verbatim.md)
+
 ## Follow-ups from the triage (27 Nov)
 
-- **FU-00** Load all angelo's Web Summit connections into Dinis's CRM tool as follow-up candidates, then log follow-ups there (covers FU-01, FU-02 and the 35 contacts on the old follow-up page). Owner: angelo. Status: waiting on Dinis: the team contacts vault, its key holders, and security's condition 4 before the first real import.
+- **FU-00** Load all angelo's Web Summit connections into Dinis's CRM tool as follow-up candidates, then log follow-ups there (covers FU-01, FU-02 and the 35 contacts on the old follow-up page). Owner: angelo. Status: after CR-02, at Dinis's word (1 Dec); the four security points are accepted.
 - **FU-01** Follow up lead A from the summit: the construction exhibitor (two founders), met 9 Nov. Owner: angelo. Status: new; names stay with angelo and the CRM.
 - **FU-02** Lead C from the summit: an enterprise AI director at a large social video platform. Owner: angelo. Status: open; angelo unsure where to go from there.
 
