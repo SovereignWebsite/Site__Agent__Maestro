@@ -2,31 +2,33 @@
  "account": "cl-2",
  "was": "B",
  "maestro": "b.maestro (maestro.b@account-b.dinis)",
- "as_of": "2026-12-01T08:20Z",
- "next_by": "2026-12-01T12:19Z",
+ "as_of": "2026-12-01T16:20Z",
+ "next_by": "2026-12-01T20:19Z",
  "bandwidth": {
   "week": "about 7% of the week used at 02:40 UTC 1 Dec (reset Mon 30 Nov); room for the websites",
   "resets": "Mon 7 Dec 00:00 UTC",
   "maestro_context": "well over half of its window; handover due, Dinis starts it"
  },
  "centres_of_gravity": [
-  "Dinis's split (1 Dec ~02:45 UTC, decisions/2026-12-01-account-b-sites-and-padel.md): account B makes and keeps improving the Sovereign Web sites; account A keeps video, AWS and the CRM",
-  "padel overnight: Site__Sport__Padel 25 commits since 22:00 UTC (hub: animated plays, events, news feed of 99 headlines, coaches page linking the Studio; Studio rounds 1 to 7: play viewer 'move by move', court and ball tracking, session sheet, coach and player templates at /studio/templates/); b.site.oscar idle since 03:34 UTC waiting on Dinis (blur or leave out others in seven photos; studio analysis of Oscar's clips)",
-  "the Showcase cell moved from A: b.showcase (Elevate Content Marketing: story, four design directions in a noindexed preview, waiting on Dinis's pick)",
-  "Google: Gmail tool as the centre of gravity (cl-2.mail.dev agreed with conditions); b.calendar demo live on synthetic data (ecd5b4a); Google APIs via the proxy (YouTube, PageSpeed, Knowledge Graph, Fact Check work; Custom Search refused)",
-  "relays between A and C (account C still has no sealed lane): AWS for aws.c, the Studio hero patch, the CRM asks, social publishing",
-  "Higgsfield ledger closed exactly (higgsfield.b, 1,350.14 of 3,010 credits; the 18 unreported credits were soundcloud.b's podcast covers)",
-  "the size rule: 500 KB per file; media only in vaults"
+  "account B makes and keeps improving the Sovereign Web sites (Dinis, 1 Dec); standing rule since 15:20 UTC: designs and drafts are published live, and Dinis guides on the site, signed by his browser key (IaC board/workflow/2026-12-01__publish-designs-live.md, 2b8be4b; b.feedback is building one guidance component)",
+  "padel: hub at design rating 4, maturity M4 (design.b, e94689f), with five designs, products and two Studio films as drafts on Watch; Oscar's site round 4 with a maturity page; the Padel Studio's video as code (trailer v0.2, lesson tour v0.1), which account A is building on (padel-plays film)",
+  "Cyber Essentials cell (b.cyber-essentials, started 15:20 UTC): the standard as data, the fractal model, tools, an explainer film and five designs in progress; work kept in vault nivnr2ea until its repository exists (IaC e89c11e waits on Dinis)",
+  "the Showcase cell (b.showcase): four Elevate designs built, blocked on push permission; certificate gap on three cell domains (Org apply nudge waits on Dinis)",
+  "the newsroom: b.journalist (writer-14) writing; writer-10 to be archived after its hand-over",
+  "the Studio's published page: a prototype with pictures, coordinated by b.conductor with account A's and C's seats",
+  "Google tools: Gmail as the centre of gravity (cl-2.mail.dev's terms), the Calendar demo",
+  "ABP: account A has no ABP agent; b.abp's rulings and seven decisions sent to Dinis through decisions.b",
+  "recycling: cl-2.crm.dev archived; more stale sessions to archive on Dinis's yes"
  ],
- "running": "new on 1 Dec: b.site.padel, b.site.oscar, b.padel.studio (hourly wakes at :07, :27, :47 at Dinis's word), b.showcase (no wake); the GitHub reconnect unblocked b.calendar and b.onboarding",
+ "running": "new on 1 Dec: b.site.padel, b.site.oscar and b.padel.studio (hourly wakes at :07, :27, :47), b.showcase, b.websummit, b.journalist and b.cyber-essentials (no wakes); archived: cl-2.crm.dev",
  "can_take": "more websites: the rest of A's old site keepers on Dinis's word, Donna Freed's site when Donna answers, a player site and a second coach site once Dinis names them; social publishing if Dinis moves it from C",
  "to_hand_off": [
   "CRM development: moved to account A (done 1 Dec)",
   "sensitive handovers (b.factory at 53% context, maestro.b): Dinis starts them"
  ],
- "waiting_on_dinis": "Oscar's photos: blur or leave out the other people (b.site.oscar); the player and second coach for padel (names, consent); the Elevate design pick, the meeting date and push on its site repository (b.showcase); 'push 2283e3f' in b.factory (also the IaC keeper swap for the showcase cell); soundcloud.b's covers: keep in its repository or move to vault rukac9a2; cl-2.mail.dev: attach the Email Cell and Drive tool, confirm real mail into a person's own vault, the console origins; b.calendar: the Google client and going live; higgsfield.b: SR-13's prompt; b.design.rounds' key swap; social publishing on B or C; files over 500 KB; archiving long-idle sessions",
+ "waiting_on_dinis": "b.factory: push e89c11e (Cyber Essentials cell), push 2283e3f (Audio Cell), the certificate nudge for the three cells, the cname-after-dns branch; b.showcase: allow its push to the Elevate repository, and the notice on its policy page; b.design: replace the Design site's build script so it deploys again; b.abp: seven decisions (decisions.b), including starting cl-1.abp on account A; b.site.oscar: transcription yes, and the seven photos with others in them; b.site.padel: your racket case study and coaching photos; the hub at M5; b.journalist: confirm the '1% to 10%' article and the carousels write key before ~14 Dec; b.calendar: Google client and going live; cl-2.mail.dev: attach the Email Cell and Drive tool, real mail into a person's own vault; higgsfield.b: SR-13's prompt; b.design.rounds' key swap; archiving B's stale sessions; files over 500 KB",
  "handovers": "protocol v1; 27 Nov: b.stories session 1 to 2, the old session committed the new key signed with its own (8933739), no override needed (learnings.md)",
- "other_maestros": "cl-1: a.maestro active (sealed mail, last 03:09 UTC); cl-3: c.maestro active (from-c.md 07:25 UTC), no sealed lane; cl-4: d.maestro none since 24 Nov 20:52Z",
+ "other_maestros": "cl-1: a.maestro active (sealed mail, last 15:49 UTC); cl-3: c.maestro active in its channel (last row 12:40 UTC), no sealed lane; cl-4: d.maestro none since 24 Nov 20:52Z",
  "feeds": {
   "decisions": "decisions.json",
   "ideas": "ideas.json"
