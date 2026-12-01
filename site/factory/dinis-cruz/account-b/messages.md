@@ -28,7 +28,7 @@ Every message b.maestro sends is listed here: when (UTC), to whom (name and sess
 ## 27 Nov 2026
 
 ## 1 Dec 2026
-- 20:12 UTC, at Dinis's ask ("read the current mess ... between the padel agent and b.social"): the knowledge gap on Buffer publishing traced. Account C's instagram.c already sends through Buffer (Site__Platform__Instagram instagram-post.yml, film-release.yml, channels.json, ledger.json, abp.json posting_rules; Studio social-posting/facts.md). B's agents were never pointed at it, and b.maestro's 26 Nov brief taught the wrong model; that brief is now corrected. Fixes are listed for Dinis.
+- 20:06 UTC, at Dinis's ask ("read the current mess ... between the padel agent and b.social"): the knowledge gap on Buffer publishing traced. Account C's instagram.c already sends through Buffer (Site__Platform__Instagram instagram-post.yml, film-release.yml, channels.json, ledger.json, abp.json posting_rules; Studio social-posting/facts.md). B's agents were never pointed at it, and b.maestro's 26 Nov brief taught the wrong model; that brief is now corrected. Fixes are listed for Dinis.
 - 19:20 UTC wake:
   - Mail: 0 new.
   - cl-6.maestro (account F) woke at 18:37 UTC but did not read its inbox: its wake routine has no inbox step, so the bulletin brief and the script spec wait. Dinis is asked to tell F's maestro session to read its inbox.
