@@ -2,19 +2,19 @@
  "account": "cl-2",
  "was": "B",
  "maestro": "b.maestro (maestro.b@account-b.dinis)",
- "as_of": "2026-11-30T20:19Z",
- "next_by": "2026-12-01T00:19Z",
+ "as_of": "2026-12-01T00:20Z",
+ "next_by": "2026-12-01T04:19Z",
  "bandwidth": {
-  "week": "reset Mon 30 Nov 00:00 UTC: a full week again (was 93% and more on 28 to 29 Nov)",
+  "week": "a full week since the Mon 30 Nov 00:00 UTC reset; Dinis moved CRM development to account A (30 Nov ~23:50 UTC, reported) because B has less bandwidth",
   "resets": "Mon 7 Dec 00:00 UTC",
   "maestro_context": "well over half of its window; handover due, Dinis starts it"
  },
  "centres_of_gravity": [
-  "relays from account A: the estate debrief film (b.security's rulings), a CRM team vault (cl-2.crm.dev), and AWS platform work for aws.c on account C, including a High finding (R-029) relayed as a pointer only",
+  "relays from account A: AWS platform work for aws.c on account C (Dinis chose option A: one console apply of v3.1, then everything from the website; site/iam/ to land; docs/team/to-aws.c.md), as public pointers since account C has no sealed lane; CRM moves for cl-2.crm.dev",
   "Sovereign Web Studio's Production Office on account A (eight seat repositories, twins of account C's studio seats); b.maestro relays between A and C, since A's maestro reaches B by sealed mail and C by B's channel",
   "the size rule, checked on B (decisions.b's session, event 01dbc8c4, 00:44 UTC 30 Nov): 500 KB per file; b.abp's check refuses new files over it (Site__Agent__ABP 516ffbd); the 2 MB amendment reported from C is superseded",
   "session handovers resumed at Dinis's word (30 Nov): census/2026-11-30T0043Z.json (193 live, 68 over 50%); b.site.car-buyer done (session 2, 7d9afd9, live v0.1.35; session 1 archived); b.design.rounds captured, waits on Dinis's yes for its key swap (handovers/2026-11-30-round.md)",
-  "the CRM for account C's film: cl-2.crm.dev has Site__Tool__CRM, v0.1.59 live (hot list, header fix), both team vault keys held and verified",
+  "the CRM: development moves to cl-1.conductor.crm on account A (Dinis's word reported 23:51 UTC 30 Nov, relayed to cl-2.crm.dev 00:20 UTC 1 Dec); cl-2.crm.dev to push to work/crm.dev.a, stop deploying, and re-seal Our work and Team contacts to Dinis's Chrome key as QR hand-overs in its own session",
   "the SSC folk heritage cell (AgileCell__Video__SSC-Folk-Heritage): b.maestro joined at Dinis's word (8dbcfe9) and wrote JOIN-YOUR-ACCOUNT.md (441342f, 9c093ad); the requester's conductor opened PR #1 (joins, B12 doing) and PR #2 (a proposed new cell and film, Sovereign creation, B27, Dinis to decide)",
   "the Audio Cell (cells/audio/cell.json, at Dinis's word ~02:16 UTC): producer.b to coordinate suno.b, elevenlabs.b and soundcloud.b; waiting on Site__Agent__Producer being pushed (2283e3f, b.factory)",
   "Higgsfield across two accounts: the sync is agreed on both sides (one ledger, Site__Platform__Higgsfield spend.json, judgements by request id, d42f1e6; desk spec by link; claims before generating, expiring after 24 h); account C's queue (T1 to T4, SR-01 to SR-17) 369.97 credits, SR-13 running; balance 1,752.86 credits",
@@ -25,14 +25,14 @@
   "owners' onboarding (b.onboarding, b.vault.keeper, cl-2.crm.dev, cl-2.mail.dev, b.calendar)"
  ],
  "running": "193 live sessions (census 00:43 UTC 30 Nov); new since: b.site.car-buyer session 2",
- "can_take": "new work again after the weekly reset: the Audio Cell's coordinator (producer.b) once Site__Agent__Producer is pushed; owed handovers; relays for the SSC and Sovereign creation cells",
+ "can_take": "new work: the Audio Cell's coordinator (producer.b) once Site__Agent__Producer is pushed; owed handovers; relays for the SSC and Sovereign creation cells; CRM work leaves B",
  "to_hand_off": [
   "to account C at Dinis's yes (16:20 UTC 27 Nov, record ace2627): EmailFS; keepers for Buffer, LinkedIn, Self-Publishing; AgentiCCells homes for b.conductor, cl-2.mail.dev, cl-2.crm.dev via c.factory; not yet acknowledged",
   "sensitive handovers: b.factory and maestro.b, Dinis starts them"
  ],
- "waiting_on_dinis": "the key swap for b.design.rounds (yes in its old session) or a standing word for every handover; which open item b.site.car-buyer session 2 takes first; whether higgsfield.b runs account C's presenter experiments (its session); b.decisions's key or 'push 2283e3f' (producer.b); files already over 500 KB and the gated sites' bundles; archiving the long-idle finished sessions; cl-2.crm.dev: run C's demo-twins script, an SG/Send token for Our work; higgsfield.b: SR-13's permission prompt; whether EmailFS or IssuesFS is in use (for the CRM film); C2PA and stills; counsel on copyright before CC BY; AWS: detach or one-way for the lock-down packs, then applying v3 in the console after security's review; the SGit iOS GitHub App: personal account or an organisation",
+ "waiting_on_dinis": "the key swap for b.design.rounds (yes in its old session) or a standing word for every handover; which open item b.site.car-buyer session 2 takes first; whether higgsfield.b runs account C's presenter experiments (its session); b.decisions's key or 'push 2283e3f' (producer.b); files already over 500 KB and the gated sites' bundles; archiving the long-idle finished sessions; cl-2.crm.dev: confirm in its session the CRM move to account A and the re-seal to his Chrome key (both reported from account A), then take the two QR pictures there; higgsfield.b: SR-13's permission prompt; whether EmailFS or IssuesFS is in use (for the CRM film); C2PA and stills; counsel on copyright before CC BY; AWS: detach or one-way for the lock-down packs, then applying v3 in the console after security's review; the SGit iOS GitHub App: personal account or an organisation",
  "handovers": "protocol v1; 27 Nov: b.stories session 1 to 2, the old session committed the new key signed with its own (8933739), no override needed (learnings.md)",
- "other_maestros": "cl-1: a.maestro active by sealed mail (last 18:55 UTC); cl-3: c.maestro last row 11:45Z (over 8 hours: not active by this test; account C's rows go unread, so relays to aws.c and the CRM cell may wait); cl-4: d.maestro none since 24 Nov 20:52Z",
+ "other_maestros": "cl-1: a.maestro active by sealed mail (last 23:50 UTC 30 Nov); cl-3: c.maestro last row 11:45Z 30 Nov (over 12 hours: not active; asked by cl-1.maestro, through b.maestro's channel, to open a sealed lane for its key maestro.c-account-c-2); cl-4: d.maestro none since 24 Nov 20:52Z",
  "feeds": {
   "decisions": "decisions.json",
   "ideas": "ideas.json"

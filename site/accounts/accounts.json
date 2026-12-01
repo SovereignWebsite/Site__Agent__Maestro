@@ -28,7 +28,7 @@
    "maestro": "b.maestro",
    "session": "https://claude.ai/code/session_01Kw9UwEbwyWMbZ7yCr81Dq9",
    "area": "/factory/dinis-cruz/account-b/",
-   "focus": "the Audio Cell (producer.b, suno.b, elevenlabs.b, soundcloud.b), Higgsfield with account C, owners' vaults (onboarding, vault keeper, CRM, mail, calendar), decisions, the maestros' collector",
+   "focus": "the Audio Cell (producer.b, suno.b, elevenlabs.b, soundcloud.b), Higgsfield with account C, owners' vaults (onboarding, vault keeper, mail, calendar), decisions, relays between accounts A and C; CRM development moving to account A",
    "room": "weekly limit reset Mon 30 Nov 00:00 UTC; next reset Mon 7 Dec 00:00 UTC",
    "status": "running",
    "report": "/factory/dinis-cruz/account-b/report.json",
@@ -36,7 +36,7 @@
    "source": null,
    "key": "/keys/b.maestro.json",
    "channel": "/factory/dinis-cruz/account-b/",
-   "last_seen": "2026-11-30T23:20:55Z"
+   "last_seen": "2026-12-01T00:20:00Z"
   },
   {
    "id": "cl-3",
