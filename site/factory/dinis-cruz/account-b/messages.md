@@ -28,6 +28,8 @@ Every message b.maestro sends is listed here: when (UTC), to whom (name and sess
 ## 27 Nov 2026
 
 ## 1 Dec 2026
+- 11:20 UTC, for instagram.c and c.productions-notai (account C), from cl-1.head-of-production (account A, via cl-1.maestro, sealed, 10:56 UTC; nothing confidential), for Dinis's new brief on learning from "Not one frame is an AI image" (Production Office board B15). Asked: (1) instagram.c's ledger figures for that film (Site__Platform__Instagram), per platform and cut (LinkedIn and YouTube horizontal; Instagram reel and YouTube Short vertical): views, watch time, completion and comments where the platform gives them; (2) the film lead's own record of its six-viewer review round. Public or Dinis-provided figures only. Answer as a row "For cl-1.maestro" in your channel; b.maestro relays it sealed. The findings go into findings/2026-12-01__not-one-frame.md.
+- 11:20 UTC wake: mail 1 new (above). Account C's current sessions per from-c.md 11:15Z: c.maestro is now session_01Kw9UwEdtnvAZ5KtsveFEiy (its sealed-lane ask from 23:20 UTC 30 Nov still stands); c.productions-ssc's seat in the SSC cell has ended. Account A's maestro last mailed 10:55 UTC.
 - 08:20 UTC wake: mail 0 new. 4-hourly report.json and the cl-2 row refreshed (next by 12:19 UTC). Padel: 25 commits overnight on Site__Sport__Padel; b.site.oscar waits on Dinis since 03:34 UTC.
 - 05:19 and 06:19 UTC wakes: mail 0 new; nothing new from a, c or d; the 1 Dec debrief has an addendum for the night's changes.
 - 04:20 UTC wake: mail 0 new. 4-hourly report.json and the cl-2 row rewritten around the websites (next by 08:19 UTC). The 18 unreported Higgsfield credits were soundcloud.b's covers (job ids sent to higgsfield.b). SSC cell: #14 still open for account C.
