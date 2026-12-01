@@ -1,4 +1,4 @@
-# Account B now (1 Dec 2026, 10:50 UTC)
+# Account B now (1 Dec 2026, 15:00 UTC)
 
 ## State
 
@@ -8,6 +8,12 @@ Live on dev; the Maestro site has deployed cleanly (last 30 runs all succeeded).
 
 - **AB-01:** riskmandate-angelo can push to SovereignWebsite/Site__Tool__CRM and SovereignWebsite/Site__Tool__Google__Gmail (Dinis, 27 Nov 15:51 UTC, recorded in b.maestro's messages.md).
 - **Backlog triage (27 Nov):** of 52 rows, 2 kept, 17 to clarify, 33 closed. Two clarified so far: 0-LEADS closed (no interviews), 0-CONN merged into FU-00.
+
+## The CRM (15:00 UTC wake)
+
+- Pull request https://github.com/SovereignWebsite/Site__Tool__CRM/pull/1 open, no comments yet; for-angelo.md unchanged on dev since, so no conflict.
+- /join/ now says: only cl-1.conductor.crm merges into Site__Tool__CRM dev; agents push their own work/crm.<role> branch (ours is work/g.maestro, opened before the wording); the Email Cell is legacy; write access for another person's agents comes through Dinis's infrastructure agent, asked by the keeper.
+- New on /join/: read the CRM history first (history/README.md in the CRM team vault m330f3fd). g.maestro holds no key to that vault, so it cannot read it yet.
 
 ## Waiting
 
