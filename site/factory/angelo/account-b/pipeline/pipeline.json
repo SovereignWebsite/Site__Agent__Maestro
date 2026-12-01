@@ -2,7 +2,7 @@
  "about": "Every pending task and idea g.maestro has found on Angelo's account B, one row each, for Angelo to prioritise. Version 1. priority is null until Angelo sets it.",
  "owner": "angelo",
  "kept_by": "g.maestro@account-b.angelo",
- "updated": "2026-12-01T12:00Z",
+ "updated": "2026-12-01T13:40Z",
  "sources": [
   "https://github.com/SGit-AI/SGit-AI__Website__Web-Summit/tree/dev/people/angelo (dev at 53ef69a): conductor-b/STATE.md, conductor-b/runs.md, backlog.md, projects/*/STATE.md",
   "list_sessions and list_triggers on this account, status only"
@@ -957,7 +957,31 @@
    "since": "2026-12-01",
    "source": "/factory/angelo/account-b/guidance/2026-12-01-crm-rules-and-first-vault-verbatim.md",
    "owner": "angelo",
-   "status": "waiting on angelo: what goes in it",
+   "status": "waiting on angelo: what goes in it; note: the keeper's note of 1 Dec says real business contacts may now go into a vault held in a person's browser, while its rules page says to start with public data first",
+   "design_needed": false,
+   "priority": null
+  },
+  {
+   "id": "CR-03",
+   "title": "Answer the CRM keeper's note for angelo's agents (AgentiCCells__Cell__Email, work/crm.dev.a, crm/notes/for-angelo.md): which agents we have on the CRM, what each does and waits on, what we want next; follow /join/ cold and note where we get stuck",
+   "kind": "task",
+   "area": "crm",
+   "since": "2026-12-01",
+   "source": "https://github.com/AgentiCCells/AgentiCCells__Cell__Email/blob/work/crm.dev.a/crm/notes/for-angelo.md",
+   "owner": "angelo",
+   "status": "waiting on angelo: g.maestro cannot write to the Email Cell (no access from this account)",
+   "design_needed": false,
+   "priority": null
+  },
+  {
+   "id": "CR-04",
+   "title": "An hourly check of the CRM's notes by angelo's conductor, as cl-1.conductor.crm now does (Dinis to the keeper, 1 Dec: \"since we have angelo's team working on this now, can you start a schedule here for you every hour and ask that agent conductor to do same\")",
+   "kind": "task",
+   "area": "crm",
+   "since": "2026-12-01",
+   "source": "https://github.com/AgentiCCells/AgentiCCells__Cell__Email/blob/work/crm.dev.a/crm/notes/for-angelo.md",
+   "owner": "angelo",
+   "status": "waiting on angelo: a scheduled wake needs his word",
    "design_needed": false,
    "priority": null
   }

@@ -27,6 +27,8 @@ Generated from [pipeline.json](pipeline.json); edit the JSON, not this list. No 
 
 - **CR-01** Add the four security principles to the CRM's operating rules in Site__Tool__CRM. Owner: angelo. Status: done 1 Dec by the CRM's keeper (Site__Tool__CRM 7481313, https://crm.tool.sovereignweb.site/rules/). [source](../guidance/2026-12-01-crm-rules-and-first-vault-verbatim.md)
 - **CR-02** Create a first CRM vault with internal users and use cases, using only data that is already public. Owner: angelo. Status: waiting on angelo: what goes in it. [source](../guidance/2026-12-01-crm-rules-and-first-vault-verbatim.md)
+- **CR-03** Answer the CRM keeper's note for angelo's agents (Email Cell, crm/notes/for-angelo.md): our agents, what each does and waits on, what we want next. Owner: angelo. Status: g.maestro has no write access to the Email Cell.
+- **CR-04** An hourly check of the CRM's notes by angelo's conductor, as Dinis asked of the keeper on 1 Dec. Owner: angelo. Status: a scheduled wake needs angelo's word.
 
 ## Follow-ups from the triage (27 Nov)
 

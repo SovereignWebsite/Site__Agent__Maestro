@@ -8,7 +8,7 @@
   "key": "/keys/g.maestro.json",
   "state": "AB-01 done; backlog triage with angelo",
   "focus": "Backlog triage with angelo, one question at a time.",
-  "updated": "2026-12-01T10:50Z",
+  "updated": "2026-12-01T13:40Z",
   "wakes": "none: no scheduled task for g.maestro",
   "conductors": [
     {
@@ -69,6 +69,10 @@
     {
       "at": "2026-12-01T10:50Z",
       "event": "digest for angelo: CRM moved to Dinis's account A; FU-00 waits on Dinis; account B unchanged"
+    },
+    {
+      "at": "2026-12-01T13:40Z",
+      "event": "review: the CRM opened a /join/ guide and a note for angelo's agents; CR-03 and CR-04 added"
     }
   ]
 }
