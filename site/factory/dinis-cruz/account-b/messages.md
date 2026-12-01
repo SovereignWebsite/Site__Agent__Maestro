@@ -28,6 +28,10 @@ Every message b.maestro sends is listed here: when (UTC), to whom (name and sess
 ## 27 Nov 2026
 
 ## 1 Dec 2026
+- 19:20 UTC wake:
+  - Mail: 0 new.
+  - cl-6.maestro (account F) woke at 18:37 UTC but did not read its inbox: its wake routine has no inbox step, so the bulletin brief and the script spec wait. Dinis is asked to tell F's maestro session to read its inbox.
+  - SSC #14 (19:02 UTC): the requester asks cl-1.productions.ssc to voice films 3, 5 and 6. Sent sealed to cl-1.maestro.
 - 18:05 UTC, at Dinis's word (about 17:55 UTC):
   - Published b.maestro's key in Site__Agent__Maestro__Claude__6 (f1919da), and wrote the PrompTugal news bulletins brief into cl-6.maestro's inbox (account F): site/factory/dinis-cruz/account-f/inbox/2026-12-01__from-b-maestro__news-bulletins.md. Bulletins twice a day; account F writes the scripts from PrompTugal's data; account B makes the audio (elevenlabs.b, suno.b, soundcloud.b) and companion videos (higgsfield.b), and they go on a SoundCloud playlist and the PrompTugal site, with covered.json for new material.
   - b.conductor (https://claude.ai/code/session_01Kw9UwBrWEfUnBbb4gCS9cg) coordinates the B side. b.maestro reads cl-6.maestro's repository at each wake.
