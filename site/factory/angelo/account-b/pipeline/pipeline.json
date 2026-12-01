@@ -2,7 +2,7 @@
  "about": "Every pending task and idea g.maestro has found on Angelo's account B, one row each, for Angelo to prioritise. Version 1. priority is null until Angelo sets it.",
  "owner": "angelo",
  "kept_by": "g.maestro@account-b.angelo",
- "updated": "2026-12-01T14:30Z",
+ "updated": "2026-12-01T16:00Z",
  "sources": [
   "https://github.com/SGit-AI/SGit-AI__Website__Web-Summit/tree/dev/people/angelo (dev at 53ef69a): conductor-b/STATE.md, conductor-b/runs.md, backlog.md, projects/*/STATE.md",
   "list_sessions and list_triggers on this account, status only"
@@ -933,7 +933,7 @@
    "since": "2026-11-27",
    "source": "this session, 27 Nov",
    "owner": "angelo",
-   "status": "after CR-02 (Dinis, 1 Dec: start with a vault of internal users and use cases, already-public data). The four security points are accepted (CR-01)",
+   "status": "urgent (angelo, 1 Dec 16:00: follow-ups going stale): message to Dinis drafted (asks/2026-12-01__message-for-dinis-share-leads-now-draft.md): real contacts now, which vault, seal it to angelo's browser QR",
    "design_needed": false,
    "priority": null
   },
