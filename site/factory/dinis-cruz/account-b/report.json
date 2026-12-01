@@ -2,37 +2,31 @@
  "account": "cl-2",
  "was": "B",
  "maestro": "b.maestro (maestro.b@account-b.dinis)",
- "as_of": "2026-12-01T00:20Z",
- "next_by": "2026-12-01T04:19Z",
+ "as_of": "2026-12-01T04:20Z",
+ "next_by": "2026-12-01T08:19Z",
  "bandwidth": {
-  "week": "a full week since the Mon 30 Nov 00:00 UTC reset; Dinis moved CRM development to account A (30 Nov ~23:50 UTC, reported) because B has less bandwidth",
+  "week": "about 7% of the week used at 02:40 UTC 1 Dec (reset Mon 30 Nov); room for the websites",
   "resets": "Mon 7 Dec 00:00 UTC",
   "maestro_context": "well over half of its window; handover due, Dinis starts it"
  },
  "centres_of_gravity": [
-  "relays from account A: AWS platform work for aws.c on account C (Dinis chose option A: one console apply of v3.1, then everything from the website; site/iam/ to land; docs/team/to-aws.c.md), as public pointers since account C has no sealed lane; CRM moves for cl-2.crm.dev",
-  "Sovereign Web Studio's Production Office on account A (eight seat repositories, twins of account C's studio seats); b.maestro relays between A and C, since A's maestro reaches B by sealed mail and C by B's channel",
-  "the size rule, checked on B (decisions.b's session, event 01dbc8c4, 00:44 UTC 30 Nov): 500 KB per file; b.abp's check refuses new files over it (Site__Agent__ABP 516ffbd); the 2 MB amendment reported from C is superseded",
-  "session handovers resumed at Dinis's word (30 Nov): census/2026-11-30T0043Z.json (193 live, 68 over 50%); b.site.car-buyer done (session 2, 7d9afd9, live v0.1.35; session 1 archived); b.design.rounds captured, waits on Dinis's yes for its key swap (handovers/2026-11-30-round.md)",
-  "the CRM: development moves to cl-1.conductor.crm on account A (Dinis's word reported 23:51 UTC 30 Nov, relayed to cl-2.crm.dev 00:20 UTC 1 Dec); cl-2.crm.dev to push to work/crm.dev.a, stop deploying, and re-seal Our work and Team contacts to Dinis's Chrome key as QR hand-overs in its own session",
-  "the SSC folk heritage cell (AgileCell__Video__SSC-Folk-Heritage): b.maestro joined at Dinis's word (8dbcfe9) and wrote JOIN-YOUR-ACCOUNT.md (441342f, 9c093ad); the requester's conductor opened PR #1 (joins, B12 doing) and PR #2 (a proposed new cell and film, Sovereign creation, B27, Dinis to decide)",
-  "the Audio Cell (cells/audio/cell.json, at Dinis's word ~02:16 UTC): producer.b to coordinate suno.b, elevenlabs.b and soundcloud.b; waiting on Site__Agent__Producer being pushed (2283e3f, b.factory)",
-  "Higgsfield across two accounts: the sync is agreed on both sides (one ledger, Site__Platform__Higgsfield spend.json, judgements by request id, d42f1e6; desk spec by link; claims before generating, expiring after 24 h); account C's queue (T1 to T4, SR-01 to SR-17) 369.97 credits, SR-13 running; balance 1,752.86 credits",
-  "account C's CRM cell served by cl-2.crm.dev: two findings and two display bugs fixed (8f0ffe5, d3f60d0, not deployed); film facts checked; the demo-twins script read, waiting on Dinis to allow running it",
-  "for account C: plate and trials (dc25nk5g, on the register); the music bed's read key sealed to c.productions and delivered (deliveries/, 7965fac)",
-  "Dinis's media words (checked by b.decisions, 02:38:48 UTC): AI note on videos; CC BY chosen on his assumption of copyright; images and video only in vaults, only public read keys shared",
-  "the one channel: the collector, hourly at :41",
-  "owners' onboarding (b.onboarding, b.vault.keeper, cl-2.crm.dev, cl-2.mail.dev, b.calendar)"
+  "Dinis's split (1 Dec ~02:45 UTC, decisions/2026-12-01-account-b-sites-and-padel.md): account B makes and keeps improving the Sovereign Web sites; account A keeps video, AWS and the CRM",
+  "padel, working overnight with hourly wakes: b.site.padel (hub: animated plays 996ff92, /events/ e9d0cf3), b.site.oscar (Oscar's coach site; Dinis's photos and videos in a vault), b.padel.studio (animated tactics, coach editor, video desk with in-browser pose detection, five designs; Higgsfield 75 credits, ElevenLabs ~US$0.67)",
+  "the Showcase cell moved from A: b.showcase (Elevate Content Marketing: story, four design directions in a noindexed preview, waiting on Dinis's pick)",
+  "Google: Gmail tool as the centre of gravity (cl-2.mail.dev agreed with conditions); b.calendar demo live on synthetic data (ecd5b4a); Google APIs via the proxy (YouTube, PageSpeed, Knowledge Graph, Fact Check work; Custom Search refused)",
+  "relays between A and C (account C still has no sealed lane): AWS for aws.c, the Studio hero patch, the CRM asks, social publishing",
+  "Higgsfield ledger closed exactly (higgsfield.b, 1,350.14 of 3,010 credits; the 18 unreported credits were soundcloud.b's podcast covers)",
+  "the size rule: 500 KB per file; media only in vaults"
  ],
- "running": "193 live sessions (census 00:43 UTC 30 Nov); new since: b.site.car-buyer session 2",
- "can_take": "new work: the Audio Cell's coordinator (producer.b) once Site__Agent__Producer is pushed; owed handovers; relays for the SSC and Sovereign creation cells; CRM work leaves B",
+ "running": "new on 1 Dec: b.site.padel, b.site.oscar, b.padel.studio (hourly wakes at :07, :27, :47 at Dinis's word), b.showcase (no wake); the GitHub reconnect unblocked b.calendar and b.onboarding",
+ "can_take": "more websites: the rest of A's old site keepers on Dinis's word, Donna Freed's site when Donna answers, a player site and a second coach site once Dinis names them; social publishing if Dinis moves it from C",
  "to_hand_off": [
-  "to account C at Dinis's yes (16:20 UTC 27 Nov, record ace2627): EmailFS; keepers for Buffer, LinkedIn, Self-Publishing; AgentiCCells homes for b.conductor, cl-2.mail.dev, cl-2.crm.dev via c.factory; not yet acknowledged",
-  "sensitive handovers: b.factory and maestro.b, Dinis starts them"
+  "CRM development: moved to account A (done 1 Dec)",
+  "sensitive handovers (b.factory at 53% context, maestro.b): Dinis starts them"
  ],
- "waiting_on_dinis": "the key swap for b.design.rounds (yes in its old session) or a standing word for every handover; which open item b.site.car-buyer session 2 takes first; whether higgsfield.b runs account C's presenter experiments (its session); b.decisions's key or 'push 2283e3f' (producer.b); files already over 500 KB and the gated sites' bundles; archiving the long-idle finished sessions; cl-2.crm.dev: confirm in its session the CRM move to account A and the re-seal to his Chrome key (both reported from account A), then take the two QR pictures there; higgsfield.b: SR-13's permission prompt; whether EmailFS or IssuesFS is in use (for the CRM film); C2PA and stills; counsel on copyright before CC BY; AWS: detach or one-way for the lock-down packs, then applying v3 in the console after security's review; the SGit iOS GitHub App: personal account or an organisation",
+ "waiting_on_dinis": "Oscar's photos: blur or leave out the other people (b.site.oscar); the player and second coach for padel (names, consent); the Elevate design pick, the meeting date and push on its site repository (b.showcase); 'push 2283e3f' in b.factory (also the IaC keeper swap for the showcase cell); soundcloud.b's covers: keep in its repository or move to vault rukac9a2; cl-2.mail.dev: attach the Email Cell and Drive tool, confirm real mail into a person's own vault, the console origins; b.calendar: the Google client and going live; higgsfield.b: SR-13's prompt; b.design.rounds' key swap; social publishing on B or C; files over 500 KB; archiving long-idle sessions",
  "handovers": "protocol v1; 27 Nov: b.stories session 1 to 2, the old session committed the new key signed with its own (8933739), no override needed (learnings.md)",
- "other_maestros": "cl-1: a.maestro active by sealed mail (last 23:50 UTC 30 Nov); cl-3: c.maestro last row 11:45Z 30 Nov (over 12 hours: not active; asked by cl-1.maestro, through b.maestro's channel, to open a sealed lane for its key maestro.c-account-c-2); cl-4: d.maestro none since 24 Nov 20:52Z",
+ "other_maestros": "cl-1: a.maestro active (sealed mail, last 03:09 UTC; its map received 02:45 UTC); cl-3: c.maestro active again (from-c.md 01:20 and 02:30 UTC) but still no sealed lane; cl-4: d.maestro none since 24 Nov 20:52Z",
  "feeds": {
   "decisions": "decisions.json",
   "ideas": "ideas.json"
