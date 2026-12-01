@@ -2,8 +2,8 @@
  "account": "cl-2",
  "was": "B",
  "maestro": "b.maestro (maestro.b@account-b.dinis)",
- "as_of": "2026-12-01T04:20Z",
- "next_by": "2026-12-01T08:19Z",
+ "as_of": "2026-12-01T08:20Z",
+ "next_by": "2026-12-01T12:19Z",
  "bandwidth": {
   "week": "about 7% of the week used at 02:40 UTC 1 Dec (reset Mon 30 Nov); room for the websites",
   "resets": "Mon 7 Dec 00:00 UTC",
@@ -11,7 +11,7 @@
  },
  "centres_of_gravity": [
   "Dinis's split (1 Dec ~02:45 UTC, decisions/2026-12-01-account-b-sites-and-padel.md): account B makes and keeps improving the Sovereign Web sites; account A keeps video, AWS and the CRM",
-  "padel, working overnight with hourly wakes: b.site.padel (hub: animated plays 996ff92, /events/ e9d0cf3), b.site.oscar (Oscar's coach site; Dinis's photos and videos in a vault), b.padel.studio (animated tactics, coach editor, video desk with in-browser pose detection, five designs; Higgsfield 75 credits, ElevenLabs ~US$0.67)",
+  "padel overnight: Site__Sport__Padel 25 commits since 22:00 UTC (hub: animated plays, events, news feed of 99 headlines, coaches page linking the Studio; Studio rounds 1 to 7: play viewer 'move by move', court and ball tracking, session sheet, coach and player templates at /studio/templates/); b.site.oscar idle since 03:34 UTC waiting on Dinis (blur or leave out others in seven photos; studio analysis of Oscar's clips)",
   "the Showcase cell moved from A: b.showcase (Elevate Content Marketing: story, four design directions in a noindexed preview, waiting on Dinis's pick)",
   "Google: Gmail tool as the centre of gravity (cl-2.mail.dev agreed with conditions); b.calendar demo live on synthetic data (ecd5b4a); Google APIs via the proxy (YouTube, PageSpeed, Knowledge Graph, Fact Check work; Custom Search refused)",
   "relays between A and C (account C still has no sealed lane): AWS for aws.c, the Studio hero patch, the CRM asks, social publishing",
@@ -26,7 +26,7 @@
  ],
  "waiting_on_dinis": "Oscar's photos: blur or leave out the other people (b.site.oscar); the player and second coach for padel (names, consent); the Elevate design pick, the meeting date and push on its site repository (b.showcase); 'push 2283e3f' in b.factory (also the IaC keeper swap for the showcase cell); soundcloud.b's covers: keep in its repository or move to vault rukac9a2; cl-2.mail.dev: attach the Email Cell and Drive tool, confirm real mail into a person's own vault, the console origins; b.calendar: the Google client and going live; higgsfield.b: SR-13's prompt; b.design.rounds' key swap; social publishing on B or C; files over 500 KB; archiving long-idle sessions",
  "handovers": "protocol v1; 27 Nov: b.stories session 1 to 2, the old session committed the new key signed with its own (8933739), no override needed (learnings.md)",
- "other_maestros": "cl-1: a.maestro active (sealed mail, last 03:09 UTC; its map received 02:45 UTC); cl-3: c.maestro active again (from-c.md 01:20 and 02:30 UTC) but still no sealed lane; cl-4: d.maestro none since 24 Nov 20:52Z",
+ "other_maestros": "cl-1: a.maestro active (sealed mail, last 03:09 UTC); cl-3: c.maestro active (from-c.md 07:25 UTC), no sealed lane; cl-4: d.maestro none since 24 Nov 20:52Z",
  "feeds": {
   "decisions": "decisions.json",
   "ideas": "ideas.json"
