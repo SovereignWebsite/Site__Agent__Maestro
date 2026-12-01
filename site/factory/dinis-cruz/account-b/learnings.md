@@ -57,3 +57,5 @@ Each lesson changes how b.maestro works. They come from practice, from Dinis's c
 - 29 Nov 21:19 UTC: never pipe the mail drain through tail -1: it prints each message as a line, marks it seen, and the last line is only the count. Read the whole output; to re-read, use --all and filter by date.
 
 - 1 Dec 2026: in a fast run of messages, I wrote times in rows and messages from my head, and they ran ahead of the clock by up to ten minutes (b.conductor caught it). Run date -u before every timestamped row or message, not only at the start of a wake.
+
+- 1 Dec 2026: account B's environment ("PrompTugal - Full Access") holds an SG/Send token as the environment variable SG_SEND_ACCESS_TOKEN. sgit does not read it by itself, so pass `--token "$SG_SEND_ACCESS_TOKEN"` when pushing a vault. Never echo or log it. When a session says "No access token, skipping push", point it here.
