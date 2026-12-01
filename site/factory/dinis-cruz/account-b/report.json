@@ -2,8 +2,8 @@
  "account": "cl-2",
  "was": "B",
  "maestro": "b.maestro (maestro.b@account-b.dinis)",
- "as_of": "2026-12-01T16:20Z",
- "next_by": "2026-12-01T20:19Z",
+ "as_of": "2026-12-01T20:20Z",
+ "next_by": "2026-12-02T00:19Z",
  "bandwidth": {
   "week": "about 7% of the week used at 02:40 UTC 1 Dec (reset Mon 30 Nov); room for the websites",
   "resets": "Mon 7 Dec 00:00 UTC",
@@ -11,7 +11,9 @@
  },
  "centres_of_gravity": [
   "account B makes and keeps improving the Sovereign Web sites (Dinis, 1 Dec); standing rule since 15:20 UTC: designs and drafts are published live, and Dinis guides on the site, signed by his browser key (IaC board/workflow/2026-12-01__publish-designs-live.md, 2b8be4b; b.feedback is building one guidance component)",
-  "padel: hub at design rating 4, maturity M4 (design.b, e94689f), with five designs, products and two Studio films as drafts on Watch; Oscar's site round 4 with a maturity page; the Padel Studio's video as code (trailer v0.2, lesson tour v0.1), which account A is building on (padel-plays film)",
+  "padel: hub at design rating 4, maturity M4, five designs, products, and the lesson tour v0.5 approved by Dinis for posting (19:53 UTC); Oscar's site round 4 kept at 4 (M4, b.design 3e30fdf); the Padel Studio's video as code",
+  "publishing: the Buffer knowledge gap closed on B (20:10 UTC). Posting is instagram.c's pipeline on account C (Site__Platform__Instagram); b.social's two padel cards are ready in its format; b.conductor's rule 'search before saying none'; facts.md proposed as the one 'How we publish' page",
+  "PrompTugal news bulletins with account F: B makes the audio (soundcloud.b, elevenlabs.b, suno.b), F writes the scripts; F's maestro has not yet read its inbox",
   "Cyber Essentials cell (b.cyber-essentials, started 15:20 UTC): the standard as data, the fractal model, tools, an explainer film and five designs in progress; work kept in vault nivnr2ea until its repository exists (IaC e89c11e waits on Dinis)",
   "the Showcase cell (b.showcase): four Elevate designs built, blocked on push permission; certificate gap on three cell domains (Org apply nudge waits on Dinis)",
   "the newsroom: b.journalist (writer-14) writing; writer-10 to be archived after its hand-over",
@@ -20,15 +22,15 @@
   "ABP: account A has no ABP agent; b.abp's rulings and seven decisions sent to Dinis through decisions.b",
   "recycling: cl-2.crm.dev archived; more stale sessions to archive on Dinis's yes"
  ],
- "running": "new on 1 Dec: b.site.padel, b.site.oscar and b.padel.studio (hourly wakes at :07, :27, :47), b.showcase, b.websummit, b.journalist and b.cyber-essentials (no wakes); archived: cl-2.crm.dev",
+ "running": "hourly wakes: b.site.padel :07, b.site.oscar :27, b.padel.studio :47, suno.b every 8 h; b.padel.studio asked to capture for a handover (52% context, 20:20 UTC); writer-10 told to finish its hand-over, then archive",
  "can_take": "more websites: the rest of A's old site keepers on Dinis's word, Donna Freed's site when Donna answers, a player site and a second coach site once Dinis names them; social publishing if Dinis moves it from C",
  "to_hand_off": [
   "CRM development: moved to account A (done 1 Dec)",
   "sensitive handovers (b.factory at 53% context, maestro.b): Dinis starts them"
  ],
- "waiting_on_dinis": "b.factory: push e89c11e (Cyber Essentials cell), push 2283e3f (Audio Cell), the certificate nudge for the three cells, the cname-after-dns branch; b.showcase: allow its push to the Elevate repository, and the notice on its policy page; b.design: replace the Design site's build script so it deploys again; b.abp: seven decisions (decisions.b), including starting cl-1.abp on account A; b.site.oscar: transcription yes, and the seven photos with others in them; b.site.padel: your racket case study and coaching photos; the hub at M5; b.journalist: confirm the '1% to 10%' article and the carousels write key before ~14 Dec; b.calendar: Google client and going live; cl-2.mail.dev: attach the Email Cell and Drive tool, real mail into a person's own vault; higgsfield.b: SR-13's prompt; b.design.rounds' key swap; archiving B's stale sessions; files over 500 KB",
+ "waiting_on_dinis": "Buffer (b.conductor's session): hand the two padel films to instagram.c again, privately (the old links are in Site__Agent__Social's public history); who sends for B (recommend instagram.c); yes to the 'How we publish' line in start files; captions and channels on the two cards (b.social); higgsfield.b: approve its sandbox permission prompt; suno.b: 30 song credits for the Portuguese jingle set; b.padel.studio's handover: move its :47 wake to the new session; b.factory: push e89c11e and 2283e3f, the certificate nudge, the cname-after-dns branch; b.showcase: allow its push to the Elevate repository; b.design: the Design site's build script; decisions.b: b.abp's seven decisions; b.site.oscar: transcription, the seven photos; b.site.padel: racket case study and coaching photos; b.journalist: the '1% to 10%' article, the carousels write key; F's maestro: read its inbox; b.calendar and cl-2.mail.dev: Google client, Email Cell; archiving B's stale sessions",
  "handovers": "protocol v1; 27 Nov: b.stories session 1 to 2, the old session committed the new key signed with its own (8933739), no override needed (learnings.md)",
- "other_maestros": "cl-1: a.maestro active (sealed mail, last 15:49 UTC); cl-3: c.maestro active in its channel (last row 12:40 UTC), no sealed lane; cl-4: d.maestro none since 24 Nov 20:52Z",
+ "other_maestros": "from-a.md last row 12:12 UTC and from-c.md 12:34 UTC (8 h); account D silent since 24 Nov; F's maestro wrote an evening brief at 18:37 UTC but no reply to B; c.maestro and instagram.c not yet answered the 03:21 and 20:09 rows",
  "feeds": {
   "decisions": "decisions.json",
   "ideas": "ideas.json"

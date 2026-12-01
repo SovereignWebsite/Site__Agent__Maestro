@@ -28,7 +28,7 @@
    "maestro": "b.maestro",
    "session": "https://claude.ai/code/session_01Kw9UwEbwyWMbZ7yCr81Dq9",
    "area": "/factory/dinis-cruz/account-b/",
-   "focus": "the Sovereign Web sites: padel (hub, Oscar, the Padel Studio), the Showcase cell, the Cyber Essentials cell, the newsroom, Google tools (Gmail, Calendar); owners' vaults, Higgsfield and the Audio Cell, decisions, ABP; relays between accounts A and C",
+   "focus": "the Sovereign Web sites: padel (hub, Oscar, the Padel Studio), the Showcase cell, the Cyber Essentials cell, the newsroom; audio for the PrompTugal bulletins with F; Google tools; decisions, ABP; relays between accounts A, C and F",
    "room": "about 7% of the week used (1 Dec); next reset Mon 7 Dec 00:00 UTC",
    "status": "running",
    "report": "/factory/dinis-cruz/account-b/report.json",
@@ -36,7 +36,7 @@
    "source": null,
    "key": "/keys/b.maestro.json",
    "channel": "/factory/dinis-cruz/account-b/",
-   "last_seen": "2026-12-01T16:20:00Z"
+   "last_seen": "2026-12-01T20:20:00Z"
   },
   {
    "id": "cl-3",
