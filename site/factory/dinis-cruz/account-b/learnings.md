@@ -59,3 +59,5 @@ Each lesson changes how b.maestro works. They come from practice, from Dinis's c
 - 1 Dec 2026: in a fast run of messages, I wrote times in rows and messages from my head, and they ran ahead of the clock by up to ten minutes (b.conductor caught it). Run date -u before every timestamped row or message, not only at the start of a wake.
 
 - 1 Dec 2026: account B's environment ("PrompTugal - Full Access") holds an SG/Send token as the environment variable SG_SEND_ACCESS_TOKEN. sgit does not read it by itself, so pass `--token "$SG_SEND_ACCESS_TOKEN"` when pushing a vault. Never echo or log it. When a session says "No access token, skipping push", point it here.
+
+- 1 Dec 2026: other maestros' repositories (Site__Agent__Maestro__Claude__6 and alike) run a signer check that wants site/keys/<agent-id>.json, named from the Agent: trailer before the @, with a PEM signing key. b.maestro signs git with an SSH ed25519 key, which that format cannot carry, so its key commit there was refused (f1919da). Write there with an "Owner override: <Dinis's words>, <where>" line in every commit: such commits are listed, not refused.
