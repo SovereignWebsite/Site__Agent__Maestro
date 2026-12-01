@@ -8,7 +8,7 @@
   "key": "/keys/g.maestro.json",
   "state": "AB-01 done; backlog triage with angelo",
   "focus": "Backlog triage with angelo, one question at a time.",
-  "updated": "2026-11-27T16:10Z",
+  "updated": "2026-12-01T10:50Z",
   "wakes": "none: no scheduled task for g.maestro",
   "conductors": [
     {
@@ -65,6 +65,10 @@
     {
       "at": "2026-11-27T16:10Z",
       "event": "AB-01 done: riskmandate-angelo can push to Site__Tool__CRM and Site__Tool__Google__Gmail"
+    },
+    {
+      "at": "2026-12-01T10:50Z",
+      "event": "digest for angelo: CRM moved to Dinis's account A; FU-00 waits on Dinis; account B unchanged"
     }
   ]
 }

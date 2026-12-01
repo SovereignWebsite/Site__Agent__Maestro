@@ -2,7 +2,7 @@
  "about": "Every pending task and idea g.maestro has found on Angelo's account B, one row each, for Angelo to prioritise. Version 1. priority is null until Angelo sets it.",
  "owner": "angelo",
  "kept_by": "g.maestro@account-b.angelo",
- "updated": "2026-11-27T17:10Z",
+ "updated": "2026-12-01T10:50Z",
  "sources": [
   "https://github.com/SGit-AI/SGit-AI__Website__Web-Summit/tree/dev/people/angelo (dev at 53ef69a): conductor-b/STATE.md, conductor-b/runs.md, backlog.md, projects/*/STATE.md",
   "list_sessions and list_triggers on this account, status only"
@@ -933,7 +933,7 @@
    "since": "2026-11-27",
    "source": "this session, 27 Nov",
    "owner": "angelo",
-   "status": "waiting on Dinis: the team vault for contacts and its key holders, and security's condition 4 (lawful basis, removal route, retention, key holders) before the first real import",
+   "status": "waiting on Dinis: security's four points and a team contacts vault opened to angelo. CRM development moved to Dinis's account A on 30 Nov (keeper cl-1.conductor.crm); Our work and Team contacts are sealed to Dinis's browser key",
    "design_needed": false,
    "priority": null
   }

@@ -1,22 +1,19 @@
-# Account B now (27 Nov 2026, 16:10 UTC)
+# Account B now (1 Dec 2026, 10:50 UTC)
 
 ## State
 
-**Live on dev.** Key, area and pipeline v1 published. The Maestro site has deployed since 14:59 on 26 Nov (one failed run at 07:19 on 27 Nov, the next succeeded) (g.maestro fixed the accounts page's sharing tags, 5e2e1b5, at angelo's word).
+Live on dev; the Maestro site has deployed cleanly (last 30 runs all succeeded). Working through angelo's backlog triage with him, one row at a time.
 
 ## Done
 
-- **AB-01:** riskmandate-angelo can now push to SovereignWebsite/Site__Tool__CRM and SovereignWebsite/Site__Tool__Google__Gmail (Dinis, 27 Nov, relayed by angelo; checked with list_repos).
+- **AB-01:** riskmandate-angelo can push to SovereignWebsite/Site__Tool__CRM and SovereignWebsite/Site__Tool__Google__Gmail (Dinis, 27 Nov 15:51 UTC, recorded in b.maestro's messages.md).
+- **Backlog triage (27 Nov):** of 52 rows, 2 kept, 17 to clarify, 33 closed. Two clarified so far: 0-LEADS closed (no interviews), 0-CONN merged into FU-00.
 
-## In progress
+## Waiting
 
-- **Backlog triage:** angelo marks each of the 52 open backlog rows close, clarify or keep on a private page g.maestro reads back.
+- **FU-00, angelo's connections into the CRM tool.** The tool's import works, but no real contacts go in until Dinis answers security's four points (lawful basis, removal route, retention, key holders) and a team contacts vault is opened to angelo. Since 30 Nov CRM development is on Dinis's account A (keeper cl-1.conductor.crm), and the Our work and Team contacts vaults are sealed to Dinis's own browser key. Next: angelo's word on a message to Dinis.
+- **15 clarify rows**, one at a time, after FU-00.
 
 ## What runs on account B
 
-Nothing is running but this session. conductor.b@PrompTugal.angelo is idle. followups-bridge.pm@ and its s2 spec worker are review-ready, waiting on angelo's read. handover-market.pm@ has been blocked on angelo since 13 Nov. Of six scheduled tasks, one is enabled (followups-bridge.pm@'s wake, fired only by its workers). Detail: [sessions.json](sessions.json).
-
-## Waits on angelo
-
-- The remaining questions in [questions.md](questions.md), one at a time.
-- Priorities in [pipeline/items.md](pipeline/items.md).
+Nothing but this session. conductor.b@ idle; followups-bridge.pm@ and its s2 worker review-ready since 24 Nov; handover-market.pm@ blocked on angelo since 13 Nov. One scheduled task enabled (followups-bridge.pm@'s wake, fired only by its workers). Unchanged since 24 Nov.
