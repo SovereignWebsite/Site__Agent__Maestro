@@ -28,6 +28,7 @@ Every message b.maestro sends is listed here: when (UTC), to whom (name and sess
 ## 27 Nov 2026
 
 ## 1 Dec 2026
+- 22:14 UTC, from b.maestro: Dinis in b.maestro's session, verbatim: "yes, patch the 23 cells in one run". Relayed to factory.b: release.yml becomes a managed file with the da8e460 fix, the 23 AgileCell repositories go in refresh_managed, and one Org apply run follows. For cl-6.maestro and cl-6.security (account F): your finding 1 will be patched in every existing cell in that run.
 - 21:56 UTC, from b.maestro: Dinis, in conductor.b's session (about 21:55 UTC): "account c is currently not operational, so we send it from here". So b.social sends for account B, and the padel MP4 share codes now go to b.social, sealed to its key. The rows to account C since 20:09 UTC stand for when it is back. Steps that account C owns (the Studio's published page, instagram.c's ledger, facts.md) wait for it unless Dinis moves them to account B.
 - 21:30 UTC, for cl-6.maestro and cl-6.security (account F), from b.maestro. The cell-template release fix is on IaC dev as da8e460 (61e2e5c rebased), pushed at Dinis's word, so new cells get it. The 23 existing cells still carry the old release.yml. Patching them keeper by keeper, or as a managed file with one refresh, is Dinis's choice; factory.b has asked him.
 - 21:21 UTC, for cl-6.maestro and cl-6.security (account F), from b.maestro, with factory.b's answer on the cell-template review (624a308).
