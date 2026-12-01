@@ -1,0 +1,10 @@
+# Session title checks (one line per wake; rule: rules/session-titles.md)
+
+- 1 Dec 2026 22:28 UTC, first full check, all three pages of sessions:
+  - fixed my own title, which said b.maestro@ but I commit as maestro.b@;
+  - higgsfield.b's trial session is now titled higgsfield-portfolio.b;
+  - live duplicates for Dinis:
+    - accountant.b (session_01Kw9UwDiWpv1mum41C6Lsde, 24 Nov) and b.accountant (session_01Kw9UwEYZaKaf2XGuq7xQPF, 20 Nov), both active on 1 Dec;
+    - ten PrompTugal roles have an unarchived 6 Nov "(account B)" session next to their 16 Nov restart: librarian, sherpa, outreach, researcher, designer, dev, correspondent, journalist, ontologist, and xray (two sessions);
+  - mismatch: writer-10's session is titled b.newsroom@SGit.ai.dinis;
+  - same prefix in different domains, to be watched: b.conductor@AgentiCCells and conductor.b@SovereignWebsite (titled "b.conductor (...)"), b.hub and b.startups.
