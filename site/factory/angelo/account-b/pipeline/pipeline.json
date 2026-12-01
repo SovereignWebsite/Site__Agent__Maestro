@@ -2,7 +2,7 @@
  "about": "Every pending task and idea g.maestro has found on Angelo's account B, one row each, for Angelo to prioritise. Version 1. priority is null until Angelo sets it.",
  "owner": "angelo",
  "kept_by": "g.maestro@account-b.angelo",
- "updated": "2026-12-01T11:30Z",
+ "updated": "2026-12-01T12:00Z",
  "sources": [
   "https://github.com/SGit-AI/SGit-AI__Website__Web-Summit/tree/dev/people/angelo (dev at 53ef69a): conductor-b/STATE.md, conductor-b/runs.md, backlog.md, projects/*/STATE.md",
   "list_sessions and list_triggers on this account, status only"
@@ -945,7 +945,7 @@
    "since": "2026-12-01",
    "source": "/factory/angelo/account-b/guidance/2026-12-01-crm-rules-and-first-vault-verbatim.md",
    "owner": "angelo",
-   "status": "waiting on angelo: who writes it",
+   "status": "done 1 Dec by the CRM's keeper, cl-1.conductor.crm (Site__Tool__CRM 7481313, site/rules/): the four rules plus 'start with what is already public'; not yet linked from the CRM's other pages",
    "design_needed": false,
    "priority": null
   },

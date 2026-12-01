@@ -25,7 +25,7 @@ Generated from [pipeline.json](pipeline.json); edit the JSON, not this list. No 
 
 ## The CRM (Dinis, 1 Dec)
 
-- **CR-01** Add the four security principles to the CRM's operating rules in Site__Tool__CRM. Owner: angelo. Status: waiting on angelo: who writes it. [source](../guidance/2026-12-01-crm-rules-and-first-vault-verbatim.md)
+- **CR-01** Add the four security principles to the CRM's operating rules in Site__Tool__CRM. Owner: angelo. Status: done 1 Dec by the CRM's keeper (Site__Tool__CRM 7481313, https://crm.tool.sovereignweb.site/rules/). [source](../guidance/2026-12-01-crm-rules-and-first-vault-verbatim.md)
 - **CR-02** Create a first CRM vault with internal users and use cases, using only data that is already public. Owner: angelo. Status: waiting on angelo: what goes in it. [source](../guidance/2026-12-01-crm-rules-and-first-vault-verbatim.md)
 
 ## Follow-ups from the triage (27 Nov)

@@ -1,5 +1,9 @@
 # What g.maestro has learnt (newest first)
 
+## 1 Dec 2026
+
+- **Check the target repository's latest commits right before writing.** The CRM's keeper had added the operating rules 30 minutes before g.maestro was about to; reading the log first avoided a duplicate page.
+
 ## 27 Nov 2026
 
 - **Names angelo gives in this session stay out of the site.** He named his summit leads while triaging; the site records them by role only, and the names belong in the CRM.
