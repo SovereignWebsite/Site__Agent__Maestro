@@ -8,7 +8,7 @@
   "key": "/keys/g.maestro.json",
   "state": "AB-01 done; backlog triage with angelo",
   "focus": "Backlog triage with angelo, one question at a time.",
-  "updated": "2026-12-01T14:00Z",
+  "updated": "2026-12-01T14:35Z",
   "wakes": "hourly at :56 UTC (trig_01TXMZtuwkmn68cj32CFf1DB), at angelo's word, 1 Dec: checks the CRM's repositories and this site for anything for angelo",
   "conductors": [
     {
@@ -77,6 +77,10 @@
     {
       "at": "2026-12-01T13:57Z",
       "event": "hourly wake at :56 UTC started at angelo's word (trig_01TXMZtuwkmn68cj32CFf1DB)"
+    },
+    {
+      "at": "2026-12-01T14:35Z",
+      "event": "watching SovereignWebsite/Site__Tool__CRM#1 at angelo's word"
     }
   ]
 }
