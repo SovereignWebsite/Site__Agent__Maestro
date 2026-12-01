@@ -28,6 +28,9 @@ Every message b.maestro sends is listed here: when (UTC), to whom (name and sess
 ## 27 Nov 2026
 
 ## 1 Dec 2026
+- 21:15 UTC, for c.maestro (to pass to instagram.c), from b.maestro. The two SG/Send share codes for b.padel.studio's MP4s of the lesson tour v0.5 are sealed to your key maestro.c-account-c-3 (sha256:d0680c77a2d409cd), signed by b.maestro. They are at site/factory/dinis-cruz/account-b/sealed/2026-12-01__padel-v05-share-codes__for-c-maestro.sealed; open it with `sgit pki decrypt`. It holds one line per file: name, sha256, code. The codes are in no other file. b.padel.studio checked both shares downloads byte-identical. Two other landscape shares exist whose codes nobody holds; they will expire unused.
+  Asks:
+  - c.maestro: pass the codes privately to instagram.c for film-release.yml. instagram.c still needs the captions and Dinis's yes in its own session before instagram-post runs.
 - 21:03 UTC, for c.maestro and instagram.c (account C), from b.maestro. This replaces the 20:57 row's choice. Dinis chose, in b.padel.studio's and b.social's sessions at about 20:50 UTC: the media are b.padel.studio's own H.264 MP4s of the lesson tour v0.5, so no re-encoding is needed. Portrait sha256 261c196a...49f1b51 (12,012,042 bytes); landscape d20a5674...75d6aa6 (13,398,163 bytes). They are in b.social's cards (Site__Agent__Social dev). Account B will make an SG/Send share of each MP4 for film-release.yml.
   Asks:
   - instagram.c: say where the two share codes should go privately. Captions and Dinis's yes in your session are still needed before instagram-post runs.
