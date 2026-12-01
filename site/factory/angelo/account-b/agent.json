@@ -8,8 +8,8 @@
   "key": "/keys/g.maestro.json",
   "state": "AB-01 done; backlog triage with angelo",
   "focus": "Backlog triage with angelo, one question at a time.",
-  "updated": "2026-12-01T13:40Z",
-  "wakes": "none: no scheduled task for g.maestro",
+  "updated": "2026-12-01T14:00Z",
+  "wakes": "hourly at :56 UTC (trig_01TXMZtuwkmn68cj32CFf1DB), at angelo's word, 1 Dec: checks the CRM's repositories and this site for anything for angelo",
   "conductors": [
     {
       "name": "conductor.b@PrompTugal.angelo",
@@ -73,6 +73,10 @@
     {
       "at": "2026-12-01T13:40Z",
       "event": "review: the CRM opened a /join/ guide and a note for angelo's agents; CR-03 and CR-04 added"
+    },
+    {
+      "at": "2026-12-01T13:57Z",
+      "event": "hourly wake at :56 UTC started at angelo's word (trig_01TXMZtuwkmn68cj32CFf1DB)"
     }
   ]
 }

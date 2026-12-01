@@ -2,7 +2,7 @@
  "owner": "angelo",
  "account": "account-b",
  "kept_by": "g.maestro",
- "updated": "2026-11-25T16:45Z",
+ "updated": "2026-12-01T14:00Z",
  "note": "The sessions g.maestro sees on account B that are not archived, from list_sessions. The other 40 or so are archived workers and retired PMs (11 to 24 Nov).",
  "sessions": [
   {
@@ -57,6 +57,11 @@
  "scheduled_tasks": {
   "note": "From list_triggers: names, state and last run only; prompts are never copied here.",
   "items": [
+   {
+    "id": "trig_01TXMZtuwkmn68cj32CFf1DB",
+    "name": "g.maestro hourly CRM check (angelo, 1 Dec)",
+    "state": "enabled, hourly at :56 UTC"
+   },
    {
     "id": "trig_01AVamZUMw45sJAxPkJZnq3k",
     "name": "followups-bridge.pm@ wake",

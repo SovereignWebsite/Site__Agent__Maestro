@@ -12,5 +12,5 @@
 4. **Priorities.** The pipeline has 70 rows: 18 from conductor.b@'s state (10 to 25 Nov) and 52 still open in backlog.md (7 to 10 Nov, mostly the summit, under the big stop). Shall the summit-era rows be closed in bulk, or kept for you to prioritise one by one?
 5. **Retirements (AB-03, AB-05).** Now that the maestros model replaces the handover approach: retire handover-market.pm@ (blocked on you since 13 Nov) and handover.agent.b@ (idle since 15 Nov, wake off)? g.maestro would only archive them at your word.
 6. **conductor.b@ and g.maestro.** How shall they talk: g.maestro reads conductor-b/STATE.md (read-only), and conductor.b@ reads this area? Or may g.maestro send_message to conductor.b@'s session?
-7. **Wakes.** Should g.maestro have a scheduled wake (b.maestro's is hourly), or wake only when you write?
+7. **Answered 1 Dec: hourly, at :56 UTC (angelo: "Go with a, you pick the minute").** Was: should g.maestro have a scheduled wake (b.maestro's is hourly), or wake only when you write?
 8. **Account A.** Is anything wanted on account A before maestro.e starts, such as handover.agent.a@'s wake, which conductor.b@ says only you can turn off there?
