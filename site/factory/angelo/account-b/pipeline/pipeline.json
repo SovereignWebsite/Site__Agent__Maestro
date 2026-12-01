@@ -41,7 +41,7 @@
    "since": "2026-11-24",
    "source": "https://github.com/SGit-AI/SGit-AI__Website__Web-Summit/blob/dev/people/angelo/conductor-b/STATE.md",
    "owner": "Angelo",
-   "status": "still to decide (Angelo, 24 Nov); handover.agent.a@'s wake is on account A, for Angelo to turn off there",
+   "status": "done 1 Dec: conductor.b@ archived the inactive sessions at angelo's word, with hand-overs",
    "design_needed": false,
    "priority": null
   },
@@ -65,7 +65,7 @@
    "since": "2026-11-13",
    "source": "https://github.com/SGit-AI/SGit-AI__Website__Web-Summit/blob/dev/people/angelo/projects/handover-market/STATE.md",
    "owner": "Angelo",
-   "status": "session blocked on Angelo since 13 Nov (may close with AB-03)",
+   "status": "done 1 Dec: conductor.b@ archived the inactive sessions at angelo's word, with hand-overs",
    "design_needed": false,
    "priority": null
   },
@@ -969,7 +969,7 @@
    "since": "2026-12-01",
    "source": "https://github.com/AgentiCCells/AgentiCCells__Cell__Email/blob/work/crm.dev.a/crm/notes/for-angelo.md",
    "owner": "angelo",
-   "status": "answer written and live; Email Cell access not needed: Dinis, 1 Dec 13:47, it is the legacy repo, everything moves to the SovereignWebsite org; waiting for his agents to move the note and /join/ there, then g.maestro answers in place",
+   "status": "answer pushed 1 Dec 14:15 to Site__Tool__CRM branch work/g.maestro (22ee9bf), with g.maestro's key and agent file; the keeper reads dev, so it needs a pull request or a word to see it",
    "design_needed": false,
    "priority": null
   },
