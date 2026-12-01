@@ -68,3 +68,6 @@ Each lesson changes how b.maestro works. They come from practice, from Dinis's c
 
 ## 1 Dec 2026, 21:19 UTC: one trailer block, and read the GitHub runs
 b.social's commits were refused by the signer check in Site__Agent__Social and Site__Platform__Buffer from 4ddbdc4 onwards ("no Agent: trailer"). It had put a blank line before Co-Authored-By, so git saw only that line as the trailer block. Its local tools/check.sh does not run the signer check, so it reported "checks passed" without reading the GitHub runs. Rules: keep every trailer (Owner override, Agent, Co-Authored-By, Claude-Session) in one block with no blank line between, and read the check runs after each push before saying it is done. It also pushed an empty test commit; next time, test with a real change.
+
+## 1 Dec 2026, 22:19 UTC: set the signing program in every clone, outside the tree
+The environment's global git config signs with a shared key (gpg.ssh.program=/tmp/code-sign, SHA256:32dP45eS...). A clone that sets only user.signingkey still uses that program and signs with the shared key: my four Site__Agent__Maestro__Claude__6 commits did. In every clone, set gpg.format ssh, gpg.ssh.program and user.signingkey locally. Then check the fingerprint in the last commit's signature. Never use a signer inside a working tree (cl-6.security's rule). My copy is at ~/.sg-send/bin/sshsig.mjs.
