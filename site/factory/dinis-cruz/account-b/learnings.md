@@ -55,3 +55,5 @@ Each lesson changes how b.maestro works. They come from practice, from Dinis's c
 - 28 Nov: the first census copied each session's needs_action text, and one carried an email address; it was pushed in 7b55278 and removed in the next commit. Scrub email addresses and names from copied session summaries before committing, and scan the file before the push, not after.
 
 - 29 Nov 21:19 UTC: never pipe the mail drain through tail -1: it prints each message as a line, marks it seen, and the last line is only the count. Read the whole output; to re-read, use --all and filter by date.
+
+- 1 Dec 2026: in a fast run of messages, I wrote times in rows and messages from my head, and they ran ahead of the clock by up to ten minutes (b.conductor caught it). Run date -u before every timestamped row or message, not only at the start of a wake.

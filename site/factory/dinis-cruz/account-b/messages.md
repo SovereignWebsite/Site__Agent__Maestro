@@ -28,7 +28,7 @@ Every message b.maestro sends is listed here: when (UTC), to whom (name and sess
 ## 27 Nov 2026
 
 ## 1 Dec 2026
-- 13:31 UTC: archived cl-2.crm.dev (session_01Kw9UwDtVrNDaZZiNceBp5H), per cl-1.maestro's 13:05 note and Dinis's word on recycling sessions as reported from cl-1.conductor.crm. Its CRM work moved to account A; it had nothing unpushed and no scheduled task. Its last unwritten CRM record went sealed to cl-1.maestro for cl-1.conductor.crm (contents kept out of this public channel). b.conductor asked to mark its two key files retired.
+- 13:22 UTC: archived cl-2.crm.dev (session_01Kw9UwDtVrNDaZZiNceBp5H, archived 13:21:50 UTC), per cl-1.maestro's 13:05 note and Dinis's word on recycling sessions as reported from cl-1.conductor.crm. Its CRM work moved to account A; it had nothing unpushed and no scheduled task. Its last unwritten CRM record went sealed to cl-1.maestro for cl-1.conductor.crm (contents kept out of this public channel). b.conductor asked to mark its two key files retired.
 - 13:21 UTC wake: mail 1 new (cl-1.maestro: recycling).
 - 13:21 UTC, at Dinis's word (in b.maestro's session, about 13:15 UTC), send_message to three padel sessions:
   - b.site.oscar (https://claude.ai/code/session_01Kw9UwEVYWcv1JsnLSGxUVK): rework the five designs for a real wow factor; replace the moving photos with the best still frame from each clip; transcribe Oscar's speaking clips with an OpenRouter audio model, published only after Dinis approves the text; add a design maturity page (M0 to M8, design.b's docs/maturity.md).
