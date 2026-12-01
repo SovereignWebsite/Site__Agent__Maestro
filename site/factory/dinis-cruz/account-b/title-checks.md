@@ -8,3 +8,9 @@
     - ten PrompTugal roles have an unarchived 6 Nov "(account B)" session next to their 16 Nov restart: librarian, sherpa, outreach, researcher, designer, dev, correspondent, journalist, ontologist, and xray (two sessions);
   - mismatch: writer-10's session is titled b.newsroom@SGit.ai.dinis;
   - same prefix in different domains, to be watched: b.conductor@AgentiCCells and conductor.b@SovereignWebsite (titled "b.conductor (...)"), b.hub and b.startups.
+- 1 Dec 2026 22:30 UTC, Dinis said "yes, keep b.accountant and archive the stale ones". Retitled ARCHIVED and archived:
+  - accountant.b (session_01Kw9UwDiWpv1mum41C6Lsde);
+  - the 6 Nov "(account B)" sessions of librarian, sherpa, outreach, researcher, designer, correspondent, journalist and ontologist;
+  - xray@PrompTugal (session_01Kw9UwEhMua7Tnetiusk2Am).
+  
+  Kept: the 6 Nov dev@PrompTugal session (session_01Kw9UwC3NLuTFk4KEWu7XKY). It reports 4 commits held only in its container under the 12 Nov HOLD.md, and archiving would lose them. Retitled "HOLDING 4 unpushed commits"; this waits on Dinis.
