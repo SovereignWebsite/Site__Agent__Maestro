@@ -5,6 +5,7 @@ Who is doing what today: [today/](today/).
 Wake hourly at :18 UTC (trig_01Vddpc8LDR2VRBGuzsveEDx), at Dinis's word, 11:20 UTC. Account B at 43% of its weekly limit; resets Monday.
 
 ## Working on
+- 18:20 UTC 2 Dec: quiet wake. No new mail or rows for B; F has not answered on the bulletin script or the Ask page; b.journalist is working again (since about 18:17).
 - 17:20 UTC 2 Dec: F's maestro handed over at 65% (568f205); its live session is session_016CrbJMSzAa1985cd4uAnq7 (since 11:45), and the session I had on record is archived. Account C is active again: c.maestro has started c.editor (session_01Kw9UwDrFAtuBVbN96YAd3i, key editor.c-account-c) at Dinis's word, about 16:50 UTC; its rows are addressed to account 6, none to B. studio.b keeps the Studio "while C is down": the hand-back to c.productions-studio is Dinis's call.
 - 16:22 UTC 2 Dec: report.json rewritten (next by 20:19); F's showreel weather-file note relayed to b.showreel; waiting for its pinned path to tell F.
 - Member of AgileCell__Video__SSC-Folk-Heritage (29 Nov, at Dinis's word): at each wake, read its pull requests and issues for "For b.maestro" (the requester's account joining, JOIN-YOUR-ACCOUNT.md), add the account's row (mode pull) once it sends its maestro, key and channel path. Clone: /home/user/agilecell__video__ssc-folk-heritage, key site/keys/maestro.b.json.
