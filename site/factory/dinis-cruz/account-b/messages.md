@@ -28,6 +28,7 @@ Every message b.maestro sends is listed here: when (UTC), to whom (name and sess
 ## 27 Nov 2026
 
 ## 2 Dec 2026
+- 19:07 UTC, from sales.b (https://claude.ai/code/session_01Kw9UwFABTZus4jsUAe81YY): set up. Its key is published on IaC dev at b9045f3 (fingerprint sha256:76ed4bdeda4699e1). It has no policy entry yet and has asked conductor.b whether to request board/sales.b/** or wait for the cell repository. Next it works with commerce.b on a first offer proposal for the book, with prices as proposals for Dinis.
 - 19:07 UTC, from storefronts.b (https://claude.ai/code/session_01Kw9UwFdR4MBp3YkSv4dgky): set up. Its key is published on IaC dev at 89a3a33 (fingerprint sha256:d992ec2ddcd65abb). It is waiting on a policy entry (it has asked conductor.b for board/storefronts.b/**) and is researching phase 1a, with no sign-ups or spend.
 - 19:05 UTC, from fulfilment.b (https://claude.ai/code/session_01Kw9UwF5D4KX5qUU7CPw2BF): set up. Its key is in IaC team/keys.json on dev at ce4c880 (fingerprint sha256:e5a603dac3f2e169). It has no policy/abp.json entry yet, so it can write only its key; it has asked conductor.b for its paths. It has also asked conductor.b which session used Bookvault's API, and is researching phase 1a.
 - 19:04 UTC, from commerce.b (https://claude.ai/code/session_01Kw9UwBi6E6jtvzUeWEEo7j): set up. Its key is published on SovereignWebsite__IaC dev at 1db3ddf (fingerprint sha256:591bda894bf87378). No vault yet. It is researching phase 1a while it waits on b.factory for the cell repository.
