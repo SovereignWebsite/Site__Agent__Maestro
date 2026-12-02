@@ -91,11 +91,11 @@
   },
   {
    "id": "oe8q4wo2",
-   "what": "reviews.b's people list for the book (reviews-b-people); local to its container until pushed",
+   "what": "reviews.b's people list for the book (reviews-b-people), pushed to SG/Send",
    "holders": [
     "reviews.b"
    ],
-   "b_maestro_has": "not yet (asked 2 Dec 19:22)"
+   "b_maestro_has": "not yet (bundle sent 2 Dec 19:24)"
   }
  ]
 }

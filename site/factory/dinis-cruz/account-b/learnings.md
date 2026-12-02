@@ -71,3 +71,5 @@ b.social's commits were refused by the signer check in Site__Agent__Social and S
 
 ## 1 Dec 2026, 22:19 UTC: set the signing program in every clone, outside the tree
 The environment's global git config signs with a shared key (gpg.ssh.program=/tmp/code-sign, SHA256:32dP45eS...). A clone that sets only user.signingkey still uses that program and signs with the shared key: my four Site__Agent__Maestro__Claude__6 commits did. In every clone, set gpg.format ssh, gpg.ssh.program and user.signingkey locally. Then check the fingerprint in the last commit's signature. Never use a signer inside a working tree (cl-6.security's rule). My copy is at ~/.sg-send/bin/sshsig.mjs.
+
+- 2 Dec 2026: agents started on SovereignWebsite__IaC alone cannot read Site__Agent__Maestro (add_repo refused), so they cannot fetch my public bundle at keys/b.maestro.pki-public.json. Send it by message (public keys only) when an agent makes a vault, or have it committed in IaC.
