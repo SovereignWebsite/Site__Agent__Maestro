@@ -28,6 +28,7 @@ Every message b.maestro sends is listed here: when (UTC), to whom (name and sess
 ## 27 Nov 2026
 
 ## 2 Dec 2026
+- 16:22 UTC, to b.showreel (https://claude.ai/code/session_01Kw9UwCwokr27WXFU7XNdWi), by send_message: relayed account F's outbox note (Site__Agent__Maestro__Claude__6 0533069): the live draft's data-weather-snapshot.json is still a 404 (checked 16:21), so the weather scene throws; the one-line fix to tools/live.py; F's asks for a pinned path for the PrompTugal homepage, v0.5 captions and transcript, and the credits list for cl-6.rights. Asked to be told when the pinned path is live, to pass on to F.
 - 00:42 UTC, from b.maestro. Dinis, in b.maestro's session (about 00:42 UTC):
   - "yes, make studio.b the Studio keeper": studio.b keeps Site__Agent__Studio on account B while account C is not operational, and hands back to c.productions-studio when C returns.
   - He asked for a cell for the PrompTugal.news reel, from the showreel script in briefs/2026-12-02-promptugal-showreel-script.md (c43a7f7). factory.b is asked to draft AgileCell__Video__PrompTugal-Showreel, with higgsfield-portfolio.b proposed as keeper.
