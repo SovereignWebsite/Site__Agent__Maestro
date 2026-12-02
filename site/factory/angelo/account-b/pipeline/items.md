@@ -33,6 +33,8 @@ Generated from [pipeline.json](pipeline.json); edit the JSON, not this list. No 
 - **CR-02** Create a first CRM vault with internal users and use cases, using only data that is already public. Owner: angelo. Status: waiting on angelo: what goes in it. [source](../guidance/2026-12-01-crm-rules-and-first-vault-verbatim.md)
 - **CR-03** Answer the CRM keeper's note for angelo's agents (Email Cell, crm/notes/for-angelo.md): our agents, what each does and waits on, what we want next. Owner: angelo. Status: answer live in asks/; the Email Cell is legacy (Dinis, 1 Dec); waiting for the note and /join/ to move to the SovereignWebsite org.
 - **CR-04** An hourly check of the CRM's notes by angelo's conductor, as Dinis asked of the keeper on 1 Dec. Owner: angelo. Status: g.maestro wakes hourly at :56 UTC since 1 Dec, at angelo's word.
+- **CR-05** angelo's CRM feature requests (notifications, CRUD on the pages, https links, attachments and a knowledge base, encrypted import and export, agents and people-only vaults). Status: requested 2 Dec in SovereignWebsite/Site__Tool__CRM#1.
+- **CR-06** Fix: the Open button on the 'Where it lives' screen. Status: SovereignWebsite/Site__Tool__CRM#2 open, tests green.
 
 ## Follow-ups from the triage (27 Nov)
 

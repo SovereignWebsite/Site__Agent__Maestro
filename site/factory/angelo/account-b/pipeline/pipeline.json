@@ -2,7 +2,7 @@
  "about": "Every pending task and idea g.maestro has found on Angelo's account B, one row each, for Angelo to prioritise. Version 1. priority is null until Angelo sets it.",
  "owner": "angelo",
  "kept_by": "g.maestro@account-b.angelo",
- "updated": "2026-12-02T16:00Z",
+ "updated": "2026-12-02T18:20Z",
  "sources": [
   "https://github.com/SGit-AI/SGit-AI__Website__Web-Summit/tree/dev/people/angelo (dev at 53ef69a): conductor-b/STATE.md, conductor-b/runs.md, backlog.md, projects/*/STATE.md",
   "list_sessions and list_triggers on this account, status only"
@@ -995,6 +995,30 @@
    "owner": "conductor.b@PrompTugal.angelo (a PM and a research and analysis team)",
    "status": "asked of conductor.b@ 2 Dec 10:30 at angelo's word: research, analysis, showcase design and code names, then report to angelo; the request to Dinis and the build follow through g.maestro; 2 Dec 16:00: conductor.b@ disconnected since 10:27, message not yet picked up",
    "design_needed": true,
+   "priority": null
+  },
+  {
+   "id": "CR-05",
+   "title": "angelo's CRM feature requests: notifications; CRUD on the pages for initiatives, tasks, comments, blockers and call requests; https links; attachments and a knowledge base; encrypted import and export between CRMs; agents and people-only vaults (Dinis to decide)",
+   "kind": "idea",
+   "area": "crm",
+   "since": "2026-12-02",
+   "source": "https://github.com/SovereignWebsite/Site__Tool__CRM/pull/1",
+   "owner": "cl-1.conductor.crm (keeper); Dinis for the agents question",
+   "status": "requested 2 Dec in SovereignWebsite/Site__Tool__CRM#1 (a59dad5), at angelo's word; a richer CSV import not urgent",
+   "design_needed": true,
+   "priority": null
+  },
+  {
+   "id": "CR-06",
+   "title": "Fix: the Open button on the CRM's 'Where it lives' screen did nothing",
+   "kind": "task",
+   "area": "crm",
+   "since": "2026-12-02",
+   "source": "https://github.com/SovereignWebsite/Site__Tool__CRM/pull/2",
+   "owner": "g.maestro; cl-1.conductor.crm merges",
+   "status": "pull request open, tests green, waiting on the keeper",
+   "design_needed": false,
    "priority": null
   }
  ],
