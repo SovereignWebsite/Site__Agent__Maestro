@@ -44,6 +44,41 @@
     "higgsfield.b"
    ],
    "b_maestro_has": "to ask"
+  },
+  {
+   "id": "f6m4m4zf",
+   "what": "b.observability's vault",
+   "holders": [
+    "b.observability",
+    "b.maestro"
+   ],
+   "b_maestro_has": "key"
+  },
+  {
+   "id": "algarve (named key)",
+   "what": "Algarve Evolution private vault",
+   "holders": [
+    "b.algarve-evolution",
+    "b.maestro"
+   ],
+   "b_maestro_has": "key"
+  },
+  {
+   "id": "perspace (named key)",
+   "what": "Perspace private vault",
+   "holders": [
+    "b.perspace",
+    "b.maestro"
+   ],
+   "b_maestro_has": "key"
+  },
+  {
+   "id": "e58d8e08888c0567 (key file)",
+   "what": "held from an earlier handover; owner to be confirmed",
+   "holders": [
+    "b.maestro"
+   ],
+   "b_maestro_has": "key"
   }
  ]
 }
