@@ -1,0 +1,49 @@
+{
+ "note": "Vault ids and holders only, never keys. Rule: decisions/2026-12-02-maestro-holds-all-vault-keys.md",
+ "vaults": [
+  {
+   "id": "ml9r769y",
+   "what": "padel studio media",
+   "holders": [
+    "b.padel.studio",
+    "b.maestro"
+   ],
+   "b_maestro_has": "key"
+  },
+  {
+   "id": "s3vj1crc",
+   "what": "padel studio MP4 releases",
+   "holders": [
+    "b.padel.studio",
+    "b.maestro"
+   ],
+   "b_maestro_has": "key"
+  },
+  {
+   "id": "nivnr2ea",
+   "what": "Cyber Essentials working files",
+   "holders": [
+    "b.cyber-essentials",
+    "b.maestro"
+   ],
+   "b_maestro_has": "key"
+  },
+  {
+   "id": "556k0zqh",
+   "what": "Higgsfield portfolio and cast media",
+   "holders": [
+    "higgsfield-portfolio.b",
+    "higgsfield.b"
+   ],
+   "b_maestro_has": "asked 2 Dec"
+  },
+  {
+   "id": "dc25nk5g",
+   "what": "Higgsfield explainer queue (SR-13)",
+   "holders": [
+    "higgsfield.b"
+   ],
+   "b_maestro_has": "to ask"
+  }
+ ]
+}
