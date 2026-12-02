@@ -2,31 +2,31 @@
  "account": "cl-2",
  "was": "B",
  "maestro": "b.maestro (maestro.b@account-b.dinis)",
- "as_of": "2026-12-02T00:20Z",
- "next_by": "2026-12-02T04:19Z",
+ "as_of": "2026-12-02T04:20Z",
+ "next_by": "2026-12-02T08:19Z",
  "bandwidth": {
   "week": "about 7% of the week used at 02:40 UTC 1 Dec (reset Mon 30 Nov); room for the websites",
   "resets": "Mon 7 Dec 00:00 UTC",
   "maestro_context": "well over half of its window; handover due, Dinis starts it"
  },
  "centres_of_gravity": [
-  "account B makes and keeps improving the Sovereign Web sites (Dinis, 1 Dec); designs are published live, and Dinis guides on the site",
-  "padel: the hub and Oscar's site at design rating 4 (M4), Padel Studio films; the lesson tour v0.5 approved for posting, now as Buffer drafts by b.social awaiting Dinis's review",
-  "publishing: account C is not operational (Dinis, about 21:55 UTC), so b.social sends for B; Site__Platform__Buffer is B's long-term route (b.social keeper); studio.b and b.social carry C's stalled steps (published page, ledger, facts.md)",
-  "Cyber Essentials: the cell site is live; the product site (cyber-essentials.standards) awaited the certificate nudge in the 00:00 sweep",
-  "security: cell-template release.yml fixed in IaC da8e460 and applied to all 23 cells (Org apply 46760461843); shared-signer and trailer rules in the signing guide (de73285, b6b71bf)",
-  "PrompTugal news bulletins: B is ready (voices, music, upload), waiting on F's first script; F's maestro moved to session_016CrbJMLp6D3PQ3WZ2wNftL",
-  "session hygiene: titles must match agent names (rules/session-titles.md, IaC d844bf3), checked at every b.maestro wake; 11 stale or duplicate sessions archived 1 Dec"
+  "the PrompTugal.news showreel: a new cell (AgileCell__Video__PrompTugal-Showreel) with b.showreel as keeper and a named team (designer, developer, WebGL expert, motion, capture, sound, editor, checker); v0.5 approved by Dinis; master in vault rs7tarlj; release waits on the video-v1 tag",
+  "b.showreel.shorts in the same cell: funny 9:16 Shorts from the cast; first three live at /shorts/",
+  "the SWS Studio on account B: studio.b is keeper while account C is down (session 2 after a handover); published page, ledger and facts.md done",
+  "publishing: b.social sends for B; the padel guided tour v0.5 posted to six channels (per conductor.b)",
+  "Cyber Essentials: product and cell live, Dinis content ('we are ok now'), shared with his contact",
+  "estate hygiene: titles in sync (checked every wake), 11 stale sessions archived, the maestro holds every vault key (rule 2 Dec; register vault-register.json), shared-signer and trailer rules in the signing guide, the release.yml fix in all 23 cells",
+  "PrompTugal news bulletins and the Ask page fix wait on account F"
  ],
- "running": "hourly wakes: b.site.padel :07, b.site.oscar :27, b.padel.studio :47, b.maestro :18, feedback.b inbox rounds, suno.b every 8 h",
+ "running": "hourly wakes: b.maestro :18, b.site.oscar :27, b.padel.studio :47; feedback.b rounds; suno.b every 8 h. b.site.padel turned its own wake off (hub paused at v0.1.131). New sessions today: studio.b session 2, b.showreel, b.showreel.shorts",
  "can_take": "more websites: the rest of A's old site keepers on Dinis's word, Donna Freed's site when Donna answers, a player site and a second coach site once Dinis names them; social publishing if Dinis moves it from C",
  "to_hand_off": [
   "CRM development: moved to account A (done 1 Dec)",
   "sensitive handovers (b.factory at 53% context, maestro.b): Dinis starts them"
  ],
- "waiting_on_dinis": "F's maestro (session_016CrbJMLp6D3PQ3WZ2wNftL): read its inbox and send the first bulletin script; b.social: review the padel Buffer drafts; studio.b: yes to refresh the Studio page's ledger copy; higgsfield.b: approve the ElevenLabs prompt for SR-13 re-voice, then one assembly; higgsfield-portfolio.b: the Algarve presenter (2 credits); dev@PrompTugal 6 Nov session: push its 4 held commits as a branch, or discard; b.journalist: delete writer-10's disabled task, board.json, the three briefs; suno.b: 30 credits for the jingle set; b.padel.studio: move its :47 wake to a new session (handover written, c5f4291); b.showcase: allow its push to the Elevate repository; decisions.b: b.abp's seven decisions; b.design: the Design site's build script; b.calendar and cl-2.mail.dev: Google client, Email Cell",
+ "waiting_on_dinis": "b.showreel: push the tag video-v1 on 84be205 (no agent route), the Instagram vertical choice, line G; b.factory: optional 'add a tag route to IaC'; b.showreel.shorts: allow attaching Site__Platform__Higgsfield to read the public vault key; higgsfield.b: seal 556k0zqh keys to b.maestro and change its CLAUDE.md rule; F's maestro: the bulletin script and the Ask page fix; b.site.padel: the M5 design and photos; b.padel.studio: move its wake to a new session; dev@PrompTugal 6 Nov session: 4 held commits; b.journalist, b.showcase, decisions.b: standing items",
  "handovers": "protocol v1; 27 Nov: b.stories session 1 to 2, the old session committed the new key signed with its own (8933739), no override needed (learnings.md)",
- "other_maestros": "A and C: last rows about 12:30 UTC 1 Dec (12 h); C not operational per Dinis; D silent since 24 Nov; F active (rotation of its sessions overnight), but it has not answered B on the bulletins",
+ "other_maestros": "A and C: last rows about 12:30 UTC 1 Dec (16 h); C not operational; D silent since 24 Nov; F active but has not answered B's inbox notes (bulletins 1 Dec, Ask page 2 Dec)",
  "feeds": {
   "decisions": "decisions.json",
   "ideas": "ideas.json"
