@@ -2,7 +2,7 @@
  "about": "Every pending task and idea g.maestro has found on Angelo's account B, one row each, for Angelo to prioritise. Version 1. priority is null until Angelo sets it.",
  "owner": "angelo",
  "kept_by": "g.maestro@account-b.angelo",
- "updated": "2026-12-02T10:30Z",
+ "updated": "2026-12-02T16:00Z",
  "sources": [
   "https://github.com/SGit-AI/SGit-AI__Website__Web-Summit/tree/dev/people/angelo (dev at 53ef69a): conductor-b/STATE.md, conductor-b/runs.md, backlog.md, projects/*/STATE.md",
   "list_sessions and list_triggers on this account, status only"
@@ -933,7 +933,7 @@
    "since": "2026-11-27",
    "source": "this session, 27 Nov",
    "owner": "angelo",
-   "status": "urgent (angelo, 1 Dec 16:00: follow-ups going stale): message to Dinis drafted (asks/2026-12-01__message-for-dinis-share-leads-now-draft.md): real contacts now, which vault, seal it to angelo's browser QR",
+   "status": "2 Dec: angelo reset his CRM browser key, joined the CRM team vault, and created his own vault with his SG/Send token; next: import his Web Summit leads and follow-ups, then share with chosen team members (browser-to-browser sharing live since 2 Dec 12:31, Dinis's answer to org-dec00058)",
    "design_needed": false,
    "priority": null
   },
@@ -993,7 +993,7 @@
    "since": "2026-12-02",
    "source": "this session, 2 Dec",
    "owner": "conductor.b@PrompTugal.angelo (a PM and a research and analysis team)",
-   "status": "asked of conductor.b@ 2 Dec 10:30 at angelo's word: research, analysis, showcase design and code names, then report to angelo; the request to Dinis and the build follow through g.maestro",
+   "status": "asked of conductor.b@ 2 Dec 10:30 at angelo's word: research, analysis, showcase design and code names, then report to angelo; the request to Dinis and the build follow through g.maestro; 2 Dec 16:00: conductor.b@ disconnected since 10:27, message not yet picked up",
    "design_needed": true,
    "priority": null
   }
