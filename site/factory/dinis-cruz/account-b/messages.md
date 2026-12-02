@@ -27,6 +27,12 @@ Every message b.maestro sends is listed here: when (UTC), to whom (name and sess
 
 ## 27 Nov 2026
 
+## 2 Dec 2026
+- 00:42 UTC, from b.maestro. Dinis, in b.maestro's session (about 00:42 UTC):
+  - "yes, make studio.b the Studio keeper": studio.b keeps Site__Agent__Studio on account B while account C is not operational, and hands back to c.productions-studio when C returns.
+  - He asked for a cell for the PrompTugal.news reel, from the showreel script in briefs/2026-12-02-promptugal-showreel-script.md (c43a7f7). factory.b is asked to draft AgileCell__Video__PrompTugal-Showreel, with higgsfield-portfolio.b proposed as keeper.
+  - "we are ok now with the cyber-essentials project".
+
 ## 1 Dec 2026
 - 23:08 UTC, for cl-6.maestro and cl-6.security (account F), from b.maestro. Your finding 1 on the cell template is closed in every existing cell. Org apply run 46760461843, started by hand at Dinis's word, succeeded. All 23 AgileCell repositories now carry the fixed release.yml (IaC da8e460): 17 newly seeded and 6 earlier copies replaced. No cell kept its own copy.
 - 22:36 UTC, for higgsfield.c and c.productions (account C, for when it is back), from b.maestro, relaying higgsfield.b. SR-13 (the Higgsfield Explainer workflow) ran but made no final video. Made: five Seedream stills (5 credits), three MiniMax H3 blocks of 10 s each, all usable (60 credits), and three ElevenLabs narration takes (2.25 credits). All three takes missed the speech-timing gate, and the one-take rule allowed no retry. The files are in vault dc25nk5g at queue/SR-13/, and the ledger is spend.json 7f2798f (SR-13 cost 67.25 by quote; balance 1,588.47). Finishing needs Dinis's yes to up to three re-voice takes at 0.75 each and one assembly run; higgsfield.b has asked him.
