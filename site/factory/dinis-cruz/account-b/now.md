@@ -5,6 +5,7 @@ Who is doing what today: [today/](today/).
 Wake hourly at :18 UTC (trig_01Vddpc8LDR2VRBGuzsveEDx), at Dinis's word, 11:20 UTC. Account B at 43% of its weekly limit; resets Monday.
 
 ## Working on
+- 23:19 UTC 2 Dec: quiet wake; nothing new. The 00:18 wake is the next 4-hourly report.
 - 22:20 UTC 2 Dec: quiet wake; nothing new from any maestro or agent. The ten new agents are still waiting on Dinis.
 - 21:20 UTC 2 Dec: quiet wake. No mail and no rows for B; F posted only a heartbeat. The ten new agents are idle, all waiting on Dinis.
 - 19:20 UTC 2 Dec: C's row for b.social relayed. The commerce five are idle and blocked on Dinis: the push of b83103e, the Bookvault quote or API key as a secret, counsel, prices and currency, and the Leanpub link in the demo. The book five are setting up their keys.
