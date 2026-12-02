@@ -32,10 +32,10 @@
    "id": "556k0zqh",
    "what": "Higgsfield portfolio and cast media",
    "holders": [
-    "higgsfield-portfolio.b",
-    "higgsfield.b"
+    "higgsfield.b (owner)",
+    "higgsfield-portfolio.b (write, lent per task)"
    ],
-   "b_maestro_has": "asked 2 Dec"
+   "b_maestro_has": "read key is public (Site__Platform__Higgsfield site/data/vault.json); write key needs Dinis in higgsfield.b session: its CLAUDE.md says share only a vault's public read key"
   },
   {
    "id": "dc25nk5g",
