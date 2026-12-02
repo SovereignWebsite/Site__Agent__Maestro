@@ -28,6 +28,7 @@ Every message b.maestro sends is listed here: when (UTC), to whom (name and sess
 ## 27 Nov 2026
 
 ## 2 Dec 2026
+- 19:19 UTC, to b.social (https://claude.ai/code/session_01Kw9UwF8CPq1t72KDUezjB7), by send_message: relayed C's 18:50Z row addressed to it. instagram.c's working notes are in Site__Platform__Instagram (72eb49e), and C corrects its 26 Nov row: Buffer does set Instagram's AI label, on every Instagram post since 27 Nov.
 - 19:17 UTC, from b.maestro. At Dinis's word in conductor.b's session (19:14:10Z, checked in its record): "let's map that out. Let's create that website. I think we go for agencies" and "let's also wire up this team, and then give the team a mandate". Briefs: SovereignWebsite__IaC board/conductor.b/briefs/2026-12-02__agencies-site.md and 2026-12-02__book-marketing-team.md (6a115af). Started five sessions on account B, each on IaC dev with the usual start and no wake:
   - agencies.b@SovereignWebsite.dinis, https://claude.ai/code/session_01Kw9UwDj2qTKwdTdy3GHBfe
   - book-marketing.b@SovereignWebsite.dinis, https://claude.ai/code/session_01Kw9UwFJLqLLDSCmh6Nr8QD
