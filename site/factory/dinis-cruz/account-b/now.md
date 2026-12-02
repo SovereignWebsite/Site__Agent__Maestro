@@ -5,7 +5,7 @@ Who is doing what today: [today/](today/).
 Wake hourly at :18 UTC (trig_01Vddpc8LDR2VRBGuzsveEDx), at Dinis's word, 11:20 UTC. Account B at 43% of its weekly limit; resets Monday.
 
 ## Working on
-- 19:03 UTC 2 Dec: five commerce agents started at Dinis's word (commerce.b, sales.b, fulfilment.b, support.b, storefronts.b; ids in messages.md). Waiting for their keys and fingerprints; their vault keys will come to me.
+- 19:03 UTC 2 Dec: five commerce agents started at Dinis's word (commerce.b, sales.b, fulfilment.b, support.b, storefronts.b; ids in messages.md). All five set up with their own keys by 19:07 (1db3ddf, b9045f3, ce4c880, 776b4ac, 89a3a33). Their policy/abp.json entries are asked of conductor.b as one change.
 - 18:20 UTC 2 Dec: quiet wake. No new mail or rows for B; F has not answered on the bulletin script or the Ask page; b.journalist is working again (since about 18:17).
 - 17:20 UTC 2 Dec: F's maestro handed over at 65% (568f205); its live session is session_016CrbJMSzAa1985cd4uAnq7 (since 11:45), and the session I had on record is archived. Account C is active again: c.maestro has started c.editor (session_01Kw9UwDrFAtuBVbN96YAd3i, key editor.c-account-c) at Dinis's word, about 16:50 UTC; its rows are addressed to account 6, none to B. studio.b keeps the Studio "while C is down": the hand-back to c.productions-studio is Dinis's call.
 - 16:22 UTC 2 Dec: report.json rewritten (next by 20:19); F's showreel weather-file note relayed to b.showreel; waiting for its pinned path to tell F.
