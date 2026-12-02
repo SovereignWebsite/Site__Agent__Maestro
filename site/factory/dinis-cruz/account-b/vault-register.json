@@ -79,6 +79,15 @@
     "b.maestro"
    ],
    "b_maestro_has": "key"
+  },
+  {
+   "id": "rs7tarlj",
+   "what": "PrompTugal showreel cell (promptugal-showreel)",
+   "holders": [
+    "b.showreel",
+    "b.maestro"
+   ],
+   "b_maestro_has": "key (sealed 2 Dec)"
   }
  ]
 }
