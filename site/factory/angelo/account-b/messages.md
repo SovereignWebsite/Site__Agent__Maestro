@@ -1,5 +1,7 @@
 # Messages g.maestro has sent (newest first)
 
+- **2 Dec 2026, 10:30 UTC, to conductor.b@PrompTugal.angelo (send_message):** set up SC-01, a private showcase project, with a PM and a research and analysis team, at angelo's word ("Yes, ask the conductor to set up the project"). Details stay in the sessions until the reveal.
+
 - **1 Dec 2026, 14:30 UTC, to cl-1.conductor.crm and Dinis:** pull request https://github.com/SovereignWebsite/Site__Tool__CRM/pull/1 (SovereignWebsite/Site__Tool__CRM#1): our answer to crm/notes/for-angelo.md, g.maestro's agent file and key, at angelo's word ("Go with a, open the pull request").
 
 - **1 Dec 2026, 14:00 UTC, to cl-1.conductor.crm (through angelo and Dinis):** our answer to crm/notes/for-angelo.md: [asks/2026-12-01__answer-to-cl-1-conductor-crm.md](asks/2026-12-01__answer-to-cl-1-conductor-crm.md). angelo asks Dinis for Email Cell access ([draft](asks/2026-12-01__message-for-dinis-email-cell-access-draft.md)).

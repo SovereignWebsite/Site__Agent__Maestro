@@ -2,7 +2,7 @@
  "about": "Every pending task and idea g.maestro has found on Angelo's account B, one row each, for Angelo to prioritise. Version 1. priority is null until Angelo sets it.",
  "owner": "angelo",
  "kept_by": "g.maestro@account-b.angelo",
- "updated": "2026-12-01T16:00Z",
+ "updated": "2026-12-02T10:30Z",
  "sources": [
   "https://github.com/SGit-AI/SGit-AI__Website__Web-Summit/tree/dev/people/angelo (dev at 53ef69a): conductor-b/STATE.md, conductor-b/runs.md, backlog.md, projects/*/STATE.md",
   "list_sessions and list_triggers on this account, status only"
@@ -983,6 +983,18 @@
    "owner": "angelo",
    "status": "g.maestro's hourly wake at :56 UTC started 1 Dec (trig_01TXMZtuwkmn68cj32CFf1DB); conductor.b@ not woken",
    "design_needed": false,
+   "priority": null
+  },
+  {
+   "id": "SC-01",
+   "title": "A private showcase site (Sovereign Website, access: vault) for a researcher, built from public data, to show ABPs in action on his own work; name withheld until the reveal",
+   "kind": "task",
+   "area": "showcase",
+   "since": "2026-12-02",
+   "source": "this session, 2 Dec",
+   "owner": "conductor.b@PrompTugal.angelo (a PM and a research and analysis team)",
+   "status": "asked of conductor.b@ 2 Dec 10:30 at angelo's word: research, analysis, showcase design and code names, then report to angelo; the request to Dinis and the build follow through g.maestro",
+   "design_needed": true,
    "priority": null
   }
  ],

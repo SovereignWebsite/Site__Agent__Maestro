@@ -23,6 +23,10 @@ Generated from [pipeline.json](pipeline.json); edit the JSON, not this list. No 
 - **AB-17** THE RESTART (WS-208), Angelo's piece on the RiskMandate demos. task. Owner: conductor.b@PrompTugal.angelo. Status: waiting on Angelo: what Dinis said at 09:00 on 10 Nov. [source](https://github.com/SGit-AI/SGit-AI__Website__Web-Summit/blob/dev/people/angelo/conductor-b/STATE.md)
 - **AB-18** Decisions from the desk's hand-over: a team member's demo approve button (recommended yes); drafts gw1 and pr1 and the setup-guide correction; the LinkedIn drafts' three questions. decision. Owner: Angelo. Status: open, one at a time. [source](https://github.com/SGit-AI/SGit-AI__Website__Web-Summit/blob/dev/people/angelo/conductor-b/STATE.md)
 
+## The showcase (2 Dec)
+
+- **SC-01** A private showcase site for a researcher (name withheld until the reveal), built from public data, to show ABPs in action on his own work. Owner: conductor.b@ with a PM and a research team. Status: asked 2 Dec; research first, then the request to Dinis.
+
 ## The CRM (Dinis, 1 Dec)
 
 - **CR-01** Add the four security principles to the CRM's operating rules in Site__Tool__CRM. Owner: angelo. Status: done 1 Dec by the CRM's keeper (Site__Tool__CRM 7481313, https://crm.tool.sovereignweb.site/rules/). [source](../guidance/2026-12-01-crm-rules-and-first-vault-verbatim.md)
