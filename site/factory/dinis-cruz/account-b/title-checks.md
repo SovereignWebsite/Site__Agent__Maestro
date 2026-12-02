@@ -29,3 +29,4 @@
 - 2 Dec 2026 11:19 UTC: sessions not re-listed (none started or retitled by b.maestro since 10:19); full read next wake.
 - 2 Dec 2026 12:18 UTC: read the newest 10 sessions; all titles match; no duplicates.
 - 2 Dec 2026 13:19 UTC: sessions not re-listed (none started or retitled by b.maestro since 12:18); full read next wake.
+- 2 Dec 2026 14:19 UTC: read the newest 8 sessions; all titles match; no duplicates.
