@@ -16,3 +16,4 @@
   Kept: the 6 Nov dev@PrompTugal session (session_01Kw9UwC3NLuTFk4KEWu7XKY). It reports 4 commits held only in its container under the 12 Nov HOLD.md, and archiving would lose them. Retitled "HOLDING 4 unpushed commits"; this waits on Dinis.
 - 1 Dec 2026 23:19 UTC: read the newest 40 sessions; the older pages had not changed since the 22:28 full check. No new duplicate or mismatch. Still open: dev@PrompTugal's 6 Nov session (HOLDING 4 unpushed commits), waiting on Dinis.
 - 2 Dec 2026 00:19 UTC: newest 40 sessions read; older pages unchanged. No new mismatch or duplicate.
+- 2 Dec 2026 01:19 UTC: newest sessions read; new b.showreel and studio.b session 2 titles match their names. studio.b session 1 is still doing the published page at Dinis's word, then retitles HANDED OVER. No duplicates.
