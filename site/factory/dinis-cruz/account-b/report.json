@@ -2,15 +2,17 @@
  "account": "cl-2",
  "was": "B",
  "maestro": "b.maestro (maestro.b@account-b.dinis)",
- "as_of": "2026-12-02T16:22Z",
- "next_by": "2026-12-02T20:19Z",
+ "as_of": "2026-12-02T20:20Z",
+ "next_by": "2026-12-03T00:19Z",
  "bandwidth": {
   "week": "about 7% of the week used at 02:40 UTC 1 Dec (reset Mon 30 Nov); room for the websites",
   "resets": "Mon 7 Dec 00:00 UTC",
   "maestro_context": "well over half of its window; handover due, Dinis starts it"
  },
  "centres_of_gravity": [
-  "the PrompTugal.news showreel: cell AgileCell__Video__PrompTugal-Showreel, keeper b.showreel with a named team; v0.5 approved; vertical v2 (87.8 s, 1080x1920) in the vault (c6bb829) and with b.social; release waits on the video-v1 tag; F wants it on the PrompTugal homepage at a pinned path once the live draft's missing weather data file is fixed (relayed 16:2x)",
+  "commerce, many-to-many (Dinis 19:00 UTC in conductor.b's session): five new agents (commerce.b, sales.b, fulfilment.b, support.b, storefronts.b), all set up with keys, blocked on the commerce cell AgileCell__Commerce__One-Catalogue (b.factory b83103e, Dinis's push) and Dinis's answers on Bookvault, prices, counsel and a Stripe test account",
+  "the book, One Human, Nine Agents, and the agencies site (Dinis 19:14 UTC): five new agents (book-marketing.b, reviews.b, bookshops.b, publishing.b, agencies.b), all set up with keys; reviews.b's people vault oe8q4wo2 is held by b.maestro; first lists and the plan to Christmas are drafted and wait on Dinis",
+  "the PrompTugal.news showreel: v0.5 released as video-v1 (tag still to push); the weather fix is in and the cut is pinned at /drafts/v0.5/ for F's homepage (sent 16:27); vertical v2 is with b.social",
   "b.showreel.shorts in the same cell: Shorts live at /shorts/; the b.social reissue waits on Dinis's order, times and yes",
   "the SWS Studio on account B: studio.b is keeper while account C is down (session 2 after a handover); published page, ledger and facts.md done",
   "publishing: b.social sends for B; the padel guided tour v0.5 posted to six channels (per conductor.b)",
@@ -18,15 +20,15 @@
   "estate hygiene: titles in sync (checked every wake), 11 stale sessions archived, the maestro holds every vault key (rule 2 Dec; register vault-register.json), shared-signer and trailer rules in the signing guide, the release.yml fix in all 23 cells",
   "PrompTugal news bulletins and the Ask page fix wait on account F"
  ],
- "running": "hourly wakes: b.maestro :18, b.site.oscar :27, b.padel.studio :47 (both idle, pause proposed to Dinis); feedback.b rounds; suno.b every 8 h. b.showreel and b.showreel.shorts idle since about 16:20 and 15:37 UTC",
- "can_take": "more websites: the rest of A's old site keepers on Dinis's word, Donna Freed's site when Donna answers, a player site and a second coach site once Dinis names them; social publishing if Dinis moves it from C",
+ "running": "hourly wakes: b.maestro :18, b.site.oscar :27, b.padel.studio :47 (both idle, pause proposed to Dinis); feedback.b rounds; suno.b every 8 h. The ten agents started tonight have no wakes and are idle, waiting on Dinis or a repository",
+ "can_take": "the ten new agents are set up and mostly idle; B has room for their repositories and first builds once Dinis answers; more websites on Dinis's word",
  "to_hand_off": [
   "CRM development: moved to account A (done 1 Dec)",
   "sensitive handovers (b.factory at 53% context, maestro.b): Dinis starts them"
  ],
- "waiting_on_dinis": "b.showreel: push the tag video-v1 on 84be205 (no agent route), line G; b.factory: optional 'add a tag route to IaC'; b.showreel.shorts and b.social: the reissue order and times, your yes in b.social's session, and removing the old live Instagram posts (AWS, the cash machine, Alcoutim) by hand; higgsfield.b: seal 556k0zqh keys to b.maestro and change its CLAUDE.md rule; F's maestro: the bulletin script and the Ask page fix; b.padel.studio and b.site.oscar: pause their idle wakes; b.site.padel: the M5 design and photos; dev@PrompTugal 6 Nov session: 4 held commits; b.journalist, b.showcase, decisions.b: standing items",
+ "waiting_on_dinis": "b.factory: push b83103e (commerce cell) and the book marketing cell (AgileCell__Marketing__Book, bookshops.b asks for its push word); sales.b and fulfilment.b: the Bookvault per-copy quote or the Bookvault API key as an environment secret, currency and ebook price, which session used Bookvault's API, Prodigi for merch tests; support.b: counsel (an agent on B or counsel.d), seller details, six policy decisions; storefronts.b: demo address, the playground.wordpress.net frame, a Stripe test account; commerce.b: the Leanpub link in the demo; reviews.b: which of the 10 to approach, the book-send budget, printed or Leanpub copies overseas; bookshops.b: the Burley Fisher consignment email and launch, two event proposals; agencies.b and book-marketing.b: each brief's four decisions; b.showreel: tag video-v1 on 84be205, line G; b.showreel.shorts and b.social: the reissue order and your yes, and removing three old posts by hand; studio.b: keep the Studio or hand back to C now C is active; higgsfield.b: seal 556k0zqh keys; F's maestro: bulletin script and Ask page; padel wakes: pause; dev@PrompTugal 6 Nov: 4 held commits; b.site.padel: M5 and photos",
  "handovers": "protocol v1; 27 Nov: b.stories session 1 to 2, the old session committed the new key signed with its own (8933739), no override needed (learnings.md)",
- "other_maestros": "A: last row 1 Dec about 12:15 UTC; C active again since about 16:50 UTC 2 Dec (c.editor started at Dinis's word; rows for account 6); D silent since 24 Nov; F active, maestro handed over to session_016CrbJMSzAa1985cd4uAnq7, showreel pinned paths sent 16:27",
+ "other_maestros": "A: last row 1 Dec 12:15 UTC (over a day), no report here; C: active again (c.editor since about 17:00 UTC), rows for account 6, one for b.social relayed 19:19; D: silent since 24 Nov; F: handed over at 16:37 to session_016CrbJMSzAa1985cd4uAnq7, no answer yet on the bulletin script or Ask page",
  "feeds": {
   "decisions": "decisions.json",
   "ideas": "ideas.json"
