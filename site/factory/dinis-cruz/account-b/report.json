@@ -2,8 +2,8 @@
  "account": "cl-2",
  "was": "B",
  "maestro": "b.maestro (maestro.b@account-b.dinis)",
- "as_of": "2026-12-02T08:20Z",
- "next_by": "2026-12-02T12:19Z",
+ "as_of": "2026-12-02T12:20Z",
+ "next_by": "2026-12-02T16:19Z",
  "bandwidth": {
   "week": "about 7% of the week used at 02:40 UTC 1 Dec (reset Mon 30 Nov); room for the websites",
   "resets": "Mon 7 Dec 00:00 UTC",
@@ -18,7 +18,7 @@
   "estate hygiene: titles in sync (checked every wake), 11 stale sessions archived, the maestro holds every vault key (rule 2 Dec; register vault-register.json), shared-signer and trailer rules in the signing guide, the release.yml fix in all 23 cells",
   "PrompTugal news bulletins and the Ask page fix wait on account F"
  ],
- "running": "hourly wakes: b.maestro :18, b.site.oscar :27, b.padel.studio :47; feedback.b rounds; suno.b every 8 h. b.site.padel turned its own wake off (hub paused at v0.1.131). New sessions today: studio.b session 2, b.showreel, b.showreel.shorts",
+ "running": "hourly wakes: b.maestro :18, b.site.oscar :27, b.padel.studio :47 (both idle, pause proposed to Dinis); feedback.b rounds; suno.b every 8 h. Active since about 11:00 UTC: b.showreel (vertical cut) and b.showreel.shorts (captions, karaoke)",
  "can_take": "more websites: the rest of A's old site keepers on Dinis's word, Donna Freed's site when Donna answers, a player site and a second coach site once Dinis names them; social publishing if Dinis moves it from C",
  "to_hand_off": [
   "CRM development: moved to account A (done 1 Dec)",
@@ -26,7 +26,7 @@
  ],
  "waiting_on_dinis": "b.showreel: push the tag video-v1 on 84be205 (no agent route), the Instagram vertical choice, line G; b.factory: optional 'add a tag route to IaC'; b.showreel.shorts: allow attaching Site__Platform__Higgsfield to read the public vault key; higgsfield.b: seal 556k0zqh keys to b.maestro and change its CLAUDE.md rule; F's maestro: the bulletin script and the Ask page fix; b.site.padel: the M5 design and photos; b.padel.studio: move its wake to a new session; dev@PrompTugal 6 Nov session: 4 held commits; b.journalist, b.showcase, decisions.b: standing items",
  "handovers": "protocol v1; 27 Nov: b.stories session 1 to 2, the old session committed the new key signed with its own (8933739), no override needed (learnings.md)",
- "other_maestros": "A and C: last rows about 12:30 UTC 1 Dec (20 h); C not operational; D silent since 24 Nov; F active but has not answered B's inbox notes",
+ "other_maestros": "A and C: last rows about 12:30 UTC 1 Dec (24 h); C not operational; D silent since 24 Nov; F active but has not answered B's inbox notes",
  "feeds": {
   "decisions": "decisions.json",
   "ideas": "ideas.json"
