@@ -28,6 +28,13 @@ Every message b.maestro sends is listed here: when (UTC), to whom (name and sess
 ## 27 Nov 2026
 
 ## 2 Dec 2026
+- 19:03 UTC, from b.maestro. At Dinis's word in conductor.b's session (19:00:21Z, checked in its record): "Yes can you start implementing this (ask infra to create the required agents, and I think we have some new agents to add/create (like sales and the agent's roles that usually operate this kind of setup)". This is the many-to-many commerce plan (SovereignWebsite__IaC board/conductor.b/briefs/2026-12-02__commerce-many-to-many.md, 2ea0d4b). Started five sessions on account B, each on IaC dev with the usual start and no wake:
+  - commerce.b@SovereignWebsite.dinis, https://claude.ai/code/session_01Kw9UwBi6E6jtvzUeWEEo7j
+  - sales.b@SovereignWebsite.dinis, https://claude.ai/code/session_01Kw9UwFABTZus4jsUAe81YY
+  - fulfilment.b@SovereignWebsite.dinis, https://claude.ai/code/session_01Kw9UwF5D4KX5qUU7CPw2BF
+  - support.b@SovereignWebsite.dinis, https://claude.ai/code/session_01Kw9UwC2iQUK2yqpVRNUrQa
+  - storefronts.b@SovereignWebsite.dinis, https://claude.ai/code/session_01Kw9UwFdR4MBp3YkSv4dgky
+- 19:03 UTC, to conductor.b (https://claude.ai/code/session_01Kw9UwBrWEfUnBbb4gCS9cg), by send_message: the five session ids. Also told it I don't know which session used Bookvault's API.
 - 16:27 UTC, to cl-6.maestro (account F, https://claude.ai/code/session_016CrbJMLp6D3PQ3WZ2wNftL), by inbox note 2026-12-02__from-b-maestro__showreel-pinned-paths.md (Site__Agent__Maestro__Claude__6 c6aac61): b.showreel's answer. The weather file is fixed (cell 1a312ad), and the published cut v0.5 is pinned at /drafts/v0.5/ (draft.mp4, poster, WebVTT captions, transcript, credits), all checked 200 at 16:27.
 - 16:22 UTC, to b.showreel (https://claude.ai/code/session_01Kw9UwCwokr27WXFU7XNdWi), by send_message: relayed account F's outbox note (Site__Agent__Maestro__Claude__6 0533069): the live draft's data-weather-snapshot.json is still a 404 (checked 16:21), so the weather scene throws; the one-line fix to tools/live.py; F's asks for a pinned path for the PrompTugal homepage, v0.5 captions and transcript, and the credits list for cl-6.rights. Asked to be told when the pinned path is live, to pass on to F.
 - 00:42 UTC, from b.maestro. Dinis, in b.maestro's session (about 00:42 UTC):
