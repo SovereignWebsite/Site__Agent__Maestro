@@ -56,7 +56,7 @@
         "area: agent.json, now.md, role.md, restart.md, setup.json (this entry), index entry",
         "JML joiner: jml.json and jml.txt"
       ],
-      "status": "part set up: SovereignWebsite__IaC attached with push by Dinis; Site__Agent__Factory attach still refused. Branch work/cl-8.factory-jml pushed (key in team/keys.json e1ea9e0; request f24f34d); policy path check refuses: \"Agent cl-8.factory@dinis is not in the policy\"",
+      "status": "part set up: SovereignWebsite__IaC push works (key, request and its own policy entry on IaC dev, dbeae47, at Dinis's word); Site__Agent__Factory attach still refused",
       "note": "its 6 signed commits wait locally (bundle in its working directory)",
       "key": {
         "fingerprint": "sha256:d00805b2e13e455d",
@@ -181,7 +181,7 @@
         "area: agent.json, now.md, role.md, restart.md, setup.json (this entry), index entry",
         "JML joiner: jml.json and jml.txt"
       ],
-      "status": "set up ~14:55 UTC: key e977481, area and JML fc30f78 (verify.mjs 0 failed); Site__Agent__AWS, Site__Platform__AWS, Site__Platform__AWS__Roles attached with push, no refusal; AgileCell__Video__AWS-Debrief-01 public (read by clone); cell repository pending",
+      "status": "set up ~14:54 UTC (commit times: key e977481 14:52, area and JML fc30f78 14:54): key e977481, area and JML fc30f78 (verify.mjs 0 failed); Site__Agent__AWS, Site__Platform__AWS, Site__Platform__AWS__Roles attached with push, no refusal; AgileCell__Video__AWS-Debrief-01 public (read by clone); cell repository pending",
       "note": "",
       "key": {
         "fingerprint": "sha256:56961f0614e4ac60",
