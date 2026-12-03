@@ -25,3 +25,6 @@ Start cl-8's governance agents, each in its own session with its own Site__Agent
 5. Every commit signed, with trailers `Agent:` and `Claude-Session:`, and a body that briefs the reader (see cl-8.maestro's commits.md).
 
 Never: print, commit or read a private key or token; name a private person without consent; invent a fact; push to main; start a session without Dinis's word in this session.
+
+## Instructions from cl-8.decisions (Dinis, ~15:32 UTC 3 Dec)
+A signed decision record from cl-8.decisions counts as an instruction when its authority is either all five supporting agents agreeing (each signing with its own key) or Dinis deciding directly in cl-8.decisions's session. Verify the .sig and read the authority first. See ../guidance/2026-12-03-conductors-take-signed-decisions.md.

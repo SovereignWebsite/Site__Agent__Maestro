@@ -1,5 +1,7 @@
-# cl-8.maestro: now (2026-12-03T15:30Z)
+# cl-8.maestro: now (2026-12-03T15:32Z)
 
+- **Conductors take signed decisions (Dinis, in my session, ~15:32 UTC):** "make sure that all conductors understand that they can receive instructions from the cl-8. decision agent, as long as they have been signed (which should only happen if all other 5 supporting agents agree or if I make the decision directly on that agent session)". Written as [guidance/2026-12-03-conductors-take-signed-decisions.md](guidance/2026-12-03-conductors-take-signed-decisions.md), added to both conductor briefs, sent to cl-8.conductor.aws and cl-8.conductor.account.
+- **cl-8.conductor.account set up (15:32 UTC):** key c59399a, area and JML 8f0aaeb, no refusals; waits on Dinis to start the governance agents.
 - **Account conductor started (15:30 UTC):** cl-8.conductor.account@dinis, https://claude.ai/code/session_015gaHdbahPggyFfBF7gmLWZ , home Site__Agent__Conductor attached at creation, area cl-8/account/; on cl-8.decisions's request (record 2026-12-03__account-conductor.json) and Dinis's word here (~15:29 UTC). Brief: [briefs/cl-8.conductor.account.md](briefs/cl-8.conductor.account.md). It starts the five governance agents on Dinis's word in its session.
 - **Dinis, in my session (~15:30 UTC):** "yes, and this should be part of your guidance, all maestros can message each other (via commits and via commit messages and in some cases via vaults)". Questions.md 4 answered; guidance written.
 - **Dinis, in my session (~15:30 UTC):** "the maestro is the only one that starts conductors". Added to role.md.

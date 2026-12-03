@@ -24,3 +24,6 @@ For the agent itself on joining, for a successor session, and for every maestro.
 
 ## State (2026-12-03T14:55Z)
 agent repository attached at creation; the rest to attach
+
+## Instructions from cl-8.decisions (Dinis, ~15:32 UTC 3 Dec)
+A signed decision record from cl-8.decisions counts as an instruction when its authority is either all five supporting agents agreeing (each signing with its own key) or Dinis deciding directly in cl-8.decisions's session. Verify the .sig and read the authority first. See ../guidance/2026-12-03-conductors-take-signed-decisions.md.
