@@ -2,8 +2,8 @@
  "account": "cl-2",
  "was": "B",
  "maestro": "b.maestro (maestro.b@account-b.dinis)",
- "as_of": "2026-12-03T12:20Z",
- "next_by": "2026-12-03T16:19Z",
+ "as_of": "2026-12-03T16:20Z",
+ "next_by": "2026-12-03T20:19Z",
  "bandwidth": {
   "week": "about 7% of the week used at 02:40 UTC 1 Dec (reset Mon 30 Nov); room for the websites",
   "resets": "Mon 7 Dec 00:00 UTC",
@@ -13,6 +13,7 @@
   "commerce, many-to-many (Dinis 19:00 UTC in conductor.b's session): five new agents (commerce.b, sales.b, fulfilment.b, support.b, storefronts.b), all set up with keys, blocked on the commerce cell AgileCell__Commerce__One-Catalogue (b.factory b83103e, Dinis's push) and Dinis's answers on Bookvault, prices, counsel and a Stripe test account",
   "the book (One Human, Nine Agents): book-marketing.b plus reviews.b, bookshops.b and publishing.b (session 2s, all on AgileCell__Marketing__Book since 11:02 3 Dec); five outreach drafts and the plan wait on Dinis. agencies.b waits on its brief's decisions",
   "Black Hat Europe 2026 map: blackhat.b keeps AgileCell__Event__BlackHat-EU-2026 (Dinis: \"yes become the keeper\"); one map shared with account F's London team, who write the articles; blocked on the source until Dinis says in blackhat.b's session that archived copies may be used",
+  "services: the web archive cell (archive.b, on Sonnet; plan with nine decisions for Dinis; its three commits need a full-id rewrite with dev-safe off), the browser bridge (bridge.b; cell 62bce3d waits on Dinis's push), and a proposal for cloneable review cells (security, maestro, design, wellness)",
   "the PrompTugal.news showreel: v0.5 pinned at /drafts/v0.5/ for F; all five Shorts are live on Instagram and YouTube (b.showreel.shorts, about 01:00 UTC 3 Dec); the video-v1 release on 84be205 still waits on Dinis",
   "b.showreel.shorts in the same cell: Shorts live at /shorts/; the b.social reissue waits on Dinis's order, times and yes",
   "the SWS Studio on account B: studio.b is keeper while account C is down (session 2 after a handover); published page, ledger and facts.md done",
@@ -27,9 +28,9 @@
   "CRM development: moved to account A (done 1 Dec)",
   "sensitive handovers (b.factory at 53% context, maestro.b): Dinis starts them"
  ],
- "waiting_on_dinis": "blackhat.b: type the source go-ahead in its session (web.archive.org copies; optionally one headless visit); b.factory: \"push fde6e30\" (Pages for Site__Agent__Maestro__Claude__6) and the address; reviews.b: yes to its five outreach drafts and how he knows each person; book-marketing.b: four decisions; fulfilment.b: print specs and the Bookvault API key as a network secret; sales.b: currency and prices; support.b: counsel and seller details; storefronts.b and commerce.b: the Playground frame and Stripe test mode; b.showreel: the video-v1 release; b.social: workflow trigger or retry; higgsfield.b: seal 556k0zqh keys; dev@PrompTugal 6 Nov: 4 held commits",
+ "waiting_on_dinis": "b.factory: \"push 62bce3d\" (browser bridge) and dev-safe off for the archive.b rewrite; archive.b: its plan's nine decisions; bridge.b: where Fix the Page's source lives; blackhat.b: source route (a connected computer or saved pages; the Internet Archive refuses cloud addresses); services: yes or no to the cloneable review cells and the decisions in briefs/2026-12-03-cloneable-service-cells.md, and whether B's agents move under conductors; reviews.b: its five drafts; book-marketing.b: four decisions; fulfilment.b: print specs and the Bookvault key; commerce decisions unchanged",
  "handovers": "protocol v1; 27 Nov: b.stories session 1 to 2, the old session committed the new key signed with its own (8933739), no override needed (learnings.md)",
- "other_maestros": "A: last row 1 Dec 12:15 UTC; C: last row 2 Dec 18:50 UTC; D: silent since 24 Nov; F: active all night (new cells, repositories renamed); the maestros' rows now live in PrompTugal__News__Website__WebSumit-Edition",
+ "other_maestros": "cl-8.maestro: new on 3 Dec and very active (governance agents, account-check.mjs, onboarding second story); synced via outbox note fa078eb. F: active (iOS developer started, web archive sources to follow). A: last row 1 Dec. C: last row 2 Dec 18:50. D: silent since 24 Nov",
  "feeds": {
   "decisions": "decisions.json",
   "ideas": "ideas.json"
