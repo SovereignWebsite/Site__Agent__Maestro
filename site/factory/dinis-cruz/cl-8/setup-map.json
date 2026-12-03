@@ -1,6 +1,6 @@
 {
  "about": "cl-8's central map: for each agent, its own role repository (where it pushes everything), the repositories its work needs, its cell, its environment and its setup. Kept by cl-8.maestro. Each agent keeps the same entry as setup.json in its own area in its agent repository; this is the copy. Rule from Dinis, 3 Dec ~14:53 UTC (setup-map.md).",
- "updated": "2026-12-03T15:40Z",
+ "updated": "2026-12-03T15:46Z",
  "account": "cl-8 (core account: no __Claude__8 repositories)",
  "agents": [
   {
@@ -261,7 +261,7 @@
   },
   {
    "agent": "cl-8.aws.iam@dinis",
-   "session": "session_015gaHdaUWntkFBAo8h7sovE",
+   "session": "session_015gaHdbWfJ2e3YLUoTYnbHz",
    "agent_repo": {
     "repo": "SovereignWebsite/Site__Agent__AWS",
     "access": "push",
@@ -296,10 +296,11 @@
     "area: agent.json, now.md, role.md, restart.md, setup.json (this entry), index entry",
     "JML joiner: jml.json and jml.txt"
    ],
-   "status": "first session: saving state; successor session_015gaHdaUWntkFBAo8h7sovE started 15:37 UTC (one refresh only)",
-   "note": "refused push attach in the first session; refreshed at Dinis's word in cl-8.conductor.aws's session (~15:35 UTC: \"yes, start the fresh iam session now\"), source_url Site__Platform__AWS, home Site__Agent__AWS to attach, key cl-8.aws.iam-2. Signed record: Site__Agent__Decisions records/2026-12-03__aws-iam-push-platform-aws.json (cec03a8)",
+   "status": "(3) started ~15:45 UTC by cl-8.conductor.aws with Site__Agent__AWS as source_url; first prompt carries the whole setup to run without a \"go\" (the one-go test)",
+   "note": "Dinis, cl-8.conductor.aws's session ~15:44 UTC: \"The first repo should always be the agent repo ... figure out if you can do it from one go ... the agent starts and goes into a place where it's ready to do work automatically without me doing anything.\" (2) archived, nothing unpushed.",
    "previous_sessions": [
-    "session_015gaHdcGPLcxEsmA31PCVLd"
+    "session_015gaHdcGPLcxEsmA31PCVLd",
+    "session_015gaHdaUWntkFBAo8h7sovE"
    ]
   },
   {
