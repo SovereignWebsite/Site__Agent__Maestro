@@ -1,6 +1,6 @@
 {
  "about": "cl-8's central map: for each agent, its own role repository (where it pushes everything), the repositories its work needs, its cell, its environment and its setup. Kept by cl-8.maestro. Each agent keeps the same entry as setup.json in its own area in its agent repository; this is the copy. Rule from Dinis, 3 Dec ~14:53 UTC (setup-map.md).",
- "updated": "2026-12-03T18:38Z",
+ "updated": "2026-12-03T18:53Z",
  "account": "cl-8 (core account: no __Claude__8 repositories)",
  "agents": [
   {
@@ -620,6 +620,38 @@
    ],
    "status": "started ~18:38 UTC, agent repository attached at creation",
    "note": "Context: Site__Agent__Conductor site/factory/dinis-cruz/cl-1/conductor.crm/decisions/google-in-the-crm.md. Works alongside cl-8.conductor.crm where the two meet. Connectors, Google sign-in, tokens and sending mail are one-way doors and stay with Dinis. First work: ask Dinis what he wants from the cell first."
+  },
+  {
+   "agent": "cl-8.conductor.tools@dinis",
+   "session": "session_015gaHddQeT7QWt6cZ5W8Lpa",
+   "agent_repo": {
+    "repo": "SovereignWebsite/Site__Agent__Conductor",
+    "access": "push",
+    "area": "site/factory/dinis-cruz/cl-8/tools/",
+    "why": "the agent's own role repository: everything it does is pushed here"
+   },
+   "needs": [
+    {
+     "repo": "AgentiCCells/AgentiCCells__Site__Video-Recorder",
+     "access": "push",
+     "why": "the Video Recorder's own site (first focus)"
+    },
+    {
+     "repo": "AgentiCCells/AgentiCCells__Site__Tools",
+     "access": "push",
+     "why": "the tools hub"
+    },
+    {
+     "repo": "AgentiCCells/AgentiCCells__Site__Image-Tools",
+     "access": "read",
+     "why": "a sibling tools site"
+    }
+   ],
+   "cell": "Tools",
+   "started_by": "cl-8.maestro@dinis at Dinis's words in its session (~18:45 UTC: a cell for the tools at dev.tools.sgraph.ai; the Video Recorder first)",
+   "brief": "https://github.com/SovereignWebsite/Site__Agent__Maestro/blob/dev/site/factory/dinis-cruz/cl-8/briefs/cl-8.conductor.tools.md",
+   "status": "started 18:51 UTC, agent repository attached at creation",
+   "note": "Upstream the-cyber-boardroom/SGraph-AI__Tools returned 403 here and is not in list_repos. No cell repository exists yet: the conductor proposes a name to Dinis."
   }
  ],
  "cells": {

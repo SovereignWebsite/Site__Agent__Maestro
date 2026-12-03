@@ -37,3 +37,4 @@ So, for every agent:
 | cl-8.counsel@dinis | Site__Agent__Counsel | Site__Agent__Decisions (read) | account (governance) | started ~15:47 UTC by cl-8.conductor.account, agent repository attached at creation |
 | cl-8.conductor.crm@dinis | Site__Agent__Conductor | see setup-map.json | CRM | started ~18:38 UTC by cl-8.maestro, agent repository attached at creation |
 | cl-8.conductor.gmail@dinis | Site__Agent__Conductor | see setup-map.json | Gmail | started ~18:38 UTC by cl-8.maestro, agent repository attached at creation |
+| cl-8.conductor.tools@dinis | Site__Agent__Conductor | see setup-map.json | Tools | started 18:51 UTC by cl-8.maestro, agent repository attached at creation; Video Recorder first |
