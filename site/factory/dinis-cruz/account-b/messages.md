@@ -27,6 +27,11 @@ Every message b.maestro sends is listed here: when (UTC), to whom (name and sess
 
 ## 27 Nov 2026
 
+## 3 Dec 2026
+- 00:05 UTC, Dinis in b.maestro's session: "can you look at the sessions we have here on a schedule and see which ones we can stop. We also should have a policy for sessions like the paddle one, that once they do a couple rounds of work, of wakes, if they haven't got any work to do, they should back off all the way to, like, half the time, and then half, eventually once a day, and eventually stop completely." The rule is rules/wake-backoff.md.
+- 00:10 UTC: disabled the b.padel.studio wake (trig_016hQFycNNPjwQvjsK7t82bf) and the b.site.oscar wake (trig_01CQ3KGQw7miWcYrSwym5VHr), both idle on every run for over a day. Moved b.maestro to every 2 hours, with step 3c (the back-off) added to its own wake.
+- 00:10 UTC, to b.padel.studio (https://claude.ai/code/session_01Kw9UwBp4tvtXAT7tuVPFTa) and b.site.oscar (https://claude.ai/code/session_01Kw9UwEVYWcv1JsnLSGxUVK), by send_message: their wakes are off under the rule; they still work when messaged; re-enabling needs Dinis's word.
+
 ## 2 Dec 2026
 - 19:26 UTC, to reviews.b, by send_message: its sealed key for vault oe8q4wo2 opened with my key and is in my key store. It may delete its sealed copy.
 - 19:23 UTC, from publishing.b (https://claude.ai/code/session_01Kw9UwDVevvfB7mgBtNzMcU): set up. Its key is on IaC dev at c17bf36 (sha256:c9b8aa885bdf2a5a) and CI passed. Its publishing options note is with book-marketing.b; it cannot commit it until it has a policy entry, which it has asked conductor.b to propose. All ten agents started tonight are now set up.
