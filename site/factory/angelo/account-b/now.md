@@ -1,6 +1,8 @@
-# Account B now (1 Dec 2026, 15:00 UTC)
+# Account B now (3 Dec 2026, 21:00 UTC)
 
 ## State
+
+**Title:** 🟢 ⏳ 🎼 g.maestro@account-b.angelo (healthy; waiting on an agent: the CRM's keeper, for SovereignWebsite/Site__Tool__CRM#1 and #2). Title model per CLAUDE.md, 3 Dec.
 
 Live on dev; the Maestro site has deployed cleanly (last 30 runs all succeeded). Working through angelo's backlog triage with him, one row at a time.
 
