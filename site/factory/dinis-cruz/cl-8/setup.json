@@ -12,6 +12,11 @@
    "repo": "SovereignWebsite/Site__Agent__Maestro__Claude__4",
    "access": "read",
    "why": "cl-4's notes, cells and lessons"
+  },
+  {
+   "repo": "SovereignWebsite/Site__Agent__Conductor",
+   "access": "push",
+   "why": "CLAUDE.md rules for conductors at Dinis's word (4539d38); key published there (ffff7af)"
   }
  ],
  "cell": "none (maestro)",
