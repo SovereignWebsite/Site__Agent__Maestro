@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-03T15:48Z",
+ "updated": "2026-12-03T18:38Z",
  "account": "cl-8",
  "sessions": [
   {
@@ -217,6 +217,34 @@
     "SovereignWebsite/Site__Agent__Counsel (home)"
    ],
    "work": "governance: counsel"
+  },
+  {
+   "id": "session_015gaHdcZVV6eJMcbsqMd5rM",
+   "url": "https://claude.ai/code/session_015gaHdcZVV6eJMcbsqMd5rM",
+   "title": "🟣 🧭 cl-8.conductor.crm@dinis",
+   "agent": "cl-8.conductor.crm@dinis",
+   "status": "started",
+   "started_by": "cl-8.maestro@dinis",
+   "started_at": "2026-12-03T18:38Z",
+   "model": "claude-opus-5-5",
+   "repositories": [
+    "SovereignWebsite/Site__Agent__Conductor (home)"
+   ],
+   "work": "CRM cell"
+  },
+  {
+   "id": "session_015gaHdePq8A4TsnZ8vE948w",
+   "url": "https://claude.ai/code/session_015gaHdePq8A4TsnZ8vE948w",
+   "title": "🟣 🧭 cl-8.conductor.gmail@dinis",
+   "agent": "cl-8.conductor.gmail@dinis",
+   "status": "started",
+   "started_by": "cl-8.maestro@dinis",
+   "started_at": "2026-12-03T18:38Z",
+   "model": "claude-opus-5-5",
+   "repositories": [
+    "SovereignWebsite/Site__Agent__Conductor (home)"
+   ],
+   "work": "Gmail cell"
   }
  ],
  "scheduled_tasks": []
