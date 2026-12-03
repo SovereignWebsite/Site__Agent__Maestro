@@ -15,3 +15,9 @@
 13. (3 Dec) Attaching the agent repository at creation (create_session source_url) worked: cl-8.conductor.aws set itself up with no refusal, and its own add_repo for three more repositories with push succeeded, without Dinis speaking first. The three agents started without it were all refused. Start every agent this way.
 14. (3 Dec, Dinis ~14:58 UTC) The maestro starts only conductors; conductors start the sessions in their area and cells; the maestro talks to Dinis, conductors and governance only (newsroom articles of 1 and 2 Dec). Read the structure articles before acting, not after. Also: the web-fetch helper could not resolve newsroom.sgit.ai, but curl from this session could; try curl before calling a site unreachable.
 15. (3 Dec, Dinis ~14:58 UTC, relayed by cl-8.conductor.aws) No take-over between accounts: agents on several accounts work on the same repositories at the same time, some maxed out, some continuing. So repositories must stay in sync: pull before work, small commits, never force-push, say in the repository who is on what. Replace hand-over wording with joining and collaborating.
+
+16. **A refused attach: signed record first, then a refresh, unless it loops (Dinis, in my session, ~15:34 UTC).** He asked whether a session refresh would fix cl-8.aws.iam's refused push to Site__Platform__AWS: "and if ... doesn't work, then a session refresh should work, right?", then "unless it is stuck on a loop and then we need to look at it". The order is:
+    1. a signed cl-8.decisions record;
+    2. if that is refused, a successor started by the agent's conductor, with the refused repository as source_url and the home attached afterwards, the old session saving its state first (no take-over);
+    3. if the same refusal comes back again, stop. Write a second story and look at the cause before any further try.
+
