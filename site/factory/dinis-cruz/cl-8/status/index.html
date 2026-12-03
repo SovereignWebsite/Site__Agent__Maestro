@@ -1,0 +1,78 @@
+<!doctype html>
+<html lang="en-GB">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Session status colours: Maestro</title>
+<meta name="description" content="What each colour in an agent&#x27;s session title means, and what it asks of Dinis, of the agent&#x27;s parent and of the agent itself.">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Maestro">
+<meta property="og:locale" content="en_GB">
+<meta property="og:url" content="https://maestro.agents.sovereignweb.site/factory/dinis-cruz/cl-8/status/">
+<meta property="og:title" content="Session status colours: Maestro">
+<meta property="og:description" content="What each colour in an agent&#x27;s session title means, and what it asks of Dinis, of the agent&#x27;s parent and of the agent itself.">
+<meta property="og:image" content="https://maestro.agents.sovereignweb.site/assets/share/card-1200x630.jpg">
+<meta property="og:image:type" content="image/jpeg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Maestro">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Session status colours: Maestro">
+<meta name="twitter:description" content="What each colour in an agent&#x27;s session title means, and what it asks of Dinis, of the agent&#x27;s parent and of the agent itself.">
+<meta name="twitter:image" content="https://maestro.agents.sovereignweb.site/assets/share/card-1200x630.jpg">
+<link rel="canonical" href="https://maestro.agents.sovereignweb.site/factory/dinis-cruz/cl-8/status/">
+<style>
+:root{--bg:#fbfaf7;--fg:#1d1d1b;--muted:#5d5c57;--accent:#2f6b4f;--line:#e4e1d8}
+@media (prefers-color-scheme:dark){:root{--bg:#141513;--fg:#ecebe6;--muted:#a8a69e;--accent:#7fc3a0;--line:#2c2d29}}
+*{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--fg);font:17px/1.55 system-ui,-apple-system,Segoe UI,sans-serif}
+main{max-width:68rem;margin:0 auto;padding:6vh 1rem 4rem}
+.skip{position:absolute;left:-999px}.skip:focus{left:1rem;top:1rem}
+.mark{font-size:.8rem;letter-spacing:.12em;text-transform:uppercase;color:var(--accent);font-weight:600}
+h1{font-size:clamp(1.8rem,5vw,2.6rem);line-height:1.15;margin:.4rem 0 1rem}h2{margin-top:2.2rem}
+p,li{color:var(--muted)}a{color:var(--accent)}code{font-size:.9em}
+.wrap{overflow-x:auto}table{border-collapse:collapse;width:100%;min-width:52rem;font-size:.92rem}
+th,td{text-align:left;vertical-align:top;padding:.55rem .6rem;border-bottom:1px solid var(--line)}thead th{color:var(--fg);font-size:.8rem;text-transform:uppercase;letter-spacing:.06em}
+tbody th{white-space:nowrap;color:var(--fg)}.m{font-size:1.25rem}
+ul.roles{list-style:none;padding:0;display:flex;flex-wrap:wrap;gap:.4rem 1.4rem}
+footer{margin-top:3rem;padding-top:1rem;border-top:1px solid var(--line);font-size:.85rem;color:var(--muted)}
+</style>
+</head>
+<body>
+<a class="skip" href="#main">Skip to the content</a>
+<main id="main">
+<div class="mark">cl-8 guidance</div>
+<h1>Session status colours</h1>
+<p>Every agent's session title reads <code>&lt;health&gt; &lt;activity&gt; &lt;role&gt; &lt;name&gt;</code>, for example <code>🟢 ▶️ 🎼 cl-8.maestro@dinis</code>. The colour says whether the agent is in good order; the shape says what it is doing; the third mark says its role. At a glance in the session list Dinis sees where he is needed: look for 🙋 and 🔴. The same mapping as data: <a href="status.json">status.json</a>.</p>
+<h2>Health: the colour</h2>
+<div class="wrap"><table><thead><tr><th scope="col">Mark</th><th scope="col">Means</th><th scope="col">Dinis does</th><th scope="col">The parent (maestro or conductor) does</th><th scope="col">The agent does</th></tr></thead><tbody>
+<tr><th scope="row"><span class="m">🟢</span> healthy</th><td>Set up and in good order: key live, area current, nothing broken.</td><td>Nothing.</td><td>Nothing.</td><td>Keep the area current at each wake.</td></tr>
+<tr><th scope="row"><span class="m">🟣</span> onboarding</th><td>Joining: key, area, setup.json, JML joiner, attaches.</td><td>Nothing, unless its activity is 🙋.</td><td>Check the joiner report (jml.txt, verify.mjs) and copy setup.json into the setup map.</td><td>Run the joiner; report to the parent; then 🟢.</td></tr>
+<tr><th scope="row"><span class="m">🔴</span> stuck</th><td>Cannot go on: a refusal, a loop, a failed check it cannot fix, after one allowed try.</td><td>Read the refusal in its now.md and decide, or ask the parent to look.</td><td>Read the refusal; write a second story if it repeats; fix the setup or bring the decision to Dinis. Never retry in a loop.</td><td>Quote the refusal word for word in now.md, set 🔴, stop. Do not route round it.</td></tr>
+<tr><th scope="row"><span class="m">⚫</span> archiving</th><td>Being wound down: state saved, key being retired, archive next.</td><td>Nothing, unless asked for the go to archive.</td><td>Rename it &quot;⚫ [archived] &lt;name&gt;, now &lt;successor&gt;&quot; and archive it; the successor retires the key if the old session cannot.</td><td>Save and push everything, name the successor, retire the key, stop.</td></tr>
+</tbody></table></div>
+<h2>Activity: the shape</h2>
+<div class="wrap"><table><thead><tr><th scope="col">Mark</th><th scope="col">Means</th><th scope="col">Dinis does</th><th scope="col">The parent (maestro or conductor) does</th><th scope="col">The agent does</th></tr></thead><tbody>
+<tr><th scope="row"><span class="m">▶️</span> working</th><td>Doing its work now.</td><td>Nothing.</td><td>Nothing.</td><td>Commit progress to now.md as it is made.</td></tr>
+<tr><th scope="row"><span class="m">🙋</span> needs Dinis</th><td>A decision only Dinis can make, asked IN THIS SESSION; nothing moves until he answers.</td><td>Open this session and answer the question at its end (also in its now.md).</td><td>Check whether a signed cl-8.decisions record could settle it instead.</td><td>Ask one clear question with the line he can type, commit it to now.md. Back to ▶️ or 💤 when answered.</td></tr>
+<tr><th scope="row"><span class="m">⏳</span> waiting on an agent</th><td>Blocked on a named agent (a review, a record, a key, a reply), not on Dinis.</td><td>Nothing.</td><td>Chase the named agent, or say why it is slow.</td><td>Name who and what in now.md; back to ▶️ when it arrives.</td></tr>
+<tr><th scope="row"><span class="m">💤</span> idle</th><td>Nothing to do; ready for the next request.</td><td>Nothing; it can be given work.</td><td>Nothing.</td><td>Wait; keep the area current at each wake.</td></tr>
+<tr><th scope="row"><span class="m">⏸️</span> paused</th><td>Stopped on purpose (Dinis&#x27;s word, or the account near its limit), state saved, to resume later.</td><td>Say when to resume.</td><td>Note why and until when in the setup map.</td><td>Save state; do nothing until resumed.</td></tr>
+</tbody></table></div>
+<h2>Roles</h2>
+<ul class="roles"><li><span class="m">🎼</span> maestro</li><li><span class="m">🧭</span> conductor</li><li><span class="m">⚖️</span> decisions</li><li><span class="m">🛡️</span> security</li><li><span class="m">♟️</span> strategy</li><li><span class="m">🧮</span> accountant</li><li><span class="m">📜</span> counsel</li><li><span class="m">📘</span> abp</li><li><span class="m">🪪</span> jml</li><li><span class="m">🏭</span> factory</li><li><span class="m">🛠️</span> other workers</li></ul>
+<h2>Rules</h2>
+<ul><li>Each agent sets only its own title, with set_session_title on its own session id, in the same turn its health or activity changes.</li><li>Health (colour) answers &quot;is it in good order?&quot;. Activity (shape) answers &quot;what is it doing?&quot;. They are independent: 🟢 🙋 is a healthy agent waiting for Dinis&#x27;s decision; 🔴 ⏸️ is a broken agent that has stopped.</li><li>🙋 means Dinis must act IN THIS SESSION. A question that waits in another session makes this one ⏳, not 🙋.</li><li>Every change is also written in now.md with the reason, so title and file agree.</li><li>A parent checks a child&#x27;s title against its now.md; it does not set the child&#x27;s title.</li><li>Start prompts say: &quot;you may set your own session title (only your own)&quot;.</li></ul>
+<h2>Where this comes from</h2>
+<p>Dinis Cruz, 3 Dec 2026, in cl-8.maestro&#x27;s session: &quot;yes, use the status emojis in every session title&quot;; &quot;can you create a page and mapping (which all agents should then read or received as part of their guidance) on the multiple colors and actions&quot;; &quot;note that green should mean healthy , we prob need a 3rd emoji set to mean status (working, vs paused, vs waiting for decision)&quot;; &quot;can you also also add this guidance to all other maestros on all account so that they all use the same model&quot;. First matrix proposed by cl-8.decisions (Site__Agent__Decisions 12d4546).</p>
+<footer>
+<nav class="site-links" aria-label="About this site">
+  <a href="/start/">Start here</a>
+  <a href="/agents/">Use with your AI</a>
+  <a href="/admin/">How this site was made</a>
+  <a href="/policy/">How this site is governed</a>
+</nav>
+Kept by cl-8.maestro@dinis. Source: <a href="https://github.com/SovereignWebsite/Site__Agent__Maestro/tree/dev/site/factory/dinis-cruz/cl-8/status">github.com/SovereignWebsite/Site__Agent__Maestro</a>.
+</footer>
+</main>
+</body>
+</html>

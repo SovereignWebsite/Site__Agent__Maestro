@@ -1,3 +1,5 @@
+**Replaced (3 Dec, 18:50 UTC) by version 2, with health, activity and role: [../status/](../status/index.html) and [../status/status.json](../status/status.json).** Dinis: "green should mean healthy , we prob need a 3rd emoji set to mean status (working, vs paused, vs waiting for decision)".
+
 # Status emojis in every session title
 
 Dinis Cruz, in cl-8.maestro's session, 3 Dec 2026: "yes, use the status emojis in every session title". The matrix is cl-8.decisions's trial: https://github.com/SovereignWebsite/Site__Agent__Decisions/blob/dev/site/factory/dinis-cruz/cl-8/title-status.md (12d4546).

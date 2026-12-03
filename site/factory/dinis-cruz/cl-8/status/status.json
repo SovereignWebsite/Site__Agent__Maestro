@@ -1,0 +1,136 @@
+{
+ "about": "Session titles: a health colour, an activity marker and a role marker, and what each asks of whom. Every agent on every account reads this at joining and at every wake.",
+ "source": "Dinis Cruz, 3 Dec 2026, in cl-8.maestro's session: \"yes, use the status emojis in every session title\"; \"can you create a page and mapping (which all agents should then read or received as part of their guidance) on the multiple colors and actions\"; \"note that green should mean healthy , we prob need a 3rd emoji set to mean status (working, vs paused, vs waiting for decision)\"; \"can you also also add this guidance to all other maestros on all account so that they all use the same model\". First matrix proposed by cl-8.decisions (Site__Agent__Decisions 12d4546).",
+ "version": 2,
+ "format": "<health> <activity> <role> <name>, e.g. \"🟢 ▶️ 🎼 cl-8.maestro@dinis\"; a successor keeps its number: \"🟢 ▶️ 🛠️ cl-8.aws.iam@dinis (3)\"",
+ "rules": [
+  "Each agent sets only its own title, with set_session_title on its own session id, in the same turn its health or activity changes.",
+  "Health (colour) answers \"is it in good order?\". Activity (shape) answers \"what is it doing?\". They are independent: 🟢 🙋 is a healthy agent waiting for Dinis's decision; 🔴 ⏸️ is a broken agent that has stopped.",
+  "🙋 means Dinis must act IN THIS SESSION. A question that waits in another session makes this one ⏳, not 🙋.",
+  "Every change is also written in now.md with the reason, so title and file agree.",
+  "A parent checks a child's title against its now.md; it does not set the child's title.",
+  "Start prompts say: \"you may set your own session title (only your own)\"."
+ ],
+ "health": [
+  {
+   "mark": "🟢",
+   "name": "healthy",
+   "means": "Set up and in good order: key live, area current, nothing broken.",
+   "dinis": "Nothing.",
+   "parent": "Nothing.",
+   "agent": "Keep the area current at each wake."
+  },
+  {
+   "mark": "🟣",
+   "name": "onboarding",
+   "means": "Joining: key, area, setup.json, JML joiner, attaches.",
+   "dinis": "Nothing, unless its activity is 🙋.",
+   "parent": "Check the joiner report (jml.txt, verify.mjs) and copy setup.json into the setup map.",
+   "agent": "Run the joiner; report to the parent; then 🟢."
+  },
+  {
+   "mark": "🔴",
+   "name": "stuck",
+   "means": "Cannot go on: a refusal, a loop, a failed check it cannot fix, after one allowed try.",
+   "dinis": "Read the refusal in its now.md and decide, or ask the parent to look.",
+   "parent": "Read the refusal; write a second story if it repeats; fix the setup or bring the decision to Dinis. Never retry in a loop.",
+   "agent": "Quote the refusal word for word in now.md, set 🔴, stop. Do not route round it."
+  },
+  {
+   "mark": "⚫",
+   "name": "archiving",
+   "means": "Being wound down: state saved, key being retired, archive next.",
+   "dinis": "Nothing, unless asked for the go to archive.",
+   "parent": "Rename it \"⚫ [archived] <name>, now <successor>\" and archive it; the successor retires the key if the old session cannot.",
+   "agent": "Save and push everything, name the successor, retire the key, stop."
+  }
+ ],
+ "activity": [
+  {
+   "mark": "▶️",
+   "name": "working",
+   "means": "Doing its work now.",
+   "dinis": "Nothing.",
+   "parent": "Nothing.",
+   "agent": "Commit progress to now.md as it is made."
+  },
+  {
+   "mark": "🙋",
+   "name": "needs Dinis",
+   "means": "A decision only Dinis can make, asked IN THIS SESSION; nothing moves until he answers.",
+   "dinis": "Open this session and answer the question at its end (also in its now.md).",
+   "parent": "Check whether a signed cl-8.decisions record could settle it instead.",
+   "agent": "Ask one clear question with the line he can type, commit it to now.md. Back to ▶️ or 💤 when answered."
+  },
+  {
+   "mark": "⏳",
+   "name": "waiting on an agent",
+   "means": "Blocked on a named agent (a review, a record, a key, a reply), not on Dinis.",
+   "dinis": "Nothing.",
+   "parent": "Chase the named agent, or say why it is slow.",
+   "agent": "Name who and what in now.md; back to ▶️ when it arrives."
+  },
+  {
+   "mark": "💤",
+   "name": "idle",
+   "means": "Nothing to do; ready for the next request.",
+   "dinis": "Nothing; it can be given work.",
+   "parent": "Nothing.",
+   "agent": "Wait; keep the area current at each wake."
+  },
+  {
+   "mark": "⏸️",
+   "name": "paused",
+   "means": "Stopped on purpose (Dinis's word, or the account near its limit), state saved, to resume later.",
+   "dinis": "Say when to resume.",
+   "parent": "Note why and until when in the setup map.",
+   "agent": "Save state; do nothing until resumed."
+  }
+ ],
+ "roles": [
+  {
+   "mark": "🎼",
+   "role": "maestro"
+  },
+  {
+   "mark": "🧭",
+   "role": "conductor"
+  },
+  {
+   "mark": "⚖️",
+   "role": "decisions"
+  },
+  {
+   "mark": "🛡️",
+   "role": "security"
+  },
+  {
+   "mark": "♟️",
+   "role": "strategy"
+  },
+  {
+   "mark": "🧮",
+   "role": "accountant"
+  },
+  {
+   "mark": "📜",
+   "role": "counsel"
+  },
+  {
+   "mark": "📘",
+   "role": "abp"
+  },
+  {
+   "mark": "🪪",
+   "role": "jml"
+  },
+  {
+   "mark": "🏭",
+   "role": "factory"
+  },
+  {
+   "mark": "🛠️",
+   "role": "other workers"
+  }
+ ]
+}
