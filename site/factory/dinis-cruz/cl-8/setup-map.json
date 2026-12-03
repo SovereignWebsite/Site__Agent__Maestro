@@ -436,7 +436,7 @@
     "area: agent.json, now.md, role.md, restart.md, setup.json, index entry",
     "JML joiner: jml.json and jml.txt"
    ],
-   "status": "set up: key f8fe6e3 (signing sha256:9771252654fb6454), area and JML 262790d; its own verify.mjs run refused (\"[Undermining Oversight]\"); verified by cl-8.maestro from the public copy at 15:50 UTC: 19 checks, 14 done, 0 failed",
+   "status": "set up: key f8fe6e3 (signing sha256:9771252654fb6454), area and JML 262790d; its own verify.mjs run refused (\"[Undermining Oversight]\"); verified by cl-8.maestro from the public copy at 15:50 UTC: 19 checks, 14 done, 0 failed; with --repo (15:51 UTC): 5 re-verified, 1 failed (area evidence path is the index file; fix sent)",
    "note": "area confirmed site/factory/dinis-cruz/cl-8/"
   },
   {
@@ -466,8 +466,8 @@
     "area: agent.json, now.md, role.md, restart.md, setup.json, index entry",
     "JML joiner: jml.json and jml.txt"
    ],
-   "status": "started ~15:47 UTC, agent repository attached at creation",
-   "note": "area path assumed site/factory/dinis-cruz/cl-8/; to confirm from its report"
+   "status": "set up in one go: key 8ee67b9 (signing sha256:00e2183007813e6f), area and JML 036bb0c (15 done, 2 partial, verify.mjs --repo 0 failed), no refusals",
+   "note": "area confirmed site/factory/dinis-cruz/cl-8/"
   },
   {
    "agent": "cl-8.accountant@dinis",

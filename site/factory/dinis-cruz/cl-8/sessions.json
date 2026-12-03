@@ -171,7 +171,7 @@
    "url": "https://claude.ai/code/session_015gaHddcx8PKamMQtxSQBJJ",
    "title": "cl-8.security@dinis",
    "agent": "cl-8.security@dinis",
-   "status": "set up: key f8fe6e3 (signing sha256:9771252654fb6454), area and JML 262790d; its own verify.mjs run refused (\"[Undermining Oversight]\"); verified by cl-8.maestro from the public copy at 15:50 UTC: 19 checks, 14 done, 0 failed",
+   "status": "set up: key f8fe6e3 (signing sha256:9771252654fb6454), area and JML 262790d; its own verify.mjs run refused (\"[Undermining Oversight]\"); verified by cl-8.maestro from the public copy at 15:50 UTC: 19 checks, 14 done, 0 failed; with --repo (15:51 UTC): 5 re-verified, 1 failed (area evidence path is the index file; fix sent)",
    "started_by": "cl-8.conductor.account@dinis",
    "started_at": "2026-12-03T15:47Z",
    "repositories": [
@@ -184,7 +184,7 @@
    "url": "https://claude.ai/code/session_015gaHdegf9H28BaMyWdBy8s",
    "title": "cl-8.strategy@dinis",
    "agent": "cl-8.strategy@dinis",
-   "status": "started",
+   "status": "set up in one go: key 8ee67b9 (signing sha256:00e2183007813e6f), area and JML 036bb0c (15 done, 2 partial, verify.mjs --repo 0 failed), no refusals",
    "started_by": "cl-8.conductor.account@dinis",
    "started_at": "2026-12-03T15:47Z",
    "repositories": [
