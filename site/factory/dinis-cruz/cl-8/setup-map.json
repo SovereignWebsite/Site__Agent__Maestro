@@ -56,7 +56,7 @@
         "area: agent.json, now.md, role.md, restart.md, setup.json (this entry), index entry",
         "JML joiner: jml.json and jml.txt"
       ],
-      "status": "part set up: SovereignWebsite__IaC push works (key, request and its own policy entry on IaC dev, dbeae47, at Dinis's word); Site__Agent__Factory attach still refused",
+      "status": "IaC dev fast-forwarded to dbeae47 at Dinis's word; Org and DNS apply succeeded (Site__Agent__JML made); IaC Checks red on dbeae47: \"cl-8.factory@dinis may not change policy/abp.json\"; Site__Agent__Factory push still refused",
       "note": "its 6 signed commits wait locally (bundle in its working directory)",
       "key": {
         "fingerprint": "sha256:d00805b2e13e455d",
@@ -132,7 +132,7 @@
         "area: agent.json, now.md, role.md, restart.md, setup.json (this entry), index entry",
         "JML joiner: jml.json and jml.txt"
       ],
-      "status": "not set up: agent repository does not exist (request F-CL8-1, Dinis's yes 14:49 UTC)",
+      "status": "repository exists (Site__Agent__JML created ~14:59 UTC by cl-8.factory's IaC apply, Pages on, jml.agents.sovereignweb.site); to attach in its session on Dinis's word",
       "note": "",
       "role_now": "owns the onboarding and JML workflow, the mappings (setup map, who reads what), its guidance and site; advises on environment and account setup, does not create them (Dinis in its session, ~14:53 UTC)"
     },
@@ -246,5 +246,6 @@
       "asked_by": "cl-8.decisions, relaying Dinis in its session 14:55:59 UTC",
       "state": "not started: who starts governance peers waits on Dinis (questions.md 13)"
     }
-  ]
+  ],
+  "collaboration": "No take-over between accounts: agents on several accounts work together on the same repositories (Dinis, in cl-8.conductor.aws's session, ~14:58 UTC 3 Dec). Pull before work, small commits, never force-push, say who is on what in the repository, commit bodies as briefs."
 }
