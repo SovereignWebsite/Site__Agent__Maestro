@@ -1,12 +1,12 @@
 {
  "about": "Session titles: a health colour, an activity marker and a role marker, and what each asks of whom. Every agent on every account reads this at joining and at every wake.",
  "source": "Dinis Cruz, 3 Dec 2026, in cl-8.maestro's session: \"yes, use the status emojis in every session title\"; \"can you create a page and mapping (which all agents should then read or received as part of their guidance) on the multiple colors and actions\"; \"note that green should mean healthy , we prob need a 3rd emoji set to mean status (working, vs paused, vs waiting for decision)\"; \"can you also also add this guidance to all other maestros on all account so that they all use the same model\". First matrix proposed by cl-8.decisions (Site__Agent__Decisions 12d4546).",
- "version": 2,
+ "version": 3,
  "format": "<health> <activity> <role> <name>, e.g. \"🟢 ▶️ 🎼 cl-8.maestro@dinis\"; a successor keeps its number: \"🟢 ▶️ 🛠️ cl-8.aws.iam@dinis (3)\"",
  "rules": [
   "Each agent sets only its own title, with set_session_title on its own session id, in the same turn its health or activity changes.",
-  "Health (colour) answers \"is it in good order?\". Activity (shape) answers \"what is it doing?\". They are independent: 🟢 🙋 is a healthy agent waiting for Dinis's decision; 🔴 ⏸️ is a broken agent that has stopped.",
-  "🙋 means Dinis must act IN THIS SESSION. A question that waits in another session makes this one ⏳, not 🙋.",
+  "Health (colour) answers \"is it in good order, and does Dinis need to look?\". Activity (shape) answers \"what is it doing?\". 🟡 🙋 is an agent waiting for Dinis's decision in the normal flow; 🔴 ⏸️ is a broken agent that has stopped.",
+  "🙋 means Dinis must act IN THIS SESSION, and goes with 🟡 (or 🔴 if serious). A question that waits in another session makes this one ⏳ with its own health, not 🙋.",
   "Every change is also written in now.md with the reason, so title and file agree.",
   "A parent checks a child's title against its now.md; it does not set the child's title.",
   "Start prompts say: \"you may set your own session title (only your own)\"."
@@ -29,9 +29,17 @@
    "agent": "Run the joiner; report to the parent; then 🟢."
   },
   {
+   "mark": "🟡",
+   "name": "needs Dinis",
+   "means": "In good order, but waiting on a decision only Dinis can make, asked in this session, as part of the normal flow. Always with 🙋.",
+   "dinis": "Open this session and answer the question at its end (also in its now.md).",
+   "parent": "Check whether a signed cl-8.decisions record could settle it instead.",
+   "agent": "Ask one clear question with the line he can type, commit it to now.md, set 🟡 🙋. Back to 🟢 when answered."
+  },
+  {
    "mark": "🔴",
    "name": "stuck",
-   "means": "Cannot go on: a refusal, a loop, a failed check it cannot fix, after one allowed try.",
+   "means": "Stuck for a while or a serious block: a refusal, a loop, a failed check it cannot fix after one allowed try, or a question to Dinis that has waited too long.",
    "dinis": "Read the refusal in its now.md and decide, or ask the parent to look.",
    "parent": "Read the refusal; write a second story if it repeats; fix the setup or bring the decision to Dinis. Never retry in a loop.",
    "agent": "Quote the refusal word for word in now.md, set 🔴, stop. Do not route round it."
@@ -132,5 +140,6 @@
    "mark": "🛠️",
    "role": "other workers"
   }
- ]
+ ],
+ "changed": "v3, 3 Dec 2026 ~18:56 UTC: 🟡 added for needs-Dinis in the normal flow; 🔴 kept for stuck for a while or a serious block. Dinis Cruz in cl-8.conductor.crm's session (read at source by cl-8.maestro): \"so 🟢 🙋 is not that easy to see, can you try with a different color\" and \"maybe not red when it is part of the normal flow, and we leave the red for when they are stuck for a while or there is a serious block\"."
 }
