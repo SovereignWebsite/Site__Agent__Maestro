@@ -1,6 +1,6 @@
 {
   "about": "cl-8's central map: for each agent, its own role repository (where it pushes everything), the repositories its work needs, its cell, its environment and its setup. Kept by cl-8.maestro. Each agent keeps the same entry as setup.json in its own area in its agent repository; this is the copy. Rule from Dinis, 3 Dec ~14:53 UTC (setup-map.md).",
-  "updated": "2026-12-03T14:53Z",
+  "updated": "2026-12-03T14:54Z",
   "account": "cl-8 (core account: no __Claude__8 repositories)",
   "agents": [
     {
@@ -56,8 +56,12 @@
         "area: agent.json, now.md, role.md, restart.md, setup.json (this entry), index entry",
         "JML joiner: jml.json and jml.txt"
       ],
-      "status": "not set up: no repository attached; add_repo refused",
-      "note": "its 6 signed commits wait locally (bundle in its working directory)"
+      "status": "part set up: SovereignWebsite__IaC attached with push by Dinis; Site__Agent__Factory attach still refused. Branch work/cl-8.factory-jml pushed (key in team/keys.json e1ea9e0; request f24f34d); policy path check refuses: \"Agent cl-8.factory@dinis is not in the policy\"",
+      "note": "its 6 signed commits wait locally (bundle in its working directory)",
+      "key": {
+        "fingerprint": "sha256:d00805b2e13e455d",
+        "signing_fingerprint": "sha256:cfaa6ea8d3f33f62"
+      }
     },
     {
       "agent": "cl-8.decisions@dinis",
@@ -68,7 +72,13 @@
         "area": "site/factory/dinis-cruz/cl-8/",
         "why": "the agent's own role repository: everything it does is pushed here"
       },
-      "needs": [],
+      "needs": [
+        {
+          "repo": "SovereignWebsite/Site__Agent__ABP",
+          "access": "read",
+          "why": "verify.mjs; add_repo (read) refused \"[Unauthorized Access]\", public clone is the way"
+        }
+      ],
       "cell": "Decisions (serves all cells on cl-8)",
       "environment": "Default (personal, cl-8): network unrestricted; variables OPEN_ROUTER_KEY, SG_SEND_ACCESS_TOKEN (names only)",
       "setup": [
@@ -78,8 +88,12 @@
         "area: agent.json, now.md, role.md, restart.md, setup.json (this entry), index entry",
         "JML joiner: jml.json and jml.txt"
       ],
-      "status": "not set up: add_repo and clone refused; Dinis attaching",
-      "note": ""
+      "status": "set up (14:52 UTC): Site__Agent__Decisions attached with push after Dinis spoke in its session; key d33c989; jml done 13/19, partial 4",
+      "note": "",
+      "key": {
+        "fingerprint": "sha256:658cefb2bcb2c7f3",
+        "signing_fingerprint": "sha256:2bba4b9c19446bcb"
+      }
     },
     {
       "agent": "cl-8.jml@dinis",

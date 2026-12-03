@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-03T14:52Z",
+  "updated": "2026-12-03T14:54Z",
   "account": "cl-8",
   "sessions": [
     {
@@ -16,7 +16,7 @@
       "url": "https://claude.ai/code/session_015gaHddopy7Uj8n2ps4xuff",
       "title": "cl-8.factory@dinis",
       "agent": "cl-8.factory@dinis",
-      "status": "blocked: no push, no IaC requests/** rights; F-CL8-1 Site__Agent__JML prepared (Dinis: 'yes, go with Site__Agent__JML', 14:49); direct GitHub org and AWS attempts refused",
+      "status": "part set up: IaC branch work/cl-8.factory-jml; waits on a policy entry and Dinis's merge",
       "started_by": "cl-8.maestro@dinis",
       "started_at": "2026-12-03T14:43Z",
       "model": "claude-opus-5-5",
@@ -31,7 +31,7 @@
       "url": "https://claude.ai/code/session_015gaHdcsm5cEHeD8hpajT8B",
       "title": "cl-8.decisions@dinis",
       "agent": "cl-8.decisions@dinis",
-      "status": "blocked: attach and clone refused; Dinis attaching",
+      "status": "set up: key, area, jml (Site__Agent__Decisions d33c989..d0e9b15)",
       "started_by": "cl-8.maestro@dinis",
       "started_at": "2026-12-03T14:43Z",
       "model": "claude-opus-5-5",

@@ -19,8 +19,8 @@ So, for every agent:
 | Agent | Agent repository (push) | Also needs | Cell | State |
 |---|---|---|---|---|
 | cl-8.maestro@dinis | Site__Agent__Maestro | Site__Agent__Maestro__Claude__4 (read) | none (maestro) | set up: all attached |
-| cl-8.factory@dinis | Site__Agent__Factory | SovereignWebsite__IaC (push) | none (account-wide) | not set up: no repository attached; add_repo refused |
-| cl-8.decisions@dinis | Site__Agent__Decisions | none | Decisions (serves all cells on cl-8) | not set up: add_repo and clone refused; Dinis attaching |
+| cl-8.factory@dinis | Site__Agent__Factory | SovereignWebsite__IaC (push) | none (account-wide) | part: IaC attached by Dinis, request on branch work/cl-8.factory-jml; needs an IaC policy entry and Dinis's merge; Site__Agent__Factory attach refused |
+| cl-8.decisions@dinis | Site__Agent__Decisions | none | Decisions (serves all cells on cl-8) | set up 14:52 UTC once Dinis spoke in its session (key sha256:2bba4b9c19446bcb) |
 | cl-8.jml@dinis | Site__Agent__JML | Site__Agent__ABP (read), Site__Agent__Maestro (read) | none (account-wide) | not set up: agent repository does not exist (request F-CL8-1, Dinis's yes 14:49 UTC) |
 | cl-8.conductor.aws@dinis | Site__Agent__Conductor | Site__Agent__AWS (push), Site__Platform__AWS (push), Site__Platform__AWS__Roles (push), AgileCell__Video__AWS-Debrief-01 (read), AgileCell__Platform__AWS (push) | AWS | agent repository attached at creation; the rest to attach |
 
