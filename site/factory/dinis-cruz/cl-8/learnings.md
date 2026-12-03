@@ -23,3 +23,11 @@
     **Confirmed by Dinis (~15:34 UTC):** "we know this works since there has been tons of sessions that have started with the correct repos attached". A session started with the right repository attached is the proven path, not a guess; my "probably, not certainly" was too cautious. The refresh is the reliable fix, and the loop check stays only as a guard.
 
 17. **A signed decisions record does not satisfy a session's own permission check (3 Dec, 15:37 UTC).** cl-8.conductor.account, holding a verified record carrying Dinis's "yes to all three", was refused create_session for cl-8.abp ("[Destructive or Unwanted Actions]"). The record settles who decided; the permission layer still reads only the owner's words in that session. Until that changes, ask Dinis for one line in the starter's session alongside the record, and say so up front.
+
+18. **A refresh is a leaver step: number, rename, archive (Dinis, 3 Dec, ~15:39 UTC).** He saw "cl-8.aws.iam@dinis" and "cl-8.aws.iam@dinis (2)" side by side in his session list. Keep the number on the successor, which he likes. As soon as the old session has saved state and has no unpushed work:
+    1. rename it "[archived] <title>, now <successor title>";
+    2. archive it, so it leaves the list;
+    3. its key is retired (by the old session before the archive if it can, else by the successor).
+
+    The sequence for starting a session is strict. The one exception is a session that can already commit to its repository.
+
