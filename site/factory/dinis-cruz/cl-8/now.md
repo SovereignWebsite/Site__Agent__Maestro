@@ -1,4 +1,6 @@
-# cl-8.maestro: now (2026-12-03T18:56Z)
+# cl-8.maestro: now (2026-12-03T19:06Z)
+
+- **CRM workers (19:05 UTC, from cl-8.conductor.crm):** cl-8.crm.email set up, all attached, no refusals (Site__Agent__CRM 286a738), now in setup-map.json. cl-8.crm.vault-share joined (key ed82edc, area 25e1303); its setup.json is not at the path I guessed, asked for the link. cl-8.crm.keeper working, not yet joined. All three in sessions.json.
 
 - **Titles v3 (18:56 UTC):** Dinis, in cl-8.conductor.crm's session (read at source): "so 🟢 🙋 is not that easy to see, can you try with a different color" and "maybe not red when it is part of the normal flow, and we leave the red for when they are stuck for a while or there is a serious block". Health 🟡 added: needs Dinis in this session, normal flow, always with 🙋. 🔴 now means stuck for a while or a serious block. status.json version 3, the page and the CLAUDE.md rule updated; sent to every cl-8 agent. My title: "🟡 🙋 🎼" (open questions to Dinis here: account-a's links, cl-8.factory's attach, the cl-8-abp role).
 - **cl-8.conductor.crm started three workers on Dinis's word in its session:** cl-8.crm.keeper (session_015gaHddP7RoPk3QurNh7zcG), cl-8.crm.vault-share (session_015gaHdaHP4ie9ZFmFvBAP2Y), cl-8.crm.email (session_015gaHdbb8gkq5EEmUCCKJVC), each from Site__Agent__CRM as source_url and attaching Site__Tool__CRM with push. Not yet in setup-map.json: the conductor's setup.json entries come first.

@@ -1,6 +1,6 @@
 {
  "about": "cl-8's central map: for each agent, its own role repository (where it pushes everything), the repositories its work needs, its cell, its environment and its setup. Kept by cl-8.maestro. Each agent keeps the same entry as setup.json in its own area in its agent repository; this is the copy. Rule from Dinis, 3 Dec ~14:53 UTC (setup-map.md).",
- "updated": "2026-12-03T18:53Z",
+ "updated": "2026-12-03T19:06Z",
  "account": "cl-8 (core account: no __Claude__8 repositories)",
  "agents": [
   {
@@ -652,6 +652,41 @@
    "brief": "https://github.com/SovereignWebsite/Site__Agent__Maestro/blob/dev/site/factory/dinis-cruz/cl-8/briefs/cl-8.conductor.tools.md",
    "status": "started 18:51 UTC, agent repository attached at creation",
    "note": "Upstream the-cyber-boardroom/SGraph-AI__Tools returned 403 here and is not in list_repos. No cell repository exists yet: the conductor proposes a name to Dinis."
+  },
+  {
+   "agent": "cl-8.crm.email@dinis",
+   "session": "session_015gaHdbb8gkq5EEmUCCKJVC",
+   "agent_repo": {
+    "repo": "SovereignWebsite/Site__Agent__CRM",
+    "access": "push",
+    "area": "site/factory/dinis-cruz/account-cl-8/cl-8.crm.email/",
+    "why": "the CRM agent type's own repository: my key, area and status"
+   },
+   "needs": [
+    {
+     "repo": "SovereignWebsite/Site__Tool__CRM",
+     "access": "push",
+     "why": "the CRM's source; I push only work/crm.email* branches (ABP helper), the keeper lands them. Attached with push, no refusal"
+    },
+    {
+     "repo": "SovereignWebsite/Site__Tool__Google__Gmail",
+     "access": "read",
+     "why": "the Gmail tool whose APIs the CRM sends through; public, read by anonymous clone"
+    }
+   ],
+   "cell": "CRM (cl-8.conductor.crm)",
+   "environment": "the session's environment as started (env_01SXbi2s3vpJYxREyCxBU5em); no secrets used",
+   "setup": [
+    "attach agent_repo and every needs entry with its access",
+    "bash tools/setup-signing.sh cl-8.crm.email@dinis <session> in agent_repo (sgit)",
+    "first commit: site/keys/cl-8.crm.email.json only (7afdb60); same key on Site__Tool__CRM work/crm.email.key (ea95289)",
+    "area: agent.json, now.md, role.md, restart.md, setup.json (this entry), index entry",
+    "JML joiner: jml.json"
+   ],
+   "status": "set up: all attached",
+   "note": "Gmail tool API answers are with Dinis via cl-8.conductor.gmail (Site__Agent__Conductor 24552d2); docs/api is material, not a confirmed contract.",
+   "started_by": "cl-8.conductor.crm@dinis at Dinis's word in its session",
+   "brief": "https://github.com/SovereignWebsite/Site__Agent__CRM/blob/dev/site/factory/dinis-cruz/account-cl-8/cl-8.crm.email/setup.json"
   }
  ],
  "cells": {

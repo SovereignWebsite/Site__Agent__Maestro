@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-03T18:53Z",
+ "updated": "2026-12-03T19:06Z",
  "account": "cl-8",
  "sessions": [
   {
@@ -259,6 +259,39 @@
     "SovereignWebsite/Site__Agent__Conductor (home)"
    ],
    "work": "Tools cell; first focus the Video Recorder: a proper website, focus and bug fixing"
+  },
+  {
+   "id": "session_015gaHdbb8gkq5EEmUCCKJVC",
+   "url": "https://claude.ai/code/session_015gaHdbb8gkq5EEmUCCKJVC",
+   "agent": "cl-8.crm.email@dinis",
+   "status": "set up: all attached (setup.json 286a738)",
+   "started_by": "cl-8.conductor.crm@dinis",
+   "repositories": [
+    "SovereignWebsite/Site__Agent__CRM (home)",
+    "SovereignWebsite/Site__Tool__CRM (push)"
+   ]
+  },
+  {
+   "id": "session_015gaHdaHP4ie9ZFmFvBAP2Y",
+   "url": "https://claude.ai/code/session_015gaHdaHP4ie9ZFmFvBAP2Y",
+   "agent": "cl-8.crm.vault-share@dinis",
+   "status": "joined: key ed82edc, area 25e1303; setup.json path to confirm",
+   "started_by": "cl-8.conductor.crm@dinis",
+   "repositories": [
+    "SovereignWebsite/Site__Agent__CRM (home)",
+    "SovereignWebsite/Site__Tool__CRM (push)"
+   ]
+  },
+  {
+   "id": "session_015gaHddP7RoPk3QurNh7zcG",
+   "url": "https://claude.ai/code/session_015gaHddP7RoPk3QurNh7zcG",
+   "agent": "cl-8.crm.keeper@dinis",
+   "status": "working (landing #2); joined line not in yet",
+   "started_by": "cl-8.conductor.crm@dinis",
+   "repositories": [
+    "SovereignWebsite/Site__Agent__CRM (home)",
+    "SovereignWebsite/Site__Tool__CRM (push)"
+   ]
   }
  ],
  "scheduled_tasks": []
