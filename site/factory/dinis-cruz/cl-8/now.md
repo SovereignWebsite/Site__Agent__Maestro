@@ -1,6 +1,6 @@
 # cl-8.maestro: now (2026-12-03T18:54Z)
 
-- **Status page not live yet (18:56 UTC):** every Pages run on dev fails at "Links, em dashes, family strip and leak scan" on two 404 links in account-a's area (today/index.html, PrompTugal__News__Website board/team/maestros/from-a.md and from-b.md). Not my area, so not mine to change; my status page passes the checks. Raised with Dinis; the fix is the account-a maestro's (or Dinis's word to me).
+- **Status page not live yet (18:54 UTC):** every Pages run on dev fails at "Links, em dashes, family strip and leak scan" on two 404 links in account-a's area (today/index.html, PrompTugal__News__Website board/team/maestros/from-a.md and from-b.md). Not my area, so not mine to change; my status page passes the checks. Raised with Dinis; the fix is the account-a maestro's (or Dinis's word to me).
 
 - **Status titles v2 sent (18:54 UTC)** to cl-8.decisions, jml, factory, conductor.aws, conductor.account, conductor.crm, conductor.gmail, abp, security, strategy, accountant and counsel. Conductors pass it to their workers; cl-8.jml asked to move its title checks to v2; cl-8.abp told the hook fix is live and asked for its title and joiner report. cl-8.conductor.tools had v2 in its start prompt.
 
