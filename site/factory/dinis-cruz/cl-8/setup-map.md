@@ -1,0 +1,29 @@
+# cl-8 setup map: which agent needs which repositories
+
+Updated 2026-12-03T14:53Z. Data: [setup-map.json](setup-map.json). Kept by cl-8.maestro; each agent keeps its own entry as `setup.json` in its area, in its own agent repository.
+
+## The rule (Dinis, ~14:53 UTC 3 Dec 2026, in cl-8.maestro's session)
+
+> "each agent should always have a repo for the agent itself, with the agent role, which is where it pushes everything, and should then have the repo required or mapped by that. So I think we need to have a centralized mapping of this sort of what agent. In fact, it should be on the repo itself, but you should have a copy of it that you also maintain, which is the setup scripts and the setup environment and the setup repos that each agent or each cell and each environment actually needs."
+
+He also noted that "we are still creating new agents without the correct repos" and that this should be "quite big on your onboarding and actually JML workflows too".
+
+So, for every agent:
+1. **Its agent repository**, `Site__Agent__<Role>`, shared across accounts: where it pushes everything (key, area, checklists, work notes).
+2. **The repositories its work needs**, each with push or read: product sites, the cell repository (`AgileCell__<Domain>__<Name>`).
+3. **Its environment and setup**: which cloud environment, which variables (names only), which setup steps.
+4. **Before the session exists:** the starter checks every repository exists and admits the agent; a missing agent repository is requested first. Then the session is created with its agent repository attached (`source_url`), and the rest attached at once.
+
+## Now
+
+| Agent | Agent repository (push) | Also needs | Cell | State |
+|---|---|---|---|---|
+| cl-8.maestro@dinis | Site__Agent__Maestro | Site__Agent__Maestro__Claude__4 (read) | none (maestro) | set up: all attached |
+| cl-8.factory@dinis | Site__Agent__Factory | SovereignWebsite__IaC (push) | none (account-wide) | not set up: no repository attached; add_repo refused |
+| cl-8.decisions@dinis | Site__Agent__Decisions | none | Decisions (serves all cells on cl-8) | not set up: add_repo and clone refused; Dinis attaching |
+| cl-8.jml@dinis | Site__Agent__JML | Site__Agent__ABP (read), Site__Agent__Maestro (read) | none (account-wide) | not set up: agent repository does not exist (request F-CL8-1, Dinis's yes 14:49 UTC) |
+| cl-8.conductor.aws@dinis | Site__Agent__Conductor | Site__Agent__AWS (push), Site__Platform__AWS (push), Site__Platform__AWS__Roles (push), AgileCell__Video__AWS-Debrief-01 (read), AgileCell__Platform__AWS (push) | AWS | agent repository attached at creation; the rest to attach |
+
+## Gaps this map shows
+- Three of five agents started before their repositories were attached; their own attach calls were refused. Creation attaches only one repository (`source_url`), so the others still need attaching in each session.
+- Site__Agent__JML and AgileCell__Platform__AWS do not exist; both wait on a factory that can file IaC requests.
