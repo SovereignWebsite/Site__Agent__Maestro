@@ -28,6 +28,11 @@ Every message b.maestro sends is listed here: when (UTC), to whom (name and sess
 ## 27 Nov 2026
 
 ## 3 Dec 2026
+- 11:03 UTC, session 2s set up on AgileCell__Marketing__Book: publishing.b (77d9d37, sha256:f389411fd93bd624), reviews.b (d66e637, sha256:15c971920f632a54) and bookshops.b (1fec8c8, sha256:7cdc5844cac7a0b7).
+- 11:03 UTC, from b.factory: a Black Hat cell already exists, AgileCell__Event__BlackHat-EU-2026 (blackhat-eu-2026.event.cells.sovereignweb.site), made 1 Dec on account A, keeper cl-1.blackhat-eu. It recommends reuse, and has asked Dinis whether blackhat.b should become its keeper.
+- 11:06 UTC, to reviews.b session 2, by send_message: the oe8q4wo2 key, sealed to its key sha256:15c971920f632a54.
+- 11:06 UTC, to blackhat.b (https://claude.ai/code/session_01Kw9UwEpeTNfWpgWWjXNgmN), by send_message: reuse the existing cell and fill its gaps; do not take over keeping it; publish its key in IaC team/keys.json first.
+- 11:08 UTC, to cl-1.maestro for cl-1.blackhat-eu (account A), by a row in from-b.md (WebSumit-Edition 39aaace94): blackhat.b will reuse their cell; please say what is mapped and what is open. This needed push access to the renamed repository, which add_repo granted.
 - 11:05 UTC, from reviews.b session 1 and publishing.b session 1: each has handed over in full, retitled HANDED OVER, and stopped. Their IaC keys (reviews.b sha256:ee75d2648f798a4a at 0567a07; publishing.b sha256:c9b8aa885bdf2a5a at c17bf36) are to be retired by conductor.b once their successors confirm.
 - ~11:00 UTC, Dinis in b.maestro's session: "restart the book team on the cell", and "can you start (or reuse) a cell to do a full mapping of the presentations, topics and speakers at the next BlackHat EU which I'm going next week and I'm presenting (and I have access to lots of the speakers so it will be a great opportunity to reach out to very targeted contacts, but ... we need the data which is what this site will give us)". He also said the Black Hat article is being written by the newsroom.sgit.ai journalist.
 - 11:02 UTC: book team restarted on AgileCell__Marketing__Book. book-marketing.b is kept, since it had already attached and published its key there. New sessions:

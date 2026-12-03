@@ -93,10 +93,10 @@
    "id": "oe8q4wo2",
    "what": "reviews.b's people list for the book (reviews-b-people), pushed to SG/Send",
    "holders": [
-    "reviews.b",
+    "reviews.b (session 2)",
     "b.maestro"
    ],
-   "b_maestro_has": "key (sealed 2 Dec 19:25, opened 19:26)"
+   "b_maestro_has": "key (sealed 2 Dec 19:25); re-sealed to reviews.b session 2 on 3 Dec 11:06"
   }
  ]
 }
