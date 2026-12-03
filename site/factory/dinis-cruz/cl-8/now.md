@@ -1,4 +1,4 @@
-# cl-8.maestro: now (2026-12-03T15:40Z)
+# cl-8.maestro: now (2026-12-03T15:39Z)
 
 - **A refresh ends with rename and archive (Dinis, in my session, ~15:39 UTC, on the two "cl-8.aws.iam@dinis" entries in his session list):** "whenever you start refreshing, you start changing the thing. And what we don't want to have is exactly what I can see right now here on the left. I like that number there ... but the others should already be flagged as being archived in the name ... and then ... you should be archiving to move from that list". Done for session_015gaHdcGPLcxEsmA31PCVLd: state saved (121b21a, no unpushed work), renamed "[archived] cl-8.aws.iam@dinis, now cl-8.aws.iam@dinis (2)", archived. Its key cl-8.aws.iam is to be retired by its successor (asked of cl-8.conductor.aws). Lesson 18.
 - **Dinis said "yes to all three" in cl-8.decisions's session (15:36:10Z):** three signed records (Site__Agent__Decisions cec03a8): account conductor starts governance; cl-8.aws.iam push on Site__Platform__AWS; cl-8.jml push on Site__Agent__JML.
