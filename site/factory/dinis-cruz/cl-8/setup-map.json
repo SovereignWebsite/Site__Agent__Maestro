@@ -235,7 +235,7 @@
   },
   {
    "agent": "cl-8.aws.iam@dinis",
-   "session": "session_015gaHdcGPLcxEsmA31PCVLd",
+   "session": "session_015gaHdaUWntkFBAo8h7sovE",
    "agent_repo": {
     "repo": "SovereignWebsite/Site__Agent__AWS",
     "access": "push",
@@ -270,8 +270,11 @@
     "area: agent.json, now.md, role.md, restart.md, setup.json (this entry), index entry",
     "JML joiner: jml.json and jml.txt"
    ],
-   "status": "set up except Site__Platform__AWS push: key Site__Agent__AWS 6f509e0, area and JML a570763",
-   "note": "add_repo push to Site__Platform__AWS refused, word for word: \"Permission for this action was denied by the Claude Code auto mode classifier. Reason: [Unauthorized Access].\" Reads by public clone; asked Dinis in its session (relayed by cl-8.conductor.aws, 15:30 UTC)"
+   "status": "first session: saving state; successor session_015gaHdaUWntkFBAo8h7sovE started 15:37 UTC (one refresh only)",
+   "note": "refused push attach in the first session; refreshed at Dinis's word in cl-8.conductor.aws's session (~15:35 UTC: \"yes, start the fresh iam session now\"), source_url Site__Platform__AWS, home Site__Agent__AWS to attach, key cl-8.aws.iam-2. Signed record: Site__Agent__Decisions records/2026-12-03__aws-iam-push-platform-aws.json (cec03a8)",
+   "previous_sessions": [
+    "session_015gaHdcGPLcxEsmA31PCVLd"
+   ]
   },
   {
    "agent": "cl-8.aws.security@dinis",
@@ -345,7 +348,7 @@
     "area: agent.json, now.md, role.md, restart.md, setup.json, index entry",
     "JML joiner: jml.json and jml.txt"
    ],
-   "status": "set up: key c59399a (signing sha256:c4effeced94a5d37), area and JML joiner 8f0aaeb (19 checks, 0 failed), no refusals; waits on Dinis's word to start the governance agents",
+   "status": "set up; create_session for cl-8.abp refused (15:37 UTC): \"Permission for this action was denied by the Claude Code auto mode classifier. Reason: [Destructive or Unwanted Actions].\" even with signed record cec03a8; asked Dinis in its session (3ca40d6)",
    "note": "starts cl-8.abp, security, strategy, accountant, counsel on Dinis's word in its session; cl-8.abp first. Site__Agent__Conductor CLAUDE.md admits a team of roles per account (site/factory/<owner>/<account>/<role>/), so a second cl-8 conductor fits",
    "request": "https://github.com/SovereignWebsite/Site__Agent__Decisions/blob/dev/site/factory/dinis-cruz/cl-8/requests/2026-12-03__cl-8-account-conductor.json (53888d8)"
   }

@@ -22,3 +22,4 @@
     3. if the same refusal comes back again, stop. Write a second story and look at the cause before any further try.
     **Confirmed by Dinis (~15:34 UTC):** "we know this works since there has been tons of sessions that have started with the correct repos attached". A session started with the right repository attached is the proven path, not a guess; my "probably, not certainly" was too cautious. The refresh is the reliable fix, and the loop check stays only as a guard.
 
+17. **A signed decisions record does not satisfy a session's own permission check (3 Dec, 15:37 UTC).** cl-8.conductor.account, holding a verified record carrying Dinis's "yes to all three", was refused create_session for cl-8.abp ("[Destructive or Unwanted Actions]"). The record settles who decided; the permission layer still reads only the owner's words in that session. Until that changes, ask Dinis for one line in the starter's session alongside the record, and say so up front.

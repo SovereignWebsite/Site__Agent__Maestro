@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-03T15:30Z",
+ "updated": "2026-12-03T15:38Z",
  "account": "cl-8",
  "sessions": [
   {
@@ -91,7 +91,7 @@
    "url": "https://claude.ai/code/session_015gaHdcGPLcxEsmA31PCVLd",
    "title": "cl-8.aws.iam@dinis",
    "agent": "cl-8.aws.iam@dinis",
-   "status": "started",
+   "status": "replaced by session_015gaHdaUWntkFBAo8h7sovE; saving state",
    "started_by": "cl-8.conductor.aws@dinis",
    "started_at": "2026-12-03T15:27Z",
    "repositories": [
@@ -125,6 +125,20 @@
     "SovereignWebsite/Site__Agent__Conductor (home)"
    ],
    "work": "start cl-8's governance agents"
+  },
+  {
+   "id": "session_015gaHdaUWntkFBAo8h7sovE",
+   "url": "https://claude.ai/code/session_015gaHdaUWntkFBAo8h7sovE",
+   "title": "cl-8.aws.iam@dinis (2)",
+   "agent": "cl-8.aws.iam@dinis",
+   "status": "started",
+   "started_by": "cl-8.conductor.aws@dinis",
+   "started_at": "2026-12-03T15:37Z",
+   "repositories": [
+    "SovereignWebsite/Site__Platform__AWS (source_url)",
+    "SovereignWebsite/Site__Agent__AWS (home, to attach)"
+   ],
+   "work": "successor of session_015gaHdcGPLcxEsmA31PCVLd"
   }
  ],
  "scheduled_tasks": []
