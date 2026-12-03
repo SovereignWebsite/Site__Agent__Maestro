@@ -20,4 +20,5 @@
     1. a signed cl-8.decisions record;
     2. if that is refused, a successor started by the agent's conductor, with the refused repository as source_url and the home attached afterwards, the old session saving its state first (no take-over);
     3. if the same refusal comes back again, stop. Write a second story and look at the cause before any further try.
+    **Confirmed by Dinis (~15:34 UTC):** "we know this works since there has been tons of sessions that have started with the correct repos attached". A session started with the right repository attached is the proven path, not a guess; my "probably, not certainly" was too cautious. The refresh is the reliable fix, and the loop check stays only as a guard.
 
