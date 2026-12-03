@@ -1,4 +1,4 @@
-# cl-8.maestro: now (2026-12-03T18:56Z)
+# cl-8.maestro: now (2026-12-03T18:55Z)
 
 - **Reports in (18:47 to 18:55 UTC):**
   - **cl-8.decisions** (1a56d19): Dinis, in its session at 18:46:22Z: "so why can't you make that decision, since it makes complete sense, since that repo matches the agent type". It signed a rule that it decides own-role-repository push attaches, plus a record for cl-8.factory. Send these attaches to it, not to Dinis.
