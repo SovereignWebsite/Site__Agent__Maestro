@@ -1,4 +1,4 @@
-# cl-8.maestro: now (2026-12-03T15:31Z)
+# cl-8.maestro: now (2026-12-03T15:30Z)
 
 - **Account conductor started (15:30 UTC):** cl-8.conductor.account@dinis, https://claude.ai/code/session_015gaHdbahPggyFfBF7gmLWZ , home Site__Agent__Conductor attached at creation, area cl-8/account/; on cl-8.decisions's request (record 2026-12-03__account-conductor.json) and Dinis's word here (~15:29 UTC). Brief: [briefs/cl-8.conductor.account.md](briefs/cl-8.conductor.account.md). It starts the five governance agents on Dinis's word in its session.
 - **Dinis, in my session (~15:30 UTC):** "yes, and this should be part of your guidance, all maestros can message each other (via commits and via commit messages and in some cases via vaults)". Questions.md 4 answered; guidance written.
