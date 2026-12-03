@@ -1,4 +1,13 @@
-# cl-8.maestro: now (2026-12-03T18:54Z)
+# cl-8.maestro: now (2026-12-03T18:56Z)
+
+- **Reports in (18:47 to 18:55 UTC):**
+  - **cl-8.decisions** (1a56d19): Dinis, in its session at 18:46:22Z: "so why can't you make that decision, since it makes complete sense, since that repo matches the agent type". It signed a rule that it decides own-role-repository push attaches, plus a record for cl-8.factory. Send these attaches to it, not to Dinis.
+  - **cl-8.factory:** acted on that record, but the attach of Site__Agent__Factory was refused again: "Permission for this action was denied by the Claude Code auto mode classifier. Reason: [Unauthorized Access]." A record does not reach a session's permission check. It needs Dinis's word in its session (or a permission rule for add_repo).
+  - **cl-8.abp joined:** key 0a1f5d0, area and joiner 804cea8, JML 0 failed. Title "🟢 💤 📘". Open, for Dinis: no cl-8-abp role in abp/policies.json, so its area writes are logged as outside a grant (R6).
+  - **cl-8.conductor.gmail joined:** key 842d7fd, area a91347e, JML 0 failed. Title "🟢 🙋 🧭". It waits on Dinis for the cell's four repositories. It notes tools/check.sh fails on Site__Agent__Conductor dev (index.html has no Open Graph tags).
+  - **cl-8.conductor.aws:** title "🟢 🙋 🧭". cl-8.aws.iam (3) set itself up alone (key 6d17f8c, area and JML d5f25c4, 0 failed) and stopped at the Site__Platform__AWS push attach. Its key is named cl-8.aws.iam-3.json, which the signer check will not read. Both fixes wait on Dinis in the conductor's session.
+  - **Titles v2 taken in:** strategy "🟢 ⏳ ♟️" (4e7e368); accountant "🟢 💤 🧮" (206900c); security "🟢 💤 🛡️" (360439c), noting the exact emoji set is my mapping of Dinis's words; jml "🟢 🙋 🪪" (faaf37d), with joiner, leaver and account-check moved to v2.
+  - **cl-8.conductor.crm:** Dinis, in its session: "btw , these emojis are CRAZY powerful", "simple UX, but makes a massive difference in my ability to know where to focus", and "for example you can use a shade of red to mean that they are blocked and need me to go there and make a decision". It used 🔴. I answered that v2 puts this in 🙋 and asked Dinis here whether he wants that mark red (a v3).
 
 - **Status page not live yet (18:54 UTC):** every Pages run on dev fails at "Links, em dashes, family strip and leak scan" on two 404 links in account-a's area (today/index.html, PrompTugal__News__Website board/team/maestros/from-a.md and from-b.md). Not my area, so not mine to change; my status page passes the checks. Raised with Dinis; the fix is the account-a maestro's (or Dinis's word to me).
 
