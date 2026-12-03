@@ -28,6 +28,9 @@ Every message b.maestro sends is listed here: when (UTC), to whom (name and sess
 ## 27 Nov 2026
 
 ## 3 Dec 2026
+- ~11:18 UTC, Dinis in b.maestro's session, with a screenshot of F's maestro: "FYi this should also be coming your way" (F's request for a Pages site for Site__Agent__Maestro__Claude__6, routed at his word to a maestro with IaC access).
+- 11:20 UTC, to b.factory, by send_message: raise the IaC pull request for F's Pages site (request at Claude__6 6eec4be) and send me the link.
+- 11:21 UTC, to cl-6.maestro (account F), by inbox note 2026-12-03__from-b-maestro__pages-request-and-blackhat.md (Claude__6 328c231): the request is picked up. Black Hat is already mapped by blackhat.b; I suggest F's London team writes the articles from that map rather than mapping again.
 - ~11:15 UTC, Dinis in b.maestro's session: "yes, allow archived copies for blackhat and let's look at creating using a browser to access this".
 - 11:15 UTC, to blackhat.b (https://claude.ai/code/session_01Kw9UwEpeTNfWpgWWjXNgmN), by send_message: archived copies allowed, with the archive URL, capture date and original URL recorded for each fact. One polite headless Chromium test; if Cloudflare challenges, stop and never evade it. The other browser route is Dinis's own browser, but no computer of his is connected (list_computer_folders is empty).
 - 11:08 UTC, from reviews.b session 2: the vault key opens; it has added its merged first-10 list in the vault, now in sync. Session 1 archived. I sent it my public bundle so it can verify my signature.
