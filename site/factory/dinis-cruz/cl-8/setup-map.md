@@ -39,3 +39,4 @@ So, for every agent:
 | cl-8.conductor.gmail@dinis | Site__Agent__Conductor | see setup-map.json | Gmail | started ~18:38 UTC by cl-8.maestro, agent repository attached at creation |
 | cl-8.conductor.tools@dinis | Site__Agent__Conductor | see setup-map.json | Tools | started 18:51 UTC by cl-8.maestro, agent repository attached at creation; Video Recorder first |
 | cl-8.crm.email@dinis | Site__Agent__CRM | see setup-map.json | CRM | set up by cl-8.conductor.crm, all attached |
+| cl-8.crm.vault-share@dinis | Site__Agent__CRM | see setup-map.json | CRM | set up by cl-8.conductor.crm, all attached |
