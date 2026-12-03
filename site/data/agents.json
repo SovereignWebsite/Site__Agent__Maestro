@@ -27,6 +27,14 @@
    "session": "https://claude.ai/code/session_01Xp7gj2Ti4J71Cadtg2oxxh",
    "home": "/factory/angelo/account-b/",
    "key": "/keys/g.maestro.json"
+  },
+  {
+   "name": "cl-8.maestro@dinis",
+   "signs_as": "cl-8.maestro@dinis",
+   "role": "Dinis Cruz's maestro on account cl-8 (a core account): the conductor of the conductors",
+   "session": "https://claude.ai/code/session_015gaHdcBLUVvLxR1NVuC3P6",
+   "home": "/factory/dinis-cruz/cl-8/",
+   "key": "/keys/cl-8.maestro.json"
   }
  ]
 }
