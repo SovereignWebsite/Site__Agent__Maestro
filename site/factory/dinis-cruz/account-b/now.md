@@ -5,6 +5,7 @@ Who is doing what today: [today/](today/).
 Wake hourly at :18 UTC (trig_01Vddpc8LDR2VRBGuzsveEDx), at Dinis's word, 11:20 UTC. Account B at 43% of its weekly limit; resets Monday.
 
 ## Working on
+- 12:20 UTC 3 Dec: 4-hourly report written. F and B agree on one Black Hat map (London writes the articles). Waits for Dinis are in report.json.
 - 11:10 UTC 3 Dec: the book team restart is complete. All three successors are on the cell, the old sessions are archived, the old keys are retired, and reviews.b holds its vault. Black Hat waits on Dinis: who keeps the cell (the existing account A cell is a bare seed), and the route round blackhat.com's 403.
 - 11:03 UTC 3 Dec: the book team restarted on its cell (three successors; book-marketing.b kept). blackhat.b started for the Black Hat Europe map, and its cell asked of b.factory. To do: seal oe8q4wo2 to reviews.b session 2 when its bundle arrives; archive the three session 1s after the hand-overs.
 - 08:20 UTC 3 Dec: second quiet wake in a row, so b.maestro now wakes every 4 hours (the floor); 4-hourly report written. Still nothing from the ten agents' blockers; all wait on Dinis.

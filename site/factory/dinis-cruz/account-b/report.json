@@ -2,8 +2,8 @@
  "account": "cl-2",
  "was": "B",
  "maestro": "b.maestro (maestro.b@account-b.dinis)",
- "as_of": "2026-12-03T08:20Z",
- "next_by": "2026-12-03T12:19Z",
+ "as_of": "2026-12-03T12:20Z",
+ "next_by": "2026-12-03T16:19Z",
  "bandwidth": {
   "week": "about 7% of the week used at 02:40 UTC 1 Dec (reset Mon 30 Nov); room for the websites",
   "resets": "Mon 7 Dec 00:00 UTC",
@@ -11,7 +11,8 @@
  },
  "centres_of_gravity": [
   "commerce, many-to-many (Dinis 19:00 UTC in conductor.b's session): five new agents (commerce.b, sales.b, fulfilment.b, support.b, storefronts.b), all set up with keys, blocked on the commerce cell AgileCell__Commerce__One-Catalogue (b.factory b83103e, Dinis's push) and Dinis's answers on Bookvault, prices, counsel and a Stripe test account",
-  "the book (One Human, Nine Agents) and the agencies site: five agents set up; the cells AgileCell__Marketing__Book (book.marketing.cells.sovereignweb.site) and the agencies site exist, but book-marketing.b and bookshops.b were refused attaching the cell in their sessions; Dinis to allow each attach, or have b.maestro restart the team on the cell",
+  "the book (One Human, Nine Agents): book-marketing.b plus reviews.b, bookshops.b and publishing.b (session 2s, all on AgileCell__Marketing__Book since 11:02 3 Dec); five outreach drafts and the plan wait on Dinis. agencies.b waits on its brief's decisions",
+  "Black Hat Europe 2026 map: blackhat.b keeps AgileCell__Event__BlackHat-EU-2026 (Dinis: \"yes become the keeper\"); one map shared with account F's London team, who write the articles; blocked on the source until Dinis says in blackhat.b's session that archived copies may be used",
   "the PrompTugal.news showreel: v0.5 pinned at /drafts/v0.5/ for F; all five Shorts are live on Instagram and YouTube (b.showreel.shorts, about 01:00 UTC 3 Dec); the video-v1 release on 84be205 still waits on Dinis",
   "b.showreel.shorts in the same cell: Shorts live at /shorts/; the b.social reissue waits on Dinis's order, times and yes",
   "the SWS Studio on account B: studio.b is keeper while account C is down (session 2 after a handover); published page, ledger and facts.md done",
@@ -26,7 +27,7 @@
   "CRM development: moved to account A (done 1 Dec)",
   "sensitive handovers (b.factory at 53% context, maestro.b): Dinis starts them"
  ],
- "waiting_on_dinis": "book team: allow attaching AgileCell__Marketing__Book in book-marketing.b, bookshops.b, reviews.b and publishing.b's sessions, or say 'restart the book team on the cell' (the commerce five will need the same once their cell is attached); sales.b and fulfilment.b: the Bookvault quote or API key as a secret, currency, ebook price, which session used Bookvault, Prodigi; support.b: counsel, seller details, six policy decisions; storefronts.b: demo address, playground frame, Stripe test account; commerce.b: the Leanpub link; reviews.b: which of the 10, the send budget, copies overseas; bookshops.b: the Burley Fisher approach and two event proposals; agencies.b and book-marketing.b: each brief's four decisions; b.showreel: tag video-v1, line G; b.social: allow its workflow trigger, or tell it to retry five LinkedIn posts; studio.b: keep the Studio or hand back to C; higgsfield.b: seal 556k0zqh keys; F's maestro: bulletin script and Ask page; dev@PrompTugal 6 Nov: 4 held commits; b.site.padel: M5 and photos",
+ "waiting_on_dinis": "blackhat.b: type the source go-ahead in its session (web.archive.org copies; optionally one headless visit); b.factory: \"push fde6e30\" (Pages for Site__Agent__Maestro__Claude__6) and the address; reviews.b: yes to its five outreach drafts and how he knows each person; book-marketing.b: four decisions; fulfilment.b: print specs and the Bookvault API key as a network secret; sales.b: currency and prices; support.b: counsel and seller details; storefronts.b and commerce.b: the Playground frame and Stripe test mode; b.showreel: the video-v1 release; b.social: workflow trigger or retry; higgsfield.b: seal 556k0zqh keys; dev@PrompTugal 6 Nov: 4 held commits",
  "handovers": "protocol v1; 27 Nov: b.stories session 1 to 2, the old session committed the new key signed with its own (8933739), no override needed (learnings.md)",
  "other_maestros": "A: last row 1 Dec 12:15 UTC; C: last row 2 Dec 18:50 UTC; D: silent since 24 Nov; F: active all night (new cells, repositories renamed); the maestros' rows now live in PrompTugal__News__Website__WebSumit-Edition",
  "feeds": {
