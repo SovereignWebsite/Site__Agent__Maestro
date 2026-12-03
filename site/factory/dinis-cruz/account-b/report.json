@@ -2,8 +2,8 @@
  "account": "cl-2",
  "was": "B",
  "maestro": "b.maestro (maestro.b@account-b.dinis)",
- "as_of": "2026-12-03T04:20Z",
- "next_by": "2026-12-03T08:19Z",
+ "as_of": "2026-12-03T08:20Z",
+ "next_by": "2026-12-03T12:19Z",
  "bandwidth": {
   "week": "about 7% of the week used at 02:40 UTC 1 Dec (reset Mon 30 Nov); room for the websites",
   "resets": "Mon 7 Dec 00:00 UTC",
@@ -20,7 +20,7 @@
   "estate hygiene: titles in sync (checked every wake), 11 stale sessions archived, the maestro holds every vault key (rule 2 Dec; register vault-register.json), shared-signer and trailer rules in the signing guide, the release.yml fix in all 23 cells",
   "PrompTugal news bulletins and the Ask page fix wait on account F"
  ],
- "running": "scheduled: b.maestro every 2 hours at :18 (backed off 3 Dec); suno.b every 8 hours (producing); feedback.b on Dinis's hours; b.factory one-off certificate check at 00:59. Stopped 3 Dec under the back-off rule: b.padel.studio, b.site.oscar. The ten agents started on 2 Dec have no wakes",
+ "running": "scheduled: b.maestro every 4 hours at :18 (the back-off floor, from 08:20 on 3 Dec); suno.b every 8 hours (producing); feedback.b on Dinis's hours. Stopped 3 Dec under the back-off rule: b.padel.studio, b.site.oscar. The ten agents started on 2 Dec have no wakes and all wait on Dinis",
  "can_take": "the ten new agents are set up and mostly idle; B has room for their repositories and first builds once Dinis answers; more websites on Dinis's word",
  "to_hand_off": [
   "CRM development: moved to account A (done 1 Dec)",

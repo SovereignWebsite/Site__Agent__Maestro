@@ -25,3 +25,4 @@ At Dinis's word in b.maestro's session, 3 Dec 2026 about 00:20 UTC: "once they d
 ## Log
 
 - 3 Dec 2026 00:2x UTC: b.padel.studio (trig_016hQFycNNPjwQvjsK7t82bf) and b.site.oscar (trig_01CQ3KGQw7miWcYrSwym5VHr) disabled. Both had been idle on every hourly wake for over a day, which is past the rule's last step. b.maestro moved to every 2 hours, after four quiet hourly wakes in a row.
+- 3 Dec 2026 08:20 UTC: b.maestro moved from every 2 hours to every 4 hours (the floor), after quiet wakes at 06:18 and 08:18.
