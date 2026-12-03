@@ -45,12 +45,12 @@
    "url": "https://claude.ai/code/session_015gaHddTnU9KgfprcGnoNLs",
    "title": "cl-8.jml@dinis",
    "agent": "cl-8.jml@dinis",
-   "status": "held (no repository); role widened by Dinis ~14:53 UTC: owns onboarding, JML, mappings and guidance; advises on setup",
+   "status": "set up 15:37 UTC (Site__Agent__JML 120b2b9..0be8d93)",
    "started_by": "cl-8.maestro@dinis",
    "started_at": "2026-12-03T14:43Z",
    "model": "claude-opus-5-5",
    "repositories": [
-    "SovereignWebsite/Site__Agent__ABP (staging area site/factory/dinis-cruz/cl-8/jml/ until Site__Agent__JML exists)"
+    "SovereignWebsite/Site__Agent__JML (home, push)"
    ],
    "work": "first work: JML runbook, joiner generator, leaver side, onboarding findings"
   },

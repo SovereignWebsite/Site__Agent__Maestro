@@ -1,6 +1,6 @@
 {
  "about": "cl-8's central map: for each agent, its own role repository (where it pushes everything), the repositories its work needs, its cell, its environment and its setup. Kept by cl-8.maestro. Each agent keeps the same entry as setup.json in its own area in its agent repository; this is the copy. Rule from Dinis, 3 Dec ~14:53 UTC (setup-map.md).",
- "updated": "2026-12-03T15:30Z",
+ "updated": "2026-12-03T15:40Z",
  "account": "cl-8 (core account: no __Claude__8 repositories)",
  "agents": [
   {
@@ -103,13 +103,14 @@
    "own_copy": "https://github.com/SovereignWebsite/Site__Agent__Decisions/blob/dev/site/factory/dinis-cruz/cl-8/setup.json"
   },
   {
+   "schema": "agent.setup/1 (proposal: onboarding-advice-2026-12-03.md section 3)",
    "agent": "cl-8.jml@dinis",
    "session": "session_015gaHddTnU9KgfprcGnoNLs",
    "agent_repo": {
     "repo": "SovereignWebsite/Site__Agent__JML",
     "access": "push",
     "area": "site/factory/dinis-cruz/cl-8/",
-    "why": "the agent's own role repository: everything it does is pushed here"
+    "why": "my own role repository: everything I do is pushed here"
    },
    "needs": [
     {
@@ -120,26 +121,51 @@
     {
      "repo": "SovereignWebsite/Site__Agent__Maestro",
      "access": "read",
-     "why": "jml-ascii.mjs and its drafts in cl-8.maestro's area"
+     "why": "maestros' areas, setup maps, learnings, jml-ascii.mjs"
     },
     {
      "repo": "SovereignWebsite/SovereignWebsite__IaC",
      "access": "read",
-     "why": "policy/abp.json and team/keys.json for the pre-flight and leaver checks"
+     "why": "policy/abp.json and team/keys.json, for pre-flight and leaver checks"
+    },
+    {
+     "repo": "SovereignWebsite/Site__Agent__Decisions",
+     "access": "read",
+     "why": "decision records that instruct or affect onboarding"
     }
    ],
    "cell": "none (account-wide)",
-   "environment": "Default (personal, cl-8): network unrestricted; variables OPEN_ROUTER_KEY, SG_SEND_ACCESS_TOKEN (names only)",
+   "environment": "Default (personal, cl-8): variable names only, none needed by me",
+   "reads": [
+    "HOLD.md (first)",
+    "my area (now, restart, role, setup.json)",
+    "CLAUDE.md and site/policy/abp.json of this repository",
+    "every cl-8 setup.json against setup-map.json",
+    "every cl-8 jml.json (read only)",
+    "maestros' and factories' learnings for new onboarding failures",
+    "newsroom.sgit.ai governance articles"
+   ],
+   "gates": [
+    {
+     "what": "attach Site__Agent__JML with push",
+     "decides": "Dinis",
+     "state": "yes, 2026-12-03T15:36:10Z (cl-8.decisions record 2026-12-03__jml-push-agent-jml); attached"
+    },
+    {
+     "what": "keeper of Site__Agent__JML",
+     "decides": "Dinis",
+     "state": "named in CLAUDE.md as first keeper (seed); the ABP keeper role names no agent"
+    }
+   ],
    "setup": [
-    "attach agent_repo and every needs entry with its access",
-    "bash tools/setup-signing.sh <agent> <session> in agent_repo (sgit)",
-    "first commit: site/keys/<name>.json only",
-    "area: agent.json, now.md, role.md, restart.md, setup.json (this entry), index entry",
+    "attach agent_repo with push (done)",
+    "setup-signing.sh cl-8.jml@dinis <session> (done)",
+    "first commit: site/keys/cl-8.jml.json only (120b2b9)",
+    "area and index entry",
     "JML joiner: jml.json and jml.txt"
    ],
-   "status": "repository exists (Site__Agent__JML created ~14:59 UTC by cl-8.factory's IaC apply, Pages on, jml.agents.sovereignweb.site); to attach in its session on Dinis's word",
-   "note": "",
-   "role_now": "owns the onboarding and JML workflow, the mappings (setup map, who reads what), its guidance and site; advises on environment and account setup, does not create them (Dinis in its session, ~14:53 UTC)"
+   "status": "set up 15:37 UTC: attach passed after Dinis's \"yes to all three\" (cl-8.decisions record cec03a8); key 120b2b9 (signing sha256:c7f33ca8b5304574); area 0be8d93; jml 14 done, 2 partial, 0 failed",
+   "own_copy": "https://github.com/SovereignWebsite/Site__Agent__JML/blob/dev/site/factory/dinis-cruz/cl-8/setup.json"
   },
   {
    "agent": "cl-8.conductor.aws@dinis",
