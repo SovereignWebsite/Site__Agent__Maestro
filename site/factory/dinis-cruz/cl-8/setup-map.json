@@ -496,8 +496,8 @@
     "area: agent.json, now.md, role.md, restart.md, setup.json, index entry",
     "JML joiner: jml.json and jml.txt"
    ],
-   "status": "started ~15:47 UTC, agent repository attached at creation",
-   "note": "area path assumed site/factory/dinis-cruz/cl-8/; to confirm from its report"
+   "status": "set up: key sha256:ab09008ed278f612 (e995f1c), area and JML 182d68f (19 checks, 0 failed), no refusals",
+   "note": "area confirmed site/factory/dinis-cruz/cl-8/"
   },
   {
    "agent": "cl-8.counsel@dinis",
