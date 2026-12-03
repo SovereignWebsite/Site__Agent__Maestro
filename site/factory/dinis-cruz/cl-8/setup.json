@@ -1,0 +1,28 @@
+{
+ "agent": "cl-8.maestro@dinis",
+ "session": "session_015gaHdcBLUVvLxR1NVuC3P6",
+ "agent_repo": {
+  "repo": "SovereignWebsite/Site__Agent__Maestro",
+  "access": "push",
+  "area": "site/factory/dinis-cruz/cl-8/",
+  "why": "the agent's own role repository: everything it does is pushed here"
+ },
+ "needs": [
+  {
+   "repo": "SovereignWebsite/Site__Agent__Maestro__Claude__4",
+   "access": "read",
+   "why": "cl-4's notes, cells and lessons"
+  }
+ ],
+ "cell": "none (maestro)",
+ "environment": "Default (personal, cl-8): network unrestricted; variables OPEN_ROUTER_KEY, SG_SEND_ACCESS_TOKEN (names only)",
+ "setup": [
+  "attach agent_repo and every needs entry with its access",
+  "bash tools/setup-signing.sh <agent> <session> in agent_repo (sgit)",
+  "first commit: site/keys/<name>.json only",
+  "area: agent.json, now.md, role.md, restart.md, setup.json (this entry), index entry",
+  "JML joiner: jml.json and jml.txt"
+ ],
+ "status": "set up: all attached",
+ "note": ""
+}
