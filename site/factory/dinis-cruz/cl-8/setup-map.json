@@ -61,8 +61,8 @@
     "area: agent.json, now.md, role.md, restart.md, setup.json (this entry), index entry",
     "JML joiner: jml.json and jml.txt"
    ],
-   "status": "IaC dev fast-forwarded to dbeae47 at Dinis's word; Org and DNS apply succeeded (Site__Agent__JML made); IaC Checks red on dbeae47: \"cl-8.factory@dinis may not change policy/abp.json\"; Site__Agent__Factory push still refused",
-   "note": "its 6 signed commits wait locally (bundle in its working directory)",
+   "status": "part set up: nine signed commits on Site__Agent__Factory dev held locally (32a90d3 key ... 0fbf6c9), push attach still refused (\"[Unauthorized Access]\"); public: IaC key e1ea9e0, policy entry dbeae47, branch work/cl-8.factory-lambda-cells 1047412",
+   "note": "prefers one line from Dinis in its session to attach Site__Agent__Factory with push: a refresh would lose its key (the private half ends with its container) and its local commits",
    "key": {
     "fingerprint": "sha256:d00805b2e13e455d",
     "signing_fingerprint": "sha256:cfaa6ea8d3f33f62"
