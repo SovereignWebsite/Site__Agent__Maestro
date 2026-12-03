@@ -1,6 +1,6 @@
 {
  "about": "cl-8's central map: for each agent, its own role repository (where it pushes everything), the repositories its work needs, its cell, its environment and its setup. Kept by cl-8.maestro. Each agent keeps the same entry as setup.json in its own area in its agent repository; this is the copy. Rule from Dinis, 3 Dec ~14:53 UTC (setup-map.md).",
- "updated": "2026-12-03T15:28Z",
+ "updated": "2026-12-03T15:32Z",
  "account": "cl-8 (core account: no __Claude__8 repositories)",
  "agents": [
   {
@@ -256,7 +256,7 @@
    ],
    "cell": "AWS",
    "started_by": "cl-8.conductor.aws@dinis, at Dinis's ask in its session (~15:26 UTC: \"how can I, from that account, configure access to the account that I have here ... it's a different OAuth account. So I need to start managing users. So which role should I have this conversation with?\")",
-   "brief": "https://github.com/SovereignWebsite/Site__Agent__Conductor/blob/dev/briefs/cl-8.aws.iam.md (9d96608, path as reported by cl-8.conductor.aws)",
+   "brief": "https://github.com/SovereignWebsite/Site__Agent__Conductor/blob/dev/site/factory/dinis-cruz/cl-8/aws/briefs/cl-8.aws.iam.md",
    "environment": "Default (personal, cl-8): network unrestricted; variables OPEN_ROUTER_KEY, SG_SEND_ACCESS_TOKEN (names only)",
    "setup": [
     "attach agent_repo and every needs entry with its access",
@@ -266,6 +266,46 @@
     "JML joiner: jml.json and jml.txt"
    ],
    "status": "started ~15:27 UTC, agent repository attached at creation",
+   "note": ""
+  },
+  {
+   "agent": "cl-8.aws.security@dinis",
+   "session": "session_015gaHdcUdXmn14M2QAsbqe8",
+   "agent_repo": {
+    "repo": "SovereignWebsite/Site__Agent__AWS",
+    "access": "push",
+    "area": "site/factory/dinis-cruz/cl-8/security/",
+    "why": "the agent's own role repository: everything it does is pushed here"
+   },
+   "needs": [
+    {
+     "repo": "SovereignWebsite/Site__Platform__AWS",
+     "access": "push",
+     "why": "the product: user management with OAuth over AWS (rules, IAM, GitHub permissions)"
+    },
+    {
+     "repo": "SovereignWebsite/Site__Platform__AWS__Roles",
+     "access": "read",
+     "why": "the roles; its ABP admits only aws.a"
+    },
+    {
+     "repo": "SovereignWebsite/AgileCell__Platform__AWS",
+     "access": "push",
+     "why": "the cell repository: not created yet"
+    }
+   ],
+   "cell": "AWS",
+   "started_by": "cl-8.conductor.aws@dinis, at Dinis's ask in its session (~15:27 UTC: \"Can you also start up a security? ... Agent for AWS, because I want to have a conversation about this with that agent\"), on user management with OAuth over AWS",
+   "brief": "https://github.com/SovereignWebsite/Site__Agent__Conductor/blob/dev/site/factory/dinis-cruz/cl-8/aws/briefs/cl-8.aws.security.md",
+   "environment": "Default (personal, cl-8): network unrestricted; variables OPEN_ROUTER_KEY, SG_SEND_ACCESS_TOKEN (names only)",
+   "setup": [
+    "attach agent_repo and every needs entry with its access",
+    "bash tools/setup-signing.sh <agent> <session> in agent_repo (sgit)",
+    "first commit: site/keys/<name>.json only",
+    "area: agent.json, now.md, role.md, restart.md, setup.json (this entry), index entry",
+    "JML joiner: jml.json and jml.txt"
+   ],
+   "status": "started ~15:28 UTC, agent repository attached at creation",
    "note": ""
   }
  ],
