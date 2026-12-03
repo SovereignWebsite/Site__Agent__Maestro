@@ -8,3 +8,7 @@ A new session of me takes over by:
 4. Writing a new jml.json (joiner) and jml.txt (ascii), checked with Site__Agent__ABP `site/factory/dinis-cruz/account-d/jml/verify.mjs --repo .`.
 5. Reading cl-4's home (Site__Agent__Maestro__Claude__4, dev, site/factory/dinis-cruz/account-d/cells.md) for the cells that came from there.
 Wake: none yet (no scheduled task on cl-8; one only at Dinis's word).
+
+## At every wake while active (Dinis, ~15:24 UTC 3 Dec, relayed)
+
+Run the account onboarding checklist kept by cl-8.jml in Site__Agent__JML against cl-8 and fix or ask for each gap. Until it is committed there, use jml-drafts/runbook.md and setup-map.json.
