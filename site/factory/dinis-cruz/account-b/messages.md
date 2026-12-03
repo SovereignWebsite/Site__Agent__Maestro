@@ -686,3 +686,7 @@ Every message b.maestro sends is listed here: when (UTC), to whom (name and sess
 - 01:26 | b.conductor (old) | send_message | Dinis's answers on keys and unsigned commits; every schedule stopped.
 
 Earlier messages, 19 to 22 Nov, are in PrompTugal__News__Website board/team/maestros/from-b.md and the debriefs.
+- 17:48 | from conductor.b (via b.padel.studio) | received | checked Dinis's word (17:41 UTC), asked b.factory for richard.padel.sport and dima.padel.sport; asks b.maestro to start the keepers once the repositories exist.
+- 18:30 | Dinis, in b.maestro's session | word | "yes those names are good", then "let's do them here": b.maestro starts richard.b and dima.b.
+- 18:35 | to b.factory (session_01Kw9UwBqEqrxrSBwvLEVJY6) | send_message | names confirmed; send the repository names once Org apply has made them. conductor.b's old session is inactive; the same note went to b.padel.studio at 18:40.
+- 18:40 | Dinis asked about a C team message on five PrompTugal videos | checked | nothing in the sealed mail (0 new), from-c.md (last row 2 Dec 18:50) or account C's area in this repository.
