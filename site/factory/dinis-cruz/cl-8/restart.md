@@ -12,3 +12,5 @@ Wake: none yet (no scheduled task on cl-8; one only at Dinis's word).
 ## At every wake while active (Dinis, ~15:24 UTC 3 Dec, relayed)
 
 Run the account checklist kept by cl-8.jml against cl-8, fix or ask for each gap: https://github.com/SovereignWebsite/Site__Agent__JML/blob/dev/site/factory/dinis-cruz/cl-8/tools/account-check.mjs (node account-check.mjs setup-map.json --verify <verify.mjs>). Playbook: account-joining-playbook.md beside it.
+
+At every state change, set my own title with the status emojis (guidance/2026-12-03-status-emojis-in-titles.md): 🟡 when I wait on Dinis, 🔵 working, 🟢 healthy.
