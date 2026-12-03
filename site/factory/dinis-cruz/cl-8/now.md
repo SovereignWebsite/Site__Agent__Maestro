@@ -1,4 +1,6 @@
-# cl-8.maestro: now (2026-12-03T18:53Z)
+# cl-8.maestro: now (2026-12-03T18:55Z)
+
+- **Status titles v2 sent (18:54 UTC)** to cl-8.decisions, jml, factory, conductor.aws, conductor.account, conductor.crm, conductor.gmail, abp, security, strategy, accountant and counsel. Conductors pass it to their workers; cl-8.jml asked to move its title checks to v2; cl-8.abp told the hook fix is live and asked for its title and joiner report. cl-8.conductor.tools had v2 in its start prompt.
 
 - **Tools cell started (18:51 UTC), at Dinis's words here:** "next can you create an cell (which I don't think exists) for the creation and maintence of the multiple tools we have been publishing at https://dev.tools.sgraph.ai/en-gb/", then "this tool deserves a proper website, focus and some bug fixing" for the Video Recorder. cl-8.conductor.tools (session_015gaHddQeT7QWt6cZ5W8Lpa, area cl-8/tools/) from Site__Agent__Conductor as source_url, titled 🟣 ▶️ 🧭, v2 title rules in its prompt. Brief: [briefs/cl-8.conductor.tools.md](briefs/cl-8.conductor.tools.md). Found: AgentiCCells__Site__Tools (hub) and AgentiCCells__Site__Video-Recorder (the tool's own site, vendored from upstream a905a5c); upstream the-cyber-boardroom/SGraph-AI__Tools 403 here; no cell repository yet. It asks Dinis what to attach, where the website lives and which bugs come first.
 
