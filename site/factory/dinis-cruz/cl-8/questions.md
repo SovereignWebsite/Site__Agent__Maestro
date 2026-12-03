@@ -10,3 +10,4 @@
 8. **"You also need to map which ..."** (14:46 UTC): map which sessions hold which repositories (the Agent Map JSON, cl-4 lesson 13), or something else?
 9. **"we need to create the other accounts"** (14:46 UTC): which accounts: maestros for the other Claude accounts (cl-5, cl-7), or the other agents on cl-8 (the AWS and CRM cells)?
 10. **SG_SEND_ACCESS_TOKEN:** cl-4's vault notes use an SG_SEND_ACCESS_KEY variable. Same thing under a new name?
+11. **Second stories on cl-8:** start a cl-8 second stories agent (home Site__Agent__Stories, attached at creation) to own incident records like today's, or leave them with the maestro and cl-8.jml?
