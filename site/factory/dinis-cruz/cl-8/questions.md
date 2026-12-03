@@ -11,3 +11,4 @@
 9. **"we need to create the other accounts"** (14:46 UTC): which accounts: maestros for the other Claude accounts (cl-5, cl-7), or the other agents on cl-8 (the AWS and CRM cells)?
 10. **SG_SEND_ACCESS_TOKEN:** cl-4's vault notes use an SG_SEND_ACCESS_KEY variable. Same thing under a new name?
 11. **Second stories on cl-8:** start a cl-8 second stories agent (home Site__Agent__Stories, attached at creation) to own incident records like today's, or leave them with the maestro and cl-8.jml?
+12. **Where cl-8.factory, cl-8.decisions and cl-8.jml sit:** as governance peers beside the tree (the article's model: decisions, infrastructure, policy), reporting to you and talking to me as peers; or re-parented under a conductor? They report to me today, which the rules do not allow for workers.

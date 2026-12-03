@@ -30,7 +30,8 @@ Dinis had to do setup by hand in three sessions. At scale (many accounts, many s
 3. **Lessons lived in the wrong place.** cl-4 learnt "start sessions from the maestro; the check is per session" (its lesson 5) and "every agent starts with push to its repositories" (lesson 2) this morning. They sat in cl-4's learnings.md, which a new maestro reads as history, not as a checklist it must pass. Learnings that are not wired into the start procedure do not change the next start.
 4. **The seed lags the practice.** The home I was given (Site__Agent__Maestro__Claude__8) had a START.md asking for openssl keys, a .gitignore hiding site/, and a per-account layout that Dinis then retired. A new account starts from the oldest guidance, not the newest.
 5. **A new account has no standing in policy.** cl-8.factory existed but no IaC policy entry or key admitted it, and nothing said who adds them. It took Dinis's direct word in its session.
-6. **Silent sync.** My first nine commits had empty bodies, so other maestros could not learn from cl-8 by reading git log, the one channel they all read.
+6. **The structure was not read before acting.** Dinis's own articles of 1 and 2 Dec say the maestro starts only conductors and talks only to conductors and governance; conductors start the sessions in their area. cl-8.maestro had not read them (an article is not in START.md or any start procedure), and had read cl-4's lessons 9 and 15 as history. So it started three agents itself. Dinis, ~14:58 UTC: "Have you read the article and the guidance ...". Fix: the joiner reads the structure articles first (a start-procedure step, cl-8.jml to advise), and the maestro's role.md says it.
+7. **Silent sync.** My first nine commits had empty bodies, so other maestros could not learn from cl-8 by reading git log, the one channel they all read.
 
 ## Why it keeps recurring
 
@@ -45,6 +46,7 @@ Every account is a clean room. The knowledge is in old sessions, old areas and D
 | A joiner kit that is the newest guidance, not the oldest: one runbook, one script (jml.sh), one brief per agent | cl-8.jml (owner of onboarding, mappings and who reads what, at Dinis's word) | drafts in jml-drafts/; waits on Site__Agent__JML |
 | Fix the seed: START.md says sgit; .gitignore without /site; no per-account homes for core accounts | the IaC seed keeper, with Dinis's merge; advised by cl-8.jml | not started |
 | An account-joining playbook for rolling accounts: which agents a joining account starts first (maestro, factory, decisions, then conductors), which repositories and policy entries they need, and the hand-over from the account being maxed out | cl-8.jml advises; maestros run it | proposed here |
+| Read the structure first: START.md and the runbook link Dinis's articles on the structure (the conductors are conducting; agent teams, and how we run ours) as the first read, before any session is started | cl-8.jml advises; the seed keeper | cl-8.maestro's role.md done |
 | Commit bodies as briefs, so every maestro stays in sync from git log | every agent | cl-8 adopted (commits.md); cl-8.conductor.aws follows it |
 | A second-stories pass on each incident like this one, filed in Site__Agent__Stories | the second stories agent | this record; asking Dinis whether cl-8 runs one |
 
