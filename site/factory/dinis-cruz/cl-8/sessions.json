@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-03T19:08Z",
+ "updated": "2026-12-03T19:16Z",
  "account": "cl-8",
  "sessions": [
   {
@@ -286,7 +286,7 @@
    "id": "session_015gaHddP7RoPk3QurNh7zcG",
    "url": "https://claude.ai/code/session_015gaHddP7RoPk3QurNh7zcG",
    "agent": "cl-8.crm.keeper@dinis",
-   "status": "joined: keys 265b21d, a467185; area and JML f8bd81a; landed PR #2 on Site__Tool__CRM dev; no setup.json yet",
+   "status": "set up: all attached (Site__Tool__CRM push; Site__Agent__ABP, Site__Tool__Google__Gmail read)",
    "started_by": "cl-8.conductor.crm@dinis",
    "repositories": [
     "SovereignWebsite/Site__Agent__CRM (home)",

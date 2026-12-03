@@ -1,4 +1,6 @@
-# cl-8.maestro: now (2026-12-03T19:08Z)
+# cl-8.maestro: now (2026-12-03T19:16Z)
+
+- **CRM cell mapped (19:16 UTC):** cl-8.crm.keeper, vault-share and email are all set up with every repository attached and no refusals; all three in setup-map.json from their own setup.json files.
 
 - **cl-8.crm.keeper joined (19:08 UTC, from cl-8.conductor.crm):** keys 265b21d and a467185, area and JML f8bd81a in Site__Agent__CRM; PR #2 landed on Site__Tool__CRM dev. No setup.json in its area yet, nor in vault-share's (the conductor has asked them); both go into setup-map.json when they appear.
 

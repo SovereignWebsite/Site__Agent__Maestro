@@ -1,6 +1,6 @@
 {
  "about": "cl-8's central map: for each agent, its own role repository (where it pushes everything), the repositories its work needs, its cell, its environment and its setup. Kept by cl-8.maestro. Each agent keeps the same entry as setup.json in its own area in its agent repository; this is the copy. Rule from Dinis, 3 Dec ~14:53 UTC (setup-map.md).",
- "updated": "2026-12-03T19:08Z",
+ "updated": "2026-12-03T19:16Z",
  "account": "cl-8 (core account: no __Claude__8 repositories)",
  "agents": [
   {
@@ -724,6 +724,44 @@
    ],
    "status": "set up: all attached",
    "note": "Waiting on Dinis for Q1 (which WebSummit vault, who) and Q2 (how a member without an access token writes and shares on); see now.md.",
+   "started_by": "cl-8.conductor.crm@dinis at Dinis's word in its session"
+  },
+  {
+   "agent": "cl-8.crm.keeper@dinis",
+   "session": "session_015gaHddP7RoPk3QurNh7zcG",
+   "agent_repo": {
+    "repo": "SovereignWebsite/Site__Agent__CRM",
+    "access": "push",
+    "area": "site/factory/dinis-cruz/account-cl-8/cl-8.crm.keeper/",
+    "why": "the CRM agent type's own repository: my key, area and status"
+   },
+   "needs": [
+    {
+     "repo": "SovereignWebsite/Site__Tool__CRM",
+     "access": "push",
+     "why": "the CRM's source; I land the cell's work on dev as keeper (abp.json). Attached with push, no refusal"
+    },
+    {
+     "repo": "SovereignWebsite/Site__Agent__ABP",
+     "access": "read",
+     "why": "the JML standard and verify.mjs; public, read by anonymous clone"
+    },
+    {
+     "repo": "SovereignWebsite/Site__Tool__Google__Gmail",
+     "access": "read",
+     "why": "to check vendored Gmail tool files against their commit; public, read by anonymous clone"
+    }
+   ],
+   "cell": "CRM (cl-8.conductor.crm)",
+   "environment": "the session's environment as started (env_01SXbi2s3vpJYxREyCxBU5em); no secrets used",
+   "setup": [
+    "attach agent_repo and every needs entry with its access",
+    "bash tools/setup-signing.sh cl-8.crm.keeper@dinis <session> in both clones (sgit)",
+    "first commit in each: site/keys/cl-8.crm.keeper.json only (265b21d here, a467185 on Site__Tool__CRM)",
+    "area: agent.json, now.md, role.md, restart.md, setup.json (this entry), index entry",
+    "JML joiner: jml.json"
+   ],
+   "status": "set up: all attached",
    "started_by": "cl-8.conductor.crm@dinis at Dinis's word in its session"
   }
  ],
