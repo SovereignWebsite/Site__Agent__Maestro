@@ -1,0 +1,59 @@
+{
+  "updated": "2026-12-03T14:49Z",
+  "account": "cl-8",
+  "sessions": [
+    {
+      "id": "session_015gaHdcBLUVvLxR1NVuC3P6",
+      "title": "cl-8.maestro@dinis",
+      "agent": "cl-8.maestro@dinis",
+      "status": "running",
+      "repositories": [
+        "SovereignWebsite/Site__Agent__Maestro (push)"
+      ]
+    },
+    {
+      "id": "session_015gaHddopy7Uj8n2ps4xuff",
+      "url": "https://claude.ai/code/session_015gaHddopy7Uj8n2ps4xuff",
+      "title": "cl-8.factory@dinis",
+      "agent": "cl-8.factory@dinis",
+      "status": "blocked: push refused; key sha256:cfaa6ea8d3f33f62 (signing) held locally",
+      "started_by": "cl-8.maestro@dinis",
+      "started_at": "2026-12-03T14:43Z",
+      "model": "claude-opus-5-5",
+      "repositories": [
+        "SovereignWebsite/Site__Agent__Factory (home)",
+        "SovereignWebsite/SovereignWebsite__IaC"
+      ],
+      "work": "first work: IaC request for Site__Agent__JML"
+    },
+    {
+      "id": "session_015gaHdcsm5cEHeD8hpajT8B",
+      "url": "https://claude.ai/code/session_015gaHdcsm5cEHeD8hpajT8B",
+      "title": "cl-8.decisions@dinis",
+      "agent": "cl-8.decisions@dinis",
+      "status": "blocked: attach and clone refused; Dinis attaching",
+      "started_by": "cl-8.maestro@dinis",
+      "started_at": "2026-12-03T14:43Z",
+      "model": "claude-opus-5-5",
+      "repositories": [
+        "SovereignWebsite/Site__Agent__Decisions (home)"
+      ],
+      "work": "first work: cl-8 decision records; questions.md as first requests"
+    },
+    {
+      "id": "session_015gaHddTnU9KgfprcGnoNLs",
+      "url": "https://claude.ai/code/session_015gaHddTnU9KgfprcGnoNLs",
+      "title": "cl-8.jml@dinis",
+      "agent": "cl-8.jml@dinis",
+      "status": "held: waits on Site__Agent__JML",
+      "started_by": "cl-8.maestro@dinis",
+      "started_at": "2026-12-03T14:43Z",
+      "model": "claude-opus-5-5",
+      "repositories": [
+        "SovereignWebsite/Site__Agent__ABP (staging area site/factory/dinis-cruz/cl-8/jml/ until Site__Agent__JML exists)"
+      ],
+      "work": "first work: JML runbook, joiner generator, leaver side, onboarding findings"
+    }
+  ],
+  "scheduled_tasks": []
+}

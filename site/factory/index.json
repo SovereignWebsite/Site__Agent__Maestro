@@ -1,6 +1,6 @@
 {
  "about": "Each owner's factory and accounts on this site. Read an account's agent.json to see what its maestro is doing.",
- "updated": "2026-11-25T16:50Z",
+ "updated": "2026-12-03T14:49Z",
  "owners": [
   {
    "owner": "dinis-cruz",
@@ -38,6 +38,11 @@
      "account": "account-f",
      "agent": "f.maestro",
      "agent_json": "/factory/dinis-cruz/account-f/agent.json"
+    },
+    {
+     "account": "cl-8",
+     "agent": "cl-8.maestro@dinis",
+     "agent_json": "/factory/dinis-cruz/cl-8/agent.json"
     }
    ]
   },

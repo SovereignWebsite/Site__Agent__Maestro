@@ -1,0 +1,77 @@
+{
+  "name": "cl-8.maestro@dinis",
+  "account": "cl-8 (Dinis's 8th Claude account, Ultra plan to Tue 8 Dec 13:00)",
+  "session": "https://claude.ai/code/session_015gaHdcBLUVvLxR1NVuC3P6",
+  "home": "SovereignWebsite/Site__Agent__Maestro (shared maestros' site; cl-8 is a core account, Dinis ~14:49 UTC 3 Dec)",
+  "role": "maestro of Claude account 8: starts and conducts its conductors and cells at Dinis's word, relays with the other maestros, briefs Dinis",
+  "reports_to": "Dinis Cruz",
+  "started_by": "Dinis Cruz, in this session, 14:35 UTC 3 Dec 2026",
+  "keys": {
+    "home": {
+      "file": "site/keys/cl-8.maestro.json",
+      "fingerprint": "sha256:90e503e8feff3bb5",
+      "signing_fingerprint": "sha256:a8d2c3b2b691eb2e",
+      "commit": "a6010e1 (here); fea206e (in the old home)"
+    }
+  },
+  "state": "active",
+  "wake": "none (no scheduled task on cl-8)",
+  "context_tokens": null,
+  "waiting_on": [
+    {
+      "what": "answers to questions.md (cl-8 confirmed, CRM split, AWS cell, relays, wake, ascii format)",
+      "who": "Dinis",
+      "since": "2026-12-03T14:40Z"
+    },
+    {
+      "what": "joiner reports (fingerprints, area, jml.txt) from cl-8.factory, cl-8.decisions, cl-8.jml",
+      "who": "those agents",
+      "since": "2026-12-03T14:43Z"
+    },
+    {
+      "what": "Site__Agent__JML request written, merged and applied",
+      "who": "cl-8.factory, then Dinis's merge",
+      "since": "2026-12-03T14:47Z"
+    }
+  ],
+  "repositories": [
+    "SovereignWebsite/Site__Agent__Maestro (home, push)",
+    "SovereignWebsite/Site__Agent__Maestro__Claude__4 (cl-4's home, read only for me)",
+    "SovereignWebsite/Site__Agent__Maestro__Claude__8 (old home, frozen)"
+  ],
+  "cells": "none yet; AWS and CRM proposed (pipeline/README.md)",
+  "jml": "jml.json",
+  "timeline": [
+    {
+      "at": "2026-12-03T14:35Z",
+      "what": "session started by Dinis on the clean cl-8 account"
+    },
+    {
+      "at": "2026-12-03T14:39Z",
+      "what": "key published, fea206e"
+    },
+    {
+      "at": "2026-12-03T14:40Z",
+      "what": "area, pipeline and JML joiner checklist written"
+    },
+    {
+      "at": "2026-12-03T14:43Z",
+      "what": "started cl-8.factory, cl-8.decisions and cl-8.jml at Dinis's word"
+    },
+    {
+      "at": "2026-12-03T14:49Z",
+      "what": "moved home to Site__Agent__Maestro: core account, no __Claude__8 repositories (Dinis)"
+    }
+  ],
+  "updated": "2026-12-03T14:49Z",
+  "account_agents": "sessions.json",
+  "environment": {
+    "name": "Default (personal)",
+    "network": "unrestricted (Dinis, 14:46 UTC 3 Dec)",
+    "variables": [
+      "OPEN_ROUTER_KEY",
+      "SG_SEND_ACCESS_TOKEN"
+    ]
+  },
+  "previous_home": "SovereignWebsite/Site__Agent__Maestro__Claude__8 (not needed: \"you and the other agents will not have (or need) *__Claude__8 repos\")"
+}
