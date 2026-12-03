@@ -28,6 +28,7 @@ Every message b.maestro sends is listed here: when (UTC), to whom (name and sess
 ## 27 Nov 2026
 
 ## 3 Dec 2026
+- 17:41 UTC, from b.padel.studio, quoting Dinis typed in its session: two padel instructors agreed to a site each ("One for Richard and one for Dima"). Routed at 17:45 to conductor.b (https://claude.ai/code/session_01Kw9UwBrWEfUnBbb4gCS9cg), which starts the site keepers, following the b.site.oscar pattern with consent and likeness rules. The coaches' details stay out of this log.
 - 17:30 UTC, from bridge.b: it attached its cell itself (so no successor was needed), made its key with the full id (687d656), and pushed design v0.1 (135fe5d). Dinis to decide: where Fix the Page's source lives, extend or fork it, the sync option, and tab capture.
 - 16:35 UTC, from conductor@ios: a code map for cl-6.dev.ios, relayed word for word to F's inbox (Claude__6 5687924).
 - 17:27 UTC, from b.factory: Dinis said "Push both" in its session. AgileCell__Tool__Browser-Bridge was created (IaC 1908d51, Org apply 47162273118), and 411a2e5 makes setup-signing.sh refuse short names in new seeds. archive.b's force push still waits for Dinis.
