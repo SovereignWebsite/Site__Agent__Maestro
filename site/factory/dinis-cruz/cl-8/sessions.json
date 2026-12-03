@@ -223,7 +223,7 @@
    "url": "https://claude.ai/code/session_015gaHdcZVV6eJMcbsqMd5rM",
    "title": "🟣 🧭 cl-8.conductor.crm@dinis",
    "agent": "cl-8.conductor.crm@dinis",
-   "status": "started",
+   "status": "set up: key 557b9a8 (signing sha256:f2e40af0b3d58fc7), area and JML f16c653 (19 checks, 0 failed); cell repositories wait on Dinis's word in its session, where it asks which bugs and flows come first",
    "started_by": "cl-8.maestro@dinis",
    "started_at": "2026-12-03T18:38Z",
    "model": "claude-opus-5-5",

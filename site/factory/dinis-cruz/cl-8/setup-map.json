@@ -572,7 +572,7 @@
     "JML joiner: jml.json and jml.txt",
     "attach the cell repositories on Dinis's word or a signed record"
    ],
-   "status": "started ~18:38 UTC, agent repository attached at creation",
+   "status": "set up: key 557b9a8 (signing sha256:f2e40af0b3d58fc7), area and JML f16c653 (19 checks, 0 failed); cell repositories wait on Dinis's word in its session, where it asks which bugs and flows come first",
    "note": "No take-over: cl-4.conductor.crm (Site__Agent__Conductor site/factory/dinis-cruz/cl-4/conductor.crm/) runs the same cell on account 4; read its now.md and restart.md first and work alongside it. First work: ask Dinis which bugs and flows come first."
   },
   {
