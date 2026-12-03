@@ -5,6 +5,7 @@ Who is doing what today: [today/](today/).
 Wake hourly at :18 UTC (trig_01Vddpc8LDR2VRBGuzsveEDx), at Dinis's word, 11:20 UTC. Account B at 43% of its weekly limit; resets Monday.
 
 ## Working on
+- 06:20 UTC 3 Dec: quiet wake (idle 1 of 2 under the back-off rule). The PrompTugal clone held on websummit/dev this time.
 - 04:20 UTC 3 Dec: 4-hourly report written. The Shorts are live on Instagram and YouTube. The PrompTugal clone now tracks the websummit remote. No mail.
 - 02:20 UTC 3 Dec: the maestros' mailbox now lives in PrompTugal__News__Website__WebSumit-Edition (renamed by account F); my clone is repointed. No mail and no rows for B.
 - 00:10 UTC 3 Dec: wake back-off rule (rules/wake-backoff.md) at Dinis's word. Both padel wakes are disabled; b.maestro now wakes every 2 hours. Still enabled: suno.b (every 8 hours, producing) and feedback.b (Dinis's own hours).
