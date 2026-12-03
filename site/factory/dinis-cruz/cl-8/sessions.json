@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-03T15:46Z",
+ "updated": "2026-12-03T15:48Z",
  "account": "cl-8",
  "sessions": [
   {
@@ -152,6 +152,71 @@
     "SovereignWebsite/Site__Agent__AWS (home, source_url)"
    ],
    "work": "successor of (2); whole setup in the first prompt"
+  },
+  {
+   "id": "session_015gaHdcZxXDiojSYYZHfQcK",
+   "url": "https://claude.ai/code/session_015gaHdcZxXDiojSYYZHfQcK",
+   "title": "cl-8.abp@dinis",
+   "agent": "cl-8.abp@dinis",
+   "status": "started",
+   "started_by": "cl-8.conductor.account@dinis",
+   "started_at": "2026-12-03T15:47Z",
+   "repositories": [
+    "SovereignWebsite/Site__Agent__ABP (home)"
+   ],
+   "work": "governance: abp"
+  },
+  {
+   "id": "session_015gaHddcx8PKamMQtxSQBJJ",
+   "url": "https://claude.ai/code/session_015gaHddcx8PKamMQtxSQBJJ",
+   "title": "cl-8.security@dinis",
+   "agent": "cl-8.security@dinis",
+   "status": "started",
+   "started_by": "cl-8.conductor.account@dinis",
+   "started_at": "2026-12-03T15:47Z",
+   "repositories": [
+    "SovereignWebsite/Site__Agent__Security (home)"
+   ],
+   "work": "governance: security"
+  },
+  {
+   "id": "session_015gaHdegf9H28BaMyWdBy8s",
+   "url": "https://claude.ai/code/session_015gaHdegf9H28BaMyWdBy8s",
+   "title": "cl-8.strategy@dinis",
+   "agent": "cl-8.strategy@dinis",
+   "status": "started",
+   "started_by": "cl-8.conductor.account@dinis",
+   "started_at": "2026-12-03T15:47Z",
+   "repositories": [
+    "SovereignWebsite/Site__Agent__Strategy (home)"
+   ],
+   "work": "governance: strategy"
+  },
+  {
+   "id": "session_015gaHdb5u2jLRdPWwdEs5qb",
+   "url": "https://claude.ai/code/session_015gaHdb5u2jLRdPWwdEs5qb",
+   "title": "cl-8.accountant@dinis",
+   "agent": "cl-8.accountant@dinis",
+   "status": "started",
+   "started_by": "cl-8.conductor.account@dinis",
+   "started_at": "2026-12-03T15:47Z",
+   "repositories": [
+    "SovereignWebsite/Site__Agent__Accountant (home)"
+   ],
+   "work": "governance: accountant"
+  },
+  {
+   "id": "session_015gaHdb9CD4BV8MNpyGauUt",
+   "url": "https://claude.ai/code/session_015gaHdb9CD4BV8MNpyGauUt",
+   "title": "cl-8.counsel@dinis",
+   "agent": "cl-8.counsel@dinis",
+   "status": "started",
+   "started_by": "cl-8.conductor.account@dinis",
+   "started_at": "2026-12-03T15:47Z",
+   "repositories": [
+    "SovereignWebsite/Site__Agent__Counsel (home)"
+   ],
+   "work": "governance: counsel"
   }
  ],
  "scheduled_tasks": []

@@ -30,3 +30,8 @@ So, for every agent:
 ## Gaps this map shows
 - Three of five agents started before their repositories were attached; their own attach calls were refused. Creation attaches only one repository (`source_url`), so the others still need attaching in each session.
 - Site__Agent__JML and AgileCell__Platform__AWS do not exist; both wait on a factory that can file IaC requests.
+| cl-8.abp@dinis | Site__Agent__ABP | Site__Agent__Decisions (read) | account (governance) | started ~15:47 UTC by cl-8.conductor.account, agent repository attached at creation |
+| cl-8.security@dinis | Site__Agent__Security | Site__Agent__Decisions (read) | account (governance) | started ~15:47 UTC by cl-8.conductor.account, agent repository attached at creation |
+| cl-8.strategy@dinis | Site__Agent__Strategy | Site__Agent__Decisions (read) | account (governance) | started ~15:47 UTC by cl-8.conductor.account, agent repository attached at creation |
+| cl-8.accountant@dinis | Site__Agent__Accountant | Site__Agent__Decisions (read) | account (governance) | started ~15:47 UTC by cl-8.conductor.account, agent repository attached at creation |
+| cl-8.counsel@dinis | Site__Agent__Counsel | Site__Agent__Decisions (read) | account (governance) | started ~15:47 UTC by cl-8.conductor.account, agent repository attached at creation |
