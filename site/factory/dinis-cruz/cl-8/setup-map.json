@@ -1,6 +1,6 @@
 {
  "about": "cl-8's central map: for each agent, its own role repository (where it pushes everything), the repositories its work needs, its cell, its environment and its setup. Kept by cl-8.maestro. Each agent keeps the same entry as setup.json in its own area in its agent repository; this is the copy. Rule from Dinis, 3 Dec ~14:53 UTC (setup-map.md).",
- "updated": "2026-12-03T15:32Z",
+ "updated": "2026-12-03T15:31Z",
  "account": "cl-8 (core account: no __Claude__8 repositories)",
  "agents": [
   {
@@ -307,6 +307,41 @@
    ],
    "status": "started ~15:28 UTC, agent repository attached at creation",
    "note": ""
+  },
+  {
+   "agent": "cl-8.conductor.account@dinis",
+   "session": "session_015gaHdbahPggyFfBF7gmLWZ",
+   "agent_repo": {
+    "repo": "SovereignWebsite/Site__Agent__Conductor",
+    "access": "push",
+    "area": "site/factory/dinis-cruz/cl-8/account/",
+    "why": "the agent's own role repository: everything it does is pushed here"
+   },
+   "needs": [
+    {
+     "repo": "SovereignWebsite/Site__Agent__Decisions",
+     "access": "read",
+     "why": "the governance-panel request, team.md, records (public)"
+    },
+    {
+     "repo": "SovereignWebsite/Site__Agent__Maestro",
+     "access": "read",
+     "why": "cl-8's setup map, account-check.mjs, runbook (public)"
+    }
+   ],
+   "cell": "account (governance)",
+   "started_by": "cl-8.maestro@dinis on cl-8.decisions's request, at Dinis's word in cl-8.maestro's session (~15:29 UTC: \"ok, when you receive the request for a account level conductor from the decisions agent, please created it\")",
+   "brief": "https://github.com/SovereignWebsite/Site__Agent__Maestro/blob/dev/site/factory/dinis-cruz/cl-8/briefs/cl-8.conductor.account.md",
+   "environment": "Default (personal, cl-8): network unrestricted; variables OPEN_ROUTER_KEY, SG_SEND_ACCESS_TOKEN (names only)",
+   "setup": [
+    "agent_repo attached at creation (source_url, dev)",
+    "bash tools/setup-signing.sh <agent> <session> (sgit)",
+    "first commit: site/keys/<name>.json only",
+    "area: agent.json, now.md, role.md, restart.md, setup.json, index entry",
+    "JML joiner: jml.json and jml.txt"
+   ],
+   "status": "started 15:30 UTC, agent repository attached at creation",
+   "note": "starts cl-8.abp, security, strategy, accountant, counsel on Dinis's word in its session"
   }
  ],
  "cells": {
