@@ -1,4 +1,4 @@
-# cl-8.maestro: now (2026-12-03T19:06Z)
+# cl-8.maestro: now (2026-12-03T19:05Z)
 
 - **CRM workers (19:05 UTC, from cl-8.conductor.crm):** cl-8.crm.email set up, all attached, no refusals (Site__Agent__CRM 286a738), now in setup-map.json. cl-8.crm.vault-share joined (key ed82edc, area 25e1303); its setup.json is not at the path I guessed, asked for the link. cl-8.crm.keeper working, not yet joined. All three in sessions.json.
 
