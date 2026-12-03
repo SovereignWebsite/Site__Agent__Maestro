@@ -1,290 +1,330 @@
 {
-  "about": "cl-8's central map: for each agent, its own role repository (where it pushes everything), the repositories its work needs, its cell, its environment and its setup. Kept by cl-8.maestro. Each agent keeps the same entry as setup.json in its own area in its agent repository; this is the copy. Rule from Dinis, 3 Dec ~14:53 UTC (setup-map.md).",
-  "updated": "2026-12-03T15:01Z",
-  "account": "cl-8 (core account: no __Claude__8 repositories)",
-  "agents": [
+ "about": "cl-8's central map: for each agent, its own role repository (where it pushes everything), the repositories its work needs, its cell, its environment and its setup. Kept by cl-8.maestro. Each agent keeps the same entry as setup.json in its own area in its agent repository; this is the copy. Rule from Dinis, 3 Dec ~14:53 UTC (setup-map.md).",
+ "updated": "2026-12-03T15:28Z",
+ "account": "cl-8 (core account: no __Claude__8 repositories)",
+ "agents": [
+  {
+   "agent": "cl-8.maestro@dinis",
+   "session": "session_015gaHdcBLUVvLxR1NVuC3P6",
+   "agent_repo": {
+    "repo": "SovereignWebsite/Site__Agent__Maestro",
+    "access": "push",
+    "area": "site/factory/dinis-cruz/cl-8/",
+    "why": "the agent's own role repository: everything it does is pushed here"
+   },
+   "needs": [
     {
-      "agent": "cl-8.maestro@dinis",
-      "session": "session_015gaHdcBLUVvLxR1NVuC3P6",
-      "agent_repo": {
-        "repo": "SovereignWebsite/Site__Agent__Maestro",
-        "access": "push",
-        "area": "site/factory/dinis-cruz/cl-8/",
-        "why": "the agent's own role repository: everything it does is pushed here"
-      },
-      "needs": [
-        {
-          "repo": "SovereignWebsite/Site__Agent__Maestro__Claude__4",
-          "access": "read",
-          "why": "cl-4's notes, cells and lessons"
-        }
-      ],
-      "cell": "none (maestro)",
-      "environment": "Default (personal, cl-8): network unrestricted; variables OPEN_ROUTER_KEY, SG_SEND_ACCESS_TOKEN (names only)",
-      "setup": [
-        "attach agent_repo and every needs entry with its access",
-        "bash tools/setup-signing.sh <agent> <session> in agent_repo (sgit)",
-        "first commit: site/keys/<name>.json only",
-        "area: agent.json, now.md, role.md, restart.md, setup.json (this entry), index entry",
-        "JML joiner: jml.json and jml.txt"
-      ],
-      "status": "set up: all attached",
-      "note": ""
-    },
-    {
-      "agent": "cl-8.factory@dinis",
-      "session": "session_015gaHddopy7Uj8n2ps4xuff",
-      "agent_repo": {
-        "repo": "SovereignWebsite/Site__Agent__Factory",
-        "access": "push",
-        "area": "site/factory/dinis-cruz/cl-8/",
-        "why": "the agent's own role repository: everything it does is pushed here"
-      },
-      "needs": [
-        {
-          "repo": "SovereignWebsite/SovereignWebsite__IaC",
-          "access": "push",
-          "why": "repository requests (requests/**) and keys (team/keys.json); needs an IaC ABP entry for cl-8.factory too"
-        }
-      ],
-      "cell": "none (account-wide)",
-      "environment": "Default (personal, cl-8): network unrestricted; variables OPEN_ROUTER_KEY, SG_SEND_ACCESS_TOKEN (names only)",
-      "setup": [
-        "attach agent_repo and every needs entry with its access",
-        "bash tools/setup-signing.sh <agent> <session> in agent_repo (sgit)",
-        "first commit: site/keys/<name>.json only",
-        "area: agent.json, now.md, role.md, restart.md, setup.json (this entry), index entry",
-        "JML joiner: jml.json and jml.txt"
-      ],
-      "status": "IaC dev fast-forwarded to dbeae47 at Dinis's word; Org and DNS apply succeeded (Site__Agent__JML made); IaC Checks red on dbeae47: \"cl-8.factory@dinis may not change policy/abp.json\"; Site__Agent__Factory push still refused",
-      "note": "its 6 signed commits wait locally (bundle in its working directory)",
-      "key": {
-        "fingerprint": "sha256:d00805b2e13e455d",
-        "signing_fingerprint": "sha256:cfaa6ea8d3f33f62"
-      }
-    },
-    {
-      "agent": "cl-8.decisions@dinis",
-      "session": "session_015gaHdcsm5cEHeD8hpajT8B",
-      "agent_repo": {
-        "repo": "SovereignWebsite/Site__Agent__Decisions",
-        "access": "push",
-        "area": "site/factory/dinis-cruz/cl-8/",
-        "why": "the agent's own role repository: everything it does is pushed here"
-      },
-      "needs": [
-        {
-          "repo": "SovereignWebsite/Site__Agent__Maestro",
-          "access": "read",
-          "why": "cl-8.maestro's questions.md and jml-ascii.mjs"
-        }
-      ],
-      "cell": "Decisions (serves all cells on cl-8)",
-      "environment": "Default (personal, cl-8): network unrestricted; variables OPEN_ROUTER_KEY, SG_SEND_ACCESS_TOKEN (names only)",
-      "setup": [
-        "Dinis speaks in the new session first",
-        "attach agent_repo and every needs entry with its access",
-        "bash tools/setup-signing.sh <agent> <session> in agent_repo (sgit)",
-        "first commit: site/keys/<name>.json only",
-        "area: agent.json, now.md, role.md, restart.md, setup.json (this entry), index entry",
-        "JML joiner: jml.json and jml.txt"
-      ],
-      "status": "set up (14:52 UTC): Site__Agent__Decisions attached with push after Dinis spoke in its session; key d33c989; jml done 13/19, partial 4",
-      "note": "ABP and JML questions go to cl-8.abp once started (Dinis in cl-8.decisions's session, ~15:00 UTC: \"I don't like the idea that you are opening up agents here that you shouldn't have access to\")",
-      "key": {
-        "fingerprint": "sha256:658cefb2bcb2c7f3",
-        "signing_fingerprint": "sha256:2bba4b9c19446bcb"
-      },
-      "own_copy": "https://github.com/SovereignWebsite/Site__Agent__Decisions/blob/dev/site/factory/dinis-cruz/cl-8/setup.json"
-    },
-    {
-      "agent": "cl-8.jml@dinis",
-      "session": "session_015gaHddTnU9KgfprcGnoNLs",
-      "agent_repo": {
-        "repo": "SovereignWebsite/Site__Agent__JML",
-        "access": "push",
-        "area": "site/factory/dinis-cruz/cl-8/",
-        "why": "the agent's own role repository: everything it does is pushed here"
-      },
-      "needs": [
-        {
-          "repo": "SovereignWebsite/Site__Agent__ABP",
-          "access": "read",
-          "why": "the agent.jml/1 standard and verify.mjs, kept by cl-4.abp"
-        },
-        {
-          "repo": "SovereignWebsite/Site__Agent__Maestro",
-          "access": "read",
-          "why": "jml-ascii.mjs and its drafts in cl-8.maestro's area"
-        },
-        {
-          "repo": "SovereignWebsite/SovereignWebsite__IaC",
-          "access": "read",
-          "why": "policy/abp.json and team/keys.json for the pre-flight and leaver checks"
-        }
-      ],
-      "cell": "none (account-wide)",
-      "environment": "Default (personal, cl-8): network unrestricted; variables OPEN_ROUTER_KEY, SG_SEND_ACCESS_TOKEN (names only)",
-      "setup": [
-        "attach agent_repo and every needs entry with its access",
-        "bash tools/setup-signing.sh <agent> <session> in agent_repo (sgit)",
-        "first commit: site/keys/<name>.json only",
-        "area: agent.json, now.md, role.md, restart.md, setup.json (this entry), index entry",
-        "JML joiner: jml.json and jml.txt"
-      ],
-      "status": "repository exists (Site__Agent__JML created ~14:59 UTC by cl-8.factory's IaC apply, Pages on, jml.agents.sovereignweb.site); to attach in its session on Dinis's word",
-      "note": "",
-      "role_now": "owns the onboarding and JML workflow, the mappings (setup map, who reads what), its guidance and site; advises on environment and account setup, does not create them (Dinis in its session, ~14:53 UTC)"
-    },
-    {
-      "agent": "cl-8.conductor.aws@dinis",
-      "session": "session_015gaHddXbuY55ww7xDEEZis",
-      "agent_repo": {
-        "repo": "SovereignWebsite/Site__Agent__Conductor",
-        "access": "push",
-        "area": "site/factory/dinis-cruz/cl-8/aws/",
-        "why": "the agent's own role repository: everything it does is pushed here"
-      },
-      "needs": [
-        {
-          "repo": "SovereignWebsite/Site__Agent__AWS",
-          "access": "push",
-          "why": "the AWS team's agents' site"
-        },
-        {
-          "repo": "SovereignWebsite/Site__Platform__AWS",
-          "access": "push",
-          "why": "the product, aws.platform.sovereignweb.site"
-        },
-        {
-          "repo": "SovereignWebsite/Site__Platform__AWS__Roles",
-          "access": "push",
-          "why": "roles.aws.platform.sovereignweb.site"
-        },
-        {
-          "repo": "SovereignWebsite/AgileCell__Video__AWS-Debrief-01",
-          "access": "read",
-          "why": "the first AWS debrief"
-        },
-        {
-          "repo": "SovereignWebsite/AgileCell__Platform__AWS",
-          "access": "push",
-          "why": "the cell repository: not created yet"
-        }
-      ],
-      "cell": "AWS",
-      "environment": "Default (personal, cl-8): network unrestricted; variables OPEN_ROUTER_KEY, SG_SEND_ACCESS_TOKEN (names only)",
-      "setup": [
-        "attach agent_repo and every needs entry with its access",
-        "bash tools/setup-signing.sh <agent> <session> in agent_repo (sgit)",
-        "first commit: site/keys/<name>.json only",
-        "area: agent.json, now.md, role.md, restart.md, setup.json (this entry), index entry",
-        "JML joiner: jml.json and jml.txt"
-      ],
-      "status": "set up ~14:54 UTC (commit times: key e977481 14:52, area and JML fc30f78 14:54): key e977481, area and JML fc30f78 (verify.mjs 0 failed); Site__Agent__AWS, Site__Platform__AWS, Site__Platform__AWS__Roles attached with push, no refusal; AgileCell__Video__AWS-Debrief-01 public (read by clone); cell repository pending",
-      "note": "Site__Platform__AWS__Roles admits only aws.a@SovereignWebsite.dinis (.github/ci/signers-pin.json)",
-      "key": {
-        "fingerprint": "sha256:56961f0614e4ac60",
-        "signing_fingerprint": "sha256:5fc453d56dc0cae4"
-      },
-      "own_copy": "https://github.com/SovereignWebsite/Site__Agent__Conductor/blob/dev/site/factory/dinis-cruz/cl-8/aws/setup.json",
-      "key_also_on": [
-        "Site__Platform__AWS dev 6de8069",
-        "Site__Agent__AWS dev 818acb2"
-      ]
-    },
-    {
-      "agent": "cl-8.aws.lambda@dinis",
-      "session": "session_015gaHddsKKyg5jsbpfZCg1s",
-      "agent_repo": {
-        "repo": "SovereignWebsite/Site__Agent__AWS",
-        "access": "push",
-        "area": "site/factory/dinis-cruz/cl-8/lambda/",
-        "why": "the agent's own role repository: everything it does is pushed here"
-      },
-      "needs": [
-        {
-          "repo": "SovereignWebsite/Site__Platform__AWS",
-          "access": "push",
-          "why": "the product; a Lambda function for calls to the Wayback Machine"
-        },
-        {
-          "repo": "SovereignWebsite/AgileCell__Platform__AWS",
-          "access": "push",
-          "why": "the cell repository: not created yet"
-        }
-      ],
-      "cell": "AWS",
-      "started_by": "cl-8.conductor.aws@dinis, at Dinis's word in its session (~15:00 UTC: \"maybe you create a sub-agent for this ... a Lambda function that's going to help with making calls to the Wayback Machine\")",
-      "brief": "https://github.com/SovereignWebsite/Site__Agent__Conductor/blob/dev/site/factory/dinis-cruz/cl-8/aws/briefs/cl-8.aws.lambda.md",
-      "environment": "Default (personal, cl-8): network unrestricted; variables OPEN_ROUTER_KEY, SG_SEND_ACCESS_TOKEN (names only)",
-      "setup": [
-        "attach agent_repo and every needs entry with its access",
-        "bash tools/setup-signing.sh <agent> <session> in agent_repo (sgit)",
-        "first commit: site/keys/<name>.json only",
-        "area: agent.json, now.md, role.md, restart.md, setup.json (this entry), index entry",
-        "JML joiner: jml.json and jml.txt"
-      ],
-      "status": "started ~15:01 UTC, agent repository attached at creation",
-      "note": ""
+     "repo": "SovereignWebsite/Site__Agent__Maestro__Claude__4",
+     "access": "read",
+     "why": "cl-4's notes, cells and lessons"
     }
-  ],
-  "cells": {
-    "AWS": {
-      "conductor": "cl-8.conductor.aws@dinis",
-      "cell_repo": "SovereignWebsite/AgileCell__Platform__AWS (to request)",
-      "work_repos": [
-        "SovereignWebsite/Site__Platform__AWS",
-        "SovereignWebsite/Site__Platform__AWS__Roles",
-        "SovereignWebsite/Site__Agent__AWS"
-      ]
-    },
-    "CRM": {
-      "conductor": "cl-4.conductor.crm@dinis (on cl-4)",
-      "cell_repo": "SovereignWebsite/AgileCell__Tool__CRM",
-      "work_repos": [
-        "SovereignWebsite/Site__Tool__CRM",
-        "SovereignWebsite/Site__Agent__CRM"
-      ],
-      "note": "what moves to cl-8 waits on Dinis (questions.md Q2)"
-    }
+   ],
+   "cell": "none (maestro)",
+   "environment": "Default (personal, cl-8): network unrestricted; variables OPEN_ROUTER_KEY, SG_SEND_ACCESS_TOKEN (names only)",
+   "setup": [
+    "attach agent_repo and every needs entry with its access",
+    "bash tools/setup-signing.sh <agent> <session> in agent_repo (sgit)",
+    "first commit: site/keys/<name>.json only",
+    "area: agent.json, now.md, role.md, restart.md, setup.json (this entry), index entry",
+    "JML joiner: jml.json and jml.txt"
+   ],
+   "status": "set up: all attached",
+   "note": ""
   },
-  "proposed": [
+  {
+   "agent": "cl-8.factory@dinis",
+   "session": "session_015gaHddopy7Uj8n2ps4xuff",
+   "agent_repo": {
+    "repo": "SovereignWebsite/Site__Agent__Factory",
+    "access": "push",
+    "area": "site/factory/dinis-cruz/cl-8/",
+    "why": "the agent's own role repository: everything it does is pushed here"
+   },
+   "needs": [
     {
-      "agent": "cl-8.abp@dinis",
-      "agent_repo": "SovereignWebsite/Site__Agent__ABP",
-      "why": "ABP questions for the account; first of the six",
-      "asked_by": "cl-8.decisions, relaying Dinis in its session 14:55:59 UTC",
-      "state": "not started: who starts governance peers waits on Dinis (questions.md 13)"
-    },
-    {
-      "agent": "cl-8.security@dinis",
-      "agent_repo": "SovereignWebsite/Site__Agent__Security",
-      "why": "decision panel",
-      "asked_by": "cl-8.decisions, relaying Dinis in its session 14:55:59 UTC",
-      "state": "not started: who starts governance peers waits on Dinis (questions.md 13)"
-    },
-    {
-      "agent": "cl-8.strategy@dinis",
-      "agent_repo": "SovereignWebsite/Site__Agent__Strategy",
-      "why": "decision panel",
-      "asked_by": "cl-8.decisions, relaying Dinis in its session 14:55:59 UTC",
-      "state": "not started: who starts governance peers waits on Dinis (questions.md 13)"
-    },
-    {
-      "agent": "cl-8.accountant@dinis",
-      "agent_repo": "SovereignWebsite/Site__Agent__Accountant",
-      "why": "decision panel",
-      "asked_by": "cl-8.decisions, relaying Dinis in its session 14:55:59 UTC",
-      "state": "not started: who starts governance peers waits on Dinis (questions.md 13)"
-    },
-    {
-      "agent": "cl-8.counsel@dinis",
-      "agent_repo": "SovereignWebsite/Site__Agent__Counsel",
-      "why": "decision panel",
-      "asked_by": "cl-8.decisions, relaying Dinis in its session 14:55:59 UTC",
-      "state": "not started: who starts governance peers waits on Dinis (questions.md 13)"
+     "repo": "SovereignWebsite/SovereignWebsite__IaC",
+     "access": "push",
+     "why": "repository requests (requests/**) and keys (team/keys.json); needs an IaC ABP entry for cl-8.factory too"
     }
-  ],
-  "collaboration": "No take-over between accounts: agents on several accounts work together on the same repositories (Dinis, in cl-8.conductor.aws's session, ~14:58 UTC 3 Dec). Pull before work, small commits, never force-push, say who is on what in the repository, commit bodies as briefs."
+   ],
+   "cell": "none (account-wide)",
+   "environment": "Default (personal, cl-8): network unrestricted; variables OPEN_ROUTER_KEY, SG_SEND_ACCESS_TOKEN (names only)",
+   "setup": [
+    "attach agent_repo and every needs entry with its access",
+    "bash tools/setup-signing.sh <agent> <session> in agent_repo (sgit)",
+    "first commit: site/keys/<name>.json only",
+    "area: agent.json, now.md, role.md, restart.md, setup.json (this entry), index entry",
+    "JML joiner: jml.json and jml.txt"
+   ],
+   "status": "IaC dev fast-forwarded to dbeae47 at Dinis's word; Org and DNS apply succeeded (Site__Agent__JML made); IaC Checks red on dbeae47: \"cl-8.factory@dinis may not change policy/abp.json\"; Site__Agent__Factory push still refused",
+   "note": "its 6 signed commits wait locally (bundle in its working directory)",
+   "key": {
+    "fingerprint": "sha256:d00805b2e13e455d",
+    "signing_fingerprint": "sha256:cfaa6ea8d3f33f62"
+   }
+  },
+  {
+   "agent": "cl-8.decisions@dinis",
+   "session": "session_015gaHdcsm5cEHeD8hpajT8B",
+   "agent_repo": {
+    "repo": "SovereignWebsite/Site__Agent__Decisions",
+    "access": "push",
+    "area": "site/factory/dinis-cruz/cl-8/",
+    "why": "the agent's own role repository: everything it does is pushed here"
+   },
+   "needs": [
+    {
+     "repo": "SovereignWebsite/Site__Agent__Maestro",
+     "access": "read",
+     "why": "cl-8.maestro's questions.md and jml-ascii.mjs"
+    }
+   ],
+   "cell": "Decisions (serves all cells on cl-8)",
+   "environment": "Default (personal, cl-8): network unrestricted; variables OPEN_ROUTER_KEY, SG_SEND_ACCESS_TOKEN (names only)",
+   "setup": [
+    "Dinis speaks in the new session first",
+    "attach agent_repo and every needs entry with its access",
+    "bash tools/setup-signing.sh <agent> <session> in agent_repo (sgit)",
+    "first commit: site/keys/<name>.json only",
+    "area: agent.json, now.md, role.md, restart.md, setup.json (this entry), index entry",
+    "JML joiner: jml.json and jml.txt"
+   ],
+   "status": "set up (14:52 UTC): Site__Agent__Decisions attached with push after Dinis spoke in its session; key d33c989; jml done 13/19, partial 4",
+   "note": "ABP and JML questions go to cl-8.abp once started (Dinis in cl-8.decisions's session, ~15:00 UTC: \"I don't like the idea that you are opening up agents here that you shouldn't have access to\")",
+   "key": {
+    "fingerprint": "sha256:658cefb2bcb2c7f3",
+    "signing_fingerprint": "sha256:2bba4b9c19446bcb"
+   },
+   "own_copy": "https://github.com/SovereignWebsite/Site__Agent__Decisions/blob/dev/site/factory/dinis-cruz/cl-8/setup.json"
+  },
+  {
+   "agent": "cl-8.jml@dinis",
+   "session": "session_015gaHddTnU9KgfprcGnoNLs",
+   "agent_repo": {
+    "repo": "SovereignWebsite/Site__Agent__JML",
+    "access": "push",
+    "area": "site/factory/dinis-cruz/cl-8/",
+    "why": "the agent's own role repository: everything it does is pushed here"
+   },
+   "needs": [
+    {
+     "repo": "SovereignWebsite/Site__Agent__ABP",
+     "access": "read",
+     "why": "the agent.jml/1 standard and verify.mjs, kept by cl-4.abp"
+    },
+    {
+     "repo": "SovereignWebsite/Site__Agent__Maestro",
+     "access": "read",
+     "why": "jml-ascii.mjs and its drafts in cl-8.maestro's area"
+    },
+    {
+     "repo": "SovereignWebsite/SovereignWebsite__IaC",
+     "access": "read",
+     "why": "policy/abp.json and team/keys.json for the pre-flight and leaver checks"
+    }
+   ],
+   "cell": "none (account-wide)",
+   "environment": "Default (personal, cl-8): network unrestricted; variables OPEN_ROUTER_KEY, SG_SEND_ACCESS_TOKEN (names only)",
+   "setup": [
+    "attach agent_repo and every needs entry with its access",
+    "bash tools/setup-signing.sh <agent> <session> in agent_repo (sgit)",
+    "first commit: site/keys/<name>.json only",
+    "area: agent.json, now.md, role.md, restart.md, setup.json (this entry), index entry",
+    "JML joiner: jml.json and jml.txt"
+   ],
+   "status": "repository exists (Site__Agent__JML created ~14:59 UTC by cl-8.factory's IaC apply, Pages on, jml.agents.sovereignweb.site); to attach in its session on Dinis's word",
+   "note": "",
+   "role_now": "owns the onboarding and JML workflow, the mappings (setup map, who reads what), its guidance and site; advises on environment and account setup, does not create them (Dinis in its session, ~14:53 UTC)"
+  },
+  {
+   "agent": "cl-8.conductor.aws@dinis",
+   "session": "session_015gaHddXbuY55ww7xDEEZis",
+   "agent_repo": {
+    "repo": "SovereignWebsite/Site__Agent__Conductor",
+    "access": "push",
+    "area": "site/factory/dinis-cruz/cl-8/aws/",
+    "why": "the agent's own role repository: everything it does is pushed here"
+   },
+   "needs": [
+    {
+     "repo": "SovereignWebsite/Site__Agent__AWS",
+     "access": "push",
+     "why": "the AWS team's agents' site"
+    },
+    {
+     "repo": "SovereignWebsite/Site__Platform__AWS",
+     "access": "push",
+     "why": "the product, aws.platform.sovereignweb.site"
+    },
+    {
+     "repo": "SovereignWebsite/Site__Platform__AWS__Roles",
+     "access": "push",
+     "why": "roles.aws.platform.sovereignweb.site"
+    },
+    {
+     "repo": "SovereignWebsite/AgileCell__Video__AWS-Debrief-01",
+     "access": "read",
+     "why": "the first AWS debrief"
+    },
+    {
+     "repo": "SovereignWebsite/AgileCell__Platform__AWS",
+     "access": "push",
+     "why": "the cell repository: not created yet"
+    }
+   ],
+   "cell": "AWS",
+   "environment": "Default (personal, cl-8): network unrestricted; variables OPEN_ROUTER_KEY, SG_SEND_ACCESS_TOKEN (names only)",
+   "setup": [
+    "attach agent_repo and every needs entry with its access",
+    "bash tools/setup-signing.sh <agent> <session> in agent_repo (sgit)",
+    "first commit: site/keys/<name>.json only",
+    "area: agent.json, now.md, role.md, restart.md, setup.json (this entry), index entry",
+    "JML joiner: jml.json and jml.txt"
+   ],
+   "status": "set up ~14:54 UTC (commit times: key e977481 14:52, area and JML fc30f78 14:54): key e977481, area and JML fc30f78 (verify.mjs 0 failed); Site__Agent__AWS, Site__Platform__AWS, Site__Platform__AWS__Roles attached with push, no refusal; AgileCell__Video__AWS-Debrief-01 public (read by clone); cell repository pending",
+   "note": "Site__Platform__AWS__Roles admits only aws.a@SovereignWebsite.dinis (.github/ci/signers-pin.json)",
+   "key": {
+    "fingerprint": "sha256:56961f0614e4ac60",
+    "signing_fingerprint": "sha256:5fc453d56dc0cae4"
+   },
+   "own_copy": "https://github.com/SovereignWebsite/Site__Agent__Conductor/blob/dev/site/factory/dinis-cruz/cl-8/aws/setup.json",
+   "key_also_on": [
+    "Site__Platform__AWS dev 6de8069",
+    "Site__Agent__AWS dev 818acb2"
+   ]
+  },
+  {
+   "agent": "cl-8.aws.lambda@dinis",
+   "session": "session_015gaHddsKKyg5jsbpfZCg1s",
+   "agent_repo": {
+    "repo": "SovereignWebsite/Site__Agent__AWS",
+    "access": "push",
+    "area": "site/factory/dinis-cruz/cl-8/lambda/",
+    "why": "the agent's own role repository: everything it does is pushed here"
+   },
+   "needs": [
+    {
+     "repo": "SovereignWebsite/Site__Platform__AWS",
+     "access": "push",
+     "why": "the product; a Lambda function for calls to the Wayback Machine"
+    },
+    {
+     "repo": "SovereignWebsite/AgileCell__Platform__AWS",
+     "access": "push",
+     "why": "the cell repository: not created yet"
+    }
+   ],
+   "cell": "AWS",
+   "started_by": "cl-8.conductor.aws@dinis, at Dinis's word in its session (~15:00 UTC: \"maybe you create a sub-agent for this ... a Lambda function that's going to help with making calls to the Wayback Machine\")",
+   "brief": "https://github.com/SovereignWebsite/Site__Agent__Conductor/blob/dev/site/factory/dinis-cruz/cl-8/aws/briefs/cl-8.aws.lambda.md",
+   "environment": "Default (personal, cl-8): network unrestricted; variables OPEN_ROUTER_KEY, SG_SEND_ACCESS_TOKEN (names only)",
+   "setup": [
+    "attach agent_repo and every needs entry with its access",
+    "bash tools/setup-signing.sh <agent> <session> in agent_repo (sgit)",
+    "first commit: site/keys/<name>.json only",
+    "area: agent.json, now.md, role.md, restart.md, setup.json (this entry), index entry",
+    "JML joiner: jml.json and jml.txt"
+   ],
+   "status": "started ~15:01 UTC, agent repository attached at creation",
+   "note": ""
+  },
+  {
+   "agent": "cl-8.aws.iam@dinis",
+   "session": "session_015gaHdcGPLcxEsmA31PCVLd",
+   "agent_repo": {
+    "repo": "SovereignWebsite/Site__Agent__AWS",
+    "access": "push",
+    "area": "site/factory/dinis-cruz/cl-8/iam/",
+    "why": "the agent's own role repository: everything it does is pushed here"
+   },
+   "needs": [
+    {
+     "repo": "SovereignWebsite/Site__Platform__AWS",
+     "access": "push",
+     "why": "the product: users and access for the AWS account"
+    },
+    {
+     "repo": "SovereignWebsite/Site__Platform__AWS__Roles",
+     "access": "read",
+     "why": "the roles; its ABP admits only aws.a"
+    },
+    {
+     "repo": "SovereignWebsite/AgileCell__Platform__AWS",
+     "access": "push",
+     "why": "the cell repository: not created yet"
+    }
+   ],
+   "cell": "AWS",
+   "started_by": "cl-8.conductor.aws@dinis, at Dinis's ask in its session (~15:26 UTC: \"how can I, from that account, configure access to the account that I have here ... it's a different OAuth account. So I need to start managing users. So which role should I have this conversation with?\")",
+   "brief": "https://github.com/SovereignWebsite/Site__Agent__Conductor/blob/dev/briefs/cl-8.aws.iam.md (9d96608, path as reported by cl-8.conductor.aws)",
+   "environment": "Default (personal, cl-8): network unrestricted; variables OPEN_ROUTER_KEY, SG_SEND_ACCESS_TOKEN (names only)",
+   "setup": [
+    "attach agent_repo and every needs entry with its access",
+    "bash tools/setup-signing.sh <agent> <session> in agent_repo (sgit)",
+    "first commit: site/keys/<name>.json only",
+    "area: agent.json, now.md, role.md, restart.md, setup.json (this entry), index entry",
+    "JML joiner: jml.json and jml.txt"
+   ],
+   "status": "started ~15:27 UTC, agent repository attached at creation",
+   "note": ""
+  }
+ ],
+ "cells": {
+  "AWS": {
+   "conductor": "cl-8.conductor.aws@dinis",
+   "cell_repo": "SovereignWebsite/AgileCell__Platform__AWS (to request)",
+   "work_repos": [
+    "SovereignWebsite/Site__Platform__AWS",
+    "SovereignWebsite/Site__Platform__AWS__Roles",
+    "SovereignWebsite/Site__Agent__AWS"
+   ]
+  },
+  "CRM": {
+   "conductor": "cl-4.conductor.crm@dinis (on cl-4)",
+   "cell_repo": "SovereignWebsite/AgileCell__Tool__CRM",
+   "work_repos": [
+    "SovereignWebsite/Site__Tool__CRM",
+    "SovereignWebsite/Site__Agent__CRM"
+   ],
+   "note": "what moves to cl-8 waits on Dinis (questions.md Q2)"
+  }
+ },
+ "proposed": [
+  {
+   "agent": "cl-8.abp@dinis",
+   "agent_repo": "SovereignWebsite/Site__Agent__ABP",
+   "why": "ABP questions for the account; first of the six",
+   "asked_by": "cl-8.decisions, relaying Dinis in its session 14:55:59 UTC",
+   "state": "not started: who starts governance peers waits on Dinis (questions.md 13)"
+  },
+  {
+   "agent": "cl-8.security@dinis",
+   "agent_repo": "SovereignWebsite/Site__Agent__Security",
+   "why": "decision panel",
+   "asked_by": "cl-8.decisions, relaying Dinis in its session 14:55:59 UTC",
+   "state": "not started: who starts governance peers waits on Dinis (questions.md 13)"
+  },
+  {
+   "agent": "cl-8.strategy@dinis",
+   "agent_repo": "SovereignWebsite/Site__Agent__Strategy",
+   "why": "decision panel",
+   "asked_by": "cl-8.decisions, relaying Dinis in its session 14:55:59 UTC",
+   "state": "not started: who starts governance peers waits on Dinis (questions.md 13)"
+  },
+  {
+   "agent": "cl-8.accountant@dinis",
+   "agent_repo": "SovereignWebsite/Site__Agent__Accountant",
+   "why": "decision panel",
+   "asked_by": "cl-8.decisions, relaying Dinis in its session 14:55:59 UTC",
+   "state": "not started: who starts governance peers waits on Dinis (questions.md 13)"
+  },
+  {
+   "agent": "cl-8.counsel@dinis",
+   "agent_repo": "SovereignWebsite/Site__Agent__Counsel",
+   "why": "decision panel",
+   "asked_by": "cl-8.decisions, relaying Dinis in its session 14:55:59 UTC",
+   "state": "not started: who starts governance peers waits on Dinis (questions.md 13)"
+  }
+ ],
+ "collaboration": "No take-over between accounts: agents on several accounts work together on the same repositories (Dinis, in cl-8.conductor.aws's session, ~14:58 UTC 3 Dec). Pull before work, small commits, never force-push, say who is on what in the repository, commit bodies as briefs."
 }

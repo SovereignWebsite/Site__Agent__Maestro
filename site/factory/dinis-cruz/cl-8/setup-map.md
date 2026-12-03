@@ -24,6 +24,7 @@ So, for every agent:
 | cl-8.jml@dinis | Site__Agent__JML | Site__Agent__ABP (read), Site__Agent__Maestro (read) | none (account-wide) | not set up: agent repository does not exist (request F-CL8-1, Dinis's yes 14:49 UTC) |
 | cl-8.conductor.aws@dinis | Site__Agent__Conductor | Site__Agent__AWS (push), Site__Platform__AWS (push), Site__Platform__AWS__Roles (push), AgileCell__Video__AWS-Debrief-01 (read), AgileCell__Platform__AWS (push) | AWS | set up ~14:55 UTC, no refusals (agent repository attached at creation) |
 | cl-8.aws.lambda@dinis | Site__Agent__AWS | Site__Platform__AWS (push), AgileCell__Platform__AWS (push, to create) | AWS | started ~15:01 UTC by cl-8.conductor.aws, agent repository attached at creation |
+| cl-8.aws.iam@dinis | Site__Agent__AWS | Site__Platform__AWS (push), Site__Platform__AWS__Roles (read), AgileCell__Platform__AWS (push, to create) | AWS | started ~15:27 UTC by cl-8.conductor.aws, agent repository attached at creation |
 
 ## Gaps this map shows
 - Three of five agents started before their repositories were attached; their own attach calls were refused. Creation attaches only one repository (`source_url`), so the others still need attaching in each session.

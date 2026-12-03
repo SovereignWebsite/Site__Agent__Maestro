@@ -1,91 +1,104 @@
 {
-  "updated": "2026-12-03T15:01Z",
-  "account": "cl-8",
-  "sessions": [
-    {
-      "id": "session_015gaHdcBLUVvLxR1NVuC3P6",
-      "title": "cl-8.maestro@dinis",
-      "agent": "cl-8.maestro@dinis",
-      "status": "running",
-      "repositories": [
-        "SovereignWebsite/Site__Agent__Maestro (push)"
-      ]
-    },
-    {
-      "id": "session_015gaHddopy7Uj8n2ps4xuff",
-      "url": "https://claude.ai/code/session_015gaHddopy7Uj8n2ps4xuff",
-      "title": "cl-8.factory@dinis",
-      "agent": "cl-8.factory@dinis",
-      "status": "part set up: IaC branch work/cl-8.factory-jml; waits on a policy entry and Dinis's merge",
-      "started_by": "cl-8.maestro@dinis",
-      "started_at": "2026-12-03T14:43Z",
-      "model": "claude-opus-5-5",
-      "repositories": [
-        "SovereignWebsite/Site__Agent__Factory (home)",
-        "SovereignWebsite/SovereignWebsite__IaC"
-      ],
-      "work": "first work: IaC request for Site__Agent__JML"
-    },
-    {
-      "id": "session_015gaHdcsm5cEHeD8hpajT8B",
-      "url": "https://claude.ai/code/session_015gaHdcsm5cEHeD8hpajT8B",
-      "title": "cl-8.decisions@dinis",
-      "agent": "cl-8.decisions@dinis",
-      "status": "set up: key, area, jml (Site__Agent__Decisions d33c989..d0e9b15)",
-      "started_by": "cl-8.maestro@dinis",
-      "started_at": "2026-12-03T14:43Z",
-      "model": "claude-opus-5-5",
-      "repositories": [
-        "SovereignWebsite/Site__Agent__Decisions (home)"
-      ],
-      "work": "first work: cl-8 decision records; questions.md as first requests"
-    },
-    {
-      "id": "session_015gaHddTnU9KgfprcGnoNLs",
-      "url": "https://claude.ai/code/session_015gaHddTnU9KgfprcGnoNLs",
-      "title": "cl-8.jml@dinis",
-      "agent": "cl-8.jml@dinis",
-      "status": "held (no repository); role widened by Dinis ~14:53 UTC: owns onboarding, JML, mappings and guidance; advises on setup",
-      "started_by": "cl-8.maestro@dinis",
-      "started_at": "2026-12-03T14:43Z",
-      "model": "claude-opus-5-5",
-      "repositories": [
-        "SovereignWebsite/Site__Agent__ABP (staging area site/factory/dinis-cruz/cl-8/jml/ until Site__Agent__JML exists)"
-      ],
-      "work": "first work: JML runbook, joiner generator, leaver side, onboarding findings"
-    },
-    {
-      "id": "session_015gaHddXbuY55ww7xDEEZis",
-      "url": "https://claude.ai/code/session_015gaHddXbuY55ww7xDEEZis",
-      "title": "cl-8.conductor.aws@dinis",
-      "agent": "cl-8.conductor.aws@dinis",
-      "status": "set up: key e977481, area fc30f78; asks Dinis: take over aws.c's work or add to it, and a first wave of five",
-      "started_by": "cl-8.maestro@dinis",
-      "started_at": "2026-12-03T14:51Z",
-      "model": "claude-opus-5-5",
-      "repositories": [
-        "SovereignWebsite/Site__Agent__Conductor (home, attached at creation)",
-        "SovereignWebsite/Site__Agent__AWS",
-        "SovereignWebsite/Site__Platform__AWS",
-        "SovereignWebsite/Site__Platform__AWS__Roles",
-        "SovereignWebsite/AgileCell__Video__AWS-Debrief-01 (read)"
-      ],
-      "work": "AWS cell conductor; Dinis talks to it directly"
-    },
-    {
-      "id": "session_015gaHddsKKyg5jsbpfZCg1s",
-      "url": "https://claude.ai/code/session_015gaHddsKKyg5jsbpfZCg1s",
-      "title": "cl-8.aws.lambda@dinis",
-      "agent": "cl-8.aws.lambda@dinis",
-      "status": "started",
-      "started_by": "cl-8.conductor.aws@dinis",
-      "started_at": "2026-12-03T15:01Z",
-      "repositories": [
-        "SovereignWebsite/Site__Agent__AWS (agent repository, attached at creation)",
-        "SovereignWebsite/Site__Platform__AWS"
-      ],
-      "work": "a Lambda function for calls to the Wayback Machine"
-    }
-  ],
-  "scheduled_tasks": []
+ "updated": "2026-12-03T15:28Z",
+ "account": "cl-8",
+ "sessions": [
+  {
+   "id": "session_015gaHdcBLUVvLxR1NVuC3P6",
+   "title": "cl-8.maestro@dinis",
+   "agent": "cl-8.maestro@dinis",
+   "status": "running",
+   "repositories": [
+    "SovereignWebsite/Site__Agent__Maestro (push)"
+   ]
+  },
+  {
+   "id": "session_015gaHddopy7Uj8n2ps4xuff",
+   "url": "https://claude.ai/code/session_015gaHddopy7Uj8n2ps4xuff",
+   "title": "cl-8.factory@dinis",
+   "agent": "cl-8.factory@dinis",
+   "status": "part set up: IaC branch work/cl-8.factory-jml; waits on a policy entry and Dinis's merge",
+   "started_by": "cl-8.maestro@dinis",
+   "started_at": "2026-12-03T14:43Z",
+   "model": "claude-opus-5-5",
+   "repositories": [
+    "SovereignWebsite/Site__Agent__Factory (home)",
+    "SovereignWebsite/SovereignWebsite__IaC"
+   ],
+   "work": "first work: IaC request for Site__Agent__JML"
+  },
+  {
+   "id": "session_015gaHdcsm5cEHeD8hpajT8B",
+   "url": "https://claude.ai/code/session_015gaHdcsm5cEHeD8hpajT8B",
+   "title": "cl-8.decisions@dinis",
+   "agent": "cl-8.decisions@dinis",
+   "status": "set up: key, area, jml (Site__Agent__Decisions d33c989..d0e9b15)",
+   "started_by": "cl-8.maestro@dinis",
+   "started_at": "2026-12-03T14:43Z",
+   "model": "claude-opus-5-5",
+   "repositories": [
+    "SovereignWebsite/Site__Agent__Decisions (home)"
+   ],
+   "work": "first work: cl-8 decision records; questions.md as first requests"
+  },
+  {
+   "id": "session_015gaHddTnU9KgfprcGnoNLs",
+   "url": "https://claude.ai/code/session_015gaHddTnU9KgfprcGnoNLs",
+   "title": "cl-8.jml@dinis",
+   "agent": "cl-8.jml@dinis",
+   "status": "held (no repository); role widened by Dinis ~14:53 UTC: owns onboarding, JML, mappings and guidance; advises on setup",
+   "started_by": "cl-8.maestro@dinis",
+   "started_at": "2026-12-03T14:43Z",
+   "model": "claude-opus-5-5",
+   "repositories": [
+    "SovereignWebsite/Site__Agent__ABP (staging area site/factory/dinis-cruz/cl-8/jml/ until Site__Agent__JML exists)"
+   ],
+   "work": "first work: JML runbook, joiner generator, leaver side, onboarding findings"
+  },
+  {
+   "id": "session_015gaHddXbuY55ww7xDEEZis",
+   "url": "https://claude.ai/code/session_015gaHddXbuY55ww7xDEEZis",
+   "title": "cl-8.conductor.aws@dinis",
+   "agent": "cl-8.conductor.aws@dinis",
+   "status": "set up: key e977481, area fc30f78; asks Dinis: take over aws.c's work or add to it, and a first wave of five",
+   "started_by": "cl-8.maestro@dinis",
+   "started_at": "2026-12-03T14:51Z",
+   "model": "claude-opus-5-5",
+   "repositories": [
+    "SovereignWebsite/Site__Agent__Conductor (home, attached at creation)",
+    "SovereignWebsite/Site__Agent__AWS",
+    "SovereignWebsite/Site__Platform__AWS",
+    "SovereignWebsite/Site__Platform__AWS__Roles",
+    "SovereignWebsite/AgileCell__Video__AWS-Debrief-01 (read)"
+   ],
+   "work": "AWS cell conductor; Dinis talks to it directly"
+  },
+  {
+   "id": "session_015gaHddsKKyg5jsbpfZCg1s",
+   "url": "https://claude.ai/code/session_015gaHddsKKyg5jsbpfZCg1s",
+   "title": "cl-8.aws.lambda@dinis",
+   "agent": "cl-8.aws.lambda@dinis",
+   "status": "started",
+   "started_by": "cl-8.conductor.aws@dinis",
+   "started_at": "2026-12-03T15:01Z",
+   "repositories": [
+    "SovereignWebsite/Site__Agent__AWS (agent repository, attached at creation)",
+    "SovereignWebsite/Site__Platform__AWS"
+   ],
+   "work": "a Lambda function for calls to the Wayback Machine"
+  },
+  {
+   "id": "session_015gaHdcGPLcxEsmA31PCVLd",
+   "url": "https://claude.ai/code/session_015gaHdcGPLcxEsmA31PCVLd",
+   "title": "cl-8.aws.iam@dinis",
+   "agent": "cl-8.aws.iam@dinis",
+   "status": "started",
+   "started_by": "cl-8.conductor.aws@dinis",
+   "started_at": "2026-12-03T15:27Z",
+   "repositories": [
+    "SovereignWebsite/Site__Agent__AWS (home)"
+   ],
+   "work": "users and access for the AWS account from a different OAuth account"
+  }
+ ],
+ "scheduled_tasks": []
 }
