@@ -1,6 +1,6 @@
 {
   "about": "cl-8's central map: for each agent, its own role repository (where it pushes everything), the repositories its work needs, its cell, its environment and its setup. Kept by cl-8.maestro. Each agent keeps the same entry as setup.json in its own area in its agent repository; this is the copy. Rule from Dinis, 3 Dec ~14:53 UTC (setup-map.md).",
-  "updated": "2026-12-03T14:56Z",
+  "updated": "2026-12-03T15:00Z",
   "account": "cl-8 (core account: no __Claude__8 repositories)",
   "agents": [
     {
@@ -77,11 +77,6 @@
           "repo": "SovereignWebsite/Site__Agent__Maestro",
           "access": "read",
           "why": "cl-8.maestro's questions.md and jml-ascii.mjs"
-        },
-        {
-          "repo": "SovereignWebsite/Site__Agent__ABP",
-          "access": "read",
-          "why": "verify.mjs; add_repo (read) refused \"[Unauthorized Access]\"; waits on Dinis's word in its session (it will not route round by cloning)"
         }
       ],
       "cell": "Decisions (serves all cells on cl-8)",
@@ -95,7 +90,7 @@
         "JML joiner: jml.json and jml.txt"
       ],
       "status": "set up (14:52 UTC): Site__Agent__Decisions attached with push after Dinis spoke in its session; key d33c989; jml done 13/19, partial 4",
-      "note": "",
+      "note": "ABP and JML questions go to cl-8.abp once started (Dinis in cl-8.decisions's session, ~15:00 UTC: \"I don't like the idea that you are opening up agents here that you shouldn't have access to\")",
       "key": {
         "fingerprint": "sha256:658cefb2bcb2c7f3",
         "signing_fingerprint": "sha256:2bba4b9c19446bcb"
@@ -121,6 +116,11 @@
           "repo": "SovereignWebsite/Site__Agent__Maestro",
           "access": "read",
           "why": "jml-ascii.mjs and its drafts in cl-8.maestro's area"
+        },
+        {
+          "repo": "SovereignWebsite/SovereignWebsite__IaC",
+          "access": "read",
+          "why": "policy/abp.json and team/keys.json for the pre-flight and leaver checks"
         }
       ],
       "cell": "none (account-wide)",
@@ -209,5 +209,42 @@
       ],
       "note": "what moves to cl-8 waits on Dinis (questions.md Q2)"
     }
-  }
+  },
+  "proposed": [
+    {
+      "agent": "cl-8.abp@dinis",
+      "agent_repo": "SovereignWebsite/Site__Agent__ABP",
+      "why": "ABP questions for the account; first of the six",
+      "asked_by": "cl-8.decisions, relaying Dinis in its session 14:55:59 UTC",
+      "state": "not started: who starts governance peers waits on Dinis (questions.md 13)"
+    },
+    {
+      "agent": "cl-8.security@dinis",
+      "agent_repo": "SovereignWebsite/Site__Agent__Security",
+      "why": "decision panel",
+      "asked_by": "cl-8.decisions, relaying Dinis in its session 14:55:59 UTC",
+      "state": "not started: who starts governance peers waits on Dinis (questions.md 13)"
+    },
+    {
+      "agent": "cl-8.strategy@dinis",
+      "agent_repo": "SovereignWebsite/Site__Agent__Strategy",
+      "why": "decision panel",
+      "asked_by": "cl-8.decisions, relaying Dinis in its session 14:55:59 UTC",
+      "state": "not started: who starts governance peers waits on Dinis (questions.md 13)"
+    },
+    {
+      "agent": "cl-8.accountant@dinis",
+      "agent_repo": "SovereignWebsite/Site__Agent__Accountant",
+      "why": "decision panel",
+      "asked_by": "cl-8.decisions, relaying Dinis in its session 14:55:59 UTC",
+      "state": "not started: who starts governance peers waits on Dinis (questions.md 13)"
+    },
+    {
+      "agent": "cl-8.counsel@dinis",
+      "agent_repo": "SovereignWebsite/Site__Agent__Counsel",
+      "why": "decision panel",
+      "asked_by": "cl-8.decisions, relaying Dinis in its session 14:55:59 UTC",
+      "state": "not started: who starts governance peers waits on Dinis (questions.md 13)"
+    }
+  ]
 }
