@@ -690,3 +690,6 @@ Earlier messages, 19 to 22 Nov, are in PrompTugal__News__Website board/team/maes
 - 18:30 | Dinis, in b.maestro's session | word | "yes those names are good", then "let's do them here": b.maestro starts richard.b and dima.b.
 - 18:35 | to b.factory (session_01Kw9UwBqEqrxrSBwvLEVJY6) | send_message | names confirmed; send the repository names once Org apply has made them. conductor.b's old session is inactive; the same note went to b.padel.studio at 18:40.
 - 18:40 | Dinis asked about a C team message on five PrompTugal videos | checked | nothing in the sealed mail (0 new), from-c.md (last row 2 Dec 18:50) or account C's area in this repository.
+- 18:58 | from b.factory | received | Dinis said "push 49cd646" in its session; IaC dev 00fd316; Org apply run 47179615633 made Site__Sport__Padel__Richard and Site__Sport__Padel__Dima (Pages, domains, seed, main-locked, dev-safe).
+- 18:59 | started at Dinis's word in this session ("let's do them here") | create_session | richard.b session_01Kw9UwEbj53sieAP6TFi314 (Site__Sport__Padel__Richard, dev), dima.b session_01Kw9UwEGb8kdiAk8yrCo2Be (Site__Sport__Padel__Dima, dev); full-id signing; prompts in start-prompts/richard.b.md and dima.b.md.
+- 19:00 | to b.padel.studio and b.factory | send_message | the two keeper links; b.padel.studio sends the coach details and passes the links to conductor.b.
