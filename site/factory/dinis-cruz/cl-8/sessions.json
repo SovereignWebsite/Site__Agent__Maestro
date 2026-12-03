@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-03T14:49Z",
+  "updated": "2026-12-03T14:52Z",
   "account": "cl-8",
   "sessions": [
     {
@@ -16,7 +16,7 @@
       "url": "https://claude.ai/code/session_015gaHddopy7Uj8n2ps4xuff",
       "title": "cl-8.factory@dinis",
       "agent": "cl-8.factory@dinis",
-      "status": "blocked: push refused; key sha256:cfaa6ea8d3f33f62 (signing) held locally",
+      "status": "blocked: no push, no IaC requests/** rights; F-CL8-1 Site__Agent__JML prepared (Dinis: 'yes, go with Site__Agent__JML', 14:49); direct GitHub org and AWS attempts refused",
       "started_by": "cl-8.maestro@dinis",
       "started_at": "2026-12-03T14:43Z",
       "model": "claude-opus-5-5",
@@ -53,6 +53,24 @@
         "SovereignWebsite/Site__Agent__ABP (staging area site/factory/dinis-cruz/cl-8/jml/ until Site__Agent__JML exists)"
       ],
       "work": "first work: JML runbook, joiner generator, leaver side, onboarding findings"
+    },
+    {
+      "id": "session_015gaHddXbuY55ww7xDEEZis",
+      "url": "https://claude.ai/code/session_015gaHddXbuY55ww7xDEEZis",
+      "title": "cl-8.conductor.aws@dinis",
+      "agent": "cl-8.conductor.aws@dinis",
+      "status": "started",
+      "started_by": "cl-8.maestro@dinis",
+      "started_at": "2026-12-03T14:51Z",
+      "model": "claude-opus-5-5",
+      "repositories": [
+        "SovereignWebsite/Site__Agent__Conductor (home, attached at creation)",
+        "SovereignWebsite/Site__Agent__AWS",
+        "SovereignWebsite/Site__Platform__AWS",
+        "SovereignWebsite/Site__Platform__AWS__Roles",
+        "SovereignWebsite/AgileCell__Video__AWS-Debrief-01 (read)"
+      ],
+      "work": "AWS cell conductor; Dinis talks to it directly"
     }
   ],
   "scheduled_tasks": []
