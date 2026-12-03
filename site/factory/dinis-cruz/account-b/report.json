@@ -2,18 +2,20 @@
  "account": "cl-2",
  "was": "B",
  "maestro": "b.maestro (maestro.b@account-b.dinis)",
- "as_of": "2026-12-03T16:20Z",
- "next_by": "2026-12-03T20:19Z",
+ "as_of": "2026-12-03T20:20Z",
+ "next_by": "2026-12-04T00:19Z",
  "bandwidth": {
   "week": "about 7% of the week used at 02:40 UTC 1 Dec (reset Mon 30 Nov); room for the websites",
   "resets": "Mon 7 Dec 00:00 UTC",
   "maestro_context": "well over half of its window; handover due, Dinis starts it"
  },
  "centres_of_gravity": [
+  "padel coach sites: Site__Sport__Padel__Richard and Site__Sport__Padel__Dima made by b.factory (IaC 00fd316, Dinis's \"push 49cd646\"); keepers richard.b and dima.b started by b.maestro at Dinis's word (\"let's do them here\"), 18:59 UTC; dima.b's key and holding page live (HTTPS certificate pending); the coach's details wait on Dinis's word of what may be published",
+  "AWS identity brainstorm with Dinis (20:00 UTC): his pinned Google login as the only IAM admin, one identity per agent, task roles per piece of work, short-lived certificates or a broker for elevation; brief for the cl-9 AWS identity agent once Dinis names it",
   "commerce, many-to-many (Dinis 19:00 UTC in conductor.b's session): five new agents (commerce.b, sales.b, fulfilment.b, support.b, storefronts.b), all set up with keys, blocked on the commerce cell AgileCell__Commerce__One-Catalogue (b.factory b83103e, Dinis's push) and Dinis's answers on Bookvault, prices, counsel and a Stripe test account",
   "the book (One Human, Nine Agents): book-marketing.b plus reviews.b, bookshops.b and publishing.b (session 2s, all on AgileCell__Marketing__Book since 11:02 3 Dec); five outreach drafts and the plan wait on Dinis. agencies.b waits on its brief's decisions",
   "Black Hat Europe 2026 map: blackhat.b keeps AgileCell__Event__BlackHat-EU-2026 (Dinis: \"yes become the keeper\"); one map shared with account F's London team, who write the articles; blocked on the source until Dinis says in blackhat.b's session that archived copies may be used",
-  "services: the web archive cell (archive.b, on Sonnet; plan with nine decisions for Dinis; its three commits need a full-id rewrite with dev-safe off), the browser bridge (bridge.b; cell 62bce3d waits on Dinis's push), and a proposal for cloneable review cells (security, maestro, design, wellness)",
+  "services: the web archive cell (archive.b, on Sonnet; plan with nine decisions for Dinis; its three commits need a full-id rewrite with dev-safe off), the browser bridge (bridge.b, AgileCell__Tool__Browser-Bridge, IaC 1908d51; design v0.1; four questions for Dinis), and a proposal for cloneable review cells (security, maestro, design, wellness)",
   "the PrompTugal.news showreel: v0.5 pinned at /drafts/v0.5/ for F; all five Shorts are live on Instagram and YouTube (b.showreel.shorts, about 01:00 UTC 3 Dec); the video-v1 release on 84be205 still waits on Dinis",
   "b.showreel.shorts in the same cell: Shorts live at /shorts/; the b.social reissue waits on Dinis's order, times and yes",
   "the SWS Studio on account B: studio.b is keeper while account C is down (session 2 after a handover); published page, ledger and facts.md done",
@@ -22,15 +24,15 @@
   "estate hygiene: titles in sync (checked every wake), 11 stale sessions archived, the maestro holds every vault key (rule 2 Dec; register vault-register.json), shared-signer and trailer rules in the signing guide, the release.yml fix in all 23 cells",
   "PrompTugal news bulletins and the Ask page fix wait on account F"
  ],
- "running": "scheduled: b.maestro every 4 hours at :18 (the back-off floor, from 08:20 on 3 Dec); suno.b every 8 hours (producing); feedback.b on Dinis's hours. Stopped 3 Dec under the back-off rule: b.padel.studio, b.site.oscar. The ten agents started on 2 Dec have no wakes and all wait on Dinis",
+ "running": "scheduled: b.maestro every 4 hours at :18 (the back-off floor, from 08:20 on 3 Dec); suno.b every 8 hours (producing); feedback.b on Dinis's hours. Stopped 3 Dec under the back-off rule: b.padel.studio, b.site.oscar. richard.b and dima.b (started 18:59, no wakes). The ten agents started on 2 Dec have no wakes and all wait on Dinis",
  "can_take": "the ten new agents are set up and mostly idle; B has room for their repositories and first builds once Dinis answers; more websites on Dinis's word",
  "to_hand_off": [
   "CRM development: moved to account A (done 1 Dec)",
   "sensitive handovers (b.factory at 53% context, maestro.b): Dinis starts them"
  ],
- "waiting_on_dinis": "b.factory: \"push 62bce3d\" (browser bridge) and dev-safe off for the archive.b rewrite; archive.b: its plan's nine decisions; bridge.b: where Fix the Page's source lives; blackhat.b: source route (a connected computer or saved pages; the Internet Archive refuses cloud addresses); services: yes or no to the cloneable review cells and the decisions in briefs/2026-12-03-cloneable-service-cells.md, and whether B's agents move under conductors; reviews.b: its five drafts; book-marketing.b: four decisions; fulfilment.b: print specs and the Bookvault key; commerce decisions unchanged",
+ "waiting_on_dinis": "dima.b: what of the coach's details may go on the site (https://claude.ai/code/session_01Kw9UwEGb8kdiAk8yrCo2Be); the AWS identity brief: which cl-9 agent; title format v3 (cl-8's rule, CLAUDE.md 18:56): b.maestro retitled itself, and asks whether to message every live B agent to retitle now or as each next works; b.factory: dev-safe off for the archive.b rewrite; archive.b: its plan's nine decisions; bridge.b: where Fix the Page's source lives; blackhat.b: source route (a connected computer or saved pages; the Internet Archive refuses cloud addresses); services: yes or no to the cloneable review cells and the decisions in briefs/2026-12-03-cloneable-service-cells.md, and whether B's agents move under conductors; reviews.b: its five drafts; book-marketing.b: four decisions; fulfilment.b: print specs and the Bookvault key; commerce decisions unchanged",
  "handovers": "protocol v1; 27 Nov: b.stories session 1 to 2, the old session committed the new key signed with its own (8933739), no override needed (learnings.md)",
- "other_maestros": "cl-8.maestro: new on 3 Dec and very active (governance agents, account-check.mjs, onboarding second story); synced via outbox note fa078eb. F: active (iOS developer started, web archive sources to follow). A: last row 1 Dec. C: last row 2 Dec 18:50. D: silent since 24 Nov",
+ "other_maestros": "cl-8.maestro: active (last commit 19:16; titles v3 rule pushed to every maestro). F: active. A: last row 1 Dec, not active. C: last row 2 Dec 18:50, not active. D: silent since 24 Nov",
  "feeds": {
   "decisions": "decisions.json",
   "ideas": "ideas.json"

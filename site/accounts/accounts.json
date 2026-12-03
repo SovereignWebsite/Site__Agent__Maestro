@@ -28,7 +28,7 @@
    "maestro": "b.maestro",
    "session": "https://claude.ai/code/session_01Kw9UwEbwyWMbZ7yCr81Dq9",
    "area": "/factory/dinis-cruz/account-b/",
-   "focus": "commerce (one catalogue, many checkouts) and the book marketing team, both started 2 Dec; the Sovereign Web sites and productions: the PrompTugal.news showreel and Shorts cell, the SWS Studio while C is down, padel, Cyber Essentials; publishing for B; estate hygiene (titles, vault keys, signing); relays with A, C and F",
+   "focus": "the padel coach sites (richard.b, dima.b, started 3 Dec), commerce and the book marketing team, services (web archive, browser bridge, cloneable review cells), the Black Hat EU map; the showreel and Shorts cell, the SWS Studio while C is down, Cyber Essentials; publishing for B; estate hygiene (titles, vault keys, signing, wake back-off); relays with A, C, F and cl-8",
    "room": "about 7% of the week used (1 Dec); next reset Mon 7 Dec 00:00 UTC",
    "status": "running",
    "report": "/factory/dinis-cruz/account-b/report.json",
@@ -36,7 +36,7 @@
    "source": null,
    "key": "/keys/b.maestro.json",
    "channel": "/factory/dinis-cruz/account-b/",
-   "last_seen": "2026-12-03T16:20:00Z"
+   "last_seen": "2026-12-03T20:20:00Z"
   },
   {
    "id": "cl-3",
