@@ -2,7 +2,7 @@
  "about": "Every pending task and idea g.maestro has found on Angelo's account B, one row each, for Angelo to prioritise. Version 1. priority is null until Angelo sets it.",
  "owner": "angelo",
  "kept_by": "g.maestro@account-b.angelo",
- "updated": "2026-12-02T18:20Z",
+ "updated": "2026-12-03T20:00Z",
  "sources": [
   "https://github.com/SGit-AI/SGit-AI__Website__Web-Summit/tree/dev/people/angelo (dev at 53ef69a): conductor-b/STATE.md, conductor-b/runs.md, backlog.md, projects/*/STATE.md",
   "list_sessions and list_triggers on this account, status only"
@@ -969,7 +969,7 @@
    "since": "2026-12-01",
    "source": "https://github.com/AgentiCCells/AgentiCCells__Cell__Email/blob/work/crm.dev.a/crm/notes/for-angelo.md",
    "owner": "angelo",
-   "status": "pull request open 1 Dec: https://github.com/SovereignWebsite/Site__Tool__CRM/pull/1 (answer, agent file, key), for cl-1.conductor.crm to land and Dinis to merge the key",
+   "status": "landed 3 Dec 19:04 by the CRM's keeper (Site__Tool__CRM be2e680, notes only): our answer and the feature requests are in crm/notes/for-angelo.md on dev; g.maestro's key and team folder (rest of PR #1) not landed",
    "design_needed": false,
    "priority": null
   },
@@ -1005,7 +1005,7 @@
    "since": "2026-12-02",
    "source": "https://github.com/SovereignWebsite/Site__Tool__CRM/pull/1",
    "owner": "cl-1.conductor.crm (keeper); Dinis for the agents question",
-   "status": "requested 2 Dec in SovereignWebsite/Site__Tool__CRM#1 (a59dad5), at angelo's word; a richer CSV import not urgent",
+   "status": "landed 3 Dec 19:04 by the CRM's keeper (Site__Tool__CRM be2e680, notes only): our answer and the feature requests are in crm/notes/for-angelo.md on dev; g.maestro's key and team folder (rest of PR #1) not landed",
    "design_needed": true,
    "priority": null
   },
