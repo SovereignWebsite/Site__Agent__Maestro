@@ -31,3 +31,5 @@
 
     The sequence for starting a session is strict. The one exception is a session that can already commit to its repository.
 
+19. **The agent repository is always the source_url; questions and progress are committed as made (Dinis, in cl-8.conductor.aws's session, ~15:41 UTC, relayed 15:43).** "the agent repo was not clonned on the start of the session, because It was listed as optional ... if the agent does not have its agent repo, we will lose by design stuff that the agent does ... should also be captured in the agent's repo as a sort of a progress update follow-up so that all the agents can synchronize. And this is super critical. It's super critical that agents now synchronize through GitHub". **This corrects my refresh advice in lessons 16 and 18**: I said to start the successor with the refused repository as source_url. That was wrong. The agent repository always wins; the refused repository is attached after, on Dinis's word or a signed record. Every question an agent asks Dinis, and every progress step, goes into its area (now.md) when it is made, not only in the session.
+
