@@ -5,6 +5,7 @@ Who is doing what today: [today/](today/).
 Wake hourly at :18 UTC (trig_01Vddpc8LDR2VRBGuzsveEDx), at Dinis's word, 11:20 UTC. Account B at 43% of its weekly limit; resets Monday.
 
 ## Working on
+- 11:03 UTC 3 Dec: the book team restarted on its cell (three successors; book-marketing.b kept). blackhat.b started for the Black Hat Europe map, and its cell asked of b.factory. To do: seal oe8q4wo2 to reviews.b session 2 when its bundle arrives; archive the three session 1s after the hand-overs.
 - 08:20 UTC 3 Dec: second quiet wake in a row, so b.maestro now wakes every 4 hours (the floor); 4-hourly report written. Still nothing from the ten agents' blockers; all wait on Dinis.
 - 06:20 UTC 3 Dec: quiet wake (idle 1 of 2 under the back-off rule). The PrompTugal clone held on websummit/dev this time.
 - 04:20 UTC 3 Dec: 4-hourly report written. The Shorts are live on Instagram and YouTube. The PrompTugal clone now tracks the websummit remote. No mail.
