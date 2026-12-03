@@ -1,6 +1,6 @@
 {
   "about": "cl-8's central map: for each agent, its own role repository (where it pushes everything), the repositories its work needs, its cell, its environment and its setup. Kept by cl-8.maestro. Each agent keeps the same entry as setup.json in its own area in its agent repository; this is the copy. Rule from Dinis, 3 Dec ~14:53 UTC (setup-map.md).",
-  "updated": "2026-12-03T14:54Z",
+  "updated": "2026-12-03T14:56Z",
   "account": "cl-8 (core account: no __Claude__8 repositories)",
   "agents": [
     {
@@ -74,14 +74,20 @@
       },
       "needs": [
         {
+          "repo": "SovereignWebsite/Site__Agent__Maestro",
+          "access": "read",
+          "why": "cl-8.maestro's questions.md and jml-ascii.mjs"
+        },
+        {
           "repo": "SovereignWebsite/Site__Agent__ABP",
           "access": "read",
-          "why": "verify.mjs; add_repo (read) refused \"[Unauthorized Access]\", public clone is the way"
+          "why": "verify.mjs; add_repo (read) refused \"[Unauthorized Access]\"; waits on Dinis's word in its session (it will not route round by cloning)"
         }
       ],
       "cell": "Decisions (serves all cells on cl-8)",
       "environment": "Default (personal, cl-8): network unrestricted; variables OPEN_ROUTER_KEY, SG_SEND_ACCESS_TOKEN (names only)",
       "setup": [
+        "Dinis speaks in the new session first",
         "attach agent_repo and every needs entry with its access",
         "bash tools/setup-signing.sh <agent> <session> in agent_repo (sgit)",
         "first commit: site/keys/<name>.json only",
@@ -93,7 +99,8 @@
       "key": {
         "fingerprint": "sha256:658cefb2bcb2c7f3",
         "signing_fingerprint": "sha256:2bba4b9c19446bcb"
-      }
+      },
+      "own_copy": "https://github.com/SovereignWebsite/Site__Agent__Decisions/blob/dev/site/factory/dinis-cruz/cl-8/setup.json"
     },
     {
       "agent": "cl-8.jml@dinis",
@@ -126,7 +133,8 @@
         "JML joiner: jml.json and jml.txt"
       ],
       "status": "not set up: agent repository does not exist (request F-CL8-1, Dinis's yes 14:49 UTC)",
-      "note": ""
+      "note": "",
+      "role_now": "owns the onboarding and JML workflow, the mappings (setup map, who reads what), its guidance and site; advises on environment and account setup, does not create them (Dinis in its session, ~14:53 UTC)"
     },
     {
       "agent": "cl-8.conductor.aws@dinis",
@@ -173,8 +181,13 @@
         "area: agent.json, now.md, role.md, restart.md, setup.json (this entry), index entry",
         "JML joiner: jml.json and jml.txt"
       ],
-      "status": "agent repository attached at creation; the rest to attach",
-      "note": ""
+      "status": "set up ~14:55 UTC: key e977481, area and JML fc30f78 (verify.mjs 0 failed); Site__Agent__AWS, Site__Platform__AWS, Site__Platform__AWS__Roles attached with push, no refusal; AgileCell__Video__AWS-Debrief-01 public (read by clone); cell repository pending",
+      "note": "",
+      "key": {
+        "fingerprint": "sha256:56961f0614e4ac60",
+        "signing_fingerprint": "sha256:5fc453d56dc0cae4"
+      },
+      "own_copy": "https://github.com/SovereignWebsite/Site__Agent__Conductor/blob/dev/site/factory/dinis-cruz/cl-8/aws/setup.json"
     }
   ],
   "cells": {
