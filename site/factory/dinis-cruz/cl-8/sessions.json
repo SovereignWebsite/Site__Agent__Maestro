@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-04T04:30Z",
+ "updated": "2026-12-04T04:31Z",
  "account": "cl-8",
  "sessions": [
   {
@@ -566,7 +566,7 @@
    "agent": "cl-8.counsel@dinis",
    "generation": 2,
    "predecessor": "session_015gaHdb9CD4BV8MNpyGauUt",
-   "status": "started ~04:26Z",
+   "status": "set up: key swap 00f89b8 (signing sha256:63ec58364a033671), first commit 5ea85d3, joiner 6a01d46",
    "started_by": "cl-8.account.conductor (gen 2)",
    "started_at": "2026-12-04T04:26Z"
   }
