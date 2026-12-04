@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-04T11:45Z",
+  "updated": "2026-12-04T11:47Z",
   "account": "cl-8",
   "sessions": [
     {
@@ -983,13 +983,14 @@
       "agent": "cl-8.padel.conductor@dinis",
       "generation": 4,
       "predecessor": "session_015gaHdeQofMTaZn9xBixQFT",
-      "status": "key 0b7e6fc vouched by gen 3; setting up",
+      "status": "archived 11:47Z by cl-8.maestro (gen 4); vouched gen 5 in ee6d8ca",
       "started_by": "cl-8.maestro@dinis (gen 2)",
       "started_at": "2026-12-04T11:11Z",
       "model": "claude-opus-5-5",
       "repositories": [
         "SovereignWebsite/Site__Agent__Conductor (home, push)"
-      ]
+      ],
+      "successor": "session_015gaHddX1h3d1SezUCzvd98"
     },
     {
       "id": "session_015gaHdc7K91XkRiAPebnUUA",
@@ -1053,7 +1054,7 @@
       "agent": "cl-8.padel.conductor@dinis",
       "generation": 5,
       "predecessor": "session_015gaHdeYmtKmGjaKrq7DXeC",
-      "status": "started 11:44Z (gen 4 ~228k, hand-over written)",
+      "status": "set up 11:46Z: key 28035d8 (signing sha256:d9d925a9fed68735, verified by cl-8.maestro gen 4), vouched by gen 4 ee6d8ca",
       "started_by": "cl-8.maestro@dinis (gen 4)",
       "started_at": "2026-12-04T11:44Z",
       "model": "claude-opus-5-5",

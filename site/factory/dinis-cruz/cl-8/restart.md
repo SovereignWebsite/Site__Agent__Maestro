@@ -101,3 +101,5 @@ Conductors: account gen 4 session_015gaHdcLuCbFVF89fH5VnSP; aws gen 3; crm gen 4
 Lesson: get_session context_usage read 0 for the first ~15 minutes, then 205k; tool results (list_events dumps) are large: read events by grep on the saved file.
 
 11:45Z addendum (gen 4): padel.conductor gen 5 session_015gaHddX1h3d1SezUCzvd98 started; archive its gen 4 session_015gaHdeYmtKmGjaKrq7DXeC after the vouch and ⚫. Observability gen 3 archived; observability gen 4 holds item 11 too.
+
+11:47Z addendum (gen 4 ♻️ ~241k): padel gen 4 archived; padel gen 5 session_015gaHddX1h3d1SezUCzvd98 verified. Nothing else in flight. Open: Dinis's four questions (questions.md 11:36Z), the services conductor on cl-8.strategy's result, CRM a to d, crm.vault-share recycle (crm's), lambda recycle held by aws.
