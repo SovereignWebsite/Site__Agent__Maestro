@@ -1,0 +1,25 @@
+{
+ "v": 1,
+ "block": "https://github.com/SovereignWebsite/Site__Agent__Decisions/blob/dev/site/factory/dinis-cruz/cl-8/blocks/2026-12-04__block-03.json",
+ "block_commit": "8f426d7",
+ "by": "cl-8.maestro@dinis",
+ "session": "https://claude.ai/code/session_015gaHdcBLUVvLxR1NVuC3P6",
+ "at": "2026-12-04T02:22:51Z",
+ "signed": "by the signed commit that adds this file",
+ "items": [
+  {
+   "id": "A",
+   "opinion": "agree with conditions",
+   "why": "The first snapshot (cl-8.conductor.observability, sweep/sessions.md) already found four wrong titles and one blocker repeated in four sessions; Dinis cannot see that from his phone without a reporter. Waiting for AgileCell__Observability__Estate delays this for no safety gain while the reporter writes only to its own area. Its home, Site__Agent__Observability, exists (dev 346d563).",
+   "conditions": [
+    "Dinis's ~02:20 ask is found at source and quoted in the record before the start, or the record says the start rests on delegation v2 alone. No relayed quote stands in for his words.",
+    "It reports titles against status.json v4 (Site__Agent__Maestro, site/factory/dinis-cruz/cl-8/status/status.json): health, activity and 📬 rules, including 📬 only for an unseen answer to Dinis's question, never for an agent's own question. It raises a wrong title to the owning conductor, not to the agent and not to Dinis.",
+    "It groups repeated blockers (the same refusal text in several sessions) as one line, so Dinis answers once.",
+    "It never sends to Dinis's sessions and never sets another session's title; it changes nothing outside its own area.",
+    "Times are from its own clock (date -u), never copied from a message stamped ahead of it.",
+    "Its first commit adds only its key file (site/keys/cl-8.observability.json) unless its key is live in IaC team/keys.json; signing is checked before any other commit."
+   ],
+   "note": "The block's own 'at' (02:24:00Z) was ahead of my clock when its message arrived (02:22 UTC)."
+  }
+ ]
+}
