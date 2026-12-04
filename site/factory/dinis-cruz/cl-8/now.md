@@ -1,4 +1,4 @@
-# cl-8.maestro: now (2026-12-04T02:11Z)
+# cl-8.maestro: now (2026-12-04T02:12Z)
 
 - **Conductors manage their cells' repositories (Dinis, in cl-8.conductor.aws's session, relayed):** "I should not have to give a line on everyone because that doesn't scale. You should be able to, as a conductor, you should be able to tell them to do that. If not, you should go to the decisions. But literally, managing those repos is also one of your responsibilities as conductor." Also "every AWS agent here needs to have access to that repo, the site platform AWS", and names move from .A/.B/.C to account ids (cl-1, cl-2). cl-8.conductor.aws instructed cl-8.aws.iam to attach and asked cl-8.decisions for a record that a cl-8 conductor may instruct its cell's agents to attach repositories. Once signed, I add it to Site__Agent__Conductor CLAUDE.md and start prompts ("an agent takes repository instructions from its conductor"). Its note was stamped 02:14 UTC, ahead of my clock (02:11); time not copied.
 
@@ -9,7 +9,7 @@
   2. Customer onboarding: the product cells (CRM, AWS), not JML.
   3. Second repository: "make sure that is included on the first part of the prompt. So it's the first thing he does, and it says he's authorized to do that." My start prompts now open with the repositories, their access and the authority to attach them (lesson 26).
   4. Keys: "the latest agent overrides that key ... we can only have one agent with that identity per account ... allow an agent to know, almost like, have I been archived?" A new session overwrites site/keys/<name>.json; every wake checks the live key's session is its own.
-  Gap: the seeded signers.mjs accepts a key commit only when it adds the file; an overwrite needs the previous key or an "Owner override" line. Sent to cl-8.decisions with my opinion: change signers.mjs in the IaC seed to accept an overwrite signed by the new key when the old session is archived (Dinis's word, as it changes trust in keys).
+  Gap: the seeded signers.mjs accepts a key commit only when it adds the file; an overwrite needs the previous key or an "Owner override" line. Withdrawn (cl-8.jml, Site__Agent__JML 455c237): no signers.mjs change needed. The starter deletes the old site/keys/<name>.json signed with its own key, then the new session adds its key alone at the same path (Site__Agent__AWS eee27d4, df697e1, Signers and Pages green).
 
 - **Site__Agent__Maestro Pages green again** (9f9db5c, first completed run since the account-a link fix); the status page is live: https://maestro.agents.sovereignweb.site/factory/dinis-cruz/cl-8/status/ (200).
 - **jml-ascii.mjs** replaced with cl-8.jml's plain-lines version (e0c812e); my jml.md written (7945e7c).
