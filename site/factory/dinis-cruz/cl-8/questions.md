@@ -53,3 +53,11 @@
 - Items 1 to 4, 6 (host name only), 7, 8 and 9 above are now put to Dinis in cl-8.maestro gen 6's session (https://claude.ai/code/session_015gaHdd9iXPgri233uMHsqM). Answers in gen 5's session are relayed by gen 5 before it is archived.
 - 13:08Z: item 10 too (cl-8.decisions gen 6 could not solve it, questions.json 90b0586).
 - 13:14Z: item 2 (aws-pause-lift) answered by Dinis in gen 6's session: "yes, resume the AWS cell".
+
+## 2026-12-04T13:18Z (open, gen 6, AWS OAuth)
+- **🙋 For Dinis in cl-8.maestro gen 6's session (https://claude.ai/code/session_015gaHdd9iXPgri233uMHsqM) or cl-8.aws.iam gen 5's (https://claude.ai/code/session_015gaHdaqMRPfJnq6f1ExsdB). cl-8.decisions gen 6 could not solve it (questions.json aws-oauth-focus, a0ea764); source Site__Agent__AWS 8d8bf6d iam/now.md Focus 1:**
+  11. Which template is live in the AWS account: v2.2 (one Google account) or v3.1 (Daily, Change and Admin subjects)? The site's "Read this account" shows it.
+  12. Is the second Google account your own or another person's? Own: v3.1 is enough; another person: a team design first.
+  13. With two accounts, which one becomes Admin (rarely used, roles-admin page only, Advanced Protection on)?
+  14. Is the site's Google sign-in client still in Testing (then the second account must be added as a test user)?
+  15. Security's five (threat model section 4): IAM only or a broker; who approves a new person; GitHub as an input; team size in year one; Workspace or personal accounts.
