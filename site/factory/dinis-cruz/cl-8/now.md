@@ -1,4 +1,12 @@
-# cl-8.maestro: now (2026-12-04T01:59Z)
+# cl-8.maestro: now (2026-12-04T02:00Z)
+
+- **Titles v4, 📬 (Dinis, here, ~02:00 UTC):** "I ask these days a lot of questions in sessions. I think the session should track that, and if they has an answer that I have not seen, they should keep a little, again, emoji there, almost for me to go and take a look at that. And then the answer should also be mapped in ASCII art when needed." Format now `<health> <activity> [📬] <role> <name>`: 📬 set in the turn an answer to his question is given, cleared at his next message in that session; each question tracked in now.md (asked, answered, seen); answers with structure carry an ASCII map. status.json v4, the page (Answers section) and the CLAUDE.md rule; sent to every cl-8 agent. Also "otherwise your own has yellow and the hands flagging up": nothing here waits on him now, so my title is 🟢 ⏳ 📬 🎼 (waiting on cl-8.decisions and the build, and this answer unseen).
+
+  Questions from Dinis here, 4 Dec:
+  | asked | question | answered | seen |
+  |---|---|---|---|
+  | ~01:52 | work with decisions; yes to all four | 01:55 (four done or with decisions) | yes |
+  | ~02:00 | track questions; 📬 for unseen answers; ASCII maps | 02:01 (v4) | not yet |
 
 - **Renamed:** cl-8.padel.site@dinis is now cl-8.richard.padel@dinis (Dinis in its session, ~01:59 UTC), session_015gaHdaNsTJTu8i8SdLaA4H; key site/keys/cl-8.richard.padel.json in Site__Sport__Padel__Richard.
 
