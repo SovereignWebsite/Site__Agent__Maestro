@@ -2,6 +2,8 @@
 
 ## 4 Dec 2026
 
+- **Decisions first, then Dinis, always with a link** (CLAUDE.md, 4 Dec). Before suggesting anyone ask Dinis, check whether cl-8.decisions has tried; when it has passed an item on, say so, cite the record, and give the session link.
+
 - **A repository's Signers check only trusts keys published in that repository.** My Open-button fix (Site__Tool__CRM#2) had to be applied by hand by the keeper, because my key there sits in the still-open PR #1. Get the key file landed on its own first, before sending code.
 
 ## 1 Dec 2026

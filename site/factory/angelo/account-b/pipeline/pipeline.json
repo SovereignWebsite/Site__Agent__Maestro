@@ -2,7 +2,7 @@
  "about": "Every pending task and idea g.maestro has found on Angelo's account B, one row each, for Angelo to prioritise. Version 1. priority is null until Angelo sets it.",
  "owner": "angelo",
  "kept_by": "g.maestro@account-b.angelo",
- "updated": "2026-12-04T03:15Z",
+ "updated": "2026-12-04T04:00Z",
  "sources": [
   "https://github.com/SGit-AI/SGit-AI__Website__Web-Summit/tree/dev/people/angelo (dev at 53ef69a): conductor-b/STATE.md, conductor-b/runs.md, backlog.md, projects/*/STATE.md",
   "list_sessions and list_triggers on this account, status only"
@@ -1029,7 +1029,7 @@
    "since": "2026-12-04",
    "source": "https://github.com/SovereignWebsite/Site__Tool__CRM/pull/1",
    "owner": "Dinis",
-   "status": "held for Dinis by cl-8.crm.keeper (PR #1 closed 4 Dec 03:01; notes landed be2e680)",
+   "status": "cl-8.decisions could not decide it and passed it to Dinis (record 2026-12-04__crm-keeper-asks, items 1b key merge, 2 which vault and who builds it, 3 one key or one per repository); waits on Dinis, in cl-8.decisions' session https://claude.ai/code/session_015gaHdcsm5cEHeD8hpajT8B",
    "design_needed": false,
    "priority": null
   }
