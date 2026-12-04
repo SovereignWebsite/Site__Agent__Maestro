@@ -1,4 +1,5 @@
 # cl-8.maestro: now (2026-12-04T11:28Z)
+- **13:59Z:** observability.conductor gen 5 verified by me (swap 17690c7 good against gen 4's retired key; 0fccda5 good against the new key, which names session_015gaHdcCVfyg5FyA6KZPGQ7). Gen 4 archived.
 - **13:58Z:** started cl-8.aws.conductor gen 5, session_015gaHddaUYgr8jqKsQ7Qm1z (gen 4 ♻️ ~245k, hand-over 98cf543). Its first job: check lambda gen 4 (session_015gaHdbJjwWv9QB11EuHFS8) and security gen 3 (session_015gaHdeEMrhqBsvxexHLMme), archive lambda gen 3 and security gen 2.
 - **13:57Z:** started cl-8.observability.conductor gen 5, session_015gaHdcCVfyg5FyA6KZPGQ7 (gen 4 ♻️ ~240k, hand-over Site__Agent__Conductor 207d559); gen 4 hands its key, sets ⚫, I archive after checks.
 - **13:56Z:** decisions correction 40ca9bc: its own times from 13:47Z were estimates, now commit times; send-api-split and cl-8-reporter re-signed, content unchanged. Dinis's event times were right.
