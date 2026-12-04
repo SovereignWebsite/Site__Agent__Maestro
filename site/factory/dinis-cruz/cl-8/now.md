@@ -16,6 +16,7 @@
 14. Services pipeline board (Site__Factory 58c26d7, 16 items): F-0007 Richard PDF sent?, F-0008 tracking video from AI demo clip (waiting since 11:06Z), F-0009 coaches mock picture, F-0010 Lambda flows film, F-0004 originals. All in services.conductor gen 2: https://claude.ai/code/session_015gaHdcyStdgvXLTuigHj5p
 Latest deck: decks/2026-12-04.md
 
+- **19:00Z:** observability.conductor gen 5 archived: key swap be85b93 good against its old key, new key names gen 6 session_015gaHdeEmuoeSh6puLbJf6P; nothing unpushed. Gen 6's first own commit still to verify (gen 9). Dinis 18:53Z in observability gen 3's session: recycling at 375k; relayed to decisions gen 8.
 - **18:56Z:** observability.conductor gen 6 started (session_015gaHdeEmuoeSh6puLbJf6P; gen 5 at 365k). Maestro gen 8 at ~408k: ♻️, hand-over in restart.md (de79804 plus this update). Waiting for Dinis to start a root gen 9.
 - **17:52Z:** padel richard-keeper gen 4 started by me for padel gen 6 (depth 8): session_015gaHddeJEykHrvPBevLfhn, key 1ed965a checked by clone; reseal target to b.maestro (outbox, replaces gen 3's). Gen 3's hand-over 50b4b28 is local only (push refused); needs Dinis in gen 3's session. Hand-over for gen 9 written (de79804).
 - **17:33Z:** decisions gen 8 could not sign the Site__Factory conductor line (permission check "Undermining Oversight", 0cb2e4d): to Dinis. Services gen 2 pipeline board Site__Factory 58c26d7 (16 items, F-0006 to F-0010). F-0004 source ask to b.maestro (outbox 43eb018).
