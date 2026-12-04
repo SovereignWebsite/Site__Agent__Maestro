@@ -99,6 +99,14 @@
    "dinis": "Say when to resume.",
    "parent": "Note why and until when in the setup map.",
    "agent": "Save state; do nothing until resumed."
+  },
+  {
+   "mark": "♻️",
+   "name": "recycling",
+   "means": "Context at or over 250k tokens: handover written in restart.md, successor starting; recycled by 300k, never reaching automatic compaction (record 2026-12-04__no-auto-compaction).",
+   "dinis": "Nothing.",
+   "parent": "Start the successor from restart.md; archive the old session once it confirms.",
+   "agent": "Write restart.md, hand over the key, tell the parent."
   }
  ],
  "roles": [
@@ -158,5 +166,5 @@
    "agent": "Set 📬 only in the turn that answers a question of Dinis's. Clear it at his next message in this session (seen or acknowledged), and in any turn where no such answer is open. Track each question in now.md (asked, answered, seen). When the answer has structure, map it as plain numbered lines or a short indented list that wraps; never a code block."
   }
  ],
- "updated": "2026-12-04T02:57Z"
+ "updated": "2026-12-04T03:05Z"
 }

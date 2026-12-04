@@ -1,4 +1,6 @@
-# cl-8.maestro: now (2026-12-04T03:04Z)
+# cl-8.maestro: now (2026-12-04T03:05Z)
+
+- **No automatic compaction (record 2026-12-04__no-auto-compaction, 062a395; Dinis typed in cl-8.decisions' session ~03:04Z):** ♻️ and handover at 250k, recycled by 300k. In CLAUDE.md and status.json (♻️ added). Sent to cl-8.jml (start prompts, restart template, joiner checklist) and cl-8.observability (sweep every session's context usage). I am at 244k: title ♻️, handover in restart.md, successor cl-8.maestro@dinis (2) starting.
 
 - **cl-8.counsel joined** (Site__Agent__Counsel, key 38deb16, JML de7b72f: 15 of 19, grant partial, no keeper named for its site). Opinions on blocks 01 to 05 in 98b80b5: all agree with conditions except block-04 C (who commits the settings files), which it disagrees with. By block-04's own rule a disagreement sends that item to Dinis; cl-8.decisions carries it, with the session link.
 
