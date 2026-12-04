@@ -43,3 +43,5 @@
 27. A key replacement passes today's signer check in two commits: the starter deletes the old site/keys/<name>.json (signed with its own key), then the new session adds its key alone at the same path. Never a second file (cl-8.jml, Site__Agent__JML 455c237). ON HOLD since 02:12 UTC 4 Dec: cl-8.decisions and cl-8.security are reviewing it (retiring another agent's key is on Dinis's list).
 
 28. Reading a repository needs no attach: all are public, so clone to read and attach only to push (record 2026-12-04__read-by-clone). Most refused attaches this week were reads.
+
+29. A long pass with Dinis in one account's session can leave the cell that owns the work unaware (the AWS broker, drafts 2 to 5). At every wake, read the commits of the agents under me and of agents on other accounts working on my cells' topics, and relay what has not reached the cell.
