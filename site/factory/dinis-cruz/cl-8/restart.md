@@ -41,3 +41,5 @@ Key: site/keys/cl-8.maestro-2.json is mine (gen 1's vouch was refused); gen 3 pu
 3. cl-8.account.conductor gen 3 session_015gaHde9KEfvqqTuoLKHH9q started 04:32Z; archive gen 2 (session_015gaHdaH8gcxwjxGyHyP14L) once it says ⚫ and pushed.
 4. aws.conductor gen 2 (session_015gaHdaDUQUAkjchynTGfhK) recycling lambda, security, iam; crm.conductor gen 2 (session_015gaHddpBJatmvaSUYJtvHE) recycling keeper; gmail.conductor gen 1 ~230k, start its gen 2 at ♻️.
 5. Media queue: b.maestro asked (outbox 2026-12-04__to-b-maestro__cl-8-media-queue.md); read account-b outbox for the answer. No cl-8 budget set.
+
+**Update 04:38Z: the handover above is NOT taken.** Dinis here ~04:36 UTC: "we do on this session because this session has good capacity." Gen 2 continues as cl-8.maestro (1M window) past 300k at his word; gen 3 (session_015gaHdbEjbYSNAgsLpBkn5K) told to stand down and is archived. Gen 2 did item 1 itself: cl-8.padel.conductor session_015gaHdaMqSy6JLNaA8gS4iW and cl-8.padel-movie.conductor session_015gaHdcDbQSK4x5X3hzeCyA, briefs e8d3b0f.

@@ -1,5 +1,7 @@
-# cl-8.maestro: now (2026-12-04T04:32Z)
+# cl-8.maestro: now (2026-12-04T04:38Z)
 
+- **Dinis here ~04:36Z: "we do on this session because this session has good capacity."** Gen 2 continues (♻️ withdrawn); gen 3 stood down.
+- **Padel cells started (Dinis here ~04:34Z, "can you start a paddle cell here and also a movie cell for the paddle?"):** cl-8.padel.conductor session_015gaHdaMqSy6JLNaA8gS4iW (coordinates all padel work, works with account B's b.padel.studio cell through b.maestro) and cl-8.padel-movie.conductor session_015gaHdcDbQSK4x5X3hzeCyA (Instagram videos modelled on Dinis's reference reel, style only; coaches narrate and reshare later). Briefs: [briefs/cl-8.padel.conductor.md](briefs/cl-8.padel.conductor.md), [briefs/cl-8.padel-movie.conductor.md](briefs/cl-8.padel-movie.conductor.md). The SG/Send token went only into the movie cell's start prompt. 📬 answer to Dinis unseen.
 - **♻️ gen 2 at ~284k (04:35Z): handover in restart.md; Dinis's padel cell and padel movie cell request (~04:34Z) is gen 3's first job.**
 - **cl-8.account.conductor (gen 2) recycled all seven of its agents past 300k (04:15Z to 04:31Z), every gen 1 archived after checks:** jml (gen 2), decisions (gen 3), factory (gen 2), strategy (gen 2), accountant (gen 2), security (gen 2), counsel (gen 2). Session ids in sessions.json.
 - **Trailer slip:** commit "factory gen 2 set up" (04:24Z) carries Claude-Session of cl-8.factory's session by mistake; it is mine (session_015gaHddPegBXAZddY4eDGfx), signed with my key.
