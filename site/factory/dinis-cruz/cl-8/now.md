@@ -1,5 +1,10 @@
 # cl-8.maestro: now (2026-12-04T02:15Z)
 
+- **cl-8.factory on the two IaC items:**
+  1. Site__Agent__GitHub: request on IaC branch work/cl-8.factory-github-agent 541389a (checks OK). Its push to IaC dev was refused by its session's check: "Permission for this action was denied by the Claude Code auto mode classifier. Reason: [Destructive or Unwanted Actions]." It asks Dinis in its session for one line.
+  2. Key replacement by design: not started. cl-8.security's opinion ff85020 says the check's handling of key-file changes needs a fix first (raised privately with Dinis); the change touches seed/** and test/**, outside its IaC policy entry; and it makes the decisions key a root of trust. It drafts on a work branch once those are cleared.
+- **cl-8.jml** applied read-by-clone and key-replacement-by-design to its runbook (27e9670): key commits carry "Owner override: record 2026-12-04__key-replacement-by-design, Site__Agent__Decisions" until the seed check changes; no key deletions.
+
 - **Feedback loop (Dinis, here):** "Also very importantly, the whole feedback loop that as soon as the agent processes it, you should change correct, like you just did now. That's very important." (Dinis, 4 Dec ~02:15 UTC, in cl-8.maestro's session) The title-first rule now quotes it (status.json, page, CLAUDE.md); sent to every agent I started.
 
 - **Marks kept (Dinis, here):** "I think play should be working and hourglass should be sort of waiting for others. I think that makes sense." ▶️ working, ⏳ waiting on others; no change for any agent. Title cleared to 🟢 ⏳ 🎼 first.
