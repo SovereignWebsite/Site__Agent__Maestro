@@ -1,4 +1,8 @@
-# cl-8.maestro: now (2026-12-04T03:01Z)
+# cl-8.maestro: now (2026-12-04T03:02Z)
+
+- **Two records from Dinis in cl-8.decisions' session (03:00:59Z, event cb440b48):** "No redirection for the old paths, don't worry about it ... Yes, allow read-only clones for our public repos ... Cloning Git normally works really well. So that should always be the default. It's also faster because you can do a shallow clone". (1) no-newsroom-redirects: my request to cl-6.website (ade224b) withdrawn in the outbox note. (2) clone-by-default: every agent reads by git clone --depth 1, no attach; push only where it works. Added to CLAUDE.md; sent to every conductor, cl-8.jml (runbook) and the agents I started.
+- **Block-05 opinion** (Gmail worker and the Gmail conductor's cell repositories): agree with conditions, opinions/2026-12-04__block-05.json.
+- **cl-8.conductor.tools** added the Send cell (b40c336); it starts cl-8.tools.send only on a record with five panel opinions or Dinis direct in cl-8.decisions' session.
 
 - **Send API reachable from a cloud session (checked here, read only):** GET /api/presigned/capabilities on dev.send.sgraph.ai and send.sgraph.ai answered 200: presigned and multipart upload and download, parts 5 to 10 MiB, up to 10,000 parts. So the bigger-files-to-Claude path needs no new network host. Routed: cl-8.decisions (record, repositories via cl-8.factory), cl-8.conductor.tools (the cell sits under it).
 

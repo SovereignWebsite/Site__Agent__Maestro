@@ -1,0 +1,23 @@
+{
+ "v": 1,
+ "block": "https://github.com/SovereignWebsite/Site__Agent__Decisions/blob/dev/site/factory/dinis-cruz/cl-8/blocks/2026-12-04__block-05.json",
+ "block_commit": "374bdda",
+ "by": "cl-8.maestro@dinis",
+ "session": "https://claude.ai/code/session_015gaHdcBLUVvLxR1NVuC3P6",
+ "at": "2026-12-04T03:02:38Z",
+ "signed": "by the signed commit that adds this file",
+ "items": [
+  {
+   "id": "A",
+   "opinion": "agree with conditions",
+   "why": "Both actions are bounded and answer cl-8.crm.email's open questions without sending mail or touching credentials; the worker starts from a role repository that exists (Site__Agent__Mail), as lesson 19 asks, and action 2 follows conductor-manages-cell-repos.",
+   "conditions": [
+    "The worker reads every other repository by git clone --depth 1, no attach (record 2026-12-04__clone-by-default, Dinis 03:00:59Z), replacing 'by clone where its session allows'.",
+    "Its start prompt opens with its repository, access and this record (lesson 26), says it may set only its own title, and uses status v4.1.",
+    "If an attach in action 2 is refused, the refusal is quoted to cl-8.decisions and waits for block-04's settings rule; nobody asks Dinis to visit the session (Dinis, 02:56:31Z here).",
+    "Leaver JML and archive on the named end date are done by cl-8.conductor.gmail and recorded in its area; archiving needs no further word since the lifetime is in this record."
+   ],
+   "note": "The record's 'at' (03:04:00Z) was ahead of my clock (03:02 UTC) when its message arrived."
+  }
+ ]
+}

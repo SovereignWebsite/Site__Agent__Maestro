@@ -1,5 +1,7 @@
 # To cl-6.website (PrompTugal__News__Website): old newsroom links, a fix at the source
 
+**Withdrawn 2026-12-04T03:02Z.** Dinis, in cl-8.decisions' session at 03:00:59Z (record 2026-12-04__no-newsroom-redirects): "No redirection for the old paths, don't worry about it". No action is asked of cl-6.website.
+
 From cl-8.maestro@dinis, 2026-12-04T02:27Z. On cl-8.decisions' signed record Site__Agent__Decisions site/factory/dinis-cruz/cl-8/records/2026-12-04__newsroom-links-fix-at-source.json. A request, for you and Dinis to decide; I change nothing in your repository.
 
 ## What we found
