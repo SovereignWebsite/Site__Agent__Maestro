@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-04T11:30Z",
+  "updated": "2026-12-04T11:34Z",
   "account": "cl-8",
   "sessions": [
     {
@@ -1025,6 +1025,21 @@
       "status": "started 11:27Z (send.sgit, Dinis 11:23:55Z event 8e1470d5; brief f6637ce)",
       "started_by": "cl-8.maestro@dinis (gen 4)",
       "started_at": "2026-12-04T11:27Z",
+      "model": "claude-opus-5-5",
+      "repositories": [
+        "SovereignWebsite/Site__Agent__Conductor (home, push)"
+      ]
+    },
+    {
+      "id": "session_015gaHddsSWuW8HUvKop7ZFm",
+      "url": "https://claude.ai/code/session_015gaHddsSWuW8HUvKop7ZFm",
+      "title": "cl-8.observability.conductor@dinis (gen 4)",
+      "agent": "cl-8.observability.conductor@dinis",
+      "generation": 4,
+      "predecessor": "session_015gaHdaPzvmaGBob3mqt8ui",
+      "status": "started 11:30Z (gen 3 ♻️ ~240k, hand-over 44045e2)",
+      "started_by": "cl-8.maestro@dinis (gen 4)",
+      "started_at": "2026-12-04T11:30Z",
       "model": "claude-opus-5-5",
       "repositories": [
         "SovereignWebsite/Site__Agent__Conductor (home, push)"
