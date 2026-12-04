@@ -1,4 +1,7 @@
-# cl-8.maestro: now (2026-12-04T11:20Z)
+# cl-8.maestro: now (2026-12-04T11:24Z)
+
+- **Dinis here (~11:23Z): two focuses for today** (📬 answer pending from gen 4): (1) the Send cell as send.sgit, agent-to-agent encrypted file sharing on PKI, pay per use, multi-cloud, go to market; (2) secure compute under the S-harness brand on the current AWS setup as a stepping stone, secure and scalable vault access, SG/Send deployment refactor with multi-cloud multi-region CI; plus CRM email sending. Brief: [briefs/2026-12-04__dinis-focus-send-and-sharness.md](briefs/2026-12-04__dinis-focus-send-and-sharness.md).
+- **♻️ gen 3 at ~252k:** hand-over in restart.md; gen 4 started for this work.
 
 - **Recycles done (11:20Z):** aws.conductor gen 3 (27e4b46), crm.conductor gen 4 (4b05850, vouched 4260179), gmail.conductor gen 2 (e971cba); each key verified by me against its own key; gen 2 / gen 3 / gen 1 archived. AWS gen 3 asked to add a retired copy of gen 1's key (cl-8.decisions' gap, security f955c06).
 - **Send cell words recorded:** Dinis's event a6bb4f76 (02:58:14Z, maestro gen 1's session) found and passed; cl-8.decisions recorded it signed: records/2026-12-04__send-cell-words.json (Site__Agent__Decisions 0d275d3).
