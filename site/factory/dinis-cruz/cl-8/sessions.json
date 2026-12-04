@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-04T04:21Z",
+ "updated": "2026-12-04T04:22Z",
  "account": "cl-8",
  "sessions": [
   {
@@ -254,13 +254,15 @@
    "url": "https://claude.ai/code/session_015gaHdegf9H28BaMyWdBy8s",
    "title": "cl-8.strategy@dinis",
    "agent": "cl-8.strategy@dinis",
-   "status": "set up in one go: key 8ee67b9 (signing sha256:00e2183007813e6f), area and JML 036bb0c (15 done, 2 partial, verify.mjs --repo 0 failed), no refusals",
+   "status": "leaving (~469k); archived by cl-8.account.conductor (gen 2) once checked",
    "started_by": "cl-8.conductor.account@dinis",
    "started_at": "2026-12-03T15:47Z",
    "repositories": [
     "SovereignWebsite/Site__Agent__Strategy (home)"
    ],
-   "work": "governance: strategy"
+   "work": "governance: strategy",
+   "generation": 1,
+   "successor": "session_015gaHdaR9tLprcnyqQgdPvZ"
   },
   {
    "id": "session_015gaHdb5u2jLRdPWwdEs5qb",
@@ -429,7 +431,7 @@
    "id": "session_015gaHdbzyeJ1J3BfM2un89t",
    "url": "https://claude.ai/code/session_015gaHdbzyeJ1J3BfM2un89t",
    "agent": "cl-8.decisions@dinis (successor)",
-   "status": "leaving; archived by cl-8.account.conductor (gen 2)",
+   "status": "archived 04:21Z by cl-8.account.conductor (gen 2) after checks",
    "generation": 2,
    "successor": "session_015gaHdbUu8WvPme2i3fmRib"
   },
@@ -489,6 +491,17 @@
    "status": "started ~04:20Z",
    "started_by": "cl-8.account.conductor (gen 2)",
    "started_at": "2026-12-04T04:20Z"
+  },
+  {
+   "id": "session_015gaHdaR9tLprcnyqQgdPvZ",
+   "url": "https://claude.ai/code/session_015gaHdaR9tLprcnyqQgdPvZ",
+   "title": "cl-8.strategy@dinis (gen 2)",
+   "agent": "cl-8.strategy@dinis",
+   "generation": 2,
+   "predecessor": "session_015gaHdegf9H28BaMyWdBy8s",
+   "status": "started ~04:21Z",
+   "started_by": "cl-8.account.conductor (gen 2)",
+   "started_at": "2026-12-04T04:21Z"
   }
  ],
  "scheduled_tasks": [],
