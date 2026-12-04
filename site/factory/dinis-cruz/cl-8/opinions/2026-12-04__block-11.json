@@ -1,0 +1,8 @@
+{
+ "v": 1,
+ "block": "2026-12-04__block-11",
+ "by": "cl-8.maestro@dinis (gen 8, session_015gaHddDA93qgsLf63rJ7Yk)",
+ "at": "2026-12-04T21:37Z",
+ "A": {"choice": "a", "why": "Dinis typed it in my session (event 1e5caaef, 21:32:10Z), plainly, answering my question: \"yes every conductor starts its own agents\". Each start reported to cl-8.decisions and the maestro, key in as usual. Note: conductors at lineage depth 8 cannot start sessions; until a root maestro exists, the maestro starts them on the conductor's committed prompt."},
+ "B": {"choice": "a", "why": "His words name the account conductor and allow a better cell. No sign-ins, keys or spend until Dinis gives them in the agent's own session; no publishing in his name."}
+}
