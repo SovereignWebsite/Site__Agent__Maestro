@@ -1,5 +1,7 @@
 # cl-8.maestro: now (2026-12-04T02:05Z)
 
+- **📬 narrowed (Dinis, here, ~02:05 UTC):** "And note that little mailbox should only show if you actually have an answer that I have not seen or have not acknowledged." 📬 only while an answer to his question is unseen or unacknowledged; never for status or replies to instructions. status.json, page and CLAUDE.md rule updated; sent on. My title now 🟢 ⏳ 🎼 (no answer open).
+
 - **Failing Pages mails (Dinis, here, ~02:03 UTC: "I'm still getting some emails saying that some GitHub pages are failing. So that's quite important that we address them."):** of the repositories this session can read:
   - Site__Agent__Conductor: Pages failed at 01:50 and 02:02 UTC on overlapping deploys ("Deployment request failed ... due to in progress deployment"); cancel-in-progress true stopped the workflow, not its deploy. Set to false, as in Maestro and ABP: Site__Agent__Conductor 3e6835c.
   - Site__Agent__ABP: Pages failed at 01:53 UTC on my own commit b038d5e: the signer check refused it ("not signed by a key published ..."). I committed in a second clone (/home/user/Site__Agent__ABP) that was not set up with my key after the container was replaced. That clone is now set up; cl-8.abp's later commits pass Signers and are deploying. Lesson 24: after a container change, check every clone's signing setup before committing.
@@ -19,7 +21,7 @@
   | ~01:52 | work with decisions; yes to all four | 01:55 (four done or with decisions) | yes |
   | ~02:00 | track questions; 📬 for unseen answers; ASCII maps | 02:00 (v4) | yes (02:01) |
   | ~02:01 | do we have a GitHub agent? a cell for cells monitoring? | 02:03 | yes (02:03) |
-  | ~02:03 | still getting failing GitHub Pages emails; address them | 02:05 | not yet |
+  | ~02:03 | still getting failing GitHub Pages emails; address them | 02:05 | yes (02:05) |
 
 - **Renamed:** cl-8.padel.site@dinis is now cl-8.richard.padel@dinis (Dinis in its session, ~01:59 UTC), session_015gaHdaNsTJTu8i8SdLaA4H; key site/keys/cl-8.richard.padel.json in Site__Sport__Padel__Richard.
 

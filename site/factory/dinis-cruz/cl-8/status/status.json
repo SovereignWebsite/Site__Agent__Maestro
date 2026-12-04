@@ -10,7 +10,7 @@
   "Every change is also written in now.md with the reason, so title and file agree.",
   "A parent checks a child's title against its now.md; it does not set the child's title.",
   "Start prompts say: \"you may set your own session title (only your own)\".",
-  "📬 is optional and sits between activity and role. It means an answer to Dinis's question is waiting unseen in this session; it is set when the answer is given and cleared at his next message there. Answers with structure carry an ASCII-art map."
+  "📬 is optional and sits between activity and role. It shows only while an answer to a question Dinis asked in this session is unseen or unacknowledged; set when the answer is given, cleared at his next message there. Never for status updates or replies to instructions. Answers with structure carry an ASCII-art map."
  ],
  "health": [
   {
@@ -142,15 +142,15 @@
    "role": "other workers"
   }
  ],
- "changed": "v3, 3 Dec 2026 ~18:56 UTC: 🟡 added for needs-Dinis in the normal flow; 🔴 kept for stuck for a while or a serious block. Dinis Cruz in cl-8.conductor.crm's session (read at source by cl-8.maestro): \"so 🟢 🙋 is not that easy to see, can you try with a different color\" and \"maybe not red when it is part of the normal flow, and we leave the red for when they are stuck for a while or there is a serious block\". | v4, 4 Dec 2026 ~02:00 UTC: 📬 answer waiting, an optional third mark before the role. Dinis Cruz, 4 Dec 2026 ~02:00 UTC, in cl-8.maestro's session: \"I ask these days a lot of questions in sessions. I think the session should track that, and if they has an answer that I have not seen, they should keep a little, again, emoji there, almost for me to go and take a look at that. And then the answer should also be mapped in ASCII art when needed.\"",
+ "changed": "v3, 3 Dec 2026 ~18:56 UTC: 🟡 added for needs-Dinis in the normal flow; 🔴 kept for stuck for a while or a serious block. Dinis Cruz in cl-8.conductor.crm's session (read at source by cl-8.maestro): \"so 🟢 🙋 is not that easy to see, can you try with a different color\" and \"maybe not red when it is part of the normal flow, and we leave the red for when they are stuck for a while or there is a serious block\". | v4, 4 Dec 2026 ~02:00 UTC: 📬 answer waiting, an optional third mark before the role. Dinis Cruz, 4 Dec 2026 ~02:00 UTC, in cl-8.maestro's session: \"I ask these days a lot of questions in sessions. I think the session should track that, and if they has an answer that I have not seen, they should keep a little, again, emoji there, almost for me to go and take a look at that. And then the answer should also be mapped in ASCII art when needed.\" | v4.1: Dinis Cruz, 4 Dec 2026 ~02:05 UTC, in cl-8.maestro's session: \"And note that little mailbox should only show if you actually have an answer that I have not seen or have not acknowledged.\"",
  "answers": [
   {
    "mark": "📬",
    "name": "answer waiting",
-   "means": "Dinis asked a question in this session and its answer is ready, but he has not seen it yet.",
+   "means": "Only while there is an answer to a question Dinis asked in this session that he has not seen or not acknowledged. Never for status updates, reports or replies to instructions.",
    "dinis": "Open the session and read the answer (also in its now.md or answers/).",
    "parent": "Nothing; it does not answer for the child.",
-   "agent": "Set 📬 in the same turn the answer is given. Clear it at Dinis's next message in this session (he has seen it). Track each question and answer in now.md (asked, answered, seen). Draw the answer as ASCII art when it has structure: a flow, a tree, a table, a before and after."
+   "agent": "Set 📬 only in the turn that answers a question of Dinis's. Clear it at his next message in this session (seen or acknowledged), and in any turn where no such answer is open. Track each question in now.md (asked, answered, seen). Draw the answer as ASCII art when it has structure."
   }
  ]
 }
