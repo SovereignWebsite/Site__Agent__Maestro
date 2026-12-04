@@ -1,6 +1,9 @@
-# b.maestro, now (08:22 UTC, 4 Dec 2026, gen 2)
+# b.maestro, now (12:22 UTC, 4 Dec 2026, gen 2)
 
 Gen 2 (https://claude.ai/code/session_01Kw9UwCk2atPaWUjXRPHweS) took over from gen 1 (session_01Kw9UwEbwyWMbZ7yCr81Dq9) at 04:45 UTC, at Dinis's word in gen 1's session (~04:35).
+
+## 12:20 wake
+- Dinis confirmed the padel move (11:07Z). 5yxjm2l6 resealed to cl-8.padel.richard-keeper-2. Waiting: b.site.oscar's reseal of w43u4qmw to cl-8.padel.oscar-2, then archive it; b.factory's answer on cl-8.factory's IaC key entry. Held to Monday: conductor root og tags.
 
 ## 08:20 wake
 - Padel move done: all five cl-8 successors took over (cl-8/padel-move.md). Archived dima.b, b.site.padel, richard.b. b.padel.studio archived 11:30 (code resealed to cl-8.padel.studio-2). Kept b.site.oscar until Dinis confirms the reseals in a cl-8 session; then reseal 5yxjm2l6 to cl-8.padel.richard-keeper and archive it.
