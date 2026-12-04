@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-04T05:14Z",
+ "updated": "2026-12-04T05:15Z",
  "account": "cl-8",
  "sessions": [
   {
@@ -502,9 +502,10 @@
    "agent": "cl-8.decisions@dinis",
    "generation": 3,
    "predecessor": "session_015gaHdbzyeJ1J3BfM2un89t",
-   "status": "set up: key sha256:0c272ff9dabb3e64 (Site__Agent__Decisions 30c85b6); the cl-8.decisions session from 04:19Z",
+   "status": "leaving at ~240k; key swap to gen 4, archived by cl-8.account.conductor (gen 3) after checks",
    "started_by": "cl-8.account.conductor (gen 2)",
-   "started_at": "2026-12-04T04:15Z"
+   "started_at": "2026-12-04T04:15Z",
+   "successor": "session_015gaHdej5FnnKNiVs2KMuJf"
   },
   {
    "id": "session_015gaHdcQvo9TB5PPeDBnKDE",
@@ -712,13 +713,24 @@
    "agent": "cl-8.padel.conductor@dinis",
    "generation": 2,
    "predecessor": "session_015gaHdaMqSy6JLNaA8gS4iW",
-   "status": "setting up; key cl-8.padel.conductor-2 c6f7816 vouched by gen 1; waits on block-09 before starting B padel successors",
+   "status": "set up: key c6f7816 (signs as cl-8.padel.conductor-2@dinis, sha256:26b9b30cec3d7382), joiner and area c76eca6; waits on cl-8.decisions (request 9fc70f5, block-09) before starting B padel successors",
    "started_by": "cl-8.maestro@dinis (gen 2)",
    "started_at": "2026-12-04T05:11Z",
    "model": "claude-opus-5-5",
    "repositories": [
     "SovereignWebsite/Site__Agent__Conductor (home, push)"
    ]
+  },
+  {
+   "id": "session_015gaHdej5FnnKNiVs2KMuJf",
+   "url": "https://claude.ai/code/session_015gaHdej5FnnKNiVs2KMuJf",
+   "title": "cl-8.decisions@dinis (gen 4)",
+   "agent": "cl-8.decisions@dinis",
+   "generation": 4,
+   "predecessor": "session_015gaHdbUu8WvPme2i3fmRib",
+   "status": "started 05:14Z",
+   "started_by": "cl-8.account.conductor (gen 3)",
+   "started_at": "2026-12-04T05:14Z"
   }
  ],
  "scheduled_tasks": [],
