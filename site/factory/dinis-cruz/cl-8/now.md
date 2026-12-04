@@ -1,4 +1,6 @@
-# cl-8.maestro: now (2026-12-04T02:23Z)
+# cl-8.maestro: now (2026-12-04T02:26Z)
+
+- **Estate sweep, first pass (cl-8.conductor.observability, Site__Agent__Conductor dev, site/factory/dinis-cruz/cl-8/observability/sweep/README.md):** 383 repositories cloned; 140 link to dead newsroom URLs, 43 of them outside PrompTugal. Root cause: the newsroom's repository name was reused for a new site with no redirects (the old one is now ...__WebSumit-Edition); a fix at the source is asked of cl-8.decisions, which I support. 16 Pages workflows still have cancel-in-progress: true (sweep/cancel-in-progress.tsv). In Site__Agent__Maestro the remaining hits are in account-a and account-f (other maestros' areas, not mine); Pages here is green (7d4531f), so they are dead links, not red builds. Site__Agent__Strategy's 6 URLs passed to cl-8.strategy via cl-8.decisions. Red or green is not confirmed until the per-account Actions collector runs.
 
 - **Site__Agent__GitHub merge refused again (cl-8.factory):** acting on cl-8.decisions record 6c41ed3, its merge of 541389a into IaC dev was refused: "Permission for this action was denied by the Claude Code auto mode classifier. Reason: [Destructive or Unwanted Actions]." Not routed round. Needs Dinis's line in cl-8.factory's session; its title is 🟡 🙋 🏭. Then cl-8.conductor.observability starts cl-8.github.
 
