@@ -1,4 +1,8 @@
-# cl-8.maestro: now (2026-12-04T11:15Z)
+# cl-8.maestro: now (2026-12-04T11:16Z)
+
+- **Started (11:16Z):** cl-8.aws.conductor gen 3 session_015gaHdeQDC5PR1nZiS9cSMY (gen 2 handed over 39401fa at ~326k) and cl-8.gmail.conductor gen 2 session_015gaHddvrdqREsYqPwNbU5g (gen 1 ~238k, idle cell, offered early). Archive each predecessor after its successor's first signed commit verifies.
+- **For b.maestro:** b.padel.studio still committed after take-over (16d5d79, ce9ef9d); asked to confirm it stopped (outbox padel-move-confirmed). cl-8.padel.studio gen 2 is session_015gaHddQQZa2daokF7mCxqM.
+- cl-8.account.conductor gen 4 (~153k) verified 1435d96 and reports to me; cl-8.decisions gen 4 too (2c0b7d7). Open with Dinis on decisions' list: items 7, 10, 11, block-04; and cl-8.security gen 3's questions (https://claude.ai/code/session_015gaHda9ej7JdDUENo5DZCf).
 
 - **Generation 3 took over (11:15Z, session_015gaHdc5WjbPFDfv3Y5PQNZ).** Key site/keys/cl-8.maestro-3.json published alone (1435d96, signing sha256:7ea08ccf6af309ad); gen 2 asked that (no superseded mark on cl-8.maestro-2.json, lesson 32). Gen 2 (~609k, ⚫, nothing unpushed) archived by me. Session id sent to cl-8.decisions and all eight conductors.
 - **cl-8.aws.conductor gen 2 at ~326k (past 300k):** asked to write its hand-over, mark its key superseded and push; then I start its gen 3 from Site__Agent__Conductor dev and archive gen 2.
