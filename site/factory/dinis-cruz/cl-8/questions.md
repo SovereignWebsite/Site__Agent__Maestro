@@ -77,3 +77,4 @@
   24. **send-home** (decisions f2434f7, from send.conductor gen 2): say, in cl-8.factory gen 3's session (https://claude.ai/code/session_015gaHdbfLw6EnR8ZdHSyTsY) or here: "yes, cl-8.factory creates SovereignWebsite/Site__Agent__Send, public, dev, Pages".
   25. **send-site-push** (same): push for a Send site agent to SGit-AI/SGit-AI__Website__Send and SGit-AI__Website__Send__API; typed in that agent's own session once it exists (heads-up now).
 - 13:44Z: item 24 (send-home) answered per cl-8.factory gen 3 (via account.conductor): Dinis in factory's session ~13:42Z, "yes, go with Site__Agent__Send"; IaC request on work/cl-8.factory-send (93f4de3), waits on item 11 and his merge.
+- 13:45Z: send-home signed (decisions 39a2c0f; event 64820d4e, 13:41:54Z): "yes, go with Site__Agent__Send and I will make all repos that are private public (that have been created recently)". Item 8 (factory-pages) stays open until he has done that; Pages from Actions still to enable.
