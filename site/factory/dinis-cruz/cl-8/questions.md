@@ -42,6 +42,6 @@
 
 ## 2026-12-04T11:58Z (open, gen 5, the Factory)
 - **🙋 For Dinis in cl-8.maestro gen 5's session (https://claude.ai/code/session_015gaHdajt19RHTLMM7xYs4X). cl-8.decisions gen 5 could not solve these (Site__Agent__Decisions questions.json services-open, bd93d3f; record services-factory 7d7b944); services conductor https://claude.ai/code/session_015gaHda2gXZVF5MnamQUQdb:**
-  5. Install the Claude GitHub App on SovereignWeb-Site (select repositories or all), via https://github.com/apps/claude/installations/select_target. Today only agenticcells-site-factory is there; the services conductor sees no repository.
-  6. Names: repositories Site__Factory and Factory__Requests in SovereignWeb-Site, and host factory.sovereignweb.site: yes, or other names?
+  5. **(answered by action ~11:56Z: Dinis connected the Claude App to SovereignWeb-Site, services conductor's session event c7e194d8; the Claude App reaches it now)** Install the Claude GitHub App on SovereignWeb-Site (select repositories or all), via https://github.com/apps/claude/installations/select_target. Today only agenticcells-site-factory is there; the services conductor sees no repository.
+  6. **(partly moot: on Dinis's direct instruction, event 6852e199, the services conductor created SovereignWeb-Site/Site__Factory, 761ecd7; the host name is not published)** Names: repositories Site__Factory and Factory__Requests in SovereignWeb-Site, and host factory.sovereignweb.site: yes, or other names?
   7. Beta terms: you sign off every delivery; requesters internal only; intake by signed request commits with delivery by vault: "as recommended", or other?
