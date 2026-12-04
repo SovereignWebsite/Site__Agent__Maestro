@@ -1,4 +1,5 @@
 # cl-8.maestro: now (2026-12-04T11:28Z)
+- **14:00Z:** aws.conductor gen 5 verified by me (0b75d09 and 18ac482 good against the new key, which names session_015gaHddaUYgr8jqKsQ7Qm1z; gen 4's abb0c79 good against its retired key). Gen 4 archived. Lambda gen 3 archived by gen 4; security gen 2 waits on gen 3's checks.
 - **14:00Z:** maestro-lineage-depth to Dinis (decisions 487b4ab): this session and cl-8.decisions both at depth 6 of 8; parent-starts forbids any other session starting a maestro. Ask: (a, recommended) Dinis starts a fresh root cl-8.maestro, which restarts the conductors, or (b) he changes parent-starts.
 - **13:59Z:** observability.conductor gen 5 verified by me (swap 17690c7 good against gen 4's retired key; 0fccda5 good against the new key, which names session_015gaHdcCVfyg5FyA6KZPGQ7). Gen 4 archived.
 - **13:58Z:** started cl-8.aws.conductor gen 5, session_015gaHddaUYgr8jqKsQ7Qm1z (gen 4 ♻️ ~245k, hand-over 98cf543). Its first job: check lambda gen 4 (session_015gaHdbJjwWv9QB11EuHFS8) and security gen 3 (session_015gaHdeEMrhqBsvxexHLMme), archive lambda gen 3 and security gen 2.
