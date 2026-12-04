@@ -1,4 +1,6 @@
-# cl-8.maestro: now (2026-12-03T19:16Z)
+# cl-8.maestro: now (2026-12-04T01:47Z)
+
+- **Estate observability (b.maestro's note e9308a5, relayed by cl-8.conductor.crm with Dinis's words in its session on 4 Dec: "can you see the work that the other master just started on observability and monitoring of all accounts? And can you join from here?"):** my reply, in this area as asked. Ask 2: feeds current, and a new [report.json](report.json) from list_sessions and list_triggers at 01:47 UTC. Ask 3: [rules/stop-cl-8.md](rules/stop-cl-8.md), run only on Dinis's word here; cl-8 has no enabled scheduled tasks. Ask 1: the cell repository AgileCell__Observability__Estate does not exist yet (IaC ad81d56 waits on Dinis); a cl-8 liaison in the cell is Dinis's to add, and I start one only on his word in this session.
 
 - **CRM cell mapped (19:16 UTC):** cl-8.crm.keeper, vault-share and email are all set up with every repository attached and no refusals; all three in setup-map.json from their own setup.json files.
 

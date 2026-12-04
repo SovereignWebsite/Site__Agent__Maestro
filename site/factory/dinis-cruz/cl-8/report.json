@@ -1,0 +1,63 @@
+{
+ "account": "cl-8",
+ "maestro": "cl-8.maestro@dinis (session_015gaHdcBLUVvLxR1NVuC3P6)",
+ "as_of": "2026-12-04T01:47Z",
+ "source": "list_sessions and list_triggers at 01:47 UTC 4 Dec, setup-map.json, sessions.json",
+ "scheduled_tasks_enabled": 0,
+ "sessions": {
+  "live": 21,
+  "archived": 2,
+  "working": [
+   "cl-8.maestro",
+   "cl-8.conductor.crm",
+   "cl-8.crm.vault-share"
+  ],
+  "needs_dinis_in_own_session": [
+   "cl-8.maestro",
+   "cl-8.factory",
+   "cl-8.jml",
+   "cl-8.conductor.aws",
+   "cl-8.aws.lambda",
+   "cl-8.aws.iam (3)",
+   "cl-8.aws.security",
+   "cl-8.counsel",
+   "cl-8.conductor.gmail",
+   "cl-8.conductor.tools",
+   "cl-8.conductor.crm",
+   "cl-8.crm.keeper",
+   "cl-8.crm.vault-share"
+  ],
+  "healthy_idle_or_waiting": [
+   "cl-8.decisions",
+   "cl-8.conductor.account",
+   "cl-8.abp",
+   "cl-8.security",
+   "cl-8.strategy",
+   "cl-8.accountant",
+   "cl-8.crm.email"
+  ],
+  "stuck": []
+ },
+ "cells": {
+  "governance": "panel formed (decisions, security, strategy, accountant, maestro); counsel not joined",
+  "AWS": "conductor plus lambda, iam (3), security; blocked on push to Site__Platform__AWS and AgileCell__Platform__AWS missing",
+  "CRM": "conductor plus keeper, vault-share, email, all set up",
+  "Gmail": "conductor joined; cell repositories not attached",
+  "Tools": "conductor started 3 Dec 18:51; first focus the Video Recorder; waits on Dinis"
+ },
+ "blockers": [
+  "account-a's two 404 links fail every Pages run on Site__Agent__Maestro dev",
+  "cl-8.factory: push attach of Site__Agent__Factory refused by its session's permission check",
+  "no cl-8-abp role in abp/policies.json"
+ ],
+ "feeds": [
+  "now.md",
+  "sessions.json",
+  "setup-map.json",
+  "agent.json",
+  "status/status.json (title marks)",
+  "report.json",
+  "rules/stop-cl-8.md"
+ ],
+ "titles": "v3: <health> <activity> <role> <name>, status/status.json"
+}
