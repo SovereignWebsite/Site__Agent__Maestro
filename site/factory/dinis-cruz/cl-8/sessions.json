@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-04T13:06Z",
+  "updated": "2026-12-04T13:11Z",
   "account": "cl-8",
   "sessions": [
     {
@@ -890,7 +890,7 @@
       "agent": "cl-8.account.conductor@dinis",
       "generation": 4,
       "predecessor": "session_015gaHde9KEfvqqTuoLKHH9q",
-      "status": "set up: key swap 64d1586, first commit d346428, joiner 46bc18a; agents all under 250k",
+      "status": "archived 13:11Z by cl-8.maestro gen 6 after gen 5 verified (085cd19)",
       "started_by": "cl-8.maestro@dinis (gen 2)",
       "started_at": "2026-12-04T05:28Z",
       "model": "claude-opus-5-5",
@@ -1065,11 +1065,11 @@
     {
       "id": "session_015gaHdajt19RHTLMM7xYs4X",
       "url": "https://claude.ai/code/session_015gaHdajt19RHTLMM7xYs4X",
-      "title": "🟡 🙋 ♻️ 🎼 cl-8.maestro@dinis (gen 5)",
+      "title": "⚫ [archived] cl-8.maestro@dinis (gen 5), now cl-8.maestro@dinis (gen 6)",
       "agent": "cl-8.maestro@dinis",
       "generation": 5,
       "predecessor": "session_015gaHddHcnE8uWGmc7GcNug",
-      "status": "♻️ at ~235k 13:04Z; hand-over aff8443; gen 6 started",
+      "status": "archived 13:06Z by gen 6",
       "started_by": "cl-8.maestro@dinis (gen 4)",
       "started_at": "2026-12-04T11:47Z",
       "model": "claude-opus-5-5",
