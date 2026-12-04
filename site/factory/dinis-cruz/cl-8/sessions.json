@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-04T13:30Z",
+  "updated": "2026-12-04T13:46Z",
   "account": "cl-8",
   "sessions": [
     {
@@ -1149,6 +1149,21 @@
       "model": "claude-opus-5-5",
       "repositories": [
         "SovereignWebsite/Site__Agent__Conductor (home, push)"
+      ]
+    },
+    {
+      "id": "session_015gaHdb97zuJAz9EFRaiFqT",
+      "url": "https://claude.ai/code/session_015gaHdb97zuJAz9EFRaiFqT",
+      "title": "cl-8.decisions@dinis (gen 7)",
+      "agent": "cl-8.decisions@dinis",
+      "generation": 7,
+      "predecessor": "session_015gaHdbRDPCrjwaUKz5MBt1",
+      "status": "started 13:45Z by account.conductor gen 5 (gen 6 ~240k, hand-over 9f8b876, dd0c453); account checks and archives gen 6",
+      "started_by": "cl-8.account.conductor@dinis (gen 5)",
+      "started_at": "2026-12-04T13:45Z",
+      "model": "claude-opus-5-5",
+      "repositories": [
+        "SovereignWebsite/Site__Agent__Decisions (home, push)"
       ]
     }
   ],
