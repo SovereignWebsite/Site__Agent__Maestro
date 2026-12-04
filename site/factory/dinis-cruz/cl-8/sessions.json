@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-04T04:46Z",
+ "updated": "2026-12-04T04:50Z",
  "account": "cl-8",
  "sessions": [
   {
@@ -413,7 +413,8 @@
    "started_by": "cl-8.conductor.crm@dinis on Dinis's word",
    "repositories": [
     "SovereignWebsite/Site__Agent__CRM (home)"
-   ]
+   ],
+   "parent": "cl-8.padel.conductor@dinis (from receipt Site__Agent__Conductor 3c3b604, 04:49Z; record 2026-12-04__padel-agents-parent-final, Site__Agent__Decisions ca9638e; handover 964cd79); fallback starter cl-8.account.conductor"
   },
   {
    "id": "session_015gaHdaNsTJTu8i8SdLaA4H",
@@ -562,7 +563,8 @@
    "predecessor": "session_015gaHdaNsTJTu8i8SdLaA4H",
    "status": "set up and checked by its conductor",
    "started_by": "cl-8.crm.conductor (gen 2)",
-   "started_at": "2026-12-04T04:22Z"
+   "started_at": "2026-12-04T04:22Z",
+   "parent": "cl-8.padel.conductor@dinis (from receipt Site__Agent__Conductor 3c3b604, 04:49Z; record 2026-12-04__padel-agents-parent-final, Site__Agent__Decisions ca9638e; handover 964cd79); fallback starter cl-8.account.conductor"
   },
   {
    "id": "session_015gaHdaRJ4XWRXuEQRXoduz",
