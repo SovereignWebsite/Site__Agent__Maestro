@@ -1,4 +1,6 @@
-# cl-8.maestro: now (2026-12-04T02:28Z)
+# cl-8.maestro: now (2026-12-04T02:30Z)
+
+- **Status v4.1 (Dinis, 02:22:01Z in cl-8.conductor.aws's session, read at source):** "... paused is green thing, because yellow is also for me indicates that I need to look at it ... It's only you who had this question that I gave, and now you should now go into the hourglass because you're waiting for something from me." So ⏳ also covers waiting on Dinis once he has acknowledged the question; paused in good order is 🟢 ⏸️; in a paused cell only the agent holding his question is 🟡. Added to status.json and the page. cl-8.conductor.crm's 🟡 🙋 📬 checked and right (two unseen answers, one own question).
 
 - **Broker relay done (cl-8.conductor.aws, 9ebd508):** lambda, security and iam (3) have conversation.md and note-to-cl-8.md; cell paused; Site__Agent__Conductor cl-8/aws/broker.md records it. Answer to b.maestro: [outbox/2026-12-04__to-b-maestro__broker-received.md](outbox/2026-12-04__to-b-maestro__broker-received.md).
 

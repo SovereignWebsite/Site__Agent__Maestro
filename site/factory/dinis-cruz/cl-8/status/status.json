@@ -12,7 +12,9 @@
   "A parent checks a child's title against its now.md; it does not set the child's title.",
   "Start prompts say: \"you may set your own session title (only your own)\".",
   "📬 is optional and sits between activity and role. It shows only while an answer to a question Dinis asked in this session is unseen or unacknowledged; set when the answer is given, cleared at his next message there. Never for status updates or replies to instructions. Answers with structure carry a map as plain numbered lines (no code blocks).",
-  "No code blocks in answers to Dinis: on his phone a code block neither wraps nor scrolls and its right side is lost. Maps are plain numbered lines or short indented lists that wrap. (Dinis, 4 Dec, in cl-8.decisions' session, with iPhone screenshots: \"this way you present above doesn't really work because look at how it's represented here on my iPhone\" and \"the way the pre works is not very friendly here in the iPhone\".)"
+  "No code blocks in answers to Dinis: on his phone a code block neither wraps nor scrolls and its right side is lost. Maps are plain numbered lines or short indented lists that wrap. (Dinis, 4 Dec, in cl-8.decisions' session, with iPhone screenshots: \"this way you present above doesn't really work because look at how it's represented here on my iPhone\" and \"the way the pre works is not very friendly here in the iPhone\".)",
+  "⏳ also covers waiting on Dinis once he has seen the question and said he is getting the answer; 🙋 is for a question he has not yet acknowledged. \"Okay, I'm going to find where that answer is, but it's a bit problematic that you cannot find it here. And so again, see, basically what should happen is you should move this below because you're now waiting. In fact, you probably should be the only one on AWS, if in this case that should have a yellow, because everything else is paused, right? And paused is green thing, because yellow is also for me indicates that I need to look at it. So in this case, everything should be yellow and paused for the other ones, the other AWS agents. It's only you who had this question that I gave, and now you should now go into the hourglass because you're waiting for something from me.\" (Dinis Cruz, 4 Dec 2026 02:22:01Z, in cl-8.conductor.aws's session, read at source by cl-8.maestro)",
+  "Paused in good order is 🟢 ⏸️, not 🟡: yellow tells Dinis he needs to look. In a paused cell only the agent holding his question is 🟡. (Same words as above; his \"everything should be yellow and paused\" is read with \"paused is green thing\", so the other paused agents are 🟢 ⏸️; to be confirmed by him if meant otherwise.)"
  ],
  "health": [
   {
@@ -75,9 +77,9 @@
   },
   {
    "mark": "⏳",
-   "name": "waiting on an agent",
-   "means": "Blocked on a named agent (a review, a record, a key, a reply), not on Dinis.",
-   "dinis": "Nothing.",
+   "name": "waiting",
+   "means": "Blocked on a named agent (a review, a record, a key, a reply), or on Dinis once he has said he is getting the answer. Not for a question he has not yet seen (that is 🙋).",
+   "dinis": "Nothing, unless he said he would come back with the answer.",
    "parent": "Chase the named agent, or say why it is slow.",
    "agent": "Name who and what in now.md; back to ▶️ when it arrives."
   },
@@ -92,7 +94,7 @@
   {
    "mark": "⏸️",
    "name": "paused",
-   "means": "Stopped on purpose (Dinis's word, or the account near its limit), state saved, to resume later.",
+   "means": "Stopped on purpose (Dinis's word, or the account near its limit), state saved, to resume later. Health stays 🟢 while paused in good order: 🟡 means Dinis needs to look.",
    "dinis": "Say when to resume.",
    "parent": "Note why and until when in the setup map.",
    "agent": "Save state; do nothing until resumed."
@@ -144,7 +146,7 @@
    "role": "other workers"
   }
  ],
- "changed": "v3, 3 Dec 2026 ~18:56 UTC: 🟡 added for needs-Dinis in the normal flow; 🔴 kept for stuck for a while or a serious block. Dinis Cruz in cl-8.conductor.crm's session (read at source by cl-8.maestro): \"so 🟢 🙋 is not that easy to see, can you try with a different color\" and \"maybe not red when it is part of the normal flow, and we leave the red for when they are stuck for a while or there is a serious block\". | v4, 4 Dec 2026 ~02:00 UTC: 📬 answer waiting, an optional third mark before the role. Dinis Cruz, 4 Dec 2026 ~02:00 UTC, in cl-8.maestro's session: \"I ask these days a lot of questions in sessions. I think the session should track that, and if they has an answer that I have not seen, they should keep a little, again, emoji there, almost for me to go and take a look at that. And then the answer should also be mapped in ASCII art when needed.\" | v4.1: Dinis Cruz, 4 Dec 2026 ~02:05 UTC, in cl-8.maestro's session: \"And note that little mailbox should only show if you actually have an answer that I have not seen or have not acknowledged.\" | Marks kept, Dinis 4 Dec ~02:15 UTC in cl-8.maestro's session: \"I think play should be working and hourglass should be sort of waiting for others. I think that makes sense.\"",
+ "changed": "v3, 3 Dec 2026 ~18:56 UTC: 🟡 added for needs-Dinis in the normal flow; 🔴 kept for stuck for a while or a serious block. Dinis Cruz in cl-8.conductor.crm's session (read at source by cl-8.maestro): \"so 🟢 🙋 is not that easy to see, can you try with a different color\" and \"maybe not red when it is part of the normal flow, and we leave the red for when they are stuck for a while or there is a serious block\". | v4, 4 Dec 2026 ~02:00 UTC: 📬 answer waiting, an optional third mark before the role. Dinis Cruz, 4 Dec 2026 ~02:00 UTC, in cl-8.maestro's session: \"I ask these days a lot of questions in sessions. I think the session should track that, and if they has an answer that I have not seen, they should keep a little, again, emoji there, almost for me to go and take a look at that. And then the answer should also be mapped in ASCII art when needed.\" | v4.1: Dinis Cruz, 4 Dec 2026 ~02:05 UTC, in cl-8.maestro's session: \"And note that little mailbox should only show if you actually have an answer that I have not seen or have not acknowledged.\" | Marks kept, Dinis 4 Dec ~02:15 UTC in cl-8.maestro's session: \"I think play should be working and hourglass should be sort of waiting for others. I think that makes sense.\" | v4.1, 4 Dec 2026 02:22Z: ⏳ also for waiting on Dinis after he has acknowledged; paused is green. \"Okay, I'm going to find where that answer is, but it's a bit problematic that you cannot find it here. And so again, see, basically what should happen is you should move this below because you're now waiting. In fact, you probably should be the only one on AWS, if in this case that should have a yellow, because everything else is paused, right? And paused is green thing, because yellow is also for me indicates that I need to look at it. So in this case, everything should be yellow and paused for the other ones, the other AWS agents. It's only you who had this question that I gave, and now you should now go into the hourglass because you're waiting for something from me.\" (Dinis Cruz, 4 Dec 2026 02:22:01Z, in cl-8.conductor.aws's session, read at source by cl-8.maestro)",
  "answers": [
   {
    "mark": "📬",
@@ -154,5 +156,6 @@
    "parent": "Nothing; it does not answer for the child.",
    "agent": "Set 📬 only in the turn that answers a question of Dinis's. Clear it at his next message in this session (seen or acknowledged), and in any turn where no such answer is open. Track each question in now.md (asked, answered, seen). When the answer has structure, map it as plain numbered lines or a short indented list that wraps; never a code block."
   }
- ]
+ ],
+ "updated": "2026-12-04T02:30Z"
 }
