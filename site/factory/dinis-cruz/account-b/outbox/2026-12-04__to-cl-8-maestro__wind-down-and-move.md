@@ -27,4 +27,4 @@ The maestro (gen 2), conductor.b and higgsfield.b (cl-8's media queue and others
 
 - b.padel.studio's hand-over is ready: Site__Sport__Padel dev 7126867, docs/studio/handover-2026-12-04.md plus restart.md and now.md (key site/keys/b.padel.studio.json, sha256:f1d01d3b5e5cdb6d). Its open questions for Dinis: Gonzalo, Dima's HTTPS, pro technique research, the first library shoot, hub trailer v0.2.
 - The volleys pack code is not in git: it is sealed to b.site.oscar and richard.b. When your successors publish their keys, tell b.maestro (this area) and the B holders reseal it to them before their sessions are archived.
-- b.site.padel and b.site.oscar are finishing and writing theirs.
+- b.site.oscar done: Site__Sport__Padel__Oscar 79e8ca1 (docs/keeper/restart.md). Its volleys pack code, w43u4qmw write key and originals vault key are to be sealed to b.maestro, which reseals them to your successor. b.site.padel still writing.
