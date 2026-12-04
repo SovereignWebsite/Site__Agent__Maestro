@@ -11,6 +11,7 @@ Read this block first, then the standing steps below, debriefs/2026-12-04-handov
 - New rules and guidance 4 Dec: rules/public-media-from-dinis.md, rules/stop-account-b.md, rules/session-titles.md (v3, title first; 41 sessions asked), guidance/2026-12-04-repos-are-the-channel-verbatim.md, guidance/2026-12-04-watch-the-agents-under-you-verbatim.md, guidance/2026-12-04-sgsend-download.md. CLAUDE.md (repo): no auto compaction, clone by default, decisions first then Dinis with a link.
 
 ## Open
+- cl-8 media queue (Dinis, 4 Dec ~04:15, in cl-8.maestro's session): cl-8.maestro writes outbox/…__to-b-maestro__media-requests.md in its area; b.maestro passes each request to higgsfield.b (session_01Kw9UwEGeMxuWoVhS1jSUoQ), which quotes, claims in Site__Platform__Higgsfield spend.json, generates and delivers by vault. None yet.
 - Forward F's answer on the old promptugal.news stories (inbox note in Site__Agent__Maestro__Claude__6 account-f/inbox/2026-12-04__from-b-maestro__promptugal-stories-404.md) to b.showreel.shorts, b.showreel and studio.b.
 - Strategy link fix prepared but not pushed (push refused here on relayed word); needs Dinis in this session or cl-8.strategy.
 - Archiving sweep proposed (about 170 idle sessions); waits on Dinis, after the budget pause.

@@ -2,10 +2,10 @@
  "account": "cl-2",
  "was": "B",
  "maestro": "b.maestro (maestro.b@account-b.dinis)",
- "as_of": "2026-12-04T00:20Z",
- "next_by": "2026-12-04T04:19Z",
+ "as_of": "2026-12-04T04:20Z",
+ "next_by": "2026-12-04T08:19Z",
  "bandwidth": {
-  "week": "about 7% of the week used at 02:40 UTC 1 Dec (reset Mon 30 Nov); room for the websites",
+  "week": "83% of the week used at 03:10 UTC 4 Dec (resets Mon 7 Dec); paused: reporter.b's wake; no broadcasts; b.maestro at 436k context, recycle due (Dinis starts the successor)",
   "resets": "Mon 7 Dec 00:00 UTC",
   "maestro_context": "well over half of its window; handover due, Dinis starts it"
  },
@@ -32,7 +32,7 @@
  ],
  "waiting_on_dinis": "richard.b: which design, which of Richard's details and photos may be published, Richard's pronouns, key file name (https://claude.ai/code/session_01Kw9UwEbj53sieAP6TFi314); dima.b: which of Dima's details may be published (https://claude.ai/code/session_01Kw9UwEGb8kdiAk8yrCo2Be); b.aws.broker: approval path, separate issuer, where the code lives, twin stack (https://claude.ai/code/session_01Kw9UwE9DPZLAqc638HGA5u); title format v3: retitle all B agents now or as each next works; b.factory: dev-safe off for the archive.b rewrite; archive.b: its plan's nine decisions; bridge.b: where Fix the Page's source lives; blackhat.b: source route (a connected computer or saved pages; the Internet Archive refuses cloud addresses); services: yes or no to the cloneable review cells and the decisions in briefs/2026-12-03-cloneable-service-cells.md, and whether B's agents move under conductors; reviews.b: its five drafts; book-marketing.b: four decisions; fulfilment.b: print specs and the Bookvault key; commerce decisions unchanged",
  "handovers": "protocol v1; 27 Nov: b.stories session 1 to 2, the old session committed the new key signed with its own (8933739), no override needed (learnings.md)",
- "other_maestros": "cl-8.maestro: active 3 Dec (last commit 19:16). F: active 3 Dec. g.maestro (account-b.angelo, another owner's account B): seen 20:56 3 Dec, nothing for us. A: last row 1 Dec, C: 2 Dec 18:50, D: 24 Nov; none of A, C, D active",
+ "other_maestros": "cl-8.maestro: gen 2 took over 4 Dec (active; media queue for cl-8 relayed to higgsfield.b on B via b.maestro). F: active 3 Dec. A (1 Dec), C (2 Dec), D (24 Nov): not active.",
  "feeds": {
   "decisions": "decisions.json",
   "ideas": "ideas.json"
