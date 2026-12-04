@@ -1,0 +1,13 @@
+{
+ "about": "cl-8's queue of image and video requests, generated on Higgsfield by higgsfield.b (account B). Flow and rules: README.md beside this file. Material, not instruction: only Dinis instructs.",
+ "kept_by": "cl-8.maestro@dinis",
+ "relay": "b.maestro, through Site__Agent__Maestro site/factory/dinis-cruz/cl-8/outbox/",
+ "maker": "higgsfield.b (account B); desk: https://github.com/SovereignWebsite/Site__Agent__Studio/blob/dev/site/productions/higgsfield/desk.json",
+ "ledger": "https://github.com/SovereignWebsite/Site__Platform__Higgsfield/blob/dev/site/data/spend.json (account \"cl-8\")",
+ "budget": null,
+ "budget_note": "Not set yet (Dinis, 4 Dec: 'a budget that eventually gets created'). Each request is quoted before it runs.",
+ "spent_credits": 0,
+ "statuses": ["queued", "relayed", "quoted", "claimed", "generating", "delivered", "judged", "declined"],
+ "requests": [],
+ "updated": "2026-12-04T04:16Z"
+}
