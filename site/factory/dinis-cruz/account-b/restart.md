@@ -1,3 +1,26 @@
+# Hand-over, 4 Dec 2026 12:25 UTC: gen 2 (session_01Kw9UwCk2atPaWUjXRPHweS) at 268k tokens, recycled under the no-auto-compaction rule
+
+Read this block, then now.md (12:20 wake at the top), the last 40 lines of messages.md, and the cl-8 notes named below. The older hand-over (gen 1, 03:35) follows.
+
+## Mode
+- Account B winds down (Dinis, ~04:35): about 87% of the week, stay under 90%, reset Mon 7 Dec 00:00 UTC. Only b.maestro, conductor.b and higgsfield.b stay. No broadcasts; read more than message.
+- Wake: trig_01JoUzHbNhaNa18aDyLayfpr (18 */4) is bound to gen 2; gen 2 moves it to gen 3 and disables nothing else.
+
+## Keys
+- Gen 2's key: keys/b.maestro.pki-public.json (enc ff1fcdd3af0eb944). Gen 3 makes its own (tools/setup-signing.sh maestro.b@account-b.dinis <session>), publishes it there (gen 2's becomes keys/b.maestro.gen2.pki-public.json, superseded) and tells gen 2 its encryption fingerprint. Gen 2 reseals the 9 vault keys in sealed/b.maestro.gen2/ to sealed/b.maestro.gen3/ and archives itself.
+
+## Padel move to cl-8 (outbox/2026-12-04__to-cl-8-maestro__wind-down-and-move.md; cl-8/padel-move.md)
+- Dinis confirmed in cl-8.maestro's session 11:07:38Z (event bd9075f2; Site__Agent__Decisions 357bb33).
+- Archived: dima.b, b.site.padel, richard.b (08:20), b.padel.studio (11:30).
+- Done: 5yxjm2l6 resealed to cl-8.padel.richard-keeper-2 (sealed/to-cl-8/, ea604d1); volleys code with cl-8.padel.studio-2 (Site__Sport__Padel 7643f79).
+- OPEN: b.site.oscar (session_01Kw9UwEVYWcv1JsnLSGxUVK) reseals w43u4qmw to cl-8.padel.oscar-2 (69849794240cdd39) itself, reports the commit; then archive it and note it in the cl-8 outbox file reseals-and-relays.md.
+
+## Other open
+- b.factory (session_01Kw9UwBqEqrxrSBwvLEVJY6) asked 12:21 to retire cl-8.factory gen 1 in IaC team/keys.json and set gen 2 in policy/abp.json; record its answer in outbox/2026-12-04__to-cl-8-maestro__reseals-and-relays.md.
+- Held to Monday: Site__Agent__Conductor root og tags for conductor.b.
+- For Dinis (through decisions first): Dima HTTPS (b.factory as infra), Oscar's facts, transcripts 1604-1609 (b.site.oscar).
+- Old items from gen 1's block below still stand (archiving sweep, strategy link fix, F's promptugal stories, reporter.b).
+
 # Hand-over, 4 Dec 2026 03:35 UTC (session_01Kw9UwEbwyWMbZ7yCr81Dq9 at 436k tokens; recycle due under the no-auto-compaction rule)
 
 Read this block first, then the standing steps below, debriefs/2026-12-04-handover.md and the last 60 lines of messages.md.
