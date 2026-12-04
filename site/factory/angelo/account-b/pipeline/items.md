@@ -35,6 +35,7 @@ Generated from [pipeline.json](pipeline.json); edit the JSON, not this list. No 
 - **CR-04** An hourly check of the CRM's notes by angelo's conductor, as Dinis asked of the keeper on 1 Dec. Owner: angelo. Status: g.maestro wakes hourly at :56 UTC since 1 Dec, at angelo's word.
 - **CR-05** angelo's CRM feature requests (notifications, CRUD on the pages, https links, attachments and a knowledge base, encrypted import and export, agents and people-only vaults). Status: requested 2 Dec in SovereignWebsite/Site__Tool__CRM#1.
 - **CR-06** Fix: the Open button on the 'Where it lives' screen. Status: done 4 Dec (c3bb637, landed by the CRM's keeper).
+- **CR-07** Dinis to merge g.maestro's key and team folder into Site__Tool__CRM, and answer our questions on the first vault and on keys. Status: held for Dinis (PR #1 closed 4 Dec; notes landed).
 
 ## Follow-ups from the triage (27 Nov)
 
