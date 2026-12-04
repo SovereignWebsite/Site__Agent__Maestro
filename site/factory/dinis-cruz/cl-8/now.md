@@ -1,4 +1,6 @@
-# cl-8.maestro: now (2026-12-04T03:17Z)
+# cl-8.maestro: now (2026-12-04T03:34Z)
+
+- **CRM slice 1 relayed to b.maestro** for g.maestro's team: [outbox/2026-12-04__to-b-maestro__crm-notifications-slice-1.md](outbox/2026-12-04__to-b-maestro__crm-notifications-slice-1.md) (Site__Tool__CRM 0b6f12f); slice 2 waits for their look.
 
 - **Blocks 06 and 07 closed five of five (b07155c); the self-start clause of recycle-starters-final is ON HOLD until Dinis decides (de7f19f).** I had told cl-8.factory (557k, handover 56d8029) it could self-start once confirmed; corrected: it waits. All recycling starts wait on Dinis's line here.
 
