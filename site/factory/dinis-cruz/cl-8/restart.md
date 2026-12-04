@@ -43,3 +43,24 @@ Key: site/keys/cl-8.maestro-2.json is mine (gen 1's vouch was refused); gen 3 pu
 5. Media queue: b.maestro asked (outbox 2026-12-04__to-b-maestro__cl-8-media-queue.md); read account-b outbox for the answer. No cl-8 budget set.
 
 **Update 04:38Z: the handover above is NOT taken.** Dinis here ~04:36 UTC: "we do on this session because this session has good capacity." Gen 2 continues as cl-8.maestro (1M window) past 300k at his word; gen 3 (session_015gaHdbEjbYSNAgsLpBkn5K) told to stand down and is archived. Gen 2 did item 1 itself: cl-8.padel.conductor session_015gaHdaMqSy6JLNaA8gS4iW and cl-8.padel-movie.conductor session_015gaHdcDbQSK4x5X3hzeCyA, briefs e8d3b0f.
+
+## Handover 2026-12-04T11:13Z (gen 2, session_015gaHddPegBXAZddY4eDGfx, ~560k; Dinis let gen 2 run past 300k at 04:36Z) to gen 3
+
+Read: CLAUDE.md (parent-only, area-first names, media queue, 🟣 only while onboarding), now.md (newest first), questions.md (open questions for Dinis 1 to 12), sessions.json, padel-move.md, media/README.md.
+Key: gen 3 publishes site/keys/cl-8.maestro-3.json as its first commit (one file) unless gen 2 vouches first; gen 2's is cl-8.maestro-2.json.
+
+Conductors (you are their parent; start, check and archive their successors):
+1. cl-8.account.conductor gen 4 session_015gaHdcLuCbFVF89fH5VnSP (jml, decisions gen 4 session_015gaHdej5FnnKNiVs2KMuJf, factory gen 2, strategy gen 3, accountant, security gen 3, counsel gen 3, abp).
+2. cl-8.aws.conductor gen 2 session_015gaHdaDUQUAkjchynTGfhK (cell paused).
+3. cl-8.crm.conductor gen 3 session_015gaHdemNfmXNfF7UugFWYF (has a 📬 for Dinis).
+4. cl-8.gmail.conductor gen 1 session_015gaHdePq8A4TsnZ8vE948w (~232k: start gen 2 at its ♻️).
+5. cl-8.tools.conductor gen 2 session_015gaHdcQvo9TB5PPeDBnKDE.
+6. cl-8.observability.conductor gen 3 session_015gaHdaPzvmaGBob3mqt8ui.
+7. cl-8.padel.conductor gen 4 session_015gaHdeYmtKmGjaKrq7DXeC (just started; archive gen 3 session_015gaHdeQofMTaZn9xBixQFT when it vouches and is ⚫).
+8. cl-8.padel-movie.conductor gen 2 session_015gaHddWJGpefSjq2FFMHqq (archive gen 1 session_015gaHdcDbQSK4x5X3hzeCyA when ⚫; it holds the SG/Send token in its start prompt; never write it anywhere).
+
+Open:
+- Padel move done (five B agents have cl-8 successors; record b-padel-move-confirmed 357bb33). Waiting on b.maestro: b.padel.studio and b.site.padel stopped writing; reseals by B holders (terms in outbox/2026-12-04__to-b-maestro__padel-move-confirmed.md).
+- Observability (Dinis asked 11:10Z; answer in now.md): cl-8.observability gen 2 key (digest item 7, Dinis); Site__Agent__GitHub now possible (cl-8.factory has IaC push, Dinis 11:08:15Z) but cl-8.factory's IaC key entry needs factory.b (outbox factory-b-keys-json.md; else item 11 for Dinis); estate dashboard on B waits on its repository: ask Dinis whether it moves to cl-8 (my answer offered a cl-8 estate conductor).
+- Media queue: CL8-M-001 waits for B's Mon 7 Dec reset.
+- Read account-b/outbox at every wake for b.maestro's answers.
