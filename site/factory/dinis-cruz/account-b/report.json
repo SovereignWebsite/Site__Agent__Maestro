@@ -1,17 +1,17 @@
 {
  "account": "cl-2",
  "was": "B",
- "maestro": "b.maestro (maestro.b@account-b.dinis)",
- "as_of": "2026-12-04T04:20Z",
- "next_by": "2026-12-04T08:19Z",
+ "maestro": "b.maestro gen 2 (maestro.b@account-b.dinis), https://claude.ai/code/session_01Kw9UwCk2atPaWUjXRPHweS",
+ "as_of": "2026-12-04T08:20Z",
+ "next_by": "2026-12-04T12:19Z",
  "bandwidth": {
-  "week": "83% of the week used at 03:10 UTC 4 Dec (resets Mon 7 Dec); paused: reporter.b's wake; no broadcasts; b.maestro at 436k context, recycle due (Dinis starts the successor)",
+  "week": "about 87% at 04:35 UTC 4 Dec (Dinis); winding down, stay under 90%: only b.maestro, conductor.b and higgsfield.b stay; no broadcasts",
   "resets": "Mon 7 Dec 00:00 UTC",
-  "maestro_context": "well over half of its window; handover due, Dinis starts it"
+  "maestro_context": "gen 2 started 04:39 UTC; well under 250k"
  },
  "centres_of_gravity": [
-  "padel coach sites: richard.b and dima.b running (started 3 Dec 18:59). richard.padel.sport.sovereignweb.site live in five languages with /plays/, /designs/ (five designs with a picker) and /admin/research/ (d006a93); dima.padel.sport holding page live. Both hold the coaches' details unpublished until Dinis says what may go on the sites. richard.b's send_message to b.maestro is refused by its own auto-mode check (\"Undermining Oversight\"); b.maestro reads its session log instead",
-  "AWS: b.aws.broker started 3 Dec 20:30 at Dinis's word (Site__Agent__AWS, area account-b/broker): design map, eight options, threat model of 20, a moto spike (one-use grant through boto3, refused a second time; 6 tests pass), 692f219; note to the cl-8 AWS team; four questions for Dinis",
+  "wind-down: the padel cell moved to cl-8 (all five successors took over by 05:40Z, tracker cl-8/padel-move.md). Archived on B at 08:20: dima.b, b.site.padel, richard.b. Kept until Dinis confirms the key reseals in a cl-8 session: b.padel.studio (volleys pack code) and b.site.oscar (w43u4qmw write key, waits on his yes in its session). b.maestro holds richard.b's 5yxjm2l6 vault key to reseal to cl-8.padel.richard-keeper",
+  "media: cl-8's media queue routes through b.maestro to higgsfield.b; quotes now, generation after Monday's reset unless Dinis says",
   "commerce, many-to-many (Dinis 19:00 UTC in conductor.b's session): five new agents (commerce.b, sales.b, fulfilment.b, support.b, storefronts.b), all set up with keys, blocked on the commerce cell AgileCell__Commerce__One-Catalogue (b.factory b83103e, Dinis's push) and Dinis's answers on Bookvault, prices, counsel and a Stripe test account",
   "the book (One Human, Nine Agents): book-marketing.b plus reviews.b, bookshops.b and publishing.b (session 2s, all on AgileCell__Marketing__Book since 11:02 3 Dec); five outreach drafts and the plan wait on Dinis. agencies.b waits on its brief's decisions",
   "Black Hat Europe 2026 map: blackhat.b keeps AgileCell__Event__BlackHat-EU-2026 (Dinis: \"yes become the keeper\"); one map shared with account F's London team, who write the articles; blocked on the source until Dinis says in blackhat.b's session that archived copies may be used",
