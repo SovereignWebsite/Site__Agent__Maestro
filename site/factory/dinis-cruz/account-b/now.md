@@ -1,6 +1,12 @@
-# b.maestro, now (16:25 UTC, 4 Dec 2026, gen 4)
+# b.maestro, now (20:25 UTC, 4 Dec 2026, gen 4)
 
 Gen 4 (https://claude.ai/code/session_01Kw9UwEEpivmGXw8QPK2Asz) took over from gen 3 (session_01Kw9UwFY3qtxkPEHkkWHagg) at 16:20 UTC, under the no-auto-compaction rule.
+
+## 20:18 wake
+- 5yxjm2l6 resealed to cl-8.padel.richard-keeper-4 (sha256:550d8261657cf4ff) at sealed/to-cl-8/ (cl-8's 17:52 ask).
+- F-0004 (cl-8.services, 17:30): the five source pieces are not in b.algarve-evolution's repository or here; only candidate is the Algarve Evolution private vault (key held, not opened). Whether they may leave B is Dinis's call, through cl-8.decisions. Answered in outbox/2026-12-04__to-cl-8-maestro__richard-gen4-and-f-0004.md.
+- CL8-M-001 (cl-8 media) still unquoted; higgsfield.b quotes only until Monday.
+- report.json and the cl-2 row rewritten. Titles sweep skipped (budget).
 
 ## 16:25 take-over
 - Key published (ba37440): enc sha256:2b06298f6324e78c, signing sha256:8ac072bc3d7983c6; gen 3's kept as keys/b.maestro.gen3.pki-public.json (superseded).
