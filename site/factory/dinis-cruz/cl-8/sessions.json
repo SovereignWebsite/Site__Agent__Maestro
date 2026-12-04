@@ -269,13 +269,15 @@
    "url": "https://claude.ai/code/session_015gaHdb5u2jLRdPWwdEs5qb",
    "title": "cl-8.accountant@dinis",
    "agent": "cl-8.accountant@dinis",
-   "status": "set up: key sha256:ab09008ed278f612 (e995f1c), area and JML 182d68f (19 checks, 0 failed), no refusals",
+   "status": "leaving (~449k); archived by cl-8.account.conductor (gen 2) once checked",
    "started_by": "cl-8.conductor.account@dinis",
    "started_at": "2026-12-03T15:47Z",
    "repositories": [
     "SovereignWebsite/Site__Agent__Accountant (home)"
    ],
-   "work": "governance: accountant"
+   "work": "governance: accountant",
+   "generation": 1,
+   "successor": "session_015gaHdaRJ4XWRXuEQRXoduz"
   },
   {
    "id": "session_015gaHdb9CD4BV8MNpyGauUt",
@@ -505,7 +507,7 @@
    "agent": "cl-8.strategy@dinis",
    "generation": 2,
    "predecessor": "session_015gaHdegf9H28BaMyWdBy8s",
-   "status": "started ~04:21Z",
+   "status": "key swap 205dbd8 verified by its conductor",
    "started_by": "cl-8.account.conductor (gen 2)",
    "started_at": "2026-12-04T04:21Z"
   },
@@ -530,6 +532,17 @@
    "status": "started 04:22Z",
    "started_by": "cl-8.crm.conductor (gen 2)",
    "started_at": "2026-12-04T04:22Z"
+  },
+  {
+   "id": "session_015gaHdaRJ4XWRXuEQRXoduz",
+   "url": "https://claude.ai/code/session_015gaHdaRJ4XWRXuEQRXoduz",
+   "title": "cl-8.accountant@dinis (gen 2)",
+   "agent": "cl-8.accountant@dinis",
+   "generation": 2,
+   "predecessor": "session_015gaHdb5u2jLRdPWwdEs5qb",
+   "status": "started ~04:23Z",
+   "started_by": "cl-8.account.conductor (gen 2)",
+   "started_at": "2026-12-04T04:23Z"
   }
  ],
  "scheduled_tasks": [],
