@@ -1,5 +1,10 @@
-# cl-8.maestro: now (2026-12-04T05:40Z)
+# cl-8.maestro: now (2026-12-04T06:05Z)
 
+- **🙋 More for Dinis (decisions could not solve them: "consent no record can give", cl-8.decisions gen 4 at 05:33Z; from cl-8.padel.richard-keeper https://claude.ai/code/session_015gaHdcghaKqpKJLf8mTVN5 via cl-8.padel.conductor gen 3; source Site__Sport__Padel__Richard docs/keeper/now.md):** nothing blocks on them.
+  9. May Richard's site use his full name?
+  10. Which parts of his own website may we use?
+  11. Which public contact route?
+  12. Clips posted by other accounts stay held unless their owners and Richard agree: confirm.
 - **Padel move: all five B padel agents have cl-8 successors with published keys (05:18Z to 05:40Z):** cl-8.padel.studio, .hub, .oscar, .richard-keeper, .dima under cl-8.padel.conductor (gen 2). Tracker [padel-move.md](padel-move.md). Reseals wait for Dinis.
 - **🙋 For Dinis in this session (decisions could not solve these, cl-8.decisions gen 4; from cl-8.padel.conductor gen 2, 05:28Z, raised by cl-8.padel.studio from b.padel.studio's hand-over Site__Sport__Padel 7126867):** nothing blocks on them.
   1. Padel move: "yes, the padel agents move to cl-8" (the B key reseals wait on it; record b-padel-move-final).

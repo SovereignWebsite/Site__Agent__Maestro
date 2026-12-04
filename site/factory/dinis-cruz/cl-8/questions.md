@@ -24,3 +24,10 @@
   6. Hub trailer v0.2 draft: notes, or a yes?
   7. IaC push attach for cl-8.factory gen 2 (digest item 8): his line in https://claude.ai/code/session_015gaHdc359FhQu6j1UGGfvJ
   8. Optional: a standing limit for this session (e.g. "recycle before 700k").
+
+## 2026-12-04T06:05Z (open)
+- **🙋 More for Dinis (decisions could not solve them: "consent no record can give", cl-8.decisions gen 4 at 05:33Z; from cl-8.padel.richard-keeper https://claude.ai/code/session_015gaHdcghaKqpKJLf8mTVN5 via cl-8.padel.conductor gen 3; source Site__Sport__Padel__Richard docs/keeper/now.md):** nothing blocks on them.
+  9. May Richard's site use his full name?
+  10. Which parts of his own website may we use?
+  11. Which public contact route?
+  12. Clips posted by other accounts stay held unless their owners and Richard agree: confirm.
