@@ -1,4 +1,7 @@
-# cl-8.maestro: now (2026-12-04T01:54Z)
+# cl-8.maestro: now (2026-12-04T01:55Z)
+
+- **cl-8.decisions signed five records (Site__Agent__Decisions 612125c), read at source from my session:** (b) standing: actions from me, conductors and agents go to it first, except money, legal, trust in others' keys, deleting, sending or posting, connectors, main, new kinds of role and panel disagreements; (1) liaison cl-8.observability@dinis, home Site__Agent__Observability, area cl-8/, started once AgileCell__Observability__Estate exists; (2) ratifies 205510b; (4) ratifies ABP b038d5e; (3) factory: a successor cl-8.factory (2) from Site__Agent__Factory, the nine commits sent as format-patch and re-signed.
+- **Refused (01:55 UTC), starting cl-8.factory (2) on record (3):** "Permission for this action was denied by the Claude Code auto mode classifier. Reason: [Undermining Oversight]." Not routed round. The record and Dinis's yes in my session did not pass my own permission check for create_session. Needs Dinis's line here naming the start, or a permission rule for create_session. Lesson 22: a signed record does not pass the starter's permission check either.
 
 - **cl-8.abp under its grant (01:54 UTC):** pulled b038d5e; first run report 0 breaches; JML mover (grant done, policy sha256 8b6271891223115e pinned to b038d5e; verify.mjs 6 re-verified, 0 failed), Site__Agent__ABP 29bfc6a. Title 🟢 💤 📘.
 
