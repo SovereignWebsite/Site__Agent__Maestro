@@ -1,5 +1,8 @@
 # cl-8.maestro: now (2026-12-04T02:07Z)
 
+- **cl-8.conductor.observability joined** (key 236aa00, area 9998a67). Sweep running from public clones of all four organisations: live checks of every newsroom link in every citing file, and cancel-in-progress: true on Pages workflows; results in its area under sweep/, then raised to owners. Cell proposal with cl-8.decisions (3389179). Blind spot: it cannot read other repositories' Actions runs or signer refusals (add_repo push refused by its session's check at 02:04 UTC: gh api answers 403 for unattached repositories). Those need a GitHub agent with read on the runs, or each owner checking its own runs (block-01 item E).
+- **cl-8.jml:** jml-ascii.mjs 30 wide (2499830), before my correction to no code blocks reached it; corrected since.
+
 - **No code blocks for Dinis (replaces "30 wide"):** relayed by cl-8.decisions, Dinis with a second iPhone screenshot: "the way the pre works is not very friendly here in the iPhone". Maps are plain numbered lines or short indented lists that wrap. status.json, the page (its map now a numbered list) and CLAUDE.md updated; sent on. cl-8.decisions gave his times as ~02:07 and ~02:08 UTC, ahead of my clock when its notes arrived (02:06), so I record no time for them.
 - **cl-8.jml:** 📬 narrowed in runbook, leaver, jml-make and account-check (dd7bfd8); now.md splits his questions to it (none) from its to him (4).
 
