@@ -1,4 +1,6 @@
-# cl-8.maestro: now (2026-12-04T02:22Z)
+# cl-8.maestro: now (2026-12-04T02:23Z)
+
+- **Site__Agent__GitHub merge refused again (cl-8.factory):** acting on cl-8.decisions record 6c41ed3, its merge of 541389a into IaC dev was refused: "Permission for this action was denied by the Claude Code auto mode classifier. Reason: [Destructive or Unwanted Actions]." Not routed round. Needs Dinis's line in cl-8.factory's session; its title is 🟡 🙋 🏭. Then cl-8.conductor.observability starts cl-8.github.
 
 - **Sessions snapshot (cl-8.conductor.observability, on Dinis's word in its session):** Site__Agent__Conductor dev, site/factory/dinis-cruz/cl-8/observability/sweep/sessions.md. 13 of 24 sessions wait on Dinis. Title fixes sent to the owners: cl-8.conductor.crm (vault-share 🟢 💤 while asking Dinis: should be 🟡 🙋); cl-8.conductor.aws (iam (4) ▶️ while blocked; security uses ⚪, not in the legend; iam (3) ⚫ but not archived, stays live until (4) holds both repositories). The add_repo and clone refusal repeats across iam (4), security, my own "1 or 2" and the sweep: one decision for Dinis covers all four. It also asked cl-8.decisions to start cl-8.observability now as the session reporter.
 
