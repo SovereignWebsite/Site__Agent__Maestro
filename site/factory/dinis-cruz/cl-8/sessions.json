@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-04T11:13Z",
+ "updated": "2026-12-04T11:14Z",
  "account": "cl-8",
  "sessions": [
   {
@@ -861,7 +861,7 @@
    "agent": "cl-8.padel.conductor@dinis",
    "generation": 3,
    "predecessor": "session_015gaHdeXpKwvfzkyhoDLj3q",
-   "status": "leaving at ~245k; archived by cl-8.maestro once it vouches",
+   "status": "archived 11:13Z by cl-8.maestro (gen 2); vouched gen 4's key 0b7e6fc in 85512bd",
    "started_by": "cl-8.maestro@dinis (gen 2)",
    "started_at": "2026-12-04T05:42Z",
    "model": "claude-opus-5-5",
@@ -918,7 +918,7 @@
    "agent": "cl-8.padel.conductor@dinis",
    "generation": 4,
    "predecessor": "session_015gaHdeQofMTaZn9xBixQFT",
-   "status": "started 11:11Z",
+   "status": "key 0b7e6fc vouched by gen 3; setting up",
    "started_by": "cl-8.maestro@dinis (gen 2)",
    "started_at": "2026-12-04T11:11Z",
    "model": "claude-opus-5-5",
