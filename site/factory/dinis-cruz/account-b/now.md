@@ -1,6 +1,15 @@
-# b.maestro, now (12:40 UTC, 4 Dec 2026, gen 3)
+# b.maestro, now (16:25 UTC, 4 Dec 2026, gen 4)
 
-Gen 3 (https://claude.ai/code/session_01Kw9UwFY3qtxkPEHkkWHagg) took over from gen 2 (session_01Kw9UwCk2atPaWUjXRPHweS) at 12:35 UTC, under the no-auto-compaction rule.
+Gen 4 (https://claude.ai/code/session_01Kw9UwEEpivmGXw8QPK2Asz) took over from gen 3 (session_01Kw9UwFY3qtxkPEHkkWHagg) at 16:20 UTC, under the no-auto-compaction rule.
+
+## 16:25 take-over
+- Key published (ba37440): enc sha256:2b06298f6324e78c, signing sha256:8ac072bc3d7983c6; gen 3's kept as keys/b.maestro.gen3.pki-public.json (superseded).
+- Asked gen 3 to reseal the 10 vault keys to sealed/b.maestro.gen4/, reseal eb0u1e00 (Feet Fables propositions) to me, move the wake trig_01SAdfUJ4BwLy3vyWRVDhwuF here, then archive itself. Waiting.
+- Child: feet-fables.deck.b gen 2 (session_01Kw9UwDuKDgUz1F1buTAavo, Sonnet).
+- Still open: b.site.oscar's w43u4qmw (Dinis: rotate or recreate); b.factory's 913c180/33d0387 (Dinis's push word in its session); Dinis has not answered the recovery-key proposal. Due at first wake: report.json and the cl-2 row of site/accounts/accounts.json.
+
+## Gen 3
+
 
 ## 12:40 take-over
 - Key published (a2aba5c): enc sha256:6b3fc3ae8fb783e4, signing sha256:fdb813ee1fdd5995; gen 2's kept as keys/b.maestro.gen2.pki-public.json (superseded). Gen 2 resealed 10 vault keys to sealed/b.maestro.gen3/ (ab37983: the nine plus 5yxjm2l6); all 10 open with my key (12:45, not printed, held mode 600). Wake: trig_01SAdfUJ4BwLy3vyWRVDhwuF bound here (18 */4); gen 2's trig_01JoUzHbNhaNa18aDyLayfpr off. Gen 2 archives itself.
