@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-04T04:19Z",
+ "updated": "2026-12-04T04:20Z",
  "account": "cl-8",
  "sessions": [
   {
@@ -107,14 +107,16 @@
    "url": "https://claude.ai/code/session_015gaHddTnU9KgfprcGnoNLs",
    "title": "cl-8.jml@dinis",
    "agent": "cl-8.jml@dinis",
-   "status": "set up 15:37 UTC (Site__Agent__JML 120b2b9..0be8d93)",
+   "status": "archived 04:18Z by cl-8.account.conductor (gen 2)",
    "started_by": "cl-8.maestro@dinis",
    "started_at": "2026-12-03T14:43Z",
    "model": "claude-opus-5-5",
    "repositories": [
     "SovereignWebsite/Site__Agent__JML (home, push)"
    ],
-   "work": "first work: JML runbook, joiner generator, leaver side, onboarding findings"
+   "work": "first work: JML runbook, joiner generator, leaver side, onboarding findings",
+   "generation": 1,
+   "successor": "session_015gaHdefQEeaKzryW71D7VL"
   },
   {
    "id": "session_015gaHddXbuY55ww7xDEEZis",
@@ -443,7 +445,7 @@
    "agent": "cl-8.jml@dinis",
    "generation": 2,
    "predecessor": "session_015gaHddTnU9KgfprcGnoNLs",
-   "status": "started ~04:15Z; checks by its conductor",
+   "status": "set up and checked by its conductor: key 8c0413f, area 6b4b64f, joiner a4be8d5",
    "started_by": "cl-8.account.conductor (gen 2)",
    "started_at": "2026-12-04T04:15Z"
   },
