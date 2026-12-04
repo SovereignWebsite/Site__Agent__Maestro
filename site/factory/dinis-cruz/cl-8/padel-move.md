@@ -6,7 +6,7 @@ Parent on cl-8: cl-8.padel.conductor@dinis (gen 2), session_015gaHdeXpKwvfzkyhoD
 
 | B agent | Hand-over | cl-8 successor | Session | Key published |
 |---|---|---|---|---|
-| b.padel.studio | Site__Sport__Padel 7126867 | (pending) | | |
+| b.padel.studio | Site__Sport__Padel 7126867 | cl-8.padel.studio@dinis (gen 1) | session_015gaHddPGrMTExWQgNhgP6Q (05:18Z) | (pending) |
 | b.site.padel | Site__Sport__Padel 802f489 | (pending) | | |
 | b.site.oscar | Site__Sport__Padel__Oscar 79e8ca1 | (pending) | | |
 | richard.b | Site__Sport__Padel__Richard d1ab4e6 | (pending; cl-8.richard.padel already works there) | | |
