@@ -1,214 +1,2356 @@
 {
  "owner": "dinis-cruz",
  "account": "account-b",
- "kept_by": "b.maestro",
- "updated": "2026-11-24T00:17Z",
- "note": "Agents b.maestro works with on account B; each keeps its own area on its own agent-type site. Site keepers (b.grace, b.emily, b.sotavento and others) are listed by b.sites.",
+ "kept_by": "b.maestro (maestro.b@account-b.dinis)",
+ "updated": "2026-12-04T03:05Z",
+ "about": "Every session on account B that is not archived, from list_sessions and get_session (no transcripts). Same shape as cl-8's sessions.json. Rebuilt at b.maestro's wakes; read by the estate observability cell. Titles are not copied (they can carry private detail); only their status marks are.",
+ "counts": {
+  "live": 206,
+  "running": 8,
+  "no_repository": 1
+ },
  "sessions": [
   {
-   "name": "b.conductor (SovereignWebsite)",
-   "session": "https://claude.ai/code/session_01Kw9UwFkKH5CkDmV8nhSfUD",
-   "does": "conductor of the Sovereign Website team (fresh session since 22:46 UTC 23 Nov) (replaced by a new session at Dinis's word, 26 Nov ~23:20 UTC)"
+   "id": "session_01Kw9UwEbwyWMbZ7yCr81Dq9",
+   "agent": "maestro.b@account-b.dinis",
+   "status": "running",
+   "bucket": "working",
+   "updated": "2026-12-04T02:44:25.811436Z",
+   "repositories": [
+    "PrompTugal/PrompTugal__News__Website",
+    "SovereignWebsite/site__agent__maestro",
+    "SovereignWebsite/agilecell__video__ssc-folk-heritage",
+    "SovereignWebsite/site__agent__maestro__claude__6",
+    "PrompTugal/promptugal__news__website__websumit-edition"
+   ],
+   "marks": "🟢 ▶️ 🎼"
   },
   {
-   "name": "b.decisions (SovereignWebsite)",
-   "session": "https://claude.ai/code/session_01Kw9UwEVSYcMDgNqrPVfCtZ",
-   "does": "signs Dinis's decisions for all accounts; handing over to session 2 (01:40 UTC 28 Nov); archive once the successor confirms and its key is on dev; archived 01:43 UTC 28 Nov (IaC key retired 53f4404; lifetime cost 215.79 USD)"
+   "id": "session_01Kw9UwBrWEfUnBbb4gCS9cg",
+   "agent": "conductor.b@SovereignWebsite.dinis",
+   "status": "idle",
+   "bucket": "review_ready",
+   "updated": "2026-12-04T02:42:58.820264Z",
+   "repositories": [
+    "SovereignWebsite/SovereignWebsite__IaC",
+    "SovereignWebsite/site__agent__conductor",
+    "SovereignWebsite/site__agent__maestro",
+    "SovereignWebsite/site__agent__strategy"
+   ],
+   "marks": "🟢 ⏳ 🧭"
   },
   {
-   "name": "b.strategy (SovereignWebsite)",
-   "session": "https://claude.ai/code/session_01Kw9UwDF1rJD6h9xEsVg5bx",
-   "does": "go-to-market, market research, use cases"
+   "id": "session_01Kw9UwF8CPq1t72KDUezjB7",
+   "agent": "b.social@SovereignWebsite.dinis",
+   "status": "idle",
+   "bucket": "blocked",
+   "updated": "2026-12-04T02:42:50.326Z",
+   "repositories": [
+    "SovereignWebsite/site__agent__social",
+    "SovereignWebsite/site__platform__instagram",
+    "SovereignWebsite/site__platform__buffer"
+   ],
+   "marks": "🟡 🙋 🛠️"
   },
   {
-   "name": "b.factory (SovereignWebsite)",
-   "session": "https://claude.ai/code/session_01Kw9UwBqEqrxrSBwvLEVJY6",
-   "does": "the IaC factory: pipeline, policy, org, DNS"
+   "id": "session_01Kw9UwEGb8kdiAk8yrCo2Be",
+   "agent": "dima.b@SovereignWebsite.dinis",
+   "status": "running",
+   "bucket": "working",
+   "updated": "2026-12-04T02:42:08.742655Z",
+   "repositories": [
+    "SovereignWebsite/Site__Sport__Padel__Dima"
+   ],
+   "marks": "🟢 ▶️ 🛠️"
   },
   {
-   "name": "b.sites (SovereignWebsite)",
-   "session": "https://claude.ai/code/session_01Kw9UwBucXVUaNYRMcWwk67",
-   "does": "new sites and their content; shared navigation"
+   "id": "session_01Kw9UwCwokr27WXFU7XNdWi",
+   "agent": "b.showreel@SovereignWebsite.dinis",
+   "status": "idle",
+   "bucket": "blocked",
+   "updated": "2026-12-04T02:41:56.487370Z",
+   "repositories": [
+    "SovereignWebsite/AgileCell__Video__PrompTugal-Showreel"
+   ],
+   "marks": "🟡 🙋 🛠️"
   },
   {
-   "name": "b.hub (SovereignWebsite)",
-   "session": "https://claude.ai/code/session_01Kw9UwB7XboTsnbPPWaMr2d",
-   "does": "hub.sovereignwebsite.site"
+   "id": "session_01Kw9UwCLHayZG9vpZPmMTmn",
+   "agent": "b.showreel.shorts@SovereignWebsite.dinis",
+   "status": "running",
+   "bucket": "working",
+   "updated": "2026-12-04T02:41:45.691515Z",
+   "repositories": [
+    "SovereignWebsite/AgileCell__Video__PrompTugal-Showreel"
+   ],
+   "marks": "🟡 ⏳ 🛠️"
   },
   {
-   "name": "b.design (SovereignWebsite)",
-   "session": "https://claude.ai/code/session_01Kw9UwCvZbGkWo3D9DEpRMv",
-   "does": "design guidelines and sign-off (archived 22:36 UTC 25 Nov, handed to session 2)"
+   "id": "session_01Kw9UwDZRtaCdVRmwFkvAyw",
+   "agent": "estate.b@SovereignWebsite.dinis",
+   "status": "running",
+   "bucket": "working",
+   "updated": "2026-12-04T02:41:33.416198Z",
+   "repositories": [
+    "SovereignWebsite/AgileCell__Observability__Estate"
+   ],
+   "marks": "🟢 ▶️ 🔭"
   },
   {
-   "name": "b.design.rounds (SovereignWebsite)",
-   "session": "https://claude.ai/code/session_01Kw9UwFCJTPWFaTq4TX5vUT",
-   "does": "design rounds"
+   "id": "session_01Kw9UwDuxRCfgdU6T3CdCyA",
+   "agent": "reporter.b@SovereignWebsite.dinis",
+   "status": "running",
+   "bucket": "working",
+   "updated": "2026-12-04T02:40:46.072603Z",
+   "repositories": [
+    "SovereignWebsite/AgileCell__Observability__Estate"
+   ],
+   "marks": ""
   },
   {
-   "name": "b.security (SovereignWebsite)",
-   "session": "https://claude.ai/code/session_01Kw9UwBQqeQAymiagw8BjRY",
-   "does": "security reviews before anything goes live"
+   "id": "session_01Kw9UwEbj53sieAP6TFi314",
+   "agent": "richard.b@SovereignWebsite.dinis",
+   "status": "idle",
+   "bucket": "working",
+   "updated": "2026-12-04T02:38:20.430118Z",
+   "repositories": [
+    "SovereignWebsite/Site__Sport__Padel__Richard"
+   ],
+   "marks": "🟢 ⏳ 🛠️"
   },
   {
-   "name": "b.observability (SovereignWebsite)",
-   "session": "https://claude.ai/code/session_01Kw9UwDcJXSxNCBzPpxxXw8",
-   "does": "traffic for every site (archived 22:30 UTC 25 Nov, handed to session 2)"
+   "id": "session_01Kw9UwB7DVJassrw3N6eMmm",
+   "agent": "decisions.b@SovereignWebsite.dinis",
+   "status": "idle",
+   "bucket": "blocked",
+   "updated": "2026-12-04T02:37:59.089065Z",
+   "repositories": [
+    "SovereignWebsite/Site__Agent__Decisions"
+   ],
+   "marks": "🟡 🙋 ⚖️"
   },
   {
-   "name": "b.feedback (SovereignWebsite)",
-   "session": "https://claude.ai/code/session_01Kw9UwBiG9d5KHvFjdtiP69",
-   "does": "the feedback box on every site"
+   "id": "session_01Kw9UwBp4tvtXAT7tuVPFTa",
+   "agent": "b.padel.studio@SovereignWebsite.dinis",
+   "status": "running",
+   "bucket": "working",
+   "updated": "2026-12-04T02:37:40.842154Z",
+   "repositories": [
+    "SovereignWebsite/Site__Sport__Padel"
+   ],
+   "marks": "🟢 ▶️ 🛠️"
   },
   {
-   "name": "b.librarian (SovereignWebsite)",
-   "session": "https://claude.ai/code/session_01Kw9UwDgZWdzwjxSRSJ4Lzt",
-   "does": "the library and the newsroom relay"
+   "id": "session_01Kw9UwCEX4ucpEMxsCaNFKP",
+   "agent": "b.site.padel@SovereignWebsite.dinis",
+   "status": "idle",
+   "bucket": "blocked",
+   "updated": "2026-12-04T02:37:08.952536Z",
+   "repositories": [
+    "SovereignWebsite/Site__Sport__Padel",
+    "SovereignWebsite/site__template__sport__padel-coach",
+    "SovereignWebsite/site__sport__padel__oscar"
+   ],
+   "marks": "🟡 🙋 🛠️"
   },
   {
-   "name": "b.accountant (SovereignWebsite)",
-   "session": "https://claude.ai/code/session_01Kw9UwEYZaKaf2XGuq7xQPF",
-   "does": "budgets"
+   "id": "session_01Kw9UwEVYWcv1JsnLSGxUVK",
+   "agent": "b.site.oscar@SovereignWebsite.dinis",
+   "status": "running",
+   "bucket": "working",
+   "updated": "2026-12-04T02:36:45.457696Z",
+   "repositories": [
+    "SovereignWebsite/Site__Sport__Padel__Oscar"
+   ],
+   "marks": "🟢 ▶️ 🛠️"
   },
   {
-   "name": "b.outreach (SovereignWebsite)",
-   "session": "https://claude.ai/code/session_01Kw9UwBGcnXLQ9m2BqD1Dwj",
-   "does": "outreach drafts with Dinis"
+   "id": "session_01Kw9UwDep62dPZxQ8QeVG3f",
+   "agent": "studio.b@SovereignWebsite.dinis",
+   "status": "running",
+   "bucket": "working",
+   "updated": "2026-12-04T02:32:35.487344Z",
+   "repositories": [
+    "SovereignWebsite/Site__Agent__Studio"
+   ],
+   "marks": "🟡 ▶️ 🛠️"
   },
   {
-   "name": "b.startups (SovereignWebsite)",
-   "session": "https://claude.ai/code/session_01Kw9UwCbSQgp3wavatYAbqd",
-   "does": "startup brochure sites"
+   "id": "session_01Kw9UwEGeMxuWoVhS1jSUoQ",
+   "agent": "higgsfield.b@SovereignWebsite.dinis",
+   "status": "idle",
+   "bucket": "blocked",
+   "updated": "2026-12-04T02:31:58.918797Z",
+   "repositories": [
+    "SovereignWebsite/Site__Platform__Higgsfield"
+   ],
+   "marks": "🟡 🙋 🛠️"
   },
   {
-   "name": "b.suno (SovereignWebsite)",
-   "session": "https://claude.ai/code/session_01Kw9UwBWVj7sxLdmr1ZKwh4",
-   "does": "music for the Instagram posts (handed over 01:13 UTC 26 Nov; archived 15:36)"
+   "id": "session_01Kw9UwBGqBsVqJmrrTHTGMY",
+   "agent": "b.abp@SovereignWebsite.dinis",
+   "status": "idle",
+   "bucket": "blocked",
+   "updated": "2026-12-04T02:30:25.585086Z",
+   "repositories": [
+    "SovereignWebsite/Site__Agent__ABP"
+   ],
+   "marks": ""
   },
   {
-   "name": "b.migration (SovereignWebsite)",
-   "session": "https://claude.ai/code/session_01Kw9UwDKiseUFyqtG1xyVaG",
-   "does": "AgentiCCells sites to SovereignWebsite"
+   "id": "session_01Kw9UwDZSNqZutb2soCwE8r",
+   "agent": "b.site.lee-elle-horowitz",
+   "status": "idle",
+   "bucket": "blocked",
+   "updated": "2026-12-04T02:30:25.143225Z",
+   "repositories": [
+    "SovereignWebsite/site__artist__lee-elle-horowitz"
+   ],
+   "marks": ""
   },
   {
-   "name": "b.newsroom (SGit.ai)",
-   "session": "https://claude.ai/code/session_01Kw9UwBsABC8j7mNaZRUJuQ",
-   "does": "account B's one newsroom writer (writer-10)"
+   "id": "session_01Kw9UwDY33zG6K3quxgKEAA",
+   "agent": "b.onboarding@SovereignWebsite.dinis",
+   "status": "idle",
+   "bucket": "review_ready",
+   "updated": "2026-12-04T02:30:24.735909Z",
+   "repositories": [
+    "SovereignWebsite/Site__Agent__Maestro",
+    "SovereignWebsite/site__agent__onboarding"
+   ],
+   "marks": ""
   },
   {
-   "name": "security (PrompTugal)",
-   "session": "https://claude.ai/code/session_01Kw9UwF2TrbbV5BhUjFGupN",
-   "does": "security reviews (PrompTugal team; wake off)"
+   "id": "session_01Kw9UwBa9zYU6ssjUx87NWX",
+   "agent": "instagram.b@SovereignWebsite.dinis",
+   "status": "idle",
+   "bucket": "completed",
+   "updated": "2026-12-04T02:30:24.286606Z",
+   "repositories": [
+    "SovereignWebsite/site__agent__instagram"
+   ],
+   "marks": ""
   },
   {
-   "name": "abp (PrompTugal)",
-   "session": "https://claude.ai/code/session_01Kw9UwC3EfbmHL8QUj8KypP",
-   "does": "agent behaviour policies (wake off)"
+   "id": "session_01Kw9UwDmfLmMC1vktxw9rF1",
+   "agent": "b.design@SovereignWebsite.dinis",
+   "status": "idle",
+   "bucket": "completed",
+   "updated": "2026-12-04T02:30:23.827363Z",
+   "repositories": [
+    "SovereignWebsite/Site__Agent__Design"
+   ],
+   "marks": ""
   },
   {
-   "name": "b.conductor (AgentiCCells)",
-   "session": "https://claude.ai/code/session_01Kw9UwFgyMuNDYCnrW1ZKkm",
-   "does": "AgentiCCells conductor on B (wake off)"
+   "id": "session_01Kw9UwAwZ5JHkJXJQh9Ym17",
+   "agent": "suno.b@SovereignWebsite.dinis",
+   "status": "idle",
+   "bucket": "review_ready",
+   "updated": "2026-12-04T02:30:23.412119Z",
+   "repositories": [
+    "SovereignWebsite/Site__Agent__Suno",
+    "SovereignWebsite/site__platform__suno"
+   ],
+   "marks": ""
   },
   {
-   "name": "b.cell.email (AgentiCCells)",
-   "session": "https://claude.ai/code/session_01Kw9UwCqxmrdRhMbq8CNRAG",
-   "does": "the old email cell on B (handed over; idle)"
+   "id": "session_01Kw9UwCUDLQXnbN4p3v3aSi",
+   "agent": "b.vault.keeper@SovereignWebsite.dinis",
+   "status": "idle",
+   "bucket": "review_ready",
+   "updated": "2026-12-04T02:30:22.533971Z",
+   "repositories": [
+    "SovereignWebsite/site__agent__vault-keeper"
+   ],
+   "marks": ""
   },
   {
-   "name": "b.observability (SovereignWebsite), session 2",
-   "session": "https://claude.ai/code/session_01Kw9UwCWpbdQcxFY1GgbC2J",
-   "does": "takes over from session_01Kw9UwDcJXSxNCBzPpxxXw8 (handover test, 25 Nov)"
+   "id": "session_01Kw9UwBXbhLqW5YqytqTBTn",
+   "agent": "cl-2.mail.dev@AgentiCCells.dinis",
+   "status": "idle",
+   "bucket": "blocked",
+   "updated": "2026-12-04T02:30:22.135868Z",
+   "repositories": [
+    "SovereignWebsite/Site__Tool__Google__Gmail"
+   ],
+   "marks": ""
   },
   {
-   "name": "b.design (SovereignWebsite), session 2",
-   "session": "https://claude.ai/code/session_01Kw9UwDmfLmMC1vktxw9rF1",
-   "does": "takes over from session_01Kw9UwCvZbGkWo3D9DEpRMv (handover test, 25 Nov)"
+   "id": "session_01Kw9UwCLJpupMBWBJU774B1",
+   "agent": "b.calendar@SovereignWebsite.dinis",
+   "status": "idle",
+   "bucket": "completed",
+   "updated": "2026-12-04T02:30:21.701437Z",
+   "repositories": [
+    "SovereignWebsite/site__tool__google__calendar"
+   ],
+   "marks": ""
   },
   {
-   "name": "b.vault.keeper (SovereignWebsite)",
-   "session": "https://claude.ai/code/session_01Kw9UwCUDLQXnbN4p3v3aSi",
-   "does": "the only agent that holds onboarding vault keys (started 26 Nov, Opus)"
+   "id": "session_01Kw9UwB5BTE7cipGqTurMx4",
+   "agent": "b.showcase@SovereignWebsite.dinis",
+   "status": "idle",
+   "bucket": "blocked",
+   "updated": "2026-12-04T02:29:58.655066Z",
+   "repositories": [
+    "SovereignWebsite/AgileCell__Sites__Showcase"
+   ],
+   "marks": "🟡 🙋 🛠️"
   },
   {
-   "name": "cl-2.crm.dev (SovereignWebsite)",
-   "session": "https://claude.ai/code/session_01Kw9UwDtVrNDaZZiNceBp5H",
-   "does": "the CRM, moved from crm.dev.a on A (started 26 Nov, Opus)"
+   "id": "session_01Kw9UwB928k29SNWKCtHRbE",
+   "agent": "bookshops.b@SovereignWebsite.dinis",
+   "status": "idle",
+   "bucket": "blocked",
+   "updated": "2026-12-04T02:29:55.685560Z",
+   "repositories": [
+    "SovereignWebsite/AgileCell__Marketing__Book"
+   ],
+   "marks": "🟢 ⏳ 🛠️"
   },
   {
-   "name": "cl-2.mail.dev (AgentiCCells)",
-   "session": "https://claude.ai/code/session_01Kw9UwBXbhLqW5YqytqTBTn",
-   "does": "the Gmail tool, moved from mail.dev.a on A (started 26 Nov, Sonnet)"
+   "id": "session_01Kw9UwFJLqLLDSCmh6Nr8QD",
+   "agent": "book-marketing.b@SovereignWebsite.dinis",
+   "status": "idle",
+   "bucket": "blocked",
+   "updated": "2026-12-04T02:29:52.759429Z",
+   "repositories": [
+    "SovereignWebsite/SovereignWebsite__IaC",
+    "SovereignWebsite/agilecell__marketing__book"
+   ],
+   "marks": "🟡 🙋 🛠️"
   },
   {
-   "name": "b.calendar (SovereignWebsite)",
-   "session": "https://claude.ai/code/session_01Kw9UwCLJpupMBWBJU774B1",
-   "does": "the Google Calendar tool (started 26 Nov, Sonnet)"
+   "id": "session_01Kw9UwFHAPqhPxFKNShwLpz",
+   "agent": "b.cyber-essentials@SovereignWebsite.dinis",
+   "status": "idle",
+   "bucket": "blocked",
+   "updated": "2026-12-04T02:29:42.915966Z",
+   "repositories": [
+    "SGit-AI/SGit-AI__Website__Standards",
+    "SovereignWebsite/site__standards__cyber-essentials",
+    "SovereignWebsite/agilecell__security__cyber-essentials"
+   ],
+   "marks": "🟢 💤 🛠️"
   },
   {
-   "name": "b.social (SovereignWebsite)",
-   "session": "https://claude.ai/code/session_01Kw9UwF8CPq1t72KDUezjB7",
-   "does": "the social media agent: every channel, approved posts to Buffer (started 26 Nov, Sonnet)"
+   "id": "session_01Kw9UwDbX8zN1oUhXgjiAs8",
+   "agent": "b.websummit@SGit.ai.dinis",
+   "status": "idle",
+   "bucket": "blocked",
+   "updated": "2026-12-04T02:29:42.564307Z",
+   "repositories": [
+    "SGit-AI/SGit-AI__Website__Web-Summit"
+   ],
+   "marks": "🟡 🙋 🛠️"
   },
   {
-   "name": "suno.b (SovereignWebsite), new session",
-   "session": "https://claude.ai/code/session_01Kw9UwAwZ5JHkJXJQh9Ym17",
-   "does": "music for the posts; songs podcast (took over 01:13 UTC 26 Nov)"
+   "id": "session_01Kw9UwDWq7YZCSQSZLPdKNK",
+   "agent": "elevenlabs.b@SovereignWebsite.dinis",
+   "status": "idle",
+   "bucket": "completed",
+   "updated": "2026-12-04T02:29:29.979339Z",
+   "repositories": [
+    "SovereignWebsite/SovereignWebsite__IaC",
+    "SovereignWebsite/site__platform__elevenlabs"
+   ],
+   "marks": ""
   },
   {
-   "name": "b.stories (SovereignWebsite)",
-   "session": "https://claude.ai/code/session_01Kw9UwBqHKCrsuwSn6sYuNb",
-   "does": "second stories: the gap behind each problem (started 26 Nov, Opus); handed over to session 2 and archived 17:49 UTC 27 Nov (key handed in 8933739)"
+   "id": "session_01Kw9UwDd1SaJV6Vdprc3XXu",
+   "agent": "soundcloud.b@SovereignWebsite.dinis",
+   "status": "idle",
+   "bucket": "completed",
+   "updated": "2026-12-04T02:29:29.568337Z",
+   "repositories": [
+    "SovereignWebsite/Site__Platform__SoundCloud"
+   ],
+   "marks": ""
   },
   {
-   "name": "b.website (SovereignWebsite)",
-   "session": "https://claude.ai/code/session_01Kw9UwCsL8VDCDCpWnAFBRR",
-   "does": "keeper of sovereignwebsite.ai, from website.a (record a11d1d3, 26 Nov, Sonnet)"
+   "id": "session_01Kw9UwCKRVYaDn9k6aQ29zF",
+   "agent": "higgsfield-portfolio.b@SovereignWebsite.dinis",
+   "status": "idle",
+   "bucket": "completed",
+   "updated": "2026-12-04T02:29:29.162864Z",
+   "repositories": [
+    "SovereignWebsite/site__platform__higgsfield"
+   ],
+   "marks": ""
   },
   {
-   "name": "b.github-tool (SovereignWebsite)",
-   "session": "https://claude.ai/code/session_01Kw9UwC59W4aRGQCQtPtxzz",
-   "does": "keeper of the GitHub browser tool, from github-tool.a (record a11d1d3, 26 Nov, Sonnet)"
+   "id": "session_01Kw9UwB7FESBYzqHK2qCdx8",
+   "agent": "b.journalist@SGit.ai.dinis",
+   "status": "idle",
+   "bucket": "completed",
+   "updated": "2026-12-04T02:29:03.716403Z",
+   "repositories": [
+    "SGit-AI/SGit-AI__Website__Newsroom"
+   ],
+   "marks": "🟢 💤 🛠️"
   },
   {
-   "name": "b.conductor (SovereignWebsite), new session",
-   "session": "https://claude.ai/code/session_01Kw9UwBrWEfUnBbb4gCS9cg",
-   "does": "conductor.b of the Sovereign Website team (took over at Dinis's word, 23:35 UTC 26 Nov)"
+   "id": "session_01Kw9UwFABTZus4jsUAe81YY",
+   "agent": "sales.b@SovereignWebsite.dinis",
+   "status": "idle",
+   "bucket": "blocked",
+   "updated": "2026-12-04T02:28:53.708221Z",
+   "repositories": [
+    "SovereignWebsite/SovereignWebsite__IaC"
+   ],
+   "marks": "🟡 🙋 🛠️"
   },
   {
-   "name": "elevenlabs.b (SovereignWebsite)",
-   "session": "https://claude.ai/code/session_01Kw9UwDWq7YZCSQSZLPdKNK",
-   "does": "ElevenLabs: narration, voiceovers, sound effects, short beds, voice agents; started by b.conductor at Dinis's word, 16:13 UTC 27 Nov; no wake; spends nothing until Dinis gives it work"
+   "id": "session_01Kw9UwF5D4KX5qUU7CPw2BF",
+   "agent": "fulfilment.b@SovereignWebsite.dinis",
+   "status": "idle",
+   "bucket": "blocked",
+   "updated": "2026-12-04T02:28:53.362630Z",
+   "repositories": [
+    "SovereignWebsite/SovereignWebsite__IaC"
+   ],
+   "marks": "🟡 🙋 🛠️"
   },
   {
-   "name": "soundcloud.b (SovereignWebsite)",
-   "session": "https://claude.ai/code/session_01Kw9UwDS6rGx2t1yosVMnGR",
-   "does": "builds and keeps Site__Platform__SoundCloud (via sites.b) and publishes the team's audio there; started by b.conductor at Dinis's word (16:48 UTC 27 Nov, in elevenlabs.b's session); archived 17:40 UTC 27 Nov (started from the wrong repository, IaC; key retired 1df46d1)"
+   "id": "session_01Kw9UwBi6E6jtvzUeWEEo7j",
+   "agent": "commerce.b@SovereignWebsite.dinis",
+   "status": "idle",
+   "bucket": "blocked",
+   "updated": "2026-12-04T02:28:53.043253Z",
+   "repositories": [
+    "SovereignWebsite/SovereignWebsite__IaC",
+    "SovereignWebsite/agilecell__commerce__one-catalogue"
+   ],
+   "marks": "🟡 🙋 🛠️"
   },
   {
-   "name": "soundcloud.b (SovereignWebsite), session 3",
-   "session": "https://claude.ai/code/session_01Kw9UwDd1SaJV6Vdprc3XXu",
-   "does": "keeps Site__Platform__SoundCloud, started from it only, by b.conductor at Dinis's word, 17:40 UTC 27 Nov"
+   "id": "session_01Kw9UwC2iQUK2yqpVRNUrQa",
+   "agent": "support.b@SovereignWebsite.dinis",
+   "status": "idle",
+   "bucket": "blocked",
+   "updated": "2026-12-04T02:28:52.649570Z",
+   "repositories": [
+    "SovereignWebsite/SovereignWebsite__IaC"
+   ],
+   "marks": "🟢 ⏳ 🛠️"
   },
   {
-   "name": "b.stories (SovereignWebsite), new session",
-   "session": "https://claude.ai/code/session_01Kw9UwFS5RW7qAM7VQztBa7",
-   "does": "second stories; started by b.conductor from Site__Agent__Stories at Dinis's word, 27 Nov ~17:40 UTC; first: how the soundcloud.b start went"
+   "id": "session_01Kw9UwFdR4MBp3YkSv4dgky",
+   "agent": "storefronts.b@SovereignWebsite.dinis",
+   "status": "idle",
+   "bucket": "blocked",
+   "updated": "2026-12-04T02:28:51.579366Z",
+   "repositories": [
+    "SovereignWebsite/SovereignWebsite__IaC"
+   ],
+   "marks": "🟡 🙋 🛠️"
   },
   {
-   "name": "higgsfield.b (SovereignWebsite)",
-   "session": "https://claude.ai/code/session_01Kw9UwCKRVYaDn9k6aQ29zF",
-   "does": "trial of the Higgsfield connector; then, at Dinis's word in its session, higgsfield-portfolio.b: builds the portfolio home page of Site__Platform__Higgsfield from vault 556k0zqh (key site/keys/higgsfield-portfolio.b.json, c9e6056); not to archive while Dinis works there"
+   "id": "session_01Kw9UwCsFvDEYuBB2cHT2qX",
+   "agent": "reviews.b@SovereignWebsite.dinis",
+   "status": "idle",
+   "bucket": "blocked",
+   "updated": "2026-12-04T02:28:35.034089Z",
+   "repositories": [
+    "SovereignWebsite/AgileCell__Marketing__Book"
+   ],
+   "marks": "🟢 ⏳ 🛠️"
   },
   {
-   "name": "higgsfield.b (SovereignWebsite), working session",
-   "session": "https://claude.ai/code/session_01Kw9UwEGeMxuWoVhS1jSUoQ",
-   "does": "keeper of Site__Platform__Higgsfield (b.factory 4fda811); started from the site by maestro.b 00:34 UTC 28 Nov; no wake"
+   "id": "session_01Kw9UwBqEqrxrSBwvLEVJY6",
+   "agent": "b.factory@SovereignWebsite.dinis",
+   "status": "idle",
+   "bucket": "completed",
+   "updated": "2026-12-04T02:28:19.402132Z",
+   "repositories": [
+    "SovereignWebsite/sovereignwebsite__factory",
+    "SovereignWebsite/sovereignwebsite__iac"
+   ],
+   "marks": ""
   },
   {
-   "name": "b.decisions (SovereignWebsite), session 2",
-   "session": "https://claude.ai/code/session_01Kw9UwB7DVJassrw3N6eMmm",
-   "does": "signs Dinis's decisions; started by b.conductor from Site__Agent__Decisions at Dinis's word, 01:38 UTC 28 Nov"
+   "id": "session_01Kw9UwCtZYqn8F61iwCKrVL",
+   "agent": "publishing.b@SovereignWebsite.dinis",
+   "status": "idle",
+   "bucket": "blocked",
+   "updated": "2026-12-04T02:28:19.232364Z",
+   "repositories": [
+    "SovereignWebsite/AgileCell__Marketing__Book"
+   ],
+   "marks": "🟢 ⏳ 🛠️"
+  },
+  {
+   "id": "session_01Kw9UwCpppBqDNf7GXESAcS",
+   "agent": "archive.b@SovereignWebsite.dinis",
+   "status": "idle",
+   "bucket": "blocked",
+   "updated": "2026-12-04T02:28:16.993577Z",
+   "repositories": [
+    "SovereignWebsite/AgileCell__Service__Web-Archive"
+   ],
+   "marks": "🟡 ⏳ 🛠️"
+  },
+  {
+   "id": "session_01Kw9UwEpeTNfWpgWWjXNgmN",
+   "agent": "blackhat.b@SovereignWebsite.dinis",
+   "status": "idle",
+   "bucket": "blocked",
+   "updated": "2026-12-04T02:28:15.014380Z",
+   "repositories": [
+    "SovereignWebsite/SovereignWebsite__IaC",
+    "SovereignWebsite/agilecell__event__blackhat-eu-2026"
+   ],
+   "marks": "🟢 ⏳ 🛠️"
+  },
+  {
+   "id": "session_01Kw9UwDdQFk5C8KeD29ZXtK",
+   "agent": "bridge.b@SovereignWebsite.dinis",
+   "status": "idle",
+   "bucket": "blocked",
+   "updated": "2026-12-04T02:28:13.105147Z",
+   "repositories": [
+    "SovereignWebsite/SovereignWebsite__IaC",
+    "SovereignWebsite/agilecell__tool__browser-bridge"
+   ],
+   "marks": "🟡 🙋 🛠️"
+  },
+  {
+   "id": "session_01Kw9UwDj2qTKwdTdy3GHBfe",
+   "agent": "agencies.b@SovereignWebsite.dinis",
+   "status": "idle",
+   "bucket": "blocked",
+   "updated": "2026-12-04T02:27:59.735572Z",
+   "repositories": [
+    "SovereignWebsite/SovereignWebsite__IaC"
+   ],
+   "marks": "🟡 🙋 🛠️"
+  },
+  {
+   "id": "session_01Kw9UwE9DPZLAqc638HGA5u",
+   "agent": "b.aws.broker@SovereignWebsite.dinis",
+   "status": "idle",
+   "bucket": "completed",
+   "updated": "2026-12-04T02:26:41.740522Z",
+   "repositories": [
+    "SovereignWebsite/Site__Agent__AWS"
+   ],
+   "marks": "🟢 📖 🔐"
+  },
+  {
+   "id": "session_01Kw9UwFCJTPWFaTq4TX5vUT",
+   "agent": "b.design.rounds@SovereignWebsite.dinis",
+   "status": "idle",
+   "bucket": "review_ready",
+   "updated": "2026-12-04T02:23:42.465315Z",
+   "repositories": [
+    "SovereignWebsite/Site__Agents__Design"
+   ],
+   "marks": ""
+  },
+  {
+   "id": "session_01Kw9UwBiG9d5KHvFjdtiP69",
+   "agent": "b.feedback@SovereignWebsite.dinis",
+   "status": "idle",
+   "bucket": "review_ready",
+   "updated": "2026-12-04T01:08:02.337362Z",
+   "repositories": [],
+   "marks": ""
+  },
+  {
+   "id": "session_01Kw9UwE9gAjjqZsaGvxpotd",
+   "agent": "conductor@ios.PrompTugal.dinis",
+   "status": "idle",
+   "bucket": "review_ready",
+   "updated": "2026-12-03T16:21:01.179488Z",
+   "repositories": [
+    "PrompTugal/PrompTugal__App__iOS",
+    "SovereignWebsite/site__agent__dev-ios"
+   ],
+   "marks": ""
+  },
+  {
+   "id": "session_01Kw9UwBQqeQAymiagw8BjRY",
+   "agent": "b.security@SovereignWebsite.dinis",
+   "status": "idle",
+   "bucket": "blocked",
+   "updated": "2026-12-03T00:25:02.957217Z",
+   "repositories": [
+    "SovereignWebsite/site__agent__security"
+   ],
+   "marks": ""
+  },
+  {
+   "id": "session_01Kw9UwDgZWdzwjxSRSJ4Lzt",
+   "agent": "b.librarian@SovereignWebsite.dinis",
+   "status": "idle",
+   "bucket": "blocked",
+   "updated": "2026-12-02T04:01:10.974251Z",
+   "repositories": [
+    "SovereignWebsite/site__agents__library"
+   ],
+   "marks": ""
+  },
+  {
+   "id": "session_01Kw9UwFJqMq1EbsP5vGN31f",
+   "agent": "b.videos@PrompTugal.dinis",
+   "status": "idle",
+   "bucket": "completed",
+   "updated": "2026-12-02T01:11:47.014573Z",
+   "repositories": [
+    "PrompTugal/PrompTugal__News__Videos"
+   ],
+   "marks": ""
+  },
+  {
+   "id": "session_01Kw9UwEYZaKaf2XGuq7xQPF",
+   "agent": "b.accountant@SovereignWebsite.dinis",
+   "status": "idle",
+   "bucket": "blocked",
+   "updated": "2026-12-02T00:57:21.619783Z",
+   "repositories": [
+    "SovereignWebsite/site__agents__accountant"
+   ],
+   "marks": ""
+  },
+  {
+   "id": "session_01Kw9UwFbo4iCoohkgnZar9k",
+   "agent": "conductor.b@PrompTugal.dinis",
+   "status": "idle",
+   "bucket": "blocked",
+   "updated": "2026-12-02T00:42:55.434990Z",
+   "repositories": [
+    "PrompTugal/PrompTugal__News__Website"
+   ],
+   "marks": ""
+  },
+  {
+   "id": "session_01Kw9UwD2NrD3Mh35Wg7DK1n",
+   "agent": "conductor@book.the-ultimate-insider",
+   "status": "idle",
+   "bucket": "completed",
+   "updated": "2026-12-01T22:14:55.259239Z",
+   "repositories": [
+    "SGit-AI/SGit-AI__Website__Book__The-Ultimate-Insider"
+   ],
+   "marks": ""
+  },
+  {
+   "id": "session_01Kw9UwEvVSFTfxAZrfYFYkE",
+   "agent": "b.grace@SovereignWebsite.dinis",
+   "status": "idle",
+   "bucket": "review_ready",
+   "updated": "2026-12-01T04:09:25.685842Z",
+   "repositories": [
+    "SovereignWebsite/site__artist__grace-farrell"
+   ],
+   "marks": ""
+  },
+  {
+   "id": "session_01Kw9UwEYXqUkx1NF9iwAAWG",
+   "agent": "conductor.tools@AgentiCCells.dinis",
+   "status": "idle",
+   "bucket": "completed",
+   "updated": "2026-12-01T03:49:57.282359Z",
+   "repositories": [
+    "AgentiCCells/AgentiCCells__Site__Tools",
+    "AgentiCCells/agenticcells__site__video-recorder",
+    "AgentiCCells/agenticcells__site__file-encryptor",
+    "AgentiCCells/agenticcells__site__heic-converter",
+    "AgentiCCells/agenticcells__site__ssh-keygen",
+    "AgentiCCells/agenticcells__site__image-tools"
+   ],
+   "marks": ""
+  },
+  {
+   "id": "session_01Kw9UwBQPcS9Ty9XiywtEX7",
+   "agent": "b.cells@AgentiCCells.dinis",
+   "status": "idle",
+   "bucket": "completed",
+   "updated": "2026-12-01T03:49:57.186671Z",
+   "repositories": [
+    "AgentiCCells/AgentiCCells__Site__Factory"
+   ],
+   "marks": ""
+  },
+  {
+   "id": "session_01Kw9UwF5EYpm9srh5fjd9qb",
+   "agent": "conductor.my-browser@AgentiCCells.dinis",
+   "status": "idle",
+   "bucket": "blocked",
+   "updated": "2026-12-01T03:18:16.316548Z",
+   "repositories": [
+    "AgentiCCells/AgentiCCells__Site__Whats-My-IP"
+   ],
+   "marks": ""
+  },
+  {
+   "id": "session_01Kw9UwCsL8VDCDCpWnAFBRR",
+   "agent": "b.website@SovereignWebsite.dinis",
+   "status": "idle",
+   "bucket": "review_ready",
+   "updated": "2026-11-30T23:43:30.468756Z",
+   "repositories": [
+    "SovereignWebsite/SovereignWebsite__Website"
+   ],
+   "marks": ""
+  },
+  {
+   "id": "session_01Kw9UwBGcnXLQ9m2BqD1Dwj",
+   "agent": "b.outreach@SovereignWebsite.dinis",
+   "status": "idle",
+   "bucket": "blocked",
+   "updated": "2026-11-30T23:41:18.219386Z",
+   "repositories": [
+    "SovereignWebsite/SovereignWebsite__Factory"
+   ],
+   "marks": ""
+  },
+  {
+   "id": "session_01Kw9UwEYX6q8Sgb3yh2HJPh",
+   "agent": "b.site.car-buyer",
+   "status": "idle",
+   "bucket": "blocked",
+   "updated": "2026-11-30T09:45:46.143978Z",
+   "repositories": [
+    "SovereignWebsite/Site__Tool__Car-Buyer"
+   ],
+   "marks": ""
+  },
+  {
+   "id": "session_01Kw9UwBucXVUaNYRMcWwk67",
+   "agent": "b.sites@SovereignWebsite.dinis",
+   "status": "idle",
+   "bucket": "blocked",
+   "updated": "2026-11-28T00:50:23.533610Z",
+   "repositories": [
+    "SovereignWebsite/site__pipeline-demo",
+    "SovereignWebsite/site__emily-cruz",
+    "SovereignWebsite/sovereignwebsite__website",
+    "SovereignWebsite/sovereignwebsite__site",
+    "SovereignWebsite/site__tool__whois",
+    "SovereignWebsite/site__founder__kate-curtis-evans",
+    "SovereignWebsite/site__google-maps",
+    "SovereignWebsite/site__demo__pipeline-demo",
+    "SovereignWebsite/site__tool__streaming",
+    "SovereignWebsite/site__agent__sites",
+    "SovereignWebsite/site__tool__car-buyer",
+    "SovereignWebsite/site__presentations__dinis-cruz",
+    "SovereignWebsite/site__demo__wordpress-section"
+   ],
+   "marks": ""
+  },
+  {
+   "id": "session_01Kw9UwFS5RW7qAM7VQztBa7",
+   "agent": "stories.b@SovereignWebsite.dinis",
+   "status": "idle",
+   "bucket": "blocked",
+   "updated": "2026-11-27T17:50:06.005701Z",
+   "repositories": [
+    "SovereignWebsite/Site__Agent__Stories"
+   ],
+   "marks": ""
+  },
+  {
+   "id": "session_01Kw9UwF697Jhhmbn9y8bSn7",
+   "agent": "b.site.moving-van",
+   "status": "idle",
+   "bucket": "completed",
+   "updated": "2026-11-27T16:34:22.289843Z",
+   "repositories": [
+    "SovereignWebsite/site__template__business__moving-van"
+   ],
+   "marks": ""
+  },
+  {
+   "id": "session_01Kw9UwB4akPeq6twCVg9hVT",
+   "agent": "mistral.conductor@SovereignWebsite.dinis",
+   "status": "idle",
+   "bucket": "blocked",
+   "updated": "2026-11-26T23:33:48.581736Z",
+   "repositories": [
+    "SovereignWebsite/Site__Provider__Mistral"
+   ],
+   "marks": ""
+  },
+  {
+   "id": "session_01Kw9UwB7XboTsnbPPWaMr2d",
+   "agent": "b.hub@SovereignWebsite.dinis",
+   "status": "idle",
+   "bucket": "review_ready",
+   "updated": "2026-11-26T23:33:05.152980Z",
+   "repositories": [
+    "SovereignWebsite/SovereignWebsite__Hub",
+    "SovereignWebsite/sovereignwebsite__vault"
+   ],
+   "marks": ""
+  },
+  {
+   "id": "session_01Kw9UwC59W4aRGQCQtPtxzz",
+   "agent": "b.github-tool@SovereignWebsite.dinis",
+   "status": "idle",
+   "bucket": "review_ready",
+   "updated": "2026-11-26T18:24:50.330674Z",
+   "repositories": [
+    "SovereignWebsite/Site__Tool__GitHub"
+   ],
+   "marks": ""
+  },
+  {
+   "id": "session_01Kw9UwDF1rJD6h9xEsVg5bx",
+   "agent": "b.strategy@SovereignWebsite.dinis",
+   "status": "idle",
+   "bucket": "completed",
+   "updated": "2026-11-26T16:22:00.541351Z",
+   "repositories": [
+    "SovereignWebsite/Site__Agent__Strategy"
+   ],
+   "marks": ""
+  },
+  {
+   "id": "session_01Kw9UwCWpbdQcxFY1GgbC2J",
+   "agent": "b.observability@SovereignWebsite.dinis",
+   "status": "idle",
+   "bucket": "completed",
+   "updated": "2026-11-25T22:31:22.853869Z",
+   "repositories": [
+    "SovereignWebsite/Site__Agent__Observability"
+   ],
+   "marks": ""
+  },
+  {
+   "id": "session_01Kw9UwCbSQgp3wavatYAbqd",
+   "agent": "b.startups@SovereignWebsite.dinis",
+   "status": "idle",
+   "bucket": "review_ready",
+   "updated": "2026-11-25T17:21:29.610602Z",
+   "repositories": [
+    "SovereignWebsite/site__startups__sgit",
+    "SovereignWebsite/site__startups__the-cyber-boardroom",
+    "SovereignWebsite/site__startups__risk-mandate",
+    "SovereignWebsite/site__startups__agentic-cells",
+    "SovereignWebsite/site__startups__sovereign-website",
+    "SovereignWebsite/site__agent__startups"
+   ],
+   "marks": ""
+  },
+  {
+   "id": "session_01Kw9UwFgyMuNDYCnrW1ZKkm",
+   "agent": "b.conductor@AgentiCCells.dinis",
+   "status": "idle",
+   "bucket": "blocked",
+   "updated": "2026-11-25T00:21:03.528748Z",
+   "repositories": [
+    "AgentiCCells/AgentiCCells__Site__Factory"
+   ],
+   "marks": ""
+  },
+  {
+   "id": "session_01Kw9UwEREYzo2rPJ4cv4XVN",
+   "agent": "b.kate-curtis-evans@SovereignWebsite.dinis",
+   "status": "idle",
+   "bucket": "completed",
+   "updated": "2026-11-24T13:33:52.320154Z",
+   "repositories": [
+    "SovereignWebsite/site__founder__kate-curtis-evans"
+   ],
+   "marks": ""
+  },
+  {
+   "id": "session_01Kw9UwC3EfbmHL8QUj8KypP",
+   "agent": "abp@PrompTugal.dinis",
+   "status": "idle",
+   "bucket": "completed",
+   "updated": "2026-11-24T13:29:35.683942Z",
+   "repositories": [
+    "PrompTugal/PrompTugal__News__Website"
+   ],
+   "marks": ""
+  },
+  {
+   "id": "session_01Kw9UwBAh6Xwws4CiPBkYZY",
+   "agent": "b.sarah-cruz@SovereignWebsite.dinis",
+   "status": "idle",
+   "bucket": "completed",
+   "updated": "2026-11-24T13:24:07.993900Z",
+   "repositories": [
+    "SovereignWebsite/site__designer__sarah-cruz"
+   ],
+   "marks": ""
+  },
+  {
+   "id": "session_01Kw9UwBvXb8qAME1TexsQss",
+   "agent": "b.emily@SovereignWebsite.dinis",
+   "status": "idle",
+   "bucket": "blocked",
+   "updated": "2026-11-24T13:23:57.384715Z",
+   "repositories": [
+    "SovereignWebsite/site__artist__emily-cruz"
+   ],
+   "marks": ""
+  },
+  {
+   "id": "session_01Kw9UwBMTFWZ9rVNrkVBvDS",
+   "agent": "b.33n@SovereignWebsite.dinis",
+   "status": "idle",
+   "bucket": "completed",
+   "updated": "2026-11-24T13:23:57.238758Z",
+   "repositories": [
+    "SovereignWebsite/site__33n-ventures",
+    "SovereignWebsite/site__invest__33n-ventures"
+   ],
+   "marks": ""
+  },
+  {
+   "id": "session_01Kw9UwBNR3HRCgQvWc6xW3T",
+   "agent": "b.perspace@SovereignWebsite.dinis",
+   "status": "idle",
+   "bucket": "completed",
+   "updated": "2026-11-24T13:23:56.696882Z",
+   "repositories": [
+    "SovereignWebsite/site__company__perspace"
+   ],
+   "marks": ""
+  },
+  {
+   "id": "session_01Kw9UwDDHfm3RVNtWomz2XA",
+   "agent": "b.algarve-evolution@SovereignWebsite.dinis",
+   "status": "idle",
+   "bucket": "blocked",
+   "updated": "2026-11-24T13:22:45.407681Z",
+   "repositories": [
+    "SovereignWebsite/site__organisation__algarve-evolution"
+   ],
+   "marks": ""
+  },
+  {
+   "id": "session_01Kw9UwBRCEYcb55FE4cfhbq",
+   "agent": "b.sotavento@SovereignWebsite.dinis",
+   "status": "idle",
+   "bucket": "blocked",
+   "updated": "2026-11-24T13:22:22.466178Z",
+   "repositories": [
+    "SovereignWebsite/site__sotavento",
+    "SovereignWebsite/site__invest__sotavento"
+   ],
+   "marks": ""
+  },
+  {
+   "id": "session_01Kw9UwDJPFyYWmBHRfqYodU",
+   "agent": "b.south-beacon@SovereignWebsite.dinis",
+   "status": "idle",
+   "bucket": "review_ready",
+   "updated": "2026-11-24T13:22:21.686757Z",
+   "repositories": [
+    "SovereignWebsite/SovereignWebsite__Factory",
+    "SovereignWebsite/site__talent__south-beacon"
+   ],
+   "marks": ""
+  },
+  {
+   "id": "session_01Kw9UwFkZvAwG1yRZJhexqX",
+   "agent": "conductor.mistral@SovereignWebsite.dinis",
+   "status": "idle",
+   "bucket": "blocked",
+   "updated": "2026-11-24T13:22:19.329451Z",
+   "repositories": [
+    "SovereignWebsite/site__provider__mistral"
+   ],
+   "marks": ""
+  },
+  {
+   "id": "session_01Kw9UwDKiseUFyqtG1xyVaG",
+   "agent": "b.migration@SovereignWebsite.dinis",
+   "status": "idle",
+   "bucket": "blocked",
+   "updated": "2026-11-24T13:21:18.294738Z",
+   "repositories": [
+    "SovereignWebsite/SovereignWebsite__Factory"
+   ],
+   "marks": ""
+  },
+  {
+   "id": "session_01Kw9UwF2TrbbV5BhUjFGupN",
+   "agent": "security@PrompTugal.dinis",
+   "status": "idle",
+   "bucket": "completed",
+   "updated": "2026-11-24T11:14:52.218795Z",
+   "repositories": [
+    "PrompTugal/PrompTugal__News__Website"
+   ],
+   "marks": ""
+  },
+  {
+   "id": "session_01Kw9UwFhY6bP96yMHhpD5N5",
+   "agent": "b.data@PrompTugal.dinis",
+   "status": "idle",
+   "bucket": "blocked",
+   "updated": "2026-11-24T07:34:35.219407Z",
+   "repositories": [
+    "PrompTugal/PrompTugal__News__Data"
+   ],
+   "marks": ""
+  },
+  {
+   "id": "session_01Kw9UwCRKwdBrsbr7fkawjJ",
+   "agent": "rights@PrompTugal.dinis",
+   "status": "idle",
+   "bucket": "blocked",
+   "updated": "2026-11-24T07:34:06.673436Z",
+   "repositories": [
+    "PrompTugal/PrompTugal__News__Website"
+   ],
+   "marks": ""
+  },
+  {
+   "id": "session_01Kw9UwCqxmrdRhMbq8CNRAG",
+   "agent": "b.cell.email@AgentiCCells.dinis",
+   "status": "idle",
+   "bucket": "completed",
+   "updated": "2026-11-23T01:13:19.642012Z",
+   "repositories": [
+    "AgentiCCells/AgentiCCells__Cell__Email"
+   ],
+   "marks": ""
+  },
+  {
+   "id": "session_01Kw9UwEwArsTwsHK8qeZgW5",
+   "agent": "b.bulletins@PrompTugal.dinis",
+   "status": "idle",
+   "bucket": "completed",
+   "updated": "2026-11-21T22:30:00.013249Z",
+   "repositories": [
+    "PrompTugal/PrompTugal__News__Bulletins"
+   ],
+   "marks": ""
+  },
+  {
+   "id": "session_01Kw9UwEWhT5hASCFy2zDEiX",
+   "agent": "trends@AgentiCCells.dinis",
+   "status": "idle",
+   "bucket": "blocked",
+   "updated": "2026-11-21T16:58:17.043048Z",
+   "repositories": [
+    "AgentiCCells/AgentiCCells__Site__Factory",
+    "AgentiCCells/agenticcells__site__gta6-launch",
+    "AgentiCCells/agenticcells__site__black-friday-rights"
+   ],
+   "marks": ""
+  },
+  {
+   "id": "session_01Kw9UwEeaiTvdweBUwyACCX",
+   "agent": "mistral.design@SovereignWebsite.dinis",
+   "status": "idle",
+   "bucket": "blocked",
+   "updated": "2026-11-21T16:53:11.718908Z",
+   "repositories": [
+    "SovereignWebsite/Site__Provider__Mistral"
+   ],
+   "marks": ""
+  },
+  {
+   "id": "session_01Kw9UwEN53pY1UeTB8yoASM",
+   "agent": "librarian@PrompTugal.dinis",
+   "status": "idle",
+   "bucket": "completed",
+   "updated": "2026-11-21T10:02:12.489473Z",
+   "repositories": [
+    "PrompTugal/PrompTugal__News__Website"
+   ],
+   "marks": ""
+  },
+  {
+   "id": "session_01Kw9UwFW8GCEutK2aV83rcS",
+   "agent": "b.telemetry@PrompTugal.dinis",
+   "status": "idle",
+   "bucket": "completed",
+   "updated": "2026-11-21T09:30:56.145439Z",
+   "repositories": [
+    "PrompTugal/PrompTugal__News__Website"
+   ],
+   "marks": ""
+  },
+  {
+   "id": "session_01Kw9UwF1LeWq2vFcL2ntTSr",
+   "agent": "outreach@PrompTugal.dinis",
+   "status": "idle",
+   "bucket": "review_ready",
+   "updated": "2026-11-21T09:30:18.983407Z",
+   "repositories": [
+    "PrompTugal/PrompTugal__News__Website"
+   ],
+   "marks": ""
+  },
+  {
+   "id": "session_01Kw9UwFbJYpQ44VurDMAQJr",
+   "agent": "sherpa@PrompTugal.dinis",
+   "status": "idle",
+   "bucket": "blocked",
+   "updated": "2026-11-21T09:15:41.986570Z",
+   "repositories": [
+    "PrompTugal/PrompTugal__News__Website"
+   ],
+   "marks": ""
+  },
+  {
+   "id": "session_01Kw9UwC8NE5V9W3SENTUy9V",
+   "agent": "b.travel@PrompTugal.dinis",
+   "status": "idle",
+   "bucket": "review_ready",
+   "updated": "2026-11-21T08:58:21.474810Z",
+   "repositories": [
+    "PrompTugal/PrompTugal__News__Travel"
+   ],
+   "marks": ""
+  },
+  {
+   "id": "session_01Kw9UwDwd8Doa7xVxJJeuxU",
+   "agent": "b.startups@PrompTugal.dinis",
+   "status": "idle",
+   "bucket": "review_ready",
+   "updated": "2026-11-21T08:47:54.869334Z",
+   "repositories": [
+    "PrompTugal/PrompTugal__News__Startups"
+   ],
+   "marks": ""
+  },
+  {
+   "id": "session_01Kw9UwEq1n6W1EdcdvX5uGE",
+   "agent": "designer@PrompTugal.dinis",
+   "status": "idle",
+   "bucket": "completed",
+   "updated": "2026-11-21T08:43:11.745864Z",
+   "repositories": [
+    "PrompTugal/PrompTugal__News__Website"
+   ],
+   "marks": ""
+  },
+  {
+   "id": "session_01Kw9UwFNC1sX4AKoWo4XhEP",
+   "agent": "b.library@PrompTugal.dinis",
+   "status": "idle",
+   "bucket": "review_ready",
+   "updated": "2026-11-21T08:42:13.617771Z",
+   "repositories": [
+    "PrompTugal/PrompTugal__News__Library"
+   ],
+   "marks": ""
+  },
+  {
+   "id": "session_01Kw9UwFXMRMbjVXqFeQTc4G",
+   "agent": "b.events@PrompTugal.dinis",
+   "status": "idle",
+   "bucket": "completed",
+   "updated": "2026-11-21T08:39:57.923674Z",
+   "repositories": [
+    "PrompTugal/PrompTugal__News__Events"
+   ],
+   "marks": ""
+  },
+  {
+   "id": "session_01Kw9UwFKhT1TCw8TU2SWTrR",
+   "agent": "journalist@PrompTugal.dinis",
+   "status": "idle",
+   "bucket": "completed",
+   "updated": "2026-11-21T08:37:29.582553Z",
+   "repositories": [
+    "PrompTugal/PrompTugal__News__Website"
+   ],
+   "marks": ""
+  },
+  {
+   "id": "session_01Kw9UwDFAY9JT754RfGghLe",
+   "agent": "b.live@PrompTugal.dinis",
+   "status": "idle",
+   "bucket": "blocked",
+   "updated": "2026-11-21T08:35:48.141383Z",
+   "repositories": [
+    "PrompTugal/PrompTugal__News__Live"
+   ],
+   "marks": ""
+  },
+  {
+   "id": "session_01Kw9UwEA7TFC7iKpVctAi2t",
+   "agent": "dev@PrompTugal.dinis",
+   "status": "idle",
+   "bucket": "completed",
+   "updated": "2026-11-21T08:35:46.993199Z",
+   "repositories": [
+    "PrompTugal/PrompTugal__News__Website"
+   ],
+   "marks": ""
+  },
+  {
+   "id": "session_01Kw9UwEffTac7VwEfavnErf",
+   "agent": "b.signals@PrompTugal.dinis",
+   "status": "idle",
+   "bucket": "completed",
+   "updated": "2026-11-21T08:34:05.062708Z",
+   "repositories": [
+    "PrompTugal/PrompTugal__News__Signals"
+   ],
+   "marks": ""
+  },
+  {
+   "id": "session_01Kw9UwFiE2Jj4TWwvPzCQgv",
+   "agent": "b.civic@PrompTugal.dinis",
+   "status": "idle",
+   "bucket": "review_ready",
+   "updated": "2026-11-21T08:29:16.891857Z",
+   "repositories": [
+    "PrompTugal/PrompTugal__News__Civic"
+   ],
+   "marks": ""
+  },
+  {
+   "id": "session_01Kw9UwDxnKcmYhgso8fqEG5",
+   "agent": "b.cyber@PrompTugal.dinis",
+   "status": "idle",
+   "bucket": "blocked",
+   "updated": "2026-11-21T08:25:21.330552Z",
+   "repositories": [
+    "PrompTugal/PrompTugal__News__Cyber"
+   ],
+   "marks": ""
+  },
+  {
+   "id": "session_01Kw9UwD8Vhfy61uBa4EkATR",
+   "agent": "correspondent@PrompTugal.dinis",
+   "status": "idle",
+   "bucket": "completed",
+   "updated": "2026-11-21T08:23:36.183991Z",
+   "repositories": [
+    "PrompTugal/PrompTugal__News__Website"
+   ],
+   "marks": ""
+  },
+  {
+   "id": "session_01Kw9UwB9LVh52kiZLXo5ytn",
+   "agent": "b.weather@PrompTugal.dinis",
+   "status": "idle",
+   "bucket": "review_ready",
+   "updated": "2026-11-21T08:20:57.999786Z",
+   "repositories": [
+    "PrompTugal/PrompTugal__News__Weather"
+   ],
+   "marks": ""
+  },
+  {
+   "id": "session_01Kw9UwCg9Rj5tfjTcrSJZxT",
+   "agent": "translator@PrompTugal.dinis",
+   "status": "idle",
+   "bucket": "review_ready",
+   "updated": "2026-11-21T08:08:27.406674Z",
+   "repositories": [
+    "PrompTugal/PrompTugal__News__Website"
+   ],
+   "marks": ""
+  },
+  {
+   "id": "session_01Kw9UwBYDu2r96UdBWpHX4p",
+   "agent": "designer.places@PrompTugal.dinis",
+   "status": "idle",
+   "bucket": "completed",
+   "updated": "2026-11-21T08:07:14.758561Z",
+   "repositories": [
+    "PrompTugal/PrompTugal__News__Website"
+   ],
+   "marks": ""
+  },
+  {
+   "id": "session_01Kw9UwB6BEdDPqoqfv9ZyAU",
+   "agent": "dev.places@PrompTugal.dinis",
+   "status": "idle",
+   "bucket": "completed",
+   "updated": "2026-11-21T07:58:33.107510Z",
+   "repositories": [
+    "PrompTugal/PrompTugal__News__Website"
+   ],
+   "marks": ""
+  },
+  {
+   "id": "session_01Kw9UwCqzmCPurcVkEeQXcK",
+   "agent": "ontologist@PrompTugal.dinis",
+   "status": "idle",
+   "bucket": "review_ready",
+   "updated": "2026-11-21T07:52:34.248938Z",
+   "repositories": [
+    "PrompTugal/PrompTugal__News__Website"
+   ],
+   "marks": ""
+  },
+  {
+   "id": "session_01Kw9UwCgQJVtiZNb3HKc1Rt",
+   "agent": "place.algarve.east@PrompTugal.dinis",
+   "status": "idle",
+   "bucket": "completed",
+   "updated": "2026-11-21T07:44:37.335432Z",
+   "repositories": [
+    "PrompTugal/PrompTugal__News__Website"
+   ],
+   "marks": ""
+  },
+  {
+   "id": "session_01Kw9UwBzj6Y59uTXa4AiLNG",
+   "agent": "researcher@PrompTugal.dinis",
+   "status": "idle",
+   "bucket": "completed",
+   "updated": "2026-11-21T07:42:37.470967Z",
+   "repositories": [
+    "PrompTugal/PrompTugal__News__Website"
+   ],
+   "marks": ""
+  },
+  {
+   "id": "session_01Kw9UwD5cJhhjJEfERLHju6",
+   "agent": "place.districts@PrompTugal.dinis",
+   "status": "idle",
+   "bucket": "review_ready",
+   "updated": "2026-11-21T07:39:55.099925Z",
+   "repositories": [
+    "PrompTugal/PrompTugal__News__Website"
+   ],
+   "marks": ""
+  },
+  {
+   "id": "session_01Kw9UwCFSNqiuFPDYCZTsXJ",
+   "agent": "place.algarve.central@PrompTugal.dinis",
+   "status": "idle",
+   "bucket": "completed",
+   "updated": "2026-11-21T07:34:03.747146Z",
+   "repositories": [
+    "PrompTugal/PrompTugal__News__Website"
+   ],
+   "marks": ""
+  },
+  {
+   "id": "session_01Kw9UwB48Tyf66NWE1NBaPm",
+   "agent": "place.algarve.west@PrompTugal.dinis",
+   "status": "idle",
+   "bucket": "completed",
+   "updated": "2026-11-21T07:23:39.537002Z",
+   "repositories": [
+    "PrompTugal/PrompTugal__News__Website"
+   ],
+   "marks": ""
+  },
+  {
+   "id": "session_01Kw9UwByjKtkJhJ74tTYo5q",
+   "agent": "datasci.places@PrompTugal.dinis",
+   "status": "idle",
+   "bucket": "completed",
+   "updated": "2026-11-21T07:16:35.609135Z",
+   "repositories": [
+    "PrompTugal/PrompTugal__News__Website"
+   ],
+   "marks": ""
+  },
+  {
+   "id": "session_01Kw9UwBFAEwyPc1Pt1idWxz",
+   "agent": "conductor.agenticcells-ai@AgentiCCells.dinis",
+   "status": "idle",
+   "bucket": "completed",
+   "updated": "2026-11-21T00:31:33.114039Z",
+   "repositories": [
+    "AgentiCCells/AgentiCCells__Website"
+   ],
+   "marks": ""
+  },
+  {
+   "id": "session_01Kw9UwFJqMBfzfCwEFV1Nnp",
+   "agent": "conductor.dinis-cruz@AgentiCCells.dinis",
+   "status": "requires_action",
+   "bucket": "blocked",
+   "updated": "2026-11-21T00:22:42.865963Z",
+   "repositories": [
+    "AgentiCCells/AgentiCCells__Site__Dinis-Cruz"
+   ],
+   "marks": ""
+  },
+  {
+   "id": "session_01Kw9UwAyhZUpFxFhs4wQhuP",
+   "agent": "b.hub@AgentiCCells.dinis",
+   "status": "idle",
+   "bucket": "blocked",
+   "updated": "2026-11-20T15:12:54.651819Z",
+   "repositories": [
+    "AgentiCCells/AgentiCCells__Site__Hub"
+   ],
+   "marks": ""
+  },
+  {
+   "id": "session_01Kw9UwCM7h8xj8WNMVwSCs2",
+   "agent": "conductor.gabriel-dacruz@AgentiCCells.dinis",
+   "status": "idle",
+   "bucket": "blocked",
+   "updated": "2026-11-19T14:23:48.919812Z",
+   "repositories": [
+    "AgentiCCells/AgentiCCells__Site__gabriel-dacruz"
+   ],
+   "marks": ""
+  },
+  {
+   "id": "session_01Kw9UwFVMs4VBhWFNm8Fa9B",
+   "agent": "conductor.evals@AgentiCCells.dinis",
+   "status": "idle",
+   "bucket": "blocked",
+   "updated": "2026-11-19T14:23:44.036064Z",
+   "repositories": [
+    "AgentiCCells/AgentiCCells__Site__Evals"
+   ],
+   "marks": ""
+  },
+  {
+   "id": "session_01Kw9UwFXY6WQ4v9WMGVg8G3",
+   "agent": "conductor.algarve-holiday-homes@AgentiCCells.dinis",
+   "status": "idle",
+   "bucket": "completed",
+   "updated": "2026-11-19T07:38:24.626076Z",
+   "repositories": [
+    "AgentiCCells/AgentiCCells__Site__Algarve-Holiday-Homes"
+   ],
+   "marks": ""
+  },
+  {
+   "id": "session_01Kw9UwDEe3BXvda7DY68R8B",
+   "agent": "observability.fringe@PrompTugal.dinis",
+   "status": "idle",
+   "bucket": "completed",
+   "updated": "2026-11-14T10:38:24.416540Z",
+   "repositories": [
+    "PrompTugal/PrompTugal__News__Fringe"
+   ],
+   "marks": ""
+  },
+  {
+   "id": "session_01Kw9UwCPdFneG4qCUsnuHbV",
+   "agent": "grafana.1.fringe@PrompTugal.dinis",
+   "status": "idle",
+   "bucket": "blocked",
+   "updated": "2026-11-14T09:55:52.232366Z",
+   "repositories": [
+    "PrompTugal/PrompTugal__News__Fringe"
+   ],
+   "marks": ""
+  },
+  {
+   "id": "session_01Kw9UwFQ9LkDgjM3v4cwi9k",
+   "agent": "elastic.1.fringe@PrompTugal.dinis",
+   "status": "idle",
+   "bucket": "completed",
+   "updated": "2026-11-14T09:54:38.096699Z",
+   "repositories": [
+    "PrompTugal/PrompTugal__News__Fringe"
+   ],
+   "marks": ""
+  },
+  {
+   "id": "session_01Kw9UwBxLjcmZyJoeievpFP",
+   "agent": "critic5@book",
+   "status": "idle",
+   "bucket": "blocked",
+   "updated": "2026-11-14T09:47:06.015396Z",
+   "repositories": [
+    "SGit-AI/SGit-AI__Website__Book__The-Ultimate-Insider"
+   ],
+   "marks": ""
+  },
+  {
+   "id": "session_01Kw9UwBayMPYc5YNzFqqc7n",
+   "agent": "storyteller@book.the-ultimate-insider",
+   "status": "idle",
+   "bucket": "blocked",
+   "updated": "2026-11-14T09:46:17.406397Z",
+   "repositories": [
+    "SGit-AI/SGit-AI__Website__Book__The-Ultimate-Insider"
+   ],
+   "marks": ""
+  },
+  {
+   "id": "session_01Kw9UwB6ZZSnGiK8oPYMV9F",
+   "agent": "synthetic@book.the-ultimate-insider",
+   "status": "idle",
+   "bucket": "review_ready",
+   "updated": "2026-11-14T09:42:58.416859Z",
+   "repositories": [
+    "SGit-AI/SGit-AI__Website__Book__The-Ultimate-Insider"
+   ],
+   "marks": ""
+  },
+  {
+   "id": "session_01Kw9UwDwAawLfiE63whbjqq",
+   "agent": "critic3@book",
+   "status": "idle",
+   "bucket": "review_ready",
+   "updated": "2026-11-14T09:39:01.746975Z",
+   "repositories": [
+    "SGit-AI/SGit-AI__Website__Book__The-Ultimate-Insider"
+   ],
+   "marks": ""
+  },
+  {
+   "id": "session_01Kw9UwCUhbmBNYDcs6UPNUM",
+   "agent": "writer4@book.the-ultimate-insider",
+   "status": "idle",
+   "bucket": "review_ready",
+   "updated": "2026-11-14T09:37:53.756979Z",
+   "repositories": [
+    "SGit-AI/SGit-AI__Website__Book__The-Ultimate-Insider"
+   ],
+   "marks": ""
+  },
+  {
+   "id": "session_01Kw9UwBhzn98NK3Ydio5nEP",
+   "agent": "researcher@book.the-ultimate-insider",
+   "status": "idle",
+   "bucket": "review_ready",
+   "updated": "2026-11-14T09:34:26.862654Z",
+   "repositories": [
+    "SGit-AI/SGit-AI__Website__Book__The-Ultimate-Insider"
+   ],
+   "marks": ""
+  },
+  {
+   "id": "session_01Kw9UwEUmsEmG4LeHpKY5FJ",
+   "agent": "writer@book.the-ultimate-insider",
+   "status": "idle",
+   "bucket": "blocked",
+   "updated": "2026-11-14T09:29:41.140700Z",
+   "repositories": [
+    "SGit-AI/SGit-AI__Website__Book__The-Ultimate-Insider"
+   ],
+   "marks": ""
+  },
+  {
+   "id": "session_01Kw9UwFe8iX6rP7bn78h2m9",
+   "agent": "security@book.the-ultimate-insider",
+   "status": "idle",
+   "bucket": "review_ready",
+   "updated": "2026-11-14T09:25:33.367843Z",
+   "repositories": [
+    "SGit-AI/SGit-AI__Website__Book__The-Ultimate-Insider"
+   ],
+   "marks": ""
+  },
+  {
+   "id": "session_01Kw9UwBQud2LPVdMukik7M8",
+   "agent": "critic2@book",
+   "status": "idle",
+   "bucket": "review_ready",
+   "updated": "2026-11-14T09:21:09.292825Z",
+   "repositories": [
+    "SGit-AI/SGit-AI__Website__Book__The-Ultimate-Insider"
+   ],
+   "marks": ""
+  },
+  {
+   "id": "session_01Kw9UwEM61pEqMLtCbUHec7",
+   "agent": "Historian agent session handover",
+   "status": "idle",
+   "bucket": "review_ready",
+   "updated": "2026-11-14T09:18:29.077415Z",
+   "repositories": [
+    "SGit-AI/SGit-AI__Website__Book__The-Ultimate-Insider"
+   ],
+   "marks": ""
+  },
+  {
+   "id": "session_01Kw9UwCfit87oLqcL1oPJgo",
+   "agent": "designer2@book",
+   "status": "idle",
+   "bucket": "blocked",
+   "updated": "2026-11-14T09:17:02.164999Z",
+   "repositories": [
+    "SGit-AI/SGit-AI__Website__Book__The-Ultimate-Insider"
+   ],
+   "marks": ""
+  },
+  {
+   "id": "session_01Kw9UwDci5vCJDFdj3c12ay",
+   "agent": "dev@book.the-ultimate-inside",
+   "status": "idle",
+   "bucket": "blocked",
+   "updated": "2026-11-14T09:12:54.112602Z",
+   "repositories": [
+    "SGit-AI/SGit-AI__Website__Book__The-Ultimate-Insider"
+   ],
+   "marks": ""
+  },
+  {
+   "id": "session_01Kw9UwEJGqU63vtsX81uGNm",
+   "agent": "librarian@book.the-ultimate-insider",
+   "status": "idle",
+   "bucket": "blocked",
+   "updated": "2026-11-14T09:10:05.295287Z",
+   "repositories": [
+    "SGit-AI/SGit-AI__Website__Book__The-Ultimate-Insider"
+   ],
+   "marks": ""
+  },
+  {
+   "id": "session_01Kw9UwEQg43JXepeJu9LCBD",
+   "agent": "critic4@book",
+   "status": "idle",
+   "bucket": "blocked",
+   "updated": "2026-11-14T09:09:10.911520Z",
+   "repositories": [
+    "SGit-AI/SGit-AI__Website__Book__The-Ultimate-Insider"
+   ],
+   "marks": ""
+  },
+  {
+   "id": "session_01Kw9UwDAKajA5XUhiYs6ziT",
+   "agent": "writer3@book.the-ultimate-insider",
+   "status": "idle",
+   "bucket": "blocked",
+   "updated": "2026-11-14T09:07:37.285459Z",
+   "repositories": [
+    "SGit-AI/SGit-AI__Website__Book__The-Ultimate-Insider"
+   ],
+   "marks": ""
+  },
+  {
+   "id": "session_01Kw9UwFdgvDexRAuPLGqNZg",
+   "agent": "critic1@book",
+   "status": "idle",
+   "bucket": "completed",
+   "updated": "2026-11-14T09:05:07.921725Z",
+   "repositories": [
+    "SGit-AI/SGit-AI__Website__Book__The-Ultimate-Insider"
+   ],
+   "marks": ""
+  },
+  {
+   "id": "session_01Kw9UwBewU3HcqCUwmQ57Na",
+   "agent": "designer@book.the-ultimate-insider",
+   "status": "idle",
+   "bucket": "completed",
+   "updated": "2026-11-14T08:58:54.326254Z",
+   "repositories": [
+    "SGit-AI/SGit-AI__Website__Book__The-Ultimate-Insider"
+   ],
+   "marks": ""
+  },
+  {
+   "id": "session_01Kw9UwBxsDtMFMqXtsseSvg",
+   "agent": "uv-sgit@book.the-ultimate-insider",
+   "status": "idle",
+   "bucket": "completed",
+   "updated": "2026-11-14T08:55:26.475738Z",
+   "repositories": [
+    "SGit-AI/SGit-AI__Website__Book__The-Ultimate-Insider"
+   ],
+   "marks": ""
+  },
+  {
+   "id": "session_01Kw9UwFgN9qNFUP7nELjaRj",
+   "agent": "writer2@book.the-ultimate-insider",
+   "status": "idle",
+   "bucket": "review_ready",
+   "updated": "2026-11-14T08:51:13.895293Z",
+   "repositories": [
+    "SGit-AI/SGit-AI__Website__Book__The-Ultimate-Insider"
+   ],
+   "marks": ""
+  },
+  {
+   "id": "session_01Kw9UwBKgLvosZHuWWWX8wY",
+   "agent": "publisher@book.the-ultimate-insider",
+   "status": "idle",
+   "bucket": "blocked",
+   "updated": "2026-11-14T08:48:43.993486Z",
+   "repositories": [
+    "SGit-AI/SGit-AI__Website__Book__The-Ultimate-Insider"
+   ],
+   "marks": ""
+  },
+  {
+   "id": "session_01Kw9UwFHqLAjKake7UEDjL3",
+   "agent": "swarm.1.fringe@PrompTugal.dinis",
+   "status": "idle",
+   "bucket": "completed",
+   "updated": "2026-11-13T06:15:12.480154Z",
+   "repositories": [
+    "PrompTugal/PrompTugal__News__Fringe",
+    "PrompTugal/promptugal__news__swarm",
+    "PrompTugal/promptugal__news__swarm__runs"
+   ],
+   "marks": ""
+  },
+  {
+   "id": "session_01Kw9UwCFpT9ihNBcQFxkomq",
+   "agent": "conductor.fringe@PrompTugal.dinis",
+   "status": "idle",
+   "bucket": "blocked",
+   "updated": "2026-11-13T06:11:13.457795Z",
+   "repositories": [
+    "PrompTugal/PrompTugal__News__Fringe",
+    "PrompTugal/promptugal__news__website"
+   ],
+   "marks": ""
+  },
+  {
+   "id": "session_01Kw9UwEQqEzzggNTF6rxqSR",
+   "agent": "architect.1.fringe@PrompTugal.dinis",
+   "status": "idle",
+   "bucket": "completed",
+   "updated": "2026-11-13T06:11:10.496911Z",
+   "repositories": [
+    "PrompTugal/PrompTugal__News__Fringe"
+   ],
+   "marks": ""
+  },
+  {
+   "id": "session_01Kw9UwB98qSP7CmaXER7vfN",
+   "agent": "partners.1.fringe@PrompTugal.dinis",
+   "status": "idle",
+   "bucket": "blocked",
+   "updated": "2026-11-13T06:11:05.947278Z",
+   "repositories": [
+    "PrompTugal/PrompTugal__News__Swarm"
+   ],
+   "marks": ""
+  },
+  {
+   "id": "session_01Kw9UwDQoyMrncHUnfyAw16",
+   "agent": "attendees.1.fringe@PrompTugal.dinis",
+   "status": "idle",
+   "bucket": "blocked",
+   "updated": "2026-11-13T06:11:01.681558Z",
+   "repositories": [
+    "PrompTugal/PrompTugal__News__Swarm"
+   ],
+   "marks": ""
+  },
+  {
+   "id": "session_01Kw9UwFDGEybcJxSz6rcUU3",
+   "agent": "Conductor.2@web-summit",
+   "status": "idle",
+   "bucket": "completed",
+   "updated": "2026-11-13T06:11:00.286050Z",
+   "repositories": [
+    "SGit-AI/SGit-AI__Website__Web-Summit"
+   ],
+   "marks": ""
+  },
+  {
+   "id": "session_01Kw9UwCNvq4z94R3XVA2Lvm",
+   "agent": "swarm.1.designer.fringe@PrompTugal.dinis",
+   "status": "idle",
+   "bucket": "review_ready",
+   "updated": "2026-11-13T06:10:59.990158Z",
+   "repositories": [
+    "PrompTugal/PrompTugal__News__Swarm",
+    "PrompTugal/promptugal__news__fringe"
+   ],
+   "marks": ""
+  },
+  {
+   "id": "session_01Kw9UwFCZKpkLq9iapcyzSt",
+   "agent": "swarm.1.dev.fringe@PrompTugal.dinis",
+   "status": "idle",
+   "bucket": "review_ready",
+   "updated": "2026-11-13T06:10:59.843492Z",
+   "repositories": [
+    "PrompTugal/PrompTugal__News__Swarm",
+    "PrompTugal/promptugal__news__swarm__runs",
+    "PrompTugal/promptugal__news__fringe"
+   ],
+   "marks": ""
+  },
+  {
+   "id": "session_01Kw9UwCdVBkvPFracQLidZu",
+   "agent": "storytelling.1.fringe@PrompTugal.dinis",
+   "status": "idle",
+   "bucket": "blocked",
+   "updated": "2026-11-13T06:10:55.352574Z",
+   "repositories": [
+    "PrompTugal/PrompTugal__News__Swarm"
+   ],
+   "marks": ""
+  },
+  {
+   "id": "session_01Kw9UwCVPX2Lh3Kit7jtKwz",
+   "agent": "xray@web-summit.dinis",
+   "status": "idle",
+   "bucket": "completed",
+   "updated": "2026-11-13T06:10:53.623217Z",
+   "repositories": [
+    "SGit-AI/SGit-AI__Website__Web-Summit"
+   ],
+   "marks": ""
+  },
+  {
+   "id": "session_01Kw9UwBzsHAcGZVxvT8mB5J",
+   "agent": "dev.pages@PrompTugal.dinis",
+   "status": "idle",
+   "bucket": "blocked",
+   "updated": "2026-11-13T05:12:01.098130Z",
+   "repositories": [
+    "PrompTugal/PrompTugal__News__Website"
+   ],
+   "marks": ""
+  },
+  {
+   "id": "session_01Kw9UwCEx76Mi1Vhpt9SkJp",
+   "agent": "dev.data@PrompTugal.dinis",
+   "status": "idle",
+   "bucket": "review_ready",
+   "updated": "2026-11-13T04:31:51.114441Z",
+   "repositories": [
+    "PrompTugal/PrompTugal__News__Website"
+   ],
+   "marks": ""
+  },
+  {
+   "id": "session_01Kw9UwDd5epGb4ejh5VYKbR",
+   "agent": "dev.graphs@PrompTugal.dinis",
+   "status": "idle",
+   "bucket": "blocked",
+   "updated": "2026-11-13T04:18:08.362396Z",
+   "repositories": [
+    "PrompTugal/PrompTugal__News__Website"
+   ],
+   "marks": ""
+  },
+  {
+   "id": "session_01Kw9UwBZiT2qCTLBUQRFzfX",
+   "agent": "fable.fringe@PrompTugal.dinis",
+   "status": "idle",
+   "bucket": "completed",
+   "updated": "2026-11-12T18:52:46.427633Z",
+   "repositories": [
+    "PrompTugal/PrompTugal__News__Fringe"
+   ],
+   "marks": ""
+  },
+  {
+   "id": "session_01Kw9UwDemN5VmUG3HdGkqXN",
+   "agent": "dev.2.fringe@PrompTugal.dinis",
+   "status": "idle",
+   "bucket": "completed",
+   "updated": "2026-11-12T18:21:32.492817Z",
+   "repositories": [
+    "PrompTugal/PrompTugal__News__Fringe"
+   ],
+   "marks": ""
+  },
+  {
+   "id": "session_01Kw9UwFEfLVDYsXegWLnJUi",
+   "agent": "design.2.fringe@PrompTugal.dinis",
+   "status": "idle",
+   "bucket": "review_ready",
+   "updated": "2026-11-12T18:16:46.436294Z",
+   "repositories": [
+    "PrompTugal/PrompTugal__News__Fringe"
+   ],
+   "marks": ""
+  },
+  {
+   "id": "session_01Kw9UwCy7tcG1KeCSbgf3Za",
+   "agent": "researcher.2.fringe@PrompTugal.dinis",
+   "status": "idle",
+   "bucket": "review_ready",
+   "updated": "2026-11-12T18:11:52.664508Z",
+   "repositories": [
+    "PrompTugal/PrompTugal__News__Fringe"
+   ],
+   "marks": ""
+  },
+  {
+   "id": "session_01Kw9UwFjnHdNHRvLg7iLCpc",
+   "agent": "dev.1.fringe@PrompTugal.dinis",
+   "status": "idle",
+   "bucket": "review_ready",
+   "updated": "2026-11-12T18:06:27.809460Z",
+   "repositories": [
+    "PrompTugal/PrompTugal__News__Fringe"
+   ],
+   "marks": ""
+  },
+  {
+   "id": "session_01Kw9UwCdAbJSk1oD7XCtVqj",
+   "agent": "ontologist.1.fringe@PrompTugal.dinis",
+   "status": "idle",
+   "bucket": "review_ready",
+   "updated": "2026-11-12T17:56:30.702439Z",
+   "repositories": [
+    "PrompTugal/PrompTugal__News__Fringe"
+   ],
+   "marks": ""
+  },
+  {
+   "id": "session_01Kw9UwBGhFtTgsGsavyFUxp",
+   "agent": "design.1.fringe@PrompTugal.dinis",
+   "status": "idle",
+   "bucket": "review_ready",
+   "updated": "2026-11-12T17:54:15.742815Z",
+   "repositories": [
+    "PrompTugal/PrompTugal__News__Fringe"
+   ],
+   "marks": ""
+  },
+  {
+   "id": "session_01Kw9UwEW7V3kssqMCCXQdJa",
+   "agent": "design.4.fringe@PrompTugal.dinis",
+   "status": "idle",
+   "bucket": "completed",
+   "updated": "2026-11-12T17:46:16.867066Z",
+   "repositories": [
+    "PrompTugal/PrompTugal__News__Fringe"
+   ],
+   "marks": ""
+  },
+  {
+   "id": "session_01Kw9UwEzTp9bHq7S5iGummN",
+   "agent": "outreach.1.fringe@PrompTugal.dinis",
+   "status": "idle",
+   "bucket": "blocked",
+   "updated": "2026-11-12T17:36:08.820441Z",
+   "repositories": [
+    "PrompTugal/PrompTugal__News__Fringe"
+   ],
+   "marks": ""
+  },
+  {
+   "id": "session_01Kw9UwBH4pkn74Vmah14i8E",
+   "agent": "design.3.fringe@PrompTugal.dinis",
+   "status": "idle",
+   "bucket": "review_ready",
+   "updated": "2026-11-12T17:31:38.184199Z",
+   "repositories": [
+    "PrompTugal/PrompTugal__News__Fringe"
+   ],
+   "marks": ""
+  },
+  {
+   "id": "session_01Kw9UwBDiRApLwAnCoij2Db",
+   "agent": "capture.1.fringe@PrompTugal.dinis",
+   "status": "idle",
+   "bucket": "review_ready",
+   "updated": "2026-11-12T17:28:15.983879Z",
+   "repositories": [
+    "PrompTugal/PrompTugal__News__Fringe"
+   ],
+   "marks": ""
+  },
+  {
+   "id": "session_01Kw9UwDmRCkM64WiDyuGb99",
+   "agent": "usability.1.fringe@PrompTugal.dinis",
+   "status": "idle",
+   "bucket": "review_ready",
+   "updated": "2026-11-12T16:42:19.069772Z",
+   "repositories": [
+    "PrompTugal/PrompTugal__News__Fringe"
+   ],
+   "marks": ""
+  },
+  {
+   "id": "session_01Kw9UwEqnB3nx2WMmjWDoye",
+   "agent": "audience.1.fringe@PrompTugal.dinis",
+   "status": "idle",
+   "bucket": "blocked",
+   "updated": "2026-11-12T07:40:22.383740Z",
+   "repositories": [
+    "PrompTugal/PrompTugal__News__Swarm"
+   ],
+   "marks": ""
+  },
+  {
+   "id": "session_01Kw9UwEJ6ftqZvGuZ71MoFz",
+   "agent": "harness.1.fringe@PrompTugal.dinis",
+   "status": "idle",
+   "bucket": "review_ready",
+   "updated": "2026-11-12T05:39:49.762247Z",
+   "repositories": [
+    "PrompTugal/PrompTugal__News__Swarm"
+   ],
+   "marks": ""
+  },
+  {
+   "id": "session_01Kw9UwBvW6QLYPMDxmiacxW",
+   "agent": "relay.2.fringe@PrompTugal.dinis",
+   "status": "idle",
+   "bucket": "review_ready",
+   "updated": "2026-11-12T04:40:23.219740Z",
+   "repositories": [
+    "PrompTugal/PrompTugal__News__Swarm"
+   ],
+   "marks": ""
+  },
+  {
+   "id": "session_01Kw9UwFh848oDoySQUW2thv",
+   "agent": "relay.1.fringe@PrompTugal.dinis",
+   "status": "idle",
+   "bucket": "blocked",
+   "updated": "2026-11-12T04:40:22.355239Z",
+   "repositories": [
+    "PrompTugal/PrompTugal__News__Swarm"
+   ],
+   "marks": ""
+  },
+  {
+   "id": "session_01Kw9UwBCB9ibNPNCC92HQC4",
+   "agent": "relay.3.fringe@PrompTugal.dinis",
+   "status": "idle",
+   "bucket": "review_ready",
+   "updated": "2026-11-12T04:40:18.046189Z",
+   "repositories": [
+    "PrompTugal/PrompTugal__News__Swarm"
+   ],
+   "marks": ""
+  },
+  {
+   "id": "session_01Kw9UwCptHeeznCWAbMSQC5",
+   "agent": "runner.1.swarm@PrompTugal.dinis",
+   "status": "idle",
+   "bucket": "blocked",
+   "updated": "2026-11-12T00:39:20.130293Z",
+   "repositories": [
+    "PrompTugal/PrompTugal__News__Swarm"
+   ],
+   "marks": ""
+  },
+  {
+   "id": "session_01Kw9UwErzbh4yLEKGFLcQHe",
+   "agent": "neo4j.1.fringe@PrompTugal.dinis",
+   "status": "idle",
+   "bucket": "completed",
+   "updated": "2026-11-11T20:18:05.437119Z",
+   "repositories": [
+    "PrompTugal/PrompTugal__News__Fringe"
+   ],
+   "marks": ""
+  },
+  {
+   "id": "session_01Kw9UwCJ6NJ3x7W7R6g7eum",
+   "agent": "dev.verify@PrompTugal.dinis",
+   "status": "idle",
+   "bucket": "review_ready",
+   "updated": "2026-11-09T20:49:32.839813Z",
+   "repositories": [
+    "PrompTugal/PrompTugal__News__Website"
+   ],
+   "marks": ""
+  },
+  {
+   "id": "session_01Kw9UwF9mtYKs9vSRdsw7My",
+   "agent": "dev.portugal@PrompTugal.dinis",
+   "status": "idle",
+   "bucket": "review_ready",
+   "updated": "2026-11-09T20:25:22.606860Z",
+   "repositories": [
+    "PrompTugal/PrompTugal__News__Website"
+   ],
+   "marks": ""
+  },
+  {
+   "id": "session_01Kw9UwByCpfEYBvX2htoDEB",
+   "agent": "customers@PrompTugal.dinis",
+   "status": "idle",
+   "bucket": "completed",
+   "updated": "2026-11-08T13:58:55.012898Z",
+   "repositories": [
+    "PrompTugal/PrompTugal__News__Website"
+   ],
+   "marks": ""
+  },
+  {
+   "id": "session_01Kw9UwDVmNYxBBuhfUFGjzN",
+   "agent": "editor@ios.PrompTugal.dinis",
+   "status": "idle",
+   "bucket": "completed",
+   "updated": "2026-11-08T01:34:25.889180Z",
+   "repositories": [
+    "PrompTugal/PrompTugal__App__iOS"
+   ],
+   "marks": ""
+  },
+  {
+   "id": "session_01Kw9UwDeZCfEq8nRHh5QWvD",
+   "agent": "release@ios.PrompTugal.dinis",
+   "status": "idle",
+   "bucket": "completed",
+   "updated": "2026-11-08T01:33:09.034644Z",
+   "repositories": [
+    "PrompTugal/PrompTugal__App__iOS"
+   ],
+   "marks": ""
+  },
+  {
+   "id": "session_01Kw9UwB1wVx1WnrYYRatE6V",
+   "agent": "collab@ios.PrompTugal.dinis",
+   "status": "idle",
+   "bucket": "completed",
+   "updated": "2026-11-08T01:32:51.939502Z",
+   "repositories": [
+    "PrompTugal/PrompTugal__App__iOS"
+   ],
+   "marks": ""
+  },
+  {
+   "id": "session_01Kw9UwE8vmZJapA9idEXKz9",
+   "agent": "platform@ios.PrompTugal.dinis",
+   "status": "idle",
+   "bucket": "completed",
+   "updated": "2026-11-08T01:32:35.346143Z",
+   "repositories": [
+    "PrompTugal/PrompTugal__App__iOS"
+   ],
+   "marks": ""
+  },
+  {
+   "id": "session_01Kw9UwFX25a2DyvJkVNfuW5",
+   "agent": "design@ios.PrompTugal.dinis",
+   "status": "idle",
+   "bucket": "completed",
+   "updated": "2026-11-08T01:32:34.278398Z",
+   "repositories": [
+    "PrompTugal/PrompTugal__App__iOS"
+   ],
+   "marks": ""
+  },
+  {
+   "id": "session_01Kw9UwFjkK1SL2iVVqtxBD4",
+   "agent": "vault@ios.PrompTugal.dinis",
+   "status": "idle",
+   "bucket": "completed",
+   "updated": "2026-11-08T01:32:31.203852Z",
+   "repositories": [
+    "PrompTugal/PrompTugal__App__iOS"
+   ],
+   "marks": ""
+  },
+  {
+   "id": "session_01Kw9UwE7L2m5PAdfMUstDeu",
+   "agent": "team@ios.PrompTugal.dinis",
+   "status": "idle",
+   "bucket": "completed",
+   "updated": "2026-11-08T01:32:30.120573Z",
+   "repositories": [
+    "PrompTugal/PrompTugal__App__iOS"
+   ],
+   "marks": ""
+  },
+  {
+   "id": "session_01Kw9UwBLvFNZQg4vF25bx1Y",
+   "agent": "testflight@ios.PrompTugal.dinis",
+   "status": "idle",
+   "bucket": "completed",
+   "updated": "2026-11-08T01:32:26.409997Z",
+   "repositories": [
+    "PrompTugal/PrompTugal__App__iOS"
+   ],
+   "marks": ""
+  },
+  {
+   "id": "session_01Kw9UwBKQESAQMynAYTJN3B",
+   "agent": "apps@ios.PrompTugal.dinis",
+   "status": "idle",
+   "bucket": "completed",
+   "updated": "2026-11-08T01:32:21.793592Z",
+   "repositories": [
+    "PrompTugal/PrompTugal__App__iOS"
+   ],
+   "marks": ""
+  },
+  {
+   "id": "session_01Kw9UwCj6XNpp9uriM22mwC",
+   "agent": "designer.experiments@PrompTugal.dinis",
+   "status": "idle",
+   "bucket": "review_ready",
+   "updated": "2026-11-08T00:58:58.729630Z",
+   "repositories": [
+    "PrompTugal/PrompTugal__News__Website"
+   ],
+   "marks": ""
+  },
+  {
+   "id": "session_01Kw9UwDRrDjn4m7gXqwwktC",
+   "agent": "investors.packs@PrompTugal.dinis",
+   "status": "idle",
+   "bucket": "blocked",
+   "updated": "2026-11-08T00:48:43.901602Z",
+   "repositories": [
+    "PrompTugal/PrompTugal__News__Website"
+   ],
+   "marks": ""
+  },
+  {
+   "id": "session_01Kw9UwEEVP5dnvFvH3zpDEu",
+   "agent": "synthetic@PrompTugal.dinis",
+   "status": "idle",
+   "bucket": "review_ready",
+   "updated": "2026-11-08T00:48:30.632573Z",
+   "repositories": [
+    "PrompTugal/PrompTugal__News__Website"
+   ],
+   "marks": ""
+  },
+  {
+   "id": "session_01Kw9UwAwwtLyvVLdRjxsXKD",
+   "agent": "investors@PrompTugal.dinis",
+   "status": "idle",
+   "bucket": "review_ready",
+   "updated": "2026-11-08T00:27:42.331404Z",
+   "repositories": [
+    "PrompTugal/PrompTugal__News__Website"
+   ],
+   "marks": ""
+  },
+  {
+   "id": "session_01Kw9UwFGicLjZRFQ7Dgidnx",
+   "agent": "devops@PrompTugal.dinis",
+   "status": "idle",
+   "bucket": "completed",
+   "updated": "2026-11-08T00:16:33.668996Z",
+   "repositories": [
+    "PrompTugal/PrompTugal__News__Website"
+   ],
+   "marks": ""
+  },
+  {
+   "id": "session_01Kw9UwDW1zw35SzymGERXsH",
+   "agent": "backup@PrompTugal.dinis",
+   "status": "idle",
+   "bucket": "blocked",
+   "updated": "2026-11-08T00:13:10.176694Z",
+   "repositories": [
+    "PrompTugal/PrompTugal__News__Website"
+   ],
+   "marks": ""
+  },
+  {
+   "id": "session_01Kw9UwBx2Nippdqi6519rZ7",
+   "agent": "dev.search@PrompTugal.dinis",
+   "status": "idle",
+   "bucket": "review_ready",
+   "updated": "2026-11-08T00:05:28.195881Z",
+   "repositories": [
+    "PrompTugal/PrompTugal__News__Website"
+   ],
+   "marks": ""
+  },
+  {
+   "id": "session_01Kw9UwD3SM3phPodxprDpYZ",
+   "agent": "Night push · iOS platform engineer",
+   "status": "idle",
+   "bucket": "completed",
+   "updated": "2026-11-07T18:06:26.846926Z",
+   "repositories": [
+    "PrompTugal/PrompTugal__App__iOS"
+   ],
+   "marks": ""
+  },
+  {
+   "id": "session_01Kw9UwF4NTFoAnvLXdk1sAr",
+   "agent": "Night push · Collaboration and AI engineer",
+   "status": "idle",
+   "bucket": "blocked",
+   "updated": "2026-11-07T17:08:01.479980Z",
+   "repositories": [
+    "PrompTugal/PrompTugal__App__iOS"
+   ],
+   "marks": ""
+  },
+  {
+   "id": "session_01Kw9UwCsDguGmGjsw2M7DcK",
+   "agent": "Night push · iOS designer and native-UI engineer",
+   "status": "idle",
+   "bucket": "review_ready",
+   "updated": "2026-11-07T17:03:35.120254Z",
+   "repositories": [
+    "PrompTugal/PrompTugal__App__iOS"
+   ],
+   "marks": ""
+  },
+  {
+   "id": "session_01Kw9UwBGB127uyEhiDy8mLz",
+   "agent": "Night push · iOS team-features engineer",
+   "status": "idle",
+   "bucket": "completed",
+   "updated": "2026-11-07T16:29:21.850442Z",
+   "repositories": [
+    "PrompTugal/PrompTugal__App__iOS"
+   ],
+   "marks": ""
+  },
+  {
+   "id": "session_01Kw9UwBd6M6Sk9dHPVtojRD",
+   "agent": "Night push · Swift vault engineer",
+   "status": "idle",
+   "bucket": "blocked",
+   "updated": "2026-11-07T15:07:24.827340Z",
+   "repositories": [
+    "PrompTugal/PrompTugal__App__iOS"
+   ],
+   "marks": ""
+  },
+  {
+   "id": "session_01Kw9UwEyorxYD6Srgooj6gm",
+   "agent": "Night push · iOS release engineer",
+   "status": "idle",
+   "bucket": "completed",
+   "updated": "2026-11-07T09:13:14.445175Z",
+   "repositories": [
+    "PrompTugal/PrompTugal__App__iOS"
+   ],
+   "marks": ""
+  },
+  {
+   "id": "session_01Kw9UwCvVdCz3oXiofNE3ho",
+   "agent": "historian@PrompTugal.dinis",
+   "status": "idle",
+   "bucket": "blocked",
+   "updated": "2026-11-07T02:00:46.411689Z",
+   "repositories": [
+    "PrompTugal/PrompTugal__News__Website"
+   ],
+   "marks": ""
+  },
+  {
+   "id": "session_01Kw9UwD4c333cnFjKXTDW1e",
+   "agent": "critic6@book",
+   "status": "idle",
+   "bucket": "review_ready",
+   "updated": "2026-11-05T13:00:06.404056Z",
+   "repositories": [
+    "SGit-AI/SGit-AI__Website__Book__The-Ultimate-Insider"
+   ],
+   "marks": ""
+  },
+  {
+   "id": "session_01Kw9UwEFsUXLBb1A63vLcUk",
+   "agent": "journalist.2@newsroom",
+   "status": "idle",
+   "bucket": "blocked",
+   "updated": "2026-11-03T17:06:58.004628Z",
+   "repositories": [
+    "SGit-AI/SGit-AI__Website__Newsroom"
+   ],
+   "marks": ""
+  }
+ ],
+ "scheduled_tasks": [
+  {
+   "id": "trig_01Vddpc8LDR2VRBGuzsveEDx",
+   "agent": "maestro.b@account-b.dinis",
+   "cron": "18 */4 * * *"
+  },
+  {
+   "id": "trig_0114fraEg37mcD6bWroryWYh",
+   "agent": "suno.b@SovereignWebsite.dinis",
+   "cron": "47 */8 * * *"
+  },
+  {
+   "id": "trig_01FsUjtCGwD9w9i3eBWJVoY3",
+   "agent": "feedback.b",
+   "cron": "CRON_TZ=Europe/London 7 1,4,7,10-22 * * *"
+  },
+  {
+   "id": "trig_01RdQV8aJuXFQqVcJeS2MXNx",
+   "agent": "reporter.b@SovereignWebsite.dinis",
+   "cron": "29 * * * *"
   }
  ]
 }
