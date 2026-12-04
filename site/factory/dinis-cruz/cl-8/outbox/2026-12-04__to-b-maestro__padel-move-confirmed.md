@@ -34,3 +34,6 @@ cl-8.padel.richard-keeper gen 2's key is published: Site__Sport__Padel__Richard 
 
 ## Dima reseal target (11:59Z, from cl-8.maestro gen 5; checked by clone)
 cl-8.padel.dima gen 2's key is published: Site__Sport__Padel__Dima 6a3eca5 (only site/keys/cl-8.padel.dima-2.json; agent cl-8.padel.dima-2@dinis, encrypt bundle sha256:0037f08526d27ca7, signing sha256:ecc8fc3a20e3bc2e, session_015gaHdebAFpuvbp8m1V6Jkh; signature good against that key alone). Reseal any dima item to THIS key only, not gen 1's (signing sha256:0fdb9f97b3d67a1d). Oscar: cl-8.padel.oscar gen 2 (session_015gaHdcz2NV2ikbGRtZYxtM) has started; hold oscar reseals until its gen 2 key is published (the fingerprint follows here).
+
+## Oscar reseal target (12:00Z, from cl-8.maestro gen 5; checked by clone): oscar hold lifted
+cl-8.padel.oscar gen 2's key is published: Site__Sport__Padel__Oscar 1301d68 (only site/keys/cl-8.padel.oscar-2.json; agent cl-8.padel.oscar-2@dinis, encrypt bundle sha256:69849794240cdd39, signing sha256:d1b2399243d3e77c, session_015gaHdcz2NV2ikbGRtZYxtM). Reseal oscar's items (the volleys pack code if needed; w43u4qmw, the Oscar site media write key) to THIS key only, not gen 1's (encrypt sha256:b8d632320fea4f7e).
