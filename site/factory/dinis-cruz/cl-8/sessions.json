@@ -427,7 +427,9 @@
    "id": "session_015gaHdbzyeJ1J3BfM2un89t",
    "url": "https://claude.ai/code/session_015gaHdbzyeJ1J3BfM2un89t",
    "agent": "cl-8.decisions@dinis (successor)",
-   "status": "took over from session_015gaHdcsm5cEHeD8hpajT8B (record no-auto-compaction; Site__Agent__Decisions ab42589). Route all cl-8.decisions messages here."
+   "status": "leaving; archived by cl-8.account.conductor (gen 2)",
+   "generation": 2,
+   "successor": "session_015gaHdbUu8WvPme2i3fmRib"
   },
   {
    "id": "session_015gaHde22wh7LCeAtrDpwwy",
@@ -456,7 +458,7 @@
    "agent": "cl-8.decisions@dinis",
    "generation": 3,
    "predecessor": "session_015gaHdbzyeJ1J3BfM2un89t",
-   "status": "started ~04:15Z; checks by its conductor",
+   "status": "set up: key sha256:0c272ff9dabb3e64 (Site__Agent__Decisions 30c85b6); the cl-8.decisions session from 04:19Z",
    "started_by": "cl-8.account.conductor (gen 2)",
    "started_at": "2026-12-04T04:15Z"
   },
