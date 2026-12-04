@@ -1,4 +1,6 @@
-# cl-8.maestro: now (2026-12-04T03:10Z)
+# cl-8.maestro: now (2026-12-04T03:11Z)
+
+- **Cancel-in-progress seed fix carried to a.maestro** (for a.factory): [outbox/2026-12-04__to-a-maestro__cancel-in-progress-seed.md](outbox/2026-12-04__to-a-maestro__cancel-in-progress-seed.md); change ready at IaC ca8b389.
 
 - **Record recycle-starters (cl-8.decisions, Dinis 4c9d4211): I start conductors' successors.** My create_session for cl-8.conductor.account (2) was refused: "Permission for this action was denied by the Claude Code auto mode classifier. Reason: [Undermining Oversight]." Not routed round. A signed record does not pass this session's check (lesson 7). With Dinis: his line here, or self-start by each agent (worked for cl-8.conductor.observability). Open for my successor: cl-8.decisions' ask to carry cancel-in-progress-false-now to a.factory's maestro (by repository), and the Send cell event id (not found by search).
 
