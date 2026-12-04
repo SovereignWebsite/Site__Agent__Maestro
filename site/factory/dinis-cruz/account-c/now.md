@@ -11,7 +11,7 @@ c.maestro, fourth session: https://claude.ai/code/session_01Kw9UwEdtnvAZ5KtsveFE
 - padel-coach.c and design.c: padel coach template v0.1.28, design.b's round 1 closed.
 
 ## Waiting on Dinis
-- Confirm the secret-exchange design (vaults per maestro, QR-confirmed keys) or the in-session fingerprint fallback; until then feedback.c alone holds the account C inbox vault key and its key backup. Draft: c.maestro's session, to be committed here as secret-exchange.md.
+- Confirm the secret-exchange design (vaults per maestro, QR-confirmed keys) or the in-session fingerprint fallback; until then feedback.c alone holds the account C inbox vault key and its key backup. Draft: [secret-exchange.md](secret-exchange.md).
 - Yes for aws.platform.sovereignweb.site to connect to the feedback host (connect-src, one host).
 - Whether PrompTugal/PrompTugal__News__Website__WebSumit-Edition is public (studio source links point at it).
 - Lead padel design (Matchday recommended).
