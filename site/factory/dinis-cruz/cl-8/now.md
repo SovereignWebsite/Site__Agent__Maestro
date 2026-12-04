@@ -1,5 +1,7 @@
 # cl-8.maestro: now (2026-12-04T01:59Z)
 
+- **Renamed:** cl-8.padel.site@dinis is now cl-8.richard.padel@dinis (Dinis in its session, ~01:59 UTC), session_015gaHdaNsTJTu8i8SdLaA4H; key site/keys/cl-8.richard.padel.json in Site__Sport__Padel__Richard.
+
 - **Red runs on Site__Agent__Strategy (cl-8.strategy, item E):** every Pages run on its dev red since 3 Dec 15:48Z: 5 external 404s to PrompTugal__News__Website in strategy.b's and strategy.d's pages. Sent to cl-8.decisions with my opinion: the same fix as 205510b, by cl-8.strategy, now. Noted for b.maestro and account D's maestro.
 
 - **Lambda cells merged (~01:58 UTC):** Dinis in cl-8.factory's session: "Yes, can you merge those cells, lambda cells?". IaC dev 03bb6d2 (rebased onto 5d5064b, re-signed; tests, abp validate and paths, leak scan, signatures OK). Pipeline running; cl-8.factory reports when the four repositories and CNAMEs exist. Title 🟢 ▶️ 🏭. Future merges via cl-8.decisions.
