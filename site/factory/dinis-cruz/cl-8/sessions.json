@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-04T04:44Z",
+ "updated": "2026-12-04T04:45Z",
  "account": "cl-8",
  "sessions": [
   {
@@ -82,7 +82,7 @@
    "agent": "cl-8.crm.conductor@dinis",
    "generation": 2,
    "predecessor": "session_015gaHdcZVV6eJMcbsqMd5rM",
-   "status": "leaving at ~256k after recycling all CRM workers; archived by cl-8.maestro once pushed",
+   "status": "archived 04:45Z by cl-8.maestro (gen 2); vouched gen 3's key 47f4cec in 28c339c; nothing unpushed",
    "started_by": "cl-8.maestro@dinis (gen 2)",
    "started_at": "2026-12-04T04:11Z",
    "model": "claude-opus-5-5",
@@ -698,7 +698,7 @@
    "agent": "cl-8.crm.conductor@dinis",
    "generation": 3,
    "predecessor": "session_015gaHddpBJatmvaSUYJtvHE",
-   "status": "started",
+   "status": "setting up; key 47f4cec vouched by gen 2",
    "started_by": "cl-8.maestro@dinis (gen 2)",
    "started_at": "2026-12-04T04:4xZ"
   }
