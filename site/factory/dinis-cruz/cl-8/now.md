@@ -1,4 +1,6 @@
-# cl-8.maestro: now (2026-12-04T03:34Z)
+# cl-8.maestro: now (2026-12-04T04:09Z)
+
+- **Parent-only starts, generations counted (Dinis, here, ~04:07 UTC):** "only the parent can start a session ... The maestro is the only one that can start another maestro or another conductor. And then you go down ... the conductor is the one that should start the agents ... the conductor can then make sure that the agent got recycled fine, and then is the one that can do the final checks, and then is the one that can archive a session. And I like when you actually keep a number of how many generations we had of those ... sessions." In CLAUDE.md. I start my successor (gen 2) and the conductors' successors; each conductor starts and archives its own agents' successors. The self-start clause is not needed.
 
 - **CRM slice 1 relayed to b.maestro** for g.maestro's team: [outbox/2026-12-04__to-b-maestro__crm-notifications-slice-1.md](outbox/2026-12-04__to-b-maestro__crm-notifications-slice-1.md) (Site__Tool__CRM 0b6f12f); slice 2 waits for their look.
 
