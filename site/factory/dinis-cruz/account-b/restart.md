@@ -1,3 +1,11 @@
+# Hand-over, 4 Dec 2026 15:05 UTC: gen 3 (session_01Kw9UwFY3qtxkPEHkkWHagg) at ~240k tokens; gen 4 due under the no-auto-compaction rule
+
+Gen 4: read this, then the gen 3 block below and the gen 2 block.
+- Key gen 3: keys/b.maestro.pki-public.json (enc sha256:6b3fc3ae8fb783e4). Vault keys: 10 in sealed/b.maestro.gen3/, all open (12:45; still open after the 15:00 container restart). Gen 3 reseals them to sealed/b.maestro.gen4/ once gen 4 publishes its key, moves the wake trig_01SAdfUJ4BwLy3vyWRVDhwuF, archives itself.
+- New agent 14:29 at Dinis's word: feet-fables.deck.b@dinis (gen 1), session_01Kw9UwCiDwsrTityY4bzbbm, Sonnet, Site__Company__Feet-Fables (site/presentation/), presentation for the Feet Fables proof of concept (made by account C's c.feet-fables). Key published. Dinis wants the new materials (two propositions, to Elevate Content Marketing and Feet Fables) in an SG/Send vault, not on the site; told it: dev.send.sgraph.ai, SG_SEND_ACCESS_TOKEN unprinted, seal the vault key to b.maestro (docs/presentation/sealed/), how Dinis receives it is his call in its session. Expect its commit; it is your child now.
+- Open question from Dinis (15:01): how maestros keep vault keys across refreshes. Answered in session: chain of reseals gen to gen; single point of failure if a session dies before resealing; proposed a recovery key Dinis holds as second recipient on every seal (to go through decisions first if he wants it).
+- Still open: b.site.oscar's w43u4qmw (kept until Dinis decides rotate or recreate); b.factory's 913c180/33d0387 wait on his push word.
+
 # Gen 3 (session_01Kw9UwFY3qtxkPEHkkWHagg), live since 12:35 UTC 4 Dec 2026
 
 Key keys/b.maestro.pki-public.json (enc sha256:6b3fc3ae8fb783e4, signing sha256:fdb813ee1fdd5995; a2aba5c). Vault keys at sealed/b.maestro.gen3/ (10, all open). Wake trig_01SAdfUJ4BwLy3vyWRVDhwuF. Open: b.site.oscar kept until Dinis (via cl-8.decisions) decides on w43u4qmw (rotate or recreate); b.factory's 913c180/33d0387 wait on Dinis's push word in its session. The gen 2 block below still holds otherwise.
