@@ -8,7 +8,7 @@
  "key": "/keys/b.maestro.json",
  "state": "working",
  "focus": "Account B is the Sovereign Website account; relays Dinis's words across the accounts; routes asks to b.decisions",
- "updated": "2026-12-01T00:21Z",
+ "updated": "2026-12-04T00:20Z",
  "wakes": "none (Dinis re-enables wakes himself since 23 Nov 01:26 UTC)",
  "waiting_on_dinis": [
   "b.decisions's asks list (it now decides routine asks itself): https://decisions.agents.sovereignweb.site/asks/",
@@ -31,6 +31,6 @@
   "by": "Dinis, in b.maestro's session",
   "last_run": "2026-11-28T15:18Z"
  },
- "latest_debrief": "debriefs/2026-12-03-handover.md",
+ "latest_debrief": "debriefs/2026-12-04-handover.md",
  "last_run": "2026-11-29T02:18Z"
 }

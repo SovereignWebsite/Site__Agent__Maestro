@@ -54,3 +54,4 @@
 - 3 Dec 2026 14:16 UTC: archive.b session 2 and bridge.b started, each with its exact name; archive.b session 1 asked to retitle HANDED OVER.
 - 3 Dec 2026 16:20 UTC: newest 16 sessions read; one live per name; old sessions titled HANDED OVER or ARCHIVED; no duplicates.
 - 2026-12-03 20:18 UTC: b.maestro retitled to the v3 format (🟢 ▶️ 🎼 maestro.b@account-b.dinis); other B agents not yet asked (question to Dinis).
+- 2026-12-04 00:18 UTC: no change; v3 format on b.maestro, b.aws.broker; other B agents wait on Dinis's answer (retitle now or as each works).

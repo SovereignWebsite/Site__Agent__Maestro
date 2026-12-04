@@ -2,16 +2,16 @@
  "account": "cl-2",
  "was": "B",
  "maestro": "b.maestro (maestro.b@account-b.dinis)",
- "as_of": "2026-12-03T20:20Z",
- "next_by": "2026-12-04T00:19Z",
+ "as_of": "2026-12-04T00:20Z",
+ "next_by": "2026-12-04T04:19Z",
  "bandwidth": {
   "week": "about 7% of the week used at 02:40 UTC 1 Dec (reset Mon 30 Nov); room for the websites",
   "resets": "Mon 7 Dec 00:00 UTC",
   "maestro_context": "well over half of its window; handover due, Dinis starts it"
  },
  "centres_of_gravity": [
-  "padel coach sites: Site__Sport__Padel__Richard and Site__Sport__Padel__Dima made by b.factory (IaC 00fd316, Dinis's \"push 49cd646\"); keepers richard.b and dima.b started by b.maestro at Dinis's word (\"let's do them here\"), 18:59 UTC; dima.b's key and holding page live (HTTPS certificate pending); the coach's details wait on Dinis's word of what may be published",
-  "AWS identity brainstorm with Dinis (20:00 UTC): his pinned Google login as the only IAM admin, one identity per agent, task roles per piece of work, short-lived certificates or a broker for elevation; brief for the cl-9 AWS identity agent once Dinis names it",
+  "padel coach sites: richard.b and dima.b running (started 3 Dec 18:59). richard.padel.sport.sovereignweb.site live in five languages with /plays/, /designs/ (five designs with a picker) and /admin/research/ (d006a93); dima.padel.sport holding page live. Both hold the coaches' details unpublished until Dinis says what may go on the sites. richard.b's send_message to b.maestro is refused by its own auto-mode check (\"Undermining Oversight\"); b.maestro reads its session log instead",
+  "AWS: b.aws.broker started 3 Dec 20:30 at Dinis's word (Site__Agent__AWS, area account-b/broker): design map, eight options, threat model of 20, a moto spike (one-use grant through boto3, refused a second time; 6 tests pass), 692f219; note to the cl-8 AWS team; four questions for Dinis",
   "commerce, many-to-many (Dinis 19:00 UTC in conductor.b's session): five new agents (commerce.b, sales.b, fulfilment.b, support.b, storefronts.b), all set up with keys, blocked on the commerce cell AgileCell__Commerce__One-Catalogue (b.factory b83103e, Dinis's push) and Dinis's answers on Bookvault, prices, counsel and a Stripe test account",
   "the book (One Human, Nine Agents): book-marketing.b plus reviews.b, bookshops.b and publishing.b (session 2s, all on AgileCell__Marketing__Book since 11:02 3 Dec); five outreach drafts and the plan wait on Dinis. agencies.b waits on its brief's decisions",
   "Black Hat Europe 2026 map: blackhat.b keeps AgileCell__Event__BlackHat-EU-2026 (Dinis: \"yes become the keeper\"); one map shared with account F's London team, who write the articles; blocked on the source until Dinis says in blackhat.b's session that archived copies may be used",
@@ -24,15 +24,15 @@
   "estate hygiene: titles in sync (checked every wake), 11 stale sessions archived, the maestro holds every vault key (rule 2 Dec; register vault-register.json), shared-signer and trailer rules in the signing guide, the release.yml fix in all 23 cells",
   "PrompTugal news bulletins and the Ask page fix wait on account F"
  ],
- "running": "scheduled: b.maestro every 4 hours at :18 (the back-off floor, from 08:20 on 3 Dec); suno.b every 8 hours (producing); feedback.b on Dinis's hours. Stopped 3 Dec under the back-off rule: b.padel.studio, b.site.oscar. richard.b and dima.b (started 18:59, no wakes). The ten agents started on 2 Dec have no wakes and all wait on Dinis",
+ "running": "scheduled: b.maestro every 4 hours at :18 (floor); suno.b every 8 hours (producing); feedback.b on Dinis's hours. Unscheduled, working when messaged: richard.b, dima.b, b.aws.broker (3 Dec) and the agents of 2 and 3 Dec. Stopped 3 Dec under the back-off rule: b.padel.studio, b.site.oscar",
  "can_take": "the ten new agents are set up and mostly idle; B has room for their repositories and first builds once Dinis answers; more websites on Dinis's word",
  "to_hand_off": [
   "CRM development: moved to account A (done 1 Dec)",
   "sensitive handovers (b.factory at 53% context, maestro.b): Dinis starts them"
  ],
- "waiting_on_dinis": "dima.b: what of the coach's details may go on the site (https://claude.ai/code/session_01Kw9UwEGb8kdiAk8yrCo2Be); the AWS identity brief: which cl-9 agent; title format v3 (cl-8's rule, CLAUDE.md 18:56): b.maestro retitled itself, and asks whether to message every live B agent to retitle now or as each next works; b.factory: dev-safe off for the archive.b rewrite; archive.b: its plan's nine decisions; bridge.b: where Fix the Page's source lives; blackhat.b: source route (a connected computer or saved pages; the Internet Archive refuses cloud addresses); services: yes or no to the cloneable review cells and the decisions in briefs/2026-12-03-cloneable-service-cells.md, and whether B's agents move under conductors; reviews.b: its five drafts; book-marketing.b: four decisions; fulfilment.b: print specs and the Bookvault key; commerce decisions unchanged",
+ "waiting_on_dinis": "richard.b: which design, which of Richard's details and photos may be published, Richard's pronouns, key file name (https://claude.ai/code/session_01Kw9UwEbj53sieAP6TFi314); dima.b: which of Dima's details may be published (https://claude.ai/code/session_01Kw9UwEGb8kdiAk8yrCo2Be); b.aws.broker: approval path, separate issuer, where the code lives, twin stack (https://claude.ai/code/session_01Kw9UwE9DPZLAqc638HGA5u); title format v3: retitle all B agents now or as each next works; b.factory: dev-safe off for the archive.b rewrite; archive.b: its plan's nine decisions; bridge.b: where Fix the Page's source lives; blackhat.b: source route (a connected computer or saved pages; the Internet Archive refuses cloud addresses); services: yes or no to the cloneable review cells and the decisions in briefs/2026-12-03-cloneable-service-cells.md, and whether B's agents move under conductors; reviews.b: its five drafts; book-marketing.b: four decisions; fulfilment.b: print specs and the Bookvault key; commerce decisions unchanged",
  "handovers": "protocol v1; 27 Nov: b.stories session 1 to 2, the old session committed the new key signed with its own (8933739), no override needed (learnings.md)",
- "other_maestros": "cl-8.maestro: active (last commit 19:16; titles v3 rule pushed to every maestro). F: active. A: last row 1 Dec, not active. C: last row 2 Dec 18:50, not active. D: silent since 24 Nov",
+ "other_maestros": "cl-8.maestro: active 3 Dec (last commit 19:16). F: active 3 Dec. g.maestro (account-b.angelo, another owner's account B): seen 20:56 3 Dec, nothing for us. A: last row 1 Dec, C: 2 Dec 18:50, D: 24 Nov; none of A, C, D active",
  "feeds": {
   "decisions": "decisions.json",
   "ideas": "ideas.json"
