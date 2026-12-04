@@ -41,3 +41,4 @@ So, for every agent:
 | cl-8.crm.email@dinis | Site__Agent__CRM | see setup-map.json | CRM | set up by cl-8.conductor.crm, all attached |
 | cl-8.crm.vault-share@dinis | Site__Agent__CRM | see setup-map.json | CRM | set up by cl-8.conductor.crm, all attached |
 | cl-8.crm.keeper@dinis | Site__Agent__CRM | see setup-map.json | CRM | set up by cl-8.conductor.crm, all attached; lands PRs on Site__Tool__CRM |
+| cl-8.crm.padel@dinis | Site__Agent__CRM | see setup-map.json | CRM (padel expert) | started by cl-8.conductor.crm on Dinis's word |

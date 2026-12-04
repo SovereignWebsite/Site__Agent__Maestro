@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-03T19:16Z",
+ "updated": "2026-12-04T01:58Z",
  "account": "cl-8",
  "sessions": [
   {
@@ -16,7 +16,7 @@
    "url": "https://claude.ai/code/session_015gaHddopy7Uj8n2ps4xuff",
    "title": "cl-8.factory@dinis",
    "agent": "cl-8.factory@dinis",
-   "status": "part set up: IaC branch work/cl-8.factory-jml; waits on a policy entry and Dinis's merge",
+   "status": "set up: Site__Agent__Factory attached on Dinis's word (01:57 UTC 4 Dec), nine commits pushed, area 0a00a92; Lambda cells (IaC 1047412) open",
    "started_by": "cl-8.maestro@dinis",
    "started_at": "2026-12-03T14:43Z",
    "model": "claude-opus-5-5",
@@ -291,6 +291,26 @@
    "repositories": [
     "SovereignWebsite/Site__Agent__CRM (home)",
     "SovereignWebsite/Site__Tool__CRM (push)"
+   ]
+  },
+  {
+   "id": "session_015gaHddwycBDMoA4tbDqXAW",
+   "url": "https://claude.ai/code/session_015gaHddwycBDMoA4tbDqXAW",
+   "agent": "cl-8.crm.padel@dinis",
+   "status": "set up (setup.json in Site__Agent__CRM)",
+   "started_by": "cl-8.conductor.crm@dinis on Dinis's word",
+   "repositories": [
+    "SovereignWebsite/Site__Agent__CRM (home)"
+   ]
+  },
+  {
+   "id": "session_015gaHdaNsTJTu8i8SdLaA4H",
+   "url": "https://claude.ai/code/session_015gaHdaNsTJTu8i8SdLaA4H",
+   "agent": "cl-8.padel.site@dinis",
+   "status": "joining; not yet named in its site's ABP; keeper richard.b",
+   "started_by": "cl-8.conductor.crm@dinis on Dinis's word",
+   "repositories": [
+    "Site__Sport__Padel__Richard (source)"
    ]
   }
  ],
