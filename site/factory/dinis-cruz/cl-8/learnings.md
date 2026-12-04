@@ -40,4 +40,4 @@
 
 26. Start prompts open with the repositories, their access and the authority to attach them, so attaching is the first thing the agent does (Dinis, in cl-8.jml's session, 4 Dec: "make sure that is included on the first part of the prompt. So it's the first thing he does, and it says he's authorized to do that").
 
-27. A key replacement passes today's signer check in two commits: the starter deletes the old site/keys/<name>.json (signed with its own key), then the new session adds its key alone at the same path. Never a second file (cl-8.jml, Site__Agent__JML 455c237).
+27. A key replacement passes today's signer check in two commits: the starter deletes the old site/keys/<name>.json (signed with its own key), then the new session adds its key alone at the same path. Never a second file (cl-8.jml, Site__Agent__JML 455c237). ON HOLD since 02:12 UTC 4 Dec: cl-8.decisions and cl-8.security are reviewing it (retiring another agent's key is on Dinis's list).
