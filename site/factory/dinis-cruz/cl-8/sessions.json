@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-04T05:49Z",
+ "updated": "2026-12-04T05:54Z",
  "account": "cl-8",
  "sessions": [
   {
@@ -564,7 +564,7 @@
    "agent": "cl-8.richard.padel@dinis",
    "generation": 2,
    "predecessor": "session_015gaHdaNsTJTu8i8SdLaA4H",
-   "status": "leaving at ~254k; archived by cl-8.padel.conductor once gen 3 verifies",
+   "status": "archived 05:54Z by cl-8.padel.conductor (gen 3) after checks",
    "started_by": "cl-8.crm.conductor (gen 2)",
    "started_at": "2026-12-04T04:22Z",
    "parent": "cl-8.padel.conductor@dinis (from receipt Site__Agent__Conductor 3c3b604, 04:49Z; record 2026-12-04__padel-agents-parent-final, Site__Agent__Decisions ca9638e; handover 964cd79); fallback starter cl-8.account.conductor",
@@ -875,7 +875,7 @@
    "agent": "cl-8.richard.padel@dinis",
    "generation": 3,
    "predecessor": "session_015gaHdaBHhiGkSDYWqQD3hU",
-   "status": "started ~05:48Z from Site__Sport__Padel__Richard work/cl-8.richard.padel.join",
+   "status": "set up: key 275972c, joiner 472190a, vouched by gen 2 (4c728a1)",
    "started_by": "cl-8.padel.conductor (gen 3)",
    "started_at": "2026-12-04T05:48Z"
   }
