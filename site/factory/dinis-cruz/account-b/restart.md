@@ -1,3 +1,7 @@
+# Gen 3 (session_01Kw9UwFY3qtxkPEHkkWHagg), live since 12:35 UTC 4 Dec 2026
+
+Key keys/b.maestro.pki-public.json (enc sha256:6b3fc3ae8fb783e4, signing sha256:fdb813ee1fdd5995; a2aba5c). Vault keys at sealed/b.maestro.gen3/ (10, all open). Wake trig_01SAdfUJ4BwLy3vyWRVDhwuF. Open: b.site.oscar kept until Dinis (via cl-8.decisions) decides on w43u4qmw (rotate or recreate); b.factory's 913c180/33d0387 wait on Dinis's push word in its session. The gen 2 block below still holds otherwise.
+
 # Hand-over, 4 Dec 2026 12:25 UTC: gen 2 (session_01Kw9UwCk2atPaWUjXRPHweS) at 268k tokens, recycled under the no-auto-compaction rule
 
 Read this block, then now.md (12:20 wake at the top), the last 40 lines of messages.md, and the cl-8 notes named below. The older hand-over (gen 1, 03:35) follows.
