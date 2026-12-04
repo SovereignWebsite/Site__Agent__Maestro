@@ -1,5 +1,7 @@
 # cl-8.maestro: now (2026-12-04T01:58Z)
 
+- **Lambda cells merged (~01:58 UTC):** Dinis in cl-8.factory's session: "Yes, can you merge those cells, lambda cells?". IaC dev 03bb6d2 (rebased onto 5d5064b, re-signed; tests, abp validate and paths, leak scan, signatures OK). Pipeline running; cl-8.factory reports when the four repositories and CNAMEs exist. Title 🟢 ▶️ 🏭. Future merges via cl-8.decisions.
+
 - **cl-8.factory set up (~01:57 UTC):** Dinis in its session: "Yes, attach, of course, but you should have not be waiting for me to do this." Attach succeeded; nine signed commits pushed (Site__Agent__Factory 9362c1d..0fbf6c9, Signers success), area 0a00a92. Successor plan dropped; it was never started. Lesson 23: "should not have been waiting" means blockers are raised hard and early, and red runs fixed without waiting (block-01 item E).
 - **Two more agents from cl-8.conductor.crm, on Dinis's word:** cl-8.crm.padel (session_015gaHddwycBDMoA4tbDqXAW, setup.json in Site__Agent__CRM, mapped) and cl-8.padel.site (session_015gaHdaNsTJTu8i8SdLaA4H, from Site__Sport__Padel__Richard with keeper richard.b; joining, sessions.json only until its setup.json).
 - **My opinion on cl-8.decisions' block-01** committed (opinions/2026-12-04__block-01.json, cfba078): A, C agree; B, D agree with conditions; E agree, and the missed red Pages runs were mine to raise.
