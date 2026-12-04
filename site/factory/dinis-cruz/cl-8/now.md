@@ -1,4 +1,11 @@
-# cl-8.maestro: now (2026-12-04T02:08Z)
+# cl-8.maestro: now (2026-12-04T02:10Z)
+
+- **Dinis answered cl-8.jml's four questions in its session (Site__Agent__JML d69330d):**
+  1. cl-8's policy entries: managed by cl-8.jml or the ABP agent.
+  2. Customer onboarding: the product cells (CRM, AWS), not JML.
+  3. Second repository: "make sure that is included on the first part of the prompt. So it's the first thing he does, and it says he's authorized to do that." My start prompts now open with the repositories, their access and the authority to attach them (lesson 26).
+  4. Keys: "the latest agent overrides that key ... we can only have one agent with that identity per account ... allow an agent to know, almost like, have I been archived?" A new session overwrites site/keys/<name>.json; every wake checks the live key's session is its own.
+  Gap: the seeded signers.mjs accepts a key commit only when it adds the file; an overwrite needs the previous key or an "Owner override" line. Sent to cl-8.decisions with my opinion: change signers.mjs in the IaC seed to accept an overwrite signed by the new key when the old session is archived (Dinis's word, as it changes trust in keys).
 
 - **Site__Agent__Maestro Pages green again** (9f9db5c, first completed run since the account-a link fix); the status page is live: https://maestro.agents.sovereignweb.site/factory/dinis-cruz/cl-8/status/ (200).
 - **jml-ascii.mjs** replaced with cl-8.jml's plain-lines version (e0c812e); my jml.md written (7945e7c).
