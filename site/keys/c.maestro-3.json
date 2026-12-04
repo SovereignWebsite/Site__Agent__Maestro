@@ -16,7 +16,9 @@
     "signing_fingerprint": "sha256:e2cbeb0bf6f408da"
   },
   "first_published": "PrompTugal/PrompTugal__News__Website__WebSumit-Edition board/keys.json (2026-12-01, v0.1.2565)",
-  "status": "active",
+  "status": "superseded",
   "supersedes": "maestro.c-account-c (site/keys/c.maestro.json)",
-  "note": "A session key: it ends with this session. The private half never leaves the session."
+  "note": "A session key: it ends with this session. The private half never leaves the session.",
+  "superseded": "2026-12-04T17:00Z",
+  "superseded_by": "maestro.c-account-c-4 (site/keys/c.maestro-4.json)"
 }
