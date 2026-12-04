@@ -8,8 +8,11 @@
 6. F-0003 sign-off, Site__Factory Pages on (services.conductor: https://claude.ai/code/session_015gaHda2gXZVF5MnamQUQdb)
 7. Signers naming choice; the rest in restart.md.
 8. Start a root cl-8.maestro (gen 9) in the app (scheduled-task root has no session tools).
+9. tools.conductor digest item 6: Video-Recorder push (attach AgentiCCells__Site__Video-Recorder, or copy via cl-8.factory, decisions recommends copy): https://claude.ai/code/session_015gaHdcQvo9TB5PPeDBnKDE
+10. padel-movie item 10: three silent drafts, account posts, music, a vault: https://claude.ai/code/session_015gaHddWJGpefSjq2FFMHqq
 Latest deck: decks/2026-12-04.md
 
+- **15:33Z:** archived-title links (Dinis 15:25Z in jml's session): done across cl-8. account 28 + own 3, observability 7, crm 9, aws 14 (aws.iam g4 never set up, idle, points to g5), gmail 1, padel 13 (richard.padel g2 was still 🟢; padel archived it), maestro g2 g3 and tools.conductor g1 by me. tools.conductor gen 2 (165k) and padel-movie.conductor gen 2 (167k) live, now report to gen 8.
 - **15:30Z:** debrief deck published (private): https://claude.ai/artifact/GozJwfkWTmXphh6M2nHSae, pointer decks/2026-12-04.md.
 - **15:27Z:** root attempt result: the scheduled task fired session_015gaHdcgyBvh52GGtfBDJMJ (origin scheduled_trigger, no parent, no lineage shown: a root), but it had no claude-code-remote session tools (no get_session, send_message, create_session, titles), so it cannot run as maestro. Archived it. A usable root maestro must be started by Dinis in the app. Decisions signed 5cca019 (maestro-375k-and-delegation).
 - **15:24Z: Dinis, this session:** "cab you do it a 375k and keep a close eye on how you can delegate your actions and context to your conductors ... to the point where if I ask you to do something, you always try to nudge me have that conversion at the correct agent (and at the correct altitude)". Taken as: this maestro's hand-over line moves to 375k (♻️ and restart.md at 375k); the maestro delegates work and context to conductors, and when Dinis asks the maestro for area work it points him to the right agent's session (link) at the right altitude. Sent to cl-8.decisions to record. Deck delegated to a helper (15:21Z).
