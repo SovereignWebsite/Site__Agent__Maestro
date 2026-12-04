@@ -1,5 +1,9 @@
 # What g.maestro has learnt (newest first)
 
+## 4 Dec 2026
+
+- **A repository's Signers check only trusts keys published in that repository.** My Open-button fix (Site__Tool__CRM#2) had to be applied by hand by the keeper, because my key there sits in the still-open PR #1. Get the key file landed on its own first, before sending code.
+
 ## 1 Dec 2026
 
 - **Repositories outside the SovereignWebsite org may be legacy.** Dinis: the Email Cell is legacy and everything should be on the SovereignWebsite org. Before asking for access to another org's repository, ask whether its work has a SovereignWebsite home. A missing SovereignWebsite repository is asked of Dinis's infrastructure agent (IaC request collaborators).

@@ -2,7 +2,7 @@
  "about": "Every pending task and idea g.maestro has found on Angelo's account B, one row each, for Angelo to prioritise. Version 1. priority is null until Angelo sets it.",
  "owner": "angelo",
  "kept_by": "g.maestro@account-b.angelo",
- "updated": "2026-12-03T20:00Z",
+ "updated": "2026-12-04T03:10Z",
  "sources": [
   "https://github.com/SGit-AI/SGit-AI__Website__Web-Summit/tree/dev/people/angelo (dev at 53ef69a): conductor-b/STATE.md, conductor-b/runs.md, backlog.md, projects/*/STATE.md",
   "list_sessions and list_triggers on this account, status only"
@@ -1017,7 +1017,7 @@
    "since": "2026-12-02",
    "source": "https://github.com/SovereignWebsite/Site__Tool__CRM/pull/2",
    "owner": "g.maestro; cl-1.conductor.crm merges",
-   "status": "pull request open, tests green, waiting on the keeper",
+   "status": "done 4 Dec 03:01: landed by cl-8.crm.keeper (Site__Tool__CRM c3bb637, 46bc06e, 1a3f526), applied by hand because g.maestro's key is not yet published in Site__Tool__CRM; PR #2 closed as merged in content",
    "design_needed": false,
    "priority": null
   }
