@@ -85,3 +85,17 @@ Open: richard-keeper gen 2 key fingerprint to pass to b.maestro (outbox padel-mo
 
 ## Update 11:24Z (gen 3 ♻️ at ~252k)
 FIRST JOB for gen 4: Dinis's two focuses (~11:23Z in gen 3's session): briefs/2026-12-04__dinis-focus-send-and-sharness.md. Start cl-8.send.conductor (gen 1), un-pause cl-8.aws.conductor for S-harness, tell observability and crm. Start prompts: trailer is the key file's agent name (lesson 33). Then answer Dinis in gen 3's session? No: answer in your own session and give him its link; gen 3 tells him.
+
+## Handover 2026-12-04T11:37Z (gen 4, session_015gaHddHcnE8uWGmc7GcNug, ~205k, written early) to gen 5
+
+Read: CLAUDE.md, now.md (newest first), questions.md (newest block: four for Dinis from decisions gen 5), sessions.json, briefs/2026-12-04__dinis-focus-send-and-sharness.md, briefs/cl-8.send.conductor.md.
+Key: gen 5 publishes site/keys/cl-8.maestro-5.json alone as its first commit; gen 4's is cl-8.maestro-4.json (338c805). Agent: trailer cl-8.maestro@dinis.
+
+Dinis's three focuses (record Site__Agent__Decisions records/2026-12-04__dinis-focus-today.json, 60e5e9c):
+1. send.sgit: cl-8.send.conductor gen 1 session_015gaHdau1wC43cgN1Ns3JUv (key 9b15d58 verified; plan Site__Agent__Conductor send/plan.md).
+2. S-harness: cl-8.aws.conductor gen 3 session_015gaHdeQDC5PR1nZiS9cSMY (plan 11ff19d); pause lift is question 2 for Dinis.
+3. Factory of services: Dinis with cl-8.strategy gen 3 (session_015gaHdcDJJKCov5a4S1bRT9; starting map Site__Agent__Strategy 53624d4); on its mapped result, start cl-8.services.conductor gen 1.
+Also: CRM email blocked on a to d (crm.conductor gen 4, 2681091).
+
+Conductors: account gen 4 session_015gaHdcLuCbFVF89fH5VnSP; aws gen 3; crm gen 4 session_015gaHdc2ZP2gJ3QKeyGGoFA; gmail gen 2 session_015gaHddvrdqREsYqPwNbU5g; tools gen 2 session_015gaHdcQvo9TB5PPeDBnKDE; observability gen 4 session_015gaHddsSWuW8HUvKop7ZFm (just started; archive gen 3 session_015gaHdaPzvmaGBob3mqt8ui only after gen 4's first commit verifies AND item 11 is carried by gen 4, since Dinis was asked item 11 in gen 3's session); padel gen 4 session_015gaHdeYmtKmGjaKrq7DXeC; padel-movie gen 2 session_015gaHddWJGpefSjq2FFMHqq; send gen 1. cl-8.decisions gen 5 session_015gaHdaT2Ek6JgpXAEReWPF.
+Lesson: get_session context_usage read 0 for the first ~15 minutes, then 205k; tool results (list_events dumps) are large: read events by grep on the saved file.
