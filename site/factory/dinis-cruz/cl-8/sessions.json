@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-04T04:20Z",
+ "updated": "2026-12-04T04:21Z",
  "account": "cl-8",
  "sessions": [
   {
@@ -78,7 +78,7 @@
    "url": "https://claude.ai/code/session_015gaHddopy7Uj8n2ps4xuff",
    "title": "cl-8.factory@dinis",
    "agent": "cl-8.factory@dinis",
-   "status": "set up: Site__Agent__Factory attached on Dinis's word (01:57 UTC 4 Dec), nine commits pushed, area 0a00a92; Lambda cells (IaC 1047412) open",
+   "status": "leaving (~603k); archived by cl-8.account.conductor (gen 2) once checked",
    "started_by": "cl-8.maestro@dinis",
    "started_at": "2026-12-03T14:43Z",
    "model": "claude-opus-5-5",
@@ -86,7 +86,9 @@
     "SovereignWebsite/Site__Agent__Factory (home)",
     "SovereignWebsite/SovereignWebsite__IaC"
    ],
-   "work": "first work: IaC request for Site__Agent__JML"
+   "work": "first work: IaC request for Site__Agent__JML",
+   "generation": 1,
+   "successor": "session_015gaHdc359FhQu6j1UGGfvJ"
   },
   {
    "id": "session_015gaHdcsm5cEHeD8hpajT8B",
@@ -476,6 +478,17 @@
    "repositories": [
     "SovereignWebsite/Site__Agent__Conductor (home, push)"
    ]
+  },
+  {
+   "id": "session_015gaHdc359FhQu6j1UGGfvJ",
+   "url": "https://claude.ai/code/session_015gaHdc359FhQu6j1UGGfvJ",
+   "title": "cl-8.factory@dinis (gen 2)",
+   "agent": "cl-8.factory@dinis",
+   "generation": 2,
+   "predecessor": "session_015gaHddopy7Uj8n2ps4xuff",
+   "status": "started ~04:20Z",
+   "started_by": "cl-8.account.conductor (gen 2)",
+   "started_at": "2026-12-04T04:20Z"
   }
  ],
  "scheduled_tasks": [],
