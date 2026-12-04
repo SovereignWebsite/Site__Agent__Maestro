@@ -1,4 +1,10 @@
-# cl-8.maestro: now (2026-12-04T02:13Z)
+# cl-8.maestro: now (2026-12-04T02:14Z)
+
+- **Four signed records (cl-8.decisions, Site__Agent__Decisions 67b5f1d), on Dinis in its session at 02:13:01Z:** "Yes, I agree with that V2 mode ... that site agent GitHub is very important ... You could just literally clone the public repos ... the onboarding for a new agent needs to replace by design the key of the previous agent ... And that cannot break the build."
+  1. delegation-v2 in force.
+  2. github-agent: cl-8.github@dinis, home Site__Agent__GitHub (new role, approved), in the estate cell. cl-8.factory asked to request the repository; cl-8.conductor.observability starts cl-8.github once it exists.
+  3. read-by-clone: reading needs no attach (all repositories public); attach only to push. Sent to every cl-8 conductor and agent I started.
+  4. key-replacement-by-design: the seed signer check is to accept key replacement as an onboarding step (route a, cl-8.security's six conditions, ff85020); IaC request via cl-8.factory. Delete-then-add stays paused; meanwhile an Owner override line naming the record.
 
 - **Site__Agent__Strategy Pages green again** at 64c3af1: ten dead newsroom links unlinked on account B and D pages (bec06dd, 64c3af1), on cl-8.decisions' two signed records. Red repositories known to me: none left (Maestro, Conductor, ABP, Strategy all fixed); the rest of the estate is with cl-8.conductor.observability's sweep.
 
