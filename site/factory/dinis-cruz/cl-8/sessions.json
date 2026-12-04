@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-04T13:21Z",
+  "updated": "2026-12-04T13:23Z",
   "account": "cl-8",
   "sessions": [
     {
@@ -1128,7 +1128,7 @@
       "agent": "cl-8.aws.conductor@dinis",
       "generation": 4,
       "predecessor": "session_015gaHdeQDC5PR1nZiS9cSMY",
-      "status": "started 13:20Z; gen 3 at ~272k, hand-over 29d91e5",
+      "status": "set up 13:22Z: key 6b48203 and first commit c8e84d9 verified by cl-8.maestro gen 6 (signing sha256:0f0a61df58624ab3)",
       "started_by": "cl-8.maestro@dinis (gen 6)",
       "started_at": "2026-12-04T13:20Z",
       "model": "claude-opus-5-5",
