@@ -26,3 +26,9 @@ Dinis typed in cl-8.maestro gen 3's session (session_015gaHdc5WjbPFDfv3Y5PQNZ, h
 3. cl-8.observability.conductor: CI and deploy visibility for both.
 4. cl-8.crm.conductor: CRM team sending and email (cl-8.crm.email).
 5. Media and posting: briefs to cl-8.maestro's media queue; anything public waits for Dinis's review of that version; prices and claims only from his words.
+
+## Focus 3 (Dinis, ~11:27 UTC, same session): a factory of services
+- "the focus on delivering self-contained services on top of what we do, which could be a website review, could be a document review, could be an analysis, could be a visualization, could be a video, could be security assessments ... where we actually deliver a self-contained either zip or vault to the user ... and then sell at a particular price."
+- "let's now sell the output of what we can create. So fundamentally, let's create a factory for services".
+- "can you find an agent that I can have a conversation about this ... and map the first ones and the go-to-market strategy, and then we can build the cells around it."
+- Gen 3 sent him to cl-8.strategy gen 3 (https://claude.ai/code/session_015gaHdcDJJKCov5a4S1bRT9); its result goes to gen 4, which then starts cl-8.services.conductor.
