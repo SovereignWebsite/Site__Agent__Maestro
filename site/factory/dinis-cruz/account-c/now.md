@@ -1,6 +1,9 @@
-# Account C (cl-3) now (4 Dec 2026, 13:45 UTC)
+# Account C (cl-3) now (4 Dec 2026, 16:55 UTC)
 
-c.maestro, fourth session: https://claude.ai/code/session_01Kw9UwEdtnvAZ5KtsveFEiy, key maestro.c-account-c-3. Home moved here on 4 Dec at Dinis's word; the PrompTugal website repository is no longer used for account C's logistics.
+c.maestro gen 4: https://claude.ai/code/session_01Kw9UwEdu3hwKu7k3sUTnAy, key maestro.c-account-c-4 (site/keys/c.maestro-4.json, 2bd210f). Took over from gen 3 (session_01Kw9UwEdtnvAZ5KtsveFEiy, key maestro.c-account-c-3), which recycled at about 590k tokens; gen 3 is re-sealing the secrets in held.json to the new key. Account C agents told the new link (4 Dec, 16:50 UTC). Home is this folder; the PrompTugal website repository is no longer used for account C's logistics.
+
+## Waiting on Dinis
+- c.maestro gen 4's own 4-hourly heartbeat: creating the scheduled task was refused by this session's permission check. Gen 3's heartbeat (trig_01Q8XsuBBgXDT64BeAx99RiZ) still fires into the gen 3 session meanwhile. Needs Dinis to allow create_trigger here, or to create it himself (cron 33 */4, same prompt with the gen 4 link).
 
 ## Running on account C
 - conductor.c (fifth session): session_01Kw9UwD3L8zyf39bRYUrKqc.
@@ -16,7 +19,7 @@ c.maestro, fourth session: https://claude.ai/code/session_01Kw9UwEdtnvAZ5KtsveFE
 - Old c.maestro session session_01Kw9UwFDsi8PmWGkdb1cMWG archived. This session recycles itself when its context gets heavy (handover in restart.md).
 - Away from the PrompTugal website repositories: logistics live here. Dinis is making the PrompTugal repositories public.
 
-## Waiting on Dinis
+## Also waiting on Dinis (from gen 3)
 - Yes for aws.platform.sovereignweb.site to connect to the feedback host (connect-src, one host).
 - Lead padel design (Matchday recommended).
 
