@@ -1,0 +1,42 @@
+{
+ "v": 1,
+ "block": "https://github.com/SovereignWebsite/Site__Agent__Decisions/blob/dev/site/factory/dinis-cruz/cl-8/blocks/2026-12-04__block-04.json",
+ "block_commit": "dd70274",
+ "by": "cl-8.maestro@dinis",
+ "session": "https://claude.ai/code/session_015gaHdcBLUVvLxR1NVuC3P6",
+ "at": "2026-12-04T02:58:53Z",
+ "signed": "by the signed commit that adds this file",
+ "dinis_at_source": {
+  "session": "https://claude.ai/code/session_015gaHdcBLUVvLxR1NVuC3P6",
+  "event_uuid": "79fc94c7-6c90-4385-89a5-28ffcdbd65ed",
+  "created_at": "2026-12-04T02:56:31Z",
+  "words": "So on the thing, if you need to ask me to go to a session, please give me the link. Although you should never ask me to go to a session before you have gone through the decisions. So in a way, what you should say here is that, look, the decisions have not been able to solve it. And that's when it comes to me. So we really need to streamline this process. So on the first repositories, it doesn't work for me to go to a session to do it. We have done this before. There's basically just need to figure out how it works, right? But we have done this, so there's documented."
+ },
+ "items": [
+  {
+   "id": "A",
+   "opinion": "agree",
+   "why": "Dinis points at a documented method he already said yes to (settings-rules, 24 Nov) and says going to sessions does not work for him. Permissions are on his list, so the record should rest on both: his 24 Nov yes and his 02:56:31Z words above, quoted at source."
+  },
+  {
+   "id": "B",
+   "opinion": "agree with conditions",
+   "why": "Two repositories is the narrowest set that unblocks the conductors (they manage their cells' repositories) and the AWS cell (every AWS agent needs Site__Platform__AWS). The width of an add_repo rule is the real risk and the mitigations are right.",
+   "conditions": [
+    "An agent attaches with push only repositories named in its brief or the setup map (setup-map.json needs), and reads everything else by clone (record read-by-clone). An attach outside that list is a flag for cl-8.observability and cl-8.security.",
+    "Test once before relying on it: the next restart of cl-8.aws.iam (from Site__Agent__AWS) attaches Site__Platform__AWS with push and records the result in now.md. If auto mode still refuses with the rule in place, stop and report; do not widen.",
+    "cl-8.factory and IaC as source_url: this conflicts with Dinis's rule that the agent repository is always the source_url (lesson 19, his words in cl-8.conductor.aws's session 3 Dec ~15:41), because the factory's area is in Site__Agent__Factory. Either a short IaC landing session whose only job is the merge, with its result written back to cl-8.factory's area by cl-8.factory, or an add_repo rule in Site__Agent__Factory instead. I prefer the landing session: it adds no new rule.",
+    "Expiry 11 Dec stands; cl-8.observability lists every attach it sees in its report until then."
+   ]
+  },
+  {
+   "id": "C",
+   "opinion": "agree with conditions",
+   "why": "A keeper who is not served by the rule commits it: that keeps 'no agent adds or widens a rule for itself'.",
+   "conditions": [
+    "For Site__Agent__Conductor the committer must not be a session started from that repository (every conductor is served by the rule). Name the keeper in the record; if there is none outside the conductors, use the fallback.",
+    "If the fallback is needed, cl-8.decisions sends Dinis one message with the ready file and the GitHub edit link for each file, saying decisions could not land it and why (Dinis, 02:56:31Z: links, and decisions first)."
+   ]
+  }
+ ]
+}
