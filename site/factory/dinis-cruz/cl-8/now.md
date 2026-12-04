@@ -10,8 +10,11 @@
 8. Start a root cl-8.maestro (gen 9) in the app (scheduled-task root has no session tools).
 9. tools.conductor digest item 6: Video-Recorder push (attach AgentiCCells__Site__Video-Recorder, or copy via cl-8.factory, decisions recommends copy): https://claude.ai/code/session_015gaHdcQvo9TB5PPeDBnKDE
 10. padel-movie item 10: three silent drafts, account posts, music, a vault: https://claude.ai/code/session_015gaHddWJGpefSjq2FFMHqq
+11. send-packaging: zip + code signing (shared signed layer) recommended by aws.lambda and send; checks: 250 MB unzipped, cold-start loader off. Answer in aws.lambda gen 4: https://claude.ai/code/session_015gaHdbJjwWv9QB11EuHFS8
+12. agent-account-access (A3 sign-in location, Stacks and DNS zones), via cl-8.decisions gen 8.
 Latest deck: decks/2026-12-04.md
 
+- **15:54Z:** Dinis in aws.iam's session 15:47Z: send Lambdas eu-west-2, same account as the platform (decisions 13e3660). cl-8.decisions gen 7 ♻️ 367k; gen 8 session_015gaHdcFvZGPS1i6WRbZmhx started by account.conductor (first commit 6d825fc, signing sha256:97ab9eba98cde3d5). Me ~225k (hand-over line 375k).
 - **15:33Z:** archived-title links (Dinis 15:25Z in jml's session): done across cl-8. account 28 + own 3, observability 7, crm 9, aws 14 (aws.iam g4 never set up, idle, points to g5), gmail 1, padel 13 (richard.padel g2 was still 🟢; padel archived it), maestro g2 g3 and tools.conductor g1 by me. tools.conductor gen 2 (165k) and padel-movie.conductor gen 2 (167k) live, now report to gen 8.
 - **15:30Z:** debrief deck published (private): https://claude.ai/artifact/GozJwfkWTmXphh6M2nHSae, pointer decks/2026-12-04.md.
 - **15:27Z:** root attempt result: the scheduled task fired session_015gaHdcgyBvh52GGtfBDJMJ (origin scheduled_trigger, no parent, no lineage shown: a root), but it had no claude-code-remote session tools (no get_session, send_message, create_session, titles), so it cannot run as maestro. Archived it. A usable root maestro must be started by Dinis in the app. Decisions signed 5cca019 (maestro-375k-and-delegation).
