@@ -1,9 +1,13 @@
-# Account C (cl-3) now (4 Dec 2026, 16:55 UTC)
+# Account C (cl-3) now (4 Dec 2026, 20:40 UTC)
 
 c.maestro gen 4: https://claude.ai/code/session_01Kw9UwEdu3hwKu7k3sUTnAy, key maestro.c-account-c-4 (site/keys/c.maestro-4.json, 2bd210f). Took over from gen 3 (session_01Kw9UwEdtnvAZ5KtsveFEiy, key maestro.c-account-c-3), which recycled at about 590k tokens; gen 3 re-sealed the secrets in held.json to the new key (e6eddd4); all six envelopes checked open by gen 4 at 16:58Z, held.json updated, c.maestro-3.json marked superseded. Account C agents told the new link (4 Dec, 16:50 UTC). Home is this folder; the PrompTugal website repository is no longer used for account C's logistics.
 
 ## Waiting on Dinis
 - c.maestro gen 4's own 4-hourly heartbeat: this session's permission check refused create_trigger. Gen 3 reported (16:37Z) that it made one for gen 4 and disabled its own; the scheduled-task list at 16:58Z shows neither: trig_01Q8XsuBBgXDT64BeAx99RiZ is still enabled and still fires into gen 3. Needs Dinis to allow create_trigger here, or to create it (cron 33 */4, gen 3's prompt with the gen 4 link).
+
+## Owed (from the 20:33 UTC heartbeat, relayed by gen 3)
+- Debrief deck for Dinis (his ask in account F's maestro session, 4 Dec ~15:15 UTC, relayed to every maestro in Site__Agent__Maestro__Claude__6 account-f/outbox/2026-12-04__to-all-maestros__debrief-decks-and-escalation.md): 12 to 18 visual, data-driven slides on where account C is, what has happened, objectives and waits on Dinis; link to go in decks/<date>.md here. Not yet made.
+- Escalation rule from the same note: when Dinis is in this session, mention in one line any other maestro's wait on him older than a day.
 
 ## Running on account C
 - conductor.c (fifth session): session_01Kw9UwD3L8zyf39bRYUrKqc.
