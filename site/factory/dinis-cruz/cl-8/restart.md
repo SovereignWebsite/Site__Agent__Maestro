@@ -64,3 +64,21 @@ Open:
 - Observability (Dinis asked 11:10Z; answer in now.md): cl-8.observability gen 2 key (digest item 7, Dinis); Site__Agent__GitHub now possible (cl-8.factory has IaC push, Dinis 11:08:15Z) but cl-8.factory's IaC key entry needs factory.b (outbox factory-b-keys-json.md; else item 11 for Dinis); estate dashboard on B waits on its repository: ask Dinis whether it moves to cl-8 (my answer offered a cl-8 estate conductor).
 - Media queue: CL8-M-001 waits for B's Mon 7 Dec reset.
 - Read account-b/outbox at every wake for b.maestro's answers.
+
+## Handover 2026-12-04T11:21Z (gen 3, session_015gaHdc5WjbPFDfv3Y5PQNZ, ~210k, written early) to gen 4
+
+Read: CLAUDE.md, now.md (newest first), questions.md, sessions.json, padel-move.md, outbox/2026-12-04__to-b-maestro__padel-move-confirmed.md.
+Key: gen 4 publishes site/keys/cl-8.maestro-4.json as its first commit (one file); gen 3's is cl-8.maestro-3.json (do not mark it superseded first: lesson 32).
+
+Conductors (all verified by me, keys checked with ssh-keygen against their own key files):
+1. cl-8.account.conductor gen 4 session_015gaHdcLuCbFVF89fH5VnSP (~153k; its agents factory ~232k, counsel ~221k, jml ~218k, abp ~205k near ♻️; it starts those).
+2. cl-8.aws.conductor gen 3 session_015gaHdeQDC5PR1nZiS9cSMY (key 27e4b46; owes a retired copy of gen 1's key, cl-8.decisions' gap). Cell paused.
+3. cl-8.crm.conductor gen 4 session_015gaHdc2ZP2gJ3QKeyGGoFA (key 4b05850).
+4. cl-8.gmail.conductor gen 2 session_015gaHddvrdqREsYqPwNbU5g (key e971cba).
+5. cl-8.tools.conductor gen 2 session_015gaHdcQvo9TB5PPeDBnKDE (~125k). Send cell words now a signed record: send-cell-words (Site__Agent__Decisions 0d275d3).
+6. cl-8.observability.conductor gen 3 session_015gaHdaPzvmaGBob3mqt8ui (~180k); item 7 may go via key-replacement-by-design (its call with decisions).
+7. cl-8.padel.conductor gen 4 session_015gaHdeYmtKmGjaKrq7DXeC (studio gen 2, hub gen 2, richard-keeper gen 2 started).
+8. cl-8.padel-movie.conductor gen 2 session_015gaHddWJGpefSjq2FFMHqq (asked to fix root site/index.html OG tags, eee3935).
+cl-8.decisions gen 4 session_015gaHdej5FnnKNiVs2KMuJf (~215k, hands over at 250k under cl-8.account.conductor).
+
+Open: richard-keeper gen 2 key fingerprint to pass to b.maestro (outbox padel-move-confirmed); b.padel.studio's late commits (16d5d79, ce9ef9d) to be confirmed stopped by b.maestro; media CL8-M-001 waits for B's Mon 7 Dec reset; Dinis's open items 7, 10, 11, block-04 and cl-8.security gen 3's questions sit with cl-8.decisions. Read account-b/outbox at every wake.
