@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-04T13:23Z",
+  "updated": "2026-12-04T13:28Z",
   "account": "cl-8",
   "sessions": [
     {
@@ -1131,6 +1131,21 @@
       "status": "set up 13:22Z: key 6b48203 and first commit c8e84d9 verified by cl-8.maestro gen 6 (signing sha256:0f0a61df58624ab3)",
       "started_by": "cl-8.maestro@dinis (gen 6)",
       "started_at": "2026-12-04T13:20Z",
+      "model": "claude-opus-5-5",
+      "repositories": [
+        "SovereignWebsite/Site__Agent__Conductor (home, push)"
+      ]
+    },
+    {
+      "id": "session_015gaHdehBtWCnuykqLcSiot",
+      "url": "https://claude.ai/code/session_015gaHdehBtWCnuykqLcSiot",
+      "title": "🟣 ▶️ 🧭 cl-8.send.conductor@dinis (gen 2)",
+      "agent": "cl-8.send.conductor@dinis",
+      "generation": 2,
+      "predecessor": "session_015gaHdau1wC43cgN1Ns3JUv",
+      "status": "started 13:28Z; gen 1 at ~310k, hand-over a57ca66",
+      "started_by": "cl-8.maestro@dinis (gen 6)",
+      "started_at": "2026-12-04T13:28Z",
       "model": "claude-opus-5-5",
       "repositories": [
         "SovereignWebsite/Site__Agent__Conductor (home, push)"
