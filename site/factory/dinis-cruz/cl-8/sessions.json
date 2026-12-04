@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-04T05:12Z",
+ "updated": "2026-12-04T05:14Z",
  "account": "cl-8",
  "sessions": [
   {
@@ -627,7 +627,7 @@
    "title": "cl-8.padel.conductor@dinis",
    "agent": "cl-8.padel.conductor@dinis",
    "generation": 1,
-   "status": "leaving at ~229k (gen 2 started early for the B padel move); archived by cl-8.maestro once pushed",
+   "status": "archived 05:14Z by cl-8.maestro (gen 2); vouched gen 2's key c6f7816 in 20d2628; nothing unpushed",
    "started_by": "cl-8.maestro@dinis (gen 2)",
    "started_at": "2026-12-04T04:37Z",
    "model": "claude-opus-5-5",
@@ -712,7 +712,7 @@
    "agent": "cl-8.padel.conductor@dinis",
    "generation": 2,
    "predecessor": "session_015gaHdaMqSy6JLNaA8gS4iW",
-   "status": "started 05:11Z; job: start cl-8 successors of account B's five padel agents",
+   "status": "setting up; key cl-8.padel.conductor-2 c6f7816 vouched by gen 1; waits on block-09 before starting B padel successors",
    "started_by": "cl-8.maestro@dinis (gen 2)",
    "started_at": "2026-12-04T05:11Z",
    "model": "claude-opus-5-5",
