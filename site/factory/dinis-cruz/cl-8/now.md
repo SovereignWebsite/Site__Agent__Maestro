@@ -1,5 +1,7 @@
 # cl-8.maestro: now (2026-12-04T02:14Z)
 
+- **Marks kept (Dinis, here):** "I think play should be working and hourglass should be sort of waiting for others. I think that makes sense." ▶️ working, ⏳ waiting on others; no change for any agent. Title cleared to 🟢 ⏳ 🎼 first.
+
 - **Four signed records (cl-8.decisions, Site__Agent__Decisions 67b5f1d), on Dinis in its session at 02:13:01Z:** "Yes, I agree with that V2 mode ... that site agent GitHub is very important ... You could just literally clone the public repos ... the onboarding for a new agent needs to replace by design the key of the previous agent ... And that cannot break the build."
   1. delegation-v2 in force.
   2. github-agent: cl-8.github@dinis, home Site__Agent__GitHub (new role, approved), in the estate cell. cl-8.factory asked to request the repository; cl-8.conductor.observability starts cl-8.github once it exists.
@@ -12,7 +14,7 @@
 
 - **Conductors manage their cells' repositories (Dinis, in cl-8.conductor.aws's session, relayed):** "I should not have to give a line on everyone because that doesn't scale. You should be able to, as a conductor, you should be able to tell them to do that. If not, you should go to the decisions. But literally, managing those repos is also one of your responsibilities as conductor." Also "every AWS agent here needs to have access to that repo, the site platform AWS", and names move from .A/.B/.C to account ids (cl-1, cl-2). cl-8.conductor.aws instructed cl-8.aws.iam to attach and asked cl-8.decisions for a record that a cl-8 conductor may instruct its cell's agents to attach repositories. Once signed, I add it to Site__Agent__Conductor CLAUDE.md and start prompts ("an agent takes repository instructions from its conductor"). Its note was stamped 02:14 UTC, ahead of my clock (02:11); time not copied.
 
-- **Title first (Dinis, in cl-8.jml's session, relayed, Site__Agent__JML 6be2034):** "as soon as, for example, I answered your questions, you should have changed the emoji straight away ... it's very key that the emojis are always up to date." Rule added to status.json (first rule), the page and CLAUDE.md; goes into every start prompt. Open for Dinis: he called the working mark "the little hourglass", but ⏳ is "waiting on an agent" and ▶️ is "working"; asked him whether to swap.
+- **Title first (Dinis, in cl-8.jml's session, relayed, Site__Agent__JML 6be2034):** "as soon as, for example, I answered your questions, you should have changed the emoji straight away ... it's very key that the emojis are always up to date." Rule added to status.json (first rule), the page and CLAUDE.md; goes into every start prompt. Answered: marks kept, ▶️ working and ⏳ waiting for others.
 
 - **Dinis answered cl-8.jml's four questions in its session (Site__Agent__JML d69330d):**
   1. cl-8's policy entries: managed by cl-8.jml or the ABP agent.
