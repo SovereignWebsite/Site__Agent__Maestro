@@ -1,0 +1,13 @@
+{
+  "about": "Secrets c.maestro (account C) holds sealed copies of, per secret-exchange.md step 4. Labels and paths only: never a value.",
+  "holder_key": "maestro.c-account-c-3 (encryption sha256:d0680c77a2d409cd)",
+  "updated": "2026-12-04T13:50Z",
+  "held": [
+    {"label": "account C feedback inbox vault f9jclgn6 (vault key, lanes, aws-platform append token)", "kind": "vault key and lane keys", "owner": "feedback.c@SovereignWebsite.dinis", "copies_held_by": ["feedback.c", "maestro.c-account-c-3"], "sealed_at": "SovereignWebsite/Site__Agent__Feedback site/factory/dinis-cruz/account-c/feedback.c/sealed/inbox-vault.json (ef916a8)", "checked_opens": "2026-12-04T13:48Z"},
+    {"label": "feedback.c private key backup", "kind": "agent key backup", "owner": "feedback.c@SovereignWebsite.dinis", "copies_held_by": ["feedback.c", "maestro.c-account-c-3"], "sealed_at": "SovereignWebsite/Site__Agent__Feedback site/factory/dinis-cruz/account-c/feedback.c/sealed/key-backup.json (ef916a8)", "checked_opens": "2026-12-04T13:48Z"},
+    {"label": "c.productions first lane and vaults l9bf0dri, unm905gx (retired)", "kind": "vault keys", "owner": "c.productions", "sealed_at": "PrompTugal/PrompTugal__News__Website__WebSumit-Edition board/team/maestro.c/sealed/c-productions-2026-11-28.sealed.json (60ceb0d67)", "checked_opens": "2026-12-01T11:05Z"},
+    {"label": "c.productions vaults a2tb8hpe, odt7m8oh", "kind": "vault keys", "owner": "c.productions", "sealed_at": "PrompTugal/PrompTugal__News__Website__WebSumit-Edition board/team/maestro.c/sealed/c-productions-2-2026-11-28.sealed.json (60ceb0d67)", "checked_opens": "2026-12-01T11:05Z"},
+    {"label": "instagram.c vault c0kmaggy", "kind": "vault key", "owner": "instagram.c", "sealed_at": "PrompTugal/PrompTugal__News__Website__WebSumit-Edition board/team/maestro.c/sealed/instagram-c0kmaggy-2026-11-28.sealed.json (60ceb0d67)", "checked_opens": "2026-12-01T11:05Z"},
+    {"label": "Agile video vault 5q2erx8p", "kind": "vault key", "owner": "c.productions-render (done)", "sealed_at": "PrompTugal/PrompTugal__News__Website__WebSumit-Edition board/team/maestro.c/sealed/render-5q2erx8p.sealed.json (60ceb0d67)", "checked_opens": "2026-12-01T11:05Z"}
+  ]
+}
