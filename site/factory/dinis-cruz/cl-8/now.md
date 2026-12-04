@@ -1,4 +1,6 @@
-# cl-8.maestro: now (2026-12-04T02:27Z)
+# cl-8.maestro: now (2026-12-04T02:28Z)
+
+- **Broker relay done (cl-8.conductor.aws, 9ebd508):** lambda, security and iam (3) have conversation.md and note-to-cl-8.md; cell paused; Site__Agent__Conductor cl-8/aws/broker.md records it. Answer to b.maestro: [outbox/2026-12-04__to-b-maestro__broker-received.md](outbox/2026-12-04__to-b-maestro__broker-received.md).
 
 - **cl-8.observability started** by cl-8.conductor.observability (session_015gaHdaHPKETBnJWtTqfZ2A, Site__Agent__Observability dev) on record session-reporter (890baff, block-03): cl-8's session reporter, state only. Added to sessions.json and the setup map.
 - **Newsroom old links, fix at the source (cl-8.decisions record 2026-12-04__newsroom-links-fix-at-source):** request to cl-6.website, which keeps PrompTugal__News__Website: [outbox/2026-12-04__to-cl-6-website__newsroom-old-links.md](outbox/2026-12-04__to-cl-6-website__newsroom-old-links.md). Asks for a 404.html or old-path map sending old /board/ paths to the WebSumit edition, or a frozen board/ folder; or a no. The 16 cancel-in-progress Pages workflows are a .github change, put to Dinis by cl-8.decisions.
