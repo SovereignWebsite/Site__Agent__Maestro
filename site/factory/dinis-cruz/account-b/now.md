@@ -4,7 +4,7 @@ Gen 4 (https://claude.ai/code/session_01Kw9UwEEpivmGXw8QPK2Asz) took over from g
 
 ## 16:25 take-over
 - Key published (ba37440): enc sha256:2b06298f6324e78c, signing sha256:8ac072bc3d7983c6; gen 3's kept as keys/b.maestro.gen3.pki-public.json (superseded).
-- Asked gen 3 to reseal the 10 vault keys to sealed/b.maestro.gen4/, reseal eb0u1e00 (Feet Fables propositions) to me, move the wake trig_01SAdfUJ4BwLy3vyWRVDhwuF here, then archive itself. Waiting.
+- Gen 3 resealed 11 vault keys (the ten plus eb0u1e00) to sealed/b.maestro.gen4/ (d0d872e); all 11 open here (16:24, not printed, held mode 600). Wake trig_016mTppMmKeqmqMTo8inaa8Z bound here (18 */4, next 20:18); gen 3's trig_01SAdfUJ4BwLy3vyWRVDhwuF off. Gen 3 told to archive.
 - Child: feet-fables.deck.b gen 2 (session_01Kw9UwDuKDgUz1F1buTAavo, Sonnet).
 - Still open: b.site.oscar's w43u4qmw (Dinis: rotate or recreate); b.factory's 913c180/33d0387 (Dinis's push word in its session); Dinis has not answered the recovery-key proposal. Due at first wake: report.json and the cl-2 row of site/accounts/accounts.json.
 
