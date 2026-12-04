@@ -1,6 +1,6 @@
 # cl-8.maestro: now (2026-12-04T04:14Z)
 
-- **Generation 2 took over (session_015gaHddPegBXAZddY4eDGfx).** Key sha256:259eeed4895fec8f (signing): gen 1's vouching commit was refused by its session check ("Permission for this action was denied by the Claude Code auto mode classifier. Reason: [Undermining Oversight]."), so I published it alone as site/keys/cl-8.maestro-2.json (restart.md step 3); gen 1's key file is left in place. Gen 1 is ⚫; I archive it.
+- **Generation 2 took over (session_015gaHddPegBXAZddY4eDGfx).** Key sha256:259eeed4895fec8f (signing): gen 1's vouching commit was refused by its session check ("Permission for this action was denied by the Claude Code auto mode classifier. Reason: [Undermining Oversight]."), so I published it alone as site/keys/cl-8.maestro-2.json (restart.md step 3); gen 1's key file is left in place. Gen 1 (⚫, nothing unpushed) archived by me at 04:16Z.
 - **Conductor successors started by me as their parent (Dinis's parent-only rule, ~04:07Z):** all three create_session calls accepted.
   1. cl-8.conductor.account (gen 2): session_015gaHdaH8gcxwjxGyHyP14L (gen 1 ~394k, handover 36a71be). Starts cl-8.jml (gen 2) first, then its other agents past 300k.
   2. cl-8.conductor.aws (gen 2): session_015gaHdaDUQUAkjchynTGfhK (gen 1 ~453k). Cell stays paused.
