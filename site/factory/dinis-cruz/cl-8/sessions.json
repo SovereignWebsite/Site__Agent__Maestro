@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-04T11:18Z",
+ "updated": "2026-12-04T11:19Z",
  "account": "cl-8",
  "sessions": [
   {
@@ -71,7 +71,7 @@
    "repositories": [
     "SovereignWebsite/Site__Agent__Conductor (home, push)"
    ],
-   "status": "started; setting up (key cl-8.conductor.crm-4)"
+   "status": "key 4b05850 (cl-8.conductor.crm-4.json) vouched by gen 3; setting up"
   },
   {
    "id": "session_015gaHdbEjbYSNAgsLpBkn5K",
@@ -767,11 +767,11 @@
   {
    "id": "session_015gaHdemNfmXNfF7UugFWYF",
    "url": "https://claude.ai/code/session_015gaHdemNfmXNfF7UugFWYF",
-   "title": "cl-8.crm.conductor@dinis (gen 3)",
+   "title": "⚫ [archived] cl-8.crm.conductor@dinis (gen 3), now cl-8.crm.conductor@dinis (gen 4)",
    "agent": "cl-8.crm.conductor@dinis",
    "generation": 3,
    "predecessor": "session_015gaHddpBJatmvaSUYJtvHE",
-   "status": "♻️ ~236k, hand-over 0bf29cb; gen 4 started 11:18Z; archive after it vouches and sets ⚫",
+   "status": "archived 11:19Z by cl-8.maestro (gen 3); vouched gen 4's key 4b05850 in 4260179 (verified against gen 4's key); ~286k, nothing unpushed",
    "started_by": "cl-8.maestro@dinis (gen 2)",
    "started_at": "2026-12-04T04:4xZ",
    "successor": "session_015gaHdc2ZP2gJ3QKeyGGoFA"
