@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-04T11:12Z",
+ "updated": "2026-12-04T11:13Z",
  "account": "cl-8",
  "sessions": [
   {
@@ -12,6 +12,21 @@
    ],
    "generation": 1,
    "successor": "session_015gaHddPegBXAZddY4eDGfx"
+  },
+  {
+   "id": "session_015gaHdc5WjbPFDfv3Y5PQNZ",
+   "url": "https://claude.ai/code/session_015gaHdc5WjbPFDfv3Y5PQNZ",
+   "title": "cl-8.maestro@dinis (gen 3)",
+   "agent": "cl-8.maestro@dinis",
+   "generation": 3,
+   "predecessor": "session_015gaHddPegBXAZddY4eDGfx",
+   "status": "started 11:12Z",
+   "started_by": "cl-8.maestro@dinis (gen 2)",
+   "started_at": "2026-12-04T11:12Z",
+   "model": "claude-opus-5-5",
+   "repositories": [
+    "SovereignWebsite/Site__Agent__Maestro (home, push)"
+   ]
   },
   {
    "id": "session_015gaHdbEjbYSNAgsLpBkn5K",
@@ -35,14 +50,14 @@
    "agent": "cl-8.maestro@dinis",
    "generation": 2,
    "predecessor": "session_015gaHdcBLUVvLxR1NVuC3P6",
-   "status": "active; continues past 300k at Dinis's word here ~04:36Z (\"we do on this session because this session has good capacity\")",
+   "status": "♻️ at ~560k; handover in restart.md 11:13Z; archived by gen 3",
    "started_by": "cl-8.maestro@dinis (gen 1)",
    "started_at": "2026-12-04T04:09:53Z",
    "model": "claude-opus-5-5",
    "repositories": [
     "SovereignWebsite/Site__Agent__Maestro (home, push)"
    ],
-   "successor": null
+   "successor": "session_015gaHdc5WjbPFDfv3Y5PQNZ"
   },
   {
    "id": "session_015gaHdaH8gcxwjxGyHyP14L",
