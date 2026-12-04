@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-04T11:35Z",
+  "updated": "2026-12-04T11:38Z",
   "account": "cl-8",
   "sessions": [
     {
@@ -941,13 +941,14 @@
       "agent": "cl-8.observability.conductor@dinis",
       "generation": 3,
       "predecessor": "session_015gaHde22wh7LCeAtrDpwwy",
-      "status": "key swapped in by gen 2 (c60e8a4, signing sha256:e70fa75e9659065d); setting up",
+      "status": "archived 11:38Z by cl-8.maestro (gen 4); item 11 carried in maestro gen 4 questions.md",
       "started_by": "cl-8.maestro@dinis (gen 2)",
       "started_at": "2026-12-04T05:46Z",
       "model": "claude-opus-5-5",
       "repositories": [
         "SovereignWebsite/Site__Agent__Conductor (home, push)"
-      ]
+      ],
+      "successor": "session_015gaHddsSWuW8HUvKop7ZFm"
     },
     {
       "id": "session_015gaHdejUZiaiKzifsJo8gc",
@@ -1037,7 +1038,7 @@
       "agent": "cl-8.observability.conductor@dinis",
       "generation": 4,
       "predecessor": "session_015gaHdaPzvmaGBob3mqt8ui",
-      "status": "started 11:30Z (gen 3 ♻️ ~240k, hand-over 44045e2)",
+      "status": "set up 11:33Z: key via gen 3 bcd69b3, signing sha256:5383d2ccb652c5fe; 5872e18 verified by cl-8.maestro gen 4",
       "started_by": "cl-8.maestro@dinis (gen 4)",
       "started_at": "2026-12-04T11:30Z",
       "model": "claude-opus-5-5",
