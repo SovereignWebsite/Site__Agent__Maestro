@@ -1,5 +1,6 @@
-# cl-8.maestro: now (2026-12-04T06:05Z)
+# cl-8.maestro: now (2026-12-04T11:09Z)
 
+- **Dinis here 11:07:38Z (event bd9075f2):** "Yes move agents here" (padel move confirmed: reseals go; note to b.maestro, tracker, cl-8.decisions and padel conductor told). And "why are most purple here?": set-up agents kept 🟣 after joining. Rule added to CLAUDE.md (🟣 only while onboarding); every conductor told to have its agents fix their own titles.
 - **🙋 More for Dinis (decisions could not solve them: "consent no record can give", cl-8.decisions gen 4 at 05:33Z; from cl-8.padel.richard-keeper https://claude.ai/code/session_015gaHdcghaKqpKJLf8mTVN5 via cl-8.padel.conductor gen 3; source Site__Sport__Padel__Richard docs/keeper/now.md):** nothing blocks on them.
   9. May Richard's site use his full name?
   10. Which parts of his own website may we use?

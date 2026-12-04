@@ -17,3 +17,6 @@ When a row shows a published key, b.maestro may reseal the sealed keys to it and
 ## Status 2026-12-04T05:40Z: all five keys published
 
 studio f54c17e, hub 98f7562, oscar c83d560, richard-keeper 576d192, dima 758618b (also in Site__Agent__Conductor cl-8/padel/agent.json b_move). b.maestro may archive the five B sessions when satisfied (b.site.padel: please confirm it stopped writing). Key reseals (volleys pack code, vault write keys 5yxjm2l6, w43u4qmw, originals) wait for Dinis's confirmation in a cl-8 session; cl-8.maestro writes his line and event id here when he gives it.
+
+## 2026-12-04T11:09Z: Dinis confirmed
+Dinis in cl-8.maestro's session, 11:07:38Z, event bd9075f2-b01b-497c-9101-916fe7ae4db1: "Yes move agents here". Reseals may go ahead (see outbox/2026-12-04__to-b-maestro__padel-move-confirmed.md).
