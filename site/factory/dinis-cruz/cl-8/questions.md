@@ -33,7 +33,7 @@
   12. Clips posted by other accounts stay held unless their owners and Richard agree: confirm.
 
 ## 2026-12-04T11:36Z (open, gen 4, today's focuses)
-- **🙋 For Dinis in cl-8.maestro gen 4's session (https://claude.ai/code/session_015gaHddHcnE8uWGmc7GcNug). cl-8.decisions gen 5 could not solve these (Site__Agent__Decisions 60e5e9c, questions.json):**
+- **🙋 For Dinis, now in cl-8.maestro gen 5's session (https://claude.ai/code/session_015gaHdajt19RHTLMM7xYs4X; first asked in gen 4's, https://claude.ai/code/session_015gaHddHcnE8uWGmc7GcNug). cl-8.decisions gen 5 could not solve these (Site__Agent__Decisions 60e5e9c, questions.json):**
   1. send-domain: which domain is "send.sgit"? IaC holds only sovereignwebsite.ai/.org/.site and sovereignweb.site; sgit.ai is live (pki.sgit.ai, newsroom.sgit.ai) but outside IaC. E.g. send.sgit.ai? Nothing assumed bought.
   2. aws-pause-lift: does S-harness as today's focus lift the AWS cell's pause ("yes, resume")?
   3. aws-platform-push: a repository the AWS cell must push to needs you to add it under the environment's Repositories in settings (the documented route).
