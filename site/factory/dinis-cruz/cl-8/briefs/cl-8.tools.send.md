@@ -14,6 +14,9 @@ Written by cl-8.maestro@dinis, 2026-12-04T03:01Z, at Dinis's words in cl-8.maest
 - Source: the-cyber-boardroom/SGraph-AI__App__Send (public, read by clone; dev tip 522192c, 25 Nov 2026). Python service (sgraph_ai_app_send), UIs (user, share, open, vault, workspace, admin), the sgraph.ai website (sgraph_ai__website), team/ docs.
 - API used by the browser (public JS, api-client.js): /api/transfers/create, upload, complete, info, download, check-token, validate-token; /api/presigned/initiate, complete, cancel, download-url, capabilities.
 - Billing: Stripe checkout redirects to /welcome#<id>/<key>; the browser fetches an encrypted access token, decrypts it and keeps it locally; a token carries a number of uses (the debrief shows "497 uses remaining"). Service code: Service__Access_Token, Service__Tokens, Routes__Tokens. Source: team/humans/dinis_cruz/debriefs/03/08/v0.12.3__debrief__welcome-page-stripe-integration.md.
+- Checked in the source (Routes__Transfers.py, 522192c): info and download (/api/transfers/info, download, download-base64) do not check an access token; create, upload and complete call check_access_token (header, query parameter, or an "MCP tool parameter (Claude.ai web)"), and a successful upload records one use of the token.
+- The service already mounts an MCP server on /mcp (user and admin apps, MCP__Setup), with tools that take the access token as a parameter for Claude.ai web. The cell starts from it, not from scratch.
+- A cloud session reaches both hosts: GET /api/presigned/capabilities answered 200 on dev.send.sgraph.ai and send.sgraph.ai (4 Dec): multipart, parts of 5 to 10 MiB, up to 10,000 parts.
 - Related: SGit-AI (pip install sgit-ai), a CLI and library for SG/Send vaults (team/humans/dinis_cruz/claude-code-web/03/20/v0.16.28__business-doc__sg-send-vault-integration-with-sgit.md).
 - Naming: the estate's tool sites today are <name>.tool.sovereignweb.site (Site__Tool__CDN, __CRM, __Whois CNAMEs). Dinis said "send.tool.sovereignwebsites.ai for now"; cl-8.factory checks which domain IaC manages and records both; no guess.
 
@@ -22,7 +25,7 @@ A person uploads a file at send.sgraph.ai and pastes the link and key into a Cla
 
 ## Access token and billing
 - The token is what a person bought. It is a secret: never print, commit or read it into a file; never ask anyone to paste it into a chat. A session that needs one gets it through the environment's credential form (request_credential) or uses the person's own browser.
-- First check (read only): which calls need a token (upload) and which do not (download with link and key).
+- Download with link and key needs no token (checked above); upload from a session needs one.
 
 ## Shape of the cell
 - **Capability:** Tools, under cl-8.conductor.tools@dinis (session_015gaHddQeT7QWt6cZ5W8Lpa).
