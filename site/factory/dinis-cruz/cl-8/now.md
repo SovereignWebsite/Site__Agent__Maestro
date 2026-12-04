@@ -6,7 +6,7 @@
   | asked | question | answered | seen |
   |---|---|---|---|
   | ~01:52 | work with decisions; yes to all four | 01:55 (four done or with decisions) | yes |
-  | ~02:00 | track questions; 📬 for unseen answers; ASCII maps | 02:01 (v4) | not yet |
+  | ~02:00 | track questions; 📬 for unseen answers; ASCII maps | 02:00 (v4) | not yet |
 
 - **Renamed:** cl-8.padel.site@dinis is now cl-8.richard.padel@dinis (Dinis in its session, ~01:59 UTC), session_015gaHdaNsTJTu8i8SdLaA4H; key site/keys/cl-8.richard.padel.json in Site__Sport__Padel__Richard.
 
