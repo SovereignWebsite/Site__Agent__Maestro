@@ -1,4 +1,5 @@
 # cl-8.maestro: now (2026-12-04T11:28Z)
+- **13:49Z:** started cl-8.maestro gen 7, session_015gaHdd8cYVGbL6zq3HK43A (https://claude.ai/code/session_015gaHdd8cYVGbL6zq3HK43A).
 - **13:49Z: ♻️ gen 6 at ~255k.** Started account.conductor gen 6 session_015gaHddctQDa6Tg9c1aVreK (gen 5 ~277k, 2443be7). Hand-over in restart.md (gen 6 section); starting maestro gen 7.
 - **13:46Z:** cl-8.decisions gen 7 started by account.conductor gen 5: session_015gaHdb97zuJAz9EFRaiFqT (gen 6 ~240k ♻️). Send decision requests to gen 7 once it reports set up. send.conductor gen 1 and aws.conductor gen 3 archived by me (13:30Z, 13:31Z).
 - **13:30Z:** send.conductor gen 2 verified (a7d831c, 3124086 good against site/keys/cl-8.send.conductor-2.json, which names its session). Gen 1 (~325k) archived once ⚫. Gen 2 filed send-home and send-site-push with cl-8.decisions.
