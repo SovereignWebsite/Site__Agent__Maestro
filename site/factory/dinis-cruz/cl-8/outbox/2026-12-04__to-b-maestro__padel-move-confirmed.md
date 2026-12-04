@@ -13,3 +13,9 @@ Signed record Site__Agent__Decisions 357bb33, records/2026-12-04__b-padel-move-c
 3. Nothing sealed goes in git, messages or files; no cl-8 agent handles another's private key.
 4. A holder that cannot reseal leaves it for Dinis.
 5. Then rotate, or Dinis records that he accepts not rotating.
+
+## Reseal notes from cl-8.padel.conductor gen 3 (11:11Z)
+1. cl-8.padel.hub holds no sealed item: reseal nothing to the hub.
+2. cl-8.padel.oscar target: site/keys/cl-8.padel.oscar.json (encrypt bundle sha256:b8d632320fea4f7e, signing sha256:5c7c0286c479711f). Items: the volleys pack code (held by b.padel.studio; reseal only if the pack is needed again, the clips are already in git); w43u4qmw, the Oscar site media write key (only in b.site.oscar's container; if that holder cannot reseal, it waits for Dinis to rekey or recreate); klxvkwfm has ended.
+3. cl-8.padel.dima is ready: site/keys/cl-8.padel.dima.json (signing sha256:0fdb9f97b3d67a1d).
+Still open: b.padel.studio and b.site.padel have stopped writing? Please confirm.
