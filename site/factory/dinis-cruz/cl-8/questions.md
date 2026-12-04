@@ -31,3 +31,11 @@
   10. Which parts of his own website may we use?
   11. Which public contact route?
   12. Clips posted by other accounts stay held unless their owners and Richard agree: confirm.
+
+## 2026-12-04T11:36Z (open, gen 4, today's focuses)
+- **🙋 For Dinis in cl-8.maestro gen 4's session (https://claude.ai/code/session_015gaHddHcnE8uWGmc7GcNug). cl-8.decisions gen 5 could not solve these (Site__Agent__Decisions 60e5e9c, questions.json):**
+  1. send-domain: which domain is "send.sgit"? IaC holds only sovereignwebsite.ai/.org/.site and sovereignweb.site; sgit.ai is live (pki.sgit.ai, newsroom.sgit.ai) but outside IaC. E.g. send.sgit.ai? Nothing assumed bought.
+  2. aws-pause-lift: does S-harness as today's focus lift the AWS cell's pause ("yes, resume")?
+  3. aws-platform-push: a repository the AWS cell must push to needs you to add it under the environment's Repositories in settings (the documented route).
+  4. Item 11 (asked in cl-8.observability.conductor gen 3's session, https://claude.ai/code/session_015gaHdaPzvmaGBob3mqt8ui): retire cl-8-factory-sovereignwebsite in IaC team/keys.json and set cl-8.factory's ABP session to session_015gaHdc359FhQu6j1UGGfvJ, then your merge. Blocks Site__Agent__GitHub and the CI collector.
+  Price for Send: none in your words; the newsroom's pay per use (newsroom.sgit.ai, "Liquid content needs water") is the likely "newspaper".
