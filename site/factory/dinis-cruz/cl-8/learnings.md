@@ -52,3 +52,5 @@
 32. Where a signer check reads only the short key name, the old session pushes its hand-over before the successor starts (cl-8.aws.conductor gen 2, lambda's bc90a52 refused).
 
 33. Start prompts must not set the Agent: trailer to the title name: signer checks (.github/ci/signers.mjs) match the trailer to the signing key's agent (e.g. cl-8.conductor.crm-4@dinis). Say "Agent: <the agent name in your key file>" and keep titles area-first (aws gen 3, gmail gen 2 and crm gen 4 all hit it, 4 Dec 11:20Z).
+
+34. list_events with kinds ["user"] still returns tool results and session records in "user" events; the human's typed words can be pages back. Save, parse (walk text fields, skip tool_result), page with before_id until found; quote the event id (gen 5, 4 Dec 12:00Z).
