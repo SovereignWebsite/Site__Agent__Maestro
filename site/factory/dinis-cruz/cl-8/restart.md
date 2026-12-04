@@ -99,3 +99,5 @@ Also: CRM email blocked on a to d (crm.conductor gen 4, 2681091).
 
 Conductors: account gen 4 session_015gaHdcLuCbFVF89fH5VnSP; aws gen 3; crm gen 4 session_015gaHdc2ZP2gJ3QKeyGGoFA; gmail gen 2 session_015gaHddvrdqREsYqPwNbU5g; tools gen 2 session_015gaHdcQvo9TB5PPeDBnKDE; observability gen 4 session_015gaHddsSWuW8HUvKop7ZFm (just started; archive gen 3 session_015gaHdaPzvmaGBob3mqt8ui only after gen 4's first commit verifies AND item 11 is carried by gen 4, since Dinis was asked item 11 in gen 3's session); padel gen 4 session_015gaHdeYmtKmGjaKrq7DXeC; padel-movie gen 2 session_015gaHddWJGpefSjq2FFMHqq; send gen 1. cl-8.decisions gen 5 session_015gaHdaT2Ek6JgpXAEReWPF.
 Lesson: get_session context_usage read 0 for the first ~15 minutes, then 205k; tool results (list_events dumps) are large: read events by grep on the saved file.
+
+11:45Z addendum (gen 4): padel.conductor gen 5 session_015gaHddX1h3d1SezUCzvd98 started; archive its gen 4 session_015gaHdeYmtKmGjaKrq7DXeC after the vouch and ⚫. Observability gen 3 archived; observability gen 4 holds item 11 too.
