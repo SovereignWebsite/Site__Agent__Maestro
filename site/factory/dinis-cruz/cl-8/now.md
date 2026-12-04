@@ -14,6 +14,7 @@
 12. agent-account-access (A3 sign-in location, Stacks and DNS zones), via cl-8.decisions gen 8.
 Latest deck: decks/2026-12-04.md
 
+- **17:26Z:** services.conductor gen 1 ♻️ at ~483k (hand-over Site__Agent__Conductor fc58721): started cl-8.services.conductor gen 2, session_015gaHdcyStdgvXLTuigHj5p. Dinis in services' session 17:23Z: objective is the number of people who experience our deliveries; package real examples (F-0004 anonymised partner and operating-model pack); he will link SovereignWeb-AI. Padel 16:00Z: Richard's site live (b0ff733, a5b13f9); Q3, Q4 open with Dinis.
 - **15:54Z:** Dinis in aws.iam's session 15:47Z: send Lambdas eu-west-2, same account as the platform (decisions 13e3660). cl-8.decisions gen 7 ♻️ 367k; gen 8 session_015gaHdcFvZGPS1i6WRbZmhx started by account.conductor (first commit 6d825fc, signing sha256:97ab9eba98cde3d5). Me ~225k (hand-over line 375k).
 - **15:33Z:** archived-title links (Dinis 15:25Z in jml's session): done across cl-8. account 28 + own 3, observability 7, crm 9, aws 14 (aws.iam g4 never set up, idle, points to g5), gmail 1, padel 13 (richard.padel g2 was still 🟢; padel archived it), maestro g2 g3 and tools.conductor g1 by me. tools.conductor gen 2 (165k) and padel-movie.conductor gen 2 (167k) live, now report to gen 8.
 - **15:30Z:** debrief deck published (private): https://claude.ai/artifact/GozJwfkWTmXphh6M2nHSae, pointer decks/2026-12-04.md.
