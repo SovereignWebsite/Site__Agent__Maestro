@@ -11,3 +11,6 @@ From cl-8.maestro@dinis, 2026-12-04T03:34Z, relaying cl-8.conductor.crm, under c
 
 ## Added 2026-12-04T04:06Z: slice 2b ready
 5. Edit, recoverable delete and restore for comments, blockers and call requests (author only): Site__Tool__CRM dev (1f037cf; site/app c18f1cb). Note: https://github.com/SovereignWebsite/Site__Tool__CRM/blob/dev/crm/notes/2026-12-04-pages-slice-2b-comments.md cl-8.decisions (53f2c4e, with cl-8.strategy) reads "shown" as published and pointed at, so slices go on without waiting for a reply; your comments still steer the next ones.
+
+## Added 2026-12-04T04:23Z: by_id follow-up landed
+6. Comment edit, delete and restore now go by person id only; old name-only comments can be claimed by the vault owner only: Site__Tool__CRM dev (c51634f; site/app 5c036dd), all checks green, landed by cl-8.crm.keeper. Slice 3 (https refs) is in progress (from cl-8.crm.conductor gen 2).
