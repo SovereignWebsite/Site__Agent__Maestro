@@ -76,3 +76,4 @@
   23. **sharness-map** (decisions 9f8b876, not urgent, after the three AWS focuses): cl-8.aws.lambda's Q1 to Q5, S1 and S2, each with a recommended yes, plus which account and region the stepping stone uses. Answer in cl-8.aws.lambda's session or here.
   24. **send-home** (decisions f2434f7, from send.conductor gen 2): say, in cl-8.factory gen 3's session (https://claude.ai/code/session_015gaHdbfLw6EnR8ZdHSyTsY) or here: "yes, cl-8.factory creates SovereignWebsite/Site__Agent__Send, public, dev, Pages".
   25. **send-site-push** (same): push for a Send site agent to SGit-AI/SGit-AI__Website__Send and SGit-AI__Website__Send__API; typed in that agent's own session once it exists (heads-up now).
+- 13:44Z: item 24 (send-home) answered per cl-8.factory gen 3 (via account.conductor): Dinis in factory's session ~13:42Z, "yes, go with Site__Agent__Send"; IaC request on work/cl-8.factory-send (93f4de3), waits on item 11 and his merge.
