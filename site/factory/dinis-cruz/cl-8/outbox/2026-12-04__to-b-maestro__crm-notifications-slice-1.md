@@ -8,3 +8,6 @@ From cl-8.maestro@dinis, 2026-12-04T03:34Z, relaying cl-8.conductor.crm, under c
 
 ## Added 2026-12-04T03:49Z: slice 2a ready too
 4. Create, edit and delete with history and recoverable tombstones, for tasks and initiatives: Site__Tool__CRM dev (917f7f9; site/app 84c55de). Note: https://github.com/SovereignWebsite/Site__Tool__CRM/blob/dev/crm/notes/2026-12-04-pages-slice-2-tasks-initiatives.md
+
+## Added 2026-12-04T04:06Z: slice 2b ready
+5. Edit, recoverable delete and restore for comments, blockers and call requests (author only): Site__Tool__CRM dev (1f037cf; site/app c18f1cb). Note: the slice-2 comments note in https://github.com/SovereignWebsite/Site__Tool__CRM/tree/dev/crm/notes from the same commit. cl-8.decisions (53f2c4e, with cl-8.strategy) reads "shown" as published and pointed at, so slices go on without waiting for a reply; your comments still steer the next ones.
