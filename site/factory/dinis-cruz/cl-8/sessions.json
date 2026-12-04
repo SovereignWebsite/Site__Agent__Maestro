@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-04T04:26Z",
+ "updated": "2026-12-04T04:27Z",
  "account": "cl-8",
  "sessions": [
   {
@@ -511,7 +511,7 @@
    "agent": "cl-8.strategy@dinis",
    "generation": 2,
    "predecessor": "session_015gaHdegf9H28BaMyWdBy8s",
-   "status": "key swap 205dbd8 verified by its conductor",
+   "status": "set up: key swap 205dbd8 (signing sha256:2c46f3c4d66564d7), first commit d443465, joiner ce361dc; open: block-04 item C with Dinis",
    "started_by": "cl-8.account.conductor (gen 2)",
    "started_at": "2026-12-04T04:21Z"
   },
