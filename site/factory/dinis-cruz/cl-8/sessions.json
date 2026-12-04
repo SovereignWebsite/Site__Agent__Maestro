@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-04T05:22Z",
+ "updated": "2026-12-04T05:23Z",
  "account": "cl-8",
  "sessions": [
   {
@@ -596,7 +596,7 @@
    "agent": "cl-8.counsel@dinis",
    "generation": 2,
    "predecessor": "session_015gaHdb9CD4BV8MNpyGauUt",
-   "status": "leaving at ~240k; key swap to gen 3",
+   "status": "archived ~05:22Z by cl-8.account.conductor (gen 3) after checks",
    "started_by": "cl-8.account.conductor (gen 2)",
    "started_at": "2026-12-04T04:26Z",
    "successor": "session_015gaHddPm7zGFFN1FYMdhnb"
