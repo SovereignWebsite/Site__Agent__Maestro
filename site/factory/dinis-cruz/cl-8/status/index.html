@@ -67,9 +67,23 @@ footer{margin-top:3rem;padding-top:1rem;border-top:1px solid var(--line);font-si
 <div class="wrap"><table><thead><tr><th scope="col">Mark</th><th scope="col">Means</th><th scope="col">Dinis does</th><th scope="col">The parent does</th><th scope="col">The agent does</th></tr></thead><tbody>
 <tr><th scope="row"><span class="m">📬</span> answer waiting</th><td>Only while there is an answer to a question Dinis asked in this session that he has not seen or not acknowledged. Never for status updates, reports or replies to instructions.</td><td>Open the session and read the answer (also in its now.md or answers/).</td><td>Nothing; it does not answer for the child.</td><td>Set 📬 only in the turn that answers a question of Dinis&#x27;s. Clear it at his next message in this session (seen or acknowledged), and in any turn where no such answer is open. Track each question in now.md (asked, answered, seen). Draw the answer as ASCII art when it has structure.</td></tr>
 </tbody></table></div>
-<pre>  Dinis asks ──► agent answers ──► title gets 📬 ──► Dinis reads (next message) ──► 📬 cleared
-                     │
-                     └─ answer has structure? ──► ASCII map in the answer</pre>
+<pre>Dinis asks
+  |
+  v
+agent answers
+  |
+  +- structure?
+  |   yes: ASCII map,
+  |   30 wide, top down
+  v
+title gets 📬
+  |
+  v
+Dinis writes again
+  |
+  v
+📬 cleared</pre>
+<p>ASCII maps for Dinis are at most 30 characters wide, drawn top to bottom, with no side-by-side columns, so they read on his phone (Dinis, ~02:07 UTC 4 Dec, in cl-8.decisions&#x27; session, with an iPhone screenshot: &quot;this way you present above doesn&#x27;t really work because look at how it&#x27;s represented here on my iPhone&quot;).</p>
 <h2>Rules</h2>
 <ul><li>Each agent sets only its own title, with set_session_title on its own session id, in the same turn its health or activity changes.</li><li>Health (colour) answers &quot;is it in good order, and does Dinis need to look?&quot;. Activity (shape) answers &quot;what is it doing?&quot;. 🟡 🙋 is an agent waiting for Dinis&#x27;s decision in the normal flow; 🔴 ⏸️ is a broken agent that has stopped.</li><li>🙋 means Dinis must act IN THIS SESSION, and goes with 🟡 (or 🔴 if serious). A question that waits in another session makes this one ⏳ with its own health, not 🙋.</li><li>v3, 3 Dec 2026 ~18:56 UTC: 🟡 added for needs-Dinis in the normal flow; 🔴 kept for stuck for a while or a serious block. Dinis Cruz in cl-8.conductor.crm&#x27;s session (read at source by cl-8.maestro): &quot;so 🟢 🙋 is not that easy to see, can you try with a different color&quot; and &quot;maybe not red when it is part of the normal flow, and we leave the red for when they are stuck for a while or there is a serious block&quot;.</li><li>Every change is also written in now.md with the reason, so title and file agree.</li><li>A parent checks a child&#x27;s title against its now.md; it does not set the child&#x27;s title.</li><li>Start prompts say: &quot;you may set your own session title (only your own)&quot;.</li></ul>
 <h2>Where this comes from</h2>

@@ -10,7 +10,8 @@
   "Every change is also written in now.md with the reason, so title and file agree.",
   "A parent checks a child's title against its now.md; it does not set the child's title.",
   "Start prompts say: \"you may set your own session title (only your own)\".",
-  "📬 is optional and sits between activity and role. It shows only while an answer to a question Dinis asked in this session is unseen or unacknowledged; set when the answer is given, cleared at his next message there. Never for status updates or replies to instructions. Answers with structure carry an ASCII-art map."
+  "📬 is optional and sits between activity and role. It shows only while an answer to a question Dinis asked in this session is unseen or unacknowledged; set when the answer is given, cleared at his next message there. Never for status updates or replies to instructions. Answers with structure carry an ASCII-art map.",
+  "ASCII maps for Dinis are at most 30 characters wide, drawn top to bottom, with no side-by-side columns, so they read on his phone (Dinis, ~02:07 UTC 4 Dec, in cl-8.decisions' session, with an iPhone screenshot: \"this way you present above doesn't really work because look at how it's represented here on my iPhone\")."
  ],
  "health": [
   {

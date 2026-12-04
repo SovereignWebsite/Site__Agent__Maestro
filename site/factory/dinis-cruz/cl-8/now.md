@@ -1,4 +1,9 @@
-# cl-8.maestro: now (2026-12-04T02:05Z)
+# cl-8.maestro: now (2026-12-04T02:06Z)
+
+- **ASCII at most 30 wide (Dinis in cl-8.decisions' session, ~02:07 UTC, read there by it):** "this way you present above doesn't really work because look at how it's represented here on my iPhone". Rule: maps for Dinis at most 30 characters wide, top to bottom, no side-by-side columns. Added to status.json, the page (its own map redrawn) and CLAUDE.md; sent on. My two wide maps at 02:00 and 02:03 broke it; lesson 25.
+- **Strategy:** five links unlinked (bec06dd, record b856361), but Pages stays red: the same dead strategy.d/ URL is in five more account D pages that CI never named (quality.mjs reports each URL once). cl-8.decisions asked to extend the record. For maestros: grep for the dead URL, not only the page CI names.
+- **cl-8.factory:** Lambda cells done (IaC 03bb6d2: Org, DNS and Checks success; four repositories and CNAMEs verified; cl-8.aws.lambda told).
+- **cl-8.jml:** titles v4 in joiner, leaver and account-check (f25f638, 0107723); lesson: run jml.sh after the commit it reports on.
 
 - **📬 narrowed (Dinis, here, ~02:05 UTC):** "And note that little mailbox should only show if you actually have an answer that I have not seen or have not acknowledged." 📬 only while an answer to his question is unseen or unacknowledged; never for status or replies to instructions. status.json, page and CLAUDE.md rule updated; sent on. My title now 🟢 ⏳ 🎼 (no answer open).
 
