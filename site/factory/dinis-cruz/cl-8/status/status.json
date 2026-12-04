@@ -5,6 +5,7 @@
  "format": "<health> <activity> [📬] <role> <name>, e.g. \"🟢 💤 📬 🎼 cl-8.maestro@dinis\"; 📬 only while an answer to Dinis is unseen; a successor keeps its number: \"🟢 ▶️ 🛠️ cl-8.aws.iam@dinis (3)\"",
  "rules": [
   "Title first: when Dinis writes in a session, the agent's first action is to update its own title (clear 🙋 or 📬, set ▶️) before anything else; titles are always current. (Dinis, in cl-8.jml's session, 4 Dec: \"as soon as, for example, I answered your questions, you should have changed the emoji straight away ... it's very key that the emojis are always up to date.\") Confirmed: \"Also very importantly, the whole feedback loop that as soon as the agent processes it, you should change correct, like you just did now. That's very important.\" (Dinis, 4 Dec ~02:15 UTC, in cl-8.maestro's session)",
+  "Before 🙋: an agent asks Dinis only after cl-8.decisions has tried and could not solve it, says so, and gives the full link of every session he must open. \"if you need to ask me to go to a session, please give me the link. Although you should never ask me to go to a session before you have gone through the decisions. So in a way, what you should say here is that, look, the decisions have not been able to solve it. And that's when it comes to me.\" (Dinis Cruz, 4 Dec 2026 ~02:56 UTC, in cl-8.maestro's session)",
   "Each agent sets only its own title, with set_session_title on its own session id, in the same turn its health or activity changes.",
   "Health (colour) answers \"is it in good order, and does Dinis need to look?\". Activity (shape) answers \"what is it doing?\". 🟡 🙋 is an agent waiting for Dinis's decision in the normal flow; 🔴 ⏸️ is a broken agent that has stopped.",
   "🙋 means Dinis must act IN THIS SESSION, and goes with 🟡 (or 🔴 if serious). A question that waits in another session makes this one ⏳ with its own health, not 🙋.",
@@ -157,5 +158,5 @@
    "agent": "Set 📬 only in the turn that answers a question of Dinis's. Clear it at his next message in this session (seen or acknowledged), and in any turn where no such answer is open. Track each question in now.md (asked, answered, seen). When the answer has structure, map it as plain numbered lines or a short indented list that wraps; never a code block."
   }
  ],
- "updated": "2026-12-04T02:30Z"
+ "updated": "2026-12-04T02:57Z"
 }

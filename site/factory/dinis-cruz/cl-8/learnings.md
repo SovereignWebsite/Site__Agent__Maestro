@@ -45,3 +45,5 @@
 28. Reading a repository needs no attach: all are public, so clone to read and attach only to push (record 2026-12-04__read-by-clone). Most refused attaches this week were reads.
 
 29. A long pass with Dinis in one account's session can leave the cell that owns the work unaware (the AWS broker, drafts 2 to 5). At every wake, read the commits of the agents under me and of agents on other accounts working on my cells' topics, and relay what has not reached the cell.
+
+30. Never ask Dinis to go to a session before cl-8.decisions has tried; when it reaches him, say decisions could not solve it and give the session link. I asked him "1 or 2" and to visit cl-8.factory without either. And look for the documented route first: second-repository access was settled on 24 Nov (record settings-rules: narrow .claude/settings.json allow rules drafted by decisions), and lesson 13 shows the start-from-agent-repository path working.
