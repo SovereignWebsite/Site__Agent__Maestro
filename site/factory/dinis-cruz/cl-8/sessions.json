@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-04T03:04Z",
+ "updated": "2026-12-04T03:06Z",
  "account": "cl-8",
  "sessions": [
   {
@@ -349,6 +349,12 @@
    "repositories": [
     "SovereignWebsite/Site__Agent__Observability (source_url)"
    ]
+  },
+  {
+   "id": "session_015gaHdbzyeJ1J3BfM2un89t",
+   "url": "https://claude.ai/code/session_015gaHdbzyeJ1J3BfM2un89t",
+   "agent": "cl-8.decisions@dinis (successor)",
+   "status": "took over from session_015gaHdcsm5cEHeD8hpajT8B (record no-auto-compaction; Site__Agent__Decisions ab42589). Route all cl-8.decisions messages here."
   }
  ],
  "scheduled_tasks": []
