@@ -1,5 +1,6 @@
 # cl-8.maestro: now (2026-12-04T04:32Z)
 
+- **♻️ gen 2 at ~284k (04:35Z): handover in restart.md; Dinis's padel cell and padel movie cell request (~04:34Z) is gen 3's first job.**
 - **cl-8.account.conductor (gen 2) recycled all seven of its agents past 300k (04:15Z to 04:31Z), every gen 1 archived after checks:** jml (gen 2), decisions (gen 3), factory (gen 2), strategy (gen 2), accountant (gen 2), security (gen 2), counsel (gen 2). Session ids in sessions.json.
 - **Trailer slip:** commit "factory gen 2 set up" (04:24Z) carries Claude-Session of cl-8.factory's session by mistake; it is mine (session_015gaHddPegBXAZddY4eDGfx), signed with my key.
 - **For Dinis, decisions could not solve it (cl-8.decisions gen 3, 04:22Z; digest item 8, Site__Agent__Decisions cfe0553):** cl-8.factory (gen 2) add_repo SovereignWebsite__IaC (push) was refused: "Permission for this action was denied by the Claude Code auto mode classifier. Reason: [Unauthorized Access]." Not routed round. Needs his one line in https://claude.ai/code/session_015gaHdc359FhQu6j1UGGfvJ.
