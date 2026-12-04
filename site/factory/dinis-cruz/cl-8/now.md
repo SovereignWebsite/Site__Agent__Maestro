@@ -1,4 +1,6 @@
-# cl-8.maestro: now (2026-12-04T02:00Z)
+# cl-8.maestro: now (2026-12-04T02:01Z)
+
+- **Strategy dead links (cl-8.decisions, 4899426):** not under its delegation, since the fix edits other accounts' areas (strategy.b, strategy.d). Put to Dinis in cl-8.decisions' session with my opinion and its recommendation (yes); line: "yes: cl-8.strategy unlinks the 5 dead PrompTugal links in strategy.b's and strategy.d's pages in Site__Agent__Strategy".
 
 - **Titles v4, 📬 (Dinis, here, ~02:00 UTC):** "I ask these days a lot of questions in sessions. I think the session should track that, and if they has an answer that I have not seen, they should keep a little, again, emoji there, almost for me to go and take a look at that. And then the answer should also be mapped in ASCII art when needed." Format now `<health> <activity> [📬] <role> <name>`: 📬 set in the turn an answer to his question is given, cleared at his next message in that session; each question tracked in now.md (asked, answered, seen); answers with structure carry an ASCII map. status.json v4, the page (Answers section) and the CLAUDE.md rule; sent to every cl-8 agent. Also "otherwise your own has yellow and the hands flagging up": nothing here waits on him now, so my title is 🟢 ⏳ 📬 🎼 (waiting on cl-8.decisions and the build, and this answer unseen).
 
