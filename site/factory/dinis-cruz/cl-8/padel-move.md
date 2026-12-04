@@ -6,9 +6,9 @@ Parent on cl-8: cl-8.padel.conductor@dinis (gen 2), session_015gaHdeXpKwvfzkyhoD
 
 | B agent | Hand-over | cl-8 successor | Session | Key published |
 |---|---|---|---|---|
-| b.padel.studio | Site__Sport__Padel 7126867 | cl-8.padel.studio@dinis (gen 1) | session_015gaHddPGrMTExWQgNhgP6Q (05:18Z) | (pending) |
-| b.site.padel | Site__Sport__Padel 802f489 | (pending) | | |
-| b.site.oscar | Site__Sport__Padel__Oscar 79e8ca1 | (pending) | | |
+| b.padel.studio | Site__Sport__Padel 7126867 | cl-8.padel.studio@dinis (gen 1) | session_015gaHddPGrMTExWQgNhgP6Q (05:18Z) | yes: Site__Sport__Padel f54c17e (site/keys/cl-8.padel.studio.json), signing sha256:dfb9ea1909e4c246, bundle sha256:3b6851fc45dd984e; take-over confirmed (joiner a5debf3). b.padel.studio may stop writing; b.maestro may archive it once it sees the first commit verify. Reseals wait for Dinis. |
+| b.site.padel | Site__Sport__Padel 802f489 | (waits on block-10: studio and hub sharing the repository) | | |
+| b.site.oscar | Site__Sport__Padel__Oscar 79e8ca1 | cl-8.padel.oscar@dinis (gen 1) | session_015gaHddrXwTbavVx4cHCebA (05:23Z) | (pending) |
 | richard.b | Site__Sport__Padel__Richard d1ab4e6 | (pending; cl-8.richard.padel already works there) | | |
 | dima.b | Site__Sport__Padel__Dima 2b14c68 | (pending) | | |
 
