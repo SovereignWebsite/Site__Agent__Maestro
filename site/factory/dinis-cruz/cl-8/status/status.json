@@ -10,8 +10,8 @@
   "Every change is also written in now.md with the reason, so title and file agree.",
   "A parent checks a child's title against its now.md; it does not set the child's title.",
   "Start prompts say: \"you may set your own session title (only your own)\".",
-  "📬 is optional and sits between activity and role. It shows only while an answer to a question Dinis asked in this session is unseen or unacknowledged; set when the answer is given, cleared at his next message there. Never for status updates or replies to instructions. Answers with structure carry an ASCII-art map.",
-  "ASCII maps for Dinis are at most 30 characters wide, drawn top to bottom, with no side-by-side columns, so they read on his phone (Dinis, ~02:07 UTC 4 Dec, in cl-8.decisions' session, with an iPhone screenshot: \"this way you present above doesn't really work because look at how it's represented here on my iPhone\")."
+  "📬 is optional and sits between activity and role. It shows only while an answer to a question Dinis asked in this session is unseen or unacknowledged; set when the answer is given, cleared at his next message there. Never for status updates or replies to instructions. Answers with structure carry a map as plain numbered lines (no code blocks).",
+  "No code blocks in answers to Dinis: on his phone a code block neither wraps nor scrolls and its right side is lost. Maps are plain numbered lines or short indented lists that wrap. (Dinis, 4 Dec, in cl-8.decisions' session, with iPhone screenshots: \"this way you present above doesn't really work because look at how it's represented here on my iPhone\" and \"the way the pre works is not very friendly here in the iPhone\".)"
  ],
  "health": [
   {
@@ -151,7 +151,7 @@
    "means": "Only while there is an answer to a question Dinis asked in this session that he has not seen or not acknowledged. Never for status updates, reports or replies to instructions.",
    "dinis": "Open the session and read the answer (also in its now.md or answers/).",
    "parent": "Nothing; it does not answer for the child.",
-   "agent": "Set 📬 only in the turn that answers a question of Dinis's. Clear it at his next message in this session (seen or acknowledged), and in any turn where no such answer is open. Track each question in now.md (asked, answered, seen). Draw the answer as ASCII art when it has structure."
+   "agent": "Set 📬 only in the turn that answers a question of Dinis's. Clear it at his next message in this session (seen or acknowledged), and in any turn where no such answer is open. Track each question in now.md (asked, answered, seen). When the answer has structure, map it as plain numbered lines or a short indented list that wraps; never a code block."
   }
  ]
 }

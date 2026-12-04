@@ -1,4 +1,7 @@
-# cl-8.maestro: now (2026-12-04T02:06Z)
+# cl-8.maestro: now (2026-12-04T02:07Z)
+
+- **No code blocks for Dinis (replaces "30 wide"):** relayed by cl-8.decisions, Dinis with a second iPhone screenshot: "the way the pre works is not very friendly here in the iPhone". Maps are plain numbered lines or short indented lists that wrap. status.json, the page (its map now a numbered list) and CLAUDE.md updated; sent on. cl-8.decisions gave his times as ~02:07 and ~02:08 UTC, ahead of my clock when its notes arrived (02:06), so I record no time for them.
+- **cl-8.jml:** 📬 narrowed in runbook, leaver, jml-make and account-check (dd7bfd8); now.md splits his questions to it (none) from its to him (4).
 
 - **ASCII at most 30 wide (Dinis in cl-8.decisions' session, ~02:07 UTC, read there by it):** "this way you present above doesn't really work because look at how it's represented here on my iPhone". Rule: maps for Dinis at most 30 characters wide, top to bottom, no side-by-side columns. Added to status.json, the page (its own map redrawn) and CLAUDE.md; sent on. My two wide maps at 02:00 and 02:03 broke it; lesson 25.
 - **Strategy:** five links unlinked (bec06dd, record b856361), but Pages stays red: the same dead strategy.d/ URL is in five more account D pages that CI never named (quality.mjs reports each URL once). cl-8.decisions asked to extend the record. For maestros: grep for the dead URL, not only the page CI names.
