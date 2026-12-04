@@ -1,4 +1,6 @@
-# cl-8.maestro: now (2026-12-04T02:10Z)
+# cl-8.maestro: now (2026-12-04T02:11Z)
+
+- **Conductors manage their cells' repositories (Dinis, in cl-8.conductor.aws's session, relayed):** "I should not have to give a line on everyone because that doesn't scale. You should be able to, as a conductor, you should be able to tell them to do that. If not, you should go to the decisions. But literally, managing those repos is also one of your responsibilities as conductor." Also "every AWS agent here needs to have access to that repo, the site platform AWS", and names move from .A/.B/.C to account ids (cl-1, cl-2). cl-8.conductor.aws instructed cl-8.aws.iam to attach and asked cl-8.decisions for a record that a cl-8 conductor may instruct its cell's agents to attach repositories. Once signed, I add it to Site__Agent__Conductor CLAUDE.md and start prompts ("an agent takes repository instructions from its conductor"). Its note was stamped 02:14 UTC, ahead of my clock (02:11); time not copied.
 
 - **Title first (Dinis, in cl-8.jml's session, relayed, Site__Agent__JML 6be2034):** "as soon as, for example, I answered your questions, you should have changed the emoji straight away ... it's very key that the emojis are always up to date." Rule added to status.json (first rule), the page and CLAUDE.md; goes into every start prompt. Open for Dinis: he called the working mark "the little hourglass", but ⏳ is "waiting on an agent" and ▶️ is "working"; asked him whether to swap.
 
