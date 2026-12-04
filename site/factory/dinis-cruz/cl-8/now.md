@@ -1,4 +1,6 @@
-# cl-8.maestro: now (2026-12-04T02:14Z)
+# cl-8.maestro: now (2026-12-04T02:15Z)
+
+- **Feedback loop (Dinis, here):** "Also very importantly, the whole feedback loop that as soon as the agent processes it, you should change correct, like you just did now. That's very important." (Dinis, 4 Dec ~02:15 UTC, in cl-8.maestro's session) The title-first rule now quotes it (status.json, page, CLAUDE.md); sent to every agent I started.
 
 - **Marks kept (Dinis, here):** "I think play should be working and hourglass should be sort of waiting for others. I think that makes sense." ▶️ working, ⏳ waiting on others; no change for any agent. Title cleared to 🟢 ⏳ 🎼 first.
 

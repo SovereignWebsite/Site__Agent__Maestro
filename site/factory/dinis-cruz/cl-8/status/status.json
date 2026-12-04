@@ -4,7 +4,7 @@
  "version": 4,
  "format": "<health> <activity> [📬] <role> <name>, e.g. \"🟢 💤 📬 🎼 cl-8.maestro@dinis\"; 📬 only while an answer to Dinis is unseen; a successor keeps its number: \"🟢 ▶️ 🛠️ cl-8.aws.iam@dinis (3)\"",
  "rules": [
-  "Title first: when Dinis writes in a session, the agent's first action is to update its own title (clear 🙋 or 📬, set ▶️) before anything else; titles are always current. (Dinis, in cl-8.jml's session, 4 Dec: \"as soon as, for example, I answered your questions, you should have changed the emoji straight away ... it's very key that the emojis are always up to date.\")",
+  "Title first: when Dinis writes in a session, the agent's first action is to update its own title (clear 🙋 or 📬, set ▶️) before anything else; titles are always current. (Dinis, in cl-8.jml's session, 4 Dec: \"as soon as, for example, I answered your questions, you should have changed the emoji straight away ... it's very key that the emojis are always up to date.\") Confirmed: \"Also very importantly, the whole feedback loop that as soon as the agent processes it, you should change correct, like you just did now. That's very important.\" (Dinis, 4 Dec ~02:15 UTC, in cl-8.maestro's session)",
   "Each agent sets only its own title, with set_session_title on its own session id, in the same turn its health or activity changes.",
   "Health (colour) answers \"is it in good order, and does Dinis need to look?\". Activity (shape) answers \"what is it doing?\". 🟡 🙋 is an agent waiting for Dinis's decision in the normal flow; 🔴 ⏸️ is a broken agent that has stopped.",
   "🙋 means Dinis must act IN THIS SESSION, and goes with 🟡 (or 🔴 if serious). A question that waits in another session makes this one ⏳ with its own health, not 🙋.",
