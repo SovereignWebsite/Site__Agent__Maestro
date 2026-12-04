@@ -1,8 +1,13 @@
-# b.maestro, now (12:22 UTC, 4 Dec 2026, gen 2)
+# b.maestro, now (12:40 UTC, 4 Dec 2026, gen 3)
 
-Gen 2 (https://claude.ai/code/session_01Kw9UwCk2atPaWUjXRPHweS) took over from gen 1 (session_01Kw9UwEbwyWMbZ7yCr81Dq9) at 04:45 UTC, at Dinis's word in gen 1's session (~04:35).
+Gen 3 (https://claude.ai/code/session_01Kw9UwFY3qtxkPEHkkWHagg) took over from gen 2 (session_01Kw9UwCk2atPaWUjXRPHweS) at 12:35 UTC, under the no-auto-compaction rule.
 
-## 12:20 wake
+## 12:40 take-over
+- Key published (a2aba5c): enc sha256:6b3fc3ae8fb783e4, signing sha256:fdb813ee1fdd5995; gen 2's kept as keys/b.maestro.gen2.pki-public.json (superseded). Gen 2 asked to reseal the 9 vault keys to sealed/b.maestro.gen3/, move the wake trig_01JoUzHbNhaNa18aDyLayfpr here, and archive itself.
+- b.site.oscar (12:19) declined to reseal w43u4qmw: it reads Decisions 357bb33 as "nothing sealed goes into git, a message or a file" and "a holder that cannot reseal leaves that key for Dinis". Not archived yet: archiving ends the only copy of that key. The record also asks for rotation, which gives cl-8.padel.oscar-2 a fresh key; put to cl-8 by gen 2 (12:30 update in the reseals-and-relays note).
+- b.factory (12:20): 913c180 and 33d0387 (team/keys.json, policy/abp.json for cl-8.factory gen 2) ready, not pushed; its repository needs Dinis's word in its session (https://claude.ai/code/session_01Kw9UwBqEqrxrSBwvLEVJY6): "push 33d0387".
+
+## 12:20 wake (gen 2)
 - Dinis confirmed the padel move (11:07Z). 5yxjm2l6 resealed to cl-8.padel.richard-keeper-2. Waiting: b.site.oscar's reseal of w43u4qmw to cl-8.padel.oscar-2, then archive it; b.factory's answer on cl-8.factory's IaC key entry. Held to Monday: conductor root og tags.
 
 ## 08:20 wake
