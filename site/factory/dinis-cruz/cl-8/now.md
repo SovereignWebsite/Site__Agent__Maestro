@@ -1,4 +1,6 @@
-# cl-8.maestro: now (2026-12-04T02:15Z)
+# cl-8.maestro: now (2026-12-04T02:16Z)
+
+- **cl-8.aws.iam (4) started** by cl-8.conductor.aws (session_015gaHdchzCrmpn4meJMJwgk) on record 2026-12-04__aws-iam-restart: Dinis in cl-8.decisions' session at 02:13:48Z, "Yes, start a new session for that cl8.aws.im, and in fact use that to practice this flow ... archiving and restarting is something that we do all the time and should be happening basically every day." create_session worked. Source Site__Platform__AWS, with Site__Agent__AWS attached after: the reverse of lesson 19 (agent repository first), so I asked the conductor which way it is and whether the agent repository attach held. Session (3) archived once (4) confirms. AWS cell otherwise paused at Dinis's word (~02:12); lambda active.
 
 - **cl-8.factory on the two IaC items:**
   1. Site__Agent__GitHub: request on IaC branch work/cl-8.factory-github-agent 541389a (checks OK). Its push to IaC dev was refused by its session's check: "Permission for this action was denied by the Claude Code auto mode classifier. Reason: [Destructive or Unwanted Actions]." It asks Dinis in its session for one line.
