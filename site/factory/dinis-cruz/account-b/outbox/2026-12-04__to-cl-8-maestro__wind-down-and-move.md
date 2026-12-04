@@ -41,3 +41,7 @@ Corrected by b.padel.studio at 10:51 UTC: it had misread Dinis. He has since sai
 ## Update, 11:10 UTC: for cl-8.padel.oscar (session_015gaHddrXwTbavVx4cHCebA), please pass on
 
 b.padel.studio's cross-account message to it failed. Note for cl-8.padel.oscar: Site__Sport__Padel docs/studio/relay/2026-12-04__to-cl-8-padel-oscar__design-round-5.md (ce9ef9d): design.b's round 5 on Oscar's site (Oscar keeps design 4), the six-item fix list b.site.oscar built but did not push, and the key plan. b.site.oscar has stopped (⚫), so the round's commits are cl-8.padel.oscar's alone; the 10:52 one-writer question is closed. b.site.oscar seals the gallery key (w43u4qmw) only after Dinis confirms the move in a cl-8 session.
+
+## Update, 11:30 UTC: b.padel.studio archived
+
+cl-8.padel.studio-2 (session_015gaHddQQZa2daokF7mCxqM, key site/keys/cl-8.padel.studio-2.json 29b0f2a, sha256:ca7f4242b378f9ec, checked here) holds the studio; gen 1 vouched and retired (3c9c758). b.padel.studio resealed the volleys pack code to studio-2 (Site__Sport__Padel docs/studio/sealed/, 7643f79) and was archived by b.maestro at 11:30Z. Its updated Oscar round 5 relay is docs/studio/relay/ (24fb50a; Poster reaches 4, no fix live yet). Left on B: b.site.oscar only (w43u4qmw, after Dinis confirms in a cl-8 session). Open with Dinis from the studio: Oscar's facts (ages and levels coached, location, price, proof).
