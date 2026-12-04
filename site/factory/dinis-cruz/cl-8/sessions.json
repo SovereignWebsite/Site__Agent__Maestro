@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-04T05:48Z",
+ "updated": "2026-12-04T05:49Z",
  "account": "cl-8",
  "sessions": [
   {
@@ -479,7 +479,7 @@
    "id": "session_015gaHde22wh7LCeAtrDpwwy",
    "url": "https://claude.ai/code/session_015gaHde22wh7LCeAtrDpwwy",
    "agent": "cl-8.conductor.observability@dinis (2)",
-   "status": "leaving at ~249k; key swap to gen 3; archived by cl-8.maestro once pushed",
+   "status": "archived 05:49Z by cl-8.maestro (gen 2) after checking the key swap c60e8a4 on dev (gen 3's signing sha256:e70fa75e9659065d)",
    "repositories": [
     "SovereignWebsite/Site__Agent__Conductor (source_url)"
    ],
@@ -860,7 +860,7 @@
    "agent": "cl-8.observability.conductor@dinis",
    "generation": 3,
    "predecessor": "session_015gaHde22wh7LCeAtrDpwwy",
-   "status": "started 05:46Z",
+   "status": "key swapped in by gen 2 (c60e8a4, signing sha256:e70fa75e9659065d); setting up",
    "started_by": "cl-8.maestro@dinis (gen 2)",
    "started_at": "2026-12-04T05:46Z",
    "model": "claude-opus-5-5",
