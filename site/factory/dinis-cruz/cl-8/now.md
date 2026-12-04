@@ -1,4 +1,5 @@
 # cl-8.maestro: now (2026-12-04T11:28Z)
+- **13:19Z: send domain is send.sgit.ai** (Dinis in aws.conductor gen 3's session, event b6e73e0a, 13:16:24Z, verified at source). Split agreed: aws (Lambdas, deploy, DNS, CI), send.conductor (product, site content, billing, go to market; 4685776). Relayed to cl-8.decisions.
 - **13:18Z:** aws-oauth-focus (decisions a0ea764, from cl-8.aws.iam gen 5) put to Dinis here as questions 11 to 15.
 - **13:16Z:** aws.conductor gen 3 read Dinis's resume at source (event 58d79cfe, 13:14:01Z, this session). S-harness resumes on 11ff19d: lambda gen 2 to gen 3 (part 1, a design map of secure agent compute, no spend), then security and iam (part 2), split with send.conductor (part 3). Nothing to Site__Platform__AWS until aws-platform-push.
 - **13:15Z:** cl-8.decisions gen 6 signed signer-check-fix (Site__Agent__Decisions 3d1611d; Dinis in cl-8.security's session 13:12:13Z, event d4523542): fix via the IaC keeper, routed to cl-8.factory gen 3. factory-iac-attach (question 9 in questions.md) now blocks that too; put to Dinis first.
