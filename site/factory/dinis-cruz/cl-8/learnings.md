@@ -47,3 +47,7 @@
 29. A long pass with Dinis in one account's session can leave the cell that owns the work unaware (the AWS broker, drafts 2 to 5). At every wake, read the commits of the agents under me and of agents on other accounts working on my cells' topics, and relay what has not reached the cell.
 
 30. Never ask Dinis to go to a session before cl-8.decisions has tried; when it reaches him, say decisions could not solve it and give the session link. I asked him "1 or 2" and to visit cl-8.factory without either. And look for the documented route first: second-repository access was settled on 24 Nov (record settings-rules: narrow .claude/settings.json allow rules drafted by decisions), and lesson 13 shows the start-from-agent-repository path working.
+
+31. get_session's context_usage for my own session read 0 for the whole first hour while I was at 284k; I found out only when Dinis's message arrived. Watch it from the session list or another agent's sweep too, and ask cl-8.observability to include the maestro. And Dinis may keep a session past 300k at his word ("we do on this session because this session has good capacity", 4 Dec ~04:36Z): his line in the session outranks the recycle record for that session.
+32. Where a signer check reads only the short key name, the old session pushes its hand-over before the successor starts (cl-8.aws.conductor gen 2, lambda's bc90a52 refused).
+
