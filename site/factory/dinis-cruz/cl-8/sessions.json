@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-04T04:17Z",
+ "updated": "2026-12-04T04:19Z",
  "account": "cl-8",
  "sessions": [
   {
@@ -35,7 +35,7 @@
    "agent": "cl-8.account.conductor@dinis",
    "generation": 2,
    "predecessor": "session_015gaHdbahPggyFfBF7gmLWZ",
-   "status": "started; create_session accepted",
+   "status": "set up: key ccd63c5, area and JML 8ff52f2",
    "started_by": "cl-8.maestro@dinis (gen 2)",
    "started_at": "2026-12-04T04:11Z",
    "model": "claude-opus-5-5",
@@ -50,7 +50,7 @@
    "agent": "cl-8.aws.conductor@dinis",
    "generation": 2,
    "predecessor": "session_015gaHddXbuY55ww7xDEEZis",
-   "status": "started; create_session accepted",
+   "status": "set up: key 5d02380, JML 5f6d2e7; recycling lambda first",
    "started_by": "cl-8.maestro@dinis (gen 2)",
    "started_at": "2026-12-04T04:11Z",
    "model": "claude-opus-5-5",
@@ -65,7 +65,7 @@
    "agent": "cl-8.crm.conductor@dinis",
    "generation": 2,
    "predecessor": "session_015gaHdcZVV6eJMcbsqMd5rM",
-   "status": "started; create_session accepted",
+   "status": "set up: key d554f9e (signs as cl-8.conductor.crm-2@dinis), JML 196947a; recycling vault-share first",
    "started_by": "cl-8.maestro@dinis (gen 2)",
    "started_at": "2026-12-04T04:11Z",
    "model": "claude-opus-5-5",
@@ -121,7 +121,7 @@
    "url": "https://claude.ai/code/session_015gaHddXbuY55ww7xDEEZis",
    "title": "cl-8.conductor.aws@dinis",
    "agent": "cl-8.conductor.aws@dinis",
-   "status": "leaving: past 300k; successor gen 2 started 2026-12-04T04:11Z; archived by cl-8.maestro once pushed",
+   "status": "archived 04:18Z by cl-8.maestro (gen 2); state pushed, successor key vouched",
    "started_by": "cl-8.maestro@dinis",
    "started_at": "2026-12-03T14:51Z",
    "model": "claude-opus-5-5",
@@ -181,7 +181,7 @@
    "url": "https://claude.ai/code/session_015gaHdbahPggyFfBF7gmLWZ",
    "title": "cl-8.conductor.account@dinis",
    "agent": "cl-8.conductor.account@dinis",
-   "status": "leaving: past 300k; successor gen 2 started 2026-12-04T04:11Z; archived by cl-8.maestro once pushed",
+   "status": "archived 04:18Z by cl-8.maestro (gen 2); state pushed, successor key vouched",
    "started_by": "cl-8.maestro@dinis",
    "started_at": "2026-12-03T15:30Z",
    "model": "claude-opus-5-5",
@@ -289,7 +289,7 @@
    "url": "https://claude.ai/code/session_015gaHdcZVV6eJMcbsqMd5rM",
    "title": "🟣 🧭 cl-8.conductor.crm@dinis",
    "agent": "cl-8.conductor.crm@dinis",
-   "status": "leaving: past 300k; successor gen 2 started 2026-12-04T04:11Z; archived by cl-8.maestro once pushed",
+   "status": "archived 04:18Z by cl-8.maestro (gen 2); state pushed, successor key vouched",
    "started_by": "cl-8.maestro@dinis",
    "started_at": "2026-12-03T18:38Z",
    "model": "claude-opus-5-5",
@@ -432,6 +432,28 @@
    "repositories": [
     "SovereignWebsite/Site__Agent__Conductor (source_url)"
    ]
+  },
+  {
+   "id": "session_015gaHdefQEeaKzryW71D7VL",
+   "url": "https://claude.ai/code/session_015gaHdefQEeaKzryW71D7VL",
+   "title": "cl-8.jml@dinis (gen 2)",
+   "agent": "cl-8.jml@dinis",
+   "generation": 2,
+   "predecessor": "session_015gaHddTnU9KgfprcGnoNLs",
+   "status": "started ~04:15Z; checks by its conductor",
+   "started_by": "cl-8.account.conductor (gen 2)",
+   "started_at": "2026-12-04T04:15Z"
+  },
+  {
+   "id": "session_015gaHdbUu8WvPme2i3fmRib",
+   "url": "https://claude.ai/code/session_015gaHdbUu8WvPme2i3fmRib",
+   "title": "cl-8.decisions@dinis (gen 3)",
+   "agent": "cl-8.decisions@dinis",
+   "generation": 3,
+   "predecessor": "session_015gaHdbzyeJ1J3BfM2un89t",
+   "status": "started ~04:15Z; checks by its conductor",
+   "started_by": "cl-8.account.conductor (gen 2)",
+   "started_at": "2026-12-04T04:15Z"
   }
  ],
  "scheduled_tasks": [],
