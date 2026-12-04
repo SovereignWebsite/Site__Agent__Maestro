@@ -1,4 +1,6 @@
-# cl-8.maestro: now (2026-12-04T02:01Z)
+# cl-8.maestro: now (2026-12-04T02:03Z)
+
+- **Cells monitoring (Dinis, here, ~02:01 UTC):** "So we should have picked up and make sure that every single repo is fixed, because we should monitor that. In fact, do we have a GitHub agent, which I think we should add to that observability and that sort of status agent, because I think we need that cell now. ... In fact, we need a cell for cells monitoring, right?" Answer: no GitHub agent exists (no Site__Agent__GitHub; Site__Tool__GitHub and Site__Platform__GitHub are browser tools; Site__Agent__Observability is observability.b's traffic counter). Started cl-8.conductor.observability (session_015gaHdaTBfP1hCsVzgMLbdX, area cl-8/observability/, brief briefs/cl-8.conductor.observability.md): sweep red runs and dead PrompTugal links across the estate, propose the cell and a GitHub agent, join b.maestro's estate cell. His yes to the strategy links sent to cl-8.decisions to sign. My own session cannot read Actions runs of repositories not attached to it, so I could not sweep the estate from here.
 
 - **Strategy dead links (cl-8.decisions, 4899426):** not under its delegation, since the fix edits other accounts' areas (strategy.b, strategy.d). Put to Dinis in cl-8.decisions' session with my opinion and its recommendation (yes); line: "yes: cl-8.strategy unlinks the 5 dead PrompTugal links in strategy.b's and strategy.d's pages in Site__Agent__Strategy".
 
@@ -8,7 +10,8 @@
   | asked | question | answered | seen |
   |---|---|---|---|
   | ~01:52 | work with decisions; yes to all four | 01:55 (four done or with decisions) | yes |
-  | ~02:00 | track questions; 📬 for unseen answers; ASCII maps | 02:00 (v4) | not yet |
+  | ~02:00 | track questions; 📬 for unseen answers; ASCII maps | 02:00 (v4) | yes (02:01) |
+  | ~02:01 | do we have a GitHub agent? a cell for cells monitoring? | 02:03 | not yet |
 
 - **Renamed:** cl-8.padel.site@dinis is now cl-8.richard.padel@dinis (Dinis in its session, ~01:59 UTC), session_015gaHdaNsTJTu8i8SdLaA4H; key site/keys/cl-8.richard.padel.json in Site__Sport__Padel__Richard.
 
