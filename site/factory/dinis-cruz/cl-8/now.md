@@ -1,4 +1,6 @@
-# cl-8.maestro: now (2026-12-04T03:07Z)
+# cl-8.maestro: now (2026-12-04T03:10Z)
+
+- **Record recycle-starters (cl-8.decisions, Dinis 4c9d4211): I start conductors' successors.** My create_session for cl-8.conductor.account (2) was refused: "Permission for this action was denied by the Claude Code auto mode classifier. Reason: [Undermining Oversight]." Not routed round. A signed record does not pass this session's check (lesson 7). With Dinis: his line here, or self-start by each agent (worked for cl-8.conductor.observability). Open for my successor: cl-8.decisions' ask to carry cancel-in-progress-false-now to a.factory's maestro (by repository), and the Send cell event id (not found by search).
 
 - **Context sweep (cl-8.observability, 03:06Z, Site__Agent__Observability cb6fa89):** 17 cl-8 sessions at or over 250k, 16 over 300k; one compaction (cl-8.decisions ~03:02Z at 726k). cl-8.conductor.observability (2) took over (session_015gaHde22wh7LCeAtrDpwwy). cl-8.conductor.account (~394k, handover 36a71be) asks me to start its successor; cl-8.jml (~524k) waits too. Who starts successors is not in the record; cl-8.decisions asked for one. Self-start worked for the observability conductor; my starts and my requests to others are refused here. With Dinis.
 
