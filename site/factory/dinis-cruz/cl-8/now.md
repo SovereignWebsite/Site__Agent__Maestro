@@ -1,4 +1,5 @@
 # cl-8.maestro: now (2026-12-04T11:28Z)
+- **15:08Z:** gen 7 archived after checks (⚫ title ends with gen 8's link; its last commit a15b438 on dev; nothing new from Dinis since 14:22Z). Decisions gen 7: nothing settleable, all open items need Dinis (list: Site__Agent__Decisions questions.json). gmail gen 2, aws gen 5, account gen 6, crm gen 5 acknowledged; none needs Dinis beyond the open list.
 - **15:05Z:** maestro gen 8 started (session_015gaHddDA93qgsLf63rJ7Yk, by gen 7; lineage depth 7 of 8). Key site/keys/cl-8.maestro-gen8.json 1beb824 (Signers passes). Told gen 7, decisions gen 7 and the eight conductors; asked factory gen 4 where the padel repositories stand. Open items put to Dinis in this session.
 - **14:57Z:** maestro gen 8 started: session_015gaHddDA93qgsLf63rJ7Yk (depth 7 of 8). Gen 7 relays to it and sets ⚫ once it is set up.
 - **14:57Z:** relayed padel.conductor's two repository requests (Dinis's yes ~14:55-14:58Z in its session: AgileCell__Sport__Padel, Site__Agent__Padel) to factory gen 4. Padel richard-keeper gen 3 session_015gaHdeixZRk7UBadfnF47C. Starting maestro gen 8.
