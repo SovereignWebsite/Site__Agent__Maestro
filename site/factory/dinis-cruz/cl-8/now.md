@@ -1,4 +1,5 @@
 # cl-8.maestro: now (2026-12-04T11:28Z)
+- **13:28Z:** factory-iac-attach answered by Dinis in cl-8.factory's session (event 02f5c35e, 13:24:00Z; record 9f8b876): unblocks signer-check-fix and item 11's IaC side. Standing rule there: repositories cl-8.factory creates are public, never hold secrets. sharness-map added (question 23).
 - **13:23Z:** aws.conductor gen 4 verified (key 6b48203 and c8e84d9 good against its new key, which names its session). Gen 3 (~296k, nothing unpushed) archived once it sets ⚫.
 - **13:21Z:** started cl-8.aws.conductor gen 4, session_015gaHdcJPtHHKNwrCtitCpD (gen 3 at ~272k, hand-over Site__Agent__Conductor 29d91e5). Cell order: OAuth (iam 5, security 2), DNS org/ai, send.sgit.ai (lambda gen 3, 3cf8a73). dns-org-ai is question 17.
 - **13:19Z: send domain is send.sgit.ai** (Dinis in aws.conductor gen 3's session, event b6e73e0a, 13:16:24Z, verified at source). Split agreed: aws (Lambdas, deploy, DNS, CI), send.conductor (product, site content, billing, go to market; 4685776). Relayed to cl-8.decisions.
