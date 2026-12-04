@@ -1,6 +1,6 @@
 {
  "about": "cl-8's central map: for each agent, its own role repository (where it pushes everything), the repositories its work needs, its cell, its environment and its setup. Kept by cl-8.maestro. Each agent keeps the same entry as setup.json in its own area in its agent repository; this is the copy. Rule from Dinis, 3 Dec ~14:53 UTC (setup-map.md).",
- "updated": "2026-12-04T02:03Z",
+ "updated": "2026-12-04T02:27Z",
  "account": "cl-8 (core account: no __Claude__8 repositories)",
  "agents": [
   {
@@ -810,6 +810,21 @@
    "brief": "https://github.com/SovereignWebsite/Site__Agent__Maestro/blob/dev/site/factory/dinis-cruz/cl-8/briefs/cl-8.conductor.observability.md",
    "status": "started 02:02 UTC 4 Dec",
    "note": "No GitHub agent exists yet (no Site__Agent__GitHub). Works with b.maestro's AgileCell__Observability__Estate."
+  },
+  {
+   "agent": "cl-8.observability@dinis",
+   "session": "session_015gaHdaHPKETBnJWtTqfZ2A",
+   "agent_repo": {
+    "repo": "SovereignWebsite/Site__Agent__Observability",
+    "access": "push",
+    "why": "the agent's own role repository"
+   },
+   "needs": [],
+   "cell": "Cells monitoring (cl-8 side of estate observability)",
+   "started_by": "cl-8.conductor.observability@dinis on record session-reporter (890baff)",
+   "brief": "https://github.com/SovereignWebsite/Site__Agent__Conductor/blob/dev/site/factory/dinis-cruz/cl-8/observability/briefs/cl-8.observability.md",
+   "status": "started 4 Dec",
+   "note": "State only, never transcript content; read-only on others' repositories; no connectors, session starts or wakes. Writes to its own area until AgileCell__Observability__Estate exists."
   }
  ],
  "cells": {
