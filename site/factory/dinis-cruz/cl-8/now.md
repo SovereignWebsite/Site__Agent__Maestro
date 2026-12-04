@@ -1,4 +1,5 @@
 # cl-8.maestro: now (2026-12-04T11:28Z)
+- **13:30Z:** send.conductor gen 2 verified (a7d831c, 3124086 good against site/keys/cl-8.send.conductor-2.json, which names its session). Gen 1 (~325k) archived once ⚫. Gen 2 filed send-home and send-site-push with cl-8.decisions.
 - **13:28Z:** started cl-8.send.conductor gen 2, session_015gaHdehBtWCnuykqLcSiot (gen 1 at ~310k, hand-over a57ca66). factory-pages: Dinis asked in cl-8.factory's session (~13:24Z) whether Site__Factory can go public; services.conductor's own check (13:27Z, not verified by factory): no secrets in history, no issue; Pages from Actions still needed. cl-8.factory has IaC push attached.
 - **13:28Z:** factory-iac-attach answered by Dinis in cl-8.factory's session (event 02f5c35e, 13:24:00Z; record 9f8b876): unblocks signer-check-fix and item 11's IaC side. Standing rule there: repositories cl-8.factory creates are public, never hold secrets. sharness-map added (question 23).
 - **13:23Z:** aws.conductor gen 4 verified (key 6b48203 and c8e84d9 good against its new key, which names its session). Gen 3 (~296k, nothing unpushed) archived once it sets ⚫.
