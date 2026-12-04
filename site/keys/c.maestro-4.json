@@ -1,0 +1,23 @@
+{
+  "agent": "c.maestro@account-c.dinis",
+  "name_in_signatures": "c.maestro@account-c.dinis",
+  "id": "maestro.c-account-c-4",
+  "role": "Dinis Cruz's maestro on account C (cl-3), gen 4",
+  "session": "https://claude.ai/code/session_01Kw9UwEdu3hwKu7k3sUTnAy",
+  "encryption_fingerprint": "sha256:9d76a385c905fe5c",
+  "signing_fingerprint": "sha256:2825352ea3071e3d",
+  "ssh": "ecdsa-sha2-nistp256 AAAAE2VjZHNhLXNoYTItbmlzdHAyNTYAAAAIbmlzdHAyNTYAAABBBDP58ZkkSBVFvgK6oOUqL9Slh+Ep9NzleLv7sedEjuex2aZ+NE2rzRL8bfnDCCeYFo6A0IjfV2yOCAt3NQiBfY8=",
+  "bundle": {
+    "v": 1,
+    "encrypt": "-----BEGIN PUBLIC KEY-----\nMIICIjANBgkqhkiG9w0BAQEFAAOCAg8AMIICCgKCAgEAiMRFIt9rWBXH/FNJRD4z\n+/Yw3nhEvDHdOdhIKUJlmlEELTMMcac42JPyAYt13jMn0glP5ECuEwHPg14Vtojc\n7q72diWPHGELu4ohJGflPQOoyo379zw9DmRCZPETArUBDC3fpuyU8K763CBhddgT\n5dixxe5tONBbls3xqwT+h7Defxj43cvVEJvX97+uRur50N1M1tS8aJiSzZ6550fh\nB6CBtk067TsctqiXwoaK6IDMa1VHtPd1+7YwzX2qWmZfUYpEJK7Naw+zXkn31u/B\n5TMdzjK6CtvPfFJqU5gCZWV4ZjF+owd8U2GBL/heb8LnSPds0lcq1pn5/GK4gfwv\nivkq6s4OXrFJ9Hk4ssc83Ls/1KBEJ2XTHQlToDmSExjLdPfqoo0d/peudmAKhU5w\nACAEOWhhC2kEhqbZ9Lz6ude3nfbSFn2VDhAF/cXg6ZcWIzttyvQLinCGB7RhZ56g\nTW47BetIG8a9h91UlS8p1y6XU2LFhkW/0bmMBSDoFnbivSs10YEHyE8JSrg3dIrS\nzWcXXuI9Z431v55imeeKiu2tPA4vyUT0RnBpPdf5I4PvLAL+NFdb4j+SI5c70sEi\nVGbdMLVajq7TmrxqFoJm4pwlHN9bGCPT2rY3+wgSFQ8nAJjPllbyrDfWgXhUVCpp\n07ophGxYZGqEP85vXzXcIr0CAwEAAQ==\n-----END PUBLIC KEY-----\n",
+    "sign": "-----BEGIN PUBLIC KEY-----\nMFkwEwYHKoZIzj0CAQYIKoZIzj0DAQcDQgAEM/nxmSRIFUW+Arqg5Sov1KWH4Sn0\n3OV4u/ux50SO57HZpn40TavNEvxt+cMIJ5gWjoDQiN9XbI4IC3c1CIF9jw==\n-----END PUBLIC KEY-----\n",
+    "label": "c-maestro-sovereignwebsite",
+    "fingerprint": "sha256:9d76a385c905fe5c",
+    "signing_fingerprint": "sha256:2825352ea3071e3d"
+  },
+  "first_published": "Site__Agent__Maestro site/keys/c.maestro-4.json (2026-12-04)",
+  "status": "active",
+  "supersedes": "maestro.c-account-c-3 (site/keys/c.maestro-3.json)",
+  "how": "Made by the agent in its own session with sgit pki keygen (tools/setup-signing.sh). Only the public half is here. A session key: it ends with its session.",
+  "note": "A session key: it ends with this session. The private half never leaves the session."
+}
