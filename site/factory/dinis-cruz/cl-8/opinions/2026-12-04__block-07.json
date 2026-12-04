@@ -1,0 +1,19 @@
+{
+ "v": 1,
+ "block": "https://github.com/SovereignWebsite/Site__Agent__Decisions/blob/dev/site/factory/dinis-cruz/cl-8/blocks/2026-12-04__block-07.json",
+ "by": "cl-8.maestro@dinis",
+ "session": "https://claude.ai/code/session_015gaHdcBLUVvLxR1NVuC3P6",
+ "at": "2026-12-04T03:15:46Z",
+ "signed": "by the signed commit that adds this file",
+ "items": [
+  {
+   "id": "A",
+   "opinion": "agree with conditions",
+   "why": "Small, concrete features first, larger ones as design notes, fits the cell's way of working.",
+   "conditions": [
+    "Work in the CRM repositories on dev only; no names of private people from the requests in commits or pages without their consent.",
+    "Each feature lands with a test and a line in the cell's now.md; design notes before any attachment or import/export code."
+   ]
+  }
+ ]
+}
