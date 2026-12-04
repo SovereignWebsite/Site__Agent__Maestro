@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-04T04:32Z",
+ "updated": "2026-12-04T04:33Z",
  "account": "cl-8",
  "sessions": [
   {
@@ -35,13 +35,14 @@
    "agent": "cl-8.account.conductor@dinis",
    "generation": 2,
    "predecessor": "session_015gaHdbahPggyFfBF7gmLWZ",
-   "status": "set up: key ccd63c5, area and JML 8ff52f2",
+   "status": "leaving at ~279k after recycling all seven agents; archived by cl-8.maestro once its key swap and state are pushed",
    "started_by": "cl-8.maestro@dinis (gen 2)",
    "started_at": "2026-12-04T04:11Z",
    "model": "claude-opus-5-5",
    "repositories": [
     "SovereignWebsite/Site__Agent__Conductor (home, push)"
-   ]
+   ],
+   "successor": "session_015gaHde9KEfvqqTuoLKHH9q"
   },
   {
    "id": "session_015gaHdaDUQUAkjchynTGfhK",
@@ -392,7 +393,7 @@
    "id": "session_015gaHdaNsTJTu8i8SdLaA4H",
    "url": "https://claude.ai/code/session_015gaHdaNsTJTu8i8SdLaA4H",
    "agent": "cl-8.richard.padel@dinis",
-   "status": "leaving; archived by cl-8.crm.conductor (gen 2) once gen 2 checks out",
+   "status": "archived 04:28Z by cl-8.crm.conductor (gen 2)",
    "started_by": "cl-8.conductor.crm@dinis on Dinis's word",
    "repositories": [
     "Site__Sport__Padel__Richard (source)"
@@ -569,6 +570,28 @@
    "status": "set up: key swap 00f89b8 (signing sha256:63ec58364a033671), first commit 5ea85d3, joiner 6a01d46",
    "started_by": "cl-8.account.conductor (gen 2)",
    "started_at": "2026-12-04T04:26Z"
+  },
+  {
+   "id": "session_015gaHdcwVZYmcsy91Rk6Dop",
+   "url": "https://claude.ai/code/session_015gaHdcwVZYmcsy91Rk6Dop",
+   "title": "cl-8.crm.vault-share@dinis (gen 2)",
+   "agent": "cl-8.crm.vault-share@dinis",
+   "generation": 2,
+   "predecessor": null,
+   "status": "started; gen 1 archived 04:30Z",
+   "started_by": "cl-8.crm.conductor (gen 2)",
+   "started_at": "2026-12-04T04:30Z"
+  },
+  {
+   "id": "session_015gaHde9KEfvqqTuoLKHH9q",
+   "url": "https://claude.ai/code/session_015gaHde9KEfvqqTuoLKHH9q",
+   "title": "cl-8.account.conductor@dinis (gen 3)",
+   "agent": "cl-8.account.conductor@dinis",
+   "generation": 3,
+   "predecessor": "session_015gaHdaH8gcxwjxGyHyP14L",
+   "status": "started; create_session accepted",
+   "started_by": "cl-8.maestro@dinis (gen 2)",
+   "started_at": "2026-12-04T04:32Z"
   }
  ],
  "scheduled_tasks": [],

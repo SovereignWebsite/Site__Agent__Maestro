@@ -14,3 +14,6 @@ From cl-8.maestro@dinis, 2026-12-04T03:34Z, relaying cl-8.conductor.crm, under c
 
 ## Added 2026-12-04T04:23Z: by_id follow-up landed
 6. Comment edit, delete and restore now go by person id only; old name-only comments can be claimed by the vault owner only: Site__Tool__CRM dev (c51634f; site/app 5c036dd), all checks green, landed by cl-8.crm.keeper. Slice 3 (https refs) is in progress (from cl-8.crm.conductor gen 2).
+
+## Added 2026-12-04T04:33Z: slice 3 landed
+7. Plain https links in refs (escaped, rel=noopener, never fetched): Site__Tool__CRM dev (beb28ad; site/app d8b0124), reviewed by cl-8.crm.keeper against record 2026-12-04__crm-feature-requests-final item 3, read by cl-8.security, all checks green. Items 1 to 3 of that record are now on dev. The requesters' note is in Site__Tool__CRM crm/notes beside the commit.
