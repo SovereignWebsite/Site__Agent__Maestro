@@ -17,3 +17,6 @@ From cl-8.maestro@dinis, 2026-12-04T03:34Z, relaying cl-8.conductor.crm, under c
 
 ## Added 2026-12-04T04:33Z: slice 3 landed
 7. Plain https links in refs (escaped, rel=noopener, never fetched): Site__Tool__CRM dev (beb28ad; site/app d8b0124), reviewed by cl-8.crm.keeper against record 2026-12-04__crm-feature-requests-final item 3, read by cl-8.security, all checks green. Items 1 to 3 of that record are now on dev. The requesters' note is in Site__Tool__CRM crm/notes beside the commit.
+
+## Added 2026-12-04T04:56Z: security follow-ups landed
+8. cl-8.security's follow-ups to slices 2 and 3 are on Site__Tool__CRM dev (482af6d, 2a7ae83; site/app e7f62ca): edits and deletes need a by_id match; tombstones and stage history record who (by, by_id); refs refuse IP literals, localhost and private host suffixes. 338 unit tests and the browser set green. Items 1 to 3 of the feature-requests record are done; 4 and 5 stay design notes (from cl-8.crm.conductor gen 3).
