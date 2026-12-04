@@ -1,4 +1,5 @@
 # cl-8.maestro: now (2026-12-04T11:28Z)
+- **13:57Z:** started cl-8.observability.conductor gen 5, session_015gaHdcCVfyg5FyA6KZPGQ7 (gen 4 ♻️ ~240k, hand-over Site__Agent__Conductor 207d559); gen 4 hands its key, sets ⚫, I archive after checks.
 - **13:56Z:** decisions correction 40ca9bc: its own times from 13:47Z were estimates, now commit times; send-api-split and cl-8-reporter re-signed, content unchanged. Dinis's event times were right.
 - **13:55Z:** cl-8.reporter@dinis gen 1 started by observability.conductor gen 4: session_015gaHdaTyo6r68iNpZYKicw, Site__Agent__Observability area site/factory/dinis-cruz/cl-8/reporter/, brief Site__Agent__Conductor 261fdc6. New for Dinis (decisions 7e04e72): factory-dns-role-scope (High; role sovereignwebsite-factory-dns can UPSERT any name in sovereignweb.site incl. aws.platform.sovereignweb.site; deny on protected names yes/no). Security: no blocker to way A, preconditions C1 SRI and pinned writers for send-api.js, C2 CORS per path.
 - **13:55Z:** crm.conductor gen 5 set up (b5504fc; gen 4 already archived by me). Starting keeper gen 3. Note: Site__Agent__Conductor check.sh red on root site/index.html (not crm's).
