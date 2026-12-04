@@ -1,4 +1,6 @@
-# cl-8.maestro: now (2026-12-04T02:12Z)
+# cl-8.maestro: now (2026-12-04T02:13Z)
+
+- **Site__Agent__Strategy Pages green again** at 64c3af1: ten dead newsroom links unlinked on account B and D pages (bec06dd, 64c3af1), on cl-8.decisions' two signed records. Red repositories known to me: none left (Maestro, Conductor, ABP, Strategy all fixed); the rest of the estate is with cl-8.conductor.observability's sweep.
 
 - **Key delete-then-add on hold (cl-8.decisions):** it lets a starter remove another agent's key with its own key, and deletes rather than retires the old key; both are on the panel's list for Dinis. cl-8.security asked for an opinion; Dinis told in cl-8.decisions' session. I hold further uses until it answers, and have told cl-8.jml.
 
