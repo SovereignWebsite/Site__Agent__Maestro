@@ -1,4 +1,4 @@
-# Account C (cl-3) now (4 Dec 2026, 13:30 UTC)
+# Account C (cl-3) now (4 Dec 2026, 13:45 UTC)
 
 c.maestro, fourth session: https://claude.ai/code/session_01Kw9UwEdtnvAZ5KtsveFEiy, key maestro.c-account-c-3. Home moved here on 4 Dec at Dinis's word; the PrompTugal website repository is no longer used for account C's logistics.
 
@@ -10,13 +10,15 @@ c.maestro, fourth session: https://claude.ai/code/session_01Kw9UwEdtnvAZ5KtsveFE
 - instagram.c: Site__Platform__Instagram; know-how committed 2 Dec (docs/AGENT.md, tools.md, lessons.md).
 - padel-coach.c and design.c: padel coach template v0.1.28, design.b's round 1 closed.
 
+## Decided by Dinis (4 Dec 2026, about 13:35 UTC, in c.maestro's session)
+- Exchange design approved ("with the idea to actually allow this to happen, allow new agents to come online"): [secret-exchange.md](secret-exchange.md). Fallback in use until the per-maestro vaults and QR confirm exist; feedback.c asked to seal the account C inbox vault key and its key backup to maestro.c-account-c-3.
+- Account C moves to real-time mode: c.maestro heartbeat every 4 h (trig_01Q8XsuBBgXDT64BeAx99RiZ, 33 */4); c.crm.dev's 6-hourly wake disabled; conductor.c asked to drop timer wakes on its branch. Kept: the @inbox run every 4 h (Dinis's own, 25 Nov).
+- Old c.maestro session session_01Kw9UwFDsi8PmWGkdb1cMWG archived. This session recycles itself when its context gets heavy (handover in restart.md).
+- Away from the PrompTugal website repositories: logistics live here. Dinis is making the PrompTugal repositories public.
+
 ## Waiting on Dinis
-- Confirm the secret-exchange design (vaults per maestro, QR-confirmed keys) or the in-session fingerprint fallback; until then feedback.c alone holds the account C inbox vault key and its key backup. Draft: [secret-exchange.md](secret-exchange.md).
 - Yes for aws.platform.sovereignweb.site to connect to the feedback host (connect-src, one host).
-- Whether PrompTugal/PrompTugal__News__Website__WebSumit-Edition is public (studio source links point at it).
 - Lead padel design (Matchday recommended).
-- Account C to real-time mode (heartbeat only; cells woken by message), as accounts 1 and 6.
-- Archive the old c.maestro session session_01Kw9UwFDsi8PmWGkdb1cMWG.
 
 ## Owed to other accounts (held while c.maestro could not push; now in messages.md)
 - Estate observability report for account C (b.maestro, 4 Dec 01:50Z): to do next.
