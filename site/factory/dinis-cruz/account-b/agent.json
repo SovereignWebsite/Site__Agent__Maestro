@@ -8,7 +8,7 @@
  "key": "/keys/b.maestro.json",
  "state": "working",
  "focus": "Account B is the Sovereign Website account; relays Dinis's words across the accounts; routes asks to b.decisions",
- "updated": "2026-12-04T00:20Z",
+ "updated": "2026-12-04T03:00Z",
  "wakes": "none (Dinis re-enables wakes himself since 23 Nov 01:26 UTC)",
  "waiting_on_dinis": [
   "b.decisions's asks list (it now decides routine asks itself): https://decisions.agents.sovereignweb.site/asks/",
@@ -25,11 +25,12 @@
  },
  "wake": {
   "trigger": "trig_01Vddpc8LDR2VRBGuzsveEDx",
-  "cron": "18 * * * *",
+  "cron": "18 */4 * * *",
   "enabled": true,
   "since": "2026-11-24T11:23Z",
   "by": "Dinis, in b.maestro's session",
-  "last_run": "2026-11-28T15:18Z"
+  "last_run": "2026-12-04T00:18Z",
+  "note": "every 4 hours at :18 UTC, the back-off floor (rules/wake-backoff.md); 2b watches reactive agents (4 Dec)"
  },
  "latest_debrief": "debriefs/2026-12-04-handover.md",
  "last_run": "2026-11-29T02:18Z"
