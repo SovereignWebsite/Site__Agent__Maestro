@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-04T11:34Z",
+  "updated": "2026-12-04T11:35Z",
   "account": "cl-8",
   "sessions": [
     {
@@ -1022,7 +1022,7 @@
       "title": "cl-8.send.conductor@dinis (gen 1)",
       "agent": "cl-8.send.conductor@dinis",
       "generation": 1,
-      "status": "started 11:27Z (send.sgit, Dinis 11:23:55Z event 8e1470d5; brief f6637ce)",
+      "status": "set up 11:35Z: key 9b15d58 (signing sha256:3d42edf214aefae5, verified by cl-8.maestro gen 4), area b48b509, plan send/plan.md",
       "started_by": "cl-8.maestro@dinis (gen 4)",
       "started_at": "2026-12-04T11:27Z",
       "model": "claude-opus-5-5",
