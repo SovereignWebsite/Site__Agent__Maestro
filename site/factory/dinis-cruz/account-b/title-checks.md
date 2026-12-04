@@ -55,3 +55,4 @@
 - 3 Dec 2026 16:20 UTC: newest 16 sessions read; one live per name; old sessions titled HANDED OVER or ARCHIVED; no duplicates.
 - 2026-12-03 20:18 UTC: b.maestro retitled to the v3 format (🟢 ▶️ 🎼 maestro.b@account-b.dinis); other B agents not yet asked (question to Dinis).
 - 2026-12-04 00:18 UTC: no change; v3 format on b.maestro, b.aws.broker; other B agents wait on Dinis's answer (retitle now or as each works).
+- 2026-12-04 02:50 UTC: v3 titles asked of 41 live B sessions (title first, at Dinis's word); b.maestro retitled. Next wake: list which have not changed.
