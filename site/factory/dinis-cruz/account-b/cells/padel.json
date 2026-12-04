@@ -1,0 +1,13 @@
+{
+ "cell": "padel",
+ "lead": {"agent": "b.padel.studio@SovereignWebsite.dinis", "session": "session_01Kw9UwBp4tvtXAT7tuVPFTa", "repository": "SovereignWebsite/Site__Sport__Padel (docs/studio/)"},
+ "members": [
+  {"agent": "b.site.padel@SovereignWebsite.dinis", "session": "session_01Kw9UwCEX4ucpEMxsCaNFKP", "site": "padel.sport.sovereignweb.site", "repository": "SovereignWebsite/Site__Sport__Padel"},
+  {"agent": "b.site.oscar@SovereignWebsite.dinis", "session": "session_01Kw9UwEVYWcv1JsnLSGxUVK", "site": "oscar.padel.sport.sovereignweb.site", "repository": "SovereignWebsite/Site__Sport__Padel__Oscar", "wake": "off since 3 Dec (back-off)"},
+  {"agent": "richard.b@SovereignWebsite.dinis", "session": "session_01Kw9UwEbj53sieAP6TFi314", "site": "richard.padel.sport.sovereignweb.site", "repository": "SovereignWebsite/Site__Sport__Padel__Richard"},
+  {"agent": "dima.b@SovereignWebsite.dinis", "session": "session_01Kw9UwEGb8kdiAk8yrCo2Be", "site": "dima.padel.sport.sovereignweb.site", "repository": "SovereignWebsite/Site__Sport__Padel__Dima"}
+ ],
+ "rules": ["rules/public-media-from-dinis.md", "rules/wake-backoff.md"],
+ "source": "Dinis, in b.padel.studio's session, 4 Dec 2026 about 02:35 UTC (relayed by b.padel.studio): the padel site agents are part of b.padel.studio's cell.",
+ "updated": "2026-12-04T02:50Z"
+}
