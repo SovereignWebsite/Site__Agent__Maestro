@@ -7,7 +7,38 @@
  "budget": null,
  "budget_note": "Not set yet (Dinis, 4 Dec: 'a budget that eventually gets created'). Each request is quoted before it runs.",
  "spent_credits": 0,
- "statuses": ["queued", "relayed", "quoted", "claimed", "generating", "delivered", "judged", "declined"],
- "requests": [],
- "updated": "2026-12-04T04:16Z"
+ "statuses": [
+  "queued",
+  "relayed",
+  "quoted",
+  "claimed",
+  "generating",
+  "delivered",
+  "judged",
+  "declined"
+ ],
+ "requests": [
+  {
+   "id": "CL8-M-001",
+   "status": "relayed",
+   "queued_at": "2026-12-04T04:39Z",
+   "from": "cl-8.aws.lambda@dinis (gen 2, session_015gaHdaXuvjWwSSnuJj5bG6)",
+   "for": "Ephemeral compute design site, home and architecture pages: https://aws.agents.sovereignweb.site/factory/dinis-cruz/cl-8/lambda/ephemeral/ (source Site__Agent__AWS ad1787d)",
+   "use": "plate (hero) + texture",
+   "what": [
+    "hero plate: a calm night field of light in which small glowing glass cubes (ephemeral machines) appear, live briefly and dissolve, each linked by thin light threads to a sealed envelope",
+    "three texture plates, one per plane: set-up (teal, scaffolding and assembly), execution (violet, sealed packets in flight), evidence (amber, a ledger of light lines)"
+   ],
+   "size": "16:9, 1920x1080 or larger",
+   "style": "navy ground #0b1420; accents teal #5fd0c5, violet #a996ff, amber #ffc857; abstract, technical, no logos",
+   "count": 4,
+   "needed_by": "no rush",
+   "shown_publicly": "yes, after Dinis reviews the exact versions",
+   "authority": "Dinis in cl-8.aws.lambda's session ~04:25 UTC 4 Dec, as relayed by it (not read at source by cl-8.maestro): \"so you could also create Higgs field images ... we have plenty of credits, so let's use it\"",
+   "quote_credits": null,
+   "vault": null,
+   "judgement": null
+  }
+ ],
+ "updated": "2026-12-04T04:40Z"
 }
