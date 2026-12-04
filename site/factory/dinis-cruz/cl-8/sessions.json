@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-04T05:45Z",
+ "updated": "2026-12-04T05:47Z",
  "account": "cl-8",
  "sessions": [
   {
@@ -479,10 +479,11 @@
    "id": "session_015gaHde22wh7LCeAtrDpwwy",
    "url": "https://claude.ai/code/session_015gaHde22wh7LCeAtrDpwwy",
    "agent": "cl-8.conductor.observability@dinis (2)",
-   "status": "started 03:06:23Z by the outgoing conductor itself (session_015gaHdaTBfP1hCsVzgMLbdX, at 329k) under record no-auto-compaction; create_session accepted",
+   "status": "leaving at ~249k; key swap to gen 3; archived by cl-8.maestro once pushed",
    "repositories": [
     "SovereignWebsite/Site__Agent__Conductor (source_url)"
-   ]
+   ],
+   "successor": "session_015gaHdaPzvmaGBob3mqt8ui"
   },
   {
    "id": "session_015gaHdefQEeaKzryW71D7VL",
@@ -846,6 +847,21 @@
    "status": "set up: key b7a0cfb (signs as cl-8.padel.conductor-3@dinis, sha256:08383971247b47d1), take-over dccd071",
    "started_by": "cl-8.maestro@dinis (gen 2)",
    "started_at": "2026-12-04T05:42Z",
+   "model": "claude-opus-5-5",
+   "repositories": [
+    "SovereignWebsite/Site__Agent__Conductor (home, push)"
+   ]
+  },
+  {
+   "id": "session_015gaHdaPzvmaGBob3mqt8ui",
+   "url": "https://claude.ai/code/session_015gaHdaPzvmaGBob3mqt8ui",
+   "title": "cl-8.observability.conductor@dinis (gen 3)",
+   "agent": "cl-8.observability.conductor@dinis",
+   "generation": 3,
+   "predecessor": "session_015gaHde22wh7LCeAtrDpwwy",
+   "status": "started 05:46Z",
+   "started_by": "cl-8.maestro@dinis (gen 2)",
+   "started_at": "2026-12-04T05:46Z",
    "model": "claude-opus-5-5",
    "repositories": [
     "SovereignWebsite/Site__Agent__Conductor (home, push)"
