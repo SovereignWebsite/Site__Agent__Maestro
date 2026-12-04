@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-04T04:25Z",
+ "updated": "2026-12-04T04:26Z",
  "account": "cl-8",
  "sessions": [
   {
@@ -256,7 +256,7 @@
    "url": "https://claude.ai/code/session_015gaHdegf9H28BaMyWdBy8s",
    "title": "cl-8.strategy@dinis",
    "agent": "cl-8.strategy@dinis",
-   "status": "leaving (~469k); archived by cl-8.account.conductor (gen 2) once checked",
+   "status": "archived 04:25Z by cl-8.account.conductor (gen 2) after checks",
    "started_by": "cl-8.conductor.account@dinis",
    "started_at": "2026-12-03T15:47Z",
    "repositories": [
@@ -286,13 +286,15 @@
    "url": "https://claude.ai/code/session_015gaHdb9CD4BV8MNpyGauUt",
    "title": "cl-8.counsel@dinis",
    "agent": "cl-8.counsel@dinis",
-   "status": "joined on record 2026-12-04__counsel-join (60b98fe); key 38deb16; JML 15 of 19 (grant partial: no keeper named for the site)",
+   "status": "leaving (~341k); archived by cl-8.account.conductor (gen 2) once checked",
    "started_by": "cl-8.conductor.account@dinis",
    "started_at": "2026-12-03T15:47Z",
    "repositories": [
     "SovereignWebsite/Site__Agent__Counsel (home)"
    ],
-   "work": "governance: counsel"
+   "work": "governance: counsel",
+   "generation": 1,
+   "successor": "session_015gaHdbcRKb5nw8s6wrQtbB"
   },
   {
    "id": "session_015gaHdcZVV6eJMcbsqMd5rM",
@@ -556,6 +558,17 @@
    "status": "started ~04:25Z",
    "started_by": "cl-8.account.conductor (gen 2)",
    "started_at": "2026-12-04T04:25Z"
+  },
+  {
+   "id": "session_015gaHdbcRKb5nw8s6wrQtbB",
+   "url": "https://claude.ai/code/session_015gaHdbcRKb5nw8s6wrQtbB",
+   "title": "cl-8.counsel@dinis (gen 2)",
+   "agent": "cl-8.counsel@dinis",
+   "generation": 2,
+   "predecessor": "session_015gaHdb9CD4BV8MNpyGauUt",
+   "status": "started ~04:26Z",
+   "started_by": "cl-8.account.conductor (gen 2)",
+   "started_at": "2026-12-04T04:26Z"
   }
  ],
  "scheduled_tasks": [],
