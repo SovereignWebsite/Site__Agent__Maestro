@@ -37,7 +37,7 @@
   1. send-domain: which domain is "send.sgit"? IaC holds only sovereignwebsite.ai/.org/.site and sovereignweb.site; sgit.ai is live (pki.sgit.ai, newsroom.sgit.ai) but outside IaC. E.g. send.sgit.ai? Nothing assumed bought.
   2. aws-pause-lift: does S-harness as today's focus lift the AWS cell's pause ("yes, resume")?
   3. aws-platform-push: a repository the AWS cell must push to needs you to add it under the environment's Repositories in settings (the documented route).
-  4. Item 11 (asked in cl-8.observability.conductor gen 3's session, https://claude.ai/code/session_015gaHdaPzvmaGBob3mqt8ui): retire cl-8-factory-sovereignwebsite in IaC team/keys.json and set cl-8.factory's ABP session to session_015gaHdc359FhQu6j1UGGfvJ, then your merge. Blocks Site__Agent__GitHub and the CI collector.
+  4. Item 11 (asked in cl-8.observability.conductor gen 3's session, https://claude.ai/code/session_015gaHdaPzvmaGBob3mqt8ui): retire cl-8-factory-sovereignwebsite in IaC team/keys.json and set cl-8.factory's ABP session to session_015gaHdbfLw6EnR8ZdHSyTsY (gen 3; was gen 2's session_015gaHdc359FhQu6j1UGGfvJ), then your merge. Blocks Site__Agent__GitHub and the CI collector.
   Price for Send: none in your words; the newsroom's pay per use (newsroom.sgit.ai, "Liquid content needs water") is the likely "newspaper".
 
 ## 2026-12-04T11:58Z (open, gen 5, the Factory)
@@ -46,3 +46,4 @@
   6. **(partly moot: on Dinis's direct instruction, event 6852e199, the services conductor created SovereignWeb-Site/Site__Factory, 761ecd7; the host name is not published)** Names: repositories Site__Factory and Factory__Requests in SovereignWeb-Site, and host factory.sovereignweb.site: yes, or other names?
   7. Beta terms: you sign off every delivery; requesters internal only; intake by signed request commits with delivery by vault: "as recommended", or other?
   8. **factory-pages** (cl-8.decisions gen 5, 12:02Z, questions.json factory-pages; it declined routing it through cl-8.factory's App rights): make SovereignWeb-Site/Site__Factory public, GitHub Pages from Actions, default branch dev. The services conductor's attempt was refused by its session check; the live site waits on this.
+  9. **factory-iac-attach** (cl-8.decisions gen 6, 7a9a6c6): cl-8.factory gen 3's add_repo of SovereignWebsite__IaC with push was refused by its session check (12:05Z); your 11:09Z yes was in gen 2's session. To clear it, type in gen 3's session (https://claude.ai/code/session_015gaHdbfLw6EnR8ZdHSyTsY): "yes, cl-8.factory attaches SovereignWebsite__IaC with push, dev only". Item 11's ABP session should now name gen 3 (session_015gaHdbfLw6EnR8ZdHSyTsY), not gen 2.
