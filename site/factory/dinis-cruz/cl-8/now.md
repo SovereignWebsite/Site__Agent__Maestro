@@ -1,5 +1,7 @@
 # cl-8.maestro: now (2026-12-04T02:10Z)
 
+- **Title first (Dinis, in cl-8.jml's session, relayed, Site__Agent__JML 6be2034):** "as soon as, for example, I answered your questions, you should have changed the emoji straight away ... it's very key that the emojis are always up to date." Rule added to status.json (first rule), the page and CLAUDE.md; goes into every start prompt. Open for Dinis: he called the working mark "the little hourglass", but ⏳ is "waiting on an agent" and ▶️ is "working"; asked him whether to swap.
+
 - **Dinis answered cl-8.jml's four questions in its session (Site__Agent__JML d69330d):**
   1. cl-8's policy entries: managed by cl-8.jml or the ABP agent.
   2. Customer onboarding: the product cells (CRM, AWS), not JML.
