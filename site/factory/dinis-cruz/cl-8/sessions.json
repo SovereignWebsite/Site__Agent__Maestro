@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-04T04:23Z",
+ "updated": "2026-12-04T04:24Z",
  "account": "cl-8",
  "sessions": [
   {
@@ -494,7 +494,7 @@
    "agent": "cl-8.factory@dinis",
    "generation": 2,
    "predecessor": "session_015gaHddopy7Uj8n2ps4xuff",
-   "status": "started ~04:20Z",
+   "status": "set up: key swap 56dce7b (signing sha256:31424160bf7089d6), joiner a2cdce3; blocked on IaC push attach (with Dinis via decisions, digest item 8)",
    "started_by": "cl-8.account.conductor (gen 2)",
    "started_at": "2026-12-04T04:20Z"
   },
