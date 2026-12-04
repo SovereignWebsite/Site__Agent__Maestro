@@ -52,3 +52,4 @@
 ## 2026-12-04T13:05Z (gen 6)
 - Items 1 to 4, 6 (host name only), 7, 8 and 9 above are now put to Dinis in cl-8.maestro gen 6's session (https://claude.ai/code/session_015gaHdd9iXPgri233uMHsqM). Answers in gen 5's session are relayed by gen 5 before it is archived.
 - 13:08Z: item 10 too (cl-8.decisions gen 6 could not solve it, questions.json 90b0586).
+- 13:14Z: item 2 (aws-pause-lift) answered by Dinis in gen 6's session: "yes, resume the AWS cell".
