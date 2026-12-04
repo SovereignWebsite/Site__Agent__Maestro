@@ -325,7 +325,7 @@
    "url": "https://claude.ai/code/session_015gaHddQeT7QWt6cZ5W8Lpa",
    "title": "🟣 ▶️ 🧭 cl-8.conductor.tools@dinis",
    "agent": "cl-8.conductor.tools@dinis",
-   "status": "leaving at ~243k; renamed cl-8.tools.conductor; archived by cl-8.maestro once pushed",
+   "status": "archived 04:22Z by cl-8.maestro (gen 2); nothing unpushed; vouched gen 2 in 3c05046",
    "started_by": "cl-8.maestro@dinis",
    "started_at": "2026-12-03T18:51Z",
    "model": "claude-opus-5-5",
