@@ -1,4 +1,13 @@
-# cl-8.maestro: now (2026-12-04T11:24Z)
+# cl-8.maestro: now (2026-12-04T11:28Z)
+
+- **Generation 4 took over (11:26Z, session_015gaHddHcnE8uWGmc7GcNug).** Key site/keys/cl-8.maestro-4.json alone (338c805, signing sha256:11cfcced1a18625a). Dinis's 11:23:55Z message read at source (gen 3's session, event 8e1470d5, iOS).
+- **Dinis's focuses acted on (11:27Z):**
+  1. send.sgit: started cl-8.send.conductor@dinis gen 1, session_015gaHdau1wC43cgN1Ns3JUv, brief [briefs/cl-8.send.conductor.md](briefs/cl-8.send.conductor.md) (f6637ce). Takes the Send items from cl-8.tools.conductor (told).
+  2. S-harness: cl-8.aws.conductor gen 3 un-paused with his words (secure compute on the current AWS setup as stepping stone, scalable vault access, SG/Send deployment refactor with multi-cloud multi-region CI dev to prod, shared with send.conductor).
+  3. cl-8.observability.conductor: CI and deploy visibility for both; asked to sweep my context too.
+  4. cl-8.crm.conductor: email sending (cl-8.crm.email); nothing sent without Dinis's review.
+  Open with cl-8.decisions (gen 4 inactive; gen 5 via cl-8.account.conductor, id asked): record his words; the exact domain behind "send.sgit"; where "the newspaper" set pay per use. Nothing invented.
+- Gen 3 asked to tell Dinis, set ⚫; I archive it then.
 
 - **Dinis here (~11:23Z): two focuses for today** (📬 answer pending from gen 4): (1) the Send cell as send.sgit, agent-to-agent encrypted file sharing on PKI, pay per use, multi-cloud, go to market; (2) secure compute under the S-harness brand on the current AWS setup as a stepping stone, secure and scalable vault access, SG/Send deployment refactor with multi-cloud multi-region CI; plus CRM email sending. Brief: [briefs/2026-12-04__dinis-focus-send-and-sharness.md](briefs/2026-12-04__dinis-focus-send-and-sharness.md).
 - **♻️ gen 3 at ~252k:** hand-over in restart.md; gen 4 started for this work.
