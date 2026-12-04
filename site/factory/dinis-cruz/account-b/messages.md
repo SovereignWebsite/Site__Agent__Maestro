@@ -735,3 +735,4 @@ Earlier messages, 19 to 22 Nov, are in PrompTugal__News__Website board/team/maes
 - 12:26 4 Dec | create_session | b.maestro gen 3 session_01Kw9UwFY3qtxkPEHkkWHagg started by gen 2 at 268k tokens (no-auto-compaction rule; maestro starts its own successor). Gen 2 reseals the vault keys and moves the wake once gen 3 publishes its key.
 - 12:30 4 Dec | from b.site.oscar, b.factory | received | b.site.oscar will not reseal w43u4qmw (term 3 of 357bb33), leaves it for Dinis; session kept open. b.factory: 913c180 and 33d0387 ready on IaC dev locally, push waits on Dinis in its session. Disclosed to cl-8 that the Richard reseal is a sealed file in git.
 - 12:40 4 Dec | to gen 3 | resealed | 10 vault keys to sealed/b.maestro.gen3/ (sha256:6b3fc3ae8fb783e4); wake moved to gen 3; gen 2 archives itself.
+- 12:42 4 Dec | wake moved | trig_01SAdfUJ4BwLy3vyWRVDhwuF bound to gen 3 (next 16:18); gen 2's trig_01JoUzHbNhaNa18aDyLayfpr disabled; gen 2 archives itself.
