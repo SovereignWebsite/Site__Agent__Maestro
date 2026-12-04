@@ -9,7 +9,8 @@
    "name": "g.maestro@account-b.angelo",
    "session": "https://claude.ai/code/session_01Xp7gj2Ti4J71Cadtg2oxxh",
    "state": "running",
-   "does": "this maestro"
+   "does": "this maestro",
+   "generation": 1
   },
   {
    "name": "conductor.b@PrompTugal.angelo",

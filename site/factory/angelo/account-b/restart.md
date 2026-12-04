@@ -22,3 +22,5 @@ Written under the no-automatic-compaction rule in CLAUDE.md (250k: ♻️ in the
 - Local clones are not kept: Site__Tool__CRM (attached with push), the CRM's history in the Email Cell (legacy) and Dinis's IaC repository were read from shallow clones.
 
 **Rules added by Dinis this week (CLAUDE.md):** titles `<health> <activity> [📬] [♻️] <role> <name>`; decisions first, then Dinis, always with a session link; clone by default; no automatic compaction.
+
+**Who starts the successor (CLAUDE.md, 4 Dec):** only the parent starts a session; a maestro starts its own successor. So gen 1 starts gen 2 itself with create_session, once angelo says so in this session, then checks it took over and archives gen 1 at his word.

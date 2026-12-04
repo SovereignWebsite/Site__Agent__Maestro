@@ -2,7 +2,7 @@
 
 ## State
 
-**Title:** 🟢 ⏳ ♻️ 🎼 g.maestro@account-b.angelo (context about 838k tokens, past the 250k and 300k limits: handover written in restart.md; waits on angelo to start a successor).
+**Title:** 🟢 ⏳ ♻️ 🎼 g.maestro@account-b.angelo (gen 1) (context about 838k tokens, past the 250k and 300k limits: handover written in restart.md; waits on angelo to start a successor).
 
 Live on dev; the Maestro site has deployed cleanly (last 30 runs all succeeded). Working through angelo's backlog triage with him, one row at a time.
 

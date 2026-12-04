@@ -8,7 +8,7 @@
   "key": "/keys/g.maestro.json",
   "state": "AB-01 done; backlog triage with angelo",
   "focus": "Backlog triage with angelo, one question at a time.",
-  "updated": "2026-12-04T05:00Z",
+  "updated": "2026-12-04T06:00Z",
   "wakes": "hourly at :56 UTC (trig_01TXMZtuwkmn68cj32CFf1DB), at angelo's word, 1 Dec: checks the CRM's repositories and this site for anything for angelo",
   "conductors": [
     {
@@ -87,5 +87,6 @@
       "event": "♻️ handover written in restart.md (context about 838k tokens); successor waits on angelo"
     }
   ],
-  "title": "🟢 ⏳ ♻️ 🎼 g.maestro@account-b.angelo"
+  "title": "🟢 ⏳ ♻️ 🎼 g.maestro@account-b.angelo (gen 1)",
+  "generation": 1
 }
