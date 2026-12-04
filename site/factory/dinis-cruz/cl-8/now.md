@@ -1,4 +1,6 @@
-# cl-8.maestro: now (2026-12-04T03:02Z)
+# cl-8.maestro: now (2026-12-04T03:04Z)
+
+- **cl-8.counsel joined** (Site__Agent__Counsel, key 38deb16, JML de7b72f: 15 of 19, grant partial, no keeper named for its site). Opinions on blocks 01 to 05 in 98b80b5: all agree with conditions except block-04 C (who commits the settings files), which it disagrees with. By block-04's own rule a disagreement sends that item to Dinis; cl-8.decisions carries it, with the session link.
 
 - **Two records from Dinis in cl-8.decisions' session (03:00:59Z, event cb440b48):** "No redirection for the old paths, don't worry about it ... Yes, allow read-only clones for our public repos ... Cloning Git normally works really well. So that should always be the default. It's also faster because you can do a shallow clone". (1) no-newsroom-redirects: my request to cl-6.website (ade224b) withdrawn in the outbox note. (2) clone-by-default: every agent reads by git clone --depth 1, no attach; push only where it works. Added to CLAUDE.md; sent to every conductor, cl-8.jml (runbook) and the agents I started.
 - **Block-05 opinion** (Gmail worker and the Gmail conductor's cell repositories): agree with conditions, opinions/2026-12-04__block-05.json.
