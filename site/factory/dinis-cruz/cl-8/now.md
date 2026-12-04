@@ -16,6 +16,7 @@
 14. Services pipeline board (Site__Factory 58c26d7, 16 items): F-0007 Richard PDF sent?, F-0008 tracking video from AI demo clip (waiting since 11:06Z), F-0009 coaches mock picture, F-0010 Lambda flows film, F-0004 originals. All in services.conductor gen 2: https://claude.ai/code/session_015gaHdcyStdgvXLTuigHj5p
 Latest deck: decks/2026-12-04.md
 
+- **19:21Z:** services.conductor gen 2 ♻️ at 336k (hand-over decbc29): started gen 3 session_015gaHdaMWMk2T61jJ46G2Kz. Gen 2 vouches, then gen 9 (or I) check and archive gen 2. Observability.conductor gen 6 first commit b76b090 verified. Decisions 89a0a4f: 375k for observability gen 3 only; Dinis asked whether it applies to all.
 - **19:00Z:** observability.conductor gen 5 archived: key swap be85b93 good against its old key, new key names gen 6 session_015gaHdeEmuoeSh6puLbJf6P; nothing unpushed. Gen 6's first own commit still to verify (gen 9). Dinis 18:53Z in observability gen 3's session: recycling at 375k; relayed to decisions gen 8.
 - **18:56Z:** observability.conductor gen 6 started (session_015gaHdeEmuoeSh6puLbJf6P; gen 5 at 365k). Maestro gen 8 at ~408k: ♻️, hand-over in restart.md (de79804 plus this update). Waiting for Dinis to start a root gen 9.
 - **17:52Z:** padel richard-keeper gen 4 started by me for padel gen 6 (depth 8): session_015gaHddeJEykHrvPBevLfhn, key 1ed965a checked by clone; reseal target to b.maestro (outbox, replaces gen 3's). Gen 3's hand-over 50b4b28 is local only (push refused); needs Dinis in gen 3's session. Hand-over for gen 9 written (de79804).
