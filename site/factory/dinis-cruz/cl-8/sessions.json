@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-04T05:35Z",
+ "updated": "2026-12-04T05:37Z",
  "account": "cl-8",
  "sessions": [
   {
@@ -821,7 +821,7 @@
    "title": "cl-8.padel.hub@dinis (gen 1)",
    "agent": "cl-8.padel.hub@dinis",
    "generation": 1,
-   "status": "started ~05:34Z; successor of b.site.padel (account B); path map agreed",
+   "status": "key Site__Sport__Padel 98f7562 (signing sha256:7454020c3a76482e); successor of b.site.padel; take-over to follow",
    "started_by": "cl-8.padel.conductor (gen 2)",
    "started_at": "2026-12-04T05:34Z"
   }
