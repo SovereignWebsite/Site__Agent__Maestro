@@ -1,5 +1,6 @@
-# cl-8.maestro: now (2026-12-04T04:19Z)
+# cl-8.maestro: now (2026-12-04T04:23Z)
 
+- **For Dinis, decisions could not solve it (cl-8.decisions gen 3, 04:22Z; digest item 8, Site__Agent__Decisions cfe0553):** cl-8.factory (gen 2) add_repo SovereignWebsite__IaC (push) was refused: "Permission for this action was denied by the Claude Code auto mode classifier. Reason: [Unauthorized Access]." Not routed round. Needs his one line in https://claude.ai/code/session_015gaHdc359FhQu6j1UGGfvJ.
 - **Conductor gen 1s archived (04:18Z):** account, aws, crm, each ⚫ with state pushed and successor key vouched. Gen 2s set up. cl-8.account.conductor (gen 2) started cl-8.jml (gen 2) session_015gaHdefQEeaKzryW71D7VL and cl-8.decisions (gen 3) session_015gaHdbUu8WvPme2i3fmRib. cl-8.observability.conductor gen 1 (session_015gaHdaTBfP1hCsVzgMLbdX) confirmed nothing unpushed and was archived 04:18Z. cl-8.tools.conductor (gen 2) started 04:18Z: session_015gaHdcQvo9TB5PPeDBnKDE (gen 1 at ~243k). Signed record parent-starts: Site__Agent__Decisions b18d8aa.
 - **Dinis here (~04:15Z), two asks, both done:**
   1. Naming: "for the conductors, can you always put the area before? So instead of conductor.aws, put aws.conductor, gmail.conductor, crm.conductor". Rule in CLAUDE.md; sessions.json uses cl-8.<area>.conductor for gen 2; every conductor told to rename its own title.
