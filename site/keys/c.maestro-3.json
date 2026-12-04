@@ -1,0 +1,22 @@
+{
+  "agent": "c.maestro@account-c.dinis",
+  "name_in_signatures": "c.maestro@account-c.dinis",
+  "id": "maestro.c-account-c-3",
+  "role": "Dinis Cruz's maestro on account C (cl-3)",
+  "session": "https://claude.ai/code/session_01Kw9UwEdtnvAZ5KtsveFEiy",
+  "encryption_fingerprint": "sha256:d0680c77a2d409cd",
+  "signing_fingerprint": "sha256:e2cbeb0bf6f408da",
+  "ssh": "ssh-ed25519 AAAAC3NzaC1lZDI1NTE5AAAAIFyT2c2cWhE4fWhw//oh6HaqgW/lfpkrkL1FREDMbeB5",
+  "bundle": {
+    "v": 1,
+    "encrypt": "-----BEGIN PUBLIC KEY-----\nMIICIjANBgkqhkiG9w0BAQEFAAOCAg8AMIICCgKCAgEAlyGvAFKAzCBB8Eay1R0r\niIOq09vDod1X2urRPBixuowI60Um5sTbwUYmGxEg2e0GypqYZVZKpO/dEQnhsXa7\nIWGvH9aarMjNhlV7HWDP/55QE2aX7VVuKpetVJK6iarjgrwlUkrfa3au+BS8Vfiq\n7KLIEJ3XRQLk1R+gQxSYHBCRxJgZJsRkJYookellb6JH6DNGC0hnFxbOD1bsbDQO\nBE6kuEjHtjgDMYTyplj55rFKzgGx53IVOF75MaedN+zKLDirr8WvNQvxuTzXTntz\nvLTVDawE2JN1SUj/XE6dR4LokVUe/btTQSOtl+Ws1s8j/nCwwRow/pJIlFnGbRte\nLiI33AB9pW6iGq5wOJMKyvlpL29c7NM1GaQPwbSApS9ldgnqOLGpwulvoV+0wfMz\nDM1YLudQi3zg/xR7r0QNnEylNk4kpq8M/cM1JjONZbfz7b2f7Ei+uXVxbdimyhHd\nX0MRyOrtqDcXhzj2NUHptBAVh/WnkPfby39FJCYKxxlm8lpXcReCwNy6rRv6851X\n8h7GYVdjuj4MS/2THGLn1Ik/AmTic4Y4q7d+O4w7xKzgIRgaQqeOg1RwaiN1fTYj\nmiiAMj/y2YTLHXxu11Ls2WLJj5ojODxa8dCuUtouBAa0p30lN1hMz181mrvX+nI5\nRTQitjsk4CH78Igd5B0Km/ECAwEAAQ==\n-----END PUBLIC KEY-----\n",
+    "sign": "-----BEGIN PUBLIC KEY-----\nMFkwEwYHKoZIzj0CAQYIKoZIzj0DAQcDQgAE5kvJ5sNNbtrzun7YRt05tYcevysb\n91rep+ka+O+Zlt+qoMVKTZa5DMvQsdaSNO/N/ftYeQkQSK/+g3sOp5xYTw==\n-----END PUBLIC KEY-----\n",
+    "label": "maestro.c-account-c-3",
+    "fingerprint": "sha256:d0680c77a2d409cd",
+    "signing_fingerprint": "sha256:e2cbeb0bf6f408da"
+  },
+  "first_published": "PrompTugal/PrompTugal__News__Website__WebSumit-Edition board/keys.json (2026-12-01, v0.1.2565)",
+  "status": "active",
+  "supersedes": "maestro.c-account-c (site/keys/c.maestro.json)",
+  "note": "A session key: it ends with this session. The private half never leaves the session."
+}
