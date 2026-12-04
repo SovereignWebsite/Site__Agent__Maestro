@@ -51,3 +51,4 @@
 31. get_session's context_usage for my own session read 0 for the whole first hour while I was at 284k; I found out only when Dinis's message arrived. Watch it from the session list or another agent's sweep too, and ask cl-8.observability to include the maestro. And Dinis may keep a session past 300k at his word ("we do on this session because this session has good capacity", 4 Dec ~04:36Z): his line in the session outranks the recycle record for that session.
 32. Where a signer check reads only the short key name, the old session pushes its hand-over before the successor starts (cl-8.aws.conductor gen 2, lambda's bc90a52 refused).
 
+33. Start prompts must not set the Agent: trailer to the title name: signer checks (.github/ci/signers.mjs) match the trailer to the signing key's agent (e.g. cl-8.conductor.crm-4@dinis). Say "Agent: <the agent name in your key file>" and keep titles area-first (aws gen 3, gmail gen 2 and crm gen 4 all hit it, 4 Dec 11:20Z).
