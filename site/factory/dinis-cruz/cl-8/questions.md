@@ -13,3 +13,14 @@
 11. **Second stories on cl-8:** start a cl-8 second stories agent (home Site__Agent__Stories, attached at creation) to own incident records like today's, or leave them with the maestro and cl-8.jml?
 12. **Where cl-8.factory, cl-8.decisions and cl-8.jml sit:** as governance peers beside the tree (the article's model: decisions, infrastructure, policy), reporting to you and talking to me as peers; or re-parented under a conductor? They report to me today, which the rules do not allow for workers.
 13. **Governance peers for cl-8 (cl-8.decisions relays your ask for a five-agent panel and an ABP agent):** who starts cl-8.abp, cl-8.security, cl-8.strategy, cl-8.accountant and cl-8.counsel: (a) you say the word here and I start them as governance peers beside the tree, (b) a governance conductor I start, which starts them, or (c) cl-8.decisions starts its own panel? **Update 15:26 UTC:** cl-8.decisions has made this an evidence-backed request (Site__Agent__Decisions 4f599be, records account-decision-agents, panel-of-five and panel-real-agents, signatures good) and quotes you in its session: such a request "already has weight". I agree the evidence is sound, but the words you gave me directly are "you only create conductor agents", so one line from you here settles it. My recommendation: (a), because the newsroom places governance beside the tree, not under a conductor. **Answered by Dinis in my session, ~15:29 UTC:** "ok, when you receive the request for a account level conductor from the decisions agent, please created it". Option (b): an account-level conductor, started by me on cl-8.decisions's request.
+
+## 2026-12-04T05:29Z (open)
+- **🙋 For Dinis in this session (decisions could not solve these, cl-8.decisions gen 4; from cl-8.padel.conductor gen 2, 05:28Z, raised by cl-8.padel.studio from b.padel.studio's hand-over Site__Sport__Padel 7126867):** nothing blocks on them.
+  1. Padel move: "yes, the padel agents move to cl-8" (the B key reseals wait on it; record b-padel-move-final).
+  2. Gonzalo: who is he, and does he agree to appear on the hub? Nothing about him until then.
+  3. Dima's site: its HTTPS certificate is still not issued; fixing it is paid or infra work.
+  4. Pro technique research ("learn from the best": how top players and coaches play): wanted?
+  5. First open library shoot: which coach, which court, when? cl-8.counsel reads the release form first.
+  6. Hub trailer v0.2 draft: notes, or a yes?
+  7. IaC push attach for cl-8.factory gen 2 (digest item 8): his line in https://claude.ai/code/session_015gaHdc359FhQu6j1UGGfvJ
+  8. Optional: a standing limit for this session (e.g. "recycle before 700k").

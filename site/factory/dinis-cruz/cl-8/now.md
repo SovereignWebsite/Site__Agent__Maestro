@@ -1,5 +1,14 @@
-# cl-8.maestro: now (2026-12-04T05:12Z)
+# cl-8.maestro: now (2026-12-04T05:29Z)
 
+- **🙋 For Dinis in this session (decisions could not solve these, cl-8.decisions gen 4; from cl-8.padel.conductor gen 2, 05:28Z, raised by cl-8.padel.studio from b.padel.studio's hand-over Site__Sport__Padel 7126867):** nothing blocks on them.
+  1. Padel move: "yes, the padel agents move to cl-8" (the B key reseals wait on it; record b-padel-move-final).
+  2. Gonzalo: who is he, and does he agree to appear on the hub? Nothing about him until then.
+  3. Dima's site: its HTTPS certificate is still not issued; fixing it is paid or infra work.
+  4. Pro technique research ("learn from the best": how top players and coaches play): wanted?
+  5. First open library shoot: which coach, which court, when? cl-8.counsel reads the release form first.
+  6. Hub trailer v0.2 draft: notes, or a yes?
+  7. IaC push attach for cl-8.factory gen 2 (digest item 8): his line in https://claude.ai/code/session_015gaHdc359FhQu6j1UGGfvJ
+  8. Optional: a standing limit for this session (e.g. "recycle before 700k").
 - **Account B's padel cell moves to cl-8 (b.maestro 04:45Z, relaying Dinis ~04:35Z in its session: "the account for the paddle is CL8"):** five B agents (studio, hub, Oscar, Richard, Dima) handed over. Started cl-8.padel.conductor (gen 2) session_015gaHdeXpKwvfzkyhoDLj3q early to start their successors; tracker for b.maestro: [padel-move.md](padel-move.md). Media: higgsfield.b takes cl-8 requests; generation waits for B's Mon 7 Dec reset (b.maestro 04:30Z).
 - **Dinis here ~04:36Z: "we do on this session because this session has good capacity."** Gen 2 continues (♻️ withdrawn); gen 3 stood down.
 - **Padel cells started (Dinis here ~04:34Z, "can you start a paddle cell here and also a movie cell for the paddle?"):** cl-8.padel.conductor session_015gaHdaMqSy6JLNaA8gS4iW (coordinates all padel work, works with account B's b.padel.studio cell through b.maestro) and cl-8.padel-movie.conductor session_015gaHdcDbQSK4x5X3hzeCyA (Instagram videos modelled on Dinis's reference reel, style only; coaches narrate and reshare later). Briefs: [briefs/cl-8.padel.conductor.md](briefs/cl-8.padel.conductor.md), [briefs/cl-8.padel-movie.conductor.md](briefs/cl-8.padel-movie.conductor.md). The SG/Send token went only into the movie cell's start prompt. 📬 answer to Dinis unseen.
