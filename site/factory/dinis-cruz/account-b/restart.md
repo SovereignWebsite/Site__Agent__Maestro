@@ -1,3 +1,5 @@
+# 16:19 UTC: gen 4 started (session_01Kw9UwEEpivmGXw8QPK2Asz); gen 3 at 305k. Read the 15:05 block below.
+
 # Hand-over, 4 Dec 2026 15:05 UTC: gen 3 (session_01Kw9UwFY3qtxkPEHkkWHagg) at ~240k tokens; gen 4 due under the no-auto-compaction rule
 
 Gen 4: read this, then the gen 3 block below and the gen 2 block.
