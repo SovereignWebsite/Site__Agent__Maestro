@@ -13,7 +13,7 @@ Read this block, then now.md (12:20 wake at the top), the last 40 lines of messa
 - Dinis confirmed in cl-8.maestro's session 11:07:38Z (event bd9075f2; Site__Agent__Decisions 357bb33).
 - Archived: dima.b, b.site.padel, richard.b (08:20), b.padel.studio (11:30).
 - Done: 5yxjm2l6 resealed to cl-8.padel.richard-keeper-2 (sealed/to-cl-8/, ea604d1); volleys code with cl-8.padel.studio-2 (Site__Sport__Padel 7643f79).
-- OPEN: b.site.oscar (session_01Kw9UwEVYWcv1JsnLSGxUVK) reseals w43u4qmw to cl-8.padel.oscar-2 (69849794240cdd39) itself, reports the commit; then archive it and note it in the cl-8 outbox file reseals-and-relays.md.
+- OPEN: b.site.oscar (session_01Kw9UwEVYWcv1JsnLSGxUVK) declined to reseal w43u4qmw under term 3 of 357bb33 and left it for Dinis (rotate, or recreate the Oscar vault from his originals). Keep the session open until Dinis decides; then archive it. b.factory has 913c180 and 33d0387 ready locally; push waits on Dinis in its session.
 
 ## Other open
 - b.factory (session_01Kw9UwBqEqrxrSBwvLEVJY6) asked 12:21 to retire cl-8.factory gen 1 in IaC team/keys.json and set gen 2 in policy/abp.json; record its answer in outbox/2026-12-04__to-cl-8-maestro__reseals-and-relays.md.
