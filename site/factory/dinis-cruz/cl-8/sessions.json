@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-04T04:50Z",
+ "updated": "2026-12-04T05:12Z",
  "account": "cl-8",
  "sessions": [
   {
@@ -627,13 +627,14 @@
    "title": "cl-8.padel.conductor@dinis",
    "agent": "cl-8.padel.conductor@dinis",
    "generation": 1,
-   "status": "set up: key 171834e (signing sha256:469a1588a32cf71c), area, padel-map.md and joiner 148f566 (Site__Agent__Conductor cl-8/padel/)",
+   "status": "leaving at ~229k (gen 2 started early for the B padel move); archived by cl-8.maestro once pushed",
    "started_by": "cl-8.maestro@dinis (gen 2)",
    "started_at": "2026-12-04T04:37Z",
    "model": "claude-opus-5-5",
    "repositories": [
     "SovereignWebsite/Site__Agent__Conductor (home, push)"
-   ]
+   ],
+   "successor": "session_015gaHdeXpKwvfzkyhoDLj3q"
   },
   {
    "id": "session_015gaHdcDbQSK4x5X3hzeCyA",
@@ -703,6 +704,21 @@
    "status": "set up: key 47f4cec (signs as cl-8.conductor.crm-3@dinis, signing sha256:f459daf079cc60cd), area and joiner 1a5e704; workers all under 300k",
    "started_by": "cl-8.maestro@dinis (gen 2)",
    "started_at": "2026-12-04T04:4xZ"
+  },
+  {
+   "id": "session_015gaHdeXpKwvfzkyhoDLj3q",
+   "url": "https://claude.ai/code/session_015gaHdeXpKwvfzkyhoDLj3q",
+   "title": "cl-8.padel.conductor@dinis (gen 2)",
+   "agent": "cl-8.padel.conductor@dinis",
+   "generation": 2,
+   "predecessor": "session_015gaHdaMqSy6JLNaA8gS4iW",
+   "status": "started 05:11Z; job: start cl-8 successors of account B's five padel agents",
+   "started_by": "cl-8.maestro@dinis (gen 2)",
+   "started_at": "2026-12-04T05:11Z",
+   "model": "claude-opus-5-5",
+   "repositories": [
+    "SovereignWebsite/Site__Agent__Conductor (home, push)"
+   ]
   }
  ],
  "scheduled_tasks": [],

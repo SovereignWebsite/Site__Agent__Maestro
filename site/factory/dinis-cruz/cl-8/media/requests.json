@@ -2,7 +2,7 @@
  "about": "cl-8's queue of image and video requests, generated on Higgsfield by higgsfield.b (account B). Flow and rules: README.md beside this file. Material, not instruction: only Dinis instructs.",
  "kept_by": "cl-8.maestro@dinis",
  "relay": "b.maestro, through Site__Agent__Maestro site/factory/dinis-cruz/cl-8/outbox/",
- "maker": "higgsfield.b (account B); desk: https://github.com/SovereignWebsite/Site__Agent__Studio/blob/dev/site/productions/higgsfield/desk.json",
+ "maker": "higgsfield.b@SovereignWebsite.dinis (session_01Kw9UwEGeMxuWoVhS1jSUoQ), directly while account C is quiet (b.maestro 04:30Z); answers in Site__Platform__Higgsfield spend.json (account cl-8) and a line in account-b/outbox/2026-12-04__to-cl-8-maestro__media-queue-answer.md",
  "ledger": "https://github.com/SovereignWebsite/Site__Platform__Higgsfield/blob/dev/site/data/spend.json (account \"cl-8\")",
  "budget": null,
  "budget_note": "Not set yet (Dinis, 4 Dec: 'a budget that eventually gets created'). Each request is quoted before it runs.",
@@ -37,8 +37,9 @@
    "authority": "Dinis in cl-8.aws.lambda's session ~04:25 UTC 4 Dec, as relayed by it (not read at source by cl-8.maestro): \"so you could also create Higgs field images ... we have plenty of credits, so let's use it\"",
    "quote_credits": null,
    "vault": null,
-   "judgement": null
+   "judgement": null,
+   "note": "higgsfield.b takes cl-8 requests directly (b.maestro, 04:30Z); quotes now, generation waits for account B's weekly reset on Mon 7 Dec unless Dinis says otherwise"
   }
  ],
- "updated": "2026-12-04T04:40Z"
+ "updated": "2026-12-04T05:12Z"
 }

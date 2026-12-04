@@ -1,5 +1,6 @@
-# cl-8.maestro: now (2026-12-04T04:38Z)
+# cl-8.maestro: now (2026-12-04T05:12Z)
 
+- **Account B's padel cell moves to cl-8 (b.maestro 04:45Z, relaying Dinis ~04:35Z in its session: "the account for the paddle is CL8"):** five B agents (studio, hub, Oscar, Richard, Dima) handed over. Started cl-8.padel.conductor (gen 2) session_015gaHdeXpKwvfzkyhoDLj3q early to start their successors; tracker for b.maestro: [padel-move.md](padel-move.md). Media: higgsfield.b takes cl-8 requests; generation waits for B's Mon 7 Dec reset (b.maestro 04:30Z).
 - **Dinis here ~04:36Z: "we do on this session because this session has good capacity."** Gen 2 continues (♻️ withdrawn); gen 3 stood down.
 - **Padel cells started (Dinis here ~04:34Z, "can you start a paddle cell here and also a movie cell for the paddle?"):** cl-8.padel.conductor session_015gaHdaMqSy6JLNaA8gS4iW (coordinates all padel work, works with account B's b.padel.studio cell through b.maestro) and cl-8.padel-movie.conductor session_015gaHdcDbQSK4x5X3hzeCyA (Instagram videos modelled on Dinis's reference reel, style only; coaches narrate and reshare later). Briefs: [briefs/cl-8.padel.conductor.md](briefs/cl-8.padel.conductor.md), [briefs/cl-8.padel-movie.conductor.md](briefs/cl-8.padel-movie.conductor.md). The SG/Send token went only into the movie cell's start prompt. 📬 answer to Dinis unseen.
 - **♻️ gen 2 at ~284k (04:35Z): handover in restart.md; Dinis's padel cell and padel movie cell request (~04:34Z) is gen 3's first job.**
