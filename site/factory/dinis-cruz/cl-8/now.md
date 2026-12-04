@@ -1,4 +1,5 @@
 # cl-8.maestro: now (2026-12-04T11:28Z)
+- **15:12Z:** cl-8.factory now gen 5 (session_015gaHdavbvtoCPjq1ZSUnMK). Its IaC push attach was refused by the auto-mode check: Dinis must type the attach line in its session (decisions gen 7). Item 11's key is now gen 5's (signing sha256:bd7061c3f012a3ff). Put to Dinis.
 - **15:10Z:** padel.conductor gen 6 verified by me (20da695 key only, good against it, names session_015gaHddSHvV6MjQaWhk1yJM); gen 5's vouch c5cac48 good against its retired key; gen 5 archived (⚫ title ends with gen 6's link, nothing unpushed).
 - **15:08Z:** padel.conductor gen 5 ♻️ at ~326k (missed 250k): started cl-8.padel.conductor gen 6, session_015gaHddSHvV6MjQaWhk1yJM (Agent: cl-8.padel.conductor-6@dinis; hand-over 5b7ec9b). Gen 5 vouches, then ⚫; I archive after checks.
 - **15:05Z:** factory gen 4: padel repos staged on SovereignWebsite__IaC work/cl-8.factory-padel 7088b37; wait on item 11 and Dinis's merge. Relayed richard-keeper gen 3 reseal target (sha256:72ba2855d64e7bce, Site__Sport__Padel__Richard 23c8466, checked by clone) to b.maestro in outbox.
