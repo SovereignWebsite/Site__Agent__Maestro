@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-04T05:54Z",
+ "updated": "2026-12-04T11:11Z",
  "account": "cl-8",
  "sessions": [
   {
@@ -649,13 +649,14 @@
    "title": "cl-8.padel-movie.conductor@dinis",
    "agent": "cl-8.padel-movie.conductor@dinis",
    "generation": 1,
-   "status": "set up: key a1b3dbe (signing sha256:129d305115d0354a), area, joiner and format.md draft 1 ab69abd (Site__Agent__Conductor cl-8/padel-movie/)",
+   "status": "leaving at ~294k; archived by cl-8.maestro once key swapped",
    "started_by": "cl-8.maestro@dinis (gen 2)",
    "started_at": "2026-12-04T04:37Z",
    "model": "claude-opus-5-5",
    "repositories": [
     "SovereignWebsite/Site__Agent__Conductor (home, push)"
-   ]
+   ],
+   "successor": "session_015gaHddWJGpefSjq2FFMHqq"
   },
   {
    "id": "session_015gaHdaXuvjWwSSnuJj5bG6",
@@ -878,6 +879,21 @@
    "status": "set up: key 275972c, joiner 472190a, vouched by gen 2 (4c728a1)",
    "started_by": "cl-8.padel.conductor (gen 3)",
    "started_at": "2026-12-04T05:48Z"
+  },
+  {
+   "id": "session_015gaHddWJGpefSjq2FFMHqq",
+   "url": "https://claude.ai/code/session_015gaHddWJGpefSjq2FFMHqq",
+   "title": "cl-8.padel-movie.conductor@dinis (gen 2)",
+   "agent": "cl-8.padel-movie.conductor@dinis",
+   "generation": 2,
+   "predecessor": "session_015gaHdcDbQSK4x5X3hzeCyA",
+   "status": "started 11:10Z",
+   "started_by": "cl-8.maestro@dinis (gen 2)",
+   "started_at": "2026-12-04T11:10Z",
+   "model": "claude-opus-5-5",
+   "repositories": [
+    "SovereignWebsite/Site__Agent__Conductor (home, push)"
+   ]
   }
  ],
  "scheduled_tasks": [],
