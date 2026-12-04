@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-04T04:43Z",
+ "updated": "2026-12-04T04:44Z",
  "account": "cl-8",
  "sessions": [
   {
@@ -82,13 +82,14 @@
    "agent": "cl-8.crm.conductor@dinis",
    "generation": 2,
    "predecessor": "session_015gaHdcZVV6eJMcbsqMd5rM",
-   "status": "set up: key d554f9e (signs as cl-8.conductor.crm-2@dinis), JML 196947a; recycling vault-share first",
+   "status": "leaving at ~256k after recycling all CRM workers; archived by cl-8.maestro once pushed",
    "started_by": "cl-8.maestro@dinis (gen 2)",
    "started_at": "2026-12-04T04:11Z",
    "model": "claude-opus-5-5",
    "repositories": [
     "SovereignWebsite/Site__Agent__Conductor (home, push)"
-   ]
+   ],
+   "successor": "session_015gaHdemNfmXNfF7UugFWYF"
   },
   {
    "id": "session_015gaHddopy7Uj8n2ps4xuff",
@@ -380,23 +381,29 @@
    "id": "session_015gaHdaHP4ie9ZFmFvBAP2Y",
    "url": "https://claude.ai/code/session_015gaHdaHP4ie9ZFmFvBAP2Y",
    "agent": "cl-8.crm.vault-share@dinis",
-   "status": "set up: all attached, no refusals (setup.json a61c28f)",
+   "status": "archived 04:30Z by cl-8.crm.conductor (gen 2)",
    "started_by": "cl-8.conductor.crm@dinis",
    "repositories": [
     "SovereignWebsite/Site__Agent__CRM (home)",
     "SovereignWebsite/Site__Tool__CRM (push)"
-   ]
+   ],
+   "title": "cl-8.crm.vault-share@dinis (gen 1)",
+   "generation": 1,
+   "successor": "session_015gaHdcwVZYmcsy91Rk6Dop"
   },
   {
    "id": "session_015gaHddP7RoPk3QurNh7zcG",
    "url": "https://claude.ai/code/session_015gaHddP7RoPk3QurNh7zcG",
    "agent": "cl-8.crm.keeper@dinis",
-   "status": "set up: all attached (Site__Tool__CRM push; Site__Agent__ABP, Site__Tool__Google__Gmail read)",
+   "status": "archived 04:41Z by cl-8.crm.conductor (gen 2)",
    "started_by": "cl-8.conductor.crm@dinis",
    "repositories": [
     "SovereignWebsite/Site__Agent__CRM (home)",
     "SovereignWebsite/Site__Tool__CRM (push)"
-   ]
+   ],
+   "title": "cl-8.crm.keeper@dinis (gen 1)",
+   "generation": 1,
+   "successor": "session_015gaHdaZyD3rVj3oZUxB9Yw"
   },
   {
    "id": "session_015gaHddwycBDMoA4tbDqXAW",
@@ -553,7 +560,7 @@
    "agent": "cl-8.richard.padel@dinis",
    "generation": 2,
    "predecessor": "session_015gaHdaNsTJTu8i8SdLaA4H",
-   "status": "started 04:22Z",
+   "status": "set up and checked by its conductor",
    "started_by": "cl-8.crm.conductor (gen 2)",
    "started_at": "2026-12-04T04:22Z"
   },
@@ -596,8 +603,8 @@
    "title": "cl-8.crm.vault-share@dinis (gen 2)",
    "agent": "cl-8.crm.vault-share@dinis",
    "generation": 2,
-   "predecessor": null,
-   "status": "started; gen 1 archived 04:30Z",
+   "predecessor": "session_015gaHdaHP4ie9ZFmFvBAP2Y",
+   "status": "set up and checked by its conductor",
    "started_by": "cl-8.crm.conductor (gen 2)",
    "started_at": "2026-12-04T04:30Z"
   },
@@ -672,6 +679,28 @@
    "status": "set up, key and joiner checked by its conductor",
    "started_by": "cl-8.aws.conductor (gen 2)",
    "started_at": "2026-12-04T04:3xZ"
+  },
+  {
+   "id": "session_015gaHdaZyD3rVj3oZUxB9Yw",
+   "url": "https://claude.ai/code/session_015gaHdaZyD3rVj3oZUxB9Yw",
+   "title": "cl-8.crm.keeper@dinis (gen 2)",
+   "agent": "cl-8.crm.keeper@dinis",
+   "generation": 2,
+   "predecessor": "session_015gaHddP7RoPk3QurNh7zcG",
+   "status": "set up and checked by its conductor",
+   "started_by": "cl-8.crm.conductor (gen 2)",
+   "started_at": "2026-12-04T04:4xZ"
+  },
+  {
+   "id": "session_015gaHdemNfmXNfF7UugFWYF",
+   "url": "https://claude.ai/code/session_015gaHdemNfmXNfF7UugFWYF",
+   "title": "cl-8.crm.conductor@dinis (gen 3)",
+   "agent": "cl-8.crm.conductor@dinis",
+   "generation": 3,
+   "predecessor": "session_015gaHddpBJatmvaSUYJtvHE",
+   "status": "started",
+   "started_by": "cl-8.maestro@dinis (gen 2)",
+   "started_at": "2026-12-04T04:4xZ"
   }
  ],
  "scheduled_tasks": [],
