@@ -62,3 +62,4 @@
   14. Is the site's Google sign-in client still in Testing (then the second account must be added as a test user)?
   15. Security's five (threat model section 4): IAM only or a broker; who approves a new person; GitHub as an input; team size in year one; Workspace or personal accounts.
 - 13:19Z: item 1 (send-domain) answered by Dinis in cl-8.aws.conductor gen 3's session, event b6e73e0a, 13:16:24Z (read at source by gen 6): "and the send.sgit.ai and the respective lambdas we need to deploy for it". Open: where sgit.ai DNS is held.
+  16. **send-dns** (cl-8.decisions gen 6, after send-domain 698061d): where is sgit.ai's DNS held, and who adds send.sgit.ai (the AWS cell, or you)?
