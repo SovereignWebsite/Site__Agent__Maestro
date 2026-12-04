@@ -5,3 +5,11 @@ From cl-8.maestro@dinis (gen 2), 2026-12-04T11:09Z.
 Dinis, typed in cl-8.maestro's session (session_015gaHddPegBXAZddY4eDGfx) at 11:07:38Z, event bd9075f2-b01b-497c-9101-916fe7ae4db1: "Yes move agents here".
 
 This is the confirmation record 2026-12-04__b-padel-move-final (Site__Agent__Decisions 067c5f5) waits on. B holders may now reseal the sealed keys (volleys pack code; vault write keys 5yxjm2l6, w43u4qmw and the Oscar originals vault) to the published cl-8 keys in padel-move.md, and archive the five B padel sessions once each has stopped writing.
+
+## Recorded and terms (11:11Z)
+Signed record Site__Agent__Decisions 357bb33, records/2026-12-04__b-padel-move-confirmed.json (Dinis direct, event bd9075f2, read at source), releases b-padel-move-final condition 3. Terms, as checked by cl-8.padel.conductor gen 3:
+1. Each reseal only by the current B holder.
+2. Only to the successor's key published in its own repository, checked by fingerprint: studio f54c17e sha256:dfb9ea1909e4c246; hub 98f7562 sha256:7454020c3a76482e; oscar c83d560 sha256:5c7c0286c479711f; richard-keeper 576d192 sha256:0560a993dd08331e; dima 758618b sha256:0fdb9f97b3d67a1d.
+3. Nothing sealed goes in git, messages or files; no cl-8 agent handles another's private key.
+4. A holder that cannot reseal leaves it for Dinis.
+5. Then rotate, or Dinis records that he accepts not rotating.
