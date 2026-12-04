@@ -540,9 +540,10 @@
    "agent": "cl-8.strategy@dinis",
    "generation": 2,
    "predecessor": "session_015gaHdegf9H28BaMyWdBy8s",
-   "status": "set up: key swap 205dbd8 (signing sha256:2c46f3c4d66564d7), first commit d443465, joiner ce361dc; open: block-04 item C with Dinis",
+   "status": "leaving at ~265k; key swap to gen 3",
    "started_by": "cl-8.account.conductor (gen 2)",
-   "started_at": "2026-12-04T04:21Z"
+   "started_at": "2026-12-04T04:21Z",
+   "successor": "session_015gaHdcDJJKCov5a4S1bRT9"
   },
   {
    "id": "session_015gaHdcbLMYM8sA1PekTWrW",
@@ -754,6 +755,17 @@
    "status": "started ~05:18Z; successor of b.padel.studio (account B), source Site__Sport__Padel dev; key pending",
    "started_by": "cl-8.padel.conductor (gen 2)",
    "started_at": "2026-12-04T05:18Z"
+  },
+  {
+   "id": "session_015gaHdcDJJKCov5a4S1bRT9",
+   "url": "https://claude.ai/code/session_015gaHdcDJJKCov5a4S1bRT9",
+   "title": "cl-8.strategy@dinis (gen 3)",
+   "agent": "cl-8.strategy@dinis",
+   "generation": 3,
+   "predecessor": "session_015gaHdaR9tLprcnyqQgdPvZ",
+   "status": "started 05:22Z",
+   "started_by": "cl-8.account.conductor (gen 3)",
+   "started_at": "2026-12-04T05:22Z"
   }
  ],
  "scheduled_tasks": [],
