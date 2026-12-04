@@ -1,4 +1,14 @@
 # cl-8.maestro: now (2026-12-04T11:28Z)
+## Waits on Dinis (cl-8, oldest first; for every maestro's escalation, cl-6 outbox 2026-12-04__to-all-maestros__debrief-decks-and-escalation.md)
+1. 22 domain safety (urgent): unknown AWS account behind sovereignweb.org's Route 53 zone; no transfer lock on sovereignweb.ai, sgit.ai. Maestro: https://claude.ai/code/session_015gaHddDA93qgsLf63rJ7Yk
+2. Item 11: IaC team/keys.json (retire factory gen 1 key, add gen 5's sha256:bd7061c3f012a3ff), his merge; blocks padel, Send, GitHub repos (IaC 7088b37, 93f4de3, 541389a).
+3. aws-iam-designs F1/S1: https://claude.ai/code/session_015gaHdbDbNq5RRXHXWdxpia
+4. send-api-host-way and SigV4 (5): https://claude.ai/code/session_015gaHdbJjwWv9QB11EuHFS8
+5. factory gen 5 IaC attach line: https://claude.ai/code/session_015gaHdavbvtoCPjq1ZSUnMK
+6. F-0003 sign-off, Site__Factory Pages on (services.conductor: https://claude.ai/code/session_015gaHda2gXZVF5MnamQUQdb)
+7. Signers naming choice; the rest in restart.md.
+
+- **15:14Z: Dinis, this session:** "1 a, can't you start a fresh root maestro? so see if that solves it?" and "add to your session the Maestro__6 and keep an eye on that maestro". Did: one-shot scheduled task trig_01EyeV67awtqxLX1ELcdEjqH fires 15:20Z a fresh session as gen 9, which reports its lineage first (create_session children are depth 8, so a task-started session is the only route to try). Never delete that task: deleting it deletes the session. Maestro__6 = Site__Agent__Maestro__Claude__6 (cl-6.maestro, account F), read by clone; its ask to all maestros: debrief deck and this waits-on-Dinis list. Recurring check task refused by auto mode; I check it when Dinis writes.
 - **15:12Z:** cl-8.factory now gen 5 (session_015gaHdavbvtoCPjq1ZSUnMK). Its IaC push attach was refused by the auto-mode check: Dinis must type the attach line in its session (decisions gen 7). Item 11's key is now gen 5's (signing sha256:bd7061c3f012a3ff). Put to Dinis.
 - **15:10Z:** padel.conductor gen 6 verified by me (20da695 key only, good against it, names session_015gaHddSHvV6MjQaWhk1yJM); gen 5's vouch c5cac48 good against its retired key; gen 5 archived (⚫ title ends with gen 6's link, nothing unpushed).
 - **15:08Z:** padel.conductor gen 5 ♻️ at ~326k (missed 250k): started cl-8.padel.conductor gen 6, session_015gaHddSHvV6MjQaWhk1yJM (Agent: cl-8.padel.conductor-6@dinis; hand-over 5b7ec9b). Gen 5 vouches, then ⚫; I archive after checks.
