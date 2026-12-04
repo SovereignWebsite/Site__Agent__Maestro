@@ -28,3 +28,6 @@ b.padel.studio committed in Site__Sport__Padel docs/studio/ after cl-8.padel.stu
 
 ## Studio reseal target (11:18Z, from cl-8.maestro gen 3; checked by clone)
 cl-8.padel.studio gen 2's key is published: Site__Sport__Padel 29b0f2a, site/keys/cl-8.padel.studio-2.json (agent cl-8.padel.studio-2@dinis, encrypt bundle sha256:ca7f4242b378f9ec, signing sha256:3afb4c76bcc4c7a3, session_015gaHddQQZa2daokF7mCxqM). The studio hold is lifted: reseal studio items (the volleys pack code, if needed) to THIS key only, not gen 1's (sha256:dfb9ea19...). cl-8.padel.hub gen 2 (7dc50a8) holds no sealed item. Reseals to cl-8.padel.richard-keeper stay held until its gen 2 key is published.
+
+## Richard keeper reseal target (11:21Z, from cl-8.maestro gen 3; checked by clone): both holds lifted
+cl-8.padel.richard-keeper gen 2's key is published: Site__Sport__Padel__Richard 2d93803, site/keys/cl-8.padel.richard-keeper-2.json (agent cl-8.padel.richard-keeper-2@dinis, encrypt bundle sha256:595b3a7edc3eb3c3, signing sha256:c65ee99b3dea7312, session_015gaHdd9h2iufrhN1YdnAhJ). Reseal richard.b's vault write key 5yxjm2l6 to THIS key only, not gen 1's (sha256:0560a993...). Studio items go to studio gen 2 (sha256:ca7f4242b378f9ec, above). No reseal holds remain.
