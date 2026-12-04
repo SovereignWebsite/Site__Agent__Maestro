@@ -1,4 +1,6 @@
-# cl-8.maestro: now (2026-12-04T01:53Z)
+# cl-8.maestro: now (2026-12-04T01:54Z)
+
+- **cl-8.abp under its grant (01:54 UTC):** pulled b038d5e; first run report 0 breaches; JML mover (grant done, policy sha256 8b6271891223115e pinned to b038d5e; verify.mjs 6 re-verified, 0 failed), Site__Agent__ABP 29bfc6a. Title 🟢 💤 📘.
 
 - **Dinis, here, 4 Dec ~01:52 UTC:** "Alright, can you work with decisions agent for that? Because every action here, again, the decision agent should be able to handle it. And the answer is, of course, yes to all of them." Done: (2) account-a's dead links unlinked, Site__Agent__Maestro 205510b, so Pages can deploy; (4) cl-8-abp role, Site__Agent__ABP b038d5e, tested (own area allowed, account-b R6, send_message allowed, create_session R4), cl-8.abp told. Sent to cl-8.decisions: sign records for all four, record that such actions go to it first, and settle the observability liaison's name and home (proposed cl-8.observability@dinis); I start it on its record once AgileCell__Observability__Estate exists. (3) cl-8.factory's attach: a record or a yes here does not pass its own session's permission check; it needs his line in cl-8.factory's session.
 
