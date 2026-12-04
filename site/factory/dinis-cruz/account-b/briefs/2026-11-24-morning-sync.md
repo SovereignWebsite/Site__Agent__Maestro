@@ -79,7 +79,7 @@ c.studio asks to add one new workflow, render-reel.yml, to Site__Agent__Studio. 
 
 ## Security's conditions (security@, no hold)
 
-https://github.com/PrompTugal/PrompTugal__News__Website/blob/dev/board/team/security/reviews/2026-11-24-1107-morning-sync-risks.md
+https://github.com/PrompTugal/PrompTugal__News__Website__WebSumit-Edition/blob/dev/board/team/security/reviews/2026-11-24-1107-morning-sync-risks.md
 
 - **Contacts:** a person supplies and enters them, in the vault only. Before the first import, Dinis sets the lawful basis, the removal route, retention and the named key holders.
 - **Gmail:** an agent reads or sends through it only with Dinis's written grant in its policy.

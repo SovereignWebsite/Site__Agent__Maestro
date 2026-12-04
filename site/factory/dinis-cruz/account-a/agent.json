@@ -15,7 +15,7 @@
     "which account A wakes to turn back on (stopped at his word ~02:00 UTC)"
   ],
   "tasks": "/factory/dinis-cruz/account-a/tasks.json",
-  "channel_today": "https://github.com/PrompTugal/PrompTugal__News__Website/blob/dev/board/team/maestros/from-a.md",
+  "channel_today": "https://github.com/PrompTugal/PrompTugal__News__Website__WebSumit-Edition/blob/dev/board/team/maestros/from-a.md",
   "inbox": "https://promptugal.news/board/inboxes/maestro.a-account-a.json",
   "key": "/keys/a.maestro.json",
   "context": "near full; a fresh a.maestro is due (restart.md)"
