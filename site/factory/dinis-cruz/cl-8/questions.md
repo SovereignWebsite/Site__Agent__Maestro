@@ -39,3 +39,9 @@
   3. aws-platform-push: a repository the AWS cell must push to needs you to add it under the environment's Repositories in settings (the documented route).
   4. Item 11 (asked in cl-8.observability.conductor gen 3's session, https://claude.ai/code/session_015gaHdaPzvmaGBob3mqt8ui): retire cl-8-factory-sovereignwebsite in IaC team/keys.json and set cl-8.factory's ABP session to session_015gaHdc359FhQu6j1UGGfvJ, then your merge. Blocks Site__Agent__GitHub and the CI collector.
   Price for Send: none in your words; the newsroom's pay per use (newsroom.sgit.ai, "Liquid content needs water") is the likely "newspaper".
+
+## 2026-12-04T11:58Z (open, gen 5, the Factory)
+- **🙋 For Dinis in cl-8.maestro gen 5's session (https://claude.ai/code/session_015gaHdajt19RHTLMM7xYs4X). cl-8.decisions gen 5 could not solve these (Site__Agent__Decisions questions.json services-open, bd93d3f; record services-factory 7d7b944); services conductor https://claude.ai/code/session_015gaHda2gXZVF5MnamQUQdb:**
+  5. Install the Claude GitHub App on SovereignWeb-Site (select repositories or all), via https://github.com/apps/claude/installations/select_target. Today only agenticcells-site-factory is there; the services conductor sees no repository.
+  6. Names: repositories Site__Factory and Factory__Requests in SovereignWeb-Site, and host factory.sovereignweb.site: yes, or other names?
+  7. Beta terms: you sign off every delivery; requesters internal only; intake by signed request commits with delivery by vault: "as recommended", or other?
