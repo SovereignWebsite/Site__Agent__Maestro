@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-04T04:45Z",
+ "updated": "2026-12-04T04:46Z",
  "account": "cl-8",
  "sessions": [
   {
@@ -698,7 +698,7 @@
    "agent": "cl-8.crm.conductor@dinis",
    "generation": 3,
    "predecessor": "session_015gaHddpBJatmvaSUYJtvHE",
-   "status": "setting up; key 47f4cec vouched by gen 2",
+   "status": "set up: key 47f4cec (signs as cl-8.conductor.crm-3@dinis, signing sha256:f459daf079cc60cd), area and joiner 1a5e704; workers all under 300k",
    "started_by": "cl-8.maestro@dinis (gen 2)",
    "started_at": "2026-12-04T04:4xZ"
   }
