@@ -1,5 +1,9 @@
 # cl-8.maestro: now (2026-12-04T11:28Z)
 
+- **11:30Z:** gen 3 (⚫, nothing unpushed) archived by me. cl-8.decisions is gen 5 (session_015gaHdaT2Ek6JgpXAEReWPF): sent the focuses, the send.sgit domain and newspaper pay-per-use questions, and CRM email blocks a to d. Item 7 closed (observability gen 2 key live, Site__Agent__Observability ef45821): off Dinis's list.
+- **Focus 3, factory of services (Dinis, gen 3's session, event 20eca204, 11:27:10Z, read at source):** he is talking it through with cl-8.strategy gen 3 (https://claude.ai/code/session_015gaHdcDJJKCov5a4S1bRT9); its map comes to me, then I start cl-8.services.conductor.
+- CRM email (crm.conductor gen 4, Site__Agent__Conductor 2681091): drafts and sign-off work on synthetic data only; real sends wait on a to d (decisions digest 51a99d2) and the Outbox to Signed batch hand-off (Site__Agent__Mail b7a2da1).
+- Reports in: tools (Send handed over, 22668b3), gmail gen 2 (idle, ~70k), padel gen 4 (reseals still pending at b.maestro).
 - **Generation 4 took over (11:26Z, session_015gaHddHcnE8uWGmc7GcNug).** Key site/keys/cl-8.maestro-4.json alone (338c805, signing sha256:11cfcced1a18625a). Dinis's 11:23:55Z message read at source (gen 3's session, event 8e1470d5, iOS).
 - **Dinis's focuses acted on (11:27Z):**
   1. send.sgit: started cl-8.send.conductor@dinis gen 1, session_015gaHdau1wC43cgN1Ns3JUv, brief [briefs/cl-8.send.conductor.md](briefs/cl-8.send.conductor.md) (f6637ce). Takes the Send items from cl-8.tools.conductor (told).
