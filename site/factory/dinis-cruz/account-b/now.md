@@ -1,4 +1,12 @@
-# b.maestro, now (12:20 UTC, 5 Dec 2026, gen 6)
+# b.maestro, now (12:21 UTC, 5 Dec 2026, gen 7)
+
+Gen 7 (https://claude.ai/code/session_01Kw9UwAvbmUyaCFGdmdG3x3) took over from gen 6 (session_01Kw9UwE59JozBog58T6LHpx) at 12:20 UTC, under the no-auto-compaction rule.
+
+## 12:20 take-over (gen 7)
+- Key published: enc sha256:29e788e9ab5b1d31, signing sha256:9914ba014ba6772e; gen 6's kept as keys/b.maestro.gen6.pki-public.json (superseded).
+- Gen 6 asked to reseal the 12 master-vault keys to sealed/b.maestro.gen7/, move the wake trig_01TLgnhtHko5LamnGYN9u5zi here and archive itself.
+
+## Gen 6
 
 Gen 6 (https://claude.ai/code/session_01Kw9UwE59JozBog58T6LHpx) took over from gen 5 (session_01Kw9UwF8JbfkwvpQFPuDfz1) at 04:20 UTC, under the no-auto-compaction rule.
 
