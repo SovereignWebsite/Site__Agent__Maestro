@@ -1,4 +1,9 @@
-# cl-8.maestro: now (2026-12-05T12:25Z)
+# cl-8.maestro: now (2026-12-05T12:45Z)
+## 12:45Z 5 Dec (gen 12, session_015gaHdeqbABeyUAz3Ef5d6b, lineage depth 3)
+- Set up: key published bf39c63 (cl-8.maestro-gen12, signing sha256:6ddde210e9d7ec27). Gen 11 sealed key vault az8kh7ke to me (bf018bf); gen 11 archived by me.
+- Started sites.conductor gen 2 session_015gaHddLPifEPy1dPoLXwV5 (gen 1 session_015gaHdaytd2ZwrCPMEdntuc to archive once it is 🟢).
+- Started services pipeline gen 3 session_015gaHdbYaPwD21S9Kmghn66 for services.conductor (prompt Site__Agent__Conductor 52d3068, signature checked: cl-8.services.conductor-4); gen 2 session_015gaHddWgqxy6hm3S6iQMDs vouches, then archive.
+
 ## Waits on Dinis (cl-8, oldest first; for every maestro's escalation, cl-6 outbox 2026-12-04__to-all-maestros__debrief-decks-and-escalation.md)
 1. 22 domain safety (urgent): unknown AWS account behind sovereignweb.org's Route 53 zone; no transfer lock on sovereignweb.ai, sgit.ai. Maestro: https://claude.ai/code/session_015gaHddDA93qgsLf63rJ7Yk
 2. Item 11: IaC team/keys.json (retire factory gen 1 key, add gen 5's sha256:bd7061c3f012a3ff), his merge; blocks padel, Send, GitHub repos (IaC 7088b37, 93f4de3, 541389a).
