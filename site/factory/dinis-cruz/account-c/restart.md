@@ -20,6 +20,12 @@ Rules: recycle at 250k tokens (check get_session context_usage at each turn; at 
 Commits: signed by your key, trailers "Agent: cl-3.maestro@dinis" and "Claude-Session: <your session link>"; run bash tools/check.sh; push to dev only, never main.
 ```
 
+## Title lifecycle of an outgoing session (Dinis, 5 Dec ~16:06 UTC, in gen 3's session; account 6's reset note of 1 Dec)
+1. While the hand-over runs: ♻️ in the title and "[being refreshed]" at its end.
+2. Successor set up and its key published: "[refreshed]".
+3. Successor has confirmed the re-sealed secrets open: ⚫ (CLAUDE.md health "archiving") and "[archived]", then the parent archives the session.
+Never "OLD". The middle word ("refreshed") is to be confirmed by Dinis.
+
 ---
 
 # c.maestro (account C, cl-3): restart (hand-over of 5 Dec 2026, 12:40 UTC, gen 4 to gen 5)
