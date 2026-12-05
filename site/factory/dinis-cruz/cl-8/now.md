@@ -7,6 +7,7 @@
 - 12:25Z: aws.conductor gen 7 at ~375k (missed its 250k): started gen 8 session_015gaHdaHq72uQvRe1upoUy7 from Site__Agent__Conductor 710e97d (signature checked: cl-8.conductor.aws, gen 7). Archive gen 7 after its vouch. Also reporting: tools g2, padel g10, send g4 (S-16 resend asked; relay to Dinis by message only), sites g2 (port .ai waits on his yes).
 - 12:26Z: all conductors report to gen 13 (account g9, crm g6 too; cl-8.factory not yet). S-16 resent by send and relayed to Dinis in this session only (not committed).
 - 12:26Z: aws.conductor gen 8 key Site__Agent__Conductor caf3d92 (signing sha256:546eca3295560ee3) verified by me; gen 7 vouched (e5fb32e, signed by its key), ⚫, nothing unpushed: archived by me. Gen 8 is at depth 5 of 8.
+- 12:28Z: aws.conductor gen 8 🟢 (joiner 7a052dc). It recycled iam gen 9 (~311k) to gen 10 session_015gaHdcnDhmqcvb4jN2717H (brief Site__Agent__AWS 6ea2a68); security g4 ~227k, lambda g4 ~219k next. CRM cell contact rule in place (cbe0ec4, 0b47673, b468c97, 64bcf49). Still to hear from: cl-8.factory g6.
 ## 12:45Z 5 Dec (gen 12, session_015gaHdeqbABeyUAz3Ef5d6b, lineage depth 3)
 - Set up: key published bf39c63 (cl-8.maestro-gen12, signing sha256:6ddde210e9d7ec27). Gen 11 sealed key vault az8kh7ke to me (bf018bf); gen 11 archived by me.
 - Started sites.conductor gen 2 session_015gaHddLPifEPy1dPoLXwV5 (gen 1 session_015gaHdaytd2ZwrCPMEdntuc to archive once it is 🟢).
