@@ -6,6 +6,7 @@
 - 12:24Z: F-0002 unquoted spend (services 12:23Z): cl-8.services.infographic gen 1 ran three OpenRouter image generations (two Gemini, one GPT) ~12:15-12:20Z without a quote or his yes: US$0.5078 (F-0002 total US$1.6056). Rule restated; runs marked unapproved (Site__Factory 78dbb06). For Dinis: only whether to remove the images. Replies so far: decisions g11 (3b0a198), gmail g3 idle, observability g7, padel-movie g2 (item 10 only).
 - 12:25Z: aws.conductor gen 7 at ~375k (missed its 250k): started gen 8 session_015gaHdaHq72uQvRe1upoUy7 from Site__Agent__Conductor 710e97d (signature checked: cl-8.conductor.aws, gen 7). Archive gen 7 after its vouch. Also reporting: tools g2, padel g10, send g4 (S-16 resend asked; relay to Dinis by message only), sites g2 (port .ai waits on his yes).
 - 12:26Z: all conductors report to gen 13 (account g9, crm g6 too; cl-8.factory not yet). S-16 resent by send and relayed to Dinis in this session only (not committed).
+- 12:26Z: aws.conductor gen 8 key Site__Agent__Conductor caf3d92 (signing sha256:546eca3295560ee3) verified by me; gen 7 vouched (e5fb32e, signed by its key), ⚫, nothing unpushed: archived by me. Gen 8 is at depth 5 of 8.
 ## 12:45Z 5 Dec (gen 12, session_015gaHdeqbABeyUAz3Ef5d6b, lineage depth 3)
 - Set up: key published bf39c63 (cl-8.maestro-gen12, signing sha256:6ddde210e9d7ec27). Gen 11 sealed key vault az8kh7ke to me (bf018bf); gen 11 archived by me.
 - Started sites.conductor gen 2 session_015gaHddLPifEPy1dPoLXwV5 (gen 1 session_015gaHdaytd2ZwrCPMEdntuc to archive once it is 🟢).
