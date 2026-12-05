@@ -1,0 +1,17 @@
+{
+  "note": "Public register of cl-8 vaults and keys: ids, what, owner, holders, last re-sealed or rotated. NEVER a key. Policy: guidance/2026-12-05__key-policy.md",
+  "updated": "2026-12-05T01:00Z",
+  "entries": [
+    {
+      "id": "5yxjm2l6",
+      "kind": "sgit vault",
+      "what": "Richard's media vault (padel)",
+      "owner": "cl-8.padel.richard-keeper@dinis",
+      "holders": ["cl-8.padel.richard-keeper (gen 5, write)", "b.maestro (account B, write, to drop out)", "cl-8.maestro (seal asked 00:58Z 5 Dec)"],
+      "read_key_public": "unknown, to fill",
+      "last_resealed": "2026-12-05T00:28Z to richard-keeper gen 5 (Site__Agent__Maestro 07c960b)",
+      "last_rotated": "never (not compromised)"
+    }
+  ],
+  "to_fill": "every cl-8 agent sends the maestro its vaults and service keys (id, what, read or write), per the policy"
+}

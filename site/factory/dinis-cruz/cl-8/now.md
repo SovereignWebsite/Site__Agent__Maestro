@@ -16,6 +16,7 @@
 14. Services pipeline board (Site__Factory 58c26d7, 16 items): F-0007 Richard PDF sent?, F-0008 tracking video from AI demo clip (waiting since 11:06Z), F-0009 coaches mock picture, F-0010 Lambda flows film, F-0004 originals. All in services.conductor gen 2: https://claude.ai/code/session_015gaHdcyStdgvXLTuigHj5p
 Latest deck: decks/2026-12-04.md
 
+- **01:00Z (5 Dec):** Dinis here: public register of vault ids and owners, never keys; an agent behaviour policy; no write keys on a server; rotation only on compromise (re-seal otherwise). guidance/2026-12-05__key-policy.md, key-register.json (first entry 5yxjm2l6).
 - **00:58Z (5 Dec):** Dinis here: the maestro holds every key; a key vault for all of them, held also by a vault agent; only its key passes at recycle; "somebody here always holds the keys for everybody". guidance/2026-12-05__maestro-holds-all-keys.md. Asked all conductors, decisions and Richard's keeper.
 - **00:41Z (5 Dec):** aws.conductor gen 6 key 2dcd068 verified by me; gen 5 vouched (d597fca), set ⚫ with successor link, nothing unpushed; archived gen 5 (session_015gaHddaUYgr8jqKsQ7Qm1z).
 - **00:40Z (5 Dec):** cl-8.aws.conductor gen 5 ♻️ at ~228k (iam gen 8 session_015gaHde2TFBnd7sqAYdj7HW checked, iam gen 7 archived; hand-over Site__Agent__Conductor c7b6a35, signature verified). Started aws.conductor gen 6 session_015gaHdaRUybWW8v7yYExmCS; gen 5 to vouch, then archive.
