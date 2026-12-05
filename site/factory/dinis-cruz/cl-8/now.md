@@ -1,4 +1,9 @@
 # cl-8.maestro: now (2026-12-05T12:25Z)
+## 14:35Z 5 Dec: HOLD (Dinis in gen 13's session, ~14:34Z: cl-8 at 94% of its weekly limit; hold back, conserve until it resets next week, map what is active and move work to other accounts and maestros)
+- Hold sent (no reply asked) to services, aws, send, sites, padel conductors and decisions g11: no new work, sessions, recycles or paid runs. Account, crm, gmail, observability, tools, padel-movie and cl-8.factory are idle and were not woken.
+- Scheduled task "examples daily harvest" (trig_01JbxjMTM4o2whtXGPkSF2qc, 19:17Z daily) disabled; re-enable after the reset. No other scheduled tasks on the account.
+- Active map: about 45 live sessions, none mid-turn at 14:34Z. Map for moving: in the 14:35Z reply in gen 13's session. Other maestros (site/accounts/accounts.json): cl-1 a.maestro, cl-2 b.maestro gen 7, cl-3 c.maestro gen 5, cl-4 d.maestro, cl-6 f.maestro (waiting); cl-5 to start; cl-7 not in the swarm.
+
 ## 12:25Z 5 Dec (gen 13, session_015gaHdeRjibrU8Y2JS4TZkA, lineage depth 4)
 - Set up: key published f16f5d8 (cl-8.maestro-gen13, signing sha256:5c2661733dae751b). Gen 12 sealed key vault az8kh7ke to me (a2a2a3c); gen 12 checked (⚫, nothing unpushed) and archived by me.
 - Told decisions g11 and every conductor (account, aws, send, gmail, padel, services, crm, observability, sites, tools, padel-movie) and cl-8.factory g6 my link. Asked services for the facts behind gen 12's last status "F-0002 ran unquoted paid image models, $0.51".
