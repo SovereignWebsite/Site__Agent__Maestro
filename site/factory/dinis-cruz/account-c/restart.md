@@ -20,6 +20,12 @@ Rules: recycle at 250k tokens (check get_session context_usage at each turn; at 
 Commits: signed by your key, trailers "Agent: cl-3.maestro@dinis" and "Claude-Session: <your session link>"; run bash tools/check.sh; push to dev only, never main.
 ```
 
+## Hand-over: gen 5 to gen 6 (5 Dec 2026, 16:10 UTC; gen 5 at ~221k tokens)
+Outgoing: cl-3.maestro gen 5 (was c.maestro), https://claude.ai/code/session_01Kw9UwBagytrbQ7memd2piK, key maestro.c-account-c-5 (site/keys/c.maestro-5.json). Start gen 6 from the root prompt above, by Dinis, at the top.
+- Done today: key; six held secrets re-sealed by gen 4 and checked open; held.json; agents told; accounts.json; renamed to cl-3.maestro@dinis (Dinis 15:59Z); report.json; root prompt; title lifecycle. Gen 4 archived by Dinis's word. Gen 3 to be archived once its unpushed work is checked (Dinis ~16:07Z: archive older maestro sessions unless they hold something needed); its heartbeat trig_01Q8XsuBBgXDT64BeAx99RiZ ends with it.
+- Open: cl-8's video work moves to cl-3 (Dinis 15:59Z); asked cl-8 for the cell list (outbox 39f6b1b) and four F-numbers (ebfb87d); conductor.c starts successors only on Dinis's yes in its session. Factory shape: answers to conductor.c from Site__Factory (requests/F-NNNN, Site__Delivery__F-NNNN-<Name>, vault made by the cell, key sealed to the maestro). Rename of account C agents to cl-3.* put to Dinis, not answered.
+- Owed: debrief deck; observability report for b.maestro; factory.c Signers; aws.c Bedrock review.
+
 ## Title lifecycle of an outgoing session (Dinis, 5 Dec ~16:06 UTC, in gen 3's session; account 6's reset note of 1 Dec)
 1. While the hand-over runs: ♻️ in the title and "[being refreshed]" at its end.
 2. Successor set up and its key published: "[refreshed]".
