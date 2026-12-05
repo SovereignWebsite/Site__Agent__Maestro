@@ -29,7 +29,7 @@ Outgoing: cl-3.maestro gen 5 (was c.maestro), https://claude.ai/code/session_01K
 ## Session depth (Dinis, 5 Dec ~16:09 UTC, in gen 5's session: "the point is that you CAN'T start a new maestro, after a number of deepth")
 - Every session started by another session is one level deeper; the limit is 8 (get_session shows "lineage": depth and limit). Past it, no successor can be started at all.
 - Gen 5 is at depth 4 of 8; a gen 6 it starts would be depth 5, a gen 7 depth 6, and so on, and every conductor and agent under a maestro sits deeper still.
-- So: a maestro may start its own successor while the successor's depth stays well under the limit (and its conductors and their agents still fit). Once a successor would sit at depth 6 or more, the maestro asks Dinis to start the next one himself from the root prompt above, which puts it back at depth 1.
+- **Rule (Dinis, 16:10 UTC, gen 5's session: "I would say that you can start 3 times m then I need to do it"):** a maestro line may start its own successor three times after a session Dinis started; the fourth successor is started by Dinis from the root prompt above, back at depth 1. Gen 5 is at depth 4 (three starts used), so **gen 6 is started by Dinis**.
 
 ## Title lifecycle of an outgoing session (Dinis, 5 Dec ~16:06 UTC, in gen 3's session; account 6's reset note of 1 Dec)
 1. While the hand-over runs: ♻️ in the title and "[being refreshed]" at its end.
