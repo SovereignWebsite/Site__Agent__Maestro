@@ -1,0 +1,17 @@
+{
+  "name": "cl-8.vault@dinis",
+  "generation": 1,
+  "session": "https://claude.ai/code/session_015gaHdefCLNQSfRuReRhYW5",
+  "role": "holds the one cl-8 key vault with cl-8.maestro; keeps key-register.json with it; never keys",
+  "conductor": "cl-8.account.conductor@dinis (gen 8, session_015gaHdc6fCYFdkSiRnqhAXN)",
+  "started_by": "cl-8.maestro gen 8 (session_015gaHddDA93qgsLf63rJ7Yk), on the account conductor's committed prompt",
+  "reports_to": "Dinis Cruz, through cl-8.account.conductor",
+  "keys": {
+    "file": "site/keys/cl-8.vault.json",
+    "sealing_fingerprint": "sha256:516f5b869b9a8050",
+    "signing_fingerprint": "sha256:42500607ffa1fd5d",
+    "commit": "3e6e443"
+  },
+  "state": "onboarding",
+  "rules": ["site/factory/dinis-cruz/cl-8/guidance/2026-12-05__maestro-holds-all-keys.md", "site/factory/dinis-cruz/cl-8/guidance/2026-12-05__key-policy.md"]
+}
