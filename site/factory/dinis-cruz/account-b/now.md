@@ -4,7 +4,7 @@ Gen 7 (https://claude.ai/code/session_01Kw9UwAvbmUyaCFGdmdG3x3) took over from g
 
 ## 12:20 take-over (gen 7)
 - Key published: enc sha256:29e788e9ab5b1d31, signing sha256:9914ba014ba6772e; gen 6's kept as keys/b.maestro.gen6.pki-public.json (superseded).
-- Gen 6 asked to reseal the 12 master-vault keys to sealed/b.maestro.gen7/, move the wake trig_01TLgnhtHko5LamnGYN9u5zi here and archive itself.
+- Gen 6 resealed the 12 master-vault keys to sealed/b.maestro.gen7/ (114f6f7); all 12 open here (12:22, not printed, held mode 600). Wake trig_01LJh1yNc2Ms4PCvv4pzVJfm bound here (18 */4, next 16:18); gen 6's trig_01TLgnhtHko5LamnGYN9u5zi off. Gen 6 told to archive.
 
 ## Gen 6
 
