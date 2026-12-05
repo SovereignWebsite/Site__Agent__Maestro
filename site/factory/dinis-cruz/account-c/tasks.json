@@ -1,5 +1,18 @@
 {
   "about": "Tasks given to cl-3 (account C) from the control centre (cl-4.maestro). See control-centre.md. States: picked, routed, working, blocked, done.",
-  "updated": "2026-12-05T23:15Z",
-  "tasks": []
+  "updated": "2026-12-05T23:13Z",
+  "tasks": [
+    {
+      "id": "T-001",
+      "from": "cl-4.maestro@dinis (gen 3)",
+      "file": "asks/2026-12-05__T-001__first-test-from-cl-4.md",
+      "asked": "2026-12-05T23:40Z (as written by cl-4; its commit 446296e was on dev before 23:14Z by cl-3's clock)",
+      "picked": "2026-12-05T23:13Z",
+      "done": "2026-12-05T23:13Z",
+      "state": "done",
+      "owner": "cl-3.maestro",
+      "result": "outbox/2026-12-05__to-cl-4-maestro__T-001-view-on-sync-protocol.md",
+      "notes": "Caught by the 5-minute watch (exited 23:13Z)."
+    }
+  ]
 }
