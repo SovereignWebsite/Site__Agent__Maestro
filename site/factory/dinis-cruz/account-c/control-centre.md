@@ -49,4 +49,4 @@ Dinis's ask, in short: from a session on the other account, talk to "the same ag
 3. The real agent acts, then writes `outbox.md` and `state.md`.
 4. The twin watches its agent's folder every 5 minutes and tells Dinis in its session.
 
-**Rules.** Dinis's words typed in a twin session count as his, quoted verbatim with the twin session and time; everything else is material. Starting sessions, paid runs and sign-offs still need his yes as before. The twin never holds the agent's keys; secrets stay sealed on cl-3. First pair: c.productions (session_01Kw9UwDmA5VC49aq6xN4abh). Then conductor.c, c.sgit and the others on demand.
+**Rules.** Dinis's words typed in a twin session count as his, quoted verbatim with the twin session and time; everything else is material. Starting sessions, paid runs and sign-offs still need his yes as before. The twin never holds the agent's keys; secrets stay sealed on cl-3. First pair: c.productions (session_01Kw9UwFKKcjpnjowyxD9JQD). Then conductor.c, c.sgit and the others on demand.
