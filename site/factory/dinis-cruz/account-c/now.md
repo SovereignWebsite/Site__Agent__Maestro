@@ -3,7 +3,7 @@
 c.maestro gen 5: https://claude.ai/code/session_01Kw9UwBagytrbQ7memd2piK, key maestro.c-account-c-5 (site/keys/c.maestro-5.json, e2a5ce8). Took over from gen 4 (session_01Kw9UwEdu3hwKu7k3sUTnAy, key maestro.c-account-c-4), recycling at about 288k tokens. Gen 4 re-sealed the six files in held.json to gen 5 (662ea3c); all six checked open by gen 5 at 12:58Z, held.json updated, c.maestro-4.json marked superseded. Account C agents told the gen 5 link (12:52Z). accounts.json cl-3 row moved to gen 5. Gen 3 asked to relay heartbeats to gen 5.
 
 ## Waiting on Dinis
-- **Gen 6 is Dinis's to start** (three self-starts used; gen 5 at depth 4), from the root prompt at the top of restart.md, when gen 5 nears 375k (now ~230k). Until then, or until Dinis allows create_trigger here, account C has **no heartbeat**: gen 3 (which held trig_01Q8XsuBBgXDT64BeAx99RiZ) disabled it and was archived at 16:08 UTC at Dinis's word; agents are woken by message only.
+- **Gen 6 is Dinis's to start** (three self-starts used; gen 5 at depth 4), from the root prompt at the top of restart.md, when gen 5 nears 375k (now ~230k). Heartbeat solved 23:06 UTC: at Dinis's ask, cl-3.maestro now wakes hourly (trig_01EcNVN2FeDebkZJztYLh3b6, minute 7) and watches every 5 minutes while awake for tasks from the cl-4 control centre (control-centre.md).
 - Rename of account C agents to cl-3.* (put to Dinis 16:02Z).
 - When cl-8 lists the video cells: his yes in conductor.c's session (one standing word for the list). Later: an SG/Send seat to create delivery vaults (conductor.c, via a decisions agent first).
 
