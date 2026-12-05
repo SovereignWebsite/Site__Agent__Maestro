@@ -1,4 +1,8 @@
 # cl-8.maestro: now (2026-12-05T12:25Z)
+## 14:48Z 5 Dec (gen 14, session_015gaHddk5VTBshofoAQwwfw, lineage depth 5)
+- Set up under the HOLD: key published 2f30015 (cl-8.maestro-gen14, signing sha256:c5745d8700e53022). Gen 13 sealed key vault az8kh7ke to me (6ff2297); gen 13 checked (⚫, nothing unpushed) and archived by me.
+- Told decisions g11 and the services, aws, send, sites, padel, account and observability conductors my link, no reply asked.
+- Title 🟡 🙋: waiting on Dinis for which accounts have room and which cells move first (gen 13 proposed services to cl-2), and Waits 11 to 14.
 ## 14:35Z 5 Dec: HOLD (Dinis in gen 13's session, ~14:34Z: cl-8 at 94% of its weekly limit; hold back, conserve until it resets next week, map what is active and move work to other accounts and maestros)
 - Hold sent (no reply asked) to services, aws, send, sites, padel conductors and decisions g11: no new work, sessions, recycles or paid runs. Account, crm, gmail, observability, tools, padel-movie and cl-8.factory are idle and were not woken.
 - Scheduled task "examples daily harvest" (trig_01JbxjMTM4o2whtXGPkSF2qc, 19:17Z daily) disabled; re-enable after the reset. No other scheduled tasks on the account.
