@@ -1,15 +1,16 @@
 {
  "account": "cl-2",
  "was": "B",
- "maestro": "b.maestro gen 4 (maestro.b@account-b.dinis), https://claude.ai/code/session_01Kw9UwEEpivmGXw8QPK2Asz",
- "as_of": "2026-12-05T00:28Z",
- "next_by": "2026-12-05T04:19Z",
+ "maestro": "b.maestro gen 5 (maestro.b@account-b.dinis), https://claude.ai/code/session_01Kw9UwF8JbfkwvpQFPuDfz1",
+ "as_of": "2026-12-05T04:20Z",
+ "next_by": "2026-12-05T08:19Z",
  "bandwidth": {
   "week": "about 87% at 04:35 UTC 4 Dec (Dinis); winding down, stay under 90%: only b.maestro, conductor.b and higgsfield.b stay; no broadcasts",
   "resets": "Mon 7 Dec 00:00 UTC",
   "maestro_context": "gen 4 at about 220k at 00:18 5 Dec; gen 5 started at this wake (recycle)"
  },
  "centres_of_gravity": [
+  "5 Dec: b.maestro gen 5 took over 00:20Z (12 vault keys in its master vault sealed/b.maestro.gen5/, kvsznbkh added at Dinis's word). feet-fables.deck.b recycled to gen 3 on Opus (session_01Kw9UwDqBBU6R6AvSiE4r5G), both Feet Fables vault keys resealed to it; gen 2 archived. b.social at ~780k context, waiting on Dinis.",
   "wind-down: the padel cell moved to cl-8 (Dinis 11:07Z). 5yxjm2l6 resealed to cl-8.padel.richard-keeper-5 (00:25Z 5 Dec). Left on B: b.site.oscar, kept until Dinis decides rotate or recreate for w43u4qmw. b.maestro recycled gen 3 to gen 4 at 16:20Z; 11 vault keys open with gen 4. feet-fables.deck.b gen 2 (Sonnet) works only with Dinis",
   "media: cl-8's media queue routes through b.maestro to higgsfield.b; quotes now, generation after Monday's reset unless Dinis says",
   "commerce, many-to-many (Dinis 19:00 UTC in conductor.b's session): five new agents (commerce.b, sales.b, fulfilment.b, support.b, storefronts.b), all set up with keys, blocked on the commerce cell AgileCell__Commerce__One-Catalogue (b.factory b83103e, Dinis's push) and Dinis's answers on Bookvault, prices, counsel and a Stripe test account",
@@ -30,7 +31,7 @@
   "CRM development: moved to account A (done 1 Dec)",
   "sensitive handovers (b.factory at 53% context, maestro.b): Dinis starts them"
  ],
- "waiting_on_dinis": "b.site.oscar: rotate or recreate for w43u4qmw (https://claude.ai/code/session_01Kw9UwEVYWcv1JsnLSGxUVK); b.factory: push 913c180/33d0387 (https://claude.ai/code/session_01Kw9UwBqEqrxrSBwvLEVJY6); recovery key held by Dinis as second recipient on every vault-key seal (proposal from gen 3); F-0004: may the Algarve Evolution pieces leave account B (via cl-8.decisions); older items: richard.b: which design, which of Richard's details and photos may be published, Richard's pronouns, key file name (https://claude.ai/code/session_01Kw9UwEbj53sieAP6TFi314); dima.b: which of Dima's details may be published (https://claude.ai/code/session_01Kw9UwEGb8kdiAk8yrCo2Be); b.aws.broker: approval path, separate issuer, where the code lives, twin stack (https://claude.ai/code/session_01Kw9UwE9DPZLAqc638HGA5u); title format v3: retitle all B agents now or as each next works; b.factory: dev-safe off for the archive.b rewrite; archive.b: its plan's nine decisions; bridge.b: where Fix the Page's source lives; blackhat.b: source route (a connected computer or saved pages; the Internet Archive refuses cloud addresses); services: yes or no to the cloneable review cells and the decisions in briefs/2026-12-03-cloneable-service-cells.md, and whether B's agents move under conductors; reviews.b: its five drafts; book-marketing.b: four decisions; fulfilment.b: print specs and the Bookvault key; commerce decisions unchanged",
+ "waiting_on_dinis": "b.social: its go-ahead on the film posts (https://claude.ai/code/session_01Kw9UwF8CPq1t72KDUezjB7); b.site.oscar: rotate or recreate for w43u4qmw (https://claude.ai/code/session_01Kw9UwEVYWcv1JsnLSGxUVK); b.factory: push 913c180/33d0387 (https://claude.ai/code/session_01Kw9UwBqEqrxrSBwvLEVJY6); recovery key held by Dinis as second recipient on every vault-key seal (proposal from gen 3); F-0004: may the Algarve Evolution pieces leave account B (via cl-8.decisions); older items: richard.b: which design, which of Richard's details and photos may be published, Richard's pronouns, key file name (https://claude.ai/code/session_01Kw9UwEbj53sieAP6TFi314); dima.b: which of Dima's details may be published (https://claude.ai/code/session_01Kw9UwEGb8kdiAk8yrCo2Be); b.aws.broker: approval path, separate issuer, where the code lives, twin stack (https://claude.ai/code/session_01Kw9UwE9DPZLAqc638HGA5u); title format v3: retitle all B agents now or as each next works; b.factory: dev-safe off for the archive.b rewrite; archive.b: its plan's nine decisions; bridge.b: where Fix the Page's source lives; blackhat.b: source route (a connected computer or saved pages; the Internet Archive refuses cloud addresses); services: yes or no to the cloneable review cells and the decisions in briefs/2026-12-03-cloneable-service-cells.md, and whether B's agents move under conductors; reviews.b: its five drafts; book-marketing.b: four decisions; fulfilment.b: print specs and the Bookvault key; commerce decisions unchanged",
  "handovers": "protocol v1; 27 Nov: b.stories session 1 to 2, the old session committed the new key signed with its own (8933739), no override needed (learnings.md)",
  "other_maestros": "cl-8.maestro: gen 2 took over 4 Dec (active; media queue for cl-8 relayed to higgsfield.b on B via b.maestro). F: active 3 Dec. A (1 Dec), C (2 Dec), D (24 Nov): not active.",
  "feeds": {

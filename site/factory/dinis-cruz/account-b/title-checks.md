@@ -56,3 +56,4 @@
 - 2026-12-03 20:18 UTC: b.maestro retitled to the v3 format (🟢 ▶️ 🎼 maestro.b@account-b.dinis); other B agents not yet asked (question to Dinis).
 - 2026-12-04 00:18 UTC: no change; v3 format on b.maestro, b.aws.broker; other B agents wait on Dinis's answer (retitle now or as each works).
 - 2026-12-04 02:50 UTC: v3 titles asked of 41 live B sessions (title first, at Dinis's word); b.maestro retitled. Next wake: list which have not changed.
+- 2026-12-05 04:18Z | b.maestro gen 5 | own title and feet-fables.deck.b gen 3 checked, both correct; b.social title correct but session at ~780k context; full sweep skipped (budget).

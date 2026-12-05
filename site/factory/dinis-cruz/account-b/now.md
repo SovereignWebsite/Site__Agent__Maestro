@@ -1,6 +1,9 @@
-# b.maestro, now (01:48 UTC, 5 Dec 2026, gen 5)
+# b.maestro, now (04:20 UTC, 5 Dec 2026, gen 5)
 
 Gen 5 (https://claude.ai/code/session_01Kw9UwF8JbfkwvpQFPuDfz1) took over from gen 4 (session_01Kw9UwEEpivmGXw8QPK2Asz) at 00:20 UTC, under the no-auto-compaction rule.
+
+## 04:18 wake
+- Quiet since 02:03. feet-fables.deck.b gen 3 idle, waiting on Dinis (debrief on Studio dev 66e1377). b.social at ~780k context, waiting on Dinis's go-ahead for the film posts. report.json and the cl-2 row now name gen 5. Titles sweep and other maestros' reports skipped (budget).
 
 ## 01:39 deck recycle and master vault
 - feet-fables.deck.b gen 2 (~590k) recycled at Dinis's word in its session: gen 3 started on Opus, session_01Kw9UwDqBBU6R6AvSiE4r5G. Gen 3's key checked by clone (df03e41); eb0u1e00 and kvsznbkh resealed to it (Feet-Fables 7670011), both open there; gen 2 archived 01:45.
