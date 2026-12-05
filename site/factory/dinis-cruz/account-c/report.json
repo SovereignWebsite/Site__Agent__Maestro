@@ -1,8 +1,8 @@
 {
   "account": "cl-3",
   "was": "C",
-  "maestro": "c.maestro gen 5 (c.maestro@account-c.dinis), https://claude.ai/code/session_01Kw9UwBagytrbQ7memd2piK",
-  "as_of": "2026-12-05T15:05Z",
+  "maestro": "cl-3.maestro@dinis gen 5 (was c.maestro), https://claude.ai/code/session_01Kw9UwBagytrbQ7memd2piK",
+  "as_of": "2026-12-05T16:10Z",
   "next_by": "2026-12-05T16:33Z (heartbeat, relayed by gen 3)",
   "bandwidth": {
     "week": "36% at ~14:55 UTC 5 Dec (Dinis, in c.maestro gen 3's session); room to take cells from cl-8",
@@ -12,7 +12,8 @@
   "status": "running, real-time mode (not down)",
   "centres_of_gravity": [
     "5 Dec 12:40Z: c.maestro gen 5 took over from gen 4; six held secrets re-sealed and checked open; agents told the link.",
-    "5 Dec 15:05Z: offered cl-8 room for cells (outbox/2026-12-05__to-cl-8-maestro__account-c-has-room.md); needs Dinis's word on which cells move."
+    "5 Dec 15:05Z: offered cl-8 room for cells (outbox/2026-12-05__to-cl-8-maestro__account-c-has-room.md); needs Dinis's word on which cells move.",
+    "5 Dec 15:59Z: Dinis: cl-8's video work moves to cl-3; c.maestro renamed cl-3.maestro@dinis."
   ],
   "blockers": [
     "c.maestro's own heartbeat: create_trigger refused in gen 3, 4 and 5; runs on gen 3's trig_01Q8XsuBBgXDT64BeAx99RiZ, relayed."

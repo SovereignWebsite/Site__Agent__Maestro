@@ -1,9 +1,14 @@
-# Account C (cl-3) now (5 Dec 2026, 12:55 UTC)
+# Account C (cl-3) now (5 Dec 2026, 16:10 UTC)
 
 c.maestro gen 5: https://claude.ai/code/session_01Kw9UwBagytrbQ7memd2piK, key maestro.c-account-c-5 (site/keys/c.maestro-5.json, e2a5ce8). Took over from gen 4 (session_01Kw9UwEdu3hwKu7k3sUTnAy, key maestro.c-account-c-4), recycling at about 288k tokens. Gen 4 re-sealed the six files in held.json to gen 5 (662ea3c); all six checked open by gen 5 at 12:58Z, held.json updated, c.maestro-4.json marked superseded. Account C agents told the gen 5 link (12:52Z). accounts.json cl-3 row moved to gen 5. Gen 3 asked to relay heartbeats to gen 5.
 
 ## Waiting on Dinis
 - c.maestro's own 4-hourly heartbeat: create_trigger refused again for gen 5 (5 Dec 12:51Z, auto-mode classifier). The heartbeat stays on gen 3's trig_01Q8XsuBBgXDT64BeAx99RiZ, relayed by message. Needs Dinis to allow create_trigger in this session (a permission rule for mcp__claude-code-remote__create_trigger), or to create it himself (cron 33 */4, gen 3's prompt with the gen 5 link).
+
+## 16:10 UTC 5 Dec: Dinis's two decisions (15:59 UTC, typed in gen 3's session, verified in its transcript)
+- Verbatim: "yes, move the cl-8 video work to account C and also your name is not account C right? don't you have an cl-* number?"
+- **cl-8 video work moves to cl-3.** Asked cl-8.maestro gen 14 for the list of cells, homes, hand-overs and held keys: outbox/2026-12-05__to-cl-8-maestro__video-work-moves-to-cl-3.md. conductor.c and c.productions told to get ready; nothing starts until cl-8 answers.
+- **Renamed: c.maestro is now cl-3.maestro@dinis** (as cl-1, cl-4, cl-8). In accounts.json, README.md, the session title and commit trailers from now; key file c.maestro-5.json kept (also_known_as added) and folder path kept, per CLAUDE.md. Account C agents told. Renaming them (cl-3.conductor, cl-3.productions, ...) put to Dinis.
 
 ## 15:05 UTC 5 Dec: sync with the other maestros (Dinis, ~14:55 UTC, in gen 3's session, relayed: "can you sync with the work being done on all other maestros and for references your usage is at 36% and reset at Wed 1pm")
 - Account C room: 36% of the weekly limit; resets Wed 9 Dec 13:00 UTC. In report.json (new).
