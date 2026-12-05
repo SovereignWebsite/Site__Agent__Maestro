@@ -16,6 +16,7 @@
 14. Services pipeline board (Site__Factory 58c26d7, 16 items): F-0007 Richard PDF sent?, F-0008 tracking video from AI demo clip (waiting since 11:06Z), F-0009 coaches mock picture, F-0010 Lambda flows film, F-0004 originals. All in services.conductor gen 2: https://claude.ai/code/session_015gaHdcyStdgvXLTuigHj5p
 Latest deck: decks/2026-12-04.md
 
+- **10:57Z (5 Dec):** F-0013 Audio Genius: started lead cl-8.services.audiogenius gen 1 session_015gaHdaMrwS4PYYJgYYYoVz on services.conductor gen 4's prompt a3439f4 (verified). Explained to Dinis why gen 9 must be a root he starts (depth 7 here; a depth-8 maestro could start nothing).
 - **10:54Z (5 Dec):** Dinis here: a second deliverable team, an Audio Genius promotional reel with Kate's story (briefs/2026-12-05__audio-genius-reel.md, verbatim); ElevenLabs song first, one Suno song too, he listens before any download. To services.conductor gen 4.
 - **10:52Z (5 Dec):** services.conductor gen 4 key 9692e93 verified by me; gen 3 vouched (b7c45a1), ⚫, nothing unpushed; archived gen 3 (session_015gaHdaMWMk2T61jJ46G2Kz).
 - **10:51Z (5 Dec):** services.conductor gen 3 ♻️ at 283k (0d205f9, verified): started gen 4 session_015gaHdd5mtxvXC1CGCpZdk2 and F-0012 delivery lead cl-8.services.bookvault gen 1 session_015gaHdagj1SczNugxyGHbBb (Site__Factory dev); Dinis shares his video there.
