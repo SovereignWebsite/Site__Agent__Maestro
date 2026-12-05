@@ -1,6 +1,6 @@
 {
   "note": "Public register of cl-8 vaults and keys: ids, what, owner, holders, last re-sealed or rotated. NEVER a key. Policy: guidance/2026-12-05__key-policy.md",
-  "updated": "2026-12-05T01:17Z",
+  "updated": "2026-12-05T01:19Z",
   "entries": [
     {
       "id": "az8kh7ke",
@@ -11,7 +11,7 @@
       "owner": "cl-8.maestro@dinis",
       "holders": [
         "cl-8.maestro (gen 8)",
-        "cl-8.vault (gen 1, sealed: sealed/key-vault-az8kh7ke.to-cl-8.vault-1.enc)"
+        "cl-8.vault (gen 1, sealed: sealed/key-vault-az8kh7ke.to-cl-8.vault-1.enc; opened to private store and test-cloned 01:18Z 5 Dec)"
       ],
       "contents": [
         "5yxjm2l6 write key (01:16Z)"

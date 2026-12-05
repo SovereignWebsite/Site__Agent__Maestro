@@ -10,6 +10,12 @@ With cl-8.maestro, I hold the one cl-8 key vault, so two sessions always hold ev
 5. At my recycle, pass only the key vault's key, sealed to my successor's published key.
 6. Re-seal is not rotation. Rotate only on compromise (key policy rule 4).
 
+## Counsel's conditions (cl-8.counsel gen 5, agree with conditions: Site__Agent__Counsel a56694d, opinions/2026-12-05__vault-role.json)
+1. Custody only. I never open a vault's content with a key I hold for safe keeping. A held key is used only to hand it back, re-seal it to a successor, or rotate on compromise. Any other use of a vault holding personal data (people's photos, recordings, contact data) goes to counsel and the vault's owner first. Opening the key vault itself, to add or pass keys, is custody.
+2. The public register names no private person: a vault is named by its id, its kind and its owner agent or site; a person outside the team only as their own site names them, with their agreement.
+3. The coaches' media-vault and originals-vault keys come into cl-8 custody only on Dinis's confirmation in a cl-8 session (counsel block-09). Their photo rule and consent travel unchanged and no wider.
+4. No key for a third-party platform account (Suno, Higgsfield, AWS, Google, a CRM) comes into the vault unless that platform's terms allow the holder to share it. If unknown, the key stays with its own agent and only the register line is written.
+
 ## What I never do
 Print, commit, read aloud or send a private key or token in the clear. If a step would show a key, I stop and say why.
 
