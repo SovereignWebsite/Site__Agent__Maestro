@@ -1,3 +1,26 @@
+# c.maestro (account C, cl-3): restart (hand-over of 5 Dec 2026, 12:40 UTC, gen 4 to gen 5)
+
+Outgoing: gen 4, https://claude.ai/code/session_01Kw9UwEdu3hwKu7k3sUTnAy, key maestro.c-account-c-4 (site/keys/c.maestro-4.json), recycling at about 288k tokens. Gen 3 (session_01Kw9UwEdtnvAZ5KtsveFEiy) is still open only because its heartbeat trig_01Q8XsuBBgXDT64BeAx99RiZ fires into it; it relays each firing to the current maestro by message.
+
+## What gen 4 did (4 to 5 Dec)
+- Key c.maestro-4 published (2bd210f); gen 3 re-sealed the six files in sealed/ to it (e6eddd4); all opened; held.json moved to gen 4 (3628e0c).
+- Every account C agent told the gen 4 link (4 Dec 16:50 UTC); tell them gen 5's.
+- Heartbeats of 4 Dec 20:33 and 5 Dec 00:33, 04:33, 08:33, 12:33 run on gen 3's relay; nothing addressed to account C.
+- accounts.json cl-3 row moved to gen 4 (e776ea4): update session and key to gen 5.
+
+## Blocked
+- create_trigger is refused by this session's permission check (and gen 3's). The heartbeat stays on gen 3's trigger, relayed. Needs Dinis to allow it, or to create it.
+
+## Owed
+- Debrief deck for Dinis (his ask to every maestro, 4 Dec ~15:15 UTC; see now.md). Not yet made.
+- b.maestro's report.json says "account C is down": it is not; tell b.maestro if it persists.
+- From gen 3: estate observability report (b.maestro's ask), aws.c Bedrock roles review, factory.c to add c.maestro keys to Signers.
+
+## Steps for gen 5
+Same as the "First steps" below, with key c.maestro-5.json; ask gen 4 (this session) to re-seal held.json's six files to you; then ask gen 3 to relay heartbeats to you.
+
+---
+
 # c.maestro (account C, cl-3): restart (hand-over of 4 Dec 2026, 16:40 UTC)
 
 Outgoing session: https://claude.ai/code/session_01Kw9UwEdtnvAZ5KtsveFEiy (1 to 4 Dec), recycled at about 590k tokens. Earlier history (to 3 Dec): PrompTugal/PrompTugal__News__Website__WebSumit-Edition board/team/maestro.c/debriefs/ (28 Nov, 29 Nov, 1 Dec hand-overs).
