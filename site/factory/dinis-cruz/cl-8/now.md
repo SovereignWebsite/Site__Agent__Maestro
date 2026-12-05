@@ -1,4 +1,4 @@
-# cl-8.maestro: now (2026-12-05T12:07Z)
+# cl-8.maestro: now (2026-12-05T12:10Z)
 ## Waits on Dinis (cl-8, oldest first; for every maestro's escalation, cl-6 outbox 2026-12-04__to-all-maestros__debrief-decks-and-escalation.md)
 1. 22 domain safety (urgent): unknown AWS account behind sovereignweb.org's Route 53 zone; no transfer lock on sovereignweb.ai, sgit.ai. Maestro: https://claude.ai/code/session_015gaHddDA93qgsLf63rJ7Yk
 2. Item 11: IaC team/keys.json (retire factory gen 1 key, add gen 5's sha256:bd7061c3f012a3ff), his merge; blocks padel, Send, GitHub repos (IaC 7088b37, 93f4de3, 541389a).
@@ -17,6 +17,8 @@
 15. Done 11:26Z 5 Dec: counsel gen 6 archive (Dinis: the maestro may archive badly started sessions).
 16. F-0014 team visualisation, first pass (Site__Factory 570b5ab): two silent captioned drafts; his four calls (which multiple views, consent to name the two makers, his stills, captions or voice) in the lead's session: https://claude.ai/code/session_015gaHdarNghcMS2WabocXRB
 Latest deck: decks/2026-12-04.md
+
+- **12:10Z (5 Dec):** decisions gen 11 (e10a4bd): the conductor index.html tags are not its to settle (cross-account owner); route via b.maestro to conductor.b. Outbox note written (2026-12-05__to-b-maestro__conductor-index-share-tags.md) with observability's suggested patch; if no answer, a yes/no for Dinis. Sites round 2 previews live (837ff38); round 3 (.org, Agencies) started; its CTA email, price wording, push asked of Dinis in its session.
 
 - **12:07Z (5 Dec):** observability gen 7 on Site__Agent__Conductor: Pages deploy 003141b failed on a GitHub Pages error, next run 837ff38 green and live; share check runs only in local tools/check.sh, not CI. site/index.html belongs to conductor.b (account B, unreachable); observability can add the tags from facts on the page but it is outside its area. Asked decisions gen 11 to settle (a named cl-8 editor, or via b.maestro) before it goes to Dinis.
 
