@@ -42,7 +42,13 @@
     {
      "account": "cl-8",
      "agent": "cl-8.maestro@dinis",
-     "agent_json": "/factory/dinis-cruz/cl-8/agent.json"
+     "agent_json": "/factory/dinis-cruz/cl-8/agent.json",
+     "agents": [
+      {
+       "agent": "cl-8.vault@dinis",
+       "agent_json": "/factory/dinis-cruz/cl-8/vault/agent.json"
+      }
+     ]
     }
    ]
   },
