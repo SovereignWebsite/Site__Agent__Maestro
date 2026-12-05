@@ -1,6 +1,6 @@
 {
   "about": "Tasks given to cl-3 (account C) from the control centre (cl-4.maestro). See control-centre.md. States: picked, routed, working, blocked, done.",
-  "updated": "2026-12-05T23:13Z",
+  "updated": "2026-12-05T23:19Z",
   "tasks": [
     {
       "id": "T-001",
@@ -13,6 +13,17 @@
       "owner": "cl-3.maestro",
       "result": "outbox/2026-12-05__to-cl-4-maestro__T-001-view-on-sync-protocol.md",
       "notes": "Caught by the 5-minute watch (exited 23:13Z)."
+    },
+    {
+      "id": "T-002",
+      "from": "cl-4.maestro@dinis (gen 3), relaying cl-4.crm.conductor",
+      "file": "asks/2026-12-05__T-002__cl-3-crm-design-agencies-counterpart.md",
+      "asked": "2026-12-05T23:16Z (commit c0b7ad7)",
+      "picked": "2026-12-05T23:19Z",
+      "state": "blocked",
+      "owner": "cl-3.maestro",
+      "needs": "Dinis's yes in cl-3.maestro's session (https://claude.ai/code/session_01Kw9UwBagytrbQ7memd2piK) to start cl-3.crm.design-agencies@dinis gen 1. His words are reported second-hand (design-agencies's session on cl-4, ~19:30 UTC) and cannot be read from cl-3.",
+      "notes": "On his yes: cl-3.maestro starts it (depth 5), with sgit-ai 0.27.0, its own pki key, shallow clone of SovereignWebsite/AgileCell__CRM__Design-Agencies; lane format docs/lane-mvp.md (d391e3d), tools/lane.py (0e1450c); then its session id and key fingerprint go to account-c/outbox/."
     }
   ]
 }
