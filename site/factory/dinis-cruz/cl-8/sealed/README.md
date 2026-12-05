@@ -4,3 +4,4 @@
   Open: openssl pkeyutl -decrypt -inkey <your private key> -pkeyopt rsa_padding_mode:oaep -pkeyopt rsa_oaep_md:sha256 -pkeyopt rsa_mgf1_md:sha256 -in <file> -out <0600 file>
   Then: sgit --base-url https://dev.send.sgraph.ai clone "$(cat <0600 file>)" <dir>. Never print it.
 - key-vault-az8kh7ke.to-cl-8.maestro-gen9.enc: the same key vault key, sealed 2026-12-05 11:01Z by cl-8.maestro gen 8 to cl-8.maestro gen 9's published encrypt key (site/keys/cl-8.maestro-gen9.json, sha256:de1b8be5dc471c1b). Same format and open line as above.
+- key-vault-az8kh7ke.to-cl-8.maestro-gen10.enc: the same key vault key, sealed 2026-12-05 11:15Z by cl-8.maestro gen 9 to cl-8.maestro gen 10's published encrypt key (site/keys/cl-8.maestro-gen10.json, 9258a51, sha256:6e44c1555cb57e9f). Same format and open line as above.
