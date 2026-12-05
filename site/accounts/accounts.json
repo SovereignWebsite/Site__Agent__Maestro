@@ -8,17 +8,17 @@
    "was": "A",
    "platform": "Claude",
    "owner": "dinis",
-   "maestro": "a.maestro (becomes cl-1.maestro@dinis)",
+   "maestro": "cl-1.maestro@dinis",
    "session": "https://claude.ai/code/session_018yvwtLiem1AqdA1YkKse4h",
-   "area": "/factory/dinis-cruz/account-a/agent.json",
-   "focus": "coordination, router, infra (factory), devops, CRM, Gmail, Drive and Chat tools, sites",
-   "room": "about 81% of the week used (25 Nov); resets Sun 29 Nov 20:00 UTC",
-   "status": "running",
+   "area": "SovereignWebsite/Site__Agent__Maestro__Claude__1 site/factory/dinis-cruz/cl-1/ (restart.md is current)",
+   "focus": "video production (studio and film cells), AWS; CRM now on cl-4; websites on cl-2",
+   "room": "96% of the week used (Dinis, 5 Dec); resets Sun 6 Dec 20:00 UTC",
+   "status": "hold: only the maestro works until the reset; no schedules; CRM team moved to cl-4 on 2 Dec",
    "mode": "push",
    "source": null,
    "key": "/keys/a.maestro.json",
    "channel": "/factory/dinis-cruz/account-a/",
-   "last_seen": "2026-11-24T14:20:57Z"
+   "last_seen": "2026-12-05T15:05:00Z"
   },
   {
    "id": "cl-2",
