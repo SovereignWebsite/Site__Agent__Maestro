@@ -1,0 +1,31 @@
+{
+  "account": "cl-3",
+  "was": "C",
+  "maestro": "c.maestro gen 5 (c.maestro@account-c.dinis), https://claude.ai/code/session_01Kw9UwBagytrbQ7memd2piK",
+  "as_of": "2026-12-05T15:05Z",
+  "next_by": "2026-12-05T16:33Z (heartbeat, relayed by gen 3)",
+  "bandwidth": {
+    "week": "36% at ~14:55 UTC 5 Dec (Dinis, in c.maestro gen 3's session); room to take cells from cl-8",
+    "resets": "Wed 9 Dec 13:00 UTC",
+    "maestro_context": "gen 5, low"
+  },
+  "status": "running, real-time mode (not down)",
+  "centres_of_gravity": [
+    "5 Dec 12:40Z: c.maestro gen 5 took over from gen 4; six held secrets re-sealed and checked open; agents told the link.",
+    "5 Dec 15:05Z: offered cl-8 room for cells (outbox/2026-12-05__to-cl-8-maestro__account-c-has-room.md); needs Dinis's word on which cells move."
+  ],
+  "blockers": [
+    "c.maestro's own heartbeat: create_trigger refused in gen 3, 4 and 5; runs on gen 3's trig_01Q8XsuBBgXDT64BeAx99RiZ, relayed."
+  ],
+  "sessions": {
+    "conductor.c": "session_01Kw9UwD3L8zyf39bRYUrKqc",
+    "c.productions": "session_01Kw9UwDmA5VC49aq6xN4abh",
+    "c.editor": "session_01Kw9UwDrFAtuBVbN96YAd3i",
+    "feedback.c": "session_01Kw9UwEQb6jZQ17nxMfkAVB",
+    "c.crm.dev": "session_01Kw9UwFaFZ77uMR2yZ48Kcg",
+    "instagram.c": "session_01Kw9UwBf2gRkufCCnZs335u",
+    "design.c": "session_01Kw9UwDW2Fr5V1kErtGd4Te",
+    "padel-coach.c": "session_01Kw9UwCNs76RhVM5EgPiweB",
+    "aws.c": "session_01Kw9UwAzhau7Us55PugP2V2"
+  }
+}

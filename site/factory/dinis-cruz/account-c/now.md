@@ -5,6 +5,11 @@ c.maestro gen 5: https://claude.ai/code/session_01Kw9UwBagytrbQ7memd2piK, key ma
 ## Waiting on Dinis
 - c.maestro's own 4-hourly heartbeat: create_trigger refused again for gen 5 (5 Dec 12:51Z, auto-mode classifier). The heartbeat stays on gen 3's trig_01Q8XsuBBgXDT64BeAx99RiZ, relayed by message. Needs Dinis to allow create_trigger in this session (a permission rule for mcp__claude-code-remote__create_trigger), or to create it himself (cron 33 */4, gen 3's prompt with the gen 5 link).
 
+## 15:05 UTC 5 Dec: sync with the other maestros (Dinis, ~14:55 UTC, in gen 3's session, relayed: "can you sync with the work being done on all other maestros and for references your usage is at 36% and reset at Wed 1pm")
+- Account C room: 36% of the weekly limit; resets Wed 9 Dec 13:00 UTC. In report.json (new).
+- cl-8 is on HOLD at 94% (Dinis ~14:34Z); its gen 14 waits on Dinis for which accounts have room and which cells move. Offered account C's room in outbox/2026-12-05__to-cl-8-maestro__account-c-has-room.md: video and media production (c.productions), design passes (design.c), padel coach sites (padel-coach.c). Nothing moves without his word.
+- b.maestro gen 7 (session_01Kw9UwAvbmUyaCFGdmdG3x3), winding down under 90%, resets Mon 7 Dec; its report.json still calls account C down. account-a/now.md is from 24 Nov; account-f's area here from 25 Nov (account 6 records in Site__Agent__Maestro__Claude__6).
+
 ## Earlier (gen 4, 4 Dec 20:40 UTC)
 
 Previous "Waiting on Dinis":
