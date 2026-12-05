@@ -5,7 +5,7 @@
   "as_of": "2026-12-05T16:10Z",
   "next_by": "2026-12-05T16:33Z (heartbeat, relayed by gen 3)",
   "bandwidth": {
-    "week": "36% at ~14:55 UTC 5 Dec (Dinis, in c.maestro gen 3's session); room to take cells from cl-8",
+    "week": "46% (Dinis, in cl-3.maestro gen 5's session, 5 Dec); room to take cells from cl-8",
     "resets": "Wed 9 Dec 13:00 UTC",
     "maestro_context": "gen 5, low"
   },

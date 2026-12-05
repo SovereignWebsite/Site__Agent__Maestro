@@ -18,7 +18,7 @@ c.maestro gen 5: https://claude.ai/code/session_01Kw9UwBagytrbQ7memd2piK, key ma
 - **Renamed: c.maestro is now cl-3.maestro@dinis** (as cl-1, cl-4, cl-8). In accounts.json, README.md, the session title and commit trailers from now; key file c.maestro-5.json kept (also_known_as added) and folder path kept, per CLAUDE.md. Account C agents told. Renaming them (cl-3.conductor, cl-3.productions, ...) put to Dinis.
 
 ## 15:05 UTC 5 Dec: sync with the other maestros (Dinis, ~14:55 UTC, in gen 3's session, relayed: "can you sync with the work being done on all other maestros and for references your usage is at 36% and reset at Wed 1pm")
-- Account C room: 36% of the weekly limit; resets Wed 9 Dec 13:00 UTC. In report.json (new).
+- Account C room: 36% of the weekly limit (46% at Dinis's later word in gen 5's session); resets Wed 9 Dec 13:00 UTC. In report.json (new).
 - cl-8 is on HOLD at 94% (Dinis ~14:34Z); its gen 14 waits on Dinis for which accounts have room and which cells move. Offered account C's room in outbox/2026-12-05__to-cl-8-maestro__account-c-has-room.md: video and media production (c.productions), design passes (design.c), padel coach sites (padel-coach.c). Nothing moves without his word.
 - b.maestro gen 7 (session_01Kw9UwAvbmUyaCFGdmdG3x3), winding down under 90%, resets Mon 7 Dec; its report.json still calls account C down. account-a/now.md is from 24 Nov; account-f's area here from 25 Nov (account 6 records in Site__Agent__Maestro__Claude__6).
 
