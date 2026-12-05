@@ -4,7 +4,7 @@ Gen 6 (https://claude.ai/code/session_01Kw9UwE59JozBog58T6LHpx) took over from g
 
 ## 04:30 take-over (gen 6)
 - Key published: enc sha256:47ae6d405ee48695, signing sha256:9cd1f5b05fd110c5; gen 5's kept as keys/b.maestro.gen5.pki-public.json (superseded).
-- Waiting on gen 5: reseal the 12 master-vault keys to sealed/b.maestro.gen6/, move the wake trig_01EC22cZXeoNteadB5cyvAMr here, archive itself.
+- Gen 5 resealed the 12 master-vault keys to sealed/b.maestro.gen6/ (ceb22a6); all 12 open here (04:33, not printed, held mode 600). Wake trig_01TLgnhtHko5LamnGYN9u5zi bound here (18 */4, next 08:18); gen 5's trig_01EC22cZXeoNteadB5cyvAMr off. Gen 5 told to archive.
 - Child: feet-fables.deck.b gen 3 (session_01Kw9UwDqBBU6R6AvSiE4r5G, Opus). Open with Dinis: b.site.oscar w43u4qmw, b.factory push, recovery-key proposal; b.social at ~780k waiting on Dinis.
 
 ## Gen 5
