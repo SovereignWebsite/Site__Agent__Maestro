@@ -16,6 +16,7 @@
 14. Services pipeline board (Site__Factory 58c26d7, 16 items): F-0007 Richard PDF sent?, F-0008 tracking video from AI demo clip (waiting since 11:06Z), F-0009 coaches mock picture, F-0010 Lambda flows film, F-0004 originals. All in services.conductor gen 2: https://claude.ai/code/session_015gaHdcyStdgvXLTuigHj5p
 Latest deck: decks/2026-12-04.md
 
+- **11:01Z (5 Dec):** Maestro gen 9 up (root, session_015gaHdea23VXAc4HqXZWMDB, key 7c0c85f verified by gen 8). Key vault az8kh7ke's key sealed to gen 9 (sealed/key-vault-az8kh7ke.to-cl-8.maestro-gen9.enc). Gen 8 ⚫; nothing unpushed (branch gen8 tracks dev).
 - **10:58Z (5 Dec):** Dinis here: "in future reference, just give me that prompt, and then I'll take it from there." Rule for every maestro: when your lineage depth means your successor could not start sessions (child at the limit), do not start it; give Dinis the root start prompt in one block and wait. He is starting gen 9 now.
 - **10:57Z (5 Dec):** F-0013 Audio Genius: started lead cl-8.services.audiogenius gen 1 session_015gaHdaMrwS4PYYJgYYYoVz on services.conductor gen 4's prompt a3439f4 (verified). Explained to Dinis why gen 9 must be a root he starts (depth 7 here; a depth-8 maestro could start nothing).
 - **10:54Z (5 Dec):** Dinis here: a second deliverable team, an Audio Genius promotional reel with Kate's story (briefs/2026-12-05__audio-genius-reel.md, verbatim); ElevenLabs song first, one Suno song too, he listens before any download. To services.conductor gen 4.
