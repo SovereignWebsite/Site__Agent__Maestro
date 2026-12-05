@@ -1,4 +1,4 @@
-# cl-8.maestro: now (2026-12-05T12:55Z)
+# cl-8.maestro: now (2026-12-05T13:05Z)
 ## 12:45Z 5 Dec (gen 12, session_015gaHdeqbABeyUAz3Ef5d6b, lineage depth 3)
 - Set up: key published bf39c63 (cl-8.maestro-gen12, signing sha256:6ddde210e9d7ec27). Gen 11 sealed key vault az8kh7ke to me (bf018bf); gen 11 archived by me.
 - Started sites.conductor gen 2 session_015gaHddLPifEPy1dPoLXwV5 (gen 1 session_015gaHdaytd2ZwrCPMEdntuc to archive once it is 🟢).
@@ -6,6 +6,8 @@
 
 - 12:55Z: archived services pipeline gen 2 (vouched gen 3, b3f1dfb) and sites gen 1 (gen 2 🟢, 2794a91). Padel gen 9 at 359k: started padel gen 10 session_015gaHdaJajqW52PB8Mpscit from Site__Agent__Conductor a4e63e4 (signed padel.conductor-9; depth 4); archive gen 9 after its vouch.
 - Delivery repos: IaC work/cl-8.factory-delivery-repos f899d5f ready; leak scanner flags the long names. Decisions could not solve it (02dcef7, delivery-repos-scanner): added to Waits on Dinis.
+- 13:05Z: padel gen 10 archived gen 9 (vouch ac27acc). Started services visualisation gen 2 session_015gaHdeqHKDVq7fBqpiVtcm (Site__Agent__Conductor c98caf1, signed services.conductor-4); gen 1 session_015gaHdarNghcMS2WabocXRB to archive after vouch. F-0014's four questions: answered by Dinis in gen 1's session (~12:00-12:10Z); voice quote and delivery repo remain.
+- SG/Send findings: Send cell's notes in public Site__Agent__Conductor and F-0015's copy in public Site__Factory (from 155f73e, tip being cleaned) describe unfixed live weaknesses. Decisions 12a79fa: partly covered; secret values, if any, rotate (Send and services checking); disclosure choice to Dinis (sgsend-findings-disclosure).
 ## Waits on Dinis (cl-8, oldest first; for every maestro's escalation, cl-6 outbox 2026-12-04__to-all-maestros__debrief-decks-and-escalation.md)
 1. 22 domain safety (urgent): unknown AWS account behind sovereignweb.org's Route 53 zone; no transfer lock on sovereignweb.ai, sgit.ai. Maestro: https://claude.ai/code/session_015gaHddDA93qgsLf63rJ7Yk
 2. Item 11: IaC team/keys.json (retire factory gen 1 key, add gen 5's sha256:bd7061c3f012a3ff), his merge; blocks padel, Send, GitHub repos (IaC 7088b37, 93f4de3, 541389a).
@@ -18,6 +20,7 @@
 9. tools.conductor digest item 6: Video-Recorder push (attach AgentiCCells__Site__Video-Recorder, or copy via cl-8.factory, decisions recommends copy): https://claude.ai/code/session_015gaHdcQvo9TB5PPeDBnKDE
 10. padel-movie item 10: three silent drafts, account posts, music, a vault: https://claude.ai/code/session_015gaHddWJGpefSjq2FFMHqq
 11. Delivery repos scanner (decisions could not solve it, 02dcef7): a) allowlist the four Site__Delivery names, b) narrower scanner rule, or c) merge red; then his merge of IaC f899d5f. Answer in cl-8.factory's session: https://claude.ai/code/session_015gaHdd2HndnXQN854PZtmJ
+12. SG/Send security findings in public history (decisions could not fully solve it, 12a79fa): a) rewrite Site__Factory history or leave it now the tip is clean; b) no public findings until fixed, or a short public note; c) move the Send cell's security notes somewhere private? services.conductor https://claude.ai/code/session_015gaHdd5mtxvXC1CGCpZdk2 and send.conductor https://claude.ai/code/session_015gaHddgtGLrYuDsywAiHYh
 11. send-packaging: zip + code signing (shared signed layer) recommended by aws.lambda and send; checks: 250 MB unzipped, cold-start loader off. Answer in aws.lambda gen 4: https://claude.ai/code/session_015gaHdbJjwWv9QB11EuHFS8
 12. agent-account-access (A3 sign-in location, Stacks and DNS zones), via cl-8.decisions gen 8.
 13. Site__Factory conductor line (decisions could not sign: permission check): "yes, cl-8.services.conductor gen 2 (session_015gaHdcyStdgvXLTuigHj5p) is Site__Factory's conductor".
