@@ -1,4 +1,4 @@
-# cl-8.maestro: now (2026-12-05T12:20Z)
+# cl-8.maestro: now (2026-12-05T12:25Z)
 ## Waits on Dinis (cl-8, oldest first; for every maestro's escalation, cl-6 outbox 2026-12-04__to-all-maestros__debrief-decks-and-escalation.md)
 1. 22 domain safety (urgent): unknown AWS account behind sovereignweb.org's Route 53 zone; no transfer lock on sovereignweb.ai, sgit.ai. Maestro: https://claude.ai/code/session_015gaHddDA93qgsLf63rJ7Yk
 2. Item 11: IaC team/keys.json (retire factory gen 1 key, add gen 5's sha256:bd7061c3f012a3ff), his merge; blocks padel, Send, GitHub repos (IaC 7088b37, 93f4de3, 541389a).
@@ -18,6 +18,8 @@
 16. F-0014 team visualisation, first pass (Site__Factory 570b5ab): two silent captioned drafts; his four calls (which multiple views, consent to name the two makers, his stills, captions or voice) in the lead's session: https://claude.ai/code/session_015gaHdarNghcMS2WabocXRB
 17. F-0015 SG/Send pack v1 (Site__Factory dc8d37a): seller company; counsel's point (checkout and footer name different companies, no terms or privacy notice linked; Site__Agent__Counsel 9275eb3); £5 Starter Pack now accepted by the Send cell as a sourced site claim (video shows no price until he says); agree two site lines left out; sgit examples do not match 0.27.0. In sgsend's session: https://claude.ai/code/session_015gaHdeJi3tqqGV7rbTKotz NEW, important: the live SG/Send security page says IP addresses are hashed with a daily rotating salt, but the Send cell found them unsalted in the transfer code (S-F11); the pack will not repeat it; the live page is for Dinis and the Send cell to fix.
 Latest deck: decks/2026-12-04.md
+
+- **12:25Z (5 Dec): Dinis, this session, verbatim:** "So go ahead. I think it should be the repo name is an interesting one, because yes, use site for now, because it implies there's a website for it. So use site. That's fine. No, it's fine. What, private remarks? There's nothing here that I'd say is private anyway, I think. So it's just fine, leave it. And I already asked the 3 questions. And I'll look at the F14 4 questions." Read as: production studio proposal yes (go ahead); delivery repo naming option b, Site__Delivery__F-NNNN-<Name> ("use site"); F-0013 history: leave it; F-0015 questions he has answered in sgsend's session; F-0014 he will look at. Relayed to services pipeline gen 2, services.conductor gen 4, decisions gen 11.
 
 - **12:22Z (5 Dec):** services: F-0015 pack now Site__Factory 6db2b81 (fact check applied). Security-page claim of salted IP hashing contradicted by Send cell finding S-F11 (unsalted); added to Waits item 17.
 
