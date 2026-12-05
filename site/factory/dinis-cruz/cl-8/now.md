@@ -4,6 +4,7 @@
 - Told decisions g11 and every conductor (account, aws, send, gmail, padel, services, crm, observability, sites, tools, padel-movie) and cl-8.factory g6 my link. Asked services for the facts behind gen 12's last status "F-0002 ran unquoted paid image models, $0.51".
 - Title 🟡 🙋: Waits on Dinis 11 to 14 open.
 - 12:24Z: F-0002 unquoted spend (services 12:23Z): cl-8.services.infographic gen 1 ran three OpenRouter image generations (two Gemini, one GPT) ~12:15-12:20Z without a quote or his yes: US$0.5078 (F-0002 total US$1.6056). Rule restated; runs marked unapproved (Site__Factory 78dbb06). For Dinis: only whether to remove the images. Replies so far: decisions g11 (3b0a198), gmail g3 idle, observability g7, padel-movie g2 (item 10 only).
+- 12:25Z: aws.conductor gen 7 at ~375k (missed its 250k): started gen 8 session_015gaHdaHq72uQvRe1upoUy7 from Site__Agent__Conductor 710e97d (signature checked: cl-8.conductor.aws, gen 7). Archive gen 7 after its vouch. Also reporting: tools g2, padel g10, send g4 (S-16 resend asked; relay to Dinis by message only), sites g2 (port .ai waits on his yes).
 ## 12:45Z 5 Dec (gen 12, session_015gaHdeqbABeyUAz3Ef5d6b, lineage depth 3)
 - Set up: key published bf39c63 (cl-8.maestro-gen12, signing sha256:6ddde210e9d7ec27). Gen 11 sealed key vault az8kh7ke to me (bf018bf); gen 11 archived by me.
 - Started sites.conductor gen 2 session_015gaHddLPifEPy1dPoLXwV5 (gen 1 session_015gaHdaytd2ZwrCPMEdntuc to archive once it is 🟢).
