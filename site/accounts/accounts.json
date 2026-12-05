@@ -18,7 +18,7 @@
    "source": null,
    "key": "/keys/a.maestro.json",
    "channel": "/factory/dinis-cruz/account-a/",
-   "last_seen": "2026-12-05T15:05:00Z"
+   "last_seen": "2026-12-05T14:58:47Z"
   },
   {
    "id": "cl-2",
@@ -36,7 +36,7 @@
    "source": null,
    "key": "/keys/b.maestro.json",
    "channel": "/factory/dinis-cruz/account-b/",
-   "last_seen": "2026-12-05T12:20:00Z"
+   "last_seen": "2026-12-05T14:56:48Z"
   },
   {
    "id": "cl-3",
@@ -57,7 +57,7 @@
    },
    "key": "/keys/c.maestro-5.json",
    "channel": "/factory/dinis-cruz/account-c/",
-   "last_seen": "2026-12-05T08:35:00Z"
+   "last_seen": "2026-12-05T16:12:11Z"
   },
   {
    "id": "cl-4",
