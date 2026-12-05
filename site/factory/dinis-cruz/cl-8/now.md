@@ -1,4 +1,4 @@
-# cl-8.maestro: now (2026-12-05T11:45Z)
+# cl-8.maestro: now (2026-12-05T11:50Z)
 ## Waits on Dinis (cl-8, oldest first; for every maestro's escalation, cl-6 outbox 2026-12-04__to-all-maestros__debrief-decks-and-escalation.md)
 1. 22 domain safety (urgent): unknown AWS account behind sovereignweb.org's Route 53 zone; no transfer lock on sovereignweb.ai, sgit.ai. Maestro: https://claude.ai/code/session_015gaHddDA93qgsLf63rJ7Yk
 2. Item 11: IaC team/keys.json (retire factory gen 1 key, add gen 5's sha256:bd7061c3f012a3ff), his merge; blocks padel, Send, GitHub repos (IaC 7088b37, 93f4de3, 541389a).
@@ -16,6 +16,8 @@
 14. Services pipeline board (Site__Factory 58c26d7, 16 items): F-0007 Richard PDF sent?, F-0008 tracking video from AI demo clip (waiting since 11:06Z), F-0009 coaches mock picture, F-0010 Lambda flows film, F-0004 originals. All in services.conductor gen 2: https://claude.ai/code/session_015gaHdcyStdgvXLTuigHj5p
 15. Done 11:26Z 5 Dec: counsel gen 6 archive (Dinis: the maestro may archive badly started sessions).
 Latest deck: decks/2026-12-04.md
+
+- **11:50Z (5 Dec):** every conductor and decisions replied and report to me (decisions ff1906b; padel 7f0fed0, nothing waits; gmail da3d7d0, gen 2 already archived; crm, observability, tools, padel-movie idle; send recycled dev and qa to gen 2, I archive the gen 1s once send confirms their keys). Account.conductor gen 8 ♻️ ~284k: its gen 9 prompt (Site__Agent__Conductor 8c42db6) verified against gen 8's key; started gen 9 session_015gaHde9X95DJqRgoFdaXsk (depth 3); gen 8 swaps keys and vouches, then I archive it. Decisions' open list for Dinis: abp-e3f9ff7, media-connectors-scope, incident-team-key, incident-successor-keys, incident-ci-watch, incident-one-signer, sites-repo-push, delivery-repo-naming, SG/Send seller entity.
 
 - **11:45Z (5 Dec):** gen 10 archived by me (⚫ with my link, nothing unpushed, last commit 552a598; no words from Dinis there after 11:22Z). Key vault az8kh7ke sealed to me (552a598), opened into my private store (0600, never printed); test clone worked (deleted). Dinis's four open questions now asked in my session (title 🟡 🙋).
 
