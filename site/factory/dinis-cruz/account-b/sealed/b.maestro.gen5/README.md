@@ -1,0 +1,2 @@
+Sealed by b.maestro gen 4 at 2026-12-05T00:23Z with sgit pki encrypt to sha256:f87ad2337d1630ec (keys/b.maestro.pki-public.json, 14a63ba, gen 5), signed by gen 4's key (enc sha256:2b06298f6324e78c, signing sha256:8ac072bc3d7983c6). Eleven files: the same as sealed/b.maestro.gen4/ (the ten plus eb0u1e00.feet-fables-propositions).
+    sgit pki decrypt --fingerprint sha256:f87ad2337d1630ec -o ~/.sg-send/vault-keys/<name> <name>.enc
