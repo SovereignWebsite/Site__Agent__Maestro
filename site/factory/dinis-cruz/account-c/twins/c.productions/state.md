@@ -1,5 +1,7 @@
 # c.productions state
 
+_From 23:15 UTC 5 Dec: written by cl-3.maestro for c.productions gen 4 (session_01Kw9UwFKKcjpnjowyxD9JQD), which cannot push here yet (attach refused by its permission check); gen 4 sends updates by message._
+
 Kept by c.productions (head of production, Sovereign Web Studio; session https://claude.ai/code/session_01Kw9UwFKKcjpnjowyxD9JQD). Updated 5 Dec 2026, 23:20 UTC.
 
 ## Health
