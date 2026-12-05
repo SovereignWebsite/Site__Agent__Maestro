@@ -2,15 +2,15 @@
  "account": "cl-2",
  "was": "B",
  "maestro": "b.maestro gen 4 (maestro.b@account-b.dinis), https://claude.ai/code/session_01Kw9UwEEpivmGXw8QPK2Asz",
- "as_of": "2026-12-04T20:25Z",
- "next_by": "2026-12-05T00:19Z",
+ "as_of": "2026-12-05T00:28Z",
+ "next_by": "2026-12-05T04:19Z",
  "bandwidth": {
   "week": "about 87% at 04:35 UTC 4 Dec (Dinis); winding down, stay under 90%: only b.maestro, conductor.b and higgsfield.b stay; no broadcasts",
   "resets": "Mon 7 Dec 00:00 UTC",
-  "maestro_context": "gen 4 started 16:20 UTC 4 Dec; about 150k at 20:18"
+  "maestro_context": "gen 4 at about 220k at 00:18 5 Dec; gen 5 started at this wake (recycle)"
  },
  "centres_of_gravity": [
-  "wind-down: the padel cell moved to cl-8 (Dinis 11:07Z). 5yxjm2l6 resealed to cl-8.padel.richard-keeper-4 (20:22Z). Left on B: b.site.oscar, kept until Dinis decides rotate or recreate for w43u4qmw. b.maestro recycled gen 3 to gen 4 at 16:20Z; 11 vault keys open with gen 4. feet-fables.deck.b gen 2 (Sonnet) works only with Dinis",
+  "wind-down: the padel cell moved to cl-8 (Dinis 11:07Z). 5yxjm2l6 resealed to cl-8.padel.richard-keeper-5 (00:25Z 5 Dec). Left on B: b.site.oscar, kept until Dinis decides rotate or recreate for w43u4qmw. b.maestro recycled gen 3 to gen 4 at 16:20Z; 11 vault keys open with gen 4. feet-fables.deck.b gen 2 (Sonnet) works only with Dinis",
   "media: cl-8's media queue routes through b.maestro to higgsfield.b; quotes now, generation after Monday's reset unless Dinis says",
   "commerce, many-to-many (Dinis 19:00 UTC in conductor.b's session): five new agents (commerce.b, sales.b, fulfilment.b, support.b, storefronts.b), all set up with keys, blocked on the commerce cell AgileCell__Commerce__One-Catalogue (b.factory b83103e, Dinis's push) and Dinis's answers on Bookvault, prices, counsel and a Stripe test account",
   "the book (One Human, Nine Agents): book-marketing.b plus reviews.b, bookshops.b and publishing.b (session 2s, all on AgileCell__Marketing__Book since 11:02 3 Dec); five outreach drafts and the plan wait on Dinis. agencies.b waits on its brief's decisions",
