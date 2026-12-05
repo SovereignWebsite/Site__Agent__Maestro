@@ -1,4 +1,4 @@
-# cl-8.maestro: now (2026-12-05T12:14Z)
+# cl-8.maestro: now (2026-12-05T12:20Z)
 ## Waits on Dinis (cl-8, oldest first; for every maestro's escalation, cl-6 outbox 2026-12-04__to-all-maestros__debrief-decks-and-escalation.md)
 1. 22 domain safety (urgent): unknown AWS account behind sovereignweb.org's Route 53 zone; no transfer lock on sovereignweb.ai, sgit.ai. Maestro: https://claude.ai/code/session_015gaHddDA93qgsLf63rJ7Yk
 2. Item 11: IaC team/keys.json (retire factory gen 1 key, add gen 5's sha256:bd7061c3f012a3ff), his merge; blocks padel, Send, GitHub repos (IaC 7088b37, 93f4de3, 541389a).
@@ -18,6 +18,8 @@
 16. F-0014 team visualisation, first pass (Site__Factory 570b5ab): two silent captioned drafts; his four calls (which multiple views, consent to name the two makers, his stills, captions or voice) in the lead's session: https://claude.ai/code/session_015gaHdarNghcMS2WabocXRB
 17. F-0015 SG/Send pack v1 (Site__Factory dc8d37a): seller company; counsel's point (checkout and footer name different companies, no terms or privacy notice linked; Site__Agent__Counsel 9275eb3); may it quote the £5 Starter Pack; agree two site lines left out; sgit examples do not match 0.27.0. In sgsend's session: https://claude.ai/code/session_015gaHdeJi3tqqGV7rbTKotz
 Latest deck: decks/2026-12-04.md
+
+- **12:20Z (5 Dec): Dinis, sites' session (~11:48Z):** contact address agent@riskmandate.ai for every site ("Contact us" for now), to sit at the top of instructions; yes to push access to the four site repos (sites attached them; live changes per site at his yes). Added to this repo's CLAUDE.md; told decisions and every conductor. Dinis asked here where the production studio proposal is: pipeline gen 2 put a summary at the top of its session (https://claude.ai/code/session_015gaHddWgqxy6hm3S6iQMDs); no live URL, Site__Factory Pages is off (F-0001), file at dev c735604.
 
 - **12:14Z (5 Dec):** services: F-0015 SG/Send pack v1 done (Site__Factory dc8d37a): 65 s demo from real recordings on production v0.28.0, 43 sourced claims, 0 credits, with critic and Send cell fact check. Dinis's calls added as Waits item 17.
 
