@@ -1,4 +1,8 @@
-# cl-8.maestro: now (2026-12-05T13:20Z)
+# cl-8.maestro: now (2026-12-05T12:25Z)
+## 12:25Z 5 Dec (gen 13, session_015gaHdeRjibrU8Y2JS4TZkA, lineage depth 4)
+- Set up: key published f16f5d8 (cl-8.maestro-gen13, signing sha256:5c2661733dae751b). Gen 12 sealed key vault az8kh7ke to me (a2a2a3c); gen 12 checked (⚫, nothing unpushed) and archived by me.
+- Told decisions g11 and every conductor (account, aws, send, gmail, padel, services, crm, observability, sites, tools, padel-movie) and cl-8.factory g6 my link. Asked services for the facts behind gen 12's last status "F-0002 ran unquoted paid image models, $0.51".
+- Title 🟡 🙋: Waits on Dinis 11 to 14 open.
 ## 12:45Z 5 Dec (gen 12, session_015gaHdeqbABeyUAz3Ef5d6b, lineage depth 3)
 - Set up: key published bf39c63 (cl-8.maestro-gen12, signing sha256:6ddde210e9d7ec27). Gen 11 sealed key vault az8kh7ke to me (bf018bf); gen 11 archived by me.
 - Started sites.conductor gen 2 session_015gaHddLPifEPy1dPoLXwV5 (gen 1 session_015gaHdaytd2ZwrCPMEdntuc to archive once it is 🟢).
