@@ -1,6 +1,6 @@
 {
   "note": "Public register of cl-8 vaults and keys: ids, what, owner, holders, last re-sealed or rotated. NEVER a key. Policy: guidance/2026-12-05__key-policy.md",
-  "updated": "2026-12-05T01:21Z",
+  "updated": "2026-12-05T10:50Z",
   "entries": [
     {
       "id": "az8kh7ke",
@@ -90,6 +90,17 @@
       ],
       "last_resealed": "2026-12-05T01:00Z to cl-8.maestro gen 8",
       "last_rotated": "never"
+    },
+    {
+      "id": "environment env_01SXbi2s3vpJYxREyCxBU5em variables",
+      "kind": "cloud environment variables (names only)",
+      "what": "SG_SEND_ACCESS_TOKEN, OPEN_ROUTER_KEY, AWS_* credentials, GH_TOKEN / GITHUB_TOKEN, CLOUDSDK token: set by the environment for every cl-8 session",
+      "owner": "Dinis Cruz (environment owner)",
+      "holders": [
+        "the environment settings (claude.ai)"
+      ],
+      "note": "names only, never values (Dinis, 5 Dec ~10:48Z: \"env vars names can go on registry\")",
+      "last_rotated": "unknown"
     }
   ],
   "to_fill": "every cl-8 agent sends the maestro its vaults and service keys (id, what, read or write), per the policy",

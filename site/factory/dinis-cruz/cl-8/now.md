@@ -16,6 +16,7 @@
 14. Services pipeline board (Site__Factory 58c26d7, 16 items): F-0007 Richard PDF sent?, F-0008 tracking video from AI demo clip (waiting since 11:06Z), F-0009 coaches mock picture, F-0010 Lambda flows film, F-0004 originals. All in services.conductor gen 2: https://claude.ai/code/session_015gaHdcyStdgvXLTuigHj5p
 Latest deck: decks/2026-12-04.md
 
+- **10:50Z (5 Dec):** Dinis here: yes to naming cl-8.vault in site/policy/abp.json (done, role vault) and to environment variable names in key-register.json (done). New: bookvault.app video and post as a deliverable (briefs/2026-12-05__bookvault-deliverable.md, verbatim), to the services cell.
 - **01:22Z (5 Dec):** aws.conductor gen 7 key 9d96353 verified by me; gen 6 vouched (64fbb0e), ⚫, nothing unpushed; archived gen 6 (session_015gaHdaRUybWW8v7yYExmCS).
 - **01:21Z (5 Dec):** aws.conductor gen 6 ♻️ at ~247k (hand-over c049789, verified): started gen 7 session_015gaHdbePP9ENwc1yPdmBmn. iam gen 8 ♻️ at ~240k: started iam gen 9 session_015gaHdb5M2uY7U4jBUuU7J7 on gen 6's brief c5a954f (verified); Site__Platform__AWS push only on Dinis's word on record or in its session.
 - **01:21Z (5 Dec):** cl-8.vault gen 1 opened and test-cloned the key vault (d52e2c7). Three padel SG/Send tokens added to it (pushed). Register labels made neutral (no private person named, counsel a56694d). Started cl-8.richard.padel gen 4 session_015gaHdbiNk8NjBJmntbmiVr on padel conductor gen 9's prompt 6835001 (verified). cl-8.vault asks to be named in site/policy/abp.json: needs Dinis's yes (policy path).

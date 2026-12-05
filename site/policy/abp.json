@@ -44,6 +44,28 @@
         "grant push to the agents' team",
         "protect the branches"
       ]
+    },
+    "vault": {
+      "who": "cl-8.vault@dinis (key site/keys/cl-8.vault.json), the cl-8 vault agent: holds the cl-8 key vault with cl-8.maestro (guidance/2026-12-05__maestro-holds-all-keys.md, key-policy.md).",
+      "may_change": [
+        "site/factory/dinis-cruz/cl-8/vault/**",
+        "site/factory/dinis-cruz/cl-8/key-register.json",
+        "site/factory/dinis-cruz/cl-8/sealed/**"
+      ],
+      "branches": [
+        "dev"
+      ],
+      "every_commit": [
+        "signed with its own published key",
+        "an Agent: trailer naming it",
+        "a Claude-Session: trailer naming its session"
+      ],
+      "never": [
+        "push to main",
+        "print, commit or read a private key or token in the clear",
+        "put a write key on a server"
+      ],
+      "granted": "Dinis Cruz, in cl-8.maestro gen 8's session, 5 Dec 2026 ~10:48 UTC: \"Yes to the policy\""
     }
   },
   "pipelines": {
