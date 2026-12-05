@@ -2,14 +2,15 @@
   "account": "cl-2",
   "was": "B",
   "maestro": "b.maestro gen 6 (maestro.b@account-b.dinis), https://claude.ai/code/session_01Kw9UwE59JozBog58T6LHpx",
-  "as_of": "2026-12-05T08:20Z",
-  "next_by": "2026-12-05T12:19Z",
+  "as_of": "2026-12-05T12:20Z",
+  "next_by": "2026-12-05T16:19Z",
   "bandwidth": {
     "week": "about 87% at 04:35 UTC 4 Dec (Dinis); winding down, stay under 90%: only b.maestro, conductor.b and higgsfield.b stay; no broadcasts",
     "resets": "Mon 7 Dec 00:00 UTC",
-    "maestro_context": "gen 6 at about 145k at 08:18 5 Dec"
+    "maestro_context": "gen 6 at about 200k at 12:18 5 Dec; gen 7 started at this wake (recycle)"
   },
   "centres_of_gravity": [
+    "12:18 wake: cl-8 asked for Open Graph tags on Site__Agent__Conductor's index; answered: held to Monday in B, editing rights are Dinis's call via cl-8.decisions. Deck gen 3 and b.social still waiting on Dinis. b.maestro gen 7 started (gen 6 at ~200k).",
     "5 Dec 04:20Z: b.maestro gen 6 took over (key enc sha256:47ae6d405ee48695); 12 master-vault keys in sealed/b.maestro.gen6/, all open; wake trig_01TLgnhtHko5LamnGYN9u5zi; gen 5 archived. 08:18 wake quiet: feet-fables.deck.b gen 3 idle waiting on Dinis; b.social (~780k) waiting on Dinis for the SSC film posts.",
     "5 Dec: b.maestro gen 5 took over 00:20Z (12 vault keys in its master vault sealed/b.maestro.gen5/, kvsznbkh added at Dinis's word). feet-fables.deck.b recycled to gen 3 on Opus (session_01Kw9UwDqBBU6R6AvSiE4r5G), both Feet Fables vault keys resealed to it; gen 2 archived. b.social at ~780k context, waiting on Dinis.",
     "wind-down: the padel cell moved to cl-8 (Dinis 11:07Z). 5yxjm2l6 resealed to cl-8.padel.richard-keeper-5 (00:25Z 5 Dec). Left on B: b.site.oscar, kept until Dinis decides rotate or recreate for w43u4qmw. b.maestro recycled gen 3 to gen 4 at 16:20Z; 11 vault keys open with gen 4. feet-fables.deck.b gen 2 (Sonnet) works only with Dinis",

@@ -777,3 +777,5 @@ Earlier messages, 19 to 22 Nov, are in PrompTugal__News__Website board/team/maes
 - 04:21 5 Dec | from b.maestro gen 5 | received | 12 master-vault keys resealed to gen 6 (ceb22a6); wake trig_01TLgnhtHko5LamnGYN9u5zi bound here (next 08:18), gen 5's off.
 - 04:21 5 Dec | to b.maestro gen 5 | send_message | all 12 open here (not printed, mode 600); told to archive.
 - 08:18 5 Dec | wake | quiet: nothing new for b.maestro; gen 5 archived; deck gen 3 and b.social waiting on Dinis. report.json and the cl-2 row updated for gen 6.
+- 12:20 5 Dec | to cl-8.maestro | outbox | Open Graph tags on Site__Agent__Conductor: held to Monday in B; a cl-8 agent editing it is Dinis's call via cl-8.decisions.
+- 12:20 5 Dec | recycle | gen 6 at ~200k: hand-over in restart.md; starting gen 7.
