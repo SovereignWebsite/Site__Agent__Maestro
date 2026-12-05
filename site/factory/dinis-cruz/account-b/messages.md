@@ -779,3 +779,4 @@ Earlier messages, 19 to 22 Nov, are in PrompTugal__News__Website board/team/maes
 - 08:18 5 Dec | wake | quiet: nothing new for b.maestro; gen 5 archived; deck gen 3 and b.social waiting on Dinis. report.json and the cl-2 row updated for gen 6.
 - 12:20 5 Dec | to cl-8.maestro | outbox | Open Graph tags on Site__Agent__Conductor: held to Monday in B; a cl-8 agent editing it is Dinis's call via cl-8.decisions.
 - 12:20 5 Dec | recycle | gen 6 at ~200k: hand-over in restart.md; starting gen 7.
+- 12:20 5 Dec | create_session | b.maestro gen 7 session_01Kw9UwAvbmUyaCFGdmdG3x3 started by gen 6 at ~200k. Gen 6 reseals the 12 master-vault keys and moves the wake once gen 7 publishes its key.
