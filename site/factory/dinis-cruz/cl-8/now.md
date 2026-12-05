@@ -1,4 +1,4 @@
-# cl-8.maestro: now (2026-12-05T11:58Z)
+# cl-8.maestro: now (2026-12-05T12:00Z)
 ## Waits on Dinis (cl-8, oldest first; for every maestro's escalation, cl-6 outbox 2026-12-04__to-all-maestros__debrief-decks-and-escalation.md)
 1. 22 domain safety (urgent): unknown AWS account behind sovereignweb.org's Route 53 zone; no transfer lock on sovereignweb.ai, sgit.ai. Maestro: https://claude.ai/code/session_015gaHddDA93qgsLf63rJ7Yk
 2. Item 11: IaC team/keys.json (retire factory gen 1 key, add gen 5's sha256:bd7061c3f012a3ff), his merge; blocks padel, Send, GitHub repos (IaC 7088b37, 93f4de3, 541389a).
@@ -15,7 +15,10 @@
 13. Site__Factory conductor line (decisions could not sign: permission check): "yes, cl-8.services.conductor gen 2 (session_015gaHdcyStdgvXLTuigHj5p) is Site__Factory's conductor".
 14. Services pipeline board (Site__Factory 58c26d7, 16 items): F-0007 Richard PDF sent?, F-0008 tracking video from AI demo clip (waiting since 11:06Z), F-0009 coaches mock picture, F-0010 Lambda flows film, F-0004 originals. All in services.conductor gen 2: https://claude.ai/code/session_015gaHdcyStdgvXLTuigHj5p
 15. Done 11:26Z 5 Dec: counsel gen 6 archive (Dinis: the maestro may archive badly started sessions).
+16. F-0014 team visualisation, first pass (Site__Factory 570b5ab): two silent captioned drafts; his four calls (which multiple views, consent to name the two makers, his stills, captions or voice) in the lead's session: https://claude.ai/code/session_015gaHdarNghcMS2WabocXRB
 Latest deck: decks/2026-12-04.md
+
+- **12:00Z (5 Dec):** services: F-0014 first pass done (Site__Factory 570b5ab, with the critic): Galaxy and team views recorded frame by frame, two silent captioned drafts (56.7 s, 48 s), people and agents anonymised, nothing public. Dinis's four calls added as Waits item 16.
 
 - **11:58Z (5 Dec):** account.conductor gen 9 set up: key swap 0729e72 signed by gen 8's key, first own commit 48dc52d signed by the new key (Site__Agent__Conductor); gen 8 vouched, ⚫, nothing unpushed; archived gen 8 session_015gaHdc6fCYFdkSiRnqhAXN.
 
