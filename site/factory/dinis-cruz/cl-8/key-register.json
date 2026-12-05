@@ -1,7 +1,25 @@
 {
   "note": "Public register of cl-8 vaults and keys: ids, what, owner, holders, last re-sealed or rotated. NEVER a key. Policy: guidance/2026-12-05__key-policy.md",
-  "updated": "2026-12-05T01:03Z",
+  "updated": "2026-12-05T01:17Z",
   "entries": [
+    {
+      "id": "az8kh7ke",
+      "kind": "sgit vault",
+      "name": "cl8-key-vault",
+      "what": "the cl-8 key vault: holds every cl-8 key (Dinis, 5 Dec ~00:55Z)",
+      "server": "https://dev.send.sgraph.ai",
+      "owner": "cl-8.maestro@dinis",
+      "holders": [
+        "cl-8.maestro (gen 8)",
+        "cl-8.vault (gen 1, sealed: sealed/key-vault-az8kh7ke.to-cl-8.vault-1.enc)"
+      ],
+      "contents": [
+        "5yxjm2l6 write key (01:16Z)"
+      ],
+      "read_key_public": "no",
+      "last_resealed": "2026-12-05T01:17Z to cl-8.vault gen 1",
+      "last_rotated": "never (created 01:15Z 5 Dec)"
+    },
     {
       "id": "5yxjm2l6",
       "kind": "sgit vault",
