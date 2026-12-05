@@ -1,6 +1,6 @@
 {
   "note": "Public register of cl-8 vaults and keys: ids, what, owner, holders, last re-sealed or rotated. NEVER a key. Policy: guidance/2026-12-05__key-policy.md",
-  "updated": "2026-12-05T01:19Z",
+  "updated": "2026-12-05T01:21Z",
   "entries": [
     {
       "id": "az8kh7ke",
@@ -14,7 +14,8 @@
         "cl-8.vault (gen 1, sealed: sealed/key-vault-az8kh7ke.to-cl-8.vault-1.enc; opened to private store and test-cloned 01:18Z 5 Dec)"
       ],
       "contents": [
-        "5yxjm2l6 write key (01:16Z)"
+        "5yxjm2l6 write key (01:16Z)",
+        "sgsend-clip, sgsend-final-master, sgsend-final-web tokens (01:20Z)"
       ],
       "read_key_public": "no",
       "last_resealed": "2026-12-05T01:17Z to cl-8.vault gen 1",
@@ -23,25 +24,26 @@
     {
       "id": "5yxjm2l6",
       "kind": "sgit vault",
-      "what": "Richard's public media vault (padel), on dev.send.sgraph.ai",
+      "what": "public media vault of a padel coach site, on dev.send.sgraph.ai",
       "owner": "cl-8.padel.richard-keeper@dinis",
       "holders": [
         "cl-8.padel.richard-keeper (gen 5, write)",
         "cl-8.maestro (gen 8, write, opened to private store 01:01Z 5 Dec; sealed copy Site__Sport__Padel__Richard ba63be4 docs/keeper/sealed/5yxjm2l6.to-cl-8.maestro-gen8.enc)",
-        "b.maestro (account B, write, to drop out)"
+        "b.maestro (account B, write, to drop out)",
+        "key vault az8kh7ke (01:16Z)"
       ],
       "read_key_public": "d0352993d0f9615460cbb838463cfd18578305e08d113c5af1541deeef7811af (public on purpose, Site__Sport__Padel__Richard tools/pages/vault.py)",
       "last_resealed": "2026-12-05T00:58Z to cl-8.maestro gen 8 (ba63be4); 00:28Z to richard-keeper gen 5 (Site__Agent__Maestro 07c960b)",
       "last_rotated": "never (not compromised)",
       "name": "richard-media",
       "server": "https://dev.send.sgraph.ai",
-      "used_by": "Richard's site (site/assets/vault-media.js reads gallery.json)"
+      "used_by": "the coach site (site/assets/vault-media.js reads gallery.json)"
     },
     {
       "id": "3k49i9w0",
       "kind": "sgit vault",
       "name": "richard-site-media",
-      "what": "old Richard media vault, not public, not used by the site; holds an uncleared clip",
+      "what": "old coach-site media vault, not public, not used by the site; holds an uncleared clip",
       "owner": "richard.b (account B)",
       "holders": [
         "richard.b (account B container only)"
@@ -53,11 +55,12 @@
     {
       "id": "sgsend-final-web",
       "kind": "SG/Send transfer token",
-      "what": "web encode of Richard's reel v0.11",
+      "what": "web encode of the padel reel v0.11",
       "owner": "cl-8.padel.production@dinis",
       "holders": [
         "cl-8.padel.production (gen 1)",
-        "cl-8.maestro (sealed, Site__Sport__Padel docs/studio/productions/richard-reel/production/sealed/)"
+        "cl-8.maestro (sealed, Site__Sport__Padel docs/studio/productions/richard-reel/production/sealed/)",
+        "key vault az8kh7ke (01:20Z)"
       ],
       "last_resealed": "2026-12-05T01:00Z to cl-8.maestro gen 8",
       "last_rotated": "never"
@@ -65,11 +68,12 @@
     {
       "id": "sgsend-final-master",
       "kind": "SG/Send transfer token",
-      "what": "1080x1920 master of Richard's reel v0.11",
+      "what": "1080x1920 master of the padel reel v0.11",
       "owner": "cl-8.padel.production@dinis",
       "holders": [
         "cl-8.padel.production (gen 1)",
-        "cl-8.maestro (sealed, same folder)"
+        "cl-8.maestro (sealed, same folder)",
+        "key vault az8kh7ke (01:20Z)"
       ],
       "last_resealed": "2026-12-05T01:00Z to cl-8.maestro gen 8",
       "last_rotated": "never"
@@ -77,11 +81,12 @@
     {
       "id": "sgsend-clip",
       "kind": "SG/Send transfer token",
-      "what": "keeper's token for Richard's clip",
+      "what": "keeper's token for a coach clip",
       "owner": "cl-8.padel.richard-keeper@dinis",
       "holders": [
         "cl-8.padel.production (gen 1)",
-        "cl-8.maestro (sealed, same folder)"
+        "cl-8.maestro (sealed, same folder)",
+        "key vault az8kh7ke (01:20Z)"
       ],
       "last_resealed": "2026-12-05T01:00Z to cl-8.maestro gen 8",
       "last_rotated": "never"
