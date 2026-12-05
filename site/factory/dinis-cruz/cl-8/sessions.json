@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-04T13:49Z",
+  "updated": "2026-12-05T11:18Z",
   "account": "cl-8",
   "sessions": [
     {
@@ -1195,6 +1195,71 @@
       "repositories": [
         "SovereignWebsite/Site__Agent__Maestro (home, push)"
       ]
+    },
+    {
+      "id": "session_015gaHdea23VXAc4HqXZWMDB",
+      "url": "https://claude.ai/code/session_015gaHdea23VXAc4HqXZWMDB",
+      "title": "⚫ [archived] cl-8.maestro@dinis (gen 9), now https://claude.ai/code/session_015gaHddiUFxstPbF6ZtXsTS",
+      "agent": "cl-8.maestro@dinis",
+      "generation": 9,
+      "status": "archived 11:17Z 5 Dec by gen 10; root started by Dinis; last commit f8e291a; nothing unpushed; sealed the key vault key to gen 10 (2351cca)",
+      "started_by": "Dinis Cruz (root, in the app)",
+      "started_at": "2026-12-05T10:58Z"
+    },
+    {
+      "id": "session_015gaHddiUFxstPbF6ZtXsTS",
+      "url": "https://claude.ai/code/session_015gaHddiUFxstPbF6ZtXsTS",
+      "title": "🟢 ▶️ 🎼 cl-8.maestro@dinis (gen 10)",
+      "agent": "cl-8.maestro@dinis",
+      "generation": 10,
+      "predecessor": "session_015gaHdea23VXAc4HqXZWMDB",
+      "lineage_depth": 1,
+      "status": "set up 11:17Z 5 Dec: key 9258a51 (signing sha256:04a39363df37e6d2); key vault opened and test-cloned",
+      "started_by": "cl-8.maestro@dinis (gen 9)",
+      "started_at": "2026-12-05T11:12Z",
+      "model": "claude-opus-5-5",
+      "repositories": [
+        "SovereignWebsite/Site__Agent__Maestro (push)"
+      ]
+    },
+    {
+      "id": "session_015gaHdc76yjbfWvHFSWQuQN",
+      "url": "https://claude.ai/code/session_015gaHdc76yjbfWvHFSWQuQN",
+      "title": "🟣 ▶️ ⚖️ cl-8.decisions@dinis (gen 11)",
+      "agent": "cl-8.decisions@dinis",
+      "generation": 11,
+      "predecessor": "session_015gaHdcP98sBPdLw9oCwboL",
+      "status": "started 11:14Z 5 Dec on account.conductor gen 8's prompt Site__Agent__Conductor 47b5173 (verified); account.conductor archives gen 10",
+      "started_by": "cl-8.maestro@dinis (gen 10)",
+      "started_at": "2026-12-05T11:14Z",
+      "model": "claude-opus-5-5",
+      "repositories": [
+        "SovereignWebsite/Site__Agent__Decisions (source_url)"
+      ]
+    },
+    {
+      "id": "session_015gaHdbGdwiXy4d87etVY13",
+      "url": "https://claude.ai/code/session_015gaHdbGdwiXy4d87etVY13",
+      "title": "🟣 ▶️ 🧭 cl-8.gmail.conductor@dinis (gen 3)",
+      "agent": "cl-8.gmail.conductor@dinis",
+      "generation": 3,
+      "predecessor": "session_015gaHddvrdqREsYqPwNbU5g",
+      "lineage_depth": 2,
+      "status": "started 11:14Z 5 Dec on gen 2's hand-over Site__Agent__Conductor c5c3ccd (verified); gen 2 at ~405k",
+      "started_by": "cl-8.maestro@dinis (gen 10)",
+      "started_at": "2026-12-05T11:14Z",
+      "model": "claude-opus-5-5",
+      "repositories": [
+        "SovereignWebsite/Site__Agent__Conductor (source_url)"
+      ]
+    },
+    {
+      "id": "session_015gaHdcoWbDKw6qbj3Mqn3g",
+      "url": "https://claude.ai/code/session_015gaHdcoWbDKw6qbj3Mqn3g",
+      "title": "⚫ cl-8.send.conductor@dinis (gen 3) → gen 4 session_015gaHddgtGLrYuDsywAiHYh",
+      "agent": "cl-8.send.conductor@dinis",
+      "generation": 3,
+      "status": "archived 11:14Z 5 Dec by cl-8.maestro gen 10; gen 4 key 0ea2107 and set-up de6264d verified; nothing unpushed"
     }
   ],
   "scheduled_tasks": [],
