@@ -64,8 +64,8 @@
    "was": "D",
    "platform": "Claude",
    "owner": "dinis",
-   "maestro": "cl-4.maestro@dinis (gen 2)",
-   "session": "https://claude.ai/code/session_015gaHdeb1aFkDatLizp53wZ",
+   "maestro": "cl-4.maestro@dinis (gen 3)",
+   "session": "https://claude.ai/code/session_015gaHdbLS9JYUiK8ihyRkNi",
    "area": "SovereignWebsite/Site__Agent__Maestro__Claude__4 site/factory/dinis-cruz/account-d/",
    "focus": "CRM, AWS and Gmail cells (Dinis, 3 Dec); conductor mode; decisions, ABP (JML standard), GitHub/CI and Agent Map agents",
    "room": "36% of the weekly limit used (Dinis, 5 Dec ~15:00 UTC), resets Monday 03:00",
@@ -74,8 +74,8 @@
    "source": null,
    "key": "/keys/cl-4.maestro.json",
    "channel": null,
-   "last_seen": "2026-12-05T15:05Z",
-   "wakes": "one: cl-4.maestro hourly at :48 UTC into its own session (gen 2, since 5 Dec 15:48 UTC); no other scheduled wakes on account 4"
+   "last_seen": "2026-12-05T19:05Z",
+   "wakes": "one: cl-4.maestro hourly at :48 UTC into its own session (gen 3, from 5 Dec 19:48 UTC); no other scheduled wakes on account 4"
   },
   {
    "id": "cl-5",
