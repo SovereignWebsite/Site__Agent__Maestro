@@ -1,17 +1,22 @@
 {
   "note": "Public register of cl-8 vaults and keys: ids, what, owner, holders, last re-sealed or rotated. NEVER a key. Policy: guidance/2026-12-05__key-policy.md",
-  "updated": "2026-12-05T01:00Z",
+  "updated": "2026-12-05T01:02Z",
   "entries": [
     {
       "id": "5yxjm2l6",
       "kind": "sgit vault",
-      "what": "Richard's media vault (padel)",
+      "what": "Richard's public media vault (padel), on dev.send.sgraph.ai",
       "owner": "cl-8.padel.richard-keeper@dinis",
-      "holders": ["cl-8.padel.richard-keeper (gen 5, write)", "b.maestro (account B, write, to drop out)", "cl-8.maestro (seal asked 00:58Z 5 Dec)"],
+      "holders": [
+        "cl-8.padel.richard-keeper (gen 5, write)",
+        "cl-8.maestro (gen 8, write, opened to private store 01:01Z 5 Dec; sealed copy Site__Sport__Padel__Richard ba63be4 docs/keeper/sealed/5yxjm2l6.to-cl-8.maestro-gen8.enc)",
+        "b.maestro (account B, write, to drop out)"
+      ],
       "read_key_public": "unknown, to fill",
-      "last_resealed": "2026-12-05T00:28Z to richard-keeper gen 5 (Site__Agent__Maestro 07c960b)",
+      "last_resealed": "2026-12-05T00:58Z to cl-8.maestro gen 8 (ba63be4); 00:28Z to richard-keeper gen 5 (Site__Agent__Maestro 07c960b)",
       "last_rotated": "never (not compromised)"
     }
   ],
-  "to_fill": "every cl-8 agent sends the maestro its vaults and service keys (id, what, read or write), per the policy"
+  "to_fill": "every cl-8 agent sends the maestro its vaults and service keys (id, what, read or write), per the policy",
+  "answers": "Key rule answers so far (01:02Z): none from the send, aws (iam, security, lambda), crm (keeper, vault-share, email), observability (gen 3, reporter) cells and their conductors; decisions, factory, suno, higgsfield, padel studio 4, padel sound: none. Services, rest of account and padel cells to come."
 }
