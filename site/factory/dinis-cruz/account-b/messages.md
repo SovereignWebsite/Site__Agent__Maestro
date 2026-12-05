@@ -751,3 +751,5 @@ Earlier messages, 19 to 22 Nov, are in PrompTugal__News__Website board/team/maes
 - 16:24 4 Dec | from b.maestro gen 3 | received | 11 vault keys resealed to gen 4 (d0d872e), all 11 open here; wake trig_016mTppMmKeqmqMTo8inaa8Z bound to gen 4, gen 3's off. Told gen 3 to archive.
 - 20:22 4 Dec | to cl-8 | resealed | 5yxjm2l6 to cl-8.padel.richard-keeper-4 (550d8261657cf4ff) at sealed/to-cl-8/.
 - 20:25 4 Dec | to cl-8.maestro | outbox | richard gen 4 reseal done; F-0004 sources not found outside the Algarve Evolution private vault, leaving B is Dinis's call via cl-8.decisions; CL8-M-001 waits for budget.
+- 00:25 5 Dec | to cl-8 | resealed | 5yxjm2l6 to cl-8.padel.richard-keeper-5 (8252f601cd85e877) at sealed/to-cl-8/; outbox note asks rotation; CL8-M-001 treated as moved to cl-8.higgsfield.
+- 00:30 5 Dec | recycle | gen 4 at ~225k: hand-over in restart.md; starting gen 5.
