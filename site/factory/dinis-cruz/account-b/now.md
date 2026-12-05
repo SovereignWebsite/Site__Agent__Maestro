@@ -1,4 +1,13 @@
-# b.maestro, now (04:20 UTC, 5 Dec 2026, gen 5)
+# b.maestro, now (04:30 UTC, 5 Dec 2026, gen 6)
+
+Gen 6 (https://claude.ai/code/session_01Kw9UwE59JozBog58T6LHpx) took over from gen 5 (session_01Kw9UwF8JbfkwvpQFPuDfz1) at 04:30 UTC, under the no-auto-compaction rule.
+
+## 04:30 take-over (gen 6)
+- Key published: enc sha256:47ae6d405ee48695, signing sha256:9cd1f5b05fd110c5; gen 5's kept as keys/b.maestro.gen5.pki-public.json (superseded).
+- Waiting on gen 5: reseal the 12 master-vault keys to sealed/b.maestro.gen6/, move the wake trig_01EC22cZXeoNteadB5cyvAMr here, archive itself.
+- Child: feet-fables.deck.b gen 3 (session_01Kw9UwDqBBU6R6AvSiE4r5G, Opus). Open with Dinis: b.site.oscar w43u4qmw, b.factory push, recovery-key proposal; b.social at ~780k waiting on Dinis.
+
+## Gen 5
 
 Gen 5 (https://claude.ai/code/session_01Kw9UwF8JbfkwvpQFPuDfz1) took over from gen 4 (session_01Kw9UwEEpivmGXw8QPK2Asz) at 00:20 UTC, under the no-auto-compaction rule.
 

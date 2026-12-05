@@ -1,0 +1,16 @@
+{
+  "v": 1,
+  "encrypt": "-----BEGIN PUBLIC KEY-----\nMIICIjANBgkqhkiG9w0BAQEFAAOCAg8AMIICCgKCAgEArMU+c3BwCORNAjDbOyp2\n/Kl5Dkbw7hUm6WLT5spZFt37TAUHpbLcVo1povsOIX+H0V8VusBr2Xv9CqRN5rWe\n405lXBIlXcfXK1GxgrNbEq7XulUGsTqLj+3lCEiG7ixoUL/NKFjC/RQv99tP2Qdv\n7eh4hcQAUc/9YVFv58rqqxUw+nEmVkIgxQgmgr59xl8vXvt++LYD9w/s1d8sF0SZ\nixzyE3vcFUlKapY5dRa20dvnVa+nMa0+1zxPNvTn1jGaibTK+Zx6vOJoxXuqoqwO\n48y2s5QNSo5RetT6c+88nq+BG5hjfBXuMlUYp1WYyyOYGOAlTZUh5M4AODZyfo8V\n3c1zlEvq2dh2kkRIzaZMzmzM7OgU61UFOV11T78XTxg1/mOAPVZxO9B+CBQuc+2Z\nHZyah4OjH/g16Q18R0+85igLcKZohE1ceI35x0/xcLUDyFLd0XnJEb4Wl5ZnXxyz\nGdtXrv8BiC8rrZZpHq6ZoPylvnVaojEp31zosbt98/YkNratKp4w0zHx7XT8FvE6\nbgXdT5uIguhI50mr3dBfuApvEBgZJ6UcvwWNVeg6Rswhef3CPVmoVaMWkIn6O5rz\nMdYqV3ajqKoZrwh17EhL3+qe/AXtEpT410JytSPfMdS63p0jBjieh2+ihbQ4hKiW\nUQWu4leTkwEsQjU3UwoD6EcCAwEAAQ==\n-----END PUBLIC KEY-----\n",
+  "sign": "-----BEGIN PUBLIC KEY-----\nMFkwEwYHKoZIzj0CAQYIKoZIzj0DAQcDQgAEAKYVhlWeMy69jV6a+W49Kp7wsMQn\nQpdySSZjoNlS2w0HPEnxr/dHyND6/Cpo879KwFkB6QJGSGuM9MJq4qYVbQ==\n-----END PUBLIC KEY-----\n",
+  "label": "maestro-b-sovereignwebsite",
+  "fingerprint": "sha256:f87ad2337d1630ec",
+  "signing_fingerprint": "sha256:73940a7f45ab5170",
+  "agent": "maestro.b@account-b.dinis",
+  "gen": 5,
+  "status": "superseded",
+  "since": "2026-12-05T00:20Z",
+  "session": "https://claude.ai/code/session_01Kw9UwF8JbfkwvpQFPuDfz1",
+  "ssh": "ecdsa-sha2-nistp256 AAAAE2VjZHNhLXNoYTItbmlzdHAyNTYAAAAIbmlzdHAyNTYAAABBBACmFYZVnjMuvY1emvluPSqe8LDEJ0KXckkmY6DZUtsNBzxJ8a/3R8jQ+vwqaPO/SsBZAekCRkhrjPTCauKmFW0=",
+  "previous": "keys/b.maestro.gen4.pki-public.json (superseded 2026-12-05T00:20Z)",
+  "superseded": "2026-12-05T04:30Z"
+}
