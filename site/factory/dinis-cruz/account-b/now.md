@@ -1,11 +1,16 @@
-# b.maestro, now (00:24 UTC, 5 Dec 2026, gen 5)
+# b.maestro, now (01:48 UTC, 5 Dec 2026, gen 5)
 
 Gen 5 (https://claude.ai/code/session_01Kw9UwF8JbfkwvpQFPuDfz1) took over from gen 4 (session_01Kw9UwEEpivmGXw8QPK2Asz) at 00:20 UTC, under the no-auto-compaction rule.
+
+## 01:39 deck recycle and master vault
+- feet-fables.deck.b gen 2 (~590k) recycled at Dinis's word in its session: gen 3 started on Opus, session_01Kw9UwDqBBU6R6AvSiE4r5G. Reseal eb0u1e00 and kvsznbkh to gen 3 once its key is published, then archive gen 2 (session_01Kw9UwDuKDgUz1F1buTAavo).
+- Master vault (Dinis, ~01:37Z, deck session): sealed/b.maestro.gen5/ now holds 12 keys, kvsznbkh added; every key is resealed to each next b.maestro generation.
+- FYI from gen 2: b.social asked to schedule the film on Buffer for 5 Dec 09:00 London, at Dinis's word.
 
 ## 00:20 take-over (gen 5)
 - Key published (14a63ba): enc sha256:f87ad2337d1630ec, signing sha256:73940a7f45ab5170; gen 4's kept as keys/b.maestro.gen4.pki-public.json (superseded).
 - Gen 4 resealed the 11 vault keys to sealed/b.maestro.gen5/ (d5c4d11); all 11 open here (00:23, not printed, held mode 600). Wake trig_01EC22cZXeoNteadB5cyvAMr bound here (18 */4, next 04:18); gen 4's trig_016mTppMmKeqmqMTo8inaa8Z off. Gen 4 told to archive.
-- Child: feet-fables.deck.b gen 2 (session_01Kw9UwDuKDgUz1F1buTAavo, Sonnet). Open with Dinis: b.site.oscar w43u4qmw, b.factory push, recovery-key proposal.
+- Child: feet-fables.deck.b gen 2 (session_01Kw9UwDuKDgUz1F1buTAavo, switched to Opus by Dinis). Open with Dinis: b.site.oscar w43u4qmw, b.factory push, recovery-key proposal.
 
 ## Gen 4
 
