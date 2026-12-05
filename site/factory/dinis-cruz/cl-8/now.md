@@ -1,4 +1,4 @@
-# cl-8.maestro: now (2026-12-05T12:03Z)
+# cl-8.maestro: now (2026-12-05T12:05Z)
 ## Waits on Dinis (cl-8, oldest first; for every maestro's escalation, cl-6 outbox 2026-12-04__to-all-maestros__debrief-decks-and-escalation.md)
 1. 22 domain safety (urgent): unknown AWS account behind sovereignweb.org's Route 53 zone; no transfer lock on sovereignweb.ai, sgit.ai. Maestro: https://claude.ai/code/session_015gaHddDA93qgsLf63rJ7Yk
 2. Item 11: IaC team/keys.json (retire factory gen 1 key, add gen 5's sha256:bd7061c3f012a3ff), his merge; blocks padel, Send, GitHub repos (IaC 7088b37, 93f4de3, 541389a).
@@ -17,6 +17,8 @@
 15. Done 11:26Z 5 Dec: counsel gen 6 archive (Dinis: the maestro may archive badly started sessions).
 16. F-0014 team visualisation, first pass (Site__Factory 570b5ab): two silent captioned drafts; his four calls (which multiple views, consent to name the two makers, his stills, captions or voice) in the lead's session: https://claude.ai/code/session_015gaHdarNghcMS2WabocXRB
 Latest deck: decks/2026-12-04.md
+
+- **12:05Z (5 Dec):** sgit_ flag closed: send.conductor checked send/dev/s9/v0.1.2/0001-*.patch without printing values; every match is a link-prefix name or test fixture copied from the published Send client (v0.1.1); nothing to revoke. Sites told.
 
 - **12:03Z (5 Dec):** sites round 2 previews 837ff38 (one design system, new .ai home, new hub home; notes.md lists what needs a yes). Its flags routed: possible sgit_ token in a send/dev patch file (Site__Agent__Conductor) to send.conductor to check without printing; missing OG/Twitter tags on Site__Agent__Conductor site/index.html (check.sh fails, Pages deploy 003141b failed) to observability.conductor.
 
