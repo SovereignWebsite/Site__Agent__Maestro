@@ -16,6 +16,7 @@
 14. Services pipeline board (Site__Factory 58c26d7, 16 items): F-0007 Richard PDF sent?, F-0008 tracking video from AI demo clip (waiting since 11:06Z), F-0009 coaches mock picture, F-0010 Lambda flows film, F-0004 originals. All in services.conductor gen 2: https://claude.ai/code/session_015gaHdcyStdgvXLTuigHj5p
 Latest deck: decks/2026-12-04.md
 
+- **10:54Z (5 Dec):** Dinis here: a second deliverable team, an Audio Genius promotional reel with Kate's story (briefs/2026-12-05__audio-genius-reel.md, verbatim); ElevenLabs song first, one Suno song too, he listens before any download. To services.conductor gen 4.
 - **10:52Z (5 Dec):** services.conductor gen 4 key 9692e93 verified by me; gen 3 vouched (b7c45a1), ⚫, nothing unpushed; archived gen 3 (session_015gaHdaMWMk2T61jJ46G2Kz).
 - **10:51Z (5 Dec):** services.conductor gen 3 ♻️ at 283k (0d205f9, verified): started gen 4 session_015gaHdd5mtxvXC1CGCpZdk2 and F-0012 delivery lead cl-8.services.bookvault gen 1 session_015gaHdagj1SczNugxyGHbBb (Site__Factory dev); Dinis shares his video there.
 - **10:50Z (5 Dec):** Dinis here: yes to naming cl-8.vault in site/policy/abp.json (done, role vault) and to environment variable names in key-register.json (done). New: bookvault.app video and post as a deliverable (briefs/2026-12-05__bookvault-deliverable.md, verbatim), to the services cell.
