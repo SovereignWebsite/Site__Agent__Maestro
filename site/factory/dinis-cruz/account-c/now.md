@@ -5,6 +5,11 @@ c.maestro gen 5: https://claude.ai/code/session_01Kw9UwBagytrbQ7memd2piK, key ma
 ## Waiting on Dinis
 - c.maestro's own 4-hourly heartbeat: create_trigger refused again for gen 5 (5 Dec 12:51Z, auto-mode classifier). The heartbeat stays on gen 3's trig_01Q8XsuBBgXDT64BeAx99RiZ, relayed by message. Needs Dinis to allow create_trigger in this session (a permission rule for mcp__claude-code-remote__create_trigger), or to create it himself (cron 33 */4, gen 3's prompt with the gen 5 link).
 
+## 16:10 UTC 5 Dec: the Factory shape for cl-3's work (Dinis, 16:00 UTC, typed in gen 3's session: "do you know about the work we are doing at SovereignWeb where are now creating very distinct pieces of work and releases?")
+- Source: https://newsroom.sgit.ai/articles/ask-for-another-one.md. One request, one deliverable with a clear end (briefing PDF, security review, website review, infographic, film, site); delivered as a vault holding the result, the prompts, everything made on the way, the flow and a way to make it again; every service in beta with no price; the test is "do they ask for another one?".
+- cl-3 frames its work that way, starting with the cl-8 video cells: one film per request, delivered as a vault. Told conductor.c and c.productions. Added to the heartbeat reading.
+- conductor.c (16:05Z): relayed words do not start sessions under its brief; each successor needs Dinis's yes in its session, or one standing word covering the cl-8 list. It will put the list to him as one ask when it lands.
+
 ## 16:10 UTC 5 Dec: Dinis's two decisions (15:59 UTC, typed in gen 3's session, verified in its transcript)
 - Verbatim: "yes, move the cl-8 video work to account C and also your name is not account C right? don't you have an cl-* number?"
 - **cl-8 video work moves to cl-3.** Asked cl-8.maestro gen 14 for the list of cells, homes, hand-overs and held keys: outbox/2026-12-05__to-cl-8-maestro__video-work-moves-to-cl-3.md. conductor.c and c.productions told to get ready; nothing starts until cl-8 answers.
