@@ -1,4 +1,4 @@
-# cl-8.maestro: now (2026-12-05T11:40Z)
+# cl-8.maestro: now (2026-12-05T11:45Z)
 ## Waits on Dinis (cl-8, oldest first; for every maestro's escalation, cl-6 outbox 2026-12-04__to-all-maestros__debrief-decks-and-escalation.md)
 1. 22 domain safety (urgent): unknown AWS account behind sovereignweb.org's Route 53 zone; no transfer lock on sovereignweb.ai, sgit.ai. Maestro: https://claude.ai/code/session_015gaHddDA93qgsLf63rJ7Yk
 2. Item 11: IaC team/keys.json (retire factory gen 1 key, add gen 5's sha256:bd7061c3f012a3ff), his merge; blocks padel, Send, GitHub repos (IaC 7088b37, 93f4de3, 541389a).
@@ -16,6 +16,8 @@
 14. Services pipeline board (Site__Factory 58c26d7, 16 items): F-0007 Richard PDF sent?, F-0008 tracking video from AI demo clip (waiting since 11:06Z), F-0009 coaches mock picture, F-0010 Lambda flows film, F-0004 originals. All in services.conductor gen 2: https://claude.ai/code/session_015gaHdcyStdgvXLTuigHj5p
 15. Done 11:26Z 5 Dec: counsel gen 6 archive (Dinis: the maestro may archive badly started sessions).
 Latest deck: decks/2026-12-04.md
+
+- **11:45Z (5 Dec):** gen 10 archived by me (⚫ with my link, nothing unpushed, last commit 552a598; no words from Dinis there after 11:22Z). Key vault az8kh7ke sealed to me (552a598), opened into my private store (0600, never printed); test clone worked (deleted). Dinis's four open questions now asked in my session (title 🟡 🙋).
 
 - **11:40Z (5 Dec):** maestro gen 11 up: session_015gaHda4X9yGgV1LiWZvAWs (started by gen 10, lineage depth 2), key 1b250b0 (signing sha256:722ed31b6a410b50, Signers passes). Told gen 10 (seal key vault az8kh7ke to me, then ⚫; I archive), decisions gen 11 and every conductor (account, aws, send, gmail, padel, services, crm, observability, sites; depth-8 ones to recycle to depth 1 at next hand-over). Tools gen 2 and padel-movie gen 2 checked: alive, idle since 4 Dec 15:30Z, both waiting on Dinis (items 9, 10); told them I am their parent. With Dinis: production studio proposal (Site__Factory dc4837b), delivery repo naming, F-0013 history rewrite or leave, sites' push to four site repos.
 - **11:32Z (5 Dec):** maestro gen 10 at ~346k (past 300k): hand-over 08229aa; started gen 11 session_015gaHda4X9yGgV1LiWZvAWs (depth 2), key 1b250b0 verified by me (alone, names its session); key vault az8kh7ke sealed to it (sealed/key-vault-az8kh7ke.to-cl-8.maestro-gen11.enc). Padel archived production g1 and sound g1 itself (5264baa). Counsel gen 6 (9275eb3) for Dinis before any selling: SG/Send checkout names The Cyber Boardroom Ltd, footer SGraph AI Ltd, no terms or privacy notice linked; F-0015 names no seller until he chooses. Nothing new from Dinis since 11:22Z.
