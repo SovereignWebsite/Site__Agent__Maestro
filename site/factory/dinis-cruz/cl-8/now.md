@@ -1,4 +1,4 @@
-# cl-8.maestro: now (2026-12-05T12:10Z)
+# cl-8.maestro: now (2026-12-05T12:14Z)
 ## Waits on Dinis (cl-8, oldest first; for every maestro's escalation, cl-6 outbox 2026-12-04__to-all-maestros__debrief-decks-and-escalation.md)
 1. 22 domain safety (urgent): unknown AWS account behind sovereignweb.org's Route 53 zone; no transfer lock on sovereignweb.ai, sgit.ai. Maestro: https://claude.ai/code/session_015gaHddDA93qgsLf63rJ7Yk
 2. Item 11: IaC team/keys.json (retire factory gen 1 key, add gen 5's sha256:bd7061c3f012a3ff), his merge; blocks padel, Send, GitHub repos (IaC 7088b37, 93f4de3, 541389a).
@@ -16,7 +16,10 @@
 14. Services pipeline board (Site__Factory 58c26d7, 16 items): F-0007 Richard PDF sent?, F-0008 tracking video from AI demo clip (waiting since 11:06Z), F-0009 coaches mock picture, F-0010 Lambda flows film, F-0004 originals. All in services.conductor gen 2: https://claude.ai/code/session_015gaHdcyStdgvXLTuigHj5p
 15. Done 11:26Z 5 Dec: counsel gen 6 archive (Dinis: the maestro may archive badly started sessions).
 16. F-0014 team visualisation, first pass (Site__Factory 570b5ab): two silent captioned drafts; his four calls (which multiple views, consent to name the two makers, his stills, captions or voice) in the lead's session: https://claude.ai/code/session_015gaHdarNghcMS2WabocXRB
+17. F-0015 SG/Send pack v1 (Site__Factory dc8d37a): seller company; counsel's point (checkout and footer name different companies, no terms or privacy notice linked; Site__Agent__Counsel 9275eb3); may it quote the £5 Starter Pack; agree two site lines left out; sgit examples do not match 0.27.0. In sgsend's session: https://claude.ai/code/session_015gaHdeJi3tqqGV7rbTKotz
 Latest deck: decks/2026-12-04.md
+
+- **12:14Z (5 Dec):** services: F-0015 SG/Send pack v1 done (Site__Factory dc8d37a): 65 s demo from real recordings on production v0.28.0, 43 sourced claims, 0 credits, with critic and Send cell fact check. Dinis's calls added as Waits item 17.
 
 - **12:10Z (5 Dec):** decisions gen 11 (e10a4bd): the conductor index.html tags are not its to settle (cross-account owner); route via b.maestro to conductor.b. Outbox note written (2026-12-05__to-b-maestro__conductor-index-share-tags.md) with observability's suggested patch; if no answer, a yes/no for Dinis. Sites round 2 previews live (837ff38); round 3 (.org, Agencies) started; its CTA email, price wording, push asked of Dinis in its session.
 
