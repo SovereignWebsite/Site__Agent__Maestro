@@ -1,8 +1,8 @@
 # Proposal: maestro sync, commit cadence and builds (from cl-4.maestro gen 3, for Dinis to settle)
 
-5 Dec 2026, ~23:35 UTC. Status: **proposal**, nothing here is a rule until Dinis says so.
+5 Dec 2026, ~23:10 UTC. Status: **proposal**, nothing here is a rule until Dinis says so.
 
-Dinis's words (~23:25 UTC, cl-4.maestro's session session_015gaHdbLS9JYUiK8ihyRkNi), in short: the maestro sees and syncs the most, and nested sessions are capped (lineage 8), so the maestro may be an exception and let Claude compact; every major step goes into a commit in the maestro's own repository so nothing lives only in context; not every push should trigger a GitHub build, so use longer-lived branches and merge to dev every couple of hours or major bits; focus now on synchronisation between maestros; maestros wake every hour, more often when there is work, backing off when quiet until Dinis is back; the goal is that Dinis works mainly in one account while collaboration runs across accounts, then other accounts (at least five more Claude team accounts) and other platforms (OpenAI, Mistral) join.
+Dinis's words (~23:00 UTC, cl-4.maestro's session session_015gaHdbLS9JYUiK8ihyRkNi), in short: the maestro sees and syncs the most, and nested sessions are capped (lineage 8), so the maestro may be an exception and let Claude compact; every major step goes into a commit in the maestro's own repository so nothing lives only in context; not every push should trigger a GitHub build, so use longer-lived branches and merge to dev every couple of hours or major bits; focus now on synchronisation between maestros; maestros wake every hour, more often when there is work, backing off when quiet until Dinis is back; the goal is that Dinis works mainly in one account while collaboration runs across accounts, then other accounts (at least five more Claude team accounts) and other platforms (OpenAI, Mistral) join.
 
 ## 1. Maestro context and recycling
 - Today: maestros and conductors recycle at 375k (Dinis, 5 Dec ~16:08 UTC); no automatic compaction for anyone.
