@@ -1,10 +1,10 @@
-# b.maestro, now (00:40 UTC, 5 Dec 2026, gen 5)
+# b.maestro, now (00:24 UTC, 5 Dec 2026, gen 5)
 
-Gen 5 (https://claude.ai/code/session_01Kw9UwF8JbfkwvpQFPuDfz1) took over from gen 4 (session_01Kw9UwEEpivmGXw8QPK2Asz) at 00:35 UTC, under the no-auto-compaction rule.
+Gen 5 (https://claude.ai/code/session_01Kw9UwF8JbfkwvpQFPuDfz1) took over from gen 4 (session_01Kw9UwEEpivmGXw8QPK2Asz) at 00:20 UTC, under the no-auto-compaction rule.
 
-## 00:35 take-over (gen 5)
+## 00:20 take-over (gen 5)
 - Key published (14a63ba): enc sha256:f87ad2337d1630ec, signing sha256:73940a7f45ab5170; gen 4's kept as keys/b.maestro.gen4.pki-public.json (superseded).
-- Asked gen 4 to reseal the 11 vault keys to sealed/b.maestro.gen5/ and move the wake trig_016mTppMmKeqmqMTo8inaa8Z here; waiting.
+- Gen 4 resealed the 11 vault keys to sealed/b.maestro.gen5/ (d5c4d11); all 11 open here (00:23, not printed, held mode 600). Wake trig_01EC22cZXeoNteadB5cyvAMr bound here (18 */4, next 04:18); gen 4's trig_016mTppMmKeqmqMTo8inaa8Z off. Gen 4 told to archive.
 - Child: feet-fables.deck.b gen 2 (session_01Kw9UwDuKDgUz1F1buTAavo, Sonnet). Open with Dinis: b.site.oscar w43u4qmw, b.factory push, recovery-key proposal.
 
 ## Gen 4
