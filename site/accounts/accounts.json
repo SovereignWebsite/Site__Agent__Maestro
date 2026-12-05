@@ -44,20 +44,20 @@
    "platform": "Claude",
    "owner": "dinis",
    "maestro": "c.maestro",
-   "session": "https://claude.ai/code/session_01Kw9UwEYkVCthc5KiVo3bAp",
+   "session": "https://claude.ai/code/session_01Kw9UwEdu3hwKu7k3sUTnAy",
    "area": "/factory/dinis-cruz/account-c/",
    "focus": "router.c, c.decisions, studio.c, abp@",
    "room": "reset Wed 25 Nov 13:00 UTC: a full week",
-   "status": "running; its session id shares account B's prefix, to confirm which account it runs on",
+   "status": "running (c.maestro gen 4 since 4 Dec 16:40 UTC; real-time mode)",
    "mode": "pull",
    "source": {
-    "repo": "PrompTugal/PrompTugal__News__Website",
+    "repo": "SovereignWebsite/Site__Agent__Maestro",
     "branch": "dev",
-    "path": "board/team/maestro.c/channel"
+    "path": "site/factory/dinis-cruz/account-c"
    },
-   "key": "/keys/c.maestro.json",
+   "key": "/keys/c.maestro-4.json",
    "channel": "/factory/dinis-cruz/account-c/",
-   "last_seen": "2026-11-28T01:16:15Z"
+   "last_seen": "2026-12-05T08:35:00Z"
   },
   {
    "id": "cl-4",
