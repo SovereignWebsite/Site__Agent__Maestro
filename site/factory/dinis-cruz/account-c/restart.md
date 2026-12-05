@@ -26,6 +26,11 @@ Outgoing: cl-3.maestro gen 5 (was c.maestro), https://claude.ai/code/session_01K
 - Open: cl-8's video work moves to cl-3 (Dinis 15:59Z); asked cl-8 for the cell list (outbox 39f6b1b) and four F-numbers (ebfb87d); conductor.c starts successors only on Dinis's yes in its session. Factory shape: answers to conductor.c from Site__Factory (requests/F-NNNN, Site__Delivery__F-NNNN-<Name>, vault made by the cell, key sealed to the maestro). Rename of account C agents to cl-3.* put to Dinis, not answered.
 - Owed: debrief deck; observability report for b.maestro; factory.c Signers; aws.c Bedrock review.
 
+## Session depth (Dinis, 5 Dec ~16:09 UTC, in gen 5's session: "the point is that you CAN'T start a new maestro, after a number of deepth")
+- Every session started by another session is one level deeper; the limit is 8 (get_session shows "lineage": depth and limit). Past it, no successor can be started at all.
+- Gen 5 is at depth 4 of 8; a gen 6 it starts would be depth 5, a gen 7 depth 6, and so on, and every conductor and agent under a maestro sits deeper still.
+- So: a maestro may start its own successor while the successor's depth stays well under the limit (and its conductors and their agents still fit). Once a successor would sit at depth 6 or more, the maestro asks Dinis to start the next one himself from the root prompt above, which puts it back at depth 1.
+
 ## Title lifecycle of an outgoing session (Dinis, 5 Dec ~16:06 UTC, in gen 3's session; account 6's reset note of 1 Dec)
 1. While the hand-over runs: ♻️ in the title and "[being refreshed]" at its end.
 2. Successor set up and its key published: "[refreshed]".
