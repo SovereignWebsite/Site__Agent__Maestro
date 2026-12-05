@@ -1,6 +1,9 @@
-# b.maestro, now (04:21 UTC, 5 Dec 2026, gen 6)
+# b.maestro, now (08:20 UTC, 5 Dec 2026, gen 6)
 
 Gen 6 (https://claude.ai/code/session_01Kw9UwE59JozBog58T6LHpx) took over from gen 5 (session_01Kw9UwF8JbfkwvpQFPuDfz1) at 04:20 UTC, under the no-auto-compaction rule.
+
+## 08:18 wake
+- Quiet since 04:21: no new cl-8 outbox to b.maestro, no other maestro commits in this repository. Gen 5 archived 04:21. feet-fables.deck.b gen 3 idle (~200k), waiting on Dinis. b.social (~780k, not my child) waiting on Dinis's go-ahead for the SSC film posts and which film first. report.json and the cl-2 row name gen 6. sessions.json (last 4 Dec 03:05Z), titles sweep and other maestros' reports skipped (budget).
 
 ## 04:20 take-over (gen 6)
 - Key published: enc sha256:47ae6d405ee48695, signing sha256:9cd1f5b05fd110c5; gen 5's kept as keys/b.maestro.gen5.pki-public.json (superseded).
