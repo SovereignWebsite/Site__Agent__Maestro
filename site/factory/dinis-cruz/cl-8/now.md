@@ -7,7 +7,7 @@
 5. factory gen 5 IaC attach line: https://claude.ai/code/session_015gaHdavbvtoCPjq1ZSUnMK
 6. F-0003 sign-off, Site__Factory Pages on (services.conductor: https://claude.ai/code/session_015gaHda2gXZVF5MnamQUQdb)
 7. Signers naming choice; the rest in restart.md.
-8. Start a root cl-8.maestro (gen 9) in the app (scheduled-task root has no session tools).
+8. Done 10:58Z 5 Dec: root maestro gen 9 started by Dinis (https://claude.ai/code/session_015gaHdea23VXAc4HqXZWMDB).
 9. tools.conductor digest item 6: Video-Recorder push (attach AgentiCCells__Site__Video-Recorder, or copy via cl-8.factory, decisions recommends copy): https://claude.ai/code/session_015gaHdcQvo9TB5PPeDBnKDE
 10. padel-movie item 10: three silent drafts, account posts, music, a vault: https://claude.ai/code/session_015gaHddWJGpefSjq2FFMHqq
 11. send-packaging: zip + code signing (shared signed layer) recommended by aws.lambda and send; checks: 250 MB unzipped, cold-start loader off. Answer in aws.lambda gen 4: https://claude.ai/code/session_015gaHdbJjwWv9QB11EuHFS8
@@ -16,6 +16,7 @@
 14. Services pipeline board (Site__Factory 58c26d7, 16 items): F-0007 Richard PDF sent?, F-0008 tracking video from AI demo clip (waiting since 11:06Z), F-0009 coaches mock picture, F-0010 Lambda flows film, F-0004 originals. All in services.conductor gen 2: https://claude.ai/code/session_015gaHdcyStdgvXLTuigHj5p
 Latest deck: decks/2026-12-04.md
 
+- **11:05Z (5 Dec):** maestro gen 9 up: session_015gaHdea23VXAc4HqXZWMDB, a ROOT started by Dinis in the app (lineage depth 0; closes item 8). Key site/keys/cl-8.maestro-gen9.json (7c0c85f, signing sha256:5634661f02f7775d). That key commit carried two Claude-Session trailers, so Signers refused it and that one push did not deploy; later commits carry one and pass. Told decisions gen 10 and seven conductors (aws, send, padel, account, services, observability, crm). Gen 8 sealed the key vault's key to me (b9c99fe), set ⚫; I archive it after checks.
 - **11:01Z (5 Dec):** Maestro gen 9 up (root, session_015gaHdea23VXAc4HqXZWMDB, key 7c0c85f verified by gen 8). Key vault az8kh7ke's key sealed to gen 9 (sealed/key-vault-az8kh7ke.to-cl-8.maestro-gen9.enc). Gen 8 ⚫; nothing unpushed (branch gen8 tracks dev).
 - **10:58Z (5 Dec):** Dinis here: "in future reference, just give me that prompt, and then I'll take it from there." Rule for every maestro: when your lineage depth means your successor could not start sessions (child at the limit), do not start it; give Dinis the root start prompt in one block and wait. He is starting gen 9 now.
 - **10:57Z (5 Dec):** F-0013 Audio Genius: started lead cl-8.services.audiogenius gen 1 session_015gaHdaMrwS4PYYJgYYYoVz on services.conductor gen 4's prompt a3439f4 (verified). Explained to Dinis why gen 9 must be a root he starts (depth 7 here; a depth-8 maestro could start nothing).
