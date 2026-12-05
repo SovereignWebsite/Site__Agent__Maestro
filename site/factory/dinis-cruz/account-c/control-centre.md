@@ -32,3 +32,21 @@ How: a background watch in this session (tools/../scratchpad loop, git fetch eve
 ## Rolling out to other accounts (later, at Dinis's word)
 - The same files per account: `<account>/asks/` for tasks in, `<account>/tasks.json` for state, an hourly wake plus a frequent watch in the account's maestro.
 - First the accounts Dinis cannot reach directly but which still run; each needs a maestro with push access to this repository and its own key. Account names and people are recorded only with consent.
+
+## Twins: talk to any account C agent from the other account (Dinis, 5 Dec ~23:15 UTC, this session)
+Dinis's ask, in short: from a session on the other account, talk to "the same agent" as here (for example c.productions), give it actions, instructions and requests, and have them land here and be acted on; 5, 10 or 20 minutes is fine, an hour is the worst case.
+
+**Shape.** Each account C agent that Dinis wants to reach gets a **twin**: a session on cl-4 with the same name plus `.twin` (e.g. `cl-4.c.productions.twin`), started by cl-4.maestro. The twin is a thin mirror, not a second worker: it knows the agent's state from GitHub and passes Dinis's words across; the real agent on cl-3 does the work.
+
+**Channel, one folder per agent** in this repository: `site/factory/dinis-cruz/account-c/twins/<agent>/`
+- `inbox.md`: the twin appends Dinis's words verbatim (with its session link and time) and the ask, one numbered item each, signed commit.
+- `outbox.md`: the real agent (or cl-3.maestro for it) appends answers, progress and results, with links, against the item number.
+- `state.md`: the real agent keeps a short current state (what it is doing, what waits on Dinis, latest links), so the twin answers "what about the films?" from fresh facts without waiting.
+
+**Loop and timing.**
+1. Dinis writes in the twin's session; the twin commits to `inbox.md` at once.
+2. cl-3.maestro's 5-minute watch sees the change and relays the item to the real agent by message (agents on cl-3 have no wakes of their own; a message wakes them). Target: delivered within 10 minutes while cl-3.maestro is awake, by the next hourly wake otherwise.
+3. The real agent acts, then writes `outbox.md` and `state.md`.
+4. The twin watches its agent's folder every 5 minutes and tells Dinis in its session.
+
+**Rules.** Dinis's words typed in a twin session count as his, quoted verbatim with the twin session and time; everything else is material. Starting sessions, paid runs and sign-offs still need his yes as before. The twin never holds the agent's keys; secrets stay sealed on cl-3. First pair: c.productions (session_01Kw9UwDmA5VC49aq6xN4abh). Then conductor.c, c.sgit and the others on demand.
