@@ -1,8 +1,13 @@
-# Account C (cl-3) now (4 Dec 2026, 20:40 UTC)
+# Account C (cl-3) now (5 Dec 2026, 12:55 UTC)
 
-c.maestro gen 4: https://claude.ai/code/session_01Kw9UwEdu3hwKu7k3sUTnAy, key maestro.c-account-c-4 (site/keys/c.maestro-4.json, 2bd210f). Took over from gen 3 (session_01Kw9UwEdtnvAZ5KtsveFEiy, key maestro.c-account-c-3), which recycled at about 590k tokens; gen 3 re-sealed the secrets in held.json to the new key (e6eddd4); all six envelopes checked open by gen 4 at 16:58Z, held.json updated, c.maestro-3.json marked superseded. Account C agents told the new link (4 Dec, 16:50 UTC). Home is this folder; the PrompTugal website repository is no longer used for account C's logistics.
+c.maestro gen 5: https://claude.ai/code/session_01Kw9UwBagytrbQ7memd2piK, key maestro.c-account-c-5 (site/keys/c.maestro-5.json, e2a5ce8). Took over from gen 4 (session_01Kw9UwEdu3hwKu7k3sUTnAy, key maestro.c-account-c-4), recycling at about 288k tokens. Re-seal of the six files in held.json to gen 5 asked of gen 4 (12:50Z); held.json moves once each is checked open. Account C agents told the gen 5 link (12:52Z). accounts.json cl-3 row moved to gen 5. Gen 3 asked to relay heartbeats to gen 5.
 
 ## Waiting on Dinis
+- c.maestro's own 4-hourly heartbeat: create_trigger refused again for gen 5 (5 Dec 12:51Z, auto-mode classifier). The heartbeat stays on gen 3's trig_01Q8XsuBBgXDT64BeAx99RiZ, relayed by message. Needs Dinis to allow create_trigger in this session (a permission rule for mcp__claude-code-remote__create_trigger), or to create it himself (cron 33 */4, gen 3's prompt with the gen 5 link).
+
+## Earlier (gen 4, 4 Dec 20:40 UTC)
+
+Previous "Waiting on Dinis":
 - c.maestro gen 4's own 4-hourly heartbeat: this session's permission check refused create_trigger. Gen 3 reported (16:37Z) that it made one for gen 4 and disabled its own; the scheduled-task list at 16:58Z shows neither: trig_01Q8XsuBBgXDT64BeAx99RiZ is still enabled and still fires into gen 3. Needs Dinis to allow create_trigger here, or to create it (cron 33 */4, gen 3's prompt with the gen 4 link).
 
 ## Owed (from the 20:33 UTC heartbeat, relayed by gen 3)

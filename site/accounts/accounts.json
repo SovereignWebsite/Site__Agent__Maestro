@@ -44,18 +44,18 @@
    "platform": "Claude",
    "owner": "dinis",
    "maestro": "c.maestro",
-   "session": "https://claude.ai/code/session_01Kw9UwEdu3hwKu7k3sUTnAy",
+   "session": "https://claude.ai/code/session_01Kw9UwBagytrbQ7memd2piK",
    "area": "/factory/dinis-cruz/account-c/",
    "focus": "router.c, c.decisions, studio.c, abp@",
    "room": "reset Wed 25 Nov 13:00 UTC: a full week",
-   "status": "running (c.maestro gen 4 since 4 Dec 16:40 UTC; real-time mode)",
+   "status": "running (c.maestro gen 5 since 5 Dec 12:40 UTC; real-time mode)",
    "mode": "pull",
    "source": {
     "repo": "SovereignWebsite/Site__Agent__Maestro",
     "branch": "dev",
     "path": "site/factory/dinis-cruz/account-c"
    },
-   "key": "/keys/c.maestro-4.json",
+   "key": "/keys/c.maestro-5.json",
    "channel": "/factory/dinis-cruz/account-c/",
    "last_seen": "2026-12-05T08:35:00Z"
   },
