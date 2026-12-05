@@ -12,5 +12,5 @@
   "session": "https://claude.ai/code/session_01Kw9UwF8JbfkwvpQFPuDfz1",
   "ssh": "ecdsa-sha2-nistp256 AAAAE2VjZHNhLXNoYTItbmlzdHAyNTYAAAAIbmlzdHAyNTYAAABBBACmFYZVnjMuvY1emvluPSqe8LDEJ0KXckkmY6DZUtsNBzxJ8a/3R8jQ+vwqaPO/SsBZAekCRkhrjPTCauKmFW0=",
   "previous": "keys/b.maestro.gen4.pki-public.json (superseded 2026-12-05T00:20Z)",
-  "superseded": "2026-12-05T04:30Z"
+  "superseded": "2026-12-05T04:20Z"
 }

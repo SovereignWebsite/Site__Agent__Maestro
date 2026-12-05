@@ -8,8 +8,8 @@
   "agent": "maestro.b@account-b.dinis",
   "gen": 6,
   "status": "active",
-  "since": "2026-12-05T04:30Z",
+  "since": "2026-12-05T04:20Z",
   "session": "https://claude.ai/code/session_01Kw9UwE59JozBog58T6LHpx",
   "ssh": "ecdsa-sha2-nistp256 AAAAE2VjZHNhLXNoYTItbmlzdHAyNTYAAAAIbmlzdHAyNTYAAABBBOz2GlAEpV/+VNLBsPXmzctMz/wRghqR8p0fE2h1DSay95kJsMjQMYrGsumetjXcrsNe6jahrsQ6bXn0QHrcHWA=",
-  "previous": "keys/b.maestro.gen5.pki-public.json (superseded 2026-12-05T04:30Z)"
+  "previous": "keys/b.maestro.gen5.pki-public.json (superseded 2026-12-05T04:20Z)"
 }

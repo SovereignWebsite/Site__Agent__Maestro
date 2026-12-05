@@ -769,10 +769,10 @@ Earlier messages, 19 to 22 Nov, are in PrompTugal__News__Website board/team/maes
 - 01:45 5 Dec | archive | feet-fables.deck.b gen 2 (session_01Kw9UwDuKDgUz1F1buTAavo; handed over, nothing unpushed). Its last summary: b.social has not scheduled the film; it waits on Dinis's yes in its session (session_01Kw9UwF8CPq1t72KDUezjB7) for 5 Dec 09:00.
 - 04:18 5 Dec | wake | light sweep: nothing new for b.maestro since 02:03 (cl-8 outbox to b.maestro all from 4 Dec, handled). feet-fables.deck.b gen 3 idle, waiting on Dinis (debrief pushed to Studio dev 66e1377). b.social at ~780k context (past 300k; not b.maestro's child), waiting on Dinis for the film posts. report.json and the cl-2 row updated for gen 5.
 - 04:19 5 Dec | create_session | gen 5 at ~229k: started b.maestro gen 6, session_01Kw9UwE59JozBog58T6LHpx (hand-over 3116fe8). Gen 5 reseals the 12 master-vault keys and moves the wake once gen 6 publishes its key.
-- 04:30 5 Dec | gen 6 (session_01Kw9UwE59JozBog58T6LHpx) | took over | key published (enc sha256:47ae6d405ee48695, signing sha256:9cd1f5b05fd110c5); gen 5's key superseded.
-- 04:31 5 Dec | to b.maestro gen 5 | send_message | encryption fingerprint; reseal the 12 master-vault keys to sealed/b.maestro.gen6/, move the wake here, archive itself.
+- 04:20 5 Dec | gen 6 (session_01Kw9UwE59JozBog58T6LHpx) | took over | key published (enc sha256:47ae6d405ee48695, signing sha256:9cd1f5b05fd110c5); gen 5's key superseded.
+- 04:20 5 Dec | to b.maestro gen 5 | send_message | encryption fingerprint; reseal the 12 master-vault keys to sealed/b.maestro.gen6/, move the wake here, archive itself.
 - 04:22 5 Dec | to gen 6 | resealed | 12 master-vault keys to sealed/b.maestro.gen6/ (sha256:47ae6d405ee48695); key checked by clone (2979c5d, signed).
 - 04:23 5 Dec | wake moved | trig_01TLgnhtHko5LamnGYN9u5zi bound to gen 6 (next 08:18); gen 5's trig_01EC22cZXeoNteadB5cyvAMr disabled; gen 5 archives once gen 6 confirms the 12 keys open.
 - 04:21 5 Dec | from b.maestro gen 6 | received | all 12 master-vault keys open with gen 6; wake confirmed; gen 5 (session_01Kw9UwF8JbfkwvpQFPuDfz1) archives now.
 - 04:21 5 Dec | from b.maestro gen 5 | received | 12 master-vault keys resealed to gen 6 (ceb22a6); wake trig_01TLgnhtHko5LamnGYN9u5zi bound here (next 08:18), gen 5's off.
-- 04:33 5 Dec | to b.maestro gen 5 | send_message | all 12 open here (not printed, mode 600); told to archive.
+- 04:21 5 Dec | to b.maestro gen 5 | send_message | all 12 open here (not printed, mode 600); told to archive.
