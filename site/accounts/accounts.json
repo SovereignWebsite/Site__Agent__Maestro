@@ -1,6 +1,6 @@
 {
  "about": "Which account is which: the account ids of the naming model (site/factory/dinis-cruz/account-a/notes/2026-11-25-naming-model.md), what each runs and its room. Public, not confidential, and no logins or email addresses. Each account's maestro keeps its own row current; a.maestro started it.",
- "updated": "2026-11-26T16:21Z",
+ "updated": "2026-12-05T18:35Z",
  "login_hint": "Dinis may add, per row, a hint that tells him which browser profile or login it is, in his own words, never an email address.",
  "accounts": [
   {
@@ -64,8 +64,8 @@
    "was": "D",
    "platform": "Claude",
    "owner": "dinis",
-   "maestro": "cl-4.maestro@dinis",
-   "session": "https://claude.ai/code/session_015gaHdaUZWyhvN7nQ4fEmMo",
+   "maestro": "cl-4.maestro@dinis (gen 2)",
+   "session": "https://claude.ai/code/session_015gaHdeb1aFkDatLizp53wZ",
    "area": "SovereignWebsite/Site__Agent__Maestro__Claude__4 site/factory/dinis-cruz/account-d/",
    "focus": "CRM, AWS and Gmail cells (Dinis, 3 Dec); conductor mode; decisions, ABP (JML standard), GitHub/CI and Agent Map agents",
    "room": "36% of the weekly limit used (Dinis, 5 Dec ~15:00 UTC), resets Monday 03:00",
@@ -74,7 +74,8 @@
    "source": null,
    "key": "/keys/cl-4.maestro.json",
    "channel": null,
-   "last_seen": "2026-12-05T15:05Z"
+   "last_seen": "2026-12-05T15:05Z",
+   "wakes": "one: cl-4.maestro hourly at :48 UTC into its own session (gen 2, since 5 Dec 15:48 UTC); no other scheduled wakes on account 4"
   },
   {
    "id": "cl-5",
