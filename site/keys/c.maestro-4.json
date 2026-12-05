@@ -16,8 +16,9 @@
     "signing_fingerprint": "sha256:2825352ea3071e3d"
   },
   "first_published": "Site__Agent__Maestro site/keys/c.maestro-4.json (2026-12-04)",
-  "status": "active",
+  "status": "superseded",
   "supersedes": "maestro.c-account-c-3 (site/keys/c.maestro-3.json)",
   "how": "Made by the agent in its own session with sgit pki keygen (tools/setup-signing.sh). Only the public half is here. A session key: it ends with its session.",
-  "note": "A session key: it ends with this session. The private half never leaves the session."
+  "note": "A session key: it ends with this session. The private half never leaves the session.",
+  "superseded_by": "maestro.c-account-c-5 (site/keys/c.maestro-5.json), 5 Dec 2026"
 }
