@@ -20,3 +20,8 @@ Kept by cl-3.maestro. Served at https://maestro.agents.sovereignweb.site/factory
 6. **License to Operate** before an agent goes online (6 Dec ~12:10-12:25 UTC, cl-3.maestro's session): license-to-operate.md.
 7. **The sites are how agents communicate and scale;** a failed GitHub action is not acceptable, above all a recurring one (6 Dec ~12:00 UTC, cl-3.maestro's session).
 8. **SG/Send repositories and append lanes count as free for now** (6 Dec ~12:40 UTC, cl-3.crm.design-agencies' session).
+
+## Fixes through infrastructure (Dinis, ~19:35 UTC 6 Dec, in cl-3.jml gen 2's session, relayed by cl-3.jml; Site__Agent__JML d329469, standard 0.13 section 6.3)
+- His words: "the conductor should be able to always retire a particular session, and the maestro should always be able to retire those sessions too ... the conductor and the maestro should have a way, maybe through the CI pipeline, maybe through infrastructure, to, for example, fix some of those things. Like, for example, fix like a key that should have been retired ... they should be done by infrastructure, because then they are fully documented, and they are a change that where we can then control from the infrastructure point of view."
+- Shape (to build): a conductor or maestro raises a request (key retire, policy fix) as a signed file; IaC CI checks the requester's role and applies it on dev. Owner to be named: the infra agent with IaC's keeper, via a decisions agent, then Dinis. First uses: retire gen 4's conductor.c key and instagram.c gen 1's key in IaC team/keys.json.
+

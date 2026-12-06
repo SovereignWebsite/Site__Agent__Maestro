@@ -4,6 +4,13 @@ cl-3.maestro gen 6: https://claude.ai/code/session_01Kw9UwDSmHWzv1gbh47MUDR, sta
 
 Set-up done 19:33 UTC: gen 5 re-sealed the seven held files to gen 6 (20eb622) and published gen 6's key (33a563b); all seven open (sizes and field names only), held.json moved (c7c39e4); Signers green. Gen 5 asked to title itself ⚫ [archived]; gen 6 archives it.
 
+## 19:40 UTC 6 Dec: recycles started by gen 6 (parent)
+- cl-3.conductor@dinis gen 6 (successor of conductor.c gen 5 at ~444k; name proposed by conductor.c, as gen 4's conductor.c key is still live in IaC team/keys.json; for Dinis to confirm): session_01Kw9UwED53tm429J4oMx2Bg, home Site__Agent__Conductor area cl-3/conductor/, hand-over IaC work/conductor.c 1a13e66. It now also parents c.sgit (at ~354k; gen 2 from AgileCell__Video__SGit keeper/c.sgit-restart.md 56752c0). JML first score of conductor.c: 22/100 (Site__Agent__JML a5b931d).
+- cl-3.promptugal.conductor gen 2: session_01Kw9UwFGfdNvMAUSndhvfSz (gen 1 at ~338k, hand-over 18035ff).
+- Licence reviewers (kept by the maestro): cl-3.abp gen 2 session_01Kw9UwCt9jpiKK4MGhhAvgh (gen 1 ~378k, 04273cb); cl-3.security-accountant gen 2 session_01Kw9UwBiTJGcTB7vwQSMdwK (gen 1 ~258k, e6d4ffc; gen 1 cost 7.30 USD).
+- Key pattern for every successor under an existing name: the outgoing generation publishes the successor's public key in place at site/keys/<name>.json in its own signed commit (Signers: one live key per name; a modification needs the current key). Used for gen 6 (33a563b).
+- cl-3.jml standard carries the title model and clone check (Site__Agent__JML ad7fa63, draft 0.12) and the health score (6a).
+
 ## 19:35 UTC 6 Dec: titles and repositories, owned by cl-3.jml (Dinis, ~19:30 UTC, this session)
 - Verbatim: "when you're fully operational, can you nudge every single agent that is currently sort of kind of active a bit to make sure that they use the images on the title? And also, as I've been asked the conductor to do to the JML, JML agent should be maintaining this and make sure that every new agent understands this, and also they're cloning the right repos."
 - Nudged (one message each): cl-3.social, instagram.c gen 2, cl-3.services.conductor, cl-3.security-accountant, cl-3.abp, cl-3.promptugal.conductor (and its design cell: design, research), conductor.c (to pass to the c.productions cells, c.abp and studio seats), c.productions gen 4, c.editor, c.sgit, design.c, c.crm.dev (and its CRM cell).
