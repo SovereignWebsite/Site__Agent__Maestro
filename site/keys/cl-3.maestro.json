@@ -1,23 +1,23 @@
 {
   "agent": "cl-3.maestro@dinis",
   "name_in_signatures": "cl-3.maestro@dinis",
-  "id": "maestro.c-account-c-5",
-  "role": "Dinis Cruz's maestro on account C (cl-3), gen 5",
-  "session": "https://claude.ai/code/session_01Kw9UwBagytrbQ7memd2piK",
-  "encryption_fingerprint": "sha256:89337ba7b92fa7a8",
-  "signing_fingerprint": "sha256:385adc6b61647f37",
-  "ssh": "ecdsa-sha2-nistp256 AAAAE2VjZHNhLXNoYTItbmlzdHAyNTYAAAAIbmlzdHAyNTYAAABBBLE75J3DHyN2Levx5bjp0EHUy0YRV+66CvVBVGLrNHYgfwhGdtGLlTafASQA4Gm8S6Zhb5iBE1EX5Uc3N7fG7dk=",
+  "id": "cl-3.maestro-6",
+  "role": "Dinis Cruz's maestro on account C (cl-3), gen 6",
+  "session": "https://claude.ai/code/session_01Kw9UwDSmHWzv1gbh47MUDR",
+  "encryption_fingerprint": "sha256:4b63fd84567aba9f",
+  "signing_fingerprint": "sha256:847f71eedf30fe00",
+  "ssh": "ecdsa-sha2-nistp256 AAAAE2VjZHNhLXNoYTItbmlzdHAyNTYAAAAIbmlzdHAyNTYAAABBBJKP9GJYgYL/lUlB2eUYyjvs0WjM15VEkGfDPV+CWQppd+dioSgM7fpSN5+c2YCtSYo0PVeFsSfkOFwtNjakoz8=",
   "bundle": {
     "v": 1,
-    "encrypt": "-----BEGIN PUBLIC KEY-----\nMIICIjANBgkqhkiG9w0BAQEFAAOCAg8AMIICCgKCAgEAvf19prmJeAx5/npi4Mkb\notiRrc5WcXYjRrKgeVDulmI8WYRBpQL5q4kJV4GgOnshJaPtbBSlF0ClP57pjs79\nzy3vBLm5WYCsVtrra0MlaslaQAS7j3FFD1Zsurl2EXpKBzNtC4mG3nSfSxiNlXU0\n4yFtYTi/x0NOsaCW7GHYmtI98o8dnjHMUSHxzJTNTMg2KGG5o9efg61bOnHTbTji\nqZvF2HyBFwMIjdFeTjJcvAjG//+lpR7HI8FbSmzCHeyWoIKF4cKB59BS+FZ2aS6W\nEOb+4oKQ5V9pb/P2vHOjT7dFvGwB0xpAt5hZF5pE8xxLj+EDzIzS168UQ35rlYdf\nNKQQt9l97sY5wZHZPFrnm/5RmGlKPetLSG5ygadR8ggvjgJ2Ey5qTNuIfCYfLrI9\nNS48+zPdDExB52NFALAC8rObbo3QhOHfZqm6gCRNkhqfDY2vT4cO2jgqtBS/jpSI\nN3JILPsK3II6lfuEwFu05FkiwH/wnwx/fvabMyj/Hv8m5h//ni9/rIN1Ak6MSXdm\nXAI/SRn4dcgVq9rj5n8+dkKrZbZtjR6jZQrw6eDdxLIms/wkGVvTwvTy3G9gFRgg\n0n2y/6R/3smp8TXpuag6sqodx8T13tXVSBjj7NB4wUxrs8utTocH5NW4NP25I4zn\nyLdMcph/Q1I08fEh3r/H/18CAwEAAQ==\n-----END PUBLIC KEY-----\n",
-    "sign": "-----BEGIN PUBLIC KEY-----\nMFkwEwYHKoZIzj0CAQYIKoZIzj0DAQcDQgAEsTvkncMfI3Yt6/HluOnQQdTLRhFX\n7roK9UFUYus0diB/CEZ20YuVNp8BJADgabxLpmFvmIETURflRzc3t8bt2Q==\n-----END PUBLIC KEY-----\n",
-    "label": "c-maestro-sovereignwebsite",
-    "fingerprint": "sha256:89337ba7b92fa7a8",
-    "signing_fingerprint": "sha256:385adc6b61647f37"
+    "encrypt": "-----BEGIN PUBLIC KEY-----\nMIICIjANBgkqhkiG9w0BAQEFAAOCAg8AMIICCgKCAgEA5DqAnjSC2Ey+LGt4gF0o\nH/+v00KS6sn4Z2DxT8Ypo6o+IQOpbbOConEGiCUG0942bts7LfWgac2yL7Xk0x8p\nEtV0Z0VYf0xV1XmDIYTXfwfxjlksQEB+xId/LXJJF/BzwFV89mZdn5jiXgPXnOCr\niY+OMLj+FUxxvde9k8/6Z8uakeAdWWp1AxgcJNTqgSzEuLx5J1aYjt/nbmhyATzH\na/8ldI8sY2Z+ffSBVwYlIkWqsfinUoleAe72W7AFbruTAeozibukn6XP47KuSHq3\nmvuqx9mjE5CVCZorBEnv8itEQ4tYMI8Mi3JEVs8MFuxAuQRQ86fYMa3whTHUk6fL\nMb/RqFedGWFF/RlNWew0tU02rAJQ5mwhQyCSUjFPW/a+J8oPPX1tpFZoxa9KL43s\nnIrMdLAf0/nd31t2Y0ZtE+bPGncdjDWG1XYGRRc3Mmk5rD7rMgSDPwl+UtX9Jm4X\n43g8G+j9Wx0vyGpDGEjTHvDVO3kC6JcxqRKsbAPER3bL7z1O+NO+7zPsqCHvR3H2\nhMYhfu3hjLN8WoRXzC0TvliStyiR11rXimzVMrCDGlIbydZlOG7Q2yePfe3om1FJ\nPQde55iHE7H1KM8/Pp7wVDpLRaxjUK5p3TVZ4npHxzPtXFaCqKSqP/kqYj0US1N/\nBfuXSvtPYOuyxClaCsuuLm0CAwEAAQ==\n-----END PUBLIC KEY-----\n",
+    "sign": "-----BEGIN PUBLIC KEY-----\nMFkwEwYHKoZIzj0CAQYIKoZIzj0DAQcDQgAEko/0YliBgv+VSUHZ5RjKO+zRaMzX\nlUSQZ8M9X4JZCml352KhKAzt+lI3n5zZgK1JijQ9V4WxJ+Q4XC02NqSjPw==\n-----END PUBLIC KEY-----\n",
+    "label": "cl-3-maestro-sovereignwebsite",
+    "fingerprint": "sha256:4b63fd84567aba9f",
+    "signing_fingerprint": "sha256:847f71eedf30fe00"
   },
-  "first_published": "Site__Agent__Maestro site/keys/cl-3.maestro.json (2026-12-06); same key as site/keys/c.maestro-5.json (maestro.c-account-c-5), renamed to cl-3.maestro at Dinis's word (5 Dec 15:59 UTC)",
+  "first_published": "Site__Agent__Maestro site/keys/cl-3.maestro.json (2026-12-06), gen 6, published by gen 5 in its own signed commit (one live key per agent name for Signers)",
   "status": "active",
-  "supersedes": "maestro.c-account-c-4 (site/keys/c.maestro-4.json)",
+  "supersedes": "maestro.c-account-c-5 (gen 5; kept at site/keys/c.maestro-5.json)",
   "how": "Made by the agent in its own session with sgit pki keygen (tools/setup-signing.sh). Only the public half is here. A session key: it ends with its session.",
   "note": "A session key: it ends with this session. The private half never leaves the session."
 }
