@@ -3,7 +3,7 @@
  "session": "https://claude.ai/code/session_01Kw9UwEr2oibpuUBzFHJJye",
  "reviewer": "cl-3.jml@dinis (gen 4), session https://claude.ai/code/session_01Kw9UwBzWTT28gPnYWx88G6",
  "reviewer_key": "site/keys/cl-3.jml.json (cl-3.jml-4, Site__Agent__Maestro fe08f10, signing sha256:3111009234e7c1a2)",
- "checked_at": "2026-12-06T23:12Z",
+ "checked_at": "2026-12-06T23:24Z",
  "rules": "Site__Agent__JML site/factory/dinis-cruz/cl-3/.agent-setup.md draft 0.17",
  "asked_by": "cl-3.maestro@dinis gen 8 (start brief of cl-3.jml gen 4, ~23:06 UTC); started by cl-3.services.conductor gen 2 on Dinis's yes ~23:05 UTC",
  "plan": "Site__Agent__Conductor 94aa1a6 site/factory/dinis-cruz/cl-3/services/plans/cl-3.suno-and-elevenlabs.md",
@@ -15,14 +15,14 @@
   "generation": "ok: gen 1",
   "parent": "ok: get_session parent_session_id session_01Kw9UwAvgydjj1FU6YBMESS (cl-3.services.conductor gen 2), as setup.json says",
   "registration": "ok: listed in Site__Agent__Maestro account-c/now.md (23:06 UTC entry)",
-  "role": "wrong: role.md has Does, Never and Wrong session, but Wrong session names only cl-3.services.conductor; it must also name cl-3.maestro for anything across cells or accounts (2.6)",
+  "role": "ok: Wrong session names cl-3.services.conductor and cl-3.maestro (167d931)",
   "key": "ok: Site__Platform__ElevenLabs 6e0e9ad adds only site/keys/cl-3.elevenlabs.json, signing sha256:e6fe9bc69416e737, session its own; verifies with ssh-keygen; Agent and Claude-Session trailers",
-  "signatures": "ok: 68256e2 verifies against that key, with both trailers",
+  "signatures": "ok: also 167d931 and 8654e17 verify against its key, with both trailers",
   "home": "wrong: setup.json home_repository is Site__Platform__ElevenLabs, a working repository (3.1a). No Site__Agent__ElevenLabs exists. cl-3.maestro gen 8 records (account-c/now.md, 4f07ae1) the conductor's fix: interim area in Site__Agent__Studio, target Site__Agent__ElevenLabs, Factory request via the maestro with Dinis. Not yet pushed; the agent's session was refused add_repo and a clone of Site__Agent__Studio (setup.json blockers).",
-  "working": "wrong: entries lack branch, access and checked (3.4); one entry joins two repositories; the delivery repository's owner is written SovereignWeb-Site: confirm the owner when cl-4 creates it",
-  "setup_json": "mostly ok: agent.setup/1 fields present (schema, agent, session, generation, account, parent, basis, lane, instructs, home_repository, working_repositories, key, wake, budget, title, recycle, started_at, updated_at, credentials_used). Missing: home_repository.interim and target, recycle.recycle_by and successor_started_by.",
+  "working": "ok: one repository per entry with repo, branch, role, access, push_needed, checked (8654e17)",
+  "setup_json": "ok: home_repository Site__Agent__Studio, interim true, target Site__Agent__ElevenLabs (not yet attached); recycle complete",
   "context": "ok: get_session reported 0 tokens used at 23:08 UTC (early); unpushed_work not reported",
-  "handover": "wrong: setup.json recycle mark 300000 and restart.md 'Recycle at 300k tokens'; the rule is ♻️ and hand-over at 250k, recycled by 300k (6.1)",
+  "handover": "ok: recycle {250000, 300000, restart.md, cl-3.services.conductor}; restart.md ♻️ at 250k, recycled by 300k (8654e17)",
   "secret_output": "ok: no vault info in its records (6.4a); no secrets_incidents field (optional)",
   "area_files": "ok: agent.json, now.md (no cost line yet: the accountant's condition), role.md, restart.md, setup.json, music/ (models, quote, draft brief marked do-not-generate)",
   "leaver_key": "n/a: gen 1",
@@ -53,7 +53,7 @@
    "owner": "cl-3.elevenlabs",
    "blocks_licence": true,
    "done_when": "pushed with J1 and re-checked",
-   "done": null
+   "done": "2026-12-06T23:24Z, Site__Platform__ElevenLabs 8654e17"
   },
   {
    "id": "J3",
@@ -61,10 +61,11 @@
    "owner": "cl-3.elevenlabs",
    "blocks_licence": true,
    "done_when": "pushed with J1 and re-checked",
-   "done": null
+   "done": "2026-12-06T23:24Z, Site__Platform__ElevenLabs 167d931 and 8654e17"
   }
  ],
  "history": [
-  "2026-12-06T23:12Z conditions (J1 to J3), cl-3.jml gen 4"
+  "2026-12-06T23:12Z conditions (J1 to J3), cl-3.jml gen 4",
+  "2026-12-06T23:24Z re-check: J2 and J3 done (167d931, 8654e17); J1 open (attach refused in its session; with cl-3.services.conductor and Dinis)"
  ]
 }

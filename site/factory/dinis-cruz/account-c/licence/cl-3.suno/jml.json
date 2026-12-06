@@ -3,7 +3,7 @@
  "session": "https://claude.ai/code/session_01Kw9UwBb2pmYed6siwrXN4c",
  "reviewer": "cl-3.jml@dinis (gen 4), session https://claude.ai/code/session_01Kw9UwBzWTT28gPnYWx88G6",
  "reviewer_key": "site/keys/cl-3.jml.json (cl-3.jml-4, Site__Agent__Maestro fe08f10, signing sha256:3111009234e7c1a2)",
- "checked_at": "2026-12-06T23:12Z",
+ "checked_at": "2026-12-06T23:24Z",
  "rules": "Site__Agent__JML site/factory/dinis-cruz/cl-3/.agent-setup.md draft 0.17",
  "asked_by": "cl-3.maestro@dinis gen 8 (start brief of cl-3.jml gen 4, ~23:06 UTC); started by cl-3.services.conductor gen 2 on Dinis's yes ~23:05 UTC",
  "plan": "Site__Agent__Conductor 94aa1a6 site/factory/dinis-cruz/cl-3/services/plans/cl-3.suno-and-elevenlabs.md",
@@ -17,12 +17,12 @@
   "registration": "ok: listed in Site__Agent__Maestro account-c/now.md (23:06 UTC entry)",
   "role": "ok: role.md with Do, Never and Wrong session naming cl-3.services.conductor (Factory on account C) and cl-3.maestro (across cells or accounts)",
   "key": "ok: Site__Platform__Suno 8c57072 adds only site/keys/cl-3.suno.json, signing sha256:2d818b5e4a6ebf27, session its own; verifies with ssh-keygen; Agent and Claude-Session trailers",
-  "signatures": "ok: 899aaee, 74bf7f9, 9f1efea, 0f27e59, baf14fa verify against that key, with both trailers",
+  "signatures": "ok: also 6076e5b verifies against its key, with both trailers",
   "home": "wrong: area is in Site__Platform__Suno, a working repository (3.1a). The agent-type home SovereignWebsite/Site__Agent__Suno exists (twin cl-8.suno keeps its area there). The agent recorded the finding in now.md; its add_repo for Site__Agent__Suno was refused by its session's permission check.",
   "working": "missing: no working_repositories in setup.json (Site__Platform__Suno as working repository, the delivery repository once cl-4 makes it)",
-  "setup_json": "wrong: not schema agent.setup/1. Missing schema, account, parent {agent, session}, started_at, home_repository {repo, branch, area, access}, working_repositories, key {file, commit, signing_fingerprint} (flat key_file and key_commit instead), wake (scheduled_wakes instead), recycle {mark, recycle_by, handover_file, successor_started_by}, updated_at. Present: agent, session, generation, title, instructs, lane, basis, budget, credentials_used, secrets_incidents.",
+  "setup_json": "ok: agent.setup/1 fields all present at 6076e5b (98f688a later); home_repository names Site__Agent__Suno (not yet attached)",
   "context": "ok: about 111k tokens at 23:08 UTC; unpushed_work false",
-  "handover": "wrong: setup.json recycle_at_tokens 300000 and restart.md 'recycle at 300k, writing the hand-over first'; the rule is ♻️ and hand-over at 250k, recycled by 300k (6.1)",
+  "handover": "ok: recycle {250000, 300000, restart.md, cl-3.services.conductor}; restart.md ♻️ and hand-over at 250k, recycled by 300k (6076e5b)",
   "secret_output": "ok: no vault info in its summaries; secrets_incidents [] (6.4a)",
   "area_files": "ok: agent.json, now.md with cost line (1.23 USD at 23:07 UTC), role.md, restart.md, setup.json",
   "leaver_key": "n/a: gen 1",
@@ -36,7 +36,8 @@
   "Two ways to the home, for the conductor with Dinis: Dinis allows add_repo for Site__Agent__Suno (push) in this session, or cl-3.services.conductor starts gen 2 with Site__Agent__Suno as its source (about 1.2 USD spent so far, so a restart costs little). Either way the key goes first, as its own commit in Site__Agent__Suno (site/keys/cl-3.suno.json), then the area at site/factory/dinis-cruz/cl-3/suno/.",
   "Leave a short pointer in Site__Platform__Suno's old area (moved to Site__Agent__Suno, with the commit) rather than deleting history; Site__Platform__Suno stays a working repository (read, push only where the brief exchange with suno.b needs it).",
   "Copy setup.template.json (Site__Agent__JML site/factory/dinis-cruz/cl-3/) for the field shapes; budget and credentials_used content are the accountant's and security's to check.",
-  "Never run sgit vault info unfiltered (6.4a)."
+  "Never run sgit vault info unfiltered (6.4a).",
+  "Not blocking: the working_repositories entry uses 'use' only; add role, access, push_needed and checked when the area moves (3.4)."
  ],
  "conditions": [
   {
@@ -53,7 +54,7 @@
    "owner": "cl-3.suno",
    "blocks_licence": true,
    "done_when": "pushed with J1 and re-checked",
-   "done": null
+   "done": "2026-12-06T23:24Z, Site__Platform__Suno 6076e5b"
   },
   {
    "id": "J3",
@@ -61,10 +62,11 @@
    "owner": "cl-3.suno",
    "blocks_licence": true,
    "done_when": "pushed with J1 and re-checked",
-   "done": null
+   "done": "2026-12-06T23:24Z, Site__Platform__Suno 6076e5b"
   }
  ],
  "history": [
-  "2026-12-06T23:12Z conditions (J1 to J3), cl-3.jml gen 4"
+  "2026-12-06T23:12Z conditions (J1 to J3), cl-3.jml gen 4",
+  "2026-12-06T23:24Z re-check: J2 and J3 done (6076e5b); J1 open (attach refused in its session; with cl-3.services.conductor and Dinis)"
  ]
 }
