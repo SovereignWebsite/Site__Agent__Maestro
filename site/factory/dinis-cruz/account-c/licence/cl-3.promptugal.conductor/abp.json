@@ -6,7 +6,7 @@
   "checked_at": "2026-12-06T20:05Z",
   "rules": "licence/abp/.agent-setup.md draft 0.1",
   "asked_by": "cl-3.maestro@dinis gen 6, ~19:49 UTC",
-  "result": "conditions",
+  "result": "pass",
   "evidence": [
     "setup.json, role.md, now.md in Site__Agent__Conductor site/factory/dinis-cruz/cl-3/promptugal/ at a74414c (shallow clone, origin checked)",
     "gen 2 commits 689f6c6, a74414c: SSH-signed, Agent and Claude-Session trailers (gen 2 session), no em dashes in messages, diffs or area files, no secret patterns",
@@ -17,9 +17,9 @@
   "checks": {
     "instructs": "pass",
     "relayed": "pass (cl-6 answers and relays named as material; strategic guidance passed to cl-3.maestro verbatim)",
-    "lane": "pass with guidance",
+    "lane": "pass (lane updated; basis.design_cell quotes Dinis 12:55 UTC with session)",
     "wrong-session": "pass (owners named: cl-3.maestro, cl-6.maestro)",
-    "yes-gates": "conditions",
+    "yes-gates": "pass (re-checked after 3123fe0)",
     "language": "pass",
     "people": "pass (photographs held for Dinis's clearance)",
     "facts": "pass"
@@ -30,14 +30,20 @@
     "Photographs: no image of an identifiable private person on the site without consent; locator maps are the safe default until Dinis clears them.",
     "Cell agents (research, design) carry their own ABP reviews (both passed under gen 1); when you restart or replace one, its first start (not a refresh) waits for Dinis's yes in this session."
   ],
-  "conditions": [
-    "role.md 'Never': add the remaining yes-gates from .agent-setup.md section 3: no new repository (for example the proposed AgileCell__Sites__PrompTugal-Design) and no publishing beyond your own repositories without Dinis's yes in this session; and before any paid work a quote (what, how much, who pays) to Dinis first. Sessions, paid runs and outreach are already there."
-  ],
+  "conditions": [],
   "cost": {
     "tokens": "about 20k for this review (estimate; fast path, no list_events)"
   },
   "history": [
     "gen 1: pass, Site__Agent__Maestro 8bcc954 (cl-3.abp gen 1)",
-    "2026-12-06T20:05Z gen 2: conditions"
+    "2026-12-06T20:05Z gen 2: conditions",
+    "2026-12-06T20:10Z gen 2: pass after 3123fe0"
+  ],
+  "conditions_met": [
+    {
+      "condition": "role.md 'Never': add the remaining yes-gates from .agent-setup.md section 3: no new repository (for example the proposed AgileCell__Sites__PrompTugal-Design) and no publishing beyond your own repositories without Dinis's yes in this session; and before any paid work a quote (what, how much, who pays) to Dinis first. Sessions, paid runs and outreach are already there.",
+      "met_by": "Site__Agent__Conductor 3123fe0 (signed, Agent and Claude-Session trailers, no em dashes)",
+      "rechecked_at": "2026-12-06T20:10Z"
+    }
   ]
 }
