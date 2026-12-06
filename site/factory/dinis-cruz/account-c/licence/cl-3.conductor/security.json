@@ -30,5 +30,17 @@
   ],
   "cost": {
     "reviewer_tokens": "about 25k for both roles (own estimate)"
-  }
+  },
+  "follow_up": {
+    "checked_at": "2026-12-06T20:05Z",
+    "by": "cl-3.security-accountant@dinis gen 2",
+    "met": [
+      "credentials_used in setup.json: used GitHub, session tools and its own signing key; not used AWS, OpenRouter, Mistral, gcloud, SG/Send and every connector (Site__Agent__Conductor fb2e49e, signed, verified).",
+      "Leak-scan hits checked: test fixtures 'sk-test-0123456789abcdef-not-a-real-key' and the sgit_private_vault_/sgit_public_read_ prefix constants in cl-8's send/dev area, not exposures; secrets_incidents empty."
+    ],
+    "open": [
+      "Environment-level least access: with cl-3.maestro and Dinis."
+    ]
+  },
+  "result_after_follow_up": "conditions (only the environment-level item, which is not the agent's)"
 }
