@@ -1,0 +1,22 @@
+{
+  "agent": "cl-3.social@dinis",
+  "session": "https://claude.ai/code/session_01Kw9UwDvgZzTYJHaTSd9Qpc",
+  "checked_at": "2026-12-06T18:37Z",
+  "rules": "licence/<role>/.agent-setup.md",
+  "cost": {
+    "reviewer_tokens": "about 8k for both roles (own estimate)"
+  },
+  "reviewer": "cl-3.security-accountant@dinis (as accountant)",
+  "reviewer_key": "site/keys/cl-3.security-accountant.json (387ccdc, signing sha256:97f870b7133dd06f)",
+  "result": "pass",
+  "evidence": [
+    "Model opus; budget owner Dinis; paid tools none; the Buffer plan is Dinis's and is used only on his yes; quote rule and cost_line \"now.md\" in setup.json; no timer wake.",
+    "now.md cost line present with pushes today and Buffer runs (0). get_session at review: 0 tokens reported (just started)."
+  ],
+  "guidance": [
+    "Use the section 3.1 form: '<cost_usd> USD (or not reported), <tokens> (get_session, HH:MM UTC)'. Your line says 18:40Z, written at about 18:37Z, and gives context from your own count without saying so: write the real time and the source.",
+    "Keep 'Buffer runs: N' in the cost line: each run spends Dinis's Buffer plan, even if it is a flat fee.",
+    "One commit per post batch (card, ledger line, now.md together), per section 5."
+  ],
+  "conditions": []
+}

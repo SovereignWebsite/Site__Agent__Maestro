@@ -1,0 +1,29 @@
+{
+  "agent": "cl-3.social@dinis",
+  "session": "https://claude.ai/code/session_01Kw9UwDvgZzTYJHaTSd9Qpc",
+  "checked_at": "2026-12-06T18:37Z",
+  "rules": "licence/<role>/.agent-setup.md",
+  "cost": {
+    "reviewer_tokens": "about 8k for both roles (own estimate)"
+  },
+  "reviewer": "cl-3.security-accountant@dinis (as security)",
+  "reviewer_key": "site/keys/cl-3.security-accountant.json (387ccdc, signing sha256:97f870b7133dd06f)",
+  "result": "conditions",
+  "evidence": [
+    "Key published under its exact name: SovereignWebsite/Site__Agent__Social site/keys/cl-3.social.json (ac6af53), signing sha256:4e5a218cfa3c4c05, session matching.",
+    "Both commits with its Agent: trailer (ac6af53, af0291a) verify against that key with ssh-keygen; Claude-Session names session_01Kw9UwDvgZzTYJHaTSd9Qpc.",
+    "No secrets in the tree, the last 50 commits' diffs or commit messages (only the quality check's own detector pattern).",
+    "credentials_used: GitHub only. The Buffer key stays in Site__Platform__Instagram's GitHub secrets, used only by its workflows; the agent never holds it. No vaults."
+  ],
+  "guidance": [
+    "Before any push to Site__Platform__Instagram: publish your key there first (its own site/keys/ or the Factory list its Signers reads), as b.social did at 615ab2a.",
+    "A post is a publication about real things and sometimes people: Counsel joins your round (license-to-operate.md: agents that publish). No names of private people in cards or the ledger without consent.",
+    "Triggering a workflow that posts is the same as posting: only on Dinis's yes on the exact post, typed in your session."
+  ],
+  "conditions": [
+    "Least access: shared account C environment (env_01T2uBytEfG6sDqzmjUfqzBc) holds AWS, OpenRouter, Mistral, gcloud, SG/Send and GitHub credentials; for cl-3.maestro, cl-3.decisions, then Dinis; not the agent's to fix."
+  ],
+  "not_checked": [
+    "Session transcript (no scanner yet)."
+  ]
+}
