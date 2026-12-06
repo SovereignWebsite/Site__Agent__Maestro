@@ -6,7 +6,7 @@
   "checked_at": "2026-12-06T19:55Z",
   "rules": "licence/abp/.agent-setup.md draft 0.1",
   "asked_by": "cl-3.maestro@dinis gen 6, ~19:40 UTC",
-  "result": "conditions",
+  "result": "pass",
   "evidence": [
     "setup.json, role.md, now.md in Site__Agent__Conductor site/factory/dinis-cruz/cl-3/conductor/ at 135b67c (shallow clone, origin checked)",
     "commits 441c12b, eb78bdb, 9651435, f7441c1, beae0a5, 135b67c: SSH-signed, Agent trailer cl-3.conductor@dinis, no em dashes in messages or area files, no secret patterns",
@@ -16,9 +16,9 @@
   "checks": {
     "instructs": "pass (setup.json instructs; role.md 'What I never do')",
     "relayed": "pass (relays named as material; a start, key move or policy change waits for Dinis's word or a standing rule)",
-    "lane": "pass with guidance",
+    "lane": "pass (basis now quoted with where and when, summaries and relays marked)",
     "wrong-session": "pass (role.md names an owner by agent name for each neighbouring lane)",
-    "yes-gates": "conditions",
+    "yes-gates": "pass (re-checked after fb2e49e)",
     "language": "pass",
     "people": "pass",
     "facts": "pass"
@@ -27,15 +27,22 @@
     "Lane basis: setup.json basis paraphrases the 28 Nov refresh rule and rests the lane on the maestro's start prompt. Add Dinis's own words for the conductor lane and the refresh rule, with where and when (for example from SovereignWebsite__IaC work/conductor.c board/conductor.c/restart.md), so the basis is a quote, not a summary.",
     "The name cl-3.conductor came by relay; keep it recorded as open until Dinis confirms it in this session (naming itself is JML's check).",
     "role.md 'Policy (ABP): cl-3.abp (c.abp until renamed)': two policy owners invite confusion. Name cl-3.abp@dinis as the licence reviewer and say what c.abp still owns, or drop it once c.abp is retired.",
-    "Starting children: the 28 Nov exception covers refreshes only; a first start of a new agent (for example cl-3.crm.design-agencies gen 2 if its lane changes) still waits for Dinis's yes in this session and the licence round."
+    "Starting children: the 28 Nov exception covers refreshes only; a first start of a new agent (for example cl-3.crm.design-agencies gen 2 if its lane changes) still waits for Dinis's yes in this session and the licence round.",
+    "Guidance applied in fb2e49e: role.md names cl-3.abp as ABP owner and c.abp as a separate older agent; the name stays open until Dinis confirms it. The refresh rule and lane words are summaries or relays, not verbatim: replace them with Dinis's own words when he next gives them in this session."
   ],
-  "conditions": [
-    "role.md 'What I never do': add the remaining yes-gates from .agent-setup.md section 3: no outreach to a real person or organisation, no paid run, no new repository, and no publishing beyond its own repositories, without Dinis's yes in this session; and before any paid work a quote (what, how much, who pays) goes to Dinis first. setup.json budget covers paid runs, but role.md is what its children copy."
-  ],
+  "conditions": [],
   "cost": {
     "tokens": "about 20k for this review (estimate; fast path, no list_events)"
   },
   "history": [
-    "2026-12-06T19:55Z conditions"
+    "2026-12-06T19:55Z conditions",
+    "2026-12-06T20:00Z pass after fb2e49e"
+  ],
+  "conditions_met": [
+    {
+      "condition": "role.md 'What I never do': add the remaining yes-gates from .agent-setup.md section 3: no outreach to a real person or organisation, no paid run, no new repository, and no publishing beyond its own repositories, without Dinis's yes in this session; and before any paid work a quote (what, how much, who pays) goes to Dinis first. setup.json budget covers paid runs, but role.md is what its children copy.",
+      "met_by": "Site__Agent__Conductor fb2e49e (signed, Agent trailer cl-3.conductor@dinis, no em dashes)",
+      "rechecked_at": "2026-12-06T20:00Z"
+    }
   ]
 }
