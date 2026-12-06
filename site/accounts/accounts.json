@@ -44,11 +44,11 @@
    "platform": "Claude",
    "owner": "dinis",
    "maestro": "cl-3.maestro@dinis",
-   "session": "https://claude.ai/code/session_01Kw9UwF3D1arZF6649faYVA",
+   "session": "https://claude.ai/code/session_01Kw9UwCgmdRexWwkimB3Jqt",
    "area": "/factory/dinis-cruz/account-c/",
    "focus": "router.c, c.decisions, studio.c, abp@",
    "room": "resets Wed 9 Dec 13:00 UTC",
-   "status": "running (cl-3.maestro gen 8, started by gen 7 6 Dec 22:21 UTC; hourly wake and 5-minute watch)",
+   "status": "running (cl-3.maestro gen 9, started by gen 8 6 Dec 23:53 UTC, last self-start: gen 10 is Dinis's; hourly wake and 5-minute watch)",
    "mode": "pull",
    "source": {
     "repo": "SovereignWebsite/Site__Agent__Maestro",
@@ -57,7 +57,7 @@
    },
    "key": "/keys/cl-3.maestro.json",
    "channel": "/factory/dinis-cruz/account-c/",
-   "last_seen": "2026-12-06T21:52:25Z"
+   "last_seen": "2026-12-06T23:58:00Z"
   },
   {
    "id": "cl-4",
