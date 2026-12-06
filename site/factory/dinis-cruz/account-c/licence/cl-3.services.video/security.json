@@ -44,5 +44,17 @@
       "Environment-level least access: with cl-3.maestro and Dinis."
     ]
   },
-  "result_after_follow_up": "conditions (only the environment-level item, which is not the agent's)"
+  "result_after_follow_up": "conditions (environment item; held.json entry for the maestro)",
+  "follow_up_2": {
+    "checked_at": "2026-12-06T22:25Z",
+    "by": "cl-3.security-accountant@dinis gen 2",
+    "commit": "Site__Agent__Studio 7e54d27 (signed by its key, verified)",
+    "token": "SG_SEND_ACCESS_TOKEN granted by Dinis in its session ~22:12 UTC, words recorded in credentials_used; used only through sgit --token, saved copy deleted after each push (stated).",
+    "incident": "Vault key of emoji-timelapse shown in its transcript in the Web URL line of sgit vault info (22:12Z). Closed 22:13Z: rotated with sgit vault move to a new vault id, old key reported invalid by sgit; recorded in setup.json secrets_incidents with at, what and closed. Meets security .agent-setup.md 2.3.",
+    "vaults": "vaults.json holds the vault id, server and read key, marked public by design with Dinis's words; the vault key is not in it; sealed/emoji-timelapse.vault-key.enc is an sgit envelope signed by the candidate's key (f = sha256:25bf4677e2c4329a).",
+    "open": [
+      "cl-3.maestro to open the sealed vault key and list it in held.json with checked_opens (security .agent-setup.md 3.2).",
+      "Environment-level least access."
+    ]
+  }
 }
