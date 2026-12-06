@@ -1,0 +1,24 @@
+{
+  "agent": "cl-3.abp@dinis",
+  "id": "cl-3.abp-3",
+  "session": "https://claude.ai/code/session_01Kw9UwDMtM1gmLx7JiTnx2Y",
+  "status": "superseded 2026-12-06 at the recycle to gen 4",
+  "fingerprint": "sha256:88b16589e5cadb02",
+  "signing_fingerprint": "sha256:80782380155999db",
+  "ssh": "ecdsa-sha2-nistp256 AAAAE2VjZHNhLXNoYTItbmlzdHAyNTYAAAAIbmlzdHAyNTYAAABBBAQcTGWFh1b6QYtiLET/x7h2NsDMcXtMIfOM41P1Kl0oW5NdAFrywyBWv6HxqVOADxnrUILA7lSEa7TRk9py+kQ=",
+  "bundle": {
+    "v": 1,
+    "encrypt": "-----BEGIN PUBLIC KEY-----\nMIICIjANBgkqhkiG9w0BAQEFAAOCAg8AMIICCgKCAgEAzCiw5SneA1KRpGoo7Uqj\nWzkmBnE9UHG+WPlVpgJWHx935ZF26It2R3sZ1exq2nrSxzHDVmm2fsHUl4chNZLB\nhcnBoZh8kbq37gzXo7d1iu6uasRaQfZ+m09XCwMC0Uf+zINwf9Pvr5upBsT3S9v1\nVTehUdXPR1uHYxyyFuccUlAWoBUXErnidsKIPVduQHWFlhZNqD3hVrGKywS93VIG\n0m6NSLpg+x1lkhQtp8AuLYHwij08RVWd8yitaMuWHg/1SAwLxnbrutbz44dD2QAC\n/g939YNh7N2NnkD9+1d9wB5YpiXzqtZxU11L5wvUEjrkTSGQzDMRWtmmEcHZQkeJ\n4IpY9vv/OMfgE0IGThaMZUAP0+wHgY64eXzdHNHxM2HBGzNDsgslTSdsn1gOeQYX\nYWZQKxLjG534QIet/qc4gMmxkeTk1LY6Rfry+fZA+0oJlK0gmJEcdZ8+eWj5S64F\nwcd8lF+Aa09c0Dv+FuIrj0p6w76LD4hj1LEX6f+LiyYIO3Djkdjysf0+9dVMljTT\nLGMNrOMn7F+FITH+8Jqinpe+rWOIYJkqwhWfIoCgMtL6itDIgB4pqa1HXLu0IZez\n08OX+8BZvUZ0RHtu2PX9qINxt0YiCYQZEuWDL7dTDR9e74fpsP+XZD8zeqPlL3O6\n5v4yBSegWt74GEcX4LYT1vMCAwEAAQ==\n-----END PUBLIC KEY-----\n",
+    "sign": "-----BEGIN PUBLIC KEY-----\nMFkwEwYHKoZIzj0CAQYIKoZIzj0DAQcDQgAEBBxMZYWHVvpBi2IsRP/HuHY2wMxx\ne0wh84zjU/UqXShbk10AWvLDIFa/ofGpU4APGetQgsDuVIRrtNGT2nL6RA==\n-----END PUBLIC KEY-----\n",
+    "label": "cl-3-abp-sovereignwebsite",
+    "fingerprint": "sha256:88b16589e5cadb02",
+    "signing_fingerprint": "sha256:80782380155999db"
+  },
+  "how": "Made by the agent in its own session with sgit pki keygen (tools/setup-signing.sh). Only the public half is here. A session key: it ends with its session.",
+  "supersedes": {
+    "generation": 2,
+    "session": "https://claude.ai/code/session_01Kw9UwCt9jpiKK4MGhhAvgh",
+    "signing_fingerprint": "sha256:6b1ac9a075a0ab6f",
+    "status": "superseded 2026-12-06 at the recycle to gen 3"
+  }
+}
