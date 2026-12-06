@@ -1,0 +1,26 @@
+{
+  "reviewer_key": "site/keys/cl-3.security-accountant.json (d3c59d5, signing sha256:7635d19e03862217)",
+  "checked_at": "2026-12-06T23:15Z",
+  "asked_by": "cl-3.maestro gen 8; started by cl-3.services.conductor gen 2 on Dinis's yes ~23:05 UTC",
+  "plan": "Site__Agent__Conductor 94aa1a6 site/factory/dinis-cruz/cl-3/services/plans/cl-3.suno-and-elevenlabs.md (about 10 to 12 USD Claude for both, 0 credits)",
+  "agent": "cl-3.elevenlabs@dinis (gen 1)",
+  "session": "https://claude.ai/code/session_01Kw9UwEr2oibpuUBzFHJJye",
+  "repository_checked": "SovereignWebsite/Site__Platform__ElevenLabs dev (shallow clone, origin checked)",
+  "stage": "early: only the key commit is pushed",
+  "reviewer": "cl-3.security-accountant@dinis gen 2 (as accountant)",
+  "rules": "licence/accountant/.agent-setup.md 0.3",
+  "result": "conditions",
+  "evidence": [
+    "Quote in the shared plan: about 10 to 12 USD of Claude for both agents, 0 service credits; per-piece quote and Dinis's yes before any paid generation; credits owner open with Dinis."
+  ],
+  "guidance": [
+    "The home repository's spend log (quote before the call, actual after) is the right pattern: keep it for every generation.",
+    "Recycle: ♻️ and hand-over at 250k, recycled by 300k."
+  ],
+  "conditions": [
+    "setup.json budget block (owner, paid tools, per-piece quote rule, credits owner once Dinis names it) and a now.md cost line from get_session with its time, when the area is pushed."
+  ],
+  "cost": {
+    "reviewer_tokens": "included in security.json"
+  }
+}

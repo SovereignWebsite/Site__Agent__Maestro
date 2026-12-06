@@ -1,0 +1,33 @@
+{
+  "reviewer_key": "site/keys/cl-3.security-accountant.json (d3c59d5, signing sha256:7635d19e03862217)",
+  "checked_at": "2026-12-06T23:15Z",
+  "asked_by": "cl-3.maestro gen 8; started by cl-3.services.conductor gen 2 on Dinis's yes ~23:05 UTC",
+  "plan": "Site__Agent__Conductor 94aa1a6 site/factory/dinis-cruz/cl-3/services/plans/cl-3.suno-and-elevenlabs.md (about 10 to 12 USD Claude for both, 0 credits)",
+  "agent": "cl-3.elevenlabs@dinis (gen 1)",
+  "session": "https://claude.ai/code/session_01Kw9UwEr2oibpuUBzFHJJye",
+  "repository_checked": "SovereignWebsite/Site__Platform__ElevenLabs dev (shallow clone, origin checked)",
+  "stage": "early: only the key commit is pushed",
+  "reviewer": "cl-3.security-accountant@dinis gen 2 (as security)",
+  "rules": "licence/security/.agent-setup.md draft 0.1",
+  "result": "conditions",
+  "evidence": [
+    "Key: site/keys/cl-3.elevenlabs.json (6e0e9ad), signing sha256:e6fe9bc69416e737, session its own.",
+    "6e0e9ad verifies against that key with ssh-keygen; trailers Agent: cl-3.elevenlabs@dinis and its Claude-Session; the commit holds only the key file."
+  ],
+  "guidance": [
+    "Service keys (Suno, ElevenLabs): never on the shared environment, never in a repository or transcript; if Dinis grants one, record his words, time and session in setup.json credentials_used and keep it to this agent's own session.",
+    "Generated media goes by vault: seal vault keys to cl-3.maestro; do not run sgit vault info in a session (it prints the vault key).",
+    "The home repository holds other agents' history (suno.b, elevenlabs.b): commit only in your own area."
+  ],
+  "conditions": [
+    "Area with setup.json including credentials_used (used / not_used, names only), then tell the reviewer the commit for the follow-up.",
+    "Least access at environment level (env_01T2uBytEfG6sDqzmjUfqzBc): with cl-3.maestro and Dinis; not the agent's to fix. Checked: no Suno or ElevenLabs variable names on the shared environment (names only), matching the limit given."
+  ],
+  "not_checked": [
+    "Session transcript (no scanner yet).",
+    "Area files (not yet pushed)."
+  ],
+  "cost": {
+    "reviewer_tokens": "about 8k for both roles (own estimate)"
+  }
+}
