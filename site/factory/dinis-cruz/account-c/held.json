@@ -1,7 +1,7 @@
 {
   "about": "Secrets c.maestro (account C) holds sealed copies of, per secret-exchange.md step 4. Labels and paths only: never a value.",
-  "holder_key": "cl-3.maestro-6 (encryption sha256:4b63fd84567aba9f)",
-  "updated": "2026-12-06T19:32Z",
+  "holder_key": "cl-3.maestro-7 (encryption sha256:bd3a67a169344aaf)",
+  "updated": "2026-12-06T20:14Z",
   "held": [
     {
       "label": "account C feedback inbox vault f9jclgn6 (vault key, lanes, aws-platform append token)",
@@ -9,10 +9,10 @@
       "owner": "feedback.c@SovereignWebsite.dinis",
       "copies_held_by": [
         "feedback.c",
-        "cl-3.maestro-6"
+        "cl-3.maestro-7"
       ],
-      "sealed_at": "SovereignWebsite/Site__Agent__Maestro site/factory/dinis-cruz/account-c/sealed/inbox-vault.sealed.json (20eb622, re-sealed by gen 5 to gen 6)",
-      "checked_opens": "2026-12-06T19:31Z"
+      "sealed_at": "SovereignWebsite/Site__Agent__Maestro site/factory/dinis-cruz/account-c/sealed/inbox-vault.sealed.json (e7204dc, re-sealed by gen 6 to gen 7)",
+      "checked_opens": "2026-12-06T20:14Z"
     },
     {
       "label": "feedback.c private key backup",
@@ -20,38 +20,38 @@
       "owner": "feedback.c@SovereignWebsite.dinis",
       "copies_held_by": [
         "feedback.c",
-        "cl-3.maestro-6"
+        "cl-3.maestro-7"
       ],
-      "sealed_at": "SovereignWebsite/Site__Agent__Maestro site/factory/dinis-cruz/account-c/sealed/key-backup.sealed.json (20eb622, re-sealed by gen 5 to gen 6)",
-      "checked_opens": "2026-12-06T19:31Z"
+      "sealed_at": "SovereignWebsite/Site__Agent__Maestro site/factory/dinis-cruz/account-c/sealed/key-backup.sealed.json (e7204dc, re-sealed by gen 6 to gen 7)",
+      "checked_opens": "2026-12-06T20:14Z"
     },
     {
       "label": "c.productions first lane and vaults l9bf0dri, unm905gx (retired)",
       "kind": "vault keys",
       "owner": "c.productions",
-      "sealed_at": "SovereignWebsite/Site__Agent__Maestro site/factory/dinis-cruz/account-c/sealed/c-productions-2026-11-28.sealed.json (20eb622, re-sealed by gen 5 to gen 6)",
-      "checked_opens": "2026-12-06T19:31Z"
+      "sealed_at": "SovereignWebsite/Site__Agent__Maestro site/factory/dinis-cruz/account-c/sealed/c-productions-2026-11-28.sealed.json (e7204dc, re-sealed by gen 6 to gen 7)",
+      "checked_opens": "2026-12-06T20:14Z"
     },
     {
       "label": "c.productions vaults a2tb8hpe, odt7m8oh",
       "kind": "vault keys",
       "owner": "c.productions",
-      "sealed_at": "SovereignWebsite/Site__Agent__Maestro site/factory/dinis-cruz/account-c/sealed/c-productions-2-2026-11-28.sealed.json (20eb622, re-sealed by gen 5 to gen 6)",
-      "checked_opens": "2026-12-06T19:31Z"
+      "sealed_at": "SovereignWebsite/Site__Agent__Maestro site/factory/dinis-cruz/account-c/sealed/c-productions-2-2026-11-28.sealed.json (e7204dc, re-sealed by gen 6 to gen 7)",
+      "checked_opens": "2026-12-06T20:14Z"
     },
     {
       "label": "instagram.c vault c0kmaggy",
       "kind": "vault key",
       "owner": "instagram.c",
-      "sealed_at": "SovereignWebsite/Site__Agent__Maestro site/factory/dinis-cruz/account-c/sealed/instagram-c0kmaggy-2026-11-28.sealed.json (20eb622, re-sealed by gen 5 to gen 6)",
-      "checked_opens": "2026-12-06T19:31Z"
+      "sealed_at": "SovereignWebsite/Site__Agent__Maestro site/factory/dinis-cruz/account-c/sealed/instagram-c0kmaggy-2026-11-28.sealed.json (e7204dc, re-sealed by gen 6 to gen 7)",
+      "checked_opens": "2026-12-06T20:14Z"
     },
     {
       "label": "Agile video vault 5q2erx8p",
       "kind": "vault key",
       "owner": "c.productions-render (done)",
-      "sealed_at": "SovereignWebsite/Site__Agent__Maestro site/factory/dinis-cruz/account-c/sealed/render-5q2erx8p.sealed.json (20eb622, re-sealed by gen 5 to gen 6)",
-      "checked_opens": "2026-12-06T19:31Z"
+      "sealed_at": "SovereignWebsite/Site__Agent__Maestro site/factory/dinis-cruz/account-c/sealed/render-5q2erx8p.sealed.json (e7204dc, re-sealed by gen 6 to gen 7)",
+      "checked_opens": "2026-12-06T20:14Z"
     },
     {
       "label": "cl-3.crm.design-agencies inbox vault rb8jlf5x (lane MVP)",
@@ -59,10 +59,10 @@
       "owner": "cl-3.crm.design-agencies@dinis",
       "copies_held_by": [
         "cl-3.crm.design-agencies",
-        "cl-3.maestro-6"
+        "cl-3.maestro-7"
       ],
-      "sealed_at": "SovereignWebsite/Site__Agent__Maestro site/factory/dinis-cruz/account-c/sealed/cl-3-inbox-vault-rb8jlf5x.sealed.json (20eb622, re-sealed by gen 5 to gen 6); original in AgileCell__CRM__Design-Agencies sealed/ is still sealed to gen 5",
-      "checked_opens": "2026-12-06T19:31Z"
+      "sealed_at": "SovereignWebsite/Site__Agent__Maestro site/factory/dinis-cruz/account-c/sealed/cl-3-inbox-vault-rb8jlf5x.sealed.json (e7204dc, re-sealed by gen 6 to gen 7); original in AgileCell__CRM__Design-Agencies sealed/ is still sealed to gen 5",
+      "checked_opens": "2026-12-06T20:14Z"
     }
   ]
 }
