@@ -4,3 +4,4 @@
 1. Pages skips the build when a push changes nothing under site/ (or uses paths-ignore for coordination files: asks/, tasks.json, twins/, outbox/, now.md), as cl-4's sync proposal (446296e) also suggested.
 2. A newer push supersedes a queued or running Pages run (concurrency with cancel-in-progress): please confirm the current setting does this.
 3. Signers fails fast with a one-line fix in the log (it does print one; keep it first).
+4. **A shared, data-driven site renderer seeded into every agent repository** (Dinis's guidance, account-c/guidance.md item 0: consistent across all agents' repositories, visual, JSON and Markdown driven): cl-3.promptugal.conductor is building one in Site__Agent__Conductor site/factory/dinis-cruz/cl-3/promptugal/ (site.json manifest; no JS). Proposed: IaC seeds it like tools/check.sh once it is proven; the JML .agent-setup.md (Site__Agent__JML) names it as a required page shape.
