@@ -1,0 +1,251 @@
+{
+  "schema": "area-site/1",
+  "about": "Pages of account C's License to Operate round, rendered from the reviews' JSON by _render/render.mjs (node _render/render.mjs from this folder's parent, or with this folder as argument). The JSON files stay the source of truth; the HTML is generated from them. Renderer copied from Site__Agent__Conductor site/factory/dinis-cruz/cl-3/promptugal/_render/ at 40fa3c8 (cl-3.promptugal.conductor). Page shape: Site__Agent__JML .agent-setup.md section 5.",
+  "agent": "Account C licence round",
+  "area_title": "licence",
+  "renderer_source": "SovereignWebsite/Site__Agent__Conductor 40fa3c8",
+  "site": {
+    "origin": "https://maestro.agents.sovereignweb.site",
+    "name": "maestro",
+    "root": "../../../../",
+    "image": "/assets/share/card-1200x630.jpg",
+    "image_alt": "SovereignWebsite maestro",
+    "locale": "en_GB",
+    "lang": "en-GB"
+  },
+  "breadcrumb": [
+    {
+      "title": "maestro",
+      "href": "/"
+    },
+    {
+      "title": "factory/dinis-cruz/account-c/licence"
+    }
+  ],
+  "css": "_render/area.css",
+  "renderer": "_render/render.mjs",
+  "plain_url_prefixes": [
+    "https://claude.ai/code/session_"
+  ],
+  "pages": [
+    {
+      "id": "round",
+      "nav": "Round",
+      "kind": "markdown",
+      "out": "",
+      "title": "Account C: License to Operate round",
+      "sources": [
+        {
+          "file": "README.md"
+        }
+      ]
+    },
+    {
+      "id": "social",
+      "nav": "cl-3.social",
+      "kind": "overview",
+      "out": "cl-3.social/",
+      "title": "Licence: cl-3.social@dinis",
+      "lead": {
+        "from": "cl-3.social/license.json",
+        "path": "result"
+      },
+      "sources": [],
+      "data": [
+        "cl-3.social/license.json",
+        "cl-3.social/links.json"
+      ],
+      "status": [
+        {
+          "label": "Result",
+          "from": "cl-3.social/license.json",
+          "path": "result",
+          "as": "badge",
+          "wide": true
+        },
+        {
+          "label": "Generation",
+          "from": "cl-3.social/license.json",
+          "path": "generation"
+        },
+        {
+          "label": "Issued by",
+          "from": "cl-3.social/license.json",
+          "path": "issued_by"
+        },
+        {
+          "label": "Issued",
+          "from": "cl-3.social/license.json",
+          "path": "issued_at",
+          "as": "time"
+        },
+        {
+          "label": "Valid until",
+          "from": "cl-3.social/license.json",
+          "path": "valid_until"
+        },
+        {
+          "label": "Parent",
+          "from": "cl-3.social/license.json",
+          "path": "parent"
+        },
+        {
+          "label": "Session",
+          "from": "cl-3.social/links.json",
+          "path": "session"
+        },
+        {
+          "label": "JML review",
+          "from": "cl-3.social/license.json",
+          "path": "reviews.jml"
+        },
+        {
+          "label": "ABP review",
+          "from": "cl-3.social/license.json",
+          "path": "reviews.abp"
+        },
+        {
+          "label": "Security review",
+          "from": "cl-3.social/license.json",
+          "path": "reviews.security"
+        },
+        {
+          "label": "Accountant review",
+          "from": "cl-3.social/license.json",
+          "path": "reviews.accountant"
+        },
+        {
+          "label": "Agent's site",
+          "from": "cl-3.social/links.json",
+          "path": "agent_site",
+          "wide": true
+        },
+        {
+          "label": "Site status",
+          "from": "cl-3.social/links.json",
+          "path": "agent_site_status",
+          "wide": true
+        },
+        {
+          "label": "Agent's area (source)",
+          "from": "cl-3.social/links.json",
+          "path": "agent_area_source",
+          "wide": true
+        },
+        {
+          "label": "setup.json",
+          "from": "cl-3.social/links.json",
+          "path": "setup_json",
+          "wide": true
+        },
+        {
+          "label": "role.md",
+          "from": "cl-3.social/links.json",
+          "path": "role_md",
+          "wide": true
+        },
+        {
+          "label": "Key",
+          "from": "cl-3.social/links.json",
+          "path": "key_file",
+          "wide": true
+        },
+        {
+          "label": "Reference",
+          "from": "cl-3.social/links.json",
+          "path": "reference_example",
+          "wide": true
+        }
+      ]
+    },
+    {
+      "id": "social-licence",
+      "nav": "cl-3.social: licence",
+      "kind": "json",
+      "out": "cl-3.social/licence/",
+      "title": "cl-3.social: the licence and its conditions",
+      "description": {
+        "from": "cl-3.social/license.json",
+        "path": "result"
+      },
+      "sources": [
+        {
+          "file": "cl-3.social/license.json",
+          "id": "license-json"
+        },
+        {
+          "file": "cl-3.social/links.json",
+          "id": "links-json"
+        }
+      ]
+    },
+    {
+      "id": "social-jml",
+      "nav": "cl-3.social: JML",
+      "kind": "json",
+      "out": "cl-3.social/jml/",
+      "title": "cl-3.social: JML review",
+      "description": {
+        "from": "cl-3.social/jml.json",
+        "path": "result"
+      },
+      "sources": [
+        {
+          "file": "cl-3.social/jml.json",
+          "id": "jml-json"
+        }
+      ]
+    },
+    {
+      "id": "social-abp",
+      "nav": "cl-3.social: ABP",
+      "kind": "json",
+      "out": "cl-3.social/abp/",
+      "title": "cl-3.social: ABP review",
+      "sources": [
+        {
+          "file": "cl-3.social/abp.json",
+          "id": "abp-json"
+        }
+      ],
+      "description": {
+        "from": "cl-3.social/abp.json",
+        "path": "result"
+      }
+    },
+    {
+      "id": "social-security",
+      "nav": "cl-3.social: security",
+      "kind": "json",
+      "out": "cl-3.social/security/",
+      "title": "cl-3.social: security review",
+      "sources": [
+        {
+          "file": "cl-3.social/security.json",
+          "id": "security-json"
+        }
+      ],
+      "description": {
+        "from": "cl-3.social/security.json",
+        "path": "result"
+      }
+    },
+    {
+      "id": "social-accountant",
+      "nav": "cl-3.social: accountant",
+      "kind": "json",
+      "out": "cl-3.social/accountant/",
+      "title": "cl-3.social: accountant review",
+      "sources": [
+        {
+          "file": "cl-3.social/accountant.json",
+          "id": "accountant-json"
+        }
+      ],
+      "description": {
+        "from": "cl-3.social/accountant.json",
+        "path": "result"
+      }
+    }
+  ]
+}
