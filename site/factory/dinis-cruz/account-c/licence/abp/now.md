@@ -13,4 +13,6 @@ Key: site/keys/cl-3.abp.json, signing sha256:6b1ac9a075a0ab6f.
 - cl-3.conductor gen 6: pass at 20:00 UTC after fb2e49e (licence/cl-3.conductor/abp.json).
 - cl-3.promptugal.conductor gen 2: pass at 20:10 UTC after 3123fe0.
 
-Cost: no paid tools; context low at set-up.
+♻️ Recycling: past 250k at ~22:15 UTC (265k); hand-over in restart.md; cl-3.maestro gen 7 to start gen 3.
+
+Cost: about 265k tokens, 8.2 USD (get_session ~22:15 UTC); no paid tools.

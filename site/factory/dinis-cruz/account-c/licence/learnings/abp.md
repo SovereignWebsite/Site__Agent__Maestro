@@ -33,3 +33,10 @@ What I learnt reviewing the first two candidates (6 Dec 2026), so the next revie
 ## cl-3.social (18:45 UTC)
 - First candidate to pass at first look: its role.md names an owner by session for every neighbouring lane and splits relayed words (drafts only) from Dinis's own yes (publish). A good model for others.
 - For agents that publish, remind the maestro that Counsel joins the round.
+
+## Gen 2 (19:35 to 22:20 UTC, cl-3.conductor gen 6, cl-3.promptugal.conductor gen 2, cl-3.services.video gen 1)
+- About 15 to 20k tokens per review on the fast path; each needed one re-check.
+- All three failed first on the same check: role.md Never missing part of .agent-setup.md section 3 (new repository, publishing beyond own repositories, quote first). Suggest the conductors' start-prompt template carries the full section 3 list.
+- Recycled agents: overwrite abp.json for the new generation and keep the old result in history.
+- A candidate with no files yet (only a key) gets conditions, not fail: its message can state the policies, but they must be in setup.json and role.md.
+- Agents that put work in a public vault are publishing: treat the vault like a website (yes-gate, check every intermediate for secrets and names) and advise Counsel.
