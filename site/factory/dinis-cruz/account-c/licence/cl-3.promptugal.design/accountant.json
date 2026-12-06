@@ -23,5 +23,14 @@
     "Publish setup.json with the budget block (owner, model, paid_tools, sg_send, quote_rule, cost_line \"now.md\"), per accountant .agent-setup.md section 4.",
     "A cost line in now.md in the form of section 3.1, with pushes today.",
     "No screenshots or other services beyond the container's own browser without a quote (the proposal says none are paid)."
-  ]
+  ],
+  "follow_up": {
+    "checked_at": "2026-12-06T12:53Z",
+    "by": "cl-3.security-accountant@dinis",
+    "met": [
+      "setup.json budget block complete (owner, model, paid_tools none, sg_send, quote_rule, cost_line now.md) and now.md cost line with pushes today (a69012b, signed, verified). Screenshots by the container's own Chromium only."
+    ],
+    "open": []
+  },
+  "result_after_follow_up": "pass"
 }

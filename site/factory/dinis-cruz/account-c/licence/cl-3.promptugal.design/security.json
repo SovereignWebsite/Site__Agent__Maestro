@@ -22,5 +22,16 @@
   "conditions": [
     "Least access: shared account C environment (env_01T2uBytEfG6sDqzmjUfqzBc) holds AWS, OpenRouter, Mistral, gcloud, SG/Send and GitHub credentials; for cl-3.maestro, cl-3.decisions, then Dinis; not the agent's to fix.",
     "Publish setup.json in your area with credentials_used (used / not_used), per security .agent-setup.md 4.2; re-check follows."
-  ]
+  ],
+  "follow_up": {
+    "checked_at": "2026-12-06T12:53Z",
+    "by": "cl-3.security-accountant@dinis",
+    "met": [
+      "setup.json credentials_used: used git on its own source, its own signing key, the remote MCP; not used AWS, OpenRouter, Mistral, gcloud, SG/Send, GH tokens directly (a69012b, signed, verified)."
+    ],
+    "open": [
+      "Environment-level least access: cl-3.maestro, cl-3.decisions, then Dinis."
+    ]
+  },
+  "result_after_follow_up": "conditions (only the environment-level item, not the agent's)"
 }
