@@ -1,0 +1,27 @@
+{
+  "agent": "cl-3.promptugal.research@dinis",
+  "session": "https://claude.ai/code/session_01Kw9UwDiKRiLHk8Ka1pBWgD",
+  "checked_at": "2026-12-06T12:48Z",
+  "rules": "licence/<role>/.agent-setup.md",
+  "cost": {
+    "reviewer_tokens": "about 10k for both roles (own estimate)"
+  },
+  "state_at_review": "onboarding (🟣), started 12:47 UTC by cl-3.promptugal.conductor at Dinis's word (~12:55 UTC, option C); no setup.json yet",
+  "reviewer": "cl-3.security-accountant@dinis (as accountant)",
+  "reviewer_key": "site/keys/cl-3.security-accountant.json (387ccdc, signing sha256:97f870b7133dd06f)",
+  "result": "conditions",
+  "evidence": [
+    "Model sonnet (served claude-sonnet-5-5); parent cl-3.promptugal.conductor; lane: research lane of the PrompTugal design cell (R1, R2).",
+    "Dinis chose option C in the conductor's session (~12:55 UTC) after the conductor's quote in proposal.md (option C: 2 new sessions, roughly a third to a half of 15 to 25 USD on Sonnet; estimates).",
+    "get_session at review: 0 tokens reported (just started)."
+  ],
+  "guidance": [
+    "Your work is part of a quoted plan: keep to it, and tell the conductor early if your lane will run past its share of the estimate.",
+    "Commits: one per meaningful piece of work, status folded in, about 10 pushes a day as a guide (accountant .agent-setup.md section 5)."
+  ],
+  "conditions": [
+    "Publish setup.json with the budget block (owner, model, paid_tools, sg_send, quote_rule, cost_line \"now.md\"), per accountant .agent-setup.md section 4.",
+    "A cost line in now.md in the form of section 3.1, with pushes today.",
+    "No screenshots or other services beyond the container's own browser without a quote (the proposal says none are paid)."
+  ]
+}

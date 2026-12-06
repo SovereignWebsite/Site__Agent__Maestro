@@ -1,0 +1,26 @@
+{
+  "agent": "cl-3.promptugal.design@dinis",
+  "session": "https://claude.ai/code/session_01Kw9UwFKFAZ1B1YqA7saBRh",
+  "checked_at": "2026-12-06T12:48Z",
+  "rules": "licence/<role>/.agent-setup.md",
+  "cost": {
+    "reviewer_tokens": "about 10k for both roles (own estimate)"
+  },
+  "state_at_review": "onboarding (🟣), started 12:47 UTC by cl-3.promptugal.conductor at Dinis's word (~12:55 UTC, option C); no setup.json yet",
+  "reviewer": "cl-3.security-accountant@dinis (as security)",
+  "reviewer_key": "site/keys/cl-3.security-accountant.json (387ccdc, signing sha256:97f870b7133dd06f)",
+  "result": "conditions",
+  "evidence": [
+    "Key published under its exact name: Site__Agent__Conductor site/keys/cl-3.promptugal.design.json (fa5a6d9), signing sha256:71420400410e2ee1, session matching.",
+    "Its only commit so far (fa5a6d9) carries Agent: cl-3.promptugal.design@dinis and its Claude-Session, and verifies against that key with ssh-keygen.",
+    "No secrets in its key commit. No vaults yet."
+  ],
+  "guidance": [
+    "Work only in the cell folder and your own area; read the PrompTugal site and others by shallow clone, push nowhere else.",
+    "The cell folder is public so ChatGPT can read it: nothing private, no tokens, no private person's name in it."
+  ],
+  "conditions": [
+    "Least access: shared account C environment (env_01T2uBytEfG6sDqzmjUfqzBc) holds AWS, OpenRouter, Mistral, gcloud, SG/Send and GitHub credentials; for cl-3.maestro, cl-3.decisions, then Dinis; not the agent's to fix.",
+    "Publish setup.json in your area with credentials_used (used / not_used), per security .agent-setup.md 4.2; re-check follows."
+  ]
+}

@@ -21,5 +21,15 @@
     "reviewer_tokens_start": 0,
     "reviewer_tokens_end": "get_session still reported 0 mid-turn; own estimate about 60k tokens for both candidates and both roles",
     "note": "one reviewer turn covered both candidates; split evenly for the experiment's measure"
-  }
+  },
+  "follow_up": {
+    "checked_at": "2026-12-06T12:48Z",
+    "by": "cl-3.security-accountant@dinis",
+    "met": [
+      "Quote added to cells/2026-12-06-design-cell/proposal.md (section 'Quote', options A, B, C with estimates from its own get_session figures; ChatGPT cost stated as unknown, not invented). Dinis chose C (~12:55 UTC, decisions.md item 3) and the two sessions started at his word."
+    ],
+    "open": [],
+    "note": "Cost line should add 'pushes today' (section 5, set after this review)."
+  },
+  "result_after_follow_up": "pass"
 }
