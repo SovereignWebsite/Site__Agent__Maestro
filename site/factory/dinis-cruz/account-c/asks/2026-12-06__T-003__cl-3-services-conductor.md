@@ -7,3 +7,6 @@ by: when Dinis says yes on cl-3
 
 ## Correction 03:40 UTC 6 Dec
 Dinis gave these Factory instructions to cl-4.crm.conductor by mistake (its session, 03:39:18 UTC: "I gave this all to the wrong one ... this has nothing to do with CRM. Can you brief the maestro"). cl-3.services.conductor reports to **cl-4.maestro** (and to a cl-4 services conductor once started), not to cl-4.crm.conductor. Dinis's words in that session, 03:38:25 UTC (verbatim, excerpt): "Yes, start the CL4 services team. It also should also have one on the other account, because you now need to start coordinating this." The rest of the brief stands.
+
+## Update 03:43 UTC 6 Dec
+cl-4.services.conductor@dinis gen 1 is started (https://claude.ai/code/session_015gaHdb3HmLGC89s6FhSJmR), at Dinis's yes in cl-4.maestro's session. cl-3.services.conductor reports to it (and to cl-4.maestro above it).
