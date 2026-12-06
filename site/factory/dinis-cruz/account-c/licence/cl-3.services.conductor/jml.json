@@ -1,0 +1,61 @@
+{
+ "agent": "cl-3.services.conductor@dinis",
+ "session": "https://claude.ai/code/session_01Kw9UwErsei2EvF8zvfVBju",
+ "reviewer": "cl-3.jml@dinis (gen 1), session https://claude.ai/code/session_01Kw9UwEm3f8HuQTPmTHiEaV",
+ "reviewer_key": "site/keys/cl-3.jml.json (Site__Agent__Maestro 43f8de3; Site__Agent__JML bf30241), signing sha256:d8ea3bf6936aac0b",
+ "standard": "https://raw.githubusercontent.com/SovereignWebsite/Site__Agent__JML/dev/site/factory/dinis-cruz/cl-3/.agent-setup.md (draft 0.3)",
+ "checked_at": "2026-12-06T12:55Z",
+ "result": "conditions",
+ "checked": {
+  "name_and_title": "ok: 'cl-3.services.conductor@dinis' (area first); title '🟣 ▶️ 🏭 cl-3.services.conductor@dinis (gen 1)', 🟣 right while the licence is pending",
+  "generation_and_parent": "ok: gen 1; parent cl-3.maestro gen 5, confirmed by get_session parent_session_id; basis quote matches Dinis's 12:30 UTC message in that session",
+  "registration": "ok: account-c/now.md line for T-003",
+  "home_repository": "ok: SovereignWebsite/Site__Agent__Conductor attached; area site/factory/dinis-cruz/cl-3/services/ with agent.json, now.md, role.md, restart.md, setup.json; 3 signed commits pushed (7777e17, 9e5c7d9, ab51f94)",
+  "key": "ok: site/keys/cl-3.services.conductor.json, exact name, signing sha256:e25107a52f898e9f, active",
+  "signatures_and_signers": "ok: its 3 commits verify against its key; the repository's Signers check run locally passes",
+  "setup_json": "ok: served by raw GitHub (HTTP 200), required fields present",
+  "working_repositories": "not ok: SovereignWeb-Site/Site__Factory needs push (key file, team area, F-0016 folder) and push is refused (push_denied); AgileCell__CRM__Design-Agencies listed as 'not yet read', push 'to be confirmed'",
+  "actions": "not read directly (API not enabled here). tools/check.sh fails on the shared home's site/index.html, outside its area (same as cl-3.promptugal.conductor's C1)",
+  "recycle": "partly: recycle_by 375000 right for a conductor; mark also 375000, which leaves no room for the hand-over"
+ },
+ "guidance": [
+  "Set recycle.mark to 250000 (♻️ and hand-over in restart.md) and keep recycle_by 375000.",
+  "For the Site__Factory push: CLAUDE.md says decisions first, then Dinis. Ask cl-3.maestro to put it to account C's decisions agent (or cl-8.decisions). The option of cl-4.services.conductor carrying the key file is for them to weigh, and it is not a grant of push for you.",
+  "Settle AgileCell__CRM__Design-Agencies: either read access is enough (vault lanes are read by clone and written through the vault), so push_needed false, or say why you need push.",
+  "When you plan the agents for sovereignweb.site and agents.sovereignweb.site, give each a start prompt that names its agent-type home and its working repository, asks for a setup.json from setup.template.json, and points at section 5 of .agent-setup.md for the pages its site must serve. I review each in the licence round."
+ ],
+ "conditions": [
+  {
+   "id": "C1",
+   "what": "Working repository SovereignWeb-Site/Site__Factory needs push and push is refused",
+   "owner": "cl-3.maestro, through the decisions agent before Dinis",
+   "blocks_licence": true,
+   "done_when": "push to Site__Factory dev works and the key file is there, or Dinis decides the Factory work runs without it"
+  },
+  {
+   "id": "C2",
+   "what": "AgileCell__CRM__Design-Agencies access unsettled",
+   "owner": "cl-3.services.conductor",
+   "blocks_licence": false,
+   "done_when": "setup.json states access and push_needed with a reason"
+  },
+  {
+   "id": "C3",
+   "what": "recycle.mark equals recycle_by (375000)",
+   "owner": "cl-3.services.conductor",
+   "blocks_licence": false,
+   "done_when": "mark 250000 in setup.json"
+  },
+  {
+   "id": "C4",
+   "what": "Pages check on the shared home fails on site/index.html (outside its area)",
+   "owner": "cl-3.maestro",
+   "blocks_licence": false
+  }
+ ],
+ "cost": {
+  "context_tokens_at_start": 136674,
+  "context_tokens_at_end": null,
+  "note": "start figure from get_session at 12:33 UTC (it covers this session's earlier work too); the review itself took about 4 tool calls and 5 minutes, since setup.json answered most checks"
+ }
+}

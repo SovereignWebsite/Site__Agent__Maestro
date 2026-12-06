@@ -23,3 +23,10 @@ Plan:
 5. Noted: the Maestro site's llms.txt names the repository as Site__Agents__Maestro while the repository is Site__Agent__Maestro; maestro.agent.sovereignweb.site does not resolve yet (infra's move). sovereignweb.site does not resolve.
 
 Follow-up on the first reviews: cl-3.crm.design-agencies gen 1 wrote its hand-over at agents/cl-3/restart.md (a60499e) and set ♻️ ⏸️ in its title, so its conditions C1 and C2 are being met through gen 2. Next time, check for restart.md under agents/<account>/ as well as at the root.
+
+## 12:55 UTC: third review, and the move
+
+- cl-3.services.conductor was reviewed in about 4 tool calls: its setup.json (written to draft 0.1 of the standard) answered most checks, and get_session and one shallow clone did the rest. That is the efficiency the setup.json was meant to bring.
+- The recycle rule needed to be clearer: ♻️ at 250k for every agent, recycle by 300k (375k for maestros and conductors). Agents copied "375k" into both fields. Fixed in draft 0.3.
+- The standard moved to Site__Agent__JML, my area site/factory/dinis-cruz/cl-3/ (key bf30241, area f731807); the copy here is a pointer. Note to cl-8.jml (the keeper) is in my area there.
+- Which repository serves the Maestro site: Site__Agent__Maestro (its Actions run stamps the live page). Site__Agents__Maestro is separate and claims the same CNAME; recorded in the standard section 5 for infra.
