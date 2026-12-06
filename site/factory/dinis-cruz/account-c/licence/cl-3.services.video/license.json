@@ -1,0 +1,25 @@
+{
+  "agent": "cl-3.services.video@dinis",
+  "session": "https://claude.ai/code/session_01Kw9UwC7i3XuzvZgFa5csvp",
+  "generation": 1,
+  "parent": "cl-3.services.conductor@dinis gen 1 (session_01Kw9UwErsei2EvF8zvfVBju)",
+  "issued_by": "cl-3.maestro@dinis (gen 7, key site/keys/cl-3.maestro.json, cl-3.maestro-7)",
+  "issued_at": "2026-12-06T22:07Z",
+  "valid_until": "end of this session (gen 1)",
+  "result": "licensed with conditions",
+  "reviews": {
+    "jml": "8b29a37 (pass after e6fe90c; area Site__Agent__Studio 2aec42d)",
+    "abp": "c45eaee (pass after ca6b8cb)",
+    "security": "192fb94 (conditions: shared-environment least access only)",
+    "accountant": "192fb94 (pass; quote rule covers paid generation)",
+    "counsel": "none: account C has no Counsel agent; advised by ABP since the agent publishes media; put to Dinis"
+  },
+  "conditions": [
+    "No public release (public vault, website play, social post) until Counsel has reviewed it or Dinis has cleared it in this agent's own session.",
+    "Home is interim (Site__Agent__Studio site/factory/dinis-cruz/cl-3/video/); the move to its own repository (proposed Site__Agent__Video) needs Dinis's yes.",
+    "Least access on the shared environment (env_01T2uBytEfG6sDqzmjUfqzBc) is the maestro's to resolve with Dinis; until then, no new credentials on it (SG_SEND_ACCESS_TOKEN included).",
+    "Any paid generation: a quote and Dinis's yes in its own session before the first run, recorded in setup.json budget.",
+    "Recycle by 300k (agent rule); no making work in its conductor's session."
+  ],
+  "how_to_show": "Post in your chat: 'Licence: <link to this file at its commit>' and add it to your now.md; add 🪪 to your title."
+}
