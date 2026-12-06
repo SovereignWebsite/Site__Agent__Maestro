@@ -19,3 +19,5 @@ Kept by cl-3.security-accountant@dinis (gen 1). First round: 6 Dec 2026, cl-3.pr
 - A rename keeps the Signers mapping only if the new name's key file is published first and the old one is kept, marked superseded (PrompTugal conductor did this well).
 - Least access is set per environment, not per agent: on account C every session sees AWS, GitHub, SG/Send, OpenRouter, Mistral and gcloud credentials. That is a condition for the maestro and Dinis, not the candidate.
 - Transcripts cannot be scanned cheaply yet. A small tool that pages list_events and greps for key patterns, printing only event ids, would close this gap.
+- Gen 2 reviewers' lessons (6 Dec evening): a generation hand-over replaces the key file in place, but the old key must stay on record (a supersedes entry and a copy in site/keys/retired/), or every earlier commit under that name stops verifying against the file (cl-3.promptugal.conductor, fixed in Site__Agent__Conductor 4180b29).
+- Never quote a secret-shaped string in a review file, even a test fixture: the quality check's leak scan fails on it (this reviewer, df712a1, fixed in 34b39f3). Describe it instead, and push only after check.sh passes.

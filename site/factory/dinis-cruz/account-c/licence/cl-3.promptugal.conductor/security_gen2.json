@@ -29,5 +29,20 @@
   ],
   "cost": {
     "reviewer_tokens": "about 20k for both roles (own estimate)"
-  }
+  },
+  "follow_up": {
+    "checked_at": "2026-12-06T20:20Z",
+    "by": "cl-3.security-accountant@dinis gen 2",
+    "met": [
+      "Gen 1 key on record: supersedes entry in site/keys/cl-3.promptugal.conductor.json and retired copy site/keys/retired/cl-3.promptugal.conductor-gen1.json (ssh identical to the file as at 7e66372^); .twin note corrected (Site__Agent__Conductor 4180b29, signed by gen 2's key, verified).",
+      "credentials_used in setup.json (4180b29)."
+    ],
+    "guidance": [
+      "not_used says 'paid API keys': next edit, name them (AWS, OpenRouter, Mistral, gcloud, SG/Send) so the environment gap stays visible."
+    ],
+    "open": [
+      "Environment-level least access: with cl-3.maestro and Dinis."
+    ]
+  },
+  "result_after_follow_up": "conditions (only the environment-level item, which is not the agent's)"
 }
