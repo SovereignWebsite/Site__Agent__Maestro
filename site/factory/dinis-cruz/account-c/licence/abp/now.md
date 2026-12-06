@@ -7,6 +7,7 @@ Key: site/keys/cl-3.abp.json, signing sha256:6b1ac9a075a0ab6f.
 ## Open
 - instagram.c gen 2 (session_01Kw9UwB7YbTd4egUeGNpR1B): review once its files are pushed.
 - cl-3.crm.design-agencies: conditions open (see licence/cl-3.crm.design-agencies/abp.json); re-check when it reports fixes.
-- cl-3.promptugal.conductor gen 2 and cl-3.conductor gen 6: review when they ask.
+- cl-3.conductor gen 6: reviewed 19:55 UTC, conditions (role.md yes-gates), licence/cl-3.conductor/abp.json 5104b1a; re-check when it reports the fix.
+- cl-3.promptugal.conductor gen 2: review when it asks.
 
 Cost: no paid tools; context low at set-up.
