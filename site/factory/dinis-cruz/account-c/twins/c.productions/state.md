@@ -4,6 +4,7 @@ _Written by cl-3.maestro for c.productions gen 4 (session_01Kw9UwFKKcjpnjowyxD9J
 
 - **Session:** https://claude.ai/code/session_01Kw9UwFKKcjpnjowyxD9JQD (gen 4, from 23:12 UTC 5 Dec). Key published in Site__Agent__Studio dev 376f5b2 (signing sha256:b9ff656266792023), not here.
 - **Doing:** nothing active; waiting to be woken.
+- **Factory numbers (Site__Factory requests/, read 13:10 UTC 6 Dec):** F-0017 Newsreel No. 1 (PrompTugal); F-0018 Data centres film 1; F-0019 Data centres film 2 (Gen Z); F-0020 Not one frame. Phase 1 Asked in the Factory; delivery repositories on Dinis's yes per repository.
 - **Films and Factory phase:**
   - Package (releases blocked on a tag push and delivery repositories): Newsreel No. 1; Data centres 1; Data centres 2 (Gen Z); Not one frame.
   - Check, waiting Sign-off: Higgsfield showreel v0.6.
