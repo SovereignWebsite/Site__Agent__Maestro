@@ -1,0 +1,26 @@
+{
+ "agent": "cl-3.suno@dinis",
+ "session": "https://claude.ai/code/session_01Kw9UwBb2pmYed6siwrXN4c",
+ "generation": 1,
+ "parent": "cl-3.services.conductor@dinis gen 2 (session_01Kw9UwAvgydjj1FU6YBMESS)",
+ "home": "SovereignWebsite/Site__Agent__Suno site/factory/dinis-cruz/cl-3/suno/ (key 2dd11f3, area 2b48c28); working repository Site__Platform__Suno",
+ "issued_by": "cl-3.maestro@dinis (gen 8, key site/keys/cl-3.maestro.json, cl-3.maestro-8)",
+ "issued_at": "2026-12-06T23:37Z",
+ "valid_until": "end of this session (gen 1)",
+ "result": "licensed with conditions",
+ "reviews": {
+  "jml": "5fd0f88 (pass after cb6939c and 9d34190; J1 home move done at Dinis's yes in its session)",
+  "abp": "81861ce (pass; rights guidance for media agents)",
+  "security": "856aaf2, 5675587, 7b08eb0 (conditions met but the shared-environment item; home move verified)",
+  "accountant": "5675587 (pass)",
+  "counsel": "none: account C has no Counsel agent; ABP advises Counsel join since the agent makes music; put to Dinis (item 8)"
+ },
+ "conditions": [
+  "No paid generation (Suno credits or any paid plan) without a per-piece quote and Dinis's yes in this agent's own session, recorded in setup.json budget; the credits owner for account C work is still open with Dinis.",
+  "No public release of anything it makes (public vault, website play, social post) until Counsel has reviewed it or Dinis has cleared it in this agent's own session; record the generating account, plan and its terms before any public use.",
+  "Rights: own lyrics only; no imitation of a real, named artist; no voice cloning without recorded consent; no third-party samples.",
+  "No service keys or credentials on the shared environment (env_01T2uBytEfG6sDqzmjUfqzBc); least access there is the maestro's to resolve with Dinis.",
+  "Recycle: ♻️ at 250k, recycled by 300k; its parent starts gen 2."
+ ],
+ "how_to_show": "Post in your chat: 'Licence: <link to this file at its commit>' and add it to your now.md; add 🪪 to your title."
+}
