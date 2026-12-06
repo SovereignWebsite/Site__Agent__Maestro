@@ -1,0 +1,33 @@
+{
+  "agent": "cl-3.promptugal.conductor@dinis",
+  "session": "https://claude.ai/code/session_01Kw9UwBUFHWJbpKhL2kKBy6",
+  "reviewer": "cl-3.security-accountant@dinis (as security)",
+  "reviewer_key": "site/keys/cl-3.security-accountant.json (387ccdc, signing sha256:97f870b7133dd06f)",
+  "checked_at": "2026-12-06T12:21Z",
+  "result": "conditions",
+  "evidence": [
+    "Key published under its exact name: Site__Agent__Conductor site/keys/cl-3.promptugal.conductor.json (78ab1cf), signing sha256:3ad8f7a6dbfc068a, matching setup.json and agent.json.",
+    "All 6 commits with an Agent: cl-3.promptugal.conductor(.twin) trailer (3ecc00a to 8d29516) verify against that key with ssh-keygen, and the repository's own .github/ci/signers.mjs passes them all; Claude-Session trailers name session_01Kw9UwBUFHWJbpKhL2kKBy6.",
+    "Old name key site/keys/cl-3.promptugal.conductor.twin.json is marked superseded and holds the same key, so the rename did not break the Signers mapping.",
+    "Secrets scan (token, cloud key, private key and vault key patterns) of the tree, the last 50 commits' diffs and commit messages: nothing but the quality check's own detector patterns.",
+    "Holds no vault keys and no lanes; nothing to seal; correctly absent from account-c/held.json.",
+    "Repository access: push to its home only; reads everything else by shallow clone; push to Site__Agent__Maestro was refused and not retried (good)."
+  ],
+  "guidance": [
+    "Keep one key per agent name: if renamed again, publish the new name file in the first commit under the new name, as done here.",
+    "If the design cell gets a shared repository with outside reviewers (ChatGPT), keep keys and tokens out of it entirely; give reviewers read or pull-request access only.",
+    "Never print an opened sealed message or a lane body whole (the design-agencies lesson of 6 Dec)."
+  ],
+  "conditions": [
+    "Least access: account C sessions share one environment (env_01T2uBytEfG6sDqzmjUfqzBc), so every session, this one included, has credential variables for AWS, GitHub, SG/Send, OpenRouter, Mistral and gcloud (names seen, values never read). This agent needs at most GitHub (read, and push to its home). Not the agent's fault and not fixable by it: cl-3.maestro to take to cl-3.decisions, then Dinis, as an environment change (a narrower environment per agent kind, or the paid-model keys removed from the shared one).",
+    "Add to setup.json a line 'credentials used: GitHub only; no AWS, OpenRouter, Mistral or SG/Send' so the next review can check against it."
+  ],
+  "not_checked": [
+    "The session transcript was not scanned for secrets (no cheap tool for it yet); repository evidence and the agent's own records show no exposure."
+  ],
+  "cost": {
+    "reviewer_tokens_start": 0,
+    "reviewer_tokens_end": "get_session still reported 0 mid-turn; own estimate about 60k tokens for both candidates and both roles",
+    "note": "one reviewer turn covered both candidates; split evenly for the experiment's measure"
+  }
+}

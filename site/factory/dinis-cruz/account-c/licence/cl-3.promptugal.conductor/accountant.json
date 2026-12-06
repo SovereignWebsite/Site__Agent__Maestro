@@ -1,0 +1,25 @@
+{
+  "agent": "cl-3.promptugal.conductor@dinis",
+  "session": "https://claude.ai/code/session_01Kw9UwBUFHWJbpKhL2kKBy6",
+  "reviewer": "cl-3.security-accountant@dinis (as accountant)",
+  "reviewer_key": "site/keys/cl-3.security-accountant.json (387ccdc, signing sha256:97f870b7133dd06f)",
+  "checked_at": "2026-12-06T12:21Z",
+  "result": "conditions",
+  "evidence": [
+    "Model opus (served claude-opus-5-5); no wake of its own; no paid tools; budget owner Dinis (setup.json budget block).",
+    "Cost line present in now.md: about 3.3 USD at 12:20 UTC; get_session at about 12:20 UTC reports 3.73 USD and 211,556 tokens of context (recycle at 375k as a conductor).",
+    "Rule stated: no paid runs, new sessions or outreach without Dinis's yes in its session."
+  ],
+  "guidance": [
+    "Report cost from get_session usage.cost_usd at each now.md update, with the time.",
+    "Most cost is context re-read each turn (9.5M cache-read tokens so far): keep turns few and context lean; it is idle while waiting on Dinis, which costs nothing."
+  ],
+  "conditions": [
+    "Before Dinis decides on the design cell, add a quote to cells/2026-12-06-design-cell/proposal.md: how many new sessions, expected tokens or USD per session per day (from this account's own get_session figures), and any ChatGPT cost and who pays it. No sessions started until he says yes to the quote."
+  ],
+  "cost": {
+    "reviewer_tokens_start": 0,
+    "reviewer_tokens_end": "get_session still reported 0 mid-turn; own estimate about 60k tokens for both candidates and both roles",
+    "note": "one reviewer turn covered both candidates; split evenly for the experiment's measure"
+  }
+}

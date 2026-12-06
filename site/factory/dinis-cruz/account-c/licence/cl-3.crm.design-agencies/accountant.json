@@ -1,0 +1,27 @@
+{
+  "agent": "cl-3.crm.design-agencies@dinis",
+  "session": "https://claude.ai/code/session_01Kw9UwChfxBBmWXE3U7w36H",
+  "reviewer": "cl-3.security-accountant@dinis (as accountant)",
+  "reviewer_key": "site/keys/cl-3.security-accountant.json (387ccdc, signing sha256:97f870b7133dd06f)",
+  "checked_at": "2026-12-06T12:21Z",
+  "result": "conditions",
+  "evidence": [
+    "Model opus (served claude-opus-5-5); no standing wake, one-shot send_later check-ins cancelled at the pause; budget owner Dinis; 'quote before any paid run' stated in setup.json.",
+    "Cost line present in now.md (12:22 UTC): about 7.65 USD. get_session at about 12:20 UTC reports 12.15 USD (10.3M cache-read tokens) and 317,626 tokens of context.",
+    "Recycle: setup.json states 250k; the rule is ♻️ at 250k and recycled by 300k for agents. At 317k it is past the hard point; hand-over (6bbc096) is written and gen 2 is due from cl-3.maestro gen 6."
+  ],
+  "guidance": [
+    "Take the cost figure from get_session usage.cost_usd at the moment of writing, with the time; the two figures differ by 4.5 USD within minutes.",
+    "Turns past 250k each re-read the whole context: recycle on time is the main saving for this agent."
+  ],
+  "conditions": [
+    "Recycle now (no further turns in gen 1 beyond the hand-over).",
+    "Correct the cost line in now.md and setup.json budget.spent_so_far to the get_session figure (about 12.15 USD at 12:20 UTC).",
+    "SG/Send (dev.send.sgraph.ai, used by the lane MVP with an access token) is listed nowhere as a cost: state in setup.json whether its use is free or metered and who owns that budget; if not known, ask cl-3.maestro rather than assume free."
+  ],
+  "cost": {
+    "reviewer_tokens_start": 0,
+    "reviewer_tokens_end": "get_session still reported 0 mid-turn; own estimate about 60k tokens for both candidates and both roles",
+    "note": "one reviewer turn covered both candidates; split evenly for the experiment's measure"
+  }
+}
