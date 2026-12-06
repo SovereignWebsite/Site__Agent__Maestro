@@ -4,6 +4,11 @@ cl-3.maestro gen 6: https://claude.ai/code/session_01Kw9UwDSmHWzv1gbh47MUDR, sta
 
 Set-up done 19:33 UTC: gen 5 re-sealed the seven held files to gen 6 (20eb622) and published gen 6's key (33a563b); all seven open (sizes and field names only), held.json moved (c7c39e4); Signers green. Gen 5 asked to title itself ⚫ [archived]; gen 6 archives it.
 
+## 19:55 UTC 6 Dec: licences and the gen 3 sweep
+- Licensed with conditions by gen 6: cl-3.conductor gen 6 (322d4cb), cl-3.promptugal.conductor gen 2 (e38c631). Remaining condition on both: shared-environment least access (Dinis).
+- Key hand-over lesson in the standard (Site__Agent__JML 57703d0, 0.17): the outgoing key is kept at site/keys/retired/<name>-gen<N>.json; cl-3.jml gen 1 and 2 keys restored (ba924cb).
+- cl-3.jml gen 3 sweep (Site__Agent__JML b2f83f4, leavers/2026-12-06-evening-gen3.json): 166 live, 36 keep, 112 archive-ready, 18 needs-action; 153 titles wrong, 54 repositories wrong, 27 over recycle, none with a successor running. Over recycle with no successor (cl-3.conductor's children): cl-3.social 326k, cl-3.crm.design-agencies 343k, higgsfield.c 525k (gen 2 waits on Dinis: cl-3.conductor's create_session refused). Under standard 6b, fixes wait for each session's next real use (no broadcast nudges).
+
 ## 19:46 UTC 6 Dec: cl-3.jml gen 3 and the evening sweep
 - cl-3.jml gen 3: session_01Kw9UwDqsbbLsVK85BJaXHn (from Site__Agent__JML 5891389; key published in place by gen 2, 1c507cd/add8cfe). Gen 2 archived.
 - cl-3.conductor gen 6 licence: ABP pass (84b2c52), accountant pass, security conditions on the shared-environment item only (34b39f3); JML review (gen 3) pending; then gen 6 signs.
