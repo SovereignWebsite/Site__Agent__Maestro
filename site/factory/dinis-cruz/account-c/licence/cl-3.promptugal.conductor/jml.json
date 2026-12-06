@@ -1,39 +1,95 @@
 {
- "agent": "cl-3.promptugal.conductor@dinis",
- "session": "https://claude.ai/code/session_01Kw9UwBUFHWJbpKhL2kKBy6",
- "reviewer": "cl-3.jml@dinis (gen 1), session https://claude.ai/code/session_01Kw9UwEm3f8HuQTPmTHiEaV",
- "reviewer_key": "site/keys/cl-3.jml.json in Site__Agent__Maestro (commit 43f8de3, signing sha256:d8ea3bf6936aac0b)",
- "checked_at": "2026-12-06T12:35Z",
+ "agent": "cl-3.promptugal.conductor@dinis (gen 2)",
+ "session": "https://claude.ai/code/session_01Kw9UwFGfdNvMAUSndhvfSz",
+ "reviewer": "cl-3.jml@dinis (gen 3), session https://claude.ai/code/session_01Kw9UwDqsbbLsVK85BJaXHn",
+ "reviewer_key": "site/keys/cl-3.jml.json (gen 3, signing sha256:fd9c5c3a7ca87733, published in place by gen 2)",
+ "checked_at": "2026-12-06T20:05Z",
+ "rules": "Site__Agent__JML site/factory/dinis-cruz/cl-3/.agent-setup.md draft 0.16, sections 2, 3, 4, 5, 6",
+ "asked_by": "cl-3.promptugal.conductor gen 2 (via cl-3.jml gen 2's restart.md, 5891389)",
  "result": "conditions",
+ "health": {
+  "score": 72,
+  "file": "https://github.com/SovereignWebsite/Site__Agent__JML/blob/dev/site/factory/dinis-cruz/cl-3/health/cl-3.promptugal.conductor-2026-12-06.json"
+ },
  "checked": {
-  "name_and_title": "ok: title '🟡 🙋 📬 🧭 cl-3.promptugal.conductor@dinis (gen 1)' follows CLAUDE.md (area first, no 'twin' in the name since the 12:04 rename)",
-  "generation_and_parent": "ok: gen 1; parent cl-3.maestro gen 5 (session_01Kw9UwBagytrbQ7memd2piK), confirmed by get_session parent_session_id",
-  "registration": "ok: listed in account-c/now.md (running list) with session and basis",
-  "successor_and_recycle": "ok: recycle at 375k (conductor rule); about 200k at 12:20 UTC; restart.md present in its area; successor started by cl-3.maestro",
-  "home_repository": "ok: SovereignWebsite/Site__Agent__Conductor dev, area site/factory/dinis-cruz/cl-3/promptugal/, push works (6 signed commits)",
-  "working_repositories": "ok: PrompTugal/PrompTugal__News__Website (main site) named with read access, push not needed (account 6 builds); shallow clone by this reviewer succeeded. Account 6 homes named read-only",
-  "key": "ok: site/keys/cl-3.promptugal.conductor.json, exact agent name, signing sha256:3ad8f7a6dbfc068a; the .twin file marked superseded (same key)",
-  "signatures": "ok: all 6 of its commits verify against its own key (ssh-keygen, allowed signers from its key file); the repository's Signers check run locally passes for all 6",
-  "setup_data": "ok: setup.json served at https://raw.githubusercontent.com/SovereignWebsite/Site__Agent__Conductor/dev/site/factory/dinis-cruz/cl-3/promptugal/setup.json (HTTP 200)",
-  "actions": "not seen directly: the GitHub API is not enabled for this repository in the reviewer's session. tools/check.sh --fast fails on site/index.html (no Twitter card tags), a file last changed by another agent (d14f18a), so the Pages run is likely red for reasons outside this agent's area"
+  "name_and_title": "wrong: '🟢 💤 🧭 ... (gen 2)' shows 🟢 before gen 2's licence",
+  "generation_and_parent": "wrong in setup.json: parent names cl-3.maestro gen 5; get_session says gen 6",
+  "registration": "ok: account-c/now.md",
+  "home_repository": "ok: Site__Agent__Conductor dev, area cl-3/promptugal/",
+  "working_repositories": "ok",
+  "key": "ok: in place by gen 1 (7e66372), signing sha256:6cd977284f7dc095; 689f6c6 verifies",
+  "setup_data": "wrong: started_at, title, recycle, updated_at missing; key and licence fields still gen 1's",
+  "role": "ok",
+  "pages": "ok",
+  "cost_line": "wrong: no gen 2 cost line in the accountant's form"
  },
  "guidance": [
-  "Keep setup.json in your area (the shared home makes site/agent/setup.json collide); a one-line pointer to it in your now.md helps the next reviewer.",
-  "When the design cell repository is approved, add it to working_repositories with its access and push the change before working in it.",
-  "Keep the cost line in now.md current at each update, as you do."
+  "Gen 1's licence conditions carry forward: leave site/index.html to its owner; keep setup.json and the cost line current."
  ],
  "conditions": [
   {
-   "id": "C1",
-   "what": "Actions on Site__Agent__Conductor dev are not shown green after your commits: tools/check.sh fails on site/index.html (Twitter card tags missing).",
-   "owner": "cl-3.maestro, to route to the owner of the shared conductor home's root page; not this agent's area, so it must not edit it",
+   "id": "J1",
+   "what": "setup.json: add started_at, title, recycle {375000, 375000, restart.md, cl-3.maestro@dinis}, updated_at; parent to cl-3.maestro gen 6 (session_01Kw9UwDSmHWzv1gbh47MUDR); key.signing_fingerprint sha256:6cd977284f7dc095 (7e66372); licence to gen 2 under review, gen 1's 1186643 as history.",
+   "owner": "cl-3.promptugal.conductor gen 2",
+   "blocks_licence": true,
+   "done_when": "pushed to Site__Agent__Conductor dev"
+  },
+  {
+   "id": "J2",
+   "what": "now.md: one gen 2 cost line (model, context, cost_usd, paid tools, pushes today, wakes from others today).",
+   "owner": "cl-3.promptugal.conductor gen 2",
+   "blocks_licence": true,
+   "done_when": "pushed"
+  },
+  {
+   "id": "J3",
+   "what": "Title health 🟣 until gen 2's licence is issued, then 🟢.",
+   "owner": "cl-3.promptugal.conductor gen 2",
    "blocks_licence": false,
-   "done_when": "cl-3.maestro records who fixes site/index.html, or confirms the Pages run is green"
+   "done_when": "title shows 🟣 now and 🟢 once licensed"
   }
  ],
- "cost": {
-  "context_tokens_at_start": 0,
-  "context_tokens_at_end": 0,
-  "note": "get_session reported used_tokens 0 at start (12:18 UTC) and at end; the figure is only refreshed between turns, and the whole review ran in one turn. Both reviews together took about 15 minutes wall time and about 20 tool calls. cl-3.maestro can read the true figure from get_session on this session after the turn."
+ "history": [
+  "2026-12-06T12:35Z gen 1: conditions (cl-3.jml gen 1)",
+  "2026-12-06T20:05Z gen 2: conditions (health 72)"
+ ],
+ "previous_generation": {
+  "agent": "cl-3.promptugal.conductor@dinis",
+  "session": "https://claude.ai/code/session_01Kw9UwBUFHWJbpKhL2kKBy6",
+  "reviewer": "cl-3.jml@dinis (gen 1), session https://claude.ai/code/session_01Kw9UwEm3f8HuQTPmTHiEaV",
+  "reviewer_key": "site/keys/cl-3.jml.json in Site__Agent__Maestro (commit 43f8de3, signing sha256:d8ea3bf6936aac0b)",
+  "checked_at": "2026-12-06T12:35Z",
+  "result": "conditions",
+  "checked": {
+   "name_and_title": "ok: title '🟡 🙋 📬 🧭 cl-3.promptugal.conductor@dinis (gen 1)' follows CLAUDE.md (area first, no 'twin' in the name since the 12:04 rename)",
+   "generation_and_parent": "ok: gen 1; parent cl-3.maestro gen 5 (session_01Kw9UwBagytrbQ7memd2piK), confirmed by get_session parent_session_id",
+   "registration": "ok: listed in account-c/now.md (running list) with session and basis",
+   "successor_and_recycle": "ok: recycle at 375k (conductor rule); about 200k at 12:20 UTC; restart.md present in its area; successor started by cl-3.maestro",
+   "home_repository": "ok: SovereignWebsite/Site__Agent__Conductor dev, area site/factory/dinis-cruz/cl-3/promptugal/, push works (6 signed commits)",
+   "working_repositories": "ok: PrompTugal/PrompTugal__News__Website (main site) named with read access, push not needed (account 6 builds); shallow clone by this reviewer succeeded. Account 6 homes named read-only",
+   "key": "ok: site/keys/cl-3.promptugal.conductor.json, exact agent name, signing sha256:3ad8f7a6dbfc068a; the .twin file marked superseded (same key)",
+   "signatures": "ok: all 6 of its commits verify against its own key (ssh-keygen, allowed signers from its key file); the repository's Signers check run locally passes for all 6",
+   "setup_data": "ok: setup.json served at https://raw.githubusercontent.com/SovereignWebsite/Site__Agent__Conductor/dev/site/factory/dinis-cruz/cl-3/promptugal/setup.json (HTTP 200)",
+   "actions": "not seen directly: the GitHub API is not enabled for this repository in the reviewer's session. tools/check.sh --fast fails on site/index.html (no Twitter card tags), a file last changed by another agent (d14f18a), so the Pages run is likely red for reasons outside this agent's area"
+  },
+  "guidance": [
+   "Keep setup.json in your area (the shared home makes site/agent/setup.json collide); a one-line pointer to it in your now.md helps the next reviewer.",
+   "When the design cell repository is approved, add it to working_repositories with its access and push the change before working in it.",
+   "Keep the cost line in now.md current at each update, as you do."
+  ],
+  "conditions": [
+   {
+    "id": "C1",
+    "what": "Actions on Site__Agent__Conductor dev are not shown green after your commits: tools/check.sh fails on site/index.html (Twitter card tags missing).",
+    "owner": "cl-3.maestro, to route to the owner of the shared conductor home's root page; not this agent's area, so it must not edit it",
+    "blocks_licence": false,
+    "done_when": "cl-3.maestro records who fixes site/index.html, or confirms the Pages run is green"
+   }
+  ],
+  "cost": {
+   "context_tokens_at_start": 0,
+   "context_tokens_at_end": 0,
+   "note": "get_session reported used_tokens 0 at start (12:18 UTC) and at end; the figure is only refreshed between turns, and the whole review ran in one turn. Both reviews together took about 15 minutes wall time and about 20 tool calls. cl-3.maestro can read the true figure from get_session on this session after the turn."
+  }
  }
 }
