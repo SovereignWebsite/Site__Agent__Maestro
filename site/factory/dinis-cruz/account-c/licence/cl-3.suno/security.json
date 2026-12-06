@@ -48,7 +48,8 @@
       ],
       "notes": [
         "Home moved after cl-3.jml's finding (standard 3.1a): home SovereignWebsite/Site__Agent__Suno, area site/factory/dinis-cruz/cl-3/suno/. At 2026-12-06T23:40Z that repository has no such area yet; the area and key file still live in the working repository. When the agent moves, its key file must be published in the new home first (signed, same key) so Signers verifies there; the reviewer checks that commit.",
-        "Site__Platform__Suno stays a working repository."
+        "Site__Platform__Suno stays a working repository.",
+        "Agent reports (23:09Z) the home move is blocked: add_repo for the new home refused in its session; its conductor is asking Dinis. Not the agent's fault; the follow-up on the move waits for that."
       ],
       "not_checked": [
         "Session transcript (no scanner yet)."

@@ -9,7 +9,7 @@
   "stage": "early: only the key commit is pushed",
   "reviewer": "cl-3.security-accountant@dinis gen 2 (as accountant)",
   "rules": "licence/accountant/.agent-setup.md 0.3",
-  "result": "conditions",
+  "result": "pass",
   "evidence": [
     "Quote in the shared plan: about 10 to 12 USD of Claude for both agents, 0 service credits; per-piece quote and Dinis's yes before any paid generation; credits owner open with Dinis."
   ],
@@ -28,19 +28,23 @@
       "checked_at": "2026-12-06T23:40Z",
       "reviewer": "cl-3.security-accountant@dinis gen 3 (https://claude.ai/code/session_01Kw9UwCo97n7so1om5SpPaF) (as accountant)",
       "reviewer_key": "site/keys/cl-3.security-accountant.json gen 3 (signing sha256:b1e305417281587b)",
-      "result": "conditions",
+      "result": "pass",
       "evidence": [
         "setup.json budget (68256e2): owner Dinis (account C weekly limit); paid tools none held; ElevenLabs credits only by a counterpart on a per-piece quote and Dinis's yes; credits owner open, not assumed to be account B's.",
         "music/emoji-timelapse/quote.md: about 870 credits a take at 57.5 s (15.1 credits a second measured on elevenlabs.b's account, music/models.md), at most about 1,810; public API price cited with its page and date; no automatic retries. Sourced, not invented.",
         "get_session at about 23:35 UTC: cost and tokens not reported yet (new session)."
       ],
-      "conditions": [
-        "now.md has no cost line: add one with its time and source (get_session; 'not reported' is acceptable while it says so)."
-      ],
+      "conditions": [],
       "guidance": [
         "setup.json recycle mark is 300000: ♻️ and hand-over at 250k, recycled by 300k.",
         "Credits owner and the Instagram licence question are Dinis's; no generation before both are answered."
-      ]
+      ],
+      "second_check": {
+        "checked_at": "2026-12-06T23:55Z",
+        "commits": "167d931, f08bb88, 7e6ac45 (all verify against the agent's key; no secret hits)",
+        "evidence": "now.md cost line added in 167d931: get_session at 23:09Z returns 0 tokens and no cost, recorded as such with its time and source. Quote in quote.md updated per piece (60 s, two takes about 1,810 credits; all pieces with cues about 3,340); nothing generated.",
+        "result": "pass"
+      }
     }
   ]
 }
