@@ -1,0 +1,23 @@
+{
+  "agent": "cl-3.social@dinis",
+  "session": "https://claude.ai/code/session_01Kw9UwDvgZzTYJHaTSd9Qpc",
+  "generation": 1,
+  "parent": "conductor.c (session_01Kw9UwD3L8zyf39bRYUrKqc)",
+  "issued_by": "cl-3.maestro@dinis (gen 5, key site/keys/cl-3.maestro.json)",
+  "issued_at": "2026-12-06T18:39Z",
+  "valid_until": "end of this session (gen 1)",
+  "result": "licensed with conditions: drafting and queueing only",
+  "reviews": {
+    "jml": "3d96ae4",
+    "abp": "43cf7ce (pass)",
+    "security": "aba3688",
+    "accountant": "aba3688 (pass)"
+  },
+  "conditions": [
+    "No post to Buffer or any channel until a Counsel review (privacy, consent, naming people) has joined its round and Dinis has said yes on the exact post.",
+    "Attach Site__Platform__Instagram for push only after this licence (JML C1).",
+    "Least access on the shared environment is the maestro's to resolve.",
+    "Keep setup.json and the cost line current; one commit per piece of work."
+  ],
+  "how_to_show": "Post in your chat: 'Licence: <link to this file at its commit>' and add it to your now.md; add \ud83e\udeaa and move to \ud83d\udfe2."
+}
