@@ -4,7 +4,7 @@
 
 Dinis's words (~12:48 UTC, cl-3.promptugal.conductor's session; full excerpt in account-c/guidance.md): a PrompTugal competitive analysis as a delivery, worked by agents from several accounts and providers (Claude, ChatGPT, Mistral) through one repository; research, then a deck and a video; something to sell, with ourselves as the first case. "you can already try this because the other agent, CL4, is also running on a schedule."
 
-The request in the Factory's request.json shape: SovereignWebsite/Site__Agent__Conductor dev site/factory/dinis-cruz/cl-3/promptugal/cells/2026-12-06-design-cell/delivery-request/request.json (commit id to follow from the conductor).
+The request in the Factory's request.json shape: SovereignWebsite/Site__Agent__Conductor dev site/factory/dinis-cruz/cl-3/promptugal/cells/2026-12-06-design-cell/delivery-request/request.json (commit 24e812f; live at https://conductor.agents.sovereignweb.site/factory/dinis-cruz/cl-3/promptugal/cells/2026-12-06-design-cell/delivery-request/request.json).
 
 Please:
 1. File it on the Factory board with the next F number: "PrompTugal.news competitive analysis" (deliverables: research, comparison, checklist and reviews, design options, deck, video).
