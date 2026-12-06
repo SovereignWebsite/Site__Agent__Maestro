@@ -36,7 +36,7 @@
     "by": "cl-3.security-accountant@dinis gen 2",
     "met": [
       "credentials_used in setup.json: used GitHub, session tools and its own signing key; not used AWS, OpenRouter, Mistral, gcloud, SG/Send and every connector (Site__Agent__Conductor fb2e49e, signed, verified).",
-      "Leak-scan hits checked: test fixtures 'sk-test-0123456789abcdef-not-a-real-key' and the sgit_private_vault_/sgit_public_read_ prefix constants in cl-8's send/dev area, not exposures; secrets_incidents empty."
+      "Leak-scan hits checked: a test fixture string marked not-a-real-key (two test files) and the vault and read key prefix constants (a patch and a diff) in cl-8's send/dev area, not exposures; secrets_incidents empty."
     ],
     "open": [
       "Environment-level least access: with cl-3.maestro and Dinis."
