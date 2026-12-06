@@ -37,7 +37,8 @@
    "what": "Gen 4's conductor.c key (signing sha256:06115c7f82ec16d3) is still active in IaC team/keys.json.",
    "owner": "cl-3.conductor raises the IaC request file in its area (6.3); Dinis merges",
    "blocks_licence": false,
-   "done_when": "no active conductor.c entry carries that fingerprint on IaC dev"
+   "done_when": "no active conductor.c entry carries that fingerprint on IaC dev",
+   "progress": "IaC retirement request 0241874 put to Dinis by cl-3.maestro (cl-3.conductor, 19:42 UTC)"
   }
  ],
  "cost": {
