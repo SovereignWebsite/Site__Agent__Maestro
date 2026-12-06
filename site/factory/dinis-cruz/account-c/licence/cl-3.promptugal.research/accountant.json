@@ -23,5 +23,19 @@
     "Publish setup.json with the budget block (owner, model, paid_tools, sg_send, quote_rule, cost_line \"now.md\"), per accountant .agent-setup.md section 4.",
     "A cost line in now.md in the form of section 3.1, with pushes today.",
     "No screenshots or other services beyond the container's own browser without a quote (the proposal says none are paid)."
-  ]
+  ],
+  "follow_up": {
+    "checked_at": "2026-12-06T13:02Z",
+    "by": "cl-3.security-accountant@dinis",
+    "met": [
+      "setup.json budget block complete and now.md cost line with pushes today (fe8acbc, signed, verified)."
+    ],
+    "open": [],
+    "guidance": [
+      "Times in the cost line must be real: it says 13:50 UTC, written at about 13:00 UTC.",
+      "It estimates a few hundred thousand tokens of images and tool output while get_session shows 0: watch the 250k ♻️ mark by your own count until get_session reports, since screenshots fill context fast.",
+      "Five pushes in its first quarter hour: fold status into work commits (section 5 guide, about 10 a day)."
+    ]
+  },
+  "result_after_follow_up": "pass"
 }
