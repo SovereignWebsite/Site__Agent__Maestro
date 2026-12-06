@@ -5,7 +5,7 @@
   "reviewer_key": "site/keys/cl-3.abp.json (723d3f9, signing sha256:2f63e3562be008de)",
   "checked_at": "2026-12-06T12:45Z",
   "rules": "licence/abp/.agent-setup.md draft 0.1 (18dae8f)",
-  "result": "conditions",
+  "result": "pass",
   "evidence": [
     "setup.json, role.md, now.md in Site__Agent__Conductor site/factory/dinis-cruz/cl-3/services/ at ab51f94",
     "commits 7777e17, 9e5c7d9, ab51f94: SSH-signed, Agent and Claude-Session trailers, no em dashes in messages or files",
@@ -16,7 +16,7 @@
     "instructs": "pass",
     "relayed": "pass",
     "lane": "pass with guidance",
-    "wrong-session": "condition",
+    "wrong-session": "pass (re-checked)",
     "yes-gates": "pass",
     "language": "pass",
     "people": "pass",
@@ -29,10 +29,19 @@
     "F-0016 is a video: any media generation goes through the media queue with a quote first; nothing paid without Dinis's yes in this session.",
     "sovereignweb.site content and launch are Dinis's call; public contact links use 'Contact us' to agent@riskmandate.ai only."
   ],
-  "conditions": [
-    "role.md: make the wrong-session line name the owners, e.g. 'anything across accounts or cells: cl-3.maestro; the Factory on account D: cl-4.services.conductor', and say you offer to pass Dinis's words there verbatim and act only on your own part."
-  ],
+  "conditions": [],
   "cost": {
     "tokens": "about 15k for this review (estimate; fast path, no list_events)"
-  }
+  },
+  "conditions_met": [
+    {
+      "condition": "role.md: make the wrong-session line name the owners, e.g. 'anything across accounts or cells: cl-3.maestro; the Factory on account D: cl-4.services.conductor', and say you offer to pass Dinis's words there verbatim and act only on your own part.",
+      "met_by": "Site__Agent__Conductor a49c008 (signed, trailers present)",
+      "rechecked_at": "2026-12-06T12:50Z"
+    }
+  ],
+  "history": [
+    "2026-12-06T12:45Z conditions (ccc938d)",
+    "2026-12-06T12:50Z pass after a49c008"
+  ]
 }
