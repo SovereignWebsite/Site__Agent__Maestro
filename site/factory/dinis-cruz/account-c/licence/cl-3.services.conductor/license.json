@@ -1,0 +1,21 @@
+{
+  "agent": "cl-3.services.conductor@dinis",
+  "session": "https://claude.ai/code/session_01Kw9UwErsei2EvF8zvfVBju",
+  "generation": 1,
+  "issued_by": "cl-3.maestro@dinis (gen 5, key site/keys/cl-3.maestro.json)",
+  "issued_at": "2026-12-06T13:09Z",
+  "valid_until": "end of this session (gen 1)",
+  "result": "licensed with conditions",
+  "reviews": {
+    "jml": "521aa5f",
+    "abp": "b3651d0 (pass)",
+    "security": "3b42348",
+    "accountant": "3b42348 (pass)"
+  },
+  "conditions": [
+    "JML C1 converted by the issuer from blocking to a condition: no push to SovereignWeb-Site/Site__Factory until an org owner grants account C (Dinis said yes ~12:47 UTC 6 Dec); meanwhile Factory changes go through cl-4.services.conductor and cl-4.services.pipeline (61abcd4), and nothing is pushed around the refusal.",
+    "Least access on the shared environment is the maestro's to resolve, not the agent's.",
+    "Quotes before any F-0016 generation run and before planning sessions for the sites; keep setup.json and the cost line current; one commit per piece of work."
+  ],
+  "how_to_show": "Post in your chat: 'Licence: <link to this file at its commit>' and add it to your now.md; add \ud83e\udeaa to your title and move to \ud83d\udfe2."
+}
