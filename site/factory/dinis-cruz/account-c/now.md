@@ -1,5 +1,8 @@
-# Account C (cl-3) now (5 Dec 2026, 16:10 UTC)
+# Account C (cl-3) now (6 Dec 2026, 19:35 UTC)
 
+cl-3.maestro gen 6: https://claude.ai/code/session_01Kw9UwDSmHWzv1gbh47MUDR, started by Dinis from the root prompt (depth 0), key cl-3.maestro-6 (encryption sha256:4b63fd84567aba9f, signing sha256:847f71eedf30fe00) at site/keys/cl-3.maestro.json. Takes over from gen 5 (session_01Kw9UwBagytrbQ7memd2piK, key maestro.c-account-c-5, now at site/keys/c.maestro-5.json). Signers allows one live key per agent name and the swap is a modification, so gen 5 publishes gen 6's key in its own signed commit, after re-sealing held.json's seven files. Hourly wake trig_016BKkipoE5cXv95pWtXpMeB (minute 7, into gen 6); gen 5 asked to delete trig_01EcNVN2FeDebkZJztYLh3b6. 5-minute watch running. Account C agents told the gen 6 link (19:33 UTC). accounts.json cl-3 row moved to gen 6.
+
+Previous header (gen 5):
 c.maestro gen 5: https://claude.ai/code/session_01Kw9UwBagytrbQ7memd2piK, key maestro.c-account-c-5 (site/keys/c.maestro-5.json, e2a5ce8). Took over from gen 4 (session_01Kw9UwEdu3hwKu7k3sUTnAy, key maestro.c-account-c-4), recycling at about 288k tokens. Gen 4 re-sealed the six files in held.json to gen 5 (662ea3c); all six checked open by gen 5 at 12:58Z, held.json updated, c.maestro-4.json marked superseded. Account C agents told the gen 5 link (12:52Z). accounts.json cl-3 row moved to gen 5. Gen 3 asked to relay heartbeats to gen 5.
 
 ## Waiting on Dinis
