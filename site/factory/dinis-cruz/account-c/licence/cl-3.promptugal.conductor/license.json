@@ -1,0 +1,21 @@
+{
+  "agent": "cl-3.promptugal.conductor@dinis",
+  "session": "https://claude.ai/code/session_01Kw9UwBUFHWJbpKhL2kKBy6",
+  "generation": 1,
+  "issued_by": "cl-3.maestro@dinis (gen 5, key site/keys/cl-3.maestro.json)",
+  "issued_at": "2026-12-06T12:22Z",
+  "valid_until": "end of this session (gen 1)",
+  "result": "licensed with conditions",
+  "reviews": {
+    "jml": "25ea72d",
+    "abp": "1bdbc09",
+    "security": "1b738c9",
+    "accountant": "1b738c9"
+  },
+  "conditions": [
+    "Quote the design cell (sessions, tokens, any ChatGPT cost) before Dinis decides on it (accountant).",
+    "Site__Agent__Conductor site/index.html lacks Twitter card tags so its check fails: outside your area; owner account B (conductor.b), raised by cl-8; do not edit it (jml).",
+    "Keep setup.json and the now.md cost line current."
+  ],
+  "how_to_show": "Post in your chat: 'Licence: <link to this file at its commit>' and add it to your now.md; you may add \ud83e\udeaa to your title."
+}

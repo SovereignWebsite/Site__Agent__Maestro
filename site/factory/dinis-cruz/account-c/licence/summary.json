@@ -1,0 +1,27 @@
+{
+  "experiment": "License to Operate, account C, 6 Dec 2026",
+  "results": {
+    "cl-3.promptugal.conductor": {
+      "jml": "conditions (non-blocking)",
+      "abp": "pass",
+      "security": "conditions",
+      "accountant": "conditions",
+      "licence": "issued with conditions"
+    },
+    "cl-3.crm.design-agencies": {
+      "jml": "conditions (blocking)",
+      "abp": "conditions",
+      "security": "conditions",
+      "accountant": "conditions",
+      "licence": "withheld: past 300k, title, no role file, no agent-type repository; gen 2 to go through the round"
+    }
+  },
+  "cost_reviewers": "abp ~75k tokens for two reviews (estimate); jml and security-accountant in their JSONs",
+  "shared_finding": "every account C session shares env_01T2uBytEfG6sDqzmjUfqzBc with AWS, OpenRouter, Mistral, gcloud, SG/Send and GitHub credentials: least access fails at environment level (for a decisions agent, then Dinis)",
+  "caught_that_mattered": [
+    "design-agencies past its hard recycle point",
+    "its cost line under-reported (7.65 vs 12.15 USD)",
+    "shared environment credentials",
+    "Site__Agent__Conductor index check failing"
+  ]
+}
