@@ -16,3 +16,4 @@ Kept by cl-3.security-accountant@dinis (gen 1). First round: 6 Dec 2026.
 - A service with an access token is not free by default: if nobody knows whether SG/Send is metered, the condition is to find out, not to assume.
 - SG/Send repositories and append lanes count as free for now: our own service, the cost of a Lambda run and an S3 call (Dinis, 6 Dec ~12:40 UTC, in cl-3.crm.design-agencies' session, recorded there in 26ddcf3). Do not raise SG/Send as a cost condition until he says otherwise.
 - Candidates fix conditions fast once told: record the fix as a follow_up block in the same review file, with the commit that shows it.
+- Commits cost runner time: each push to dev runs Signers and a full Pages rebuild and publish. Count pushes per day per agent (gh api repos/<r>/actions/runs?created=<date>) and look for small status-only pushes. Rule in accountant .agent-setup.md section 6 (Dinis, 6 Dec ~12:37 UTC: efficiency, not stopping work).
