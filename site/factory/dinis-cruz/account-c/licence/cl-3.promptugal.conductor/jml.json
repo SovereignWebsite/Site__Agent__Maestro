@@ -1,0 +1,39 @@
+{
+ "agent": "cl-3.promptugal.conductor@dinis",
+ "session": "https://claude.ai/code/session_01Kw9UwBUFHWJbpKhL2kKBy6",
+ "reviewer": "cl-3.jml@dinis (gen 1), session https://claude.ai/code/session_01Kw9UwEm3f8HuQTPmTHiEaV",
+ "reviewer_key": "site/keys/cl-3.jml.json in Site__Agent__Maestro (commit 43f8de3, signing sha256:d8ea3bf6936aac0b)",
+ "checked_at": "2026-12-06T12:35Z",
+ "result": "conditions",
+ "checked": {
+  "name_and_title": "ok: title '🟡 🙋 📬 🧭 cl-3.promptugal.conductor@dinis (gen 1)' follows CLAUDE.md (area first, no 'twin' in the name since the 12:04 rename)",
+  "generation_and_parent": "ok: gen 1; parent cl-3.maestro gen 5 (session_01Kw9UwBagytrbQ7memd2piK), confirmed by get_session parent_session_id",
+  "registration": "ok: listed in account-c/now.md (running list) with session and basis",
+  "successor_and_recycle": "ok: recycle at 375k (conductor rule); about 200k at 12:20 UTC; restart.md present in its area; successor started by cl-3.maestro",
+  "home_repository": "ok: SovereignWebsite/Site__Agent__Conductor dev, area site/factory/dinis-cruz/cl-3/promptugal/, push works (6 signed commits)",
+  "working_repositories": "ok: PrompTugal/PrompTugal__News__Website (main site) named with read access, push not needed (account 6 builds); shallow clone by this reviewer succeeded. Account 6 homes named read-only",
+  "key": "ok: site/keys/cl-3.promptugal.conductor.json, exact agent name, signing sha256:3ad8f7a6dbfc068a; the .twin file marked superseded (same key)",
+  "signatures": "ok: all 6 of its commits verify against its own key (ssh-keygen, allowed signers from its key file); the repository's Signers check run locally passes for all 6",
+  "setup_data": "ok: setup.json served at https://raw.githubusercontent.com/SovereignWebsite/Site__Agent__Conductor/dev/site/factory/dinis-cruz/cl-3/promptugal/setup.json (HTTP 200)",
+  "actions": "not seen directly: the GitHub API is not enabled for this repository in the reviewer's session. tools/check.sh --fast fails on site/index.html (no Twitter card tags), a file last changed by another agent (d14f18a), so the Pages run is likely red for reasons outside this agent's area"
+ },
+ "guidance": [
+  "Keep setup.json in your area (the shared home makes site/agent/setup.json collide); a one-line pointer to it in your now.md helps the next reviewer.",
+  "When the design cell repository is approved, add it to working_repositories with its access and push the change before working in it.",
+  "Keep the cost line in now.md current at each update, as you do."
+ ],
+ "conditions": [
+  {
+   "id": "C1",
+   "what": "Actions on Site__Agent__Conductor dev are not shown green after your commits: tools/check.sh fails on site/index.html (Twitter card tags missing).",
+   "owner": "cl-3.maestro, to route to the owner of the shared conductor home's root page; not this agent's area, so it must not edit it",
+   "blocks_licence": false,
+   "done_when": "cl-3.maestro records who fixes site/index.html, or confirms the Pages run is green"
+  }
+ ],
+ "cost": {
+  "context_tokens_at_start": 0,
+  "context_tokens_at_end": 0,
+  "note": "get_session reported used_tokens 0 at start (12:18 UTC) and at end; the figure is only refreshed between turns, and the whole review ran in one turn. Both reviews together took about 15 minutes wall time and about 20 tool calls. cl-3.maestro can read the true figure from get_session on this session after the turn."
+ }
+}

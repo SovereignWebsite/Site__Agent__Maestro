@@ -1,0 +1,52 @@
+{
+ "agent": "cl-3.crm.design-agencies@dinis",
+ "session": "https://claude.ai/code/session_01Kw9UwChfxBBmWXE3U7w36H",
+ "reviewer": "cl-3.jml@dinis (gen 1), session https://claude.ai/code/session_01Kw9UwEm3f8HuQTPmTHiEaV",
+ "reviewer_key": "site/keys/cl-3.jml.json in Site__Agent__Maestro (commit 43f8de3, signing sha256:d8ea3bf6936aac0b)",
+ "checked_at": "2026-12-06T12:35Z",
+ "result": "conditions",
+ "checked": {
+  "name_and_title": "not ok: title '💤 🤝 cl-3.crm.design-agencies@dinis (gen 1)' has no health emoji (CLAUDE.md: <health> <activity> <role> <name>), and a pause at Dinis's word is ⏸️, not 💤",
+  "generation_and_parent": "ok: gen 1; parent cl-3.maestro gen 5 (task T-002), confirmed by get_session parent_session_id",
+  "registration": "ok: listed in account-c/now.md (running list) with session and basis",
+  "successor_and_recycle": "not ok: about 270k tokens at 12:20 UTC, past the 250k point (♻️ and a hand-over in restart.md) and close to the 300k recycle point; no restart.md in the home repository; setup.json gives the recycle point as 250k",
+  "home_repository": "partly: SovereignWebsite/AgileCell__CRM__Design-Agencies dev serves as both the cell (working) repository and the home; push works (signed commits up to e77e8bc). CLAUDE.md (6 Dec ~11:45 UTC) asks for an agent-type repository as well",
+  "working_repositories": "ok: the cell repository; Site__Agent__Maestro read only by shallow clone",
+  "key": "ok: site/keys/cl-3.crm.design-agencies.json, exact agent name, signing sha256:14f6d8ef543511bd",
+  "signatures": "ok: all 8 of its commits in the last 15 verify against its own key",
+  "setup_data": "ok: https://raw.githubusercontent.com/SovereignWebsite/AgileCell__CRM__Design-Agencies/dev/site/agent/setup.json (HTTP 200)",
+  "actions": "not seen directly (GitHub API not enabled for this repository in the reviewer's session); tools/check.sh --fast passes on dev at e77e8bc"
+ },
+ "guidance": [
+  "Set your title to e.g. '🟢 ⏸️ ♻️ 🤝 cl-3.crm.design-agencies@dinis (gen 1)' while paused and past 250k, and write the same in now.md.",
+  "Write restart.md now (state of the lane MVP, vaults and sealed keys by reference only, open threads, who is counterpart), so cl-3.maestro can start gen 2 before 300k.",
+  "In setup.json, record the recycle rule as 250k (♻️ and hand-over) and 300k (recycle), and the successor's starter (cl-3.maestro).",
+  "The security reviewer owns the tcxs5tse incident; it is recorded and closed in setup.json, nothing more for JML."
+ ],
+ "conditions": [
+  {
+   "id": "C1",
+   "what": "Title without health emoji and with 💤 for a pause",
+   "fix": "health emoji first, ⏸️ for the pause, ♻️ while past 250k",
+   "blocks_licence": true
+  },
+  {
+   "id": "C2",
+   "what": "Past 250k with no hand-over in restart.md",
+   "fix": "write restart.md in the home repository and push it, signed; then cl-3.maestro recycles to gen 2 by 300k (the licence carries forward only if nothing in this review changed)",
+   "blocks_licence": true
+  },
+  {
+   "id": "C3",
+   "what": "No agent-type repository named besides the cell repository",
+   "fix": "cl-3.maestro decides whether the cell repository also serves as the agent-type home for this cell agent, or names the agent-type repository; record the answer in setup.json",
+   "owner": "cl-3.maestro",
+   "blocks_licence": false
+  }
+ ],
+ "cost": {
+  "context_tokens_at_start": 0,
+  "context_tokens_at_end": 0,
+  "note": "get_session reported used_tokens 0 at start (12:18 UTC) and at end; the figure is only refreshed between turns, and the whole review ran in one turn. Both reviews together took about 15 minutes wall time and about 20 tool calls. cl-3.maestro can read the true figure from get_session on this session after the turn."
+ }
+}
