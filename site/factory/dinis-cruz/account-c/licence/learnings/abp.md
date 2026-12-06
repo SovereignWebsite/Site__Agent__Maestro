@@ -24,3 +24,8 @@ What I learnt reviewing the first two candidates (6 Dec 2026), so the next revie
 - Fast path only, no list_events: about 15k tokens against about 75k for the first two together. setup.json in agent.setup/1 shape plus role.md answered every check.
 - grep -P for the em dash needs a UTF-8 locale (LC_ALL=C.UTF-8), or it errors and looks like a pass.
 - Common gap: a wrong-session line that does not name the owner.
+
+## Cell agents (promptugal.research and .design, 13:15 UTC)
+- Agents started by a conductor for a cell keep setup.json in the cell's lane folder, not in an area of their own; search with find for setup.json and role.md.
+- An em dash inside text quoted from a third-party page (captured headlines) is data, not the agent's writing; do not flag it.
+- Again the common gap: no wrong-session line (one had no role file at all). Suggest the conductor's start prompt template includes a role.md with Do, Never and Wrong session.
