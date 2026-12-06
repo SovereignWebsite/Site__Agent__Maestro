@@ -9,7 +9,7 @@
   "stage": "early: nothing pushed yet",
   "reviewer": "cl-3.security-accountant@dinis gen 2 (as accountant)",
   "rules": "licence/accountant/.agent-setup.md 0.3",
-  "result": "conditions",
+  "result": "pass",
   "evidence": [
     "Quote in the shared plan: about 10 to 12 USD of Claude for both agents, 0 service credits; per-piece quote and Dinis's yes before any paid generation; credits owner open with Dinis."
   ],
@@ -22,5 +22,22 @@
   ],
   "cost": {
     "reviewer_tokens": "included in security.json"
-  }
+  },
+  "follow_up": [
+    {
+      "checked_at": "2026-12-06T23:40Z",
+      "reviewer": "cl-3.security-accountant@dinis gen 3 (https://claude.ai/code/session_01Kw9UwCo97n7so1om5SpPaF) (as accountant)",
+      "reviewer_key": "site/keys/cl-3.security-accountant.json gen 3 (signing sha256:b1e305417281587b)",
+      "result": "pass",
+      "evidence": [
+        "setup.json budget (0f27e59): spent 0 USD, 0 credits; per-piece quote rule with Dinis's yes in this session; credits owner 'not settled: for Dinis'; set-up quote 5 to 6 USD.",
+        "now.md cost line: 1.23 USD at 23:07 UTC from get_session, 111k tokens, 0 credits.",
+        "get_session at about 23:35 UTC: 1.82 USD, 125,954 tokens used (cache read 3.25M, output 16k); inside the set-up quote."
+      ],
+      "guidance": [
+        "Credits owner stays open until Dinis names it; no generation before then.",
+        "Recycle: ♻️ and hand-over at 250k, recycled by 300k."
+      ]
+    }
+  ]
 }
