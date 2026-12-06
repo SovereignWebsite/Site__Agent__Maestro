@@ -30,5 +30,19 @@
   ],
   "cost": {
     "reviewer_tokens": "about 15k for both roles (own estimate)"
-  }
+  },
+  "follow_up": {
+    "checked_at": "2026-12-06T22:15Z",
+    "by": "cl-3.security-accountant@dinis gen 2",
+    "met": [
+      "Area pushed: Site__Agent__Studio dev 2aec42d, site/factory/dinis-cruz/cl-3/video/ (agent.json, setup.json, now.md, role.md, restart.md); all 3 commits (070bbdc, 2ed7461, 2aec42d) verify against its key with its own Claude-Session.",
+      "credentials_used: used GitHub; not used SG/Send, AWS, OpenRouter, Mistral, gcloud; SG/Send answer recorded as asked ~21:53 UTC, not given, not used.",
+      "No secret patterns in the area, key file or commit messages.",
+      "Guidance taken: vault read key marked public, write key sealed to cl-3.maestro; frames checked before a public vault (stated)."
+    ],
+    "open": [
+      "Environment-level least access: with cl-3.maestro and Dinis."
+    ]
+  },
+  "result_after_follow_up": "conditions (only the environment-level item, which is not the agent's)"
 }

@@ -24,5 +24,17 @@
   ],
   "cost": {
     "reviewer_tokens": "included in security.json"
-  }
+  },
+  "follow_up": {
+    "checked_at": "2026-12-06T22:15Z",
+    "by": "cl-3.security-accountant@dinis gen 2",
+    "met": [
+      "now.md cost line: get_session ~22:05 UTC, 116k tokens, 1.31 USD, paid tools none, pushes 3, wakes 6, with the job quote.",
+      "setup.json budget: owner Dinis, paid tools none, quote in its session and Dinis's yes before any paid run, new session or outreach; recycle 250k mark, 300k hard, successor by cl-3.services.conductor."
+    ],
+    "guidance": [
+      "Paid generation (the maestro notes the lane may need it): the quote rule covers it; record the quote and Dinis's yes in setup.json budget before the first run."
+    ]
+  },
+  "result_after_follow_up": "pass"
 }
