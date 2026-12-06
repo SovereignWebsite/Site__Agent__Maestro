@@ -1,7 +1,7 @@
 {
   "about": "Secrets c.maestro (account C) holds sealed copies of, per secret-exchange.md step 4. Labels and paths only: never a value.",
-  "holder_key": "cl-3.maestro-8 (encryption sha256:8008f383f6c1543b), re-sealed by gen 7; gen 8 to check opens",
-  "updated": "2026-12-06T22:26Z",
+  "holder_key": "cl-3.maestro-8 (encryption sha256:8008f383f6c1543b)",
+  "updated": "2026-12-06T22:32Z",
   "held": [
     {
       "label": "account C feedback inbox vault f9jclgn6 (vault key, lanes, aws-platform append token)",
@@ -12,7 +12,7 @@
         "cl-3.maestro-8"
       ],
       "sealed_at": "SovereignWebsite/Site__Agent__Maestro site/factory/dinis-cruz/account-c/sealed/inbox-vault.sealed.json (re-sealed by gen 7 to gen 8, 6 Dec 22:26 UTC)",
-      "checked_opens": "pending gen 8"
+      "checked_opens": "2026-12-06T22:32Z (gen 8)"
     },
     {
       "label": "feedback.c private key backup",
@@ -23,35 +23,35 @@
         "cl-3.maestro-8"
       ],
       "sealed_at": "SovereignWebsite/Site__Agent__Maestro site/factory/dinis-cruz/account-c/sealed/key-backup.sealed.json (re-sealed by gen 7 to gen 8, 6 Dec 22:26 UTC)",
-      "checked_opens": "pending gen 8"
+      "checked_opens": "2026-12-06T22:32Z (gen 8)"
     },
     {
       "label": "c.productions first lane and vaults l9bf0dri, unm905gx (retired)",
       "kind": "vault keys",
       "owner": "c.productions",
       "sealed_at": "SovereignWebsite/Site__Agent__Maestro site/factory/dinis-cruz/account-c/sealed/c-productions-2026-11-28.sealed.json (re-sealed by gen 7 to gen 8, 6 Dec 22:26 UTC)",
-      "checked_opens": "pending gen 8"
+      "checked_opens": "2026-12-06T22:32Z (gen 8)"
     },
     {
       "label": "c.productions vaults a2tb8hpe, odt7m8oh",
       "kind": "vault keys",
       "owner": "c.productions",
       "sealed_at": "SovereignWebsite/Site__Agent__Maestro site/factory/dinis-cruz/account-c/sealed/c-productions-2-2026-11-28.sealed.json (re-sealed by gen 7 to gen 8, 6 Dec 22:26 UTC)",
-      "checked_opens": "pending gen 8"
+      "checked_opens": "2026-12-06T22:32Z (gen 8)"
     },
     {
       "label": "instagram.c vault c0kmaggy",
       "kind": "vault key",
       "owner": "instagram.c",
       "sealed_at": "SovereignWebsite/Site__Agent__Maestro site/factory/dinis-cruz/account-c/sealed/instagram-c0kmaggy-2026-11-28.sealed.json (re-sealed by gen 7 to gen 8, 6 Dec 22:26 UTC)",
-      "checked_opens": "pending gen 8"
+      "checked_opens": "2026-12-06T22:32Z (gen 8)"
     },
     {
       "label": "Agile video vault 5q2erx8p",
       "kind": "vault key",
       "owner": "c.productions-render (done)",
       "sealed_at": "SovereignWebsite/Site__Agent__Maestro site/factory/dinis-cruz/account-c/sealed/render-5q2erx8p.sealed.json (re-sealed by gen 7 to gen 8, 6 Dec 22:26 UTC)",
-      "checked_opens": "pending gen 8"
+      "checked_opens": "2026-12-06T22:32Z (gen 8)"
     },
     {
       "label": "cl-3.crm.design-agencies inbox vault rb8jlf5x (lane MVP)",
@@ -62,7 +62,7 @@
         "cl-3.maestro-8"
       ],
       "sealed_at": "SovereignWebsite/Site__Agent__Maestro site/factory/dinis-cruz/account-c/sealed/cl-3-inbox-vault-rb8jlf5x.sealed.json (re-sealed by gen 7 to gen 8, 6 Dec 22:26 UTC); original in AgileCell__CRM__Design-Agencies sealed/ is still sealed to gen 5",
-      "checked_opens": "pending gen 8"
+      "checked_opens": "2026-12-06T22:32Z (gen 8)"
     },
     {
       "label": "cl-3.services.video vault emoji-timelapse usupzx9j (dev.send.sgraph.ai; read key public in its vaults.json)",
@@ -73,7 +73,7 @@
         "cl-3.maestro-8"
       ],
       "sealed_at": "SovereignWebsite/Site__Agent__Maestro site/factory/dinis-cruz/account-c/sealed/emoji-timelapse.sealed.json (re-sealed by gen 7 to gen 8, 6 Dec 22:26 UTC); original in Site__Agent__Studio site/factory/dinis-cruz/cl-3/video/sealed/ (7e54d27) is sealed to gen 7",
-      "checked_opens": "pending gen 8",
+      "checked_opens": "2026-12-06T22:32Z (gen 8)",
       "note": "First key u4bflqi8 showed in the agent's transcript; rotated 22:13Z to usupzx9j (old key invalid), recorded in its setup.json secrets_incidents."
     }
   ]

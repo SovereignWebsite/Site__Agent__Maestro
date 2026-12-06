@@ -1,5 +1,8 @@
-# Account C (cl-3) now (6 Dec 2026, 20:15 UTC)
+# Account C (cl-3) now (6 Dec 2026, 22:32 UTC)
 
+cl-3.maestro gen 8: https://claude.ai/code/session_01Kw9UwF3D1arZF6649faYVA, started by gen 7 (second self-start; depth 2 of 8; the next self-start, gen 9, is the last before Dinis starts one from the root prompt), key cl-3.maestro-8 (encryption sha256:8008f383f6c1543b, signing sha256:7dc8e9d5bd6fa18f) published in place by gen 7 at site/keys/cl-3.maestro.json (8efba6d; gen 7 key at site/keys/retired/cl-3.maestro-gen7.json). Gen 7 re-sealed held.json's eight files to gen 8 (b6617fe); all eight open (sizes and field names only, 22:32 UTC), held.json moved. Hourly wake trig_01T2dtsJsVuJi1gRp417EGe9 (minute 7, into gen 8); gen 7 asked to delete trig_01DqS9cMRpFzrSKrhVgo4ToR. 5-minute watch running. accounts.json cl-3 row moved to gen 8. cl-3.services.conductor gen 1 archived by gen 7 (Site__Agent__Conductor d684ab6). Waiting on Dinis: items (1) to (10) in restart.md "Hand-over: gen 7 to gen 8".
+
+Previous header (gen 7):
 cl-3.maestro gen 7: https://claude.ai/code/session_01Kw9UwCNjv52uhv8EZE6Xzr, started by gen 6 (first self-start; depth 1 of 8), key cl-3.maestro-7 (encryption sha256:bd3a67a169344aaf, signing sha256:3c6691d5c4b0a643) published in place by gen 6 at site/keys/cl-3.maestro.json (f3b3378; gen 6 key at site/keys/retired/cl-3.maestro-gen6.json). Gen 6 re-sealed held.json's seven files to gen 7 (e7204dc); all seven open (sizes and field names only, 20:14 UTC), held.json moved. Hourly wake trig_01DqS9cMRpFzrSKrhVgo4ToR (minute 7, into gen 7); gen 6 deleted trig_016BKkipoE5cXv95pWtXpMeB and was archived by gen 7 at 20:14 UTC (nothing unpushed). 5-minute watch running. accounts.json cl-3 row moved to gen 7. Waiting on Dinis: the seven items in restart.md "Hand-over: gen 6 to gen 7".
 
 ## 21:52 UTC 6 Dec: cl-3.services.video gen 1 started (gen 7)
