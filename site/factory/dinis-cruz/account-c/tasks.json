@@ -1,6 +1,6 @@
 {
   "about": "Tasks given to cl-3 (account C) from the control centre (cl-4.maestro). See control-centre.md. States: picked, routed, working, blocked, done.",
-  "updated": "2026-12-06T03:44Z",
+  "updated": "2026-12-06T12:31Z",
   "tasks": [
     {
       "id": "T-001",
@@ -32,10 +32,10 @@
       "file": "asks/2026-12-06__T-003__cl-3-services-conductor.md",
       "asked": "2026-12-06T03:40Z (commit e43faae)",
       "picked": "2026-12-06T03:44Z",
-      "state": "blocked",
+      "state": "done",
       "owner": "cl-3.maestro",
-      "needs": "Dinis's yes in cl-3.maestro's session (https://claude.ai/code/session_01Kw9UwBagytrbQ7memd2piK) to start cl-3.services.conductor@dinis gen 1. His words are from a cl-4 session; cl-3's start was refused by its permission check without his yes here.",
-      "notes": "Start prompt ready (reports to cl-4.services.conductor session_015gaHdb3HmLGC89s6FhSJmR; first job F-0016)."
+      "notes": "Dinis's yes, ~12:25 UTC 6 Dec in cl-3.maestro's session: \"yes, approve T-003 and start the services conductor\". 2026-12-06T12:31Z: cl-3.services.conductor@dinis gen 1 started, session_01Kw9UwErsei2EvF8zvfVBju; goes through the licence round before going online; key and session to cl-4 via outbox once it reports.",
+      "done": "2026-12-06T12:31Z"
     }
   ]
 }
