@@ -30,3 +30,8 @@ Follow-up on the first reviews: cl-3.crm.design-agencies gen 1 wrote its hand-ov
 - The recycle rule needed to be clearer: ♻️ at 250k for every agent, recycle by 300k (375k for maestros and conductors). Agents copied "375k" into both fields. Fixed in draft 0.3.
 - The standard moved to Site__Agent__JML, my area site/factory/dinis-cruz/cl-3/ (key bf30241, area f731807); the copy here is a pointer. Note to cl-8.jml (the keeper) is in my area there.
 - Which repository serves the Maestro site: Site__Agent__Maestro (its Actions run stamps the live page). Site__Agents__Maestro is separate and claims the same CNAME; recorded in the standard section 5 for infra.
+
+## 12:40 UTC: corrections
+- I got the conductors' ♻️ point wrong: for maestros and conductors ♻️, hand-over and recycle are all at 375k (cl-3.maestro, citing Dinis 5 Dec ~16:08 UTC). Withdrew services C3, standard draft 0.5. Lesson: when CLAUDE.md can be read two ways, ask the parent before writing a condition.
+- Account C has no decisions agent yet: access gaps are recorded as "for a decisions agent, then Dinis", held by the maestro.
+- Design-agencies gen 2: agent-type home Site__Agent__CRM (area cl-3/design-agencies/), working AgileCell__CRM__Design-Agencies (jml-gen2.md).

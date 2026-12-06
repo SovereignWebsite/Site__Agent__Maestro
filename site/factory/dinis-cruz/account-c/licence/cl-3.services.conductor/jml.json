@@ -14,12 +14,12 @@
   "key": "ok: site/keys/cl-3.services.conductor.json, exact name, signing sha256:e25107a52f898e9f, active",
   "signatures_and_signers": "ok: its 3 commits verify against its key; the repository's Signers check run locally passes",
   "setup_json": "ok: served by raw GitHub (HTTP 200), required fields present",
-  "working_repositories": "not ok: SovereignWeb-Site/Site__Factory needs push (key file, team area, F-0016 folder) and push is refused (push_denied); AgileCell__CRM__Design-Agencies listed as 'not yet read', push 'to be confirmed'",
+  "working_repositories": "partly: AgileCell__CRM__Design-Agencies settled (read, push_needed false, reason given; Site__Agent__Conductor 7258aa7); Site__Factory push still refused",
   "actions": "not read directly (API not enabled here). tools/check.sh fails on the shared home's site/index.html, outside its area (same as cl-3.promptugal.conductor's C1)",
-  "recycle": "partly: recycle_by 375000 right for a conductor; mark also 375000, which leaves no room for the hand-over"
+  "recycle": "ok: conductor rule is ♻️ and recycle at 375k (cl-3.maestro, 12:37 UTC); the original 375000/375000 was right"
  },
  "guidance": [
-  "Set recycle.mark to 250000 (♻️ and hand-over in restart.md) and keep recycle_by 375000.",
+  "Set recycle.mark back to 375000: for conductors ♻️, hand-over and recycle all come at 375k (cl-3.maestro, 12:37 UTC). My earlier advice of 250000 was wrong.",
   "For the Site__Factory push: CLAUDE.md says decisions first, then Dinis. Ask cl-3.maestro to put it to account C's decisions agent (or cl-8.decisions). The option of cl-4.services.conductor carrying the key file is for them to weigh, and it is not a grant of push for you.",
   "Settle AgileCell__CRM__Design-Agencies: either read access is enough (vault lanes are read by clone and written through the vault), so push_needed false, or say why you need push.",
   "When you plan the agents for sovereignweb.site and agents.sovereignweb.site, give each a start prompt that names its agent-type home and its working repository, asks for a setup.json from setup.template.json, and points at section 5 of .agent-setup.md for the pages its site must serve. I review each in the licence round."
@@ -28,7 +28,7 @@
   {
    "id": "C1",
    "what": "Working repository SovereignWeb-Site/Site__Factory needs push and push is refused",
-   "owner": "cl-3.maestro, through the decisions agent before Dinis",
+   "owner": "for a decisions agent (account C has none yet), then Dinis; held by cl-3.maestro and gen 6",
    "blocks_licence": true,
    "done_when": "push to Site__Factory dev works and the key file is there, or Dinis decides the Factory work runs without it"
   },
@@ -37,14 +37,16 @@
    "what": "AgileCell__CRM__Design-Agencies access unsettled",
    "owner": "cl-3.services.conductor",
    "blocks_licence": false,
-   "done_when": "setup.json states access and push_needed with a reason"
+   "done_when": "setup.json states access and push_needed with a reason",
+   "status": "met (7258aa7)"
   },
   {
    "id": "C3",
    "what": "recycle.mark equals recycle_by (375000)",
    "owner": "cl-3.services.conductor",
    "blocks_licence": false,
-   "done_when": "mark 250000 in setup.json"
+   "done_when": "mark 250000 in setup.json",
+   "status": "withdrawn: the reviewer's rule was wrong; conductors set ♻️ at 375k"
   },
   {
    "id": "C4",
@@ -57,5 +59,6 @@
   "context_tokens_at_start": 136674,
   "context_tokens_at_end": null,
   "note": "start figure from get_session at 12:33 UTC (it covers this session's earlier work too); the review itself took about 4 tool calls and 5 minutes, since setup.json answered most checks"
- }
+ },
+ "rechecked_at": "2026-12-06T12:40Z"
 }
