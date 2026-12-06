@@ -344,8 +344,11 @@ function renderOverview(p) {
 <ul class="repo-branches">${work}${planned}</ul></div></section>`);
   }
   // Page cards
-  const cards = M.pages.filter((q) => q !== p).map((q) => {
-    const src = q.sources[0].file; const desc = q.kind === 'json' ? (q.description?.from ? get(json(q.description.from), q.description.path) : '') : firstPara(read(src));
+  // An overview at a sub-folder (one agent's licence) lists only its own pages; one at the root lists them all.
+  const cards = M.pages.filter((q) => q !== p && (!p.out || q.out.startsWith(p.out))).map((q) => {
+    const src = q.sources[0]?.file;
+    const desc = q.kind === 'json' ? (q.description?.from ? get(json(q.description.from), q.description.path) : '')
+      : q.kind === 'overview' ? (q.lead?.from ? get(json(q.lead.from), q.lead.path) : '') : firstPara(read(src));
     return `<li><a class="page-card" href="${BASE + q.out}"><span class="card-title">${esc(q.nav)}</span><span class="card-desc">${esc(clip(String(desc), 160))}</span></a></li>`;
   }).join('');
   h.push(`<section aria-labelledby="pages"><h2 id="pages">Pages</h2><ul class="page-cards">${cards}</ul></section>`);

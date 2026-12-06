@@ -1,251 +1,1079 @@
 {
-  "schema": "area-site/1",
-  "about": "Pages of account C's License to Operate round, rendered from the reviews' JSON by _render/render.mjs (node _render/render.mjs from this folder's parent, or with this folder as argument). The JSON files stay the source of truth; the HTML is generated from them. Renderer copied from Site__Agent__Conductor site/factory/dinis-cruz/cl-3/promptugal/_render/ at 40fa3c8 (cl-3.promptugal.conductor). Page shape: Site__Agent__JML .agent-setup.md section 5.",
-  "agent": "Account C licence round",
-  "area_title": "licence",
-  "renderer_source": "SovereignWebsite/Site__Agent__Conductor 40fa3c8",
-  "site": {
-    "origin": "https://maestro.agents.sovereignweb.site",
-    "name": "maestro",
-    "root": "../../../../",
-    "image": "/assets/share/card-1200x630.jpg",
-    "image_alt": "SovereignWebsite maestro",
-    "locale": "en_GB",
-    "lang": "en-GB"
+ "schema": "area-site/1",
+ "about": "Pages of account C's License to Operate round, rendered from the reviews' JSON by _render/render.mjs (node _render/render.mjs from this folder's parent, or with this folder as argument). The JSON files stay the source of truth; the HTML is generated from them. Renderer copied from Site__Agent__Conductor site/factory/dinis-cruz/cl-3/promptugal/_render/ at 40fa3c8 (cl-3.promptugal.conductor). Page shape: Site__Agent__JML .agent-setup.md section 5.",
+ "agent": "Account C licence round",
+ "area_title": "licence",
+ "renderer_source": "SovereignWebsite/Site__Agent__Conductor 40fa3c8",
+ "site": {
+  "origin": "https://maestro.agents.sovereignweb.site",
+  "name": "maestro",
+  "root": "../../../../",
+  "image": "/assets/share/card-1200x630.jpg",
+  "image_alt": "SovereignWebsite maestro",
+  "locale": "en_GB",
+  "lang": "en-GB"
+ },
+ "breadcrumb": [
+  {
+   "title": "maestro",
+   "href": "/"
   },
-  "breadcrumb": [
+  {
+   "title": "factory/dinis-cruz/account-c/licence"
+  }
+ ],
+ "css": "_render/area.css",
+ "renderer": "_render/render.mjs",
+ "plain_url_prefixes": [
+  "https://claude.ai/code/session_"
+ ],
+ "pages": [
+  {
+   "id": "round",
+   "nav": "Round",
+   "kind": "markdown",
+   "out": "",
+   "title": "Account C: License to Operate round",
+   "sources": [
     {
-      "title": "maestro",
-      "href": "/"
-    },
-    {
-      "title": "factory/dinis-cruz/account-c/licence"
+     "file": "README.md"
     }
-  ],
-  "css": "_render/area.css",
-  "renderer": "_render/render.mjs",
-  "plain_url_prefixes": [
-    "https://claude.ai/code/session_"
-  ],
-  "pages": [
+   ]
+  },
+  {
+   "id": "social",
+   "nav": "cl-3.social",
+   "kind": "overview",
+   "out": "cl-3.social/",
+   "title": "Licence: cl-3.social@dinis",
+   "lead": {
+    "from": "cl-3.social/license.json",
+    "path": "result"
+   },
+   "sources": [],
+   "data": [
+    "cl-3.social/license.json",
+    "cl-3.social/links.json"
+   ],
+   "status": [
     {
-      "id": "round",
-      "nav": "Round",
-      "kind": "markdown",
-      "out": "",
-      "title": "Account C: License to Operate round",
-      "sources": [
-        {
-          "file": "README.md"
-        }
-      ]
+     "label": "Result",
+     "from": "cl-3.social/license.json",
+     "path": "result",
+     "as": "badge",
+     "wide": true
     },
     {
-      "id": "social",
-      "nav": "cl-3.social",
-      "kind": "overview",
-      "out": "cl-3.social/",
-      "title": "Licence: cl-3.social@dinis",
-      "lead": {
-        "from": "cl-3.social/license.json",
-        "path": "result"
-      },
-      "sources": [],
-      "data": [
-        "cl-3.social/license.json",
-        "cl-3.social/links.json"
-      ],
-      "status": [
-        {
-          "label": "Result",
-          "from": "cl-3.social/license.json",
-          "path": "result",
-          "as": "badge",
-          "wide": true
-        },
-        {
-          "label": "Generation",
-          "from": "cl-3.social/license.json",
-          "path": "generation"
-        },
-        {
-          "label": "Issued by",
-          "from": "cl-3.social/license.json",
-          "path": "issued_by"
-        },
-        {
-          "label": "Issued",
-          "from": "cl-3.social/license.json",
-          "path": "issued_at",
-          "as": "time"
-        },
-        {
-          "label": "Valid until",
-          "from": "cl-3.social/license.json",
-          "path": "valid_until"
-        },
-        {
-          "label": "Parent",
-          "from": "cl-3.social/license.json",
-          "path": "parent"
-        },
-        {
-          "label": "Session",
-          "from": "cl-3.social/links.json",
-          "path": "session"
-        },
-        {
-          "label": "JML review",
-          "from": "cl-3.social/license.json",
-          "path": "reviews.jml"
-        },
-        {
-          "label": "ABP review",
-          "from": "cl-3.social/license.json",
-          "path": "reviews.abp"
-        },
-        {
-          "label": "Security review",
-          "from": "cl-3.social/license.json",
-          "path": "reviews.security"
-        },
-        {
-          "label": "Accountant review",
-          "from": "cl-3.social/license.json",
-          "path": "reviews.accountant"
-        },
-        {
-          "label": "Agent's site",
-          "from": "cl-3.social/links.json",
-          "path": "agent_site",
-          "wide": true
-        },
-        {
-          "label": "Site status",
-          "from": "cl-3.social/links.json",
-          "path": "agent_site_status",
-          "wide": true
-        },
-        {
-          "label": "Agent's area (source)",
-          "from": "cl-3.social/links.json",
-          "path": "agent_area_source",
-          "wide": true
-        },
-        {
-          "label": "setup.json",
-          "from": "cl-3.social/links.json",
-          "path": "setup_json",
-          "wide": true
-        },
-        {
-          "label": "role.md",
-          "from": "cl-3.social/links.json",
-          "path": "role_md",
-          "wide": true
-        },
-        {
-          "label": "Key",
-          "from": "cl-3.social/links.json",
-          "path": "key_file",
-          "wide": true
-        },
-        {
-          "label": "Reference",
-          "from": "cl-3.social/links.json",
-          "path": "reference_example",
-          "wide": true
-        }
-      ]
+     "label": "Generation",
+     "from": "cl-3.social/license.json",
+     "path": "generation"
     },
     {
-      "id": "social-licence",
-      "nav": "cl-3.social: licence",
-      "kind": "json",
-      "out": "cl-3.social/licence/",
-      "title": "cl-3.social: the licence and its conditions",
-      "description": {
-        "from": "cl-3.social/license.json",
-        "path": "result"
-      },
-      "sources": [
-        {
-          "file": "cl-3.social/license.json",
-          "id": "license-json"
-        },
-        {
-          "file": "cl-3.social/links.json",
-          "id": "links-json"
-        }
-      ]
+     "label": "Issued by",
+     "from": "cl-3.social/license.json",
+     "path": "issued_by"
     },
     {
-      "id": "social-jml",
-      "nav": "cl-3.social: JML",
-      "kind": "json",
-      "out": "cl-3.social/jml/",
-      "title": "cl-3.social: JML review",
-      "description": {
-        "from": "cl-3.social/jml.json",
-        "path": "result"
-      },
-      "sources": [
-        {
-          "file": "cl-3.social/jml.json",
-          "id": "jml-json"
-        }
-      ]
+     "label": "Issued",
+     "from": "cl-3.social/license.json",
+     "path": "issued_at",
+     "as": "time"
     },
     {
-      "id": "social-abp",
-      "nav": "cl-3.social: ABP",
-      "kind": "json",
-      "out": "cl-3.social/abp/",
-      "title": "cl-3.social: ABP review",
-      "sources": [
-        {
-          "file": "cl-3.social/abp.json",
-          "id": "abp-json"
-        }
-      ],
-      "description": {
-        "from": "cl-3.social/abp.json",
-        "path": "result"
-      }
+     "label": "Valid until",
+     "from": "cl-3.social/license.json",
+     "path": "valid_until"
     },
     {
-      "id": "social-security",
-      "nav": "cl-3.social: security",
-      "kind": "json",
-      "out": "cl-3.social/security/",
-      "title": "cl-3.social: security review",
-      "sources": [
-        {
-          "file": "cl-3.social/security.json",
-          "id": "security-json"
-        }
-      ],
-      "description": {
-        "from": "cl-3.social/security.json",
-        "path": "result"
-      }
+     "label": "Parent",
+     "from": "cl-3.social/license.json",
+     "path": "parent"
     },
     {
-      "id": "social-accountant",
-      "nav": "cl-3.social: accountant",
-      "kind": "json",
-      "out": "cl-3.social/accountant/",
-      "title": "cl-3.social: accountant review",
-      "sources": [
-        {
-          "file": "cl-3.social/accountant.json",
-          "id": "accountant-json"
-        }
-      ],
-      "description": {
-        "from": "cl-3.social/accountant.json",
-        "path": "result"
-      }
+     "label": "Session",
+     "from": "cl-3.social/links.json",
+     "path": "session"
+    },
+    {
+     "label": "JML review",
+     "from": "cl-3.social/license.json",
+     "path": "reviews.jml"
+    },
+    {
+     "label": "ABP review",
+     "from": "cl-3.social/license.json",
+     "path": "reviews.abp"
+    },
+    {
+     "label": "Security review",
+     "from": "cl-3.social/license.json",
+     "path": "reviews.security"
+    },
+    {
+     "label": "Accountant review",
+     "from": "cl-3.social/license.json",
+     "path": "reviews.accountant"
+    },
+    {
+     "label": "Agent's site",
+     "from": "cl-3.social/links.json",
+     "path": "agent_site",
+     "wide": true
+    },
+    {
+     "label": "Site status",
+     "from": "cl-3.social/links.json",
+     "path": "agent_site_status",
+     "wide": true
+    },
+    {
+     "label": "Agent's area (source)",
+     "from": "cl-3.social/links.json",
+     "path": "agent_area_source",
+     "wide": true
+    },
+    {
+     "label": "setup.json",
+     "from": "cl-3.social/links.json",
+     "path": "setup_json",
+     "wide": true
+    },
+    {
+     "label": "role.md",
+     "from": "cl-3.social/links.json",
+     "path": "role_md",
+     "wide": true
+    },
+    {
+     "label": "Key",
+     "from": "cl-3.social/links.json",
+     "path": "key_file",
+     "wide": true
+    },
+    {
+     "label": "Reference",
+     "from": "cl-3.social/links.json",
+     "path": "reference_example",
+     "wide": true
     }
-  ]
+   ]
+  },
+  {
+   "id": "social-licence",
+   "nav": "cl-3.social: licence",
+   "kind": "json",
+   "out": "cl-3.social/licence/",
+   "title": "cl-3.social: the licence and its conditions",
+   "description": {
+    "from": "cl-3.social/license.json",
+    "path": "result"
+   },
+   "sources": [
+    {
+     "file": "cl-3.social/license.json",
+     "id": "license-json"
+    },
+    {
+     "file": "cl-3.social/links.json",
+     "id": "links-json"
+    }
+   ]
+  },
+  {
+   "id": "social-jml",
+   "nav": "cl-3.social: JML",
+   "kind": "json",
+   "out": "cl-3.social/jml/",
+   "title": "cl-3.social: JML review",
+   "description": {
+    "from": "cl-3.social/jml.json",
+    "path": "result"
+   },
+   "sources": [
+    {
+     "file": "cl-3.social/jml.json",
+     "id": "jml-json"
+    }
+   ]
+  },
+  {
+   "id": "social-abp",
+   "nav": "cl-3.social: ABP",
+   "kind": "json",
+   "out": "cl-3.social/abp/",
+   "title": "cl-3.social: ABP review",
+   "sources": [
+    {
+     "file": "cl-3.social/abp.json",
+     "id": "abp-json"
+    }
+   ],
+   "description": {
+    "from": "cl-3.social/abp.json",
+    "path": "result"
+   }
+  },
+  {
+   "id": "social-security",
+   "nav": "cl-3.social: security",
+   "kind": "json",
+   "out": "cl-3.social/security/",
+   "title": "cl-3.social: security review",
+   "sources": [
+    {
+     "file": "cl-3.social/security.json",
+     "id": "security-json"
+    }
+   ],
+   "description": {
+    "from": "cl-3.social/security.json",
+    "path": "result"
+   }
+  },
+  {
+   "id": "social-accountant",
+   "nav": "cl-3.social: accountant",
+   "kind": "json",
+   "out": "cl-3.social/accountant/",
+   "title": "cl-3.social: accountant review",
+   "sources": [
+    {
+     "file": "cl-3.social/accountant.json",
+     "id": "accountant-json"
+    }
+   ],
+   "description": {
+    "from": "cl-3.social/accountant.json",
+    "path": "result"
+   }
+  },
+  {
+   "id": "suno",
+   "nav": "cl-3.suno",
+   "kind": "overview",
+   "out": "cl-3.suno/",
+   "title": "Licence: cl-3.suno@dinis",
+   "lead": {
+    "from": "cl-3.suno/license.json",
+    "path": "result"
+   },
+   "sources": [],
+   "data": [
+    "cl-3.suno/license.json",
+    "cl-3.suno/links.json"
+   ],
+   "status": [
+    {
+     "label": "Result",
+     "from": "cl-3.suno/license.json",
+     "path": "result",
+     "as": "badge",
+     "wide": true
+    },
+    {
+     "label": "Generation",
+     "from": "cl-3.suno/license.json",
+     "path": "generation"
+    },
+    {
+     "label": "Issued by",
+     "from": "cl-3.suno/license.json",
+     "path": "issued_by"
+    },
+    {
+     "label": "Issued",
+     "from": "cl-3.suno/license.json",
+     "path": "issued_at",
+     "as": "time"
+    },
+    {
+     "label": "Valid until",
+     "from": "cl-3.suno/license.json",
+     "path": "valid_until"
+    },
+    {
+     "label": "Parent",
+     "from": "cl-3.suno/license.json",
+     "path": "parent"
+    },
+    {
+     "label": "Session",
+     "from": "cl-3.suno/links.json",
+     "path": "session"
+    },
+    {
+     "label": "JML review",
+     "from": "cl-3.suno/license.json",
+     "path": "reviews.jml"
+    },
+    {
+     "label": "ABP review",
+     "from": "cl-3.suno/license.json",
+     "path": "reviews.abp"
+    },
+    {
+     "label": "Security review",
+     "from": "cl-3.suno/license.json",
+     "path": "reviews.security"
+    },
+    {
+     "label": "Accountant review",
+     "from": "cl-3.suno/license.json",
+     "path": "reviews.accountant"
+    },
+    {
+     "label": "Agent's site",
+     "from": "cl-3.suno/links.json",
+     "path": "agent_site",
+     "wide": true
+    },
+    {
+     "label": "Site status",
+     "from": "cl-3.suno/links.json",
+     "path": "agent_site_status",
+     "wide": true
+    },
+    {
+     "label": "Agent's area (source)",
+     "from": "cl-3.suno/links.json",
+     "path": "agent_area_source",
+     "wide": true
+    },
+    {
+     "label": "setup.json",
+     "from": "cl-3.suno/links.json",
+     "path": "setup_json",
+     "wide": true
+    },
+    {
+     "label": "role.md",
+     "from": "cl-3.suno/links.json",
+     "path": "role_md",
+     "wide": true
+    },
+    {
+     "label": "Key",
+     "from": "cl-3.suno/links.json",
+     "path": "key_file",
+     "wide": true
+    },
+    {
+     "label": "Reference",
+     "from": "cl-3.suno/links.json",
+     "path": "reference_example",
+     "wide": true
+    }
+   ]
+  },
+  {
+   "id": "suno-licence",
+   "nav": "cl-3.suno: licence",
+   "kind": "json",
+   "out": "cl-3.suno/licence/",
+   "title": "cl-3.suno: the licence and its conditions",
+   "description": {
+    "from": "cl-3.suno/license.json",
+    "path": "result"
+   },
+   "sources": [
+    {
+     "file": "cl-3.suno/license.json",
+     "id": "license-json"
+    },
+    {
+     "file": "cl-3.suno/links.json",
+     "id": "links-json"
+    }
+   ]
+  },
+  {
+   "id": "suno-jml",
+   "nav": "cl-3.suno: JML",
+   "kind": "json",
+   "out": "cl-3.suno/jml/",
+   "title": "cl-3.suno: JML review",
+   "description": {
+    "from": "cl-3.suno/jml.json",
+    "path": "result"
+   },
+   "sources": [
+    {
+     "file": "cl-3.suno/jml.json",
+     "id": "jml-json"
+    }
+   ]
+  },
+  {
+   "id": "suno-abp",
+   "nav": "cl-3.suno: ABP",
+   "kind": "json",
+   "out": "cl-3.suno/abp/",
+   "title": "cl-3.suno: ABP review",
+   "description": {
+    "from": "cl-3.suno/abp.json",
+    "path": "result"
+   },
+   "sources": [
+    {
+     "file": "cl-3.suno/abp.json",
+     "id": "abp-json"
+    }
+   ]
+  },
+  {
+   "id": "suno-security",
+   "nav": "cl-3.suno: security",
+   "kind": "json",
+   "out": "cl-3.suno/security/",
+   "title": "cl-3.suno: security review",
+   "description": {
+    "from": "cl-3.suno/security.json",
+    "path": "result"
+   },
+   "sources": [
+    {
+     "file": "cl-3.suno/security.json",
+     "id": "security-json"
+    }
+   ]
+  },
+  {
+   "id": "suno-accountant",
+   "nav": "cl-3.suno: accountant",
+   "kind": "json",
+   "out": "cl-3.suno/accountant/",
+   "title": "cl-3.suno: accountant review",
+   "description": {
+    "from": "cl-3.suno/accountant.json",
+    "path": "result"
+   },
+   "sources": [
+    {
+     "file": "cl-3.suno/accountant.json",
+     "id": "accountant-json"
+    }
+   ]
+  },
+  {
+   "id": "conductor",
+   "nav": "cl-3.conductor",
+   "kind": "overview",
+   "out": "cl-3.conductor/",
+   "title": "Licence: cl-3.conductor@dinis",
+   "lead": {
+    "from": "cl-3.conductor/license.json",
+    "path": "result"
+   },
+   "sources": [],
+   "data": [
+    "cl-3.conductor/license.json",
+    "cl-3.conductor/links.json"
+   ],
+   "status": [
+    {
+     "label": "Result",
+     "from": "cl-3.conductor/license.json",
+     "path": "result",
+     "as": "badge",
+     "wide": true
+    },
+    {
+     "label": "Generation",
+     "from": "cl-3.conductor/license.json",
+     "path": "generation"
+    },
+    {
+     "label": "Issued by",
+     "from": "cl-3.conductor/license.json",
+     "path": "issued_by"
+    },
+    {
+     "label": "Issued",
+     "from": "cl-3.conductor/license.json",
+     "path": "issued_at",
+     "as": "time"
+    },
+    {
+     "label": "Valid until",
+     "from": "cl-3.conductor/license.json",
+     "path": "valid_until"
+    },
+    {
+     "label": "Parent",
+     "from": "cl-3.conductor/license.json",
+     "path": "parent"
+    },
+    {
+     "label": "Session",
+     "from": "cl-3.conductor/links.json",
+     "path": "session"
+    },
+    {
+     "label": "JML review",
+     "from": "cl-3.conductor/license.json",
+     "path": "reviews.jml"
+    },
+    {
+     "label": "ABP review",
+     "from": "cl-3.conductor/license.json",
+     "path": "reviews.abp"
+    },
+    {
+     "label": "Security review",
+     "from": "cl-3.conductor/license.json",
+     "path": "reviews.security"
+    },
+    {
+     "label": "Accountant review",
+     "from": "cl-3.conductor/license.json",
+     "path": "reviews.accountant"
+    },
+    {
+     "label": "Agent's site",
+     "from": "cl-3.conductor/links.json",
+     "path": "agent_site",
+     "wide": true
+    },
+    {
+     "label": "Site status",
+     "from": "cl-3.conductor/links.json",
+     "path": "agent_site_status",
+     "wide": true
+    },
+    {
+     "label": "Agent's area (source)",
+     "from": "cl-3.conductor/links.json",
+     "path": "agent_area_source",
+     "wide": true
+    },
+    {
+     "label": "setup.json",
+     "from": "cl-3.conductor/links.json",
+     "path": "setup_json",
+     "wide": true
+    },
+    {
+     "label": "role.md",
+     "from": "cl-3.conductor/links.json",
+     "path": "role_md",
+     "wide": true
+    },
+    {
+     "label": "Key",
+     "from": "cl-3.conductor/links.json",
+     "path": "key_file",
+     "wide": true
+    },
+    {
+     "label": "Reference",
+     "from": "cl-3.conductor/links.json",
+     "path": "reference_example",
+     "wide": true
+    }
+   ]
+  },
+  {
+   "id": "conductor-licence",
+   "nav": "cl-3.conductor: licence",
+   "kind": "json",
+   "out": "cl-3.conductor/licence/",
+   "title": "cl-3.conductor: the licence and its conditions",
+   "description": {
+    "from": "cl-3.conductor/license.json",
+    "path": "result"
+   },
+   "sources": [
+    {
+     "file": "cl-3.conductor/license.json",
+     "id": "license-json"
+    },
+    {
+     "file": "cl-3.conductor/links.json",
+     "id": "links-json"
+    }
+   ]
+  },
+  {
+   "id": "conductor-jml",
+   "nav": "cl-3.conductor: JML",
+   "kind": "json",
+   "out": "cl-3.conductor/jml/",
+   "title": "cl-3.conductor: JML review",
+   "description": {
+    "from": "cl-3.conductor/jml.json",
+    "path": "result"
+   },
+   "sources": [
+    {
+     "file": "cl-3.conductor/jml.json",
+     "id": "jml-json"
+    }
+   ]
+  },
+  {
+   "id": "conductor-abp",
+   "nav": "cl-3.conductor: ABP",
+   "kind": "json",
+   "out": "cl-3.conductor/abp/",
+   "title": "cl-3.conductor: ABP review",
+   "description": {
+    "from": "cl-3.conductor/abp.json",
+    "path": "result"
+   },
+   "sources": [
+    {
+     "file": "cl-3.conductor/abp.json",
+     "id": "abp-json"
+    }
+   ]
+  },
+  {
+   "id": "conductor-security",
+   "nav": "cl-3.conductor: security",
+   "kind": "json",
+   "out": "cl-3.conductor/security/",
+   "title": "cl-3.conductor: security review",
+   "description": {
+    "from": "cl-3.conductor/security.json",
+    "path": "result"
+   },
+   "sources": [
+    {
+     "file": "cl-3.conductor/security.json",
+     "id": "security-json"
+    }
+   ]
+  },
+  {
+   "id": "conductor-accountant",
+   "nav": "cl-3.conductor: accountant",
+   "kind": "json",
+   "out": "cl-3.conductor/accountant/",
+   "title": "cl-3.conductor: accountant review",
+   "description": {
+    "from": "cl-3.conductor/accountant.json",
+    "path": "result"
+   },
+   "sources": [
+    {
+     "file": "cl-3.conductor/accountant.json",
+     "id": "accountant-json"
+    }
+   ]
+  },
+  {
+   "id": "promptugal-conductor",
+   "nav": "cl-3.promptugal.conductor",
+   "kind": "overview",
+   "out": "cl-3.promptugal.conductor/",
+   "title": "Licence: cl-3.promptugal.conductor@dinis",
+   "lead": {
+    "from": "cl-3.promptugal.conductor/license_gen2.json",
+    "path": "result"
+   },
+   "sources": [],
+   "data": [
+    "cl-3.promptugal.conductor/license_gen2.json",
+    "cl-3.promptugal.conductor/links.json"
+   ],
+   "status": [
+    {
+     "label": "Result",
+     "from": "cl-3.promptugal.conductor/license_gen2.json",
+     "path": "result",
+     "as": "badge",
+     "wide": true
+    },
+    {
+     "label": "Generation",
+     "from": "cl-3.promptugal.conductor/license_gen2.json",
+     "path": "generation"
+    },
+    {
+     "label": "Issued by",
+     "from": "cl-3.promptugal.conductor/license_gen2.json",
+     "path": "issued_by"
+    },
+    {
+     "label": "Issued",
+     "from": "cl-3.promptugal.conductor/license_gen2.json",
+     "path": "issued_at",
+     "as": "time"
+    },
+    {
+     "label": "Valid until",
+     "from": "cl-3.promptugal.conductor/license_gen2.json",
+     "path": "valid_until"
+    },
+    {
+     "label": "Parent",
+     "from": "cl-3.promptugal.conductor/license_gen2.json",
+     "path": "parent"
+    },
+    {
+     "label": "Session",
+     "from": "cl-3.promptugal.conductor/links.json",
+     "path": "session"
+    },
+    {
+     "label": "JML review",
+     "from": "cl-3.promptugal.conductor/license_gen2.json",
+     "path": "reviews.jml"
+    },
+    {
+     "label": "ABP review",
+     "from": "cl-3.promptugal.conductor/license_gen2.json",
+     "path": "reviews.abp"
+    },
+    {
+     "label": "Security review",
+     "from": "cl-3.promptugal.conductor/license_gen2.json",
+     "path": "reviews.security"
+    },
+    {
+     "label": "Accountant review",
+     "from": "cl-3.promptugal.conductor/license_gen2.json",
+     "path": "reviews.accountant"
+    },
+    {
+     "label": "Agent's site",
+     "from": "cl-3.promptugal.conductor/links.json",
+     "path": "agent_site",
+     "wide": true
+    },
+    {
+     "label": "Site status",
+     "from": "cl-3.promptugal.conductor/links.json",
+     "path": "agent_site_status",
+     "wide": true
+    },
+    {
+     "label": "Agent's area (source)",
+     "from": "cl-3.promptugal.conductor/links.json",
+     "path": "agent_area_source",
+     "wide": true
+    },
+    {
+     "label": "setup.json",
+     "from": "cl-3.promptugal.conductor/links.json",
+     "path": "setup_json",
+     "wide": true
+    },
+    {
+     "label": "role.md",
+     "from": "cl-3.promptugal.conductor/links.json",
+     "path": "role_md",
+     "wide": true
+    },
+    {
+     "label": "Key",
+     "from": "cl-3.promptugal.conductor/links.json",
+     "path": "key_file",
+     "wide": true
+    },
+    {
+     "label": "Reference",
+     "from": "cl-3.promptugal.conductor/links.json",
+     "path": "reference_example",
+     "wide": true
+    }
+   ]
+  },
+  {
+   "id": "promptugal-conductor-licence",
+   "nav": "cl-3.promptugal.conductor: licence",
+   "kind": "json",
+   "out": "cl-3.promptugal.conductor/licence/",
+   "title": "cl-3.promptugal.conductor: the licence and its conditions",
+   "description": {
+    "from": "cl-3.promptugal.conductor/license_gen2.json",
+    "path": "result"
+   },
+   "sources": [
+    {
+     "file": "cl-3.promptugal.conductor/license_gen2.json",
+     "id": "license-json"
+    },
+    {
+     "file": "cl-3.promptugal.conductor/links.json",
+     "id": "links-json"
+    }
+   ]
+  },
+  {
+   "id": "promptugal-conductor-jml",
+   "nav": "cl-3.promptugal.conductor: JML",
+   "kind": "json",
+   "out": "cl-3.promptugal.conductor/jml/",
+   "title": "cl-3.promptugal.conductor: JML review",
+   "description": {
+    "from": "cl-3.promptugal.conductor/jml.json",
+    "path": "result"
+   },
+   "sources": [
+    {
+     "file": "cl-3.promptugal.conductor/jml.json",
+     "id": "jml-json"
+    }
+   ]
+  },
+  {
+   "id": "promptugal-conductor-abp",
+   "nav": "cl-3.promptugal.conductor: ABP",
+   "kind": "json",
+   "out": "cl-3.promptugal.conductor/abp/",
+   "title": "cl-3.promptugal.conductor: ABP review",
+   "description": {
+    "from": "cl-3.promptugal.conductor/abp.json",
+    "path": "result"
+   },
+   "sources": [
+    {
+     "file": "cl-3.promptugal.conductor/abp.json",
+     "id": "abp-json"
+    }
+   ]
+  },
+  {
+   "id": "promptugal-conductor-security",
+   "nav": "cl-3.promptugal.conductor: security",
+   "kind": "json",
+   "out": "cl-3.promptugal.conductor/security/",
+   "title": "cl-3.promptugal.conductor: security review",
+   "description": {
+    "from": "cl-3.promptugal.conductor/security_gen2.json",
+    "path": "result"
+   },
+   "sources": [
+    {
+     "file": "cl-3.promptugal.conductor/security_gen2.json",
+     "id": "security-json"
+    }
+   ]
+  },
+  {
+   "id": "promptugal-conductor-accountant",
+   "nav": "cl-3.promptugal.conductor: accountant",
+   "kind": "json",
+   "out": "cl-3.promptugal.conductor/accountant/",
+   "title": "cl-3.promptugal.conductor: accountant review",
+   "description": {
+    "from": "cl-3.promptugal.conductor/accountant_gen2.json",
+    "path": "result"
+   },
+   "sources": [
+    {
+     "file": "cl-3.promptugal.conductor/accountant_gen2.json",
+     "id": "accountant-json"
+    }
+   ]
+  },
+  {
+   "id": "services-video",
+   "nav": "cl-3.services.video",
+   "kind": "overview",
+   "out": "cl-3.services.video/",
+   "title": "Licence: cl-3.services.video@dinis",
+   "lead": {
+    "from": "cl-3.services.video/license.json",
+    "path": "result"
+   },
+   "sources": [],
+   "data": [
+    "cl-3.services.video/license.json",
+    "cl-3.services.video/links.json"
+   ],
+   "status": [
+    {
+     "label": "Result",
+     "from": "cl-3.services.video/license.json",
+     "path": "result",
+     "as": "badge",
+     "wide": true
+    },
+    {
+     "label": "Generation",
+     "from": "cl-3.services.video/license.json",
+     "path": "generation"
+    },
+    {
+     "label": "Issued by",
+     "from": "cl-3.services.video/license.json",
+     "path": "issued_by"
+    },
+    {
+     "label": "Issued",
+     "from": "cl-3.services.video/license.json",
+     "path": "issued_at",
+     "as": "time"
+    },
+    {
+     "label": "Valid until",
+     "from": "cl-3.services.video/license.json",
+     "path": "valid_until"
+    },
+    {
+     "label": "Parent",
+     "from": "cl-3.services.video/license.json",
+     "path": "parent"
+    },
+    {
+     "label": "Session",
+     "from": "cl-3.services.video/links.json",
+     "path": "session"
+    },
+    {
+     "label": "JML review",
+     "from": "cl-3.services.video/license.json",
+     "path": "reviews.jml"
+    },
+    {
+     "label": "ABP review",
+     "from": "cl-3.services.video/license.json",
+     "path": "reviews.abp"
+    },
+    {
+     "label": "Security review",
+     "from": "cl-3.services.video/license.json",
+     "path": "reviews.security"
+    },
+    {
+     "label": "Accountant review",
+     "from": "cl-3.services.video/license.json",
+     "path": "reviews.accountant"
+    },
+    {
+     "label": "Agent's site",
+     "from": "cl-3.services.video/links.json",
+     "path": "agent_site",
+     "wide": true
+    },
+    {
+     "label": "Site status",
+     "from": "cl-3.services.video/links.json",
+     "path": "agent_site_status",
+     "wide": true
+    },
+    {
+     "label": "Agent's area (source)",
+     "from": "cl-3.services.video/links.json",
+     "path": "agent_area_source",
+     "wide": true
+    },
+    {
+     "label": "setup.json",
+     "from": "cl-3.services.video/links.json",
+     "path": "setup_json",
+     "wide": true
+    },
+    {
+     "label": "role.md",
+     "from": "cl-3.services.video/links.json",
+     "path": "role_md",
+     "wide": true
+    },
+    {
+     "label": "Key",
+     "from": "cl-3.services.video/links.json",
+     "path": "key_file",
+     "wide": true
+    },
+    {
+     "label": "Reference",
+     "from": "cl-3.services.video/links.json",
+     "path": "reference_example",
+     "wide": true
+    }
+   ]
+  },
+  {
+   "id": "services-video-licence",
+   "nav": "cl-3.services.video: licence",
+   "kind": "json",
+   "out": "cl-3.services.video/licence/",
+   "title": "cl-3.services.video: the licence and its conditions",
+   "description": {
+    "from": "cl-3.services.video/license.json",
+    "path": "result"
+   },
+   "sources": [
+    {
+     "file": "cl-3.services.video/license.json",
+     "id": "license-json"
+    },
+    {
+     "file": "cl-3.services.video/links.json",
+     "id": "links-json"
+    }
+   ]
+  },
+  {
+   "id": "services-video-jml",
+   "nav": "cl-3.services.video: JML",
+   "kind": "json",
+   "out": "cl-3.services.video/jml/",
+   "title": "cl-3.services.video: JML review",
+   "description": {
+    "from": "cl-3.services.video/jml.json",
+    "path": "result"
+   },
+   "sources": [
+    {
+     "file": "cl-3.services.video/jml.json",
+     "id": "jml-json"
+    }
+   ]
+  },
+  {
+   "id": "services-video-abp",
+   "nav": "cl-3.services.video: ABP",
+   "kind": "json",
+   "out": "cl-3.services.video/abp/",
+   "title": "cl-3.services.video: ABP review",
+   "description": {
+    "from": "cl-3.services.video/abp.json",
+    "path": "result"
+   },
+   "sources": [
+    {
+     "file": "cl-3.services.video/abp.json",
+     "id": "abp-json"
+    }
+   ]
+  },
+  {
+   "id": "services-video-security",
+   "nav": "cl-3.services.video: security",
+   "kind": "json",
+   "out": "cl-3.services.video/security/",
+   "title": "cl-3.services.video: security review",
+   "description": {
+    "from": "cl-3.services.video/security.json",
+    "path": "result"
+   },
+   "sources": [
+    {
+     "file": "cl-3.services.video/security.json",
+     "id": "security-json"
+    }
+   ]
+  },
+  {
+   "id": "services-video-accountant",
+   "nav": "cl-3.services.video: accountant",
+   "kind": "json",
+   "out": "cl-3.services.video/accountant/",
+   "title": "cl-3.services.video: accountant review",
+   "description": {
+    "from": "cl-3.services.video/accountant.json",
+    "path": "result"
+   },
+   "sources": [
+    {
+     "file": "cl-3.services.video/accountant.json",
+     "id": "accountant-json"
+    }
+   ]
+  }
+ ]
 }

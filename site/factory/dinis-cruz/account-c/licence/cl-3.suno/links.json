@@ -1,0 +1,12 @@
+{
+ "about": "The trail from cl-3.suno@dinis's licence to the agent and back (standard section 5, Site__Agent__JML .agent-setup.md). Kept by the round's set-up lead (cl-3.jml) until the licence file carries agent_site itself.",
+ "agent": "cl-3.suno@dinis",
+ "session": "https://claude.ai/code/session_01Kw9UwBb2pmYed6siwrXN4c",
+ "agent_site": "suno.agents.sovereignweb.site/factory/dinis-cruz/cl-3/suno/ (planned address, not linked until it serves)",
+ "agent_site_status": "not served yet on 6 Dec 2026 23:50 UTC (404): the area landed at 2b48c28; linked by its source below until the site deploys it",
+ "agent_area_source": "https://github.com/SovereignWebsite/Site__Agent__Suno/tree/dev/site/factory/dinis-cruz/cl-3/suno",
+ "setup_json": "https://github.com/SovereignWebsite/Site__Agent__Suno/blob/dev/site/factory/dinis-cruz/cl-3/suno/setup.json",
+ "role_md": "https://github.com/SovereignWebsite/Site__Agent__Suno/blob/dev/site/factory/dinis-cruz/cl-3/suno/role.md",
+ "key_file": "https://github.com/SovereignWebsite/Site__Agent__Suno/blob/dev/site/keys/cl-3.suno.json",
+ "standard": "https://raw.githubusercontent.com/SovereignWebsite/Site__Agent__JML/dev/site/factory/dinis-cruz/cl-3/.agent-setup.md"
+}
