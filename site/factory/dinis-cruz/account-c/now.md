@@ -32,6 +32,7 @@ Previous "Waiting on Dinis":
 - Escalation rule from the same note: when Dinis is in this session, mention in one line any other maestro's wait on him older than a day.
 
 ## Running on account C
+- cl-3.crm.design-agencies (gen 1, from 03:22 UTC 6 Dec, T-002, Dinis's yes): session_01Kw9UwChfxBBmWXE3U7w36H; counterpart of cl-4.crm.design-agencies; lane MVP for cross-account messaging through vaults.
 - c.sgit (SGit platform cell, started 29 Nov): session_01Kw9UwCwsypjxF5oCMCsgGd; home AgileCell__Video__SGit (6863bd1). Reported 5 Dec 16:12Z: its PrompTugal work/* branch is gone (taken as intended, nothing lost); film 1 "What SGit is" building, awaiting Dinis on length and format; two site fixes (d707c60, 12c6753). No asks.
 - conductor.c (fifth session): session_01Kw9UwD3L8zyf39bRYUrKqc.
 - c.productions: gen 4 session_01Kw9UwFKKcjpnjowyxD9JQD (from 23:12 UTC 5 Dec; gen 3 session_01Kw9UwDmA5VC49aq6xN4abh recycled at ~766k); studio cells under it.
