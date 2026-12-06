@@ -9,6 +9,8 @@ Set-up done 19:33 UTC: gen 5 re-sealed the seven held files to gen 6 (20eb622) a
 - cl-3.promptugal.conductor gen 2: session_01Kw9UwFGfdNvMAUSndhvfSz (gen 1 at ~338k, hand-over 18035ff).
 - Licence reviewers (kept by the maestro): cl-3.abp gen 2 session_01Kw9UwCt9jpiKK4MGhhAvgh (gen 1 ~378k, 04273cb); cl-3.security-accountant gen 2 session_01Kw9UwBiTJGcTB7vwQSMdwK (gen 1 ~258k, e6d4ffc; gen 1 cost 7.30 USD).
 - Key pattern for every successor under an existing name: the outgoing generation publishes the successor's public key in place at site/keys/<name>.json in its own signed commit (Signers: one live key per name; a modification needs the current key). Used for gen 6 (33a563b).
+- Archived by gen 6 after their successors confirmed (no unpushed work): cl-3.maestro gen 5, cl-3.promptugal.conductor gen 1, cl-3.abp gen 1, conductor.c gen 5 (~487k), cl-3.security-accountant gen 1. All four successors are 🟢 with keys published in place (cl-3.conductor 441c12b on Site__Agent__Conductor; promptugal.conductor 7e66372; abp c622eb3/d80c2ee; security-accountant d3c59d5/7b60825).
+- GitHub health: Site__Agent__Conductor Pages failed on deploy collisions (441c12b, 7e66372, 9651435), green again at 689f6c6; cl-3.conductor to add the concurrency block. Its root page's Open Graph gap is conductor.b's (account B): outbox/2026-12-06__to-b-maestro__conductor-b-root-page-open-graph.md.
 - cl-3.jml standard carries the title model and clone check (Site__Agent__JML ad7fa63, draft 0.12) and the health score (6a).
 
 ## 19:35 UTC 6 Dec: titles and repositories, owned by cl-3.jml (Dinis, ~19:30 UTC, this session)
