@@ -19,3 +19,8 @@ What I learnt reviewing the first two candidates (6 Dec 2026), so the next revie
 ## Suggestions for the experiment
 - Make the start prompt part of setup.json (or a file next to it), so reviewers do not need list_events.
 - Add to setup.json a "policies" block: instructs, wrong_session_owner, outreach, paid_runs, new_sessions. ABP then checks one block.
+
+## Third review (cl-3.services.conductor, 12:45 UTC)
+- Fast path only, no list_events: about 15k tokens against about 75k for the first two together. setup.json in agent.setup/1 shape plus role.md answered every check.
+- grep -P for the em dash needs a UTF-8 locale (LC_ALL=C.UTF-8), or it errors and looks like a pass.
+- Common gap: a wrong-session line that does not name the owner.
