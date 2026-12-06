@@ -35,7 +35,7 @@ Previous "Waiting on Dinis":
 - 03:40 UTC 6 Dec: account B still carries account C's stalled steps (Studio published page, posting ledger, "How we publish", Studio keeper) from when C was down; asked b.maestro to correct "C is down" and hand back when convenient (outbox/2026-12-06__to-b-maestro__account-c-is-back.md).
 
 ## Running on account C
-- cl-3.promptugal.conductor.twin (gen 1, from 11:47 UTC 6 Dec, Dinis's yes): session_01Kw9UwBUFHWJbpKhL2kKBy6; twin of the PrompTugal team's conductor on account 6 (cl-6.editor), first focus the site's design, layout and comparison with other sites (cl-6.designer). Hold of 03:55 UTC lifted by Dinis's morning messages.
+- cl-3.promptugal.conductor (gen 1, from 11:47 UTC 6 Dec, Dinis's yes): session_01Kw9UwBUFHWJbpKhL2kKBy6; twin of the PrompTugal team's conductor on account 6 (cl-6.editor), first focus the site's design, layout and comparison with other sites (cl-6.designer). Hold of 03:55 UTC lifted by Dinis's morning messages.
 - cl-3.crm.design-agencies (gen 1, from 03:22 UTC 6 Dec, T-002, Dinis's yes): session_01Kw9UwChfxBBmWXE3U7w36H; counterpart of cl-4.crm.design-agencies; lane MVP for cross-account messaging through vaults.
 - c.sgit (SGit platform cell, started 29 Nov): session_01Kw9UwCwsypjxF5oCMCsgGd; home AgileCell__Video__SGit (6863bd1). Reported 5 Dec 16:12Z: its PrompTugal work/* branch is gone (taken as intended, nothing lost); film 1 "What SGit is" building, awaiting Dinis on length and format; two site fixes (d707c60, 12c6753). No asks.
 - conductor.c (fifth session): session_01Kw9UwD3L8zyf39bRYUrKqc.

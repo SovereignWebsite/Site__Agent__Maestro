@@ -36,7 +36,7 @@ How: a background watch in this session (tools/../scratchpad loop, git fetch eve
 ## Twins: talk to any account C agent from the other account (Dinis, 5 Dec ~23:15 UTC, this session)
 Dinis's ask, in short: from a session on the other account, talk to "the same agent" as here (for example c.productions), give it actions, instructions and requests, and have them land here and be acted on; 5, 10 or 20 minutes is fine, an hour is the worst case.
 
-**Shape.** Each account C agent that Dinis wants to reach gets a **twin**: a session on cl-4 with the same name plus `.twin` (e.g. `cl-4.c.productions.twin`), started by cl-4.maestro. The twin is a thin mirror, not a second worker: it knows the agent's state from GitHub and passes Dinis's words across; the real agent on cl-3 does the work.
+**Shape.** Each account C agent that Dinis wants to reach gets a **twin**: a session on cl-4 with the same name plus `.twin` (e.g. `cl-4.c.productions`), started by cl-4.maestro. The twin is a thin mirror, not a second worker: it knows the agent's state from GitHub and passes Dinis's words across; the real agent on cl-3 does the work.
 
 **Channel, one folder per agent** in this repository: `site/factory/dinis-cruz/account-c/twins/<agent>/`
 - `inbox.md`: the twin appends Dinis's words verbatim (with its session link and time) and the ask, one numbered item each, signed commit.
