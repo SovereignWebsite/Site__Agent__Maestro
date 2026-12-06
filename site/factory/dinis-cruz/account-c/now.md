@@ -34,6 +34,8 @@ Previous "Waiting on Dinis":
 
 - 03:40 UTC 6 Dec: account B still carries account C's stalled steps (Studio published page, posting ledger, "How we publish", Studio keeper) from when C was down; asked b.maestro to correct "C is down" and hand back when convenient (outbox/2026-12-06__to-b-maestro__account-c-is-back.md).
 
+- **SG/Send cost (Dinis, ~12:40 UTC 6 Dec, in cl-3.crm.design-agencies' session):** "for now we can assume that the cost of the SG/Send repos and append lanes is free (since it basically just the cost of a lambda function execution and S3 call) and it is our own service" (recorded there, 26ddcf3). Accountant reviews treat SG/Send as free.
+
 ## Running on account C
 - cl-3.services.conductor (gen 1, from 12:30 UTC 6 Dec, T-003, Dinis's yes): session_01Kw9UwErsei2EvF8zvfVBju; licence round first. cl-3.jml now leads on set-up (.agent-setup.md standard, agents' sites), Dinis ~12:25 UTC.
 - Licence reviewers (gen 1, from 12:18 UTC 6 Dec, Dinis's yes): cl-3.jml session_01Kw9UwEm3f8HuQTPmTHiEaV; cl-3.abp session_01Kw9UwC1NYMd3FJU2EmZq57; cl-3.security-accountant session_01Kw9UwFBNPhbGqUt3mwaPyT. Candidates: cl-3.promptugal.conductor, cl-3.crm.design-agencies. Design: license-to-operate.md; reviews in licence/.
