@@ -31,6 +31,8 @@ Previous "Waiting on Dinis":
 - Debrief deck for Dinis (his ask in account F's maestro session, 4 Dec ~15:15 UTC, relayed to every maestro in Site__Agent__Maestro__Claude__6 account-f/outbox/2026-12-04__to-all-maestros__debrief-decks-and-escalation.md): 12 to 18 visual, data-driven slides on where account C is, what has happened, objectives and waits on Dinis; link to go in decks/<date>.md here. Not yet made.
 - Escalation rule from the same note: when Dinis is in this session, mention in one line any other maestro's wait on him older than a day.
 
+- 03:40 UTC 6 Dec: account B still carries account C's stalled steps (Studio published page, posting ledger, "How we publish", Studio keeper) from when C was down; asked b.maestro to correct "C is down" and hand back when convenient (outbox/2026-12-06__to-b-maestro__account-c-is-back.md).
+
 ## Running on account C
 - cl-3.crm.design-agencies (gen 1, from 03:22 UTC 6 Dec, T-002, Dinis's yes): session_01Kw9UwChfxBBmWXE3U7w36H; counterpart of cl-4.crm.design-agencies; lane MVP for cross-account messaging through vaults.
 - c.sgit (SGit platform cell, started 29 Nov): session_01Kw9UwCwsypjxF5oCMCsgGd; home AgileCell__Video__SGit (6863bd1). Reported 5 Dec 16:12Z: its PrompTugal work/* branch is gone (taken as intended, nothing lost); film 1 "What SGit is" building, awaiting Dinis on length and format; two site fixes (d707c60, 12c6753). No asks.
