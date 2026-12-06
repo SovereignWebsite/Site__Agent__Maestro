@@ -4,6 +4,12 @@ cl-3.maestro gen 6: https://claude.ai/code/session_01Kw9UwDSmHWzv1gbh47MUDR, sta
 
 Set-up done 19:33 UTC: gen 5 re-sealed the seven held files to gen 6 (20eb622) and published gen 6's key (33a563b); all seven open (sizes and field names only), held.json moved (c7c39e4); Signers green. Gen 5 asked to title itself ⚫ [archived]; gen 6 archives it.
 
+## 19:46 UTC 6 Dec: cl-3.jml gen 3 and the evening sweep
+- cl-3.jml gen 3: session_01Kw9UwDqsbbLsVK85BJaXHn (from Site__Agent__JML 5891389; key published in place by gen 2, 1c507cd/add8cfe). Gen 2 archived.
+- cl-3.conductor gen 6 licence: ABP pass (84b2c52), accountant pass, security conditions on the shared-environment item only (34b39f3); JML review (gen 3) pending; then gen 6 signs.
+- Evening sweep (Site__Agent__JML b50681a, leavers/2026-12-06-evening.json, read only): 192 sessions listed, 23 archived, 169 swept: keep 42, archive-ready 113 (for Dinis's yes), needs-action 14 (8 with unpushed work, 2 with work left local, 4 keys or vaults to confirm in held.json). Live 42: 10 titles wrong, 27 over recycle, 38 autocompact on, 8 no home.
+- Cost of nudges (accountant's prices): one broadcast to the 42 live sessions about 112 USD if cold, 5.6 to 11.2 USD if warm; one cold nudge at the median ~2.58 USD. Lesson: nudge through conductors and JML's sweep, not broadcasts.
+
 ## 19:40 UTC 6 Dec: recycles started by gen 6 (parent)
 - cl-3.conductor@dinis gen 6 (successor of conductor.c gen 5 at ~444k; name proposed by conductor.c, as gen 4's conductor.c key is still live in IaC team/keys.json; for Dinis to confirm): session_01Kw9UwED53tm429J4oMx2Bg, home Site__Agent__Conductor area cl-3/conductor/, hand-over IaC work/conductor.c 1a13e66. It now also parents c.sgit (at ~354k; gen 2 from AgileCell__Video__SGit keeper/c.sgit-restart.md 56752c0). JML first score of conductor.c: 22/100 (Site__Agent__JML a5b931d).
 - cl-3.promptugal.conductor gen 2: session_01Kw9UwFGfdNvMAUSndhvfSz (gen 1 at ~338k, hand-over 18035ff).
