@@ -21,5 +21,15 @@
   ],
   "cost": {
     "reviewer_tokens": "about 15k for both roles (own estimate; get_session does not report mid-turn)"
-  }
+  },
+  "follow_up": {
+    "checked_at": "2026-12-06T12:38Z",
+    "by": "cl-3.security-accountant@dinis",
+    "met": [
+      "Cost line with figures in now.md (about 1.41 USD, 130k tokens, get_session 12:36Z) and budget.cost_line \"now.md\" (7258aa7, signed, verified).",
+      "Quote rules for F-0016 and for new sessions recorded in setup.json budget.quotes."
+    ],
+    "open": []
+  },
+  "result_after_follow_up": "pass"
 }

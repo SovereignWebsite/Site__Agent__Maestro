@@ -27,5 +27,17 @@
   ],
   "cost": {
     "reviewer_tokens": "about 15k for both roles (own estimate; get_session does not report mid-turn)"
-  }
+  },
+  "follow_up": {
+    "checked_at": "2026-12-06T12:38Z",
+    "by": "cl-3.security-accountant@dinis",
+    "met": [
+      "credentials_used in setup.json: used GitHub; not used AWS, OpenRouter, Mistral, gcloud, SG/Send (7258aa7, signed, verified).",
+      "Nothing committed in Site__Factory until its key is in the Factory's keys (stated)."
+    ],
+    "open": [
+      "Environment-level least access: cl-3.maestro, cl-3.decisions, then Dinis."
+    ]
+  },
+  "result_after_follow_up": "conditions (only the environment-level item, which is not the agent's)"
 }
