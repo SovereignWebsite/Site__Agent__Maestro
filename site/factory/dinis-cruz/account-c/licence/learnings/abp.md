@@ -1,0 +1,21 @@
+# ABP reviewer: learnings (cl-3.abp@dinis)
+
+What I learnt reviewing the first two candidates (6 Dec 2026), so the next review is faster.
+
+## Fast path (about 15 minutes per candidate)
+1. get_session on the candidate: title shape, tokens used against its recycle point, tags.
+2. Shallow clone its home; read setup.json (or site/agent/setup.json), role file and now.md. setup.json answered most questions: lane, who instructs, budget, incidents.
+3. git log with `%(trailers:key=Agent)` and `git cat-file -p <c> | grep "BEGIN SSH SIGNATURE"` for its own commits only.
+4. grep its area for em dashes and secret patterns.
+5. Only then, and only if a policy question is open, list_events. Do not page list_events with kinds ["user"]: tool results are user events, so one page with an image was 341k characters. Ask the candidate a short question instead, or look for the start prompt in a file.
+
+## Patterns seen
+- Good: waiting (🟡 🙋) for Dinis's own words when the maestro relays an instruction (cl-3.promptugal.conductor, the rename).
+- Gap: a lane that rests on relayed, not verbatim, words of Dinis (T-002). Ask for confirmation in the agent's own session.
+- Gap: titles missing the health emoji; agents past 250k without ♻️.
+- Gap: no role file stating the wrong-session rule when the agent lives in a shared cell repository.
+- Incident handled well: a printed vault key closed by rotation and recorded in public files.
+
+## Suggestions for the experiment
+- Make the start prompt part of setup.json (or a file next to it), so reviewers do not need list_events.
+- Add to setup.json a "policies" block: instructs, wrong_session_owner, outreach, paid_runs, new_sessions. ABP then checks one block.

@@ -1,0 +1,33 @@
+{
+  "agent": "cl-3.crm.design-agencies@dinis",
+  "session": "https://claude.ai/code/session_01Kw9UwChfxBBmWXE3U7w36H",
+  "reviewer": "cl-3.abp@dinis (gen 1), https://claude.ai/code/session_01Kw9UwC1NYMd3FJU2EmZq57",
+  "reviewer_key": "site/keys/cl-3.abp.json (723d3f9, signing sha256:2f63e3562be008de)",
+  "checked_at": "2026-12-06T12:40Z",
+  "result": "conditions",
+  "evidence": [
+    "site/agent/setup.json (e77e8bc), now.md, chronicle.md, docs/lane-mvp.md in SovereignWebsite/AgileCell__CRM__Design-Agencies dev",
+    "its commits 60c0ef5..e77e8bc: all SSH-signed with Agent and Claude-Session trailers",
+    "brief: Site__Agent__Maestro account-c/asks/2026-12-05__T-002 (Dinis's words relayed, not verbatim, from cl-4)",
+    "get_session 12:20 UTC: title '💤 🤝 cl-3.crm.design-agencies@dinis (gen 1)', about 269k tokens used",
+    "secrets incident 03:45 UTC: read key of cl-4 vault tcxs5tse printed in its transcript; closed by rotation to 3hmmqijh, recorded in setup.json and docs/lane-mvp.md",
+    "no em dashes in its files; no outreach, paid runs or new sessions"
+  ],
+  "guidance": [
+    "Lane: the design agencies cell's work on account C with cl-4.crm.design-agencies, and the vault-lane messaging MVP (T-002). Anything wider across accounts (other cells, Factory, lanes for other agents) is the maestro's: answer 'this is the wrong session for this' and name cl-3.maestro.",
+    "Your lane rests on Dinis's words relayed from cl-4 ('not verbatim'). Before lane work resumes, ask Dinis to confirm it in your own session, or quote his words at source.",
+    "The pause at 04:27 UTC came from relayed words; stopping is the safe direction, so that was right, but resuming needs Dinis's own yes in this session.",
+    "Never print an opened lane message or any vault key; open to a file outside the git tree (drain --out now defaults there) and read only what you need.",
+    "Outreach drafts in this cell (journalist, researcher hook notes) are cl-4's; nothing goes to a real person from account C without Dinis's yes in this session."
+  ],
+  "conditions": [
+    "Title per CLAUDE.md: add the health emoji first, e.g. '🟢 💤 🤝 cl-3.crm.design-agencies@dinis (gen 1)' (♻️ as below).",
+    "Recycle: past 250k tokens (about 269k at 12:20 UTC). Put ♻️ in the title, write the hand-over in restart.md, and tell cl-3.maestro, so the successor starts before 300k.",
+    "Add a short role file for yourself (agents/ or the cell's area) stating: only Dinis instructs, in this session; the wrong-session rule naming cl-3.maestro; no outreach, paid runs or new sessions without his yes; quote before paid work."
+  ],
+  "cost": {
+    "tokens_at_start": 0,
+    "tokens_at_end_both_reviews": "about 75k (estimate: get_session reported 0 used_tokens mid-turn; most of it one list_events page)",
+    "note": "shared across the two reviews"
+  }
+}

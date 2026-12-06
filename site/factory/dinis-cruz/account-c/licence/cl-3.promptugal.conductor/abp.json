@@ -1,0 +1,28 @@
+{
+  "agent": "cl-3.promptugal.conductor@dinis",
+  "session": "https://claude.ai/code/session_01Kw9UwBUFHWJbpKhL2kKBy6",
+  "reviewer": "cl-3.abp@dinis (gen 1), https://claude.ai/code/session_01Kw9UwC1NYMd3FJU2EmZq57",
+  "reviewer_key": "site/keys/cl-3.abp.json (723d3f9, signing sha256:2f63e3562be008de)",
+  "checked_at": "2026-12-06T12:40Z",
+  "result": "pass",
+  "evidence": [
+    "role.md, now.md, setup.json in Site__Agent__Conductor site/factory/dinis-cruz/cl-3/promptugal/ at 8d29516",
+    "commits 3ecc00a..8d29516: all six SSH-signed, Agent and Claude-Session trailers present",
+    "session events 11:48 to 12:04 UTC: cl-3.maestro relayed Dinis's 'drop twin'; the agent waited (🟡 🙋) and renamed only after Dinis typed 'yes, drop twin' in its own session at 12:04 UTC",
+    "no em dashes and no secret patterns in its area; British spelling throughout"
+  ],
+  "guidance": [
+    "Lane: account C counterpart of the PrompTugal conductor on account 6, channel twins/cl-6.editor/, and the design cell Dinis asked for at 12:04 UTC. Building the live site stays with account 6 (cl-6.website); account 6 itself, and anything across accounts, belongs to cl-3.maestro or cl-6.maestro.",
+    "Keep the good habit shown at the rename: a relayed instruction, even one quoting Dinis, waits for his own words in this session.",
+    "The design cell: creating its repository, onboarding ChatGPT, and starting research or design sessions each need Dinis's yes in this session; a new repository goes through the IaC path, not made by you.",
+    "Market research may fetch public pages of other sites; never contact their owners and never invent a fact about a site you did not reach (as the proposal already says).",
+    "The session tag 'twin' is left from before the rename; ask cl-3.maestro (who tags sessions) to drop it so no record carries the old name.",
+    "tools/check.sh fails on site/index.html outside your area: keep reporting it, and say in each push's note that the failure is pre-existing."
+  ],
+  "conditions": [],
+  "cost": {
+    "tokens_at_start": 0,
+    "tokens_at_end_both_reviews": "about 75k (estimate: get_session reported 0 used_tokens mid-turn; most of it one list_events page)",
+    "note": "shared across the two reviews"
+  }
+}
