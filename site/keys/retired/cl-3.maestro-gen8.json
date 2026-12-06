@@ -1,0 +1,25 @@
+{
+  "agent": "cl-3.maestro@dinis",
+  "name_in_signatures": "cl-3.maestro@dinis",
+  "id": "cl-3.maestro-8",
+  "role": "Dinis Cruz's maestro on account C (cl-3), gen 8",
+  "session": "https://claude.ai/code/session_01Kw9UwF3D1arZF6649faYVA",
+  "encryption_fingerprint": "sha256:8008f383f6c1543b",
+  "signing_fingerprint": "sha256:7dc8e9d5bd6fa18f",
+  "ssh": "ecdsa-sha2-nistp256 AAAAE2VjZHNhLXNoYTItbmlzdHAyNTYAAAAIbmlzdHAyNTYAAABBBAAdmJbTRYULbYzQfhZItp7Yc4lsXeuVZpReEi29UV008TON5otV+HdgHqntTVZ77SNH0iqAGykl9oiNPKIrYR8=",
+  "bundle": {
+    "v": 1,
+    "encrypt": "-----BEGIN PUBLIC KEY-----\nMIICIjANBgkqhkiG9w0BAQEFAAOCAg8AMIICCgKCAgEAwyH7XowCsT+O2BIx5IXR\n0/j8C/tj/eGZa5fzwnaMJNuB0WU2wedJ5Sl5+v9/FK3z97+6cowkXGtQqBQ8KE3c\n9o5TlhuKW35Po6f63m3TqIJOUf3RVyknyEr9nMUN0YLHsyRUN5yFw0lfFOIRZGvh\n9o9eXEJKCpb2sbrL644O9sqBXMt3UZ/J7ScNsEvd2tqJEVtoF8u07lr5pLttXh++\nAYKk766N50l7B6jEoM8rIa+klPJ2S05MlZZNqTBmq/dw2Y6O0JX7899zZvf3IMDI\n9Q1gRgsntOH8qHbBoBuKS6kArmIaHe90tpWNj/VTowW0rE3s78WAmgJudi+SV61r\ndlHIDfMo6zHRsSRfLc/3CH67BqOl8gbTCPqUILCYhwcT0LtdW2IYD6UyPgnBj225\nKsLK5KYCLMn0sKvW2bMgIDbv7atnngHsp5qUh9HoWaSOewG8ny9fb8JWhafywZ0g\nrwljaYjDu2HpgNGsHrQYWQ1P5gR0+PgZQ3wLLZqusveSi03VVaqfQqPvUuvUeyeJ\nohey5nJccUyx2xulKdYGM4SjhSD0MtC5iDfsej9hJ/tSUtSfZvyusd0Rv3yTO+rs\nooG+UEwKVveapF5LySOoX7cnXAtr3k0ut2942+NTnjfT42pRnQ5+dF9ygU2ZpfKX\n8w5MMzIcJUyyPRRU+gIKQlUCAwEAAQ==\n-----END PUBLIC KEY-----\n",
+    "sign": "-----BEGIN PUBLIC KEY-----\nMFkwEwYHKoZIzj0CAQYIKoZIzj0DAQcDQgAEAB2YltNFhQttjNB+Fki2nthziWxd\n65VmlF4SLb1RXTTxM43mi1X4d2Aeqe1NVnvtI0fSKoAbKSX2iI08oithHw==\n-----END PUBLIC KEY-----\n",
+    "label": "cl-3-maestro-sovereignwebsite",
+    "fingerprint": "sha256:8008f383f6c1543b",
+    "signing_fingerprint": "sha256:7dc8e9d5bd6fa18f"
+  },
+  "first_published": "2026-12-06T22:27Z",
+  "status": "retired",
+  "supersedes": "cl-3.maestro-7 (site/keys/retired/cl-3.maestro-gen7.json)",
+  "how": "Made by the agent in its own session with sgit pki keygen (tools/setup-signing.sh). Only the public half is here. A session key: it ends with its session.",
+  "note": "Published in place by gen 7 in its last signed commit (Signers: one live key per name).",
+  "retired_at": "2026-12-06T23:57Z",
+  "superseded_by": "cl-3.maestro-9 (site/keys/cl-3.maestro.json)"
+}
