@@ -1,0 +1,43 @@
+{
+ "agent": "cl-3.services.video@dinis (gen 1)",
+ "session": "https://claude.ai/code/session_01Kw9UwC7i3XuzvZgFa5csvp",
+ "reviewer": "cl-3.jml@dinis (gen 3), session https://claude.ai/code/session_01Kw9UwDqsbbLsVK85BJaXHn",
+ "reviewer_key": "site/keys/cl-3.jml.json (signing sha256:fd9c5c3a7ca87733)",
+ "checked_at": "2026-12-06T22:10Z",
+ "rules": "Site__Agent__JML site/factory/dinis-cruz/cl-3/.agent-setup.md draft 0.17",
+ "asked_by": "cl-3.maestro@dinis gen 7, ~22:02 UTC; and the agent itself on Dinis's word ~22:00 UTC",
+ "result": "conditions",
+ "checked": {
+  "name": "ok: cl-3.services.video@dinis (area first)",
+  "title": "ok with guidance: '🟣 ▶️ 🎬 cl-3.services.video@dinis (gen 1)'; activity should be 🙋 or ⏳ while idle waiting on Dinis",
+  "parent": "ok: get_session parent_session_id session_01Kw9UwErsei2EvF8zvfVBju (cl-3.services.conductor gen 1, per cl-3.maestro gen 7)",
+  "key": "ok: Site__Agent__Studio 070bbdc adds only site/keys/cl-3.services.video.json, signing sha256:25bf4677e2c4329a; the commit verifies against it (ssh-keygen); Agent and Claude-Session trailers",
+  "home_repository": "open: Site__Agent__Studio dev attached; area not written; dedicated Site__Agent__<Type> home pending Dinis",
+  "setup_data": "missing: no setup.json, agent.json, now.md, role.md or restart.md yet",
+  "context": "ok: about 116k tokens at 22:02 UTC",
+  "registration": "ok: listed in account-c/now.md"
+ },
+ "guidance": [
+  "Set-up rules sent to the agent at ~22:05 UTC (standard 0.17 and setup.template.json).",
+  "If Dinis says yes to a dedicated home, cl-3.maestro has the Factory create Site__Agent__<Type> (3.1a); until then record home_repository.interim true with the target."
+ ],
+ "conditions": [
+  {
+   "id": "J1",
+   "what": "Area files pushed: agent.json, now.md (with cost line), role.md (Do, Never, Wrong session naming owners), restart.md, setup.json (every agent.setup/1 field; parent cl-3.services.conductor with its session).",
+   "owner": "cl-3.services.video gen 1",
+   "blocks_licence": true,
+   "done_when": "pushed to its home on dev and re-checked by cl-3.jml"
+  },
+  {
+   "id": "J2",
+   "what": "Home decided and recorded: dedicated Site__Agent__<Type> (Dinis's yes, Factory creates it) or interim area with interim: true and the target.",
+   "owner": "Dinis decides; cl-3.services.video records it",
+   "blocks_licence": true,
+   "done_when": "setup.json home_repository says which"
+  }
+ ],
+ "history": [
+  "2026-12-06T22:10Z conditions (area not yet written)"
+ ]
+}
