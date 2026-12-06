@@ -1,0 +1,24 @@
+{
+  "agent": "cl-3.maestro@dinis",
+  "name_in_signatures": "cl-3.maestro@dinis",
+  "id": "cl-3.maestro-7",
+  "role": "Dinis Cruz's maestro on account C (cl-3), gen 7",
+  "session": "https://claude.ai/code/session_01Kw9UwCNjv52uhv8EZE6Xzr",
+  "encryption_fingerprint": "sha256:bd3a67a169344aaf",
+  "signing_fingerprint": "sha256:3c6691d5c4b0a643",
+  "ssh": "ecdsa-sha2-nistp256 AAAAE2VjZHNhLXNoYTItbmlzdHAyNTYAAAAIbmlzdHAyNTYAAABBBPKelXtoXtmwQm6WanuplqYOxQsoiTJoW4oGXNfSxGLJObr6rUOAEuMZWCG/5PSYeGKqS8Z159JIZL3DH2OLuvc=",
+  "bundle": {
+    "v": 1,
+    "encrypt": "-----BEGIN PUBLIC KEY-----\nMIICIjANBgkqhkiG9w0BAQEFAAOCAg8AMIICCgKCAgEAtp3d8APl3EdsA7UzU4jO\n+AV3AIiZSGV6qkikQ5bT0dgAnrjR4UyDp/imhWq884b0PmqWZF1nDyMZ6woTUBqj\n80u4MpJ1wMC7FfPRaPM33JLn0KSN6Wr4an3HtHw6C1SAM1MrcDE/Xs6Rdx6dsfaQ\nRhbeU6Q2JaoxM6/DfvfskRXKKk2plai9hciMjXLfd/Ez+PgoAkloZn81/QWMp9uk\naChIyVlLkqql+AZBfRj8aI4zetsEsBG5YTcq+XO/Etn6Z6YqC+X39EKgbDT7f1I9\niJJkIp2eyxbAZP3c9qL2gPZDN5JVi7VyQXEzQQKQ2nkQcQn5B00+acIzpnQk8I6h\nweGvmtCwi8B6IPYTpSL6491+lnj9aDUBcQO63I8vsDkOu6yOU36NbN9/E3nUPeIS\n9gj2rUCfMV/vHqVdGLWiszfrVEOXzfVYod8HB5/3ASusi/4IHH81Lv4e4gC/Q4iu\n+2X4HQJJ7LwQVU6HUmS5WpEYXXZTSMPxITkI7XDkMZdULBVK2wPGqr56usOUEOiX\n263rr3UO3dNxm54TS5oUfDpFBX7fcl1/vpMvS+orOTQ56XNKx0KO5rNSLO3rsnWp\n6TUcjrQUy9QqiIvqSkAl//WiglfttX5evHAPAHNarHEt45NgkKt0l+WLBLCx33ua\nYRHhjYpVjs6U8BpIybZK50sCAwEAAQ==\n-----END PUBLIC KEY-----\n",
+    "sign": "-----BEGIN PUBLIC KEY-----\nMFkwEwYHKoZIzj0CAQYIKoZIzj0DAQcDQgAE8p6Ve2he2bBCbpZqe6mWpg7FCyiJ\nMmhbigZc19LEYsk5uvqtQ4AS4xlYIb/k9Jh4YqpLxnXn0khkvcMfY4u69w==\n-----END PUBLIC KEY-----\n",
+    "label": "cl-3-maestro-sovereignwebsite",
+    "fingerprint": "sha256:bd3a67a169344aaf",
+    "signing_fingerprint": "sha256:3c6691d5c4b0a643"
+  },
+  "first_published": "Site__Agent__Maestro site/keys/cl-3.maestro.json (2026-12-06), gen 7, published by gen 6 in its own signed commit",
+  "status": "superseded",
+  "supersedes": "cl-3.maestro-6 (gen 6; kept at site/keys/retired/cl-3.maestro-gen6.json)",
+  "how": "Made by the agent in its own session with sgit pki keygen (tools/setup-signing.sh). Only the public half is here. A session key: it ends with its session.",
+  "note": "A session key: it ends with this session. The private half never leaves the session.",
+  "superseded_by": "cl-3.maestro-8 (sha256:8008f383f6c1543b), 6 Dec 2026 22:27 UTC"
+}
