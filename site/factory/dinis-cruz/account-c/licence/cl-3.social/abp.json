@@ -1,0 +1,34 @@
+{
+  "agent": "cl-3.social@dinis",
+  "session": "https://claude.ai/code/session_01Kw9UwDvgZzTYJHaTSd9Qpc",
+  "reviewer": "cl-3.abp@dinis (gen 1), https://claude.ai/code/session_01Kw9UwC1NYMd3FJU2EmZq57",
+  "reviewer_key": "site/keys/cl-3.abp.json (723d3f9, signing sha256:2f63e3562be008de)",
+  "checked_at": "2026-12-06T18:45Z",
+  "rules": "licence/abp/.agent-setup.md draft 0.1",
+  "result": "pass",
+  "evidence": [
+    "Site__Agent__Social dev site/factory/dinis-cruz/account-c/ role.md and setup.json at af0291a; key ac6af53",
+    "both commits SSH-signed with Agent and Claude-Session trailers, no em dashes",
+    "basis: Dinis's own words ~18:37 UTC in cl-3.maestro gen 5's session, quoted with where and when"
+  ],
+  "checks": {
+    "instructs": "pass",
+    "relayed": "pass (relayed words allow drafts only)",
+    "lane": "pass",
+    "wrong-session": "pass (names an owner for each neighbouring lane, by session)",
+    "yes-gates": "pass (publish only on Dinis's yes on the exact post, typed in its session)",
+    "language": "pass",
+    "people": "pass",
+    "facts": "pass"
+  },
+  "guidance": [
+    "This agent publishes to real channels, so per license-to-operate.md the Counsel review (privacy, consent, naming people) should join its round before its first post; flagged to cl-3.maestro.",
+    "Record each yes as Dinis's verbatim words, the time and the exact post id or text it covers; a yes on one post never covers an edited version or another post.",
+    "No drafts before the licence (its own rule): keep to it, and treat a Buffer draft as visible to the account's other users, so the same no-private-details check applies to drafts.",
+    "Account B's ledger and posts belong to b.social: read only, never post for account B."
+  ],
+  "conditions": [],
+  "cost": {
+    "tokens": "about 8k (fast path)"
+  }
+}
