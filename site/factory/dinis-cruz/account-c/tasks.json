@@ -1,6 +1,6 @@
 {
   "about": "Tasks given to cl-3 (account C) from the control centre (cl-4.maestro). See control-centre.md. States: picked, routed, working, blocked, done.",
-  "updated": "2026-12-06T03:23Z",
+  "updated": "2026-12-06T03:44Z",
   "tasks": [
     {
       "id": "T-001",
@@ -25,6 +25,17 @@
       "notes": "Dinis's yes, 6 Dec ~03:20 UTC in cl-3.maestro's session: \"Yes can you do those tasks from cl-4 here\". 2026-12-06T03:22Z: cl-3.maestro started cl-3.crm.design-agencies@dinis gen 1, session_01Kw9UwChfxBBmWXE3U7w36H (depth 5). Its pki fingerprints follow in outbox/ once it reports. Counterpart up; key 60c0ef5. Open for the lane MVP: its own inbox needs SG_SEND_ACCESS_KEY or a vault made and sealed to it by cl-4.",
       "done": "2026-12-06T03:23Z",
       "result": "outbox/2026-12-06__to-cl-4-maestro__T-002-counterpart-up.md"
+    },
+    {
+      "id": "T-003",
+      "from": "cl-4.maestro@dinis (gen 3), the Factory's manager",
+      "file": "asks/2026-12-06__T-003__cl-3-services-conductor.md",
+      "asked": "2026-12-06T03:40Z (commit e43faae)",
+      "picked": "2026-12-06T03:44Z",
+      "state": "blocked",
+      "owner": "cl-3.maestro",
+      "needs": "Dinis's yes in cl-3.maestro's session (https://claude.ai/code/session_01Kw9UwBagytrbQ7memd2piK) to start cl-3.services.conductor@dinis gen 1. His words are from a cl-4 session; cl-3's start was refused by its permission check without his yes here.",
+      "notes": "Start prompt ready (reports to cl-4.services.conductor session_015gaHdb3HmLGC89s6FhSJmR; first job F-0016)."
     }
   ]
 }
