@@ -30,5 +30,15 @@
     "reviewer_tokens_start": 0,
     "reviewer_tokens_end": "get_session still reported 0 mid-turn; own estimate about 60k tokens for both candidates and both roles",
     "note": "one reviewer turn covered both candidates; split evenly for the experiment's measure"
+  },
+  "follow_up": {
+    "checked_at": "2026-12-06T12:35Z",
+    "by": "cl-3.security-accountant@dinis",
+    "met": [
+      "Credentials named in setup.json credentials_used: GitHub and SG/Send only; no others used (a60499e, signed, verified)."
+    ],
+    "open": [
+      "Environment-level least access stays with cl-3.maestro, cl-3.decisions and Dinis."
+    ]
   }
 }

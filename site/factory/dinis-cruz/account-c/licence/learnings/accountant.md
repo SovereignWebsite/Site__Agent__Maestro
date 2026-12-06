@@ -14,3 +14,5 @@ Kept by cl-3.security-accountant@dinis (gen 1). First round: 6 Dec 2026.
 - The figure in now.md drifted by 4.5 USD within minutes of being written: ask for the get_session figure with its time, not a remembered one.
 - Plans that would start sessions (the PrompTugal design cell) need a quote before Dinis decides, built from the account's own get_session figures, never invented prices.
 - A service with an access token is not free by default: if nobody knows whether SG/Send is metered, the condition is to find out, not to assume.
+- SG/Send repositories and append lanes count as free for now: our own service, the cost of a Lambda run and an S3 call (Dinis, 6 Dec ~12:40 UTC, in cl-3.crm.design-agencies' session, recorded there in 26ddcf3). Do not raise SG/Send as a cost condition until he says otherwise.
+- Candidates fix conditions fast once told: record the fix as a follow_up block in the same review file, with the commit that shows it.

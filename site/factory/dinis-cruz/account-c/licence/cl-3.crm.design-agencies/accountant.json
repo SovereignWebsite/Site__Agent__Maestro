@@ -23,5 +23,17 @@
     "reviewer_tokens_start": 0,
     "reviewer_tokens_end": "get_session still reported 0 mid-turn; own estimate about 60k tokens for both candidates and both roles",
     "note": "one reviewer turn covered both candidates; split evenly for the experiment's measure"
+  },
+  "follow_up": {
+    "checked_at": "2026-12-06T12:35Z",
+    "by": "cl-3.security-accountant@dinis",
+    "met": [
+      "Cost line corrected to about 12.15 USD (get_session) in now.md and setup.json budget.spent_so_far (a60499e, signed, verified).",
+      "SG/Send cost stated: free for now, Dinis's word in the agent's own session ~12:40 UTC (26ddcf3, signed, verified; relayed by cl-3.maestro). Treat SG/Send as free in reviews until he says otherwise.",
+      "Gen 1 stops; conditions carried to gen 2 in agents/cl-3/restart.md."
+    ],
+    "open": [
+      "Recycle: gen 2 to be started by cl-3.maestro; confirm gen 1 is archived."
+    ]
   }
 }
