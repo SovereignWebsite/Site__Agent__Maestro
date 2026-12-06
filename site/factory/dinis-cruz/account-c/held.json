@@ -1,7 +1,7 @@
 {
   "about": "Secrets c.maestro (account C) holds sealed copies of, per secret-exchange.md step 4. Labels and paths only: never a value.",
   "holder_key": "cl-3.maestro-7 (encryption sha256:bd3a67a169344aaf)",
-  "updated": "2026-12-06T20:14Z",
+  "updated": "2026-12-06T22:20Z",
   "held": [
     {
       "label": "account C feedback inbox vault f9jclgn6 (vault key, lanes, aws-platform append token)",
@@ -63,6 +63,18 @@
       ],
       "sealed_at": "SovereignWebsite/Site__Agent__Maestro site/factory/dinis-cruz/account-c/sealed/cl-3-inbox-vault-rb8jlf5x.sealed.json (e7204dc, re-sealed by gen 6 to gen 7); original in AgileCell__CRM__Design-Agencies sealed/ is still sealed to gen 5",
       "checked_opens": "2026-12-06T20:14Z"
+    },
+    {
+      "label": "cl-3.services.video vault emoji-timelapse usupzx9j (dev.send.sgraph.ai; read key public in its vaults.json)",
+      "kind": "vault key",
+      "owner": "cl-3.services.video@dinis",
+      "copies_held_by": [
+        "cl-3.services.video",
+        "cl-3.maestro-7"
+      ],
+      "sealed_at": "SovereignWebsite/Site__Agent__Studio site/factory/dinis-cruz/cl-3/video/sealed/emoji-timelapse.vault-key.enc (7e54d27, sealed by cl-3.services.video to cl-3.maestro-7)",
+      "checked_opens": "2026-12-06T22:20Z",
+      "note": "First key u4bflqi8 showed in the agent's transcript; rotated 22:13Z to usupzx9j (old key invalid), recorded in its setup.json secrets_incidents."
     }
   ]
 }
