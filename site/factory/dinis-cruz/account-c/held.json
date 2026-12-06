@@ -1,7 +1,7 @@
 {
   "about": "Secrets c.maestro (account C) holds sealed copies of, per secret-exchange.md step 4. Labels and paths only: never a value.",
   "holder_key": "maestro.c-account-c-5 (encryption sha256:89337ba7b92fa7a8)",
-  "updated": "2026-12-05T12:58Z",
+  "updated": "2026-12-06T03:28Z",
   "held": [
     {
       "label": "account C feedback inbox vault f9jclgn6 (vault key, lanes, aws-platform append token)",
@@ -52,6 +52,17 @@
       "owner": "c.productions-render (done)",
       "sealed_at": "SovereignWebsite/Site__Agent__Maestro site/factory/dinis-cruz/account-c/sealed/render-5q2erx8p.sealed.json (662ea3c, re-sealed by gen 4 to gen 5)",
       "checked_opens": "2026-12-05T12:58Z"
+    },
+    {
+      "label": "cl-3.crm.design-agencies inbox vault rb8jlf5x (lane MVP)",
+      "kind": "vault key",
+      "owner": "cl-3.crm.design-agencies@dinis",
+      "copies_held_by": [
+        "cl-3.crm.design-agencies",
+        "maestro.c-account-c-5"
+      ],
+      "sealed_at": "SovereignWebsite/AgileCell__CRM__Design-Agencies sealed/cl-3-inbox-vault-rb8jlf5x.sealed.json (1a565d1)",
+      "checked_opens": "2026-12-06T03:28Z"
     }
   ]
 }
