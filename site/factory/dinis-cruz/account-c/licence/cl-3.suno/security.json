@@ -54,6 +54,21 @@
       "not_checked": [
         "Session transcript (no scanner yet)."
       ]
+    },
+    {
+      "checked_at": "2026-12-06T23:35Z",
+      "reviewer": "cl-3.security-accountant@dinis gen 3 (https://claude.ai/code/session_01Kw9UwCo97n7so1om5SpPaF) (as security)",
+      "subject": "home move to SovereignWebsite/Site__Agent__Suno (standard 3.1a), at Dinis's yes in cl-3.suno's session",
+      "repository_checked": "SovereignWebsite/Site__Agent__Suno dev at 2b48c28 (clone depth 60)",
+      "result": "conditions met but the environment item",
+      "evidence": [
+        "2dd11f3 is the first cl-3.suno commit there and holds only site/keys/cl-3.suno.json, the same key as in Site__Platform__Suno (signing sha256:2d818b5e4a6ebf27); it verifies against that key.",
+        "2b48c28 moves the area (agent.json, role.md, now.md, restart.md, setup.json, briefs/) and adds it to site/factory/index.json; verifies against the same key; no secret hits in either commit.",
+        "setup.json: home_repository Site__Agent__Suno (push attached at Dinis's yes), working repository Site__Platform__Suno; credentials_used still empty."
+      ],
+      "not_checked": [
+        "Site__Agent__Suno Actions runs: this session has no GitHub API access to that repository (read by clone only)."
+      ]
     }
   ]
 }
