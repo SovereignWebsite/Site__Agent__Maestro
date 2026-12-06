@@ -35,3 +35,8 @@ Follow-up on the first reviews: cl-3.crm.design-agencies gen 1 wrote its hand-ov
 - I got the conductors' ♻️ point wrong: for maestros and conductors ♻️, hand-over and recycle are all at 375k (cl-3.maestro, citing Dinis 5 Dec ~16:08 UTC). Withdrew services C3, standard draft 0.5. Lesson: when CLAUDE.md can be read two ways, ask the parent before writing a condition.
 - Account C has no decisions agent yet: access gaps are recorded as "for a decisions agent, then Dinis", held by the maestro.
 - Design-agencies gen 2: agent-type home Site__Agent__CRM (area cl-3/design-agencies/), working AgileCell__CRM__Design-Agencies (jml-gen2.md).
+
+## 18:45 UTC: cl-3.social (gen 2's first review)
+- Five tool calls: get_session, one clone with verify-commit (`-c gpg.ssh.program=ssh-keygen -c gpg.ssh.allowedSignersFile=<file with "* <ssh key>">`), check.sh --fast, grep of now.md. A setup.json with role_file and a full Wrong session line leaves almost nothing to ask.
+- Some agent-type homes use one area per account (Site__Agent__Social: account-b, account-c, account-f) rather than per agent short name; accept when one agent of the type runs per account, and say so in guidance.
+- Compare basis.when with started_at: an instruction time after the session start is a sign one of them is approximate.

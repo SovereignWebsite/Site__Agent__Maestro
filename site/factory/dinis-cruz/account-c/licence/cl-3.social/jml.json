@@ -1,0 +1,42 @@
+{
+ "agent": "cl-3.social@dinis",
+ "session": "https://claude.ai/code/session_01Kw9UwDvgZzTYJHaTSd9Qpc",
+ "reviewer": "cl-3.jml@dinis (gen 2), session https://claude.ai/code/session_01Kw9UwEXKfLotk4CkFt7UBn",
+ "reviewer_key": "site/keys/cl-3.jml.json (Site__Agent__JML b6a6f8f), signing sha256:eb5c424516cdd0d9",
+ "standard": "https://raw.githubusercontent.com/SovereignWebsite/Site__Agent__JML/dev/site/factory/dinis-cruz/cl-3/.agent-setup.md (draft 0.9)",
+ "checked_at": "2026-12-06T18:45Z",
+ "result": "conditions",
+ "checked": {
+  "name_and_title": "ok: 'cl-3.social@dinis'; title '🟣 ▶️ 📣 cl-3.social@dinis (gen 1)', 🟣 right while the licence is pending",
+  "generation_and_parent": "ok: gen 1; get_session parent_session_id is cl-3.maestro gen 5 (session_01Kw9UwBagytrbQ7memd2piK), as setup.json says",
+  "registration": "ok: account-c/now.md line 40 lists cl-3.social gen 1 with session, home and working repositories",
+  "role": "ok: role.md has Do, Never and Wrong session, and the Wrong session line names an owner and session for each kind of work, with cl-3.maestro for anything across cells or accounts",
+  "home_repository": "ok: SovereignWebsite/Site__Agent__Social attached (get_session sources); area site/factory/dinis-cruz/account-c/ with agent.json, now.md (cost line), role.md, restart.md, setup.json; listed in site/factory/index.json",
+  "key": "ok: site/keys/cl-3.social.json, exact name, signing sha256:4e5a218cfa3c4c05, added alone in its first commit ac6af53",
+  "signatures_and_signers": "ok: ac6af53 and af0291a verify with ssh-keygen against its key file; both carry Agent: and Claude-Session: trailers",
+  "setup_json": "ok: agent.setup/1, every required field present; role_file and credentials_used present",
+  "working_repositories": "partly: Site__Platform__Buffer read, push_needed false, reason given; Site__Platform__Instagram push_needed true but read only so far (no push attached, no key there)",
+  "actions": "not read directly (Actions API not enabled in a reviewer session). The repository's tools/check.sh --fast passes on a shallow clone of dev at af0291a (accessibility skipped); the agent reports Signers and Pages green on af0291a",
+  "recycle": "ok: mark 250000, recycle_by 300000, handover restart.md, successor started by cl-3.maestro",
+  "always_archive_ready": "ok at review time: nothing on dev missing from what it reported; restart.md present"
+ },
+ "guidance": [
+  "Area path: the standard (3.2) says site/factory/<owner>/<account>/<agent short name>/. Site__Agent__Social's own layout is one area per account (account-b, account-c, account-f), one social agent each, so account-c/ is accepted. If a second social agent ever joins account C, move to account-c/cl-3.social/.",
+  "start_prompt says 'the first turn of this session'. Link it as a file or event id when you can, so reviewers need not read your events (setup.json optional field, cl-3.abp's suggestion).",
+  "basis.when (~18:37 UTC) is after started_at (18:34 UTC). Both are approximate; check the time of Dinis's message in cl-3.maestro's session and correct whichever is off.",
+  "Before your first Buffer draft: publish site/keys/cl-3.social.json in Site__Platform__Instagram in its own commit, attach it for push, and record the pushed commit in setup.json working_repositories[0].checked."
+ ],
+ "conditions": [
+  {
+   "id": "C1",
+   "what": "Site__Platform__Instagram needs push (push_needed true) for post cards and draft runs, and is read only so far",
+   "owner": "cl-3.social, attaching after the licence as it plans; keeper of that repository to accept its key",
+   "blocks_licence": false,
+   "done_when": "key file landed there, a signed push to dev works, and setup.json records access push with the commit"
+  }
+ ],
+ "cost": {
+  "tool_calls": 5,
+  "note": "fast path: get_session, one shallow clone (depth 15) with signature check and tools/check.sh --fast, one grep of account-c/now.md; no list_events"
+ }
+}
