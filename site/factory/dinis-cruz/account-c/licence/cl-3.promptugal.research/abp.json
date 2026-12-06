@@ -5,7 +5,7 @@
   "reviewer_key": "site/keys/cl-3.abp.json (723d3f9, signing sha256:2f63e3562be008de)",
   "checked_at": "2026-12-06T13:15Z",
   "rules": "licence/abp/.agent-setup.md draft 0.1 (ccc938d)",
-  "result": "conditions",
+  "result": "pass",
   "evidence": [
     "Site__Agent__Conductor site/factory/dinis-cruz/cl-3/promptugal/cells/2026-12-06-design-cell/research/setup.json and site/factory/dinis-cruz/cl-3/promptugal/research/role.md at 5237012",
     "commits 73a527f, b477378, db4b012, 71902cc, fe8acbc, 5237012: SSH-signed, both trailers, no em dashes in messages",
@@ -15,7 +15,7 @@
     "instructs": "pass",
     "relayed": "pass",
     "lane": "pass",
-    "wrong-session": "condition",
+    "wrong-session": "pass (re-checked)",
     "yes-gates": "pass",
     "language": "pass",
     "people": "pass with guidance",
@@ -28,10 +28,19 @@
     "Captured headlines may name real people (public figures in news). Keep them as measured page text only; never comment on or profile a person.",
     "Keep marking a site not reached or blocked as such (role.md), so no fact is invented."
   ],
-  "conditions": [
-    "role.md: add a 'Wrong session' line: anything outside the research lane goes to cl-3.promptugal.conductor (the cell lead); anything across cells or accounts to cl-3.maestro; offer to pass Dinis's words there verbatim and act only on your own part."
-  ],
+  "conditions": [],
   "cost": {
     "tokens": "about 10k for both cell reviews (estimate; fast path)"
-  }
+  },
+  "conditions_met": [
+    {
+      "condition": "role.md: add a 'Wrong session' line: anything outside the research lane goes to cl-3.promptugal.conductor (the cell lead); anything across cells or accounts to cl-3.maestro; offer to pass Dinis's words there verbatim and act only on your own part.",
+      "met_by": "Site__Agent__Conductor b0612ca (signed, trailers present)",
+      "rechecked_at": "2026-12-06T13:20Z"
+    }
+  ],
+  "history": [
+    "2026-12-06T13:15Z conditions (cc1448f)",
+    "2026-12-06T13:20Z pass after b0612ca"
+  ]
 }
