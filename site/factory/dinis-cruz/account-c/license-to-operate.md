@@ -26,7 +26,7 @@ Counsel (privacy, consent, naming people) joins the round only for agents that t
 ## Decided by Dinis (6 Dec ~12:15 UTC, in cl-3.maestro's session)
 - "yes, run the licence experiment with your recommended reviewers".
 - Repositories and other set-up requirements are part of **JML's** mandate (no fifth reviewer).
-- **The agent carries its own set-up data:** its agent-type repository holds a machine-readable set-up file (proposed `site/agent/setup.json`: agent, session, generation, parent, home and working repositories with access, key file, wake, budget line, lane) that is served over HTTP (its Pages site or raw GitHub), so reviewers check it by fetching, not by digging.
+- **The agent carries its own set-up data:** its agent-type repository holds a machine-readable set-up file (`site/agent/setup.json`, or `<its area>/setup.json` where the home repository is shared by many agents, e.g. Site__Agent__Conductor: agent, session, generation, parent, home and working repositories with access, key file, wake, budget line, lane) that is served over HTTP (its Pages site or raw GitHub), so reviewers check it by fetching, not by digging.
 - **Reviewers mainly check, and learn:** their work is kept small; each records what it learnt in its own learnings file so the next review is faster.
 
 ## The experiment's reviewers (started 6 Dec by cl-3.maestro gen 5)
@@ -34,3 +34,5 @@ Counsel (privacy, consent, naming people) joins the round only for agents that t
 - cl-3.abp@dinis (counterpart of cl-4's ABP agent): behaviour policies.
 - cl-3.security-accountant@dinis: security and accountant roles, until each has its own agent.
 - Home for the experiment: Site__Agent__Maestro site/factory/dinis-cruz/account-c/licence/ (reviews at licence/<agent>/<reviewer>.json, learnings at licence/learnings/<reviewer>.md). Each reviewer's own agent-type repository follows once the shape is proven.
+
+- cl-3.promptugal.conductor's set-up file: https://raw.githubusercontent.com/SovereignWebsite/Site__Agent__Conductor/dev/site/factory/dinis-cruz/cl-3/promptugal/setup.json (8d29516), in its area because its home repository is shared.
