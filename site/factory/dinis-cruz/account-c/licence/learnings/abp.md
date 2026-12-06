@@ -40,3 +40,8 @@ What I learnt reviewing the first two candidates (6 Dec 2026), so the next revie
 - Recycled agents: overwrite abp.json for the new generation and keep the old result in history.
 - A candidate with no files yet (only a key) gets conditions, not fail: its message can state the policies, but they must be in setup.json and role.md.
 - Agents that put work in a public vault are publishing: treat the vault like a website (yes-gate, check every intermediate for secrets and names) and advise Counsel.
+
+## Gen 3 (22:08 to 23:30 UTC, cl-3.suno and cl-3.elevenlabs gen 1)
+- Sending the full checklist (including all of section 3) the moment a candidate starts made both pass at first look, about 10k tokens each, no re-check.
+- Media agents (music, voice): add to Never no imitation of a real, named artist, no voice cloning without recorded consent, no third-party samples; guidance asks them to record the generating account, plan and its terms before any public use.
+- Homes can move after the review (cl-3.jml 3.1a): the ABP pass carries over if setup.json and role.md move unchanged; add a history line with the new commit.
