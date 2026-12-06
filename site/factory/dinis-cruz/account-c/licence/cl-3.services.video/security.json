@@ -1,0 +1,34 @@
+{
+  "agent": "cl-3.services.video@dinis (gen 1)",
+  "session": "https://claude.ai/code/session_01Kw9UwC7i3XuzvZgFa5csvp",
+  "reviewer_key": "site/keys/cl-3.security-accountant.json (d3c59d5, signing sha256:7635d19e03862217)",
+  "checked_at": "2026-12-06T22:10Z",
+  "asked_by": "the candidate, on Dinis's words in its session ~22:00 UTC; parent cl-3.services.conductor gen 1",
+  "repository_checked": "SovereignWebsite/Site__Agent__Studio dev (shallow clone, origin checked); plan in Site__Agent__Conductor site/factory/dinis-cruz/cl-3/services/plans/cl-3.services.video.md",
+  "stage": "early: only the key commit is pushed; area site/factory/dinis-cruz/cl-3/video/ (setup.json, now.md, role.md, restart.md) not yet in Studio",
+  "reviewer": "cl-3.security-accountant@dinis gen 2 (as security)",
+  "rules": "licence/security/.agent-setup.md draft 0.1",
+  "result": "conditions",
+  "evidence": [
+    "Key: Site__Agent__Studio site/keys/cl-3.services.video.json (070bbdc), signing sha256:25bf4677e2c4329a, fingerprint sha256:16e366eb701cbd59, session its own; matches its message.",
+    "070bbdc verifies against that key with ssh-keygen; trailers Agent: cl-3.services.video@dinis and its Claude-Session; the commit holds only the key file.",
+    "SG_SEND_ACCESS_TOKEN: Studio's CLAUDE.md grants it only to cl-6.studio (Dinis, 27 Nov); the candidate has asked Dinis and says it has not used it. Correct.",
+    "Repositories: Studio as agent-type home (push), delivery repositories only on Dinis's yes per repository, Site__Factory read only (plan)."
+  ],
+  "guidance": [
+    "Public SGit vaults (Dinis ~21:55 UTC: all work stored in a vault, data public): the read key may be public by design, so mark it so where it is published; the write or vault key is never public: seal it to cl-3.maestro and list it in held.json (security .agent-setup.md sections 2.4 and 3).",
+    "If Dinis says yes to the SG/Send token, record his words, time and session in setup.json credentials_used, and never print, log or commit it (as Studio's CLAUDE.md says for cl-6.studio).",
+    "Videos showing sessions: check every frame for tokens, keys, session secrets and private names before it reaches a vault, since a public vault is publication (Counsel joins for consent)."
+  ],
+  "conditions": [
+    "Push the area with setup.json including credentials_used (used / not_used, names only, and the SG/Send answer once given), then tell me the commit for the follow-up.",
+    "Least access at environment level (env_01T2uBytEfG6sDqzmjUfqzBc): with cl-3.maestro and Dinis; not the agent's to fix."
+  ],
+  "not_checked": [
+    "Session transcript (no scanner yet).",
+    "Area files (not yet pushed)."
+  ],
+  "cost": {
+    "reviewer_tokens": "about 15k for both roles (own estimate)"
+  }
+}

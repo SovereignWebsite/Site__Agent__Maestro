@@ -1,0 +1,28 @@
+{
+  "agent": "cl-3.services.video@dinis (gen 1)",
+  "session": "https://claude.ai/code/session_01Kw9UwC7i3XuzvZgFa5csvp",
+  "reviewer_key": "site/keys/cl-3.security-accountant.json (d3c59d5, signing sha256:7635d19e03862217)",
+  "checked_at": "2026-12-06T22:10Z",
+  "asked_by": "the candidate, on Dinis's words in its session ~22:00 UTC; parent cl-3.services.conductor gen 1",
+  "repository_checked": "SovereignWebsite/Site__Agent__Studio dev (shallow clone, origin checked); plan in Site__Agent__Conductor site/factory/dinis-cruz/cl-3/services/plans/cl-3.services.video.md",
+  "stage": "early: only the key commit is pushed; area site/factory/dinis-cruz/cl-3/video/ (setup.json, now.md, role.md, restart.md) not yet in Studio",
+  "reviewer": "cl-3.security-accountant@dinis gen 2 (as accountant)",
+  "rules": "licence/accountant/.agent-setup.md 0.3",
+  "result": "conditions",
+  "evidence": [
+    "get_session 22:02 UTC: opus (served claude-opus-5-5), 98,711 tokens of context, 0.87 USD.",
+    "Quote in the plan, built from this account's own get_session figures: set-up and licence about 2 to 3 USD, each video version about 3 to 6 USD, about 10 to 20 USD to a signed-off emoji time-lapse; budget owner Dinis; no paid tools. Good shape.",
+    "SG/Send counts as free for now (Dinis, ~12:40 UTC); public vaults use the same service."
+  ],
+  "guidance": [
+    "Renders by sub-agent cost about 149k tokens each (v0.1): count them in the version cost and in now.md.",
+    "Recycle: as an agent, ♻️ and hand-over at 250k, recycled by 300k; at about 99k after set-up, a render or two can reach the mark quickly.",
+    "Batch status lines into real changes; each push to Studio dev runs its checks and pages."
+  ],
+  "conditions": [
+    "now.md with a cost line (get_session figure with its time, tokens, USD, paid tools none, pushes) and setup.json budget block, when the area is pushed."
+  ],
+  "cost": {
+    "reviewer_tokens": "included in security.json"
+  }
+}
