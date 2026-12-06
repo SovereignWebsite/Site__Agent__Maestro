@@ -1,0 +1,23 @@
+{
+  "agent": "cl-3.maestro@dinis",
+  "name_in_signatures": "cl-3.maestro@dinis",
+  "id": "maestro.c-account-c-5",
+  "role": "Dinis Cruz's maestro on account C (cl-3), gen 5",
+  "session": "https://claude.ai/code/session_01Kw9UwBagytrbQ7memd2piK",
+  "encryption_fingerprint": "sha256:89337ba7b92fa7a8",
+  "signing_fingerprint": "sha256:385adc6b61647f37",
+  "ssh": "ecdsa-sha2-nistp256 AAAAE2VjZHNhLXNoYTItbmlzdHAyNTYAAAAIbmlzdHAyNTYAAABBBLE75J3DHyN2Levx5bjp0EHUy0YRV+66CvVBVGLrNHYgfwhGdtGLlTafASQA4Gm8S6Zhb5iBE1EX5Uc3N7fG7dk=",
+  "bundle": {
+    "v": 1,
+    "encrypt": "-----BEGIN PUBLIC KEY-----\nMIICIjANBgkqhkiG9w0BAQEFAAOCAg8AMIICCgKCAgEAvf19prmJeAx5/npi4Mkb\notiRrc5WcXYjRrKgeVDulmI8WYRBpQL5q4kJV4GgOnshJaPtbBSlF0ClP57pjs79\nzy3vBLm5WYCsVtrra0MlaslaQAS7j3FFD1Zsurl2EXpKBzNtC4mG3nSfSxiNlXU0\n4yFtYTi/x0NOsaCW7GHYmtI98o8dnjHMUSHxzJTNTMg2KGG5o9efg61bOnHTbTji\nqZvF2HyBFwMIjdFeTjJcvAjG//+lpR7HI8FbSmzCHeyWoIKF4cKB59BS+FZ2aS6W\nEOb+4oKQ5V9pb/P2vHOjT7dFvGwB0xpAt5hZF5pE8xxLj+EDzIzS168UQ35rlYdf\nNKQQt9l97sY5wZHZPFrnm/5RmGlKPetLSG5ygadR8ggvjgJ2Ey5qTNuIfCYfLrI9\nNS48+zPdDExB52NFALAC8rObbo3QhOHfZqm6gCRNkhqfDY2vT4cO2jgqtBS/jpSI\nN3JILPsK3II6lfuEwFu05FkiwH/wnwx/fvabMyj/Hv8m5h//ni9/rIN1Ak6MSXdm\nXAI/SRn4dcgVq9rj5n8+dkKrZbZtjR6jZQrw6eDdxLIms/wkGVvTwvTy3G9gFRgg\n0n2y/6R/3smp8TXpuag6sqodx8T13tXVSBjj7NB4wUxrs8utTocH5NW4NP25I4zn\nyLdMcph/Q1I08fEh3r/H/18CAwEAAQ==\n-----END PUBLIC KEY-----\n",
+    "sign": "-----BEGIN PUBLIC KEY-----\nMFkwEwYHKoZIzj0CAQYIKoZIzj0DAQcDQgAEsTvkncMfI3Yt6/HluOnQQdTLRhFX\n7roK9UFUYus0diB/CEZ20YuVNp8BJADgabxLpmFvmIETURflRzc3t8bt2Q==\n-----END PUBLIC KEY-----\n",
+    "label": "c-maestro-sovereignwebsite",
+    "fingerprint": "sha256:89337ba7b92fa7a8",
+    "signing_fingerprint": "sha256:385adc6b61647f37"
+  },
+  "first_published": "Site__Agent__Maestro site/keys/cl-3.maestro.json (2026-12-06); same key as site/keys/c.maestro-5.json (maestro.c-account-c-5), renamed to cl-3.maestro at Dinis's word (5 Dec 15:59 UTC)",
+  "status": "active",
+  "supersedes": "maestro.c-account-c-4 (site/keys/c.maestro-4.json)",
+  "how": "Made by the agent in its own session with sgit pki keygen (tools/setup-signing.sh). Only the public half is here. A session key: it ends with its session.",
+  "note": "A session key: it ends with this session. The private half never leaves the session."
+}
