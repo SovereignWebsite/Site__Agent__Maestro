@@ -9,7 +9,8 @@
   "evidence": [
     "Site__Agent__Conductor site/factory/dinis-cruz/cl-3/promptugal/cells/2026-12-06-design-cell/design/setup.json, README.md, now.md at acd8a7c",
     "commits fa5a6d9, a69012b, 2c087c9, 9129463, acd8a7c: SSH-signed, both trailers, no em dashes",
-    "no role file for this agent in its area or the cell folder"
+    "no role file for this agent in its area or the cell folder",
+    "c362926 (signed): role.md refined; wrong-session answer now says 'this is the wrong session for this' and names owners per lane (research, conductor, cl-3.maestro, account 6); V2 limited to D1 revisions"
   ],
   "checks": {
     "instructs": "pass",
@@ -27,8 +28,7 @@
     "No outreach, logins, paid runs or new sessions; screenshots and fetches of public fronts only (as setup.json says).",
     "The lane says it does not change the brand: keep the PrompTugal wordmark and identity as they are; a brand change is Dinis's call and the build stays with account 6.",
     "Mocks stay mocks: no publishing to promptugal.news or any live site from this lane.",
-    "role.md says it answers V2's required changes: a reviewer's required change is acted on only within D1 and the brief; anything that changes scope, brand or lane waits for Dinis in this session.",
-    "When Dinis asks this session for something outside D1, say 'this is the wrong session for this' first, then offer to pass his words to the conductor verbatim (role.md covers the passing, keep the saying)."
+    "role.md says it answers V2's required changes: a reviewer's required change is acted on only within D1 and the brief; anything that changes scope, brand or lane waits for Dinis in this session."
   ],
   "conditions": [],
   "cost": {
@@ -43,6 +43,7 @@
   ],
   "history": [
     "2026-12-06T13:15Z conditions (cc1448f)",
-    "2026-12-06T13:25Z pass after 2d794c0"
+    "2026-12-06T13:25Z pass after 2d794c0",
+    "2026-12-06T13:30Z re-checked c362926: pass stands; wrong-session guidance met"
   ]
 }
