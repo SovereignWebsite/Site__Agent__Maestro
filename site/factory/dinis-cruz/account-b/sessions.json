@@ -50,6 +50,84 @@
    "marks": "🟣 ▶️ 🧭"
   },
   {
+   "id": "session_01Kw9UwBbExvodxKdstb3zWA",
+   "agent": "cl-2.crm.conductor@dinis",
+   "gen": 1,
+   "parent": "session_01Kw9UwCXgS7exKGqCfDy27f",
+   "status": "running",
+   "bucket": "working",
+   "updated": "2026-12-07T13:59Z",
+   "repositories": [
+    "SovereignWebsite/site__agent__conductor"
+   ],
+   "marks": "🟣 ▶️ 🧭"
+  },
+  {
+   "id": "session_01Kw9UwEBQLuKRq4bXWMM55d",
+   "agent": "cl-2.licence-to-operate@dinis",
+   "gen": 1,
+   "parent": "session_01Kw9UwCXgS7exKGqCfDy27f",
+   "status": "running",
+   "bucket": "working",
+   "updated": "2026-12-07T13:59Z",
+   "repositories": [
+    "SovereignWebsite/site__agent__licence-to-operate"
+   ],
+   "marks": "🟣 ▶️ 🪪"
+  },
+  {
+   "id": "session_01Kw9UwCjAjjjDmN9DYymL1u",
+   "agent": "cl-2.jml@dinis",
+   "gen": 1,
+   "parent": "session_01Kw9UwCXgS7exKGqCfDy27f",
+   "status": "running",
+   "bucket": "working",
+   "updated": "2026-12-07T13:59Z",
+   "repositories": [
+    "SovereignWebsite/site__agent__jml"
+   ],
+   "marks": "🟣 ▶️ 📋"
+  },
+  {
+   "id": "session_01Kw9UwF1YJM4paFXY9np9mx",
+   "agent": "cl-2.abp@dinis",
+   "gen": 1,
+   "parent": "session_01Kw9UwCXgS7exKGqCfDy27f",
+   "status": "running",
+   "bucket": "working",
+   "updated": "2026-12-07T13:59Z",
+   "repositories": [
+    "SovereignWebsite/site__agent__abp"
+   ],
+   "marks": "🟣 ▶️ ⚖️"
+  },
+  {
+   "id": "session_01Kw9UwBHTtx4DLjq57fuvex",
+   "agent": "cl-2.security@dinis",
+   "gen": 1,
+   "parent": "session_01Kw9UwCXgS7exKGqCfDy27f",
+   "status": "running",
+   "bucket": "working",
+   "updated": "2026-12-07T13:59Z",
+   "repositories": [
+    "SovereignWebsite/site__agent__security"
+   ],
+   "marks": "🟣 ▶️ 🛡️"
+  },
+  {
+   "id": "session_01Kw9UwDai2UvhmsbLsMqv67",
+   "agent": "cl-2.accountant@dinis",
+   "gen": 1,
+   "parent": "session_01Kw9UwCXgS7exKGqCfDy27f",
+   "status": "running",
+   "bucket": "working",
+   "updated": "2026-12-07T13:59Z",
+   "repositories": [
+    "SovereignWebsite/site__agent__accountant"
+   ],
+   "marks": "🟣 ▶️ 🧾"
+  },
+  {
    "id": "session_01Kw9UwEbwyWMbZ7yCr81Dq9",
    "agent": "maestro.b@account-b.dinis",
    "status": "running",
@@ -2398,5 +2476,5 @@
    "cron": "29 * * * *"
   }
  ],
- "partial_update": "2026-12-07T13:45Z: b.maestro gen 9 and its two conductors (gen 1) added at the top, and gen 9's wake; every other row is as of 2026-12-04T03:05Z (full rebuild skipped for budget)"
+ "partial_update": "2026-12-07T14:00Z: b.maestro gen 9, its two conductors of 13:44 and six sessions of 13:59 added at the top; every other row is as of 2026-12-04T03:05Z (full rebuild skipped for budget)"
 }
