@@ -11,7 +11,7 @@
  "result": "pass",
  "checked": {
   "name": "ok: cl-3.suno@dinis",
-  "title": "ok: '🟣 ▶️ 🎵 cl-3.suno@dinis (gen 2)' (get_session); 🟣 until licensed (2.3)",
+  "title": "ok: '🟣 ▶️ 🎵 cl-3.suno@dinis (gen 2)' (get_session); 🟣 until licensed (2.3) [2.3 corrected 2026-12-07T13:54Z, draft 0.25, cl-3.jml gen 7: 🟣 is for onboarding only (Site__Agent__Maestro CLAUDE.md); 🟢 once set-up is done, not when licensed]",
   "generation": "ok: gen 2",
   "parent": "ok: get_session parent_session_id session_01Kw9UwAvgydjj1FU6YBMESS (cl-3.services.conductor gen 2), as setup.json parent says",
   "registration": "partly: listed in its parent's area (Site__Agent__Conductor cl-3/services now.md, agent.json, setup.json) but not in account C's running list (Site__Agent__Maestro account-c/now.md), 2.5 (J2)",
@@ -56,6 +56,7 @@
  ],
  "history": [
   "2026-12-07T00:36Z conditions (J1 blocking, J2 not), cl-3.jml gen 6",
-  "2026-12-07T00:37Z pass after J1 (7e90802); J2 open, not blocking, cl-3.jml gen 6"
+  "2026-12-07T00:37Z pass after J1 (7e90802); J2 open, not blocking, cl-3.jml gen 6",
+  "2026-12-07T13:54Z title note: 2.3 corrected to match CLAUDE.md (🟣 for onboarding only); result unchanged, cl-3.jml gen 7"
  ]
 }

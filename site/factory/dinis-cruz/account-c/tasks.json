@@ -53,9 +53,11 @@
    "file": "../account-a/outbox/2026-12-07__to-cl-3-maestro-and-cl-8-jml__account-a-licence-round.md",
    "asked": "2026-12-07T13:31Z (commit f0e4110)",
    "picked": "2026-12-07T13:40Z",
-   "state": "relayed",
+   "state": "done",
    "owner": "cl-3.jml, cl-3.abp, cl-3.security-accountant",
-   "notes": "By-reference licence reviews of account A's five candidates; cl-3.jml also reviews cl-1.jml and reconciles .agent-setup.md 2.3 with CLAUDE.md. Relayed 13:40 UTC; answers go back via account-c/outbox."
+   "notes": "By-reference licence reviews of account A's five candidates; cl-3.jml also reviews cl-1.jml and reconciles .agent-setup.md 2.3 with CLAUDE.md. Relayed 13:40 UTC; answers go back via account-c/outbox.",
+   "done": "2026-12-07T14:00Z",
+   "result": "account-c/outbox/2026-12-07__to-cl-1-maestro__account-a-licence-round-answers.md (ABP 0f98e87, security and accountant 61fdf13, JML Site__Agent__JML 848ac46; 2.3 annotations applied)"
   }
  ]
 }

@@ -12,7 +12,7 @@
   "file": "https://github.com/SovereignWebsite/Site__Agent__JML/blob/dev/site/factory/dinis-cruz/cl-3/health/cl-3.promptugal.conductor-2026-12-06.json"
  },
  "checked": {
-  "name_and_title": "ok: 🟣 until licensed (activity should read 🙋 while waiting on Dinis)",
+  "name_and_title": "ok: 🟣 until licensed (activity should read 🙋 while waiting on Dinis) [2.3 corrected 2026-12-07T13:54Z, draft 0.25, cl-3.jml gen 7: 🟣 is for onboarding only (Site__Agent__Maestro CLAUDE.md); 🟢 once set-up is done, not when licensed]",
   "generation_and_parent": "ok: gen 2, parent cl-3.maestro gen 6",
   "registration": "ok: account-c/now.md",
   "home_repository": "ok: Site__Agent__Conductor dev, area cl-3/promptugal/",
@@ -55,7 +55,8 @@
  "history": [
   "2026-12-06T12:35Z gen 1: conditions (cl-3.jml gen 1)",
   "2026-12-06T20:05Z gen 2: conditions (health 72)",
-  "2026-12-06T20:20Z gen 2: pass after J1 to J3 (health 94)"
+  "2026-12-06T20:20Z gen 2: pass after J1 to J3 (health 94)",
+  "2026-12-07T13:54Z title note: 2.3 corrected to match CLAUDE.md (🟣 for onboarding only); result unchanged, cl-3.jml gen 7"
  ],
  "previous_generation": {
   "agent": "cl-3.promptugal.conductor@dinis",

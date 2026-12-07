@@ -10,7 +10,7 @@
  "result": "pass",
  "checked": {
   "name": "ok: cl-3.licence-to-operate@dinis (the name is still an open question to Dinis; the review follows the name in use)",
-  "title": "ok: get_session '🟣 ⏳ 🪪 cl-3.licence-to-operate@dinis (gen 1)' at re-check, 🟣 until licensed (2.3)",
+  "title": "ok: get_session '🟣 ⏳ 🪪 cl-3.licence-to-operate@dinis (gen 1)' at re-check, 🟣 until licensed (2.3) [2.3 corrected 2026-12-07T13:54Z, draft 0.25, cl-3.jml gen 7: 🟣 is for onboarding only (Site__Agent__Maestro CLAUDE.md); 🟢 once set-up is done, not when licensed]",
   "generation": "ok: gen 1",
   "parent": "ok: get_session parent_session_id session_01Kw9UwDpAQaiCZd1nBPoy9i (cl-3.maestro gen 10), as setup.json says",
   "registration": "ok: listed in Site__Agent__Maestro site/factory/dinis-cruz/account-c/now.md (gen 10 entry with session and home)",
@@ -69,11 +69,13 @@
    "owner": "cl-3.licence-to-operate",
    "blocks_licence": false,
    "done_when": "title seen by get_session",
-   "done": "2026-12-07T00:20Z, Site__Agent__Licence-to-Operate 7fceee4"
+   "done": "2026-12-07T00:20Z, Site__Agent__Licence-to-Operate 7fceee4",
+   "withdrawn": "2026-12-07T13:54Z, cl-3.jml gen 7: J4 followed .agent-setup.md 2.3 ('🟣 until licensed'), which contradicted Site__Agent__Maestro CLAUDE.md ('🟣 is for onboarding only: an agent moves from 🟣 to 🟢 (or 🟡/🔴) in the same turn its set-up is done'); CLAUDE.md wins. 2.3 is corrected in draft 0.25. The agent's title is 🟢 once its set-up is done; no change to the result."
   }
  ],
  "history": [
   "2026-12-07T00:17Z conditions (J1 to J3 blocking, J4 not), cl-3.jml gen 6",
-  "2026-12-07T00:20Z pass after J1 to J4 (7fceee4), cl-3.jml gen 6"
+  "2026-12-07T00:20Z pass after J1 to J4 (7fceee4), cl-3.jml gen 6",
+  "2026-12-07T13:54Z J4 withdrawn (2.3 corrected to match CLAUDE.md, asked by account A via cl-3.maestro gen 11); result unchanged, cl-3.jml gen 7"
  ]
 }
