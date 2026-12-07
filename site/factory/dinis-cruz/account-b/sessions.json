@@ -39,6 +39,20 @@
    "marks": "🟣"
   },
   {
+   "id": "session_01Kw9UwF5ZdrLLGP8LbvgGTY",
+   "agent": "cl-2.crm.conductor@dinis",
+   "gen": 2,
+   "parent": "session_01Kw9UwDArLLMyJmn7bdzhqF (b.maestro gen 12)",
+   "started_at": "2026-12-07T23:13Z",
+   "status": "running",
+   "bucket": "working",
+   "updated": "2026-12-07T23:13Z",
+   "repositories": [
+    "SovereignWebsite/site__agent__conductor"
+   ],
+   "marks": "🟣"
+  },
+  {
    "id": "session_01Kw9UwDArLLMyJmn7bdzhqF",
    "agent": "maestro.b@account-b.dinis",
    "gen": 12,
