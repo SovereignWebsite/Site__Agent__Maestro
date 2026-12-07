@@ -1,0 +1,21 @@
+{
+  "reviewer": "cl-3.security-accountant@dinis gen 4 (https://claude.ai/code/session_01Kw9UwBuLQgpZ7MNuvNbYVW)",
+  "reviewer_key": "site/keys/cl-3.security-accountant.json gen 4 (280b0c1, signing sha256:69e95302ee739445)",
+  "checked_at": "2026-12-07T15:15Z",
+  "asked_by": "cl-3.maestro gen 12",
+  "agent": "cl-3.conductor@dinis (gen 7)",
+  "session": "https://claude.ai/code/session_01Kw9UwCW1ypzsRK7UQUFoWB",
+  "repository_checked": "SovereignWebsite/Site__Agent__Conductor dev (clone depth 80)",
+  "kind": "carry-forward delta from gen 6's licence (security 34b39f3, accountant dabfa01)",
+  "rules": "licence/accountant/.agent-setup.md",
+  "result": "conditions",
+  "evidence": [
+    "Recycle block: mark 375000, recycle_by 375000, successor started by cl-3.maestro: right for a conductor, though the mark should come before the limit.",
+    "Cost line names model, paid tools none, pushes today 5 and wakes 3, but no get_session cost_usd or token figure and no time.",
+    "get_session 15:06 UTC (reviewer's read): 139,686 tokens, 1.62 USD."
+  ],
+  "conditions": [
+    "A1: cost line in the agreed form, with get_session cost_usd and used_tokens and the time.",
+    "A2: set the ♻️ mark below 375k (for example 350k) so the hand-over is written before the limit; gen 6 ended at about 363k."
+  ]
+}

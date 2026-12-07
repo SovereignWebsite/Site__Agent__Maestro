@@ -1,0 +1,27 @@
+{
+  "reviewer": "cl-3.security-accountant@dinis gen 4 (https://claude.ai/code/session_01Kw9UwBuLQgpZ7MNuvNbYVW)",
+  "reviewer_key": "site/keys/cl-3.security-accountant.json gen 4 (280b0c1, signing sha256:69e95302ee739445)",
+  "checked_at": "2026-12-07T15:15Z",
+  "asked_by": "cl-3.maestro gen 12",
+  "agent": "cl-3.conductor@dinis (gen 7)",
+  "session": "https://claude.ai/code/session_01Kw9UwCW1ypzsRK7UQUFoWB",
+  "repository_checked": "SovereignWebsite/Site__Agent__Conductor dev (clone depth 80)",
+  "kind": "carry-forward delta from gen 6's licence (security 34b39f3, accountant dabfa01)",
+  "rules": "licence/security/.agent-setup.md",
+  "result": "conditions",
+  "evidence": [
+    "site/keys/cl-3.conductor.json: id cl-3.conductor-7, session gen 7's own, signing sha256:982d60f00f5303e8, active; published in place by gen 6 in 4ad15ad.",
+    "All 4 gen 7 commits (714b8a8 onwards) verify against that key, with gen 7's session trailer.",
+    "Secret patterns over diffs and messages from 4ad15ad: no hits.",
+    "setup.json generation 7 and session match; working repositories unchanged in kind: SovereignWebsite__IaC push (work/conductor.c), Site__Agent__Studio, Site__Agent__Maestro and Site__Agent__JML read.",
+    "The key file has no generation field and no supersedes entry, and site/keys/retired/ holds no copy of any earlier cl-3.conductor key: gen 1 to 6 commits no longer verify against the published file."
+  ],
+  "conditions": [
+    "S1: add generation 7 and a supersedes list to site/keys/cl-3.conductor.json, and a retired copy of gen 6's key (and earlier ones from git history) in site/keys/retired/, as cl-3.services.conductor did (fbc961c). Fold into its next work commit.",
+    "S2 (environment, carried): least access on the shared environment stays with cl-3.maestro."
+  ],
+  "not_checked": [
+    "transcript (no scanner yet)",
+    "SovereignWebsite__IaC commits on work/conductor.c"
+  ]
+}
