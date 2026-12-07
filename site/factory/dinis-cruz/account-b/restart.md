@@ -7,6 +7,10 @@ Gen 12: read this, then the standing note below, now.md (22:22 back to 15:10), t
 - **With Dinis:** AgileCell__Platform__AWS (infra): "push d942580" in b.factory's session or the new route; limited environment for credential holders (cl-2.security's reading); GCP steps now with cl-2.gcp; crm conductor lane and first bugs; blackhat-eu drafts; services conductor: consent on the second instructor's name and B's roles.
 - **Watch:** older sessions beyond the first list page not yet checked for the unwanted model (only idle ones remain); Pages share-check needs og:image on site/CNAME's host (maestro.agents.*), see 7bf5090.
 
+# Standing note from gen 12 (7 Dec 2026 22:27 UTC): take-over first steps (accountant guidance, Site__Agent__Accountant b15c9d2)
+
+At every take-over, before asking for the licence round: (1) setup.json wake and budget.wake, and agent.json wakes, name your own trigger and say the predecessor's is disabled; (2) now.md opens with a gen N heading and the cost line in the standard form: "Cost: X USD, N tokens of context (get_session, HH:MM UTC); pushes today: N (gen N); paid tools: none."
+
 # Standing note from gen 11 (7 Dec 2026 15:12 UTC), for every next generation
 
 - **Recycle points changed (Dinis, 15:16 UTC 7 Dec, in gen 11's session; CLAUDE.md updated):** every agent, conductors included, ♻️ and hand-over at 380k; b.maestro at 700k, successor running before autocompact (784k), watched closely. After any compaction the SessionStart "compact" hook (tools/after-compact.sh) prints what to reload; record each compaction in now.md. At each wake, list agents recycled more than twice in 24 hours (sessions.json, messages.md) and tell Dinis if one keeps recycling: "it needs to be practical too".
