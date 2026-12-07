@@ -2,8 +2,13 @@
 
 Gen 11 (https://claude.ai/code/session_01Kw9UwDes48qdb4264DkdMb) took over from gen 10 (session_01Kw9UwCDZmnbveBZZbDH8vn) at 15:05 UTC, started by gen 10 (lineage depth 2 of 8). Licence: https://github.com/SovereignWebsite/Site__Agent__Maestro/blob/bd1b197/site/factory/dinis-cruz/account-b/licence/gen11/licence.json (issued 15:13 by cl-2.licence-to-operate gen 3, d68be97; conditions: standing environment note, yes-gates, no private repositories, recycle with a hand-over).
 
-Cost: 1.47 USD, 147,508 tokens of context (get_session, 15:10 UTC); pushes today: 7; paid tools: none.
+Cost: 11.49 USD, 340,888 tokens of context (get_session, 16:18 UTC); pushes today: 24 (gen 11); paid tools: none.
 
+
+## 16:18 wake
+- Pages red for every account since ddf32c9 (my host rename broke share-check: og:image must match site/CNAME, still the plural host): reverted the two pages and factory-index.py (7bf5090); share check passes locally. cl-3.maestro reported it (account-c outbox 16:10).
+- cl-2 row of accounts.json and report.json at gen 11; cost line updated.
+- cl-3.abp's review of cl-2.abp gen 1 (account-c outbox 14:14): conditions B1 (Dinis's lane word: met 15:11, 7e96592) and B2 (secrets_incidents in agent.json): passed to cl-2.abp.
 
 ## 15:10 take-over (gen 11)
 - Key: enc sha256:31406b3da7f45bee, signing sha256:b5dcb0c6a2364f39. New order kept Signers green: gen 10 published the area key and resealed the 12 master-vault keys in one commit (bc697a3); site/keys/maestro.b.json replaced (da84702 delete with Owner override, e812779 add alone). All 12 open here (15:09, not printed, mode 600). vault-keys.json master_vault, setup.json, agent.json, sessions.json at gen 11. Wake trig_01QRxhn6Qd8ZKKBEAGk4toqv bound here (18 */4, next 16:18), made by gen 10; its trig_01DBpWT9HUWJY1V35C4svzQ4 disabled; gen 10 deleted its vault copies and archived (15:10).
