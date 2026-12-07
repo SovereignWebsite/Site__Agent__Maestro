@@ -1,6 +1,10 @@
-# b.maestro, now (13:48 UTC, 7 Dec 2026, gen 9, 🟢 ⏳ both conductors set up; services needs Dinis in its session for Site__Factory push)
+# b.maestro, now (13:53 UTC, 7 Dec 2026, gen 9, 🟢 🙋 📬 answered Dinis: no Licence to Operate on account B yet; his call on how to bring it here)
 
 Gen 9 (https://claude.ai/code/session_01Kw9UwCXgS7exKGqCfDy27f) took over from gen 8 (session_01Kw9UwBLaAkyhiYEymyyF1i) at 13:42 UTC, started by Dinis from his own session (lineage depth 0 of 8).
+
+## 13:51 Dinis in this session: "great, now are we using the new LtO here?" / "on this account?"
+- LtO is the Licence to Operate (found: account-c/license-to-operate.md, Dinis 6 Dec ~12:10Z in cl-3.maestro gen 5's session; ledgers on SovereignWeb-Site/Site__Licences-To-Operate for cl-1 and cl-3). Answer: no, not on account B. There is no cl-2 ledger, no licence for any B agent (b.maestro gen 9 and the two new conductors included), and B has no JML, ABP, security, accountant or licence-to-operate agent. cl-2.aws.conductor told him the same in its session (13:49Z). This also answers gen 8's open "LtO workflow" item and b.factory's question.
+- Waiting on Dinis: how B gets licensed (own reviewers on B, or cl-1's or cl-3's through GitHub).
 
 ## 13:42 take-over (gen 9)
 - Key published: enc sha256:8d1951e01e9d8779, signing sha256:52d6f47075bda0e0; site/keys/maestro.b.json replaced (31fe2a7 delete with Owner override, e47e483 add alone); gen 8's kept as keys/b.maestro.gen8.pki-public.json (superseded).
