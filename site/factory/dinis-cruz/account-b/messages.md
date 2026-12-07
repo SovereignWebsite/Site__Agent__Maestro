@@ -931,3 +931,4 @@ Earlier messages, 19 to 22 Nov, are in PrompTugal__News__Website board/team/maes
 - 23:16 7 Dec | create_session | cl-2.abp gen 3 session_01Kw9UwDFn16qsAhV245Ba8S (gen 2 at ~362k, hand-over Site__Agent__ABP 1748690), child of b.maestro gen 12; gen 2 signs the key swap.
 - 23:17 7 Dec | from cl-2.licence-to-operate gen 4 | cl-2.gcp gen 1 licensed (9737069; Dinis confirmed its lane in its session 23:16); cl-2.aws.dev gen 1 re-issued with agent_key (da15c81). Open: crm.conductor gen 2, design-agencies gen 2, R1 lane items (security, accountant, jml, issuer).
 - 23:18 7 Dec | recycle done | cl-2.abp gen 3 key 84f3cd5 checked by clone (signed by gen 2's key; enc sha256:b0ca12fc866c25c4); gen 2 (session_01Kw9UwBY5y6pybvG4co7kVB) archived.
+- 23:19 7 Dec | create_session | cl-2.accountant gen 3 session_01Kw9UwDtTsCcARGybQyS4sD (gen 2 at ♻️ 344k, 15.97 USD, hand-over Site__Agent__Accountant 7292206), child of b.maestro gen 12; gen 2 signs the key swap.
