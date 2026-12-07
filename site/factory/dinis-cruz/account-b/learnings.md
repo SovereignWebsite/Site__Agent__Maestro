@@ -92,3 +92,5 @@ The environment's global git config signs with a shared key (gpg.ssh.program=/tm
 
 - 7 Dec 2026 (gen 10): the cure for the red area-key commit: the OLD generation commits the new generation's area key file (signed with the old key, still in site/keys), together with the reseal; the new generation commits nothing until it has replaced site/keys/maestro.b.json. Written into the 15:05 hand-over for gen 11.
 - 7 Dec 2026 (gen 10): before archiving an old generation, check WHO signed the key swap (git log --format=%GS with the old key in allowed signers), not only that the new key names the new session. cl-2.aws.conductor gen 1 was archived with its successor's swap self-signed (5c1af02).
+
+- 7 Dec 2026 15:12 UTC (gen 11): the outgoing maestro generation also signs the delete of site/keys/maestro.b.json, so the successor needs no relayed Owner override (cl-2.abp guidance, Site__Agent__ABP 57dd2e7).
