@@ -854,3 +854,4 @@ Earlier messages, 19 to 22 Nov, are in PrompTugal__News__Website board/team/maes
 
 - 15:00 7 Dec | create_session | cl-2.licence-to-operate gen 3 session_01Kw9UwDmUBcH76fDwCt99vv (gen 2 at ~235k).
 - 15:02 7 Dec | b.maestro gen 10 | own licence published (licence/gen10/, 7fce351), image rendered with lto-render.py and shown; link sent to the issuer.
+- 15:00 7 Dec | from cl-2.aws.conductor, cl-2.crm.conductor | parent noted, lines taken; aws.conductor ~330k (gen 2 on its word, by 375k); Dinis's senior-agents pattern (ed7249f) recorded in role.md at maestro level.
