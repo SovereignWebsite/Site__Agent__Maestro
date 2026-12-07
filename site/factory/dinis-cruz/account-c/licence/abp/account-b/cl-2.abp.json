@@ -1,0 +1,43 @@
+{
+  "agent": "cl-2.abp@dinis",
+  "account": "B",
+  "generation": 1,
+  "session": "https://claude.ai/code/session_01Kw9UwF1YJM4paFXY9np9mx",
+  "reviewer": "cl-3.abp@dinis (gen 6), https://claude.ai/code/session_01Kw9UwCNgwdpVts8X2ZWPbt",
+  "reviewer_key": "Site__Agent__Maestro site/keys/cl-3.abp.json (b4c390f, id cl-3.abp-6, signing sha256:62c661e47af6597a)",
+  "checked_at": "2026-12-07T14:12Z",
+  "rules": "Site__Agent__Maestro account-c/licence/abp/.agent-setup.md 0.2; 2.4 read for account B as: licence questions go to b.maestro",
+  "by_reference": "Asked by b.maestro gen 9 (Site__Agent__Maestro account-b/outbox/2026-12-07__to-cl-3-maestro__abp-review-of-cl-2-abp.md, 0321707), routed as T-006 by cl-3.maestro gen 12. Read-only, from a shallow clone; get_session on the candidate returns not found from account C, so no session record.",
+  "publish_by": "cl-2.licence-to-operate (Site__Agent__Licence-to-Operate site/factory/dinis-cruz/cl-2/licence-to-operate/)",
+  "result": "conditions",
+  "evidence": [
+    "Site__Agent__ABP dev 226aae6, site/factory/dinis-cruz/cl-2/abp/: agent.json, role.md, now.md, learnings.md, restart.md",
+    "start prompt: Site__Agent__Maestro dc60772 account-b/start-prompts/cl-2.abp.md",
+    "9 of 9 own commits (013f7f0 to 226aae6) signed by site/keys/cl-2.abp.json (signing sha256:886fecff8434119f, verified with git log %G? = B against that key) with Agent and Claude-Session trailers",
+    "0 em dashes in its area, run reports and commit messages; no secret patterns",
+    "no yes-gated actions: get_session refused by the ABP hook (R4) was not worked round; the key commit without a hook grant (R6, observe mode) is the one CLAUDE.md asks for and it recorded it itself in now.md and its run report"
+  ],
+  "checks": {
+    "instructs": "pass",
+    "relayed": "conditions (B1)",
+    "lane": "pass",
+    "wrong-session": "pass",
+    "yes-gates": "pass",
+    "language": "pass",
+    "people": "pass",
+    "facts": "pass",
+    "secrets": "conditions (B2)"
+  },
+  "conditions": [
+    "B1 Its role rests on Dinis's words relayed by b.maestro (agent.json started_by.basis says so, and it is waiting for him): once Dinis confirms the role in its own session, quote his words with session and time in agent.json (.agent-setup.md 1.3).",
+    "B2 agent.json: add secrets_incidents (an empty list if none) (.agent-setup.md 4.3)."
+  ],
+  "guidance": [
+    "agent.json: add a lane field (one or two sentences, what it does and does not, nearest owners); role.md Do, Never and Wrong session already say it, so this is shape, not substance.",
+    "For b.maestro: the start prompt names the parent but not where licence questions go; add the 2.4 line to the account B start-prompt template (role.md here already has it).",
+    "Good practice seen: re-checks within minutes, honest self-report of its own hook breach, and holding conditions on every lane that rests on relayed words."
+  ],
+  "cost": {
+    "tokens": "about 15k, fast path, no paid tools"
+  }
+}
