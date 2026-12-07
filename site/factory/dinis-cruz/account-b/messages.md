@@ -937,3 +937,5 @@ Earlier messages, 19 to 22 Nov, are in PrompTugal__News__Website board/team/maes
 - 23:22 7 Dec | b.maestro | stand-in Accountant review of cl-2.accountant gen 3: pass (licence/reviews/cl-2.accountant/gen3/accountant.json), asked by the issuer gen 4.
 - 23:24 7 Dec | b.maestro | licence of cl-2.licence-to-operate gen 4 signed (four reviews pass, checked from the issuer's ceec92f copies): licence/issued/cl-2.licence-to-operate/gen4/licence.json.
 - 23:25 7 Dec | create_session | cl-2.security gen 5 session_01Kw9UwEkm3a1YbKrtBdJEGv (gen 4 at ♻️ ~340k, hand-over Site__Agent__Security cdcf453), child of b.maestro gen 12; gen 4 signs the key swap.
+- 23:27 7 Dec | recycle done | cl-2.security gen 5 key df6e5c1 checked by clone (signed by gen 4's key; enc sha256:2504224e9f8bf1d0); gen 4 (session_01Kw9UwD2M7ZwjQvR4c8D7hT, 378k, 16.59 USD) archived.
+- 23:27 7 Dec | b.maestro | stand-in Security review of cl-2.security gen 5: pass (licence/reviews/cl-2.security/gen5/security.json).

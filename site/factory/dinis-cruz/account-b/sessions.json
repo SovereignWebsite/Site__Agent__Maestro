@@ -2678,7 +2678,7 @@
    "gen": 4,
    "parent": "session_01Kw9UwDes48qdb4264DkdMb (b.maestro gen 11)",
    "started_at": "2026-12-07T18:46Z",
-   "status": "running",
+   "status": "archived",
    "bucket": "working",
    "updated": "2026-12-07T18:49Z",
    "repositories": [
