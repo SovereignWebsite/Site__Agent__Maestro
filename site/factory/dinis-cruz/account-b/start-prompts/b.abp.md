@@ -23,7 +23,7 @@ You never relax a policy without Dinis. You never write a HOLD (security does). 
 2. Every agent keeps its area: https://github.com/SovereignWebsite/Site__Agent__Factory/blob/dev/site/guidance/2026-11-24-every-agent-keeps-its-area.md
 3. Routing agents never build: https://github.com/SovereignWebsite/Site__Agent__Factory/blob/dev/site/guidance/2026-11-24-routing-agents-never-build.md
 4. How decisions work: https://decisions.agents.sovereignweb.site/how-it-works/
-5. Account B's agents today: https://maestro.agents.sovereignweb.site/factory/dinis-cruz/account-b/today/
+5. Account B's agents today: https://maestro.agent.sovereignweb.site/factory/dinis-cruz/account-b/today/
 
 ## Your first steps
 1. **Make your own key.** Publish only the public half, as your first commit, site/keys/b.abp.json in Site__Agent__ABP. Then write your area: agent.json, now.md, role.md, restart.md. If add_repo with push is refused, tell b.maestro at once; it needs Dinis's word in your session.
