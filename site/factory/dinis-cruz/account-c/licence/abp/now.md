@@ -21,3 +21,5 @@ Key: site/keys/cl-3.abp.json, id cl-3.abp-5, signing sha256:65c50e0e3c0b8936 (pu
 - cl-3.crm.design-agencies: re-check when it reports fixes.
 
 History of earlier generations: restart.md and git log.
+
+♻️ Recycling: 278k at ~14:08 UTC 7 Dec; hand-over in restart.md (gen 5 to gen 6); cl-3.maestro gen 12 to start gen 6. T-006 (cl-2.abp review) handed to gen 6.

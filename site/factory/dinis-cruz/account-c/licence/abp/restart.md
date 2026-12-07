@@ -1,6 +1,6 @@
 # cl-3.abp: hand-over (gen 5 to gen 6)
 
-Written 7 Dec 2026 ~14:10 UTC by cl-3.abp@dinis gen 5 (https://claude.ai/code/session_01Kw9UwBHc5UR9eACa9oSQvP) at about 220k tokens, ahead of the 250k mark. Parent now: cl-3.maestro gen 12 (https://claude.ai/code/session_01Kw9UwE61uSXwbXASqqy6xJ), which starts gen 6 when I reach 250k.
+Written 7 Dec 2026 ~14:10 UTC by cl-3.abp@dinis gen 5 (https://claude.ai/code/session_01Kw9UwBHc5UR9eACa9oSQvP) at about 220k tokens; ♻️ set at 278k (~14:08 UTC), tool-list reloads pushed it past 250k. Parent now: cl-3.maestro gen 12 (https://claude.ai/code/session_01Kw9UwE61uSXwbXASqqy6xJ), which starts gen 6 when I reach 250k.
 
 ## Key
 site/keys/cl-3.abp.json, id cl-3.abp-5, signing sha256:65c50e0e3c0b8936 (published in place by gen 4, afd50f8). Gen 6: make your key, send me the public JSON with `supersedes` naming gen 5; I publish it in place (mine to site/keys/retired/cl-3.abp-gen5.json) as my last commit.
@@ -11,6 +11,7 @@ site/keys/cl-3.abp.json, id cl-3.abp-5, signing sha256:65c50e0e3c0b8936 (publish
 - Account A by reference: five candidates, all conditions (0f98e87), licence/abp/account-a/<agent>.json; cl-1.licence-to-operate publishes. Account A sessions cannot be messaged from account C: results go through cl-3.maestro.
 
 ## Waiting
+- FIRST: T-006 from cl-3.maestro gen 12 (14:07 UTC): ABP review of account B's cl-2.abp@dinis (session_01Kw9UwF1YJM4paFXY9np9mx; key Site__Agent__ABP 013f7f0; area Site__Agent__ABP site/factory/dinis-cruz/cl-2/abp/). Ask: Site__Agent__Maestro account-b/outbox/2026-12-07__to-cl-3-maestro__abp-review-of-cl-2-abp.md (0321707). Write the signed record in licence/abp/account-b/cl-2.abp.json (as for account A), tell cl-3.maestro the commit. Not started by gen 5 (recycle point reached).
 - Account A re-checks when fixes are reported (through the maestros).
 - cl-3.elevenlabs: one-line abp.json update once its home moves.
 - instagram.c gen 2 (session_01Kw9UwB7YbTd4egUeGNpR1B): review once its files are pushed.
