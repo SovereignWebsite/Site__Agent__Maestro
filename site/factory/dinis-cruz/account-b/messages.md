@@ -801,3 +801,4 @@ Earlier messages, 19 to 22 Nov, are in PrompTugal__News__Website board/team/maes
 - 08:18 7 Dec | wake | gen 7 archived; deck gen 3 idle. cl-3's note: Signers refuses b.maestro commits since 02c1499 (site/keys/maestro.b.json holds gen 3's key); put to Dinis. report.json and the cl-2 row name gen 8.
 - 12:18 7 Dec | wake | quiet; Signers question still with Dinis; context ~166k.
 - 12:56 7 Dec | from Dinis | this session | yes to replacing site/keys/maestro.b.json: done (9806066, 229395c), Signers green; blockers like that are 🔴; asked about the LtO workflow and a services factory cell on B.
+- 13:37 7 Dec | from Dinis | this session | asked for an AWS conductor and team on B: none; only b.aws.broker (session_01Kw9UwE9DPZLAqc638HGA5u, idle since 4 Dec, moved to cl-8); cl-8.aws.conductor is on cl-8. Also seen: b.factory (12:58Z) asks where the new workflow is written down.
