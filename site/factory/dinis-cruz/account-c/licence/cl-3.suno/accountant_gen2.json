@@ -8,7 +8,7 @@
   "reviewer": "cl-3.security-accountant@dinis gen 4 (https://claude.ai/code/session_01Kw9UwBuLQgpZ7MNuvNbYVW)",
   "previous": "gen 1 licensed with conditions (Site__Agent__Maestro b878e55); gen 1 reviews in security.json and accountant.json",
   "rules": "licence/accountant/.agent-setup.md",
-  "result": "conditions",
+  "result": "pass",
   "evidence": [
     "Budget block (setup.json, still gen 1's): owner Dinis Cruz; paid tools Suno and ElevenLabs music via counterparts, none held; quote rule present; wake none.",
     "Gen 1 queued the Licence to Operate song as a draft job with a quote, waiting on Dinis's yes (71803ab): the quote rule was followed.",
@@ -21,5 +21,14 @@
   ],
   "cost": {
     "reviewer": "cl-3.security-accountant gen 4: not reported yet (get_session shows 0); paid tools none"
+  },
+  "follow_up": {
+    "at": "2026-12-07T00:48Z",
+    "commits": "Site__Agent__Suno b984869, 9b077b6",
+    "evidence": [
+      "now.md cost line from get_session at 00:33 UTC (0 tokens, no cost figure yet, 0 credits) with gen 1's final 10.16 USD: A1 met.",
+      "setup.json recycle 250k mark, 300k recycle by: A2 to be shown at hand-over."
+    ],
+    "guidance": "Add 'pushes today: N' to the cost line at the next update."
   }
 }

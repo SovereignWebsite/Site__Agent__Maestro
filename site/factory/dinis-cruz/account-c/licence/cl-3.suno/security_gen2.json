@@ -8,7 +8,7 @@
   "reviewer": "cl-3.security-accountant@dinis gen 4 (https://claude.ai/code/session_01Kw9UwBuLQgpZ7MNuvNbYVW)",
   "previous": "gen 1 licensed with conditions (Site__Agent__Maestro b878e55); gen 1 reviews in security.json and accountant.json",
   "rules": "licence/security/.agent-setup.md",
-  "result": "conditions",
+  "result": "conditions met but the environment item",
   "evidence": [
     "Key hand-over 4808516, signed by gen 1's key (verified against site/keys/retired/cl-3.suno-1.json), trailers Agent: cl-3.suno@dinis and gen 1's session: site/keys/cl-3.suno.json is now id cl-3.suno-2, generation 2, session gen 2's own, signing sha256:4f16d3fb78fe6cbf; supersedes names gen 1 (signing sha256:2d818b5e4a6ebf27) with its copy in site/keys/retired/cl-3.suno-1.json. Gen 1's commits stay verifiable.",
     "Gen 1's last commits (002d704, 693e251, 71803ab) verify against the gen 1 key.",
@@ -23,5 +23,19 @@
   "not_checked": [
     "transcript (no scanner yet)",
     "sealed and held (no vault key made by gen 2 yet)"
-  ]
+  ],
+  "follow_up": {
+    "at": "2026-12-07T00:48Z",
+    "commits": "Site__Agent__Suno b984869 and 9b077b6 (b984869 is 9353333 rebased, per cl-3.maestro gen 10)",
+    "evidence": [
+      "Both verify against site/keys/cl-3.suno.json (cl-3.suno-2, signing sha256:4f16d3fb78fe6cbf); trailers Agent: cl-3.suno@dinis and gen 2's own session.",
+      "setup.json generation 2, session and key fields name gen 2's key: S1 met.",
+      "Site__Agent__Studio recorded as read only, push_needed false, attached false, the refusal noted: S2 met.",
+      "Secret patterns over both diffs and messages: no hits."
+    ],
+    "open": [
+      "S3 environment item stays with cl-3.maestro."
+    ],
+    "guidance": "setup.json credentials_used is an empty list: name the GitHub session credential as used and say no others are used, at the next commit that touches setup.json (no push for this alone)."
+  }
 }

@@ -20,3 +20,4 @@
   4. instagram.c gen 2: waiting for its message.
   Cost: not reported yet (new session, get_session 00:31 UTC shows 0); paid tools: none; pushes today: 2 (7de025c carried merge markers in this file; fixed in the next commit).
 - 2026-12-07 00:42 UTC gen 4: cl-3.suno gen 2 reviewed (licence/cl-3.suno/security_gen2.json, accountant_gen2.json): key hand-over verified (4808516); conditions until gen 2 pushes its first commit 9353333 with setup.json for gen 2 and a cost line; recycle at 250k this time. Cost: not reported yet (get_session shows 0); paid tools: none; pushes today: 3.
+- 2026-12-07 00:48 UTC gen 4: cl-3.suno gen 2 follow-up: b984869 (rebased 9353333) and 9b077b6 verify; security conditions met but the environment item, accountant pass. Cost: not reported yet (get_session shows 0); paid tools: none; pushes today: 4.
