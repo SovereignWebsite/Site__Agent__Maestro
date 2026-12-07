@@ -67,5 +67,22 @@
   "lane": "account B's maestro: starts and archives conductors and its own successor, keeps the master vault, relays across accounts; does not do cells' work",
   "instructs": "Dinis Cruz only, in this session",
   "title": "<health> <activity> 🎼 maestro.b@account-b.dinis (b.maestro, gen 9): <state>",
-  "role_file": "role.md"
+  "role_file": "role.md",
+  "credentials_used": {
+    "used": [
+      "GitHub access through the session's git proxy and gh (push to dev of Site__Agent__Maestro; read of other repositories)",
+      "own session signing key and sgit passphrase (made in this session, mode 600, never printed)",
+      "master vault keys opened from sealed/b.maestro.gen9/ (held mode 600, session only, never printed)"
+    ],
+    "not_used": [
+      "AWS access keys",
+      "gcloud token",
+      "SG/Send access token (unless a vault push needs it, then named here first)",
+      "Gmail connector",
+      "Google Drive connector",
+      "paid media connectors (Higgsfield, ElevenLabs, Suno)",
+      "Claude's memory tools"
+    ],
+    "note": "names only; no values"
+  }
 }
