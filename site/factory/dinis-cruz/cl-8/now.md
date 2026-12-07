@@ -1,4 +1,6 @@
 # cl-8.maestro: now (2026-12-05T12:25Z)
+## 03:20Z 7 Dec (gen 14)
+- Dinis, this session: "We now are very close. We are 95%. So can we slow this thing down?" then "This resets on Tuesday 1PM". HOLD stays until then (Tue 8 Dec ~13:00 UK time). No scheduled tasks on; nothing new running from this maestro; maestro idle (💤), no messages sent. After the reset: re-enable the examples harvest (trig_01JbxjMTM4o2whtXGPkSF2qc), then the recycles that waited.
 ## 14:48Z 5 Dec (gen 14, session_015gaHddk5VTBshofoAQwwfw, lineage depth 5)
 - Set up under the HOLD: key published 2f30015 (cl-8.maestro-gen14, signing sha256:c5745d8700e53022). Gen 13 sealed key vault az8kh7ke to me (6ff2297); gen 13 checked (⚫, nothing unpushed) and archived by me.
 - Told decisions g11 and the services, aws, send, sites, padel, account and observability conductors my link, no reply asked.
