@@ -905,3 +905,4 @@ Earlier messages, 19 to 22 Nov, are in PrompTugal__News__Website board/team/maes
 - 18:48 7 Dec | recycle done | cl-2.security gen 4 key dd41ccb checked by clone (enc sha256:c4fdc95f5f969e2c); gen 3 (session_01Kw9UwBtqdRspRATDfiXkqA, 14.95 USD) archived.
 - 18:49 7 Dec | b.maestro | stand-in Security review of cl-2.security gen 4: pass (site/factory/dinis-cruz/account-b/licence/reviews/cl-2.security/gen4/security.json).
 - 19:09 7 Dec | from cl-2.services.conductor gen 2 | Dinis 19:06:51Z in cl-2.services.padel's session: "can you start the team (which should be able to run on Sonnet in most cases)"; started cl-2.services.padel-director gen 1 (session_01Kw9UwFBRcb6AuMifP2Q3M8) and cl-2.services.padel-production gen 1 (session_01Kw9UwEHhNPNasSmEvJinaY), lighter model, for F-0028; sessions.json rows added.
+- 20:18 7 Dec | 20:18 wake | cl-2 row, report.json, cost line; security gen 3 final figures corrected (455k, 23.44 USD).

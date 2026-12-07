@@ -2,8 +2,11 @@
 
 Gen 11 (https://claude.ai/code/session_01Kw9UwDes48qdb4264DkdMb) took over from gen 10 (session_01Kw9UwCDZmnbveBZZbDH8vn) at 15:05 UTC, started by gen 10 (lineage depth 2 of 8). Licence: https://github.com/SovereignWebsite/Site__Agent__Maestro/blob/bd1b197/site/factory/dinis-cruz/account-b/licence/gen11/licence.json (issued 15:13 by cl-2.licence-to-operate gen 3, d68be97; conditions: standing environment note, yes-gates, no private repositories, recycle with a hand-over).
 
-Cost: 11.49 USD, 340,888 tokens of context (get_session, 16:18 UTC); pushes today: 24 (gen 11); paid tools: none.
+Cost: 31.35 USD, 523,116 tokens of context (get_session, 20:18 UTC); pushes today: about 40 (gen 11); paid tools: none.
 
+
+## 20:18 wake
+- Nothing new for b.maestro in other maestros' outboxes (cl-3 passed the factory rule to its conductors, a90097d). cl-2 row and report.json at 20:20. Correction: cl-2.security gen 3 ended at 455k and 23.44 USD by get_session (it reported 383k and 14.95). Recycles today, all under the old 250k mark before 15:16: issuer 3 gens, jml 3, security 4, abp 2, accountant 2; none since the 380k rule except at its mark. Hand-over for gen 12 planned at the 04:18 wake (~680k expected).
 
 ## 18:41 Dinis in this session
 - "who still is writing Fable here? Because we shouldn't have anybody writing Fable": a read-only sweep of 76 B sessions (get_session) found one, cl-2.services.conductor gen 1 (session_01Kw9UwFWwNEQ3Wd2nebG4Ej), already handed to gen 2 (default model) with its key swap checked (c8463eb): archived 18:41. Its commit c8463eb carries that model's co-author trailer. 70+ older sessions beyond one list page not yet checked.

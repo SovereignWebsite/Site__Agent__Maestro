@@ -2,14 +2,15 @@
  "account": "cl-2",
  "was": "B",
  "maestro": "b.maestro gen 11 (maestro.b@account-b.dinis), https://claude.ai/code/session_01Kw9UwDes48qdb4264DkdMb",
- "as_of": "2026-12-07T16:22Z",
- "next_by": "2026-12-07T20:19Z",
+ "as_of": "2026-12-07T20:20Z",
+ "next_by": "2026-12-08T00:19Z",
  "bandwidth": {
   "week": "cl-2 week reset Mon 7 Dec 00:00 UTC; still wound down: only b.maestro, conductor.b, higgsfield.b (and feet-fables.deck.b by Dinis's word); no broadcasts",
   "resets": "Mon 14 Dec 00:00 UTC",
-  "maestro_context": "gen 11 started by gen 10 15:05 7 Dec (lineage depth 2 of 8); 341k at 16:18; recycle at 700k (Dinis 15:16 7 Dec), successor before autocompact 784k"
+  "maestro_context": "gen 11, 523k at 20:18 (31.35 USD); hand-over by 700k, likely at the 04:18 wake; successor before autocompact 784k"
  },
  "centres_of_gravity": [
+  "7 Dec 16:20-20:18Z: Pages green again (7bf5090); services factory conductor gen 2 filed F-0026 Cyber Essentials, F-0027 default behaviour policy, F-0028 second instructor video with a padel team of three; last session on the unwanted model archived; 'factory' now means only the services factory, the old Factory is infra (CLAUDE.md); cl-2.security gen 4 started and passed b.maestro's stand-in review",
   "7 Dec 15:05-16:18Z: b.maestro gen 11 took over and was licensed (d68be97); recycle points moved to 380k default and 700k for maestros, with a compaction reload hook (ce8cae0); Default environment network now unrestricted (Dinis ~15:48); LtO sessions recycled often today (issuer gen 3, jml gen 3, security gen 3, abp gen 2, accountant gen 2), now slower at 380k; cl-2.aws.conductor gen 2 licensed; cl-2.crm.blackhat-eu started by the crm conductor",
   "7 Dec 13:42Z: b.maestro gen 9 took over (key enc sha256:8d1951e01e9d8779; site/keys/maestro.b.json replaced); 12 master-vault keys in sealed/b.maestro.gen9/, all open; wake trig_01WjYQkk8fE2xF5nk7xztno5. At Dinis's word, two conductors started on B as gen 9's children: cl-2.aws.conductor gen 1 (session_01Kw9UwDvYsf1PP8JsS9Rx9Q, the AWS agile cell while cl-8 is on hold) and cl-2.services.conductor gen 1 (session_01Kw9UwFWwNEQ3Wd2nebG4Ej, the Factory's twin with cl-4).",
   "7 Dec: b.maestro gen 8 took over 04:21Z (key enc sha256:0911de0afef10351); 12 master-vault keys in sealed/b.maestro.gen8/, all open; wake trig_01CZRJj5aGUKmYTV1oCuGJVQ; gen 7 archived. Signers on this repository refuses b.maestro commits since 02c1499 (00:11Z): site/keys/maestro.b.json still holds gen 3's key; fixing it needs Dinis's word.",
