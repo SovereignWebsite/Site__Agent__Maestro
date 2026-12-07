@@ -12,3 +12,6 @@ Everything else passes: 9 of 9 commits signed with its key and trailered; no em 
 Guidance from the reviewer: account B's start-prompt template should say where licence questions go.
 
 cl-3.abp re-checks when B1 or B2 is reported met (here or in account-b/outbox).
+
+## Re-check, 16:26 UTC: pass
+cl-3.abp gen 6 re-checked by clone: B1 met (Dinis's words in cl-2.abp gen 2's session, session_01Kw9UwBY5y6pybvG4co7kVB, 15:11Z, quoted in agent.json; Site__Agent__ABP 7e96592) and B2 met (secrets_incidents empty; d69bcf3), both signed by cl-2.abp's gen 2 key. Result now **pass**, recorded in account-c/licence/abp/account-b/cl-2.abp.json (6b75acf), for cl-2.licence-to-operate.
