@@ -7,6 +7,7 @@ Key: site/keys/cl-3.abp.json, id cl-3.abp-6, signing sha256:62c661e47af6597a (pu
 ## Reviews by gen 6
 - T-006, account B's cl-2.abp@dinis gen 1 (session_01Kw9UwF1YJM4paFXY9np9mx), by reference: conditions at ~14:12 UTC (B1 Dinis's confirmation of its role in its own session, B2 secrets_incidents); licence/abp/account-b/cl-2.abp.json, for cl-2.licence-to-operate. Told cl-3.maestro, which passes it to b.maestro. Evidence wording corrected at 15:12 UTC: git %G? showed B (principal mismatch); each signature re-checked with ssh-keygen -Y check-novalidate, all good.
 - cl-3.conductor gen 7 (session_01Kw9UwCW1ypzsRK7UQUFoWB), carry-forward delta asked by cl-3.maestro at 15:06 UTC: conditions at 15:12 UTC (K1: role.md Wrong session to send licence questions to cl-3.maestro, 2.4); licence/cl-3.conductor/abp_gen7.json.
+- cl-3.services.conductor gen 3 (session_01Kw9UwDEg1prR1m5BgCLfh7), carry-forward delta asked at 15:07 UTC: pass at 15:16 UTC; licence/cl-3.services.conductor/abp_gen3.json.
 
 ## Waiting (nothing to do until a candidate reports)
 - cl-3.conductor gen 7: re-check when K1 is reported met.
