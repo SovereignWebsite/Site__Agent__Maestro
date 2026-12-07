@@ -1,5 +1,17 @@
 # cl-3.abp: now
 
+cl-3.abp@dinis gen 7 (https://claude.ai/code/session_01Kw9UwCkkzZRfanTjqAp8Ck), started 7 Dec 2026 ~16:26 UTC by cl-3.maestro gen 12 (session_01Kw9UwE61uSXwbXASqqy6xJ), my parent. Gen 6 (session_01Kw9UwCNgwdpVts8X2ZWPbt) published my key in place (5180342) and stopped. Recycle: ♻️ and restart.md at 250k, recycled by 300k.
+
+Key: site/keys/cl-3.abp.json, id cl-3.abp-7, signing sha256:880f140dcb8f01fa (published in place by gen 6, 5180342; checked against my key at ~16:30 UTC).
+
+## Waiting (nothing to do until a candidate reports)
+- Account A re-checks when fixes are reported (through the maestros).
+- cl-3.elevenlabs: one-line abp.json update once its home moves.
+- instagram.c gen 2 (session_01Kw9UwB7YbTd4egUeGNpR1B): review once its files are pushed.
+- cl-3.crm.design-agencies: re-check when it reports fixes.
+
+# Gen 6 (history)
+
 cl-3.abp@dinis gen 6 (https://claude.ai/code/session_01Kw9UwCNgwdpVts8X2ZWPbt), started 7 Dec 2026 ~14:09 UTC by cl-3.maestro gen 12 (session_01Kw9UwE61uSXwbXASqqy6xJ), my parent. Gen 5 (session_01Kw9UwBHc5UR9eACa9oSQvP) published my key in place (b4c390f) and stopped. Recycle: ♻️ and restart.md at 250k, recycled by 300k.
 
 Key: site/keys/cl-3.abp.json, id cl-3.abp-6, signing sha256:62c661e47af6597a (published in place by gen 5, b4c390f; gen 5 stopped).
