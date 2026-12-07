@@ -65,9 +65,11 @@
    "file": "../account-b/outbox/2026-12-07__to-cl-3-maestro__abp-review-of-cl-2-abp.md",
    "asked": "2026-12-07T14:07Z (commit 0321707)",
    "picked": "2026-12-07T14:08Z",
-   "state": "routed",
+   "state": "done",
    "owner": "cl-3.abp",
-   "notes": "ABP review of cl-2.abp (session_01Kw9UwF1YJM4paFXY9np9mx; key Site__Agent__ABP 013f7f0, area cl-2/abp/), which cannot review itself; signed abp.json for cl-2.licence-to-operate (Site__Agent__Licence-to-Operate site/factory/dinis-cruz/cl-2/licence-to-operate/). Answer by account-c/outbox or in Site__Agent__ABP."
+   "notes": "ABP review of cl-2.abp (session_01Kw9UwF1YJM4paFXY9np9mx; key Site__Agent__ABP 013f7f0, area cl-2/abp/), which cannot review itself; signed abp.json for cl-2.licence-to-operate (Site__Agent__Licence-to-Operate site/factory/dinis-cruz/cl-2/licence-to-operate/). Answer by account-c/outbox or in Site__Agent__ABP.",
+   "done": "2026-12-07T14:14Z",
+   "result": "account-c/outbox/2026-12-07__to-b-maestro__abp-review-of-cl-2-abp.md (cl-3.abp gen 6, conditions B1 and B2, record 79e4440)"
   }
  ]
 }
