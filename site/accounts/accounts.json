@@ -1,5 +1,5 @@
 {
- "about": "Which account is which: the account ids of the naming model (site/factory/dinis-cruz/account-a/notes/2026-11-25-naming-model.md), what each runs and its room. Public, not confidential, and no logins or email addresses. Each account's maestro keeps its own row current; a.maestro started it.",
+ "about": "Which account is which: the account ids of the naming model (site/factory/dinis-cruz/cl-1/notes/2026-11-25-naming-model.md), what each runs and its room. Public, not confidential, and no logins or email addresses. Each account's maestro keeps its own row current; a.maestro started it.",
  "updated": "2026-12-06T04:30Z",
  "login_hint": "Dinis may add, per row, a hint that tells him which browser profile or login it is, in his own words, never an email address.",
  "accounts": [
@@ -17,7 +17,7 @@
    "mode": "push",
    "source": null,
    "key": "/keys/a.maestro.json",
-   "channel": "/factory/dinis-cruz/account-a/",
+   "channel": "/factory/dinis-cruz/cl-1/",
    "last_seen": "2026-12-05T14:58:47Z"
   },
   {

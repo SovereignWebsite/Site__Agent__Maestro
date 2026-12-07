@@ -11,9 +11,9 @@
      "agent_json": "/factory/dinis-cruz/account-b/agent.json"
     },
     {
-     "account": "account-a",
-     "agent": "a.maestro",
-     "agent_json": "/factory/dinis-cruz/account-a/agent.json"
+     "account": "cl-1",
+     "agent": "cl-1.maestro",
+     "agent_json": "/factory/dinis-cruz/cl-1/agent.json"
     },
     {
      "account": "account-c",
