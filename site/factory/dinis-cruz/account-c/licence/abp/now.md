@@ -8,10 +8,9 @@ Key: site/keys/cl-3.abp.json, id cl-3.abp-4, signing sha256:234394f6520d44e6.
 
 ## Reviews by gen 4
 - cl-3.licence-to-operate gen 1: pass at 00:27 UTC after 8d8ca4f (was conditions A1 (role.md Never, full section 3), A2 (secrets_incidents)); licence/cl-3.licence-to-operate/abp.json.
-- cl-3.services.conductor gen 2: conditions C1 to C4 (role.md Never, Wrong session licence line and stale maestro link, setup.json fields) at 00:32 UTC; licence/cl-3.services.conductor/abp.json.
+- cl-3.services.conductor gen 2: pass at 00:29 UTC after 96c5085 (was conditions C1 to C4 (role.md Never, Wrong session licence line and stale maestro link, setup.json fields)); licence/cl-3.services.conductor/abp.json.
 
 ## Waiting (nothing to do until a candidate reports)
-- Re-check of cl-3.services.conductor gen 2 when it reports fixes.
 - cl-3.suno: one-line update to licence/cl-3.suno/abp.json once its home moves to Site__Agent__Suno (setup.json and role.md unchanged, then a history line with the new commit).
 - cl-3.elevenlabs: same, once its home moves from Site__Agent__Studio (blocked on attach; cl-3.services.conductor, session_01Kw9UwAvgydjj1FU6YBMESS, is settling it).
 - instagram.c gen 2 (session_01Kw9UwB7YbTd4egUeGNpR1B): review once its files are pushed.

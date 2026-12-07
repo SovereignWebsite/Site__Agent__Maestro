@@ -12,10 +12,9 @@ site/keys/cl-3.abp.json, id cl-3.abp-4, signing sha256:234394f6520d44e6 (publish
 | Agent | Result | Checked |
 |---|---|---|
 | cl-3.licence-to-operate gen 1 | pass (A1, A2 met in 8d8ca4f, re-checked 00:27 UTC) | Site__Agent__Licence-to-Operate a7b035a, 8d8ca4f |
-| cl-3.services.conductor gen 2 | conditions C1 to C4 | Site__Agent__Conductor 8ccb60e |
+| cl-3.services.conductor gen 2 | pass (C1 to C4 met in 96c5085, 4cf9e5f, re-checked 00:29 UTC) | Site__Agent__Conductor 8ccb60e, 96c5085 |
 
 ## Waiting
-- Re-check of cl-3.services.conductor gen 2 when they report fixes (add conditions_met entries, then result pass).
 - cl-3.suno: one-line abp.json update once its home move is confirmed by cl-3.suno (cl-3.security-accountant verified the move in 7b08eb0; services.conductor now.md: Site__Agent__Suno 2dd11f3, 2b48c28). Check setup.json and role.md unchanged.
 - cl-3.elevenlabs: same, once its home moves (services.conductor is asking about a permanent Site__Agent__ElevenLabs).
 - instagram.c gen 2 (session_01Kw9UwB7YbTd4egUeGNpR1B): review once its files are pushed.

@@ -6,7 +6,7 @@
   "reviewer_key": "site/keys/cl-3.abp.json (1911459, id cl-3.abp-4, signing sha256:234394f6520d44e6)",
   "checked_at": "2026-12-07T00:32Z",
   "rules": "licence/abp/.agent-setup.md 0.2 (29f587c)",
-  "result": "conditions",
+  "result": "pass",
   "evidence": [
     "setup.json and role.md in Site__Agent__Conductor site/factory/dinis-cruz/cl-3/services/ at 8ccb60e",
     "its commits 4df6ed0 to 8ccb60e: SSH-signed, Agent trailer, no em dashes",
@@ -17,19 +17,14 @@
     "instructs": "pass",
     "relayed": "pass (sites part: Dinis's words relayed verbatim with where and when; four-repository rule passed on at his ask, verbatim)",
     "lane": "pass",
-    "wrong-session": "conditions (C2, C3)",
-    "yes-gates": "conditions (C1)",
+    "wrong-session": "pass (re-checked)",
+    "yes-gates": "pass (re-checked)",
     "language": "pass",
     "people": "pass",
     "facts": "pass",
-    "secrets": "conditions (C4)"
+    "secrets": "pass (re-checked)"
   },
-  "conditions": [
-    "C1 role.md Never: add no new repository of any kind (not only delivery repositories) and no publishing beyond its own repositories without Dinis's yes.",
-    "C2 role.md Wrong session: say licence questions go to cl-3.maestro (.agent-setup.md 2.4; already in its start-prompt guidance, not yet in its own line).",
-    "C3 role.md Wrong session: the cl-3.maestro link points to gen 5's session; name cl-3.maestro by name and its current session (gen 10, session_01Kw9UwDpAQaiCZd1nBPoy9i), or by name only.",
-    "C4 setup.json: add secrets_incidents (empty list if none) and start_prompt (where gen 2's start prompt is)."
-  ],
+  "conditions": [],
   "guidance": [
     "Its question to Dinis about a permanent ElevenLabs home (a new repository) is the right gate; per CLAUDE.md, go to the decisions agent or cl-3.maestro first, then Dinis with 'decisions could not solve it' and the link."
   ],
@@ -46,5 +41,27 @@
     },
     "2026-12-06T12:45Z conditions (ccc938d)",
     "2026-12-06T12:50Z pass after a49c008"
+  ],
+  "conditions_met": [
+    {
+      "condition": "C1 role.md Never: add no new repository of any kind (not only delivery repositories) and no publishing beyond its own repositories without Dinis's yes.",
+      "met_by": "Site__Agent__Conductor 96c5085 (C1, C4) and 4cf9e5f (C2, C3), signed, Agent trailer",
+      "rechecked_at": "2026-12-07T00:29Z"
+    },
+    {
+      "condition": "C2 role.md Wrong session: say licence questions go to cl-3.maestro (.agent-setup.md 2.4; already in its start-prompt guidance, not yet in its own line).",
+      "met_by": "Site__Agent__Conductor 96c5085 (C1, C4) and 4cf9e5f (C2, C3), signed, Agent trailer",
+      "rechecked_at": "2026-12-07T00:29Z"
+    },
+    {
+      "condition": "C3 role.md Wrong session: the cl-3.maestro link points to gen 5's session; name cl-3.maestro by name and its current session (gen 10, session_01Kw9UwDpAQaiCZd1nBPoy9i), or by name only.",
+      "met_by": "Site__Agent__Conductor 96c5085 (C1, C4) and 4cf9e5f (C2, C3), signed, Agent trailer",
+      "rechecked_at": "2026-12-07T00:29Z"
+    },
+    {
+      "condition": "C4 setup.json: add secrets_incidents (empty list if none) and start_prompt (where gen 2's start prompt is).",
+      "met_by": "Site__Agent__Conductor 96c5085 (C1, C4) and 4cf9e5f (C2, C3), signed, Agent trailer",
+      "rechecked_at": "2026-12-07T00:29Z"
+    }
   ]
 }
