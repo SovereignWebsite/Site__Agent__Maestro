@@ -793,3 +793,4 @@ Earlier messages, 19 to 22 Nov, are in PrompTugal__News__Website board/team/maes
 - 04:20 7 Dec | recycle | gen 7 at ~316k: hand-over in restart.md; starting gen 8 (depth 8 of 8: gen 9 needs Dinis).
 - 04:21 7 Dec | create_session | b.maestro gen 8, session_01Kw9UwBLaAkyhiYEymyyF1i (Opus; hand-over 9ab9cbf). Gen 7 reseals the 12 master-vault keys and moves the wake once gen 8 publishes its key.
 - 04:21 7 Dec | gen 8 (session_01Kw9UwBLaAkyhiYEymyyF1i) | took over | key published (enc sha256:0911de0afef10351, signing sha256:7ff59ca614dff0fd); gen 7's key superseded.
+- 04:22 7 Dec | to gen 8 | resealed | 12 master-vault keys to sealed/b.maestro.gen8/ (sha256:0911de0afef10351); key checked by fresh clone (2c90d73: gen 8, names its session).
