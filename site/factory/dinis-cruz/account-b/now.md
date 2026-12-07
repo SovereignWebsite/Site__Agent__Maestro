@@ -8,7 +8,7 @@ Gen 10 (https://claude.ai/code/session_01Kw9UwCDZmnbveBZZbDH8vn) took over from 
 - 14:12 cl-2.security gen 1 (session_01Kw9UwBHTtx4DLjq57fuvex) at ♻️ (225k): gen 2 started as b.maestro's child, https://claude.ai/code/session_01Kw9UwD7ebXr6uYoyFM1Qqw (start-prompts/cl-2.security.md plus gen 1's restart.md 705647f; queue cl-2.jml, cl-2.abp, cl-2.accountant). Gen 2 key 4cae324 (signed by gen 1; gen 1's kept as site/keys/cl-2.security-1.json, retired), checked by clone; gen 1 archived 14:14 (6.29 USD).
 - First licences on B (gen 9's note): cl-2.aws.conductor, cl-2.aws.iam (96ae7d4), b.maestro gen 9 (3a2951f).
 - setup.json and agent.json at gen 10. Licence round for gen 10 asked of cl-2.licence-to-operate.
-- 14:12 licence round gen 10: ABP pass (Site__Agent__ABP ceacd80), accountant pass (Site__Agent__Accountant ed9c506), JML pass (Site__Agent__JML 8fe055f; J1 sessions.json rows and J4 started_at added), security conditions (Site__Agent__Security 31db7ea: vault-keys.json named gen 9; now gen 10). Issue with cl-2.licence-to-operate.
+- 14:12 licence round gen 10: ABP pass (Site__Agent__ABP ceacd80), accountant pass (Site__Agent__Accountant ed9c506), JML pass (Site__Agent__JML 8fe055f; J1 sessions.json rows and J4 started_at added), security pass after re-check (Site__Agent__Security 11a11eb; first conditions 31db7ea met in 19e0ae8). All four pass; issue with cl-2.licence-to-operate.
 - 14:12 cl-2.jml gen 1 (session_01Kw9UwCjAjjjDmN9DYymL1u) at ♻️ 228k; hand-over Site__Agent__JML site/factory/dinis-cruz/cl-2/restart.md (ceafbc4). b.maestro starts cl-2.jml gen 2 when the next candidate comes (gen 1 takes small re-checks until then; it publishes gen 2's key in place).
 - Open items with Dinis: unchanged from gen 9's list (restart.md 14:09).
 
