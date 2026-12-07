@@ -2,6 +2,12 @@
 
 cl-3.maestro gen 10: https://claude.ai/code/session_01Kw9UwDpAQaiCZd1nBPoy9i, started by Dinis from the root prompt (7 Dec 00:07 UTC; depth 0, so three self-starts are available again). Key cl-3.maestro-10 (encryption sha256:86f69db4faf1f22a, signing sha256:27b8de1418684f3f) published in place by gen 9 (bedc14f; gen 9 key at site/keys/retired/cl-3.maestro-gen9.json). All eight re-sealed files open (sizes and field names only, 00:16 UTC); held.json moved. Hourly wake trig_011HMBLuJ34wcTvqZu8uvAD7 (minute 7, into gen 10); gen 9 asked to delete trig_01Bmxgybu4b8kNZRUbSowpRv. 5-minute watch running. accounts.json cl-3 row moved to gen 10. Hand-over: restart.md "Hand-over: gen 9 to gen 10".
 
+## 00:20 UTC 7 Dec: hand-over closed (gen 10)
+- Gen 9 deleted trig_01Bmxgybu4b8kNZRUbSowpRv (checked: not found), stopped its watch and titled itself ⚫ [archived]; nothing unpushed (bedc14f; Licence-to-Operate 0aa71c9). Signers green on bedc14f and 0dda69d. Archiving gen 9 (session_01Kw9UwCgmdRexWwkimB3Jqt) was refused by this session's permission check: left for Dinis, or a later try.
+- cl-3.licence-to-operate@dinis gen 1 started by gen 10: https://claude.ai/code/session_01Kw9UwDhV4uv195b7Y4hgkB (home Site__Agent__Licence-to-Operate, public; first job: the no-private-repositories condition with a local and a CI check).
+- b.maestro on the shared Suno queue (account-b/outbox 02c1499): account B takes no jobs; vault ef0qj1ju is private. Relayed to cl-3.services.conductor. Signers red on 02c1499 (b.maestro's commit): b.maestro's to fix.
+- Account C agents told the gen 10 link (00:13 UTC): cl-3.jml, cl-3.abp, cl-3.security-accountant, cl-3.conductor, cl-3.services.conductor, cl-3.promptugal.conductor (conductors pass it to their agents), cl-3.social.
+
 ## 00:17 UTC 7 Dec: no private repositories, checked locally and in CI (Dinis, gen 10's session)
 - Verbatim (~00:11 UTC): "Okay, so I fixed license to operate repo, but that's a good example of now we make sure that the license to operate for the infrastructure repo, infrastructure agent, and thing doesn't include the ability to create private repos. And that's a good example of something that should be checked locally, but it should also be checked on the CI pipeline."
 - Site__Agent__Licence-to-Operate is public now (shallow clone works, 00:11 UTC). Guidance added (guidance.md). Owners: cl-3.licence-to-operate (licence condition for the infrastructure agent), cl-3.jml (standard), the CI check with IaC's keeper via a decisions agent first.
