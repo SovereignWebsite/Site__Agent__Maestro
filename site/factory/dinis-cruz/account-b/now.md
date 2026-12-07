@@ -1,4 +1,12 @@
-# b.maestro, now (12:21 UTC, 5 Dec 2026, gen 7)
+# b.maestro, now (04:21 UTC, 7 Dec 2026, gen 8)
+
+Gen 8 (https://claude.ai/code/session_01Kw9UwBLaAkyhiYEymyyF1i) took over from gen 7 (session_01Kw9UwAvbmUyaCFGdmdG3x3) at 04:20 UTC, under the no-auto-compaction rule. Lineage depth 8 of 8: gen 9 is started by Dinis from his own session.
+
+## 04:21 take-over (gen 8)
+- Key published: enc sha256:0911de0afef10351, signing sha256:7ff59ca614dff0fd; gen 7's kept as keys/b.maestro.gen7.pki-public.json (superseded).
+- Waiting on gen 7 to reseal the 12 master-vault keys to sealed/b.maestro.gen8/ and move the wake trig_01LJh1yNc2Ms4PCvv4pzVJfm here.
+
+## Gen 7
 
 Gen 7 (https://claude.ai/code/session_01Kw9UwAvbmUyaCFGdmdG3x3) took over from gen 6 (session_01Kw9UwE59JozBog58T6LHpx) at 12:20 UTC, under the no-auto-compaction rule.
 
