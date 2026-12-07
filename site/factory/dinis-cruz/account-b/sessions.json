@@ -34,7 +34,7 @@
    "repositories": [
     "SovereignWebsite/site__agent__security"
    ],
-   "marks": "🟣 ▶️ 🛡️"
+   "marks": "🟢 ⏳ 🛡️"
   },
   {
    "id": "session_01Kw9UwBsdDeXEA9j8XrNntv",
@@ -100,19 +100,6 @@
     "SovereignWebsite/site__agent__jml"
    ],
    "marks": "🟢 💤 📋"
-  },
-  {
-   "id": "session_01Kw9UwD7ebXr6uYoyFM1Qqw",
-   "agent": "cl-2.security@dinis",
-   "gen": 2,
-   "parent": "session_01Kw9UwCDZmnbveBZZbDH8vn",
-   "status": "running",
-   "bucket": "working",
-   "updated": "2026-12-07T14:13Z",
-   "repositories": [
-    "SovereignWebsite/site__agent__security"
-   ],
-   "marks": "🟢 ▶️ 🛡️"
   },
   {
    "id": "session_01Kw9UwDZnU7jQp73fWupvaW",
