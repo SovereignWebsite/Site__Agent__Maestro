@@ -32,10 +32,10 @@
     "SovereignWebsite/Site__Agent__Conductor (read; its cl-2 conductors' areas)"
   ],
   "recycle": {
-    "mark": 330000,
-    "successor_running_by": 360000,
-    "autocompact_at": "not reported by get_session for this session (1M window); the maestro point 375k (CLAUDE.md) and the 330k mark apply",
-    "maestro_point": 375000,
+    "mark": 700000,
+    "successor_running_by": "before the autocompact threshold (get_session autocompact_state.threshold, 784000 on 7 Dec)",
+    "rule": "Dinis Cruz, 7 Dec 2026 ~15:16 UTC, in this session: default sessions recycle at 380k; the maestro may go to 700k, watched closely; a SessionStart compact hook reloads state (tools/after-compact.sh)",
+    "default_for_children": 380000,
     "handover_file": "restart.md",
     "successor_started_by": "b.maestro until lineage depth 6; then Dinis from his own session"
   },
