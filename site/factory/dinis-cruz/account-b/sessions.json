@@ -2,7 +2,7 @@
  "owner": "dinis-cruz",
  "account": "account-b",
  "kept_by": "b.maestro (maestro.b@account-b.dinis)",
- "updated": "2026-12-07T15:26Z",
+ "updated": "2026-12-07T18:44Z",
  "about": "Every session on account B that is not archived, from list_sessions and get_session (no transcripts). Same shape as cl-8's sessions.json. Rebuilt at b.maestro's wakes; read by the estate observability cell. Titles are not copied (they can carry private detail); only their status marks are.",
  "counts": {
   "live": 206,
@@ -133,13 +133,13 @@
    "agent": "cl-2.services.conductor@dinis",
    "gen": 1,
    "parent": "session_01Kw9UwCDZmnbveBZZbDH8vn (b.maestro gen 10; started by gen 9)",
-   "status": "running",
-   "bucket": "working",
-   "updated": "2026-12-07T13:44Z",
+   "status": "archived",
+   "bucket": "completed",
+   "updated": "2026-12-07T18:44Z",
    "repositories": [
     "SovereignWebsite/site__agent__conductor"
    ],
-   "marks": "🟣 ▶️ 🧭"
+   "marks": "⚫"
   },
   {
    "id": "session_01Kw9UwBbExvodxKdstb3zWA",
@@ -2501,6 +2501,48 @@
     "SovereignWebsite/site__agent__jml"
    ],
    "marks": "🟢"
+  },
+  {
+   "id": "session_01Kw9UwCuBVvruE6ojQQRMgB",
+   "agent": "cl-2.services.padel@dinis",
+   "gen": 1,
+   "parent": "session_01Kw9UwBkRdJ1TQEsshuX4A6 (cl-2.services.conductor gen 2)",
+   "started_at": "2026-12-07T18:41Z",
+   "status": "running",
+   "bucket": "working",
+   "updated": "2026-12-07T18:44Z",
+   "repositories": [
+    "SovereignWeb-Site/site__factory"
+   ],
+   "marks": "🟣"
+  },
+  {
+   "id": "session_01Kw9UwBkRdJ1TQEsshuX4A6",
+   "agent": "cl-2.services.conductor@dinis",
+   "gen": 2,
+   "parent": "session_01Kw9UwDes48qdb4264DkdMb (b.maestro gen 11)",
+   "started_at": "2026-12-07T18:35Z",
+   "status": "running",
+   "bucket": "working",
+   "updated": "2026-12-07T18:44Z",
+   "repositories": [
+    "SovereignWebsite/site__agent__conductor"
+   ],
+   "marks": "🟣"
+  },
+  {
+   "id": "session_01Kw9UwCkV86N31ccGxYGbA6",
+   "agent": "cl-2.crm.blackhat-eu@dinis",
+   "gen": 1,
+   "parent": "session_01Kw9UwBbExvodxKdstb3zWA (cl-2.crm.conductor gen 1)",
+   "started_at": "2026-12-07T15:55Z",
+   "status": "running",
+   "bucket": "working",
+   "updated": "2026-12-07T18:44Z",
+   "repositories": [
+    "SovereignWebsite/site__agent__conductor"
+   ],
+   "marks": "🟣"
   }
  ],
  "scheduled_tasks": [
