@@ -1,5 +1,7 @@
 # b.maestro, now (14:00 UTC, 7 Dec 2026, gen 9, 🟢 ▶️ CRM and design studios cells and the five LtO sessions started; checking which sessions run on Fable)
 
+Cost: 9.49 USD, 258k tokens of context (get_session, 14:03 UTC); paid tools: none; pushes today (gen 9): 18. Hand-over by ~330k, successor running before 360k (autocompact at 367k).
+
 Gen 9 (https://claude.ai/code/session_01Kw9UwCXgS7exKGqCfDy27f) took over from gen 8 (session_01Kw9UwBLaAkyhiYEymyyF1i) at 13:42 UTC, started by Dinis from his own session (lineage depth 0 of 8).
 
 ## 13:56 to 13:59 Dinis in this session

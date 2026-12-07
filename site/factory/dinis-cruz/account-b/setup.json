@@ -30,9 +30,10 @@
     "SovereignWebsite/Site__Agent__Conductor (read; its cl-2 conductors' areas)"
   ],
   "recycle": {
-    "mark": 350000,
-    "recycle_by": 375000,
-    "note": "session shows automatic compaction at 367k: hand over before it",
+    "mark": 330000,
+    "successor_running_by": 360000,
+    "autocompact_at": 367000,
+    "maestro_point": 375000,
     "handover_file": "restart.md",
     "successor_started_by": "Dinis from his own session once lineage depth reaches 6; otherwise b.maestro"
   },
@@ -53,5 +54,16 @@
     "wrong_session": "see role.md",
     "budget": "account B budget mode: no broadcasts"
   },
-  "licence": "under review by cl-2.jml, cl-2.abp, cl-2.security, cl-2.accountant; issued by cl-2.licence-to-operate"
+  "licence": "under review by cl-2.jml, cl-2.abp, cl-2.security, cl-2.accountant; issued by cl-2.licence-to-operate",
+  "budget": {
+    "owner": "Dinis Cruz (account B, cl-2)",
+    "model": {
+      "configured": "claude-fable-5-2",
+      "served": "claude-opus-5-5 (switched by Dinis 7 Dec)"
+    },
+    "wake": "trig_01WjYQkk8fE2xF5nk7xztno5, every 4 hours at :18 UTC; on a large context each wake is a cold start (~1.9 USD at 240k), so status-only commits are folded into work",
+    "paid_tools": "none",
+    "quote_rule": "before any paid run: what, how much, who pays, to Dinis in this session; nothing runs without his yes",
+    "cost_line": "now.md, from get_session at each update"
+  }
 }

@@ -1,3 +1,7 @@
+# Recycle point for gen 9 (set 7 Dec 2026 14:08 UTC)
+
+This session autocompacts at 367k (get_session autocompact_state), before the 375k maestro point: gen 9 sets ♻️ and writes its hand-over here by about 330k, and has its successor running before 360k. Gen 9 is at lineage depth 0, so it starts gen 10 itself.
+
 # Hand-over, 7 Dec 2026 13:40 UTC: gen 8 (session_01Kw9UwBLaAkyhiYEymyyF1i) at ~275k tokens; recycled early at Dinis's word because gen 8 is at lineage depth 8 of 8 and cannot start sessions or create wakes
 
 Gen 9: Dinis starts you from his own session, so you are a root (depth 0). Read this, then the 04:20 7 Dec block below, now.md (13:50 back to 04:21 7 Dec), learnings.md (last entries) and the last 20 lines of messages.md.
