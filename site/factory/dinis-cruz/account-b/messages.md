@@ -941,3 +941,4 @@ Earlier messages, 19 to 22 Nov, are in PrompTugal__News__Website board/team/maes
 - 23:27 7 Dec | b.maestro | stand-in Security review of cl-2.security gen 5: pass (licence/reviews/cl-2.security/gen5/security.json).
 - 23:31 7 Dec | from cl-2.crm.blackhat-eu gen 2, cl-2.security gen 5 | lw6wfak9 sealed to the dead key sha256:3fa8f0c3e915cf6d (Site__Agent__CRM 24260db): re-seal to sha256:f0b61b1882db8d00 asked; not listed. README.md and the 2 Dec decision now point at /keys/maestro.b.json, not a fixed fingerprint.
 - 23:31 7 Dec | vault | lw6wfak9 (blackhat-eu) re-sealed to gen 12 (Site__Agent__CRM d744e86), opens; added to the master vault sealed/b.maestro.gen12/ (13 keys) and vault-keys.json.
+- 23:52 7 Dec | from Dinis | this session | "is the repo for that __GCP agent exist?": answered: no Site__Agent__GCP among the repositories this account sees (list_repos); cl-2.gcp lives in Site__Agent__Conductor cl-2/gcp/; offered to create it on his yes.
