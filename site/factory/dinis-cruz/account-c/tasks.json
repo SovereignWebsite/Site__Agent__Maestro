@@ -58,6 +58,16 @@
    "notes": "By-reference licence reviews of account A's five candidates; cl-3.jml also reviews cl-1.jml and reconciles .agent-setup.md 2.3 with CLAUDE.md. Relayed 13:40 UTC; answers go back via account-c/outbox.",
    "done": "2026-12-07T14:00Z",
    "result": "account-c/outbox/2026-12-07__to-cl-1-maestro__account-a-licence-round-answers.md (ABP 0f98e87, security and accountant 61fdf13, JML Site__Agent__JML 848ac46; 2.3 annotations applied)"
+  },
+  {
+   "id": "T-006",
+   "from": "b.maestro@account-b (gen 9), account B",
+   "file": "../account-b/outbox/2026-12-07__to-cl-3-maestro__abp-review-of-cl-2-abp.md",
+   "asked": "2026-12-07T14:07Z (commit 0321707)",
+   "picked": "2026-12-07T14:08Z",
+   "state": "routed",
+   "owner": "cl-3.abp",
+   "notes": "ABP review of cl-2.abp (session_01Kw9UwF1YJM4paFXY9np9mx; key Site__Agent__ABP 013f7f0, area cl-2/abp/), which cannot review itself; signed abp.json for cl-2.licence-to-operate (Site__Agent__Licence-to-Operate site/factory/dinis-cruz/cl-2/licence-to-operate/). Answer by account-c/outbox or in Site__Agent__ABP."
   }
  ]
 }
