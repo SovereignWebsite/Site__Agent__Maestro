@@ -9,6 +9,7 @@ Gen 10 (https://claude.ai/code/session_01Kw9UwCDZmnbveBZZbDH8vn) took over from 
 - First licences on B (gen 9's note): cl-2.aws.conductor, cl-2.aws.iam (96ae7d4), b.maestro gen 9 (3a2951f).
 - setup.json and agent.json at gen 10. Licence round for gen 10 asked of cl-2.licence-to-operate.
 - 14:12 licence round gen 10: ABP pass (Site__Agent__ABP ceacd80), accountant pass (Site__Agent__Accountant ed9c506), JML pass (Site__Agent__JML 8fe055f; J1 sessions.json rows and J4 started_at added), security conditions (Site__Agent__Security 31db7ea: vault-keys.json named gen 9; now gen 10). Issue with cl-2.licence-to-operate.
+- 14:12 cl-2.jml gen 1 (session_01Kw9UwCjAjjjDmN9DYymL1u) at ♻️ 228k; hand-over Site__Agent__JML site/factory/dinis-cruz/cl-2/restart.md (ceafbc4). b.maestro starts cl-2.jml gen 2 when the next candidate comes (gen 1 takes small re-checks until then; it publishes gen 2's key in place).
 - Open items with Dinis: unchanged from gen 9's list (restart.md 14:09).
 
 # Gen 9 (earlier)
