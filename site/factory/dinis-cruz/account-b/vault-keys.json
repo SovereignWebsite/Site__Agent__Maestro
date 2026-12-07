@@ -1,75 +1,97 @@
 {
-  "about": "Vault keys b.maestro holds a sealed copy of, under Dinis's rule (records 2026-11-23__vault-keys-to-maestro and 2026-11-24__decisions-b-decides: every vault key to the maestro, always). Names and ids only; never key material.",
-  "updated": "2026-12-05T01:48Z",
-  "held": [
-    {
-      "vault": "e58d8e08888c0567",
-      "site": "Sotavento Invest",
-      "made_by": "sotavento.b (SovereignWebsite)",
-      "received": "2026-11-24T00:36Z",
-      "signature": "verified (sotavento.b, sha256:654408c2ce5650c2)",
-      "proof_sent": "sha256 of the decrypted line"
-    },
-    {
-      "vault": "yk8ih8v1",
-      "site": "the maestros' shared channel",
-      "made_by": "d.maestro",
-      "received": "2026-11-21",
-      "signature": "verified",
-      "proof_sent": "read and written since"
-    },
-    {
-      "vault": "vmy5vh8i",
-      "site": "Perspace (private)",
-      "made_by": "perspace.b (SovereignWebsite)",
-      "received": "2026-11-24T00:37Z",
-      "signature": "verified (perspace.b, sha256:6cb89ac625d51087)",
-      "proof_sent": "sha256 of the vault key; the in-vault proof was refused by b.maestro's permission check"
-    },
-    {
-      "vault": "vmly2zkr",
-      "site": "Algarve Evolution (private)",
-      "made_by": "algarve-evolution.b (SovereignWebsite)",
-      "received": "2026-11-24T00:37Z",
-      "signature": "verified (sha256:ccd357b288ec488f)",
-      "proof_sent": "sha256 of the line; note: it is a read key, not a full vault key",
-      "kind": "read key"
-    },
-    {
-      "vault": "f6m4m4zf",
-      "site": "observability.b's private traffic vault (pilot)",
-      "made_by": "b.maestro (account-b), under record 2026-11-24__block-05, option B",
-      "received": "2026-11-24T01:12Z",
-      "signature": "made here",
-      "proof_sent": "enum key and append token sealed to observability.b (sha256:ddfbf8335c123e5e) at /sealed/observability.b/traffic-vault.json"
-    },
-    {
-      "vault": "eb0u1e00",
-      "site": "Feet Fables propositions vault (private), made by feet-fables.deck.b gen 1",
-      "made_by": "feet-fables.deck.b@dinis, at Dinis's word",
-      "received": "2026-12-04T15:06Z",
-      "signature": "sealed to b.maestro in Site__Company__Feet-Fables docs/presentation/sealed/ (47207f5 for gen 5)",
-      "master_vault": "sealed/b.maestro.gen5/ (resealed to each next b.maestro generation; Dinis, 5 Dec ~01:37Z, in the deck session)"
-    },
-    {
-      "vault": "kvsznbkh",
-      "site": "Feet Fables 'How this was made' media vault (public-read; this is its write key), made by feet-fables.deck.b gen 2",
-      "made_by": "feet-fables.deck.b@dinis, at Dinis's word",
-      "received": "2026-12-05T01:39Z",
-      "signature": "sealed to b.maestro in Site__Company__Feet-Fables docs/presentation/sealed/ (47207f5 for gen 5)",
-      "master_vault": "sealed/b.maestro.gen5/ (resealed to each next b.maestro generation; Dinis, 5 Dec ~01:37Z, in the deck session)"
-    }
-  ],
-  "pending": [
-    {
-      "vault": "7966duv1",
-      "holder": "feedback.b",
-      "state": "acts on Dinis's word in its own session"
-    },
-    {
-      "vault": "zqyku8mc, 7k4wxa3i, 5qzpmf4m, 06gtj33k, 0hot12xv, zd1cb3kt, qourr7be, bar9wi87, promptugal-snapshots",
-      "holder": "PrompTugal team on B (wakes off) and Dinis",
-      "state": "to ask when their sessions run"
-    }
+ "about": "Vault keys b.maestro holds a sealed copy of, under Dinis's rule (records 2026-11-23__vault-keys-to-maestro and 2026-11-24__decisions-b-decides: every vault key to the maestro, always). Names and ids only; never key material.",
+ "updated": "2026-12-07T14:06Z",
+ "held": [
+  {
+   "vault": "e58d8e08888c0567",
+   "site": "Sotavento Invest",
+   "made_by": "sotavento.b (SovereignWebsite)",
+   "received": "2026-11-24T00:36Z",
+   "signature": "verified (sotavento.b, sha256:654408c2ce5650c2)",
+   "proof_sent": "sha256 of the decrypted line"
+  },
+  {
+   "vault": "yk8ih8v1",
+   "site": "the maestros' shared channel",
+   "made_by": "d.maestro",
+   "received": "2026-11-21",
+   "signature": "verified",
+   "proof_sent": "read and written since"
+  },
+  {
+   "vault": "vmy5vh8i",
+   "site": "Perspace (private)",
+   "made_by": "perspace.b (SovereignWebsite)",
+   "received": "2026-11-24T00:37Z",
+   "signature": "verified (perspace.b, sha256:6cb89ac625d51087)",
+   "proof_sent": "sha256 of the vault key; the in-vault proof was refused by b.maestro's permission check"
+  },
+  {
+   "vault": "vmly2zkr",
+   "site": "Algarve Evolution (private)",
+   "made_by": "algarve-evolution.b (SovereignWebsite)",
+   "received": "2026-11-24T00:37Z",
+   "signature": "verified (sha256:ccd357b288ec488f)",
+   "proof_sent": "sha256 of the line; note: it is a read key, not a full vault key",
+   "kind": "read key"
+  },
+  {
+   "vault": "f6m4m4zf",
+   "site": "observability.b's private traffic vault (pilot)",
+   "made_by": "b.maestro (account-b), under record 2026-11-24__block-05, option B",
+   "received": "2026-11-24T01:12Z",
+   "signature": "made here",
+   "proof_sent": "enum key and append token sealed to observability.b (sha256:ddfbf8335c123e5e) at /sealed/observability.b/traffic-vault.json"
+  },
+  {
+   "vault": "eb0u1e00",
+   "site": "Feet Fables propositions vault (private), made by feet-fables.deck.b gen 1",
+   "made_by": "feet-fables.deck.b@dinis, at Dinis's word",
+   "received": "2026-12-04T15:06Z",
+   "signature": "sealed to b.maestro in Site__Company__Feet-Fables docs/presentation/sealed/ (47207f5 for gen 5)",
+   "master_vault": "sealed/b.maestro.gen5/ (resealed to each next b.maestro generation; Dinis, 5 Dec ~01:37Z, in the deck session)"
+  },
+  {
+   "vault": "kvsznbkh",
+   "site": "Feet Fables 'How this was made' media vault (public-read; this is its write key), made by feet-fables.deck.b gen 2",
+   "made_by": "feet-fables.deck.b@dinis, at Dinis's word",
+   "received": "2026-12-05T01:39Z",
+   "signature": "sealed to b.maestro in Site__Company__Feet-Fables docs/presentation/sealed/ (47207f5 for gen 5)",
+   "master_vault": "sealed/b.maestro.gen5/ (resealed to each next b.maestro generation; Dinis, 5 Dec ~01:37Z, in the deck session)"
+  }
+ ],
+ "pending": [
+  {
+   "vault": "7966duv1",
+   "holder": "feedback.b",
+   "state": "acts on Dinis's word in its own session"
+  },
+  {
+   "vault": "zqyku8mc, 7k4wxa3i, 5qzpmf4m, 06gtj33k, 0hot12xv, zd1cb3kt, qourr7be, bar9wi87, promptugal-snapshots",
+   "holder": "PrompTugal team on B (wakes off) and Dinis",
+   "state": "to ask when their sessions run"
+  }
+ ],
+ "master_vault": {
+  "generation": 9,
+  "path": "sealed/b.maestro.gen9/",
+  "sealed_to": "b.maestro gen 9, encryption sha256:8d1951e01e9d8779",
+  "resealed_by": "b.maestro gen 8, commit 6014128",
+  "checked_opens": "2026-12-07T13:44Z, 12 of 12 opened by gen 9 (not printed, held mode 600, session only)",
+  "files": [
+   "5yxjm2l6.richard-media.enc",
+   "algarve.key.enc",
+   "e58d8e08888c0567.key.enc",
+   "eb0u1e00.feet-fables-propositions.enc",
+   "f6m4m4zf.traffic.json.enc",
+   "kvsznbkh.feet-fables-media.enc",
+   "ml9r769y.padel-studio-media.json.enc",
+   "nivnr2ea.cyber-essentials.key.enc",
+   "oe8q4wo2.enc",
+   "perspace.key.enc",
+   "rs7tarlj.promptugal-showreel.key.enc",
+   "s3vj1crc.padel-studio-releases.key.enc"
   ]
+ },
+ "note_gen9": "'held' lists the keys received with provenance up to 5 Dec; 'master_vault' is the current full set of 12 sealed to the maestro, handed to each next generation."
 }

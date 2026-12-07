@@ -11,7 +11,19 @@
     "area": "keys/b.maestro.pki-public.json",
     "site": "site/keys/maestro.b.json",
     "encryption": "sha256:8d1951e01e9d8779",
-    "signing": "sha256:52d6f47075bda0e0"
+    "signing": "sha256:52d6f47075bda0e0",
+    "supersedes": [
+      "keys/b.maestro.gen8.pki-public.json",
+      "keys/b.maestro.gen7.pki-public.json",
+      "keys/b.maestro.gen6.pki-public.json",
+      "keys/b.maestro.gen5.pki-public.json",
+      "keys/b.maestro.gen4.pki-public.json",
+      "keys/b.maestro.gen3.pki-public.json",
+      "keys/b.maestro.gen2.pki-public.json",
+      "keys/b.maestro.gen1.pki-public.json",
+      "site/keys/b.maestro.json (an earlier session's key, superseded; left untouched so the Signers check is not tripped by a modified key file)"
+    ],
+    "verify_old_commits": "earlier maestro.b commits verify against the public keys in keys/b.maestro.genN.pki-public.json (ssh field), one per generation"
   },
   "home_repository": "SovereignWebsite/Site__Agent__Maestro (area site/factory/dinis-cruz/account-b/)",
   "working_repositories": [
