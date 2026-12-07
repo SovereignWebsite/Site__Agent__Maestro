@@ -861,3 +861,4 @@ Earlier messages, 19 to 22 Nov, are in PrompTugal__News__Website board/team/maes
 - 15:03 7 Dec | create_session | cl-2.security gen 3 session_01Kw9UwBtqdRspRATDfiXkqA (gen 2 at ~240k).
 - 15:05 7 Dec | recycle done | cl-2.aws.conductor gen 2 key 5c1af02 checked by clone; gen 1 (session_01Kw9UwDvYsf1PP8JsS9Rx9Q) archived.
 - 15:07 7 Dec | b.maestro | JML review of cl-2.jml gen 2: pass (f79cbf3), sent to the issuer.
+- 15:05 7 Dec | recycle | gen 10 at 326k: hand-over in restart.md; starting gen 11 (depth 2).

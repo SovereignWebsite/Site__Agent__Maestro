@@ -1,8 +1,11 @@
-# b.maestro, now (14:11 UTC, 7 Dec 2026, gen 10, 🟢)
+# b.maestro, now (15:05 UTC, 7 Dec 2026, gen 10, 🟢 ♻️ handing over to gen 11 at 326k)
 
 Gen 10 (https://claude.ai/code/session_01Kw9UwCDZmnbveBZZbDH8vn) took over from gen 9 (session_01Kw9UwCXgS7exKGqCfDy27f) at 14:08 UTC, started by gen 9 (lineage depth 1 of 8). Cost: 3.39 USD, 184k tokens of context (get_session, 14:15 UTC); paid tools: none.
 
 Licence: https://github.com/SovereignWebsite/Site__Agent__Licence-to-Operate/blob/5729c45/site/factory/dinis-cruz/cl-2/licence-to-operate/licences/b.maestro/gen10/licence.json (issued 14:15; conditions: standing environment note, yes-gates, no private repositories, check the cl-2 ledger at dev head before a critical action; gen 9's marked expired 447afdd).
+
+## 15:05 ♻️ recycle
+- Gen 10 at 326k (cost 11.34 USD, get_session 15:04): hand-over at the top of restart.md; gen 11 started by gen 10 (lineage depth 2).
 
 ## 14:08 take-over (gen 10)
 - Key published: enc sha256:00fbc9d9cb051604, signing sha256:43fe630c4c18173f; area key 3edd476 (gen 9's kept as keys/b.maestro.gen9.pki-public.json, superseded); site/keys/maestro.b.json replaced (d0a4941 delete with Owner override, c108b87 add alone).
