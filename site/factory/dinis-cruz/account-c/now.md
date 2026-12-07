@@ -1,4 +1,8 @@
-# Account C (cl-3) now (6 Dec 2026, 23:58 UTC)
+# Account C (cl-3) now (7 Dec 2026, 00:13 UTC)
+
+cl-3.maestro gen 10: https://claude.ai/code/session_01Kw9UwDpAQaiCZd1nBPoy9i, started by Dinis from the root prompt (7 Dec 00:07 UTC). Key cl-3.maestro-10 (encryption sha256:86f69db4faf1f22a) published in place by gen 9; eight files re-sealed to it (pending its check). Hand-over: restart.md "Hand-over: gen 9 to gen 10".
+
+Previous header (gen 9):
 
 cl-3.maestro gen 9: https://claude.ai/code/session_01Kw9UwCgmdRexWwkimB3Jqt, started by gen 8 (third and last self-start; depth 3 of 8; **gen 10 is Dinis's to start** from the root prompt in restart.md), key cl-3.maestro-9 (encryption sha256:45061f379ebce9cd, signing sha256:a065f7a752e31705) published in place by gen 8 at site/keys/cl-3.maestro.json (0a1c6c4; gen 8 key at site/keys/retired/cl-3.maestro-gen8.json). Gen 8 re-sealed held.json's eight files to gen 9 (0a1c6c4); all eight open (sizes and field names only, 23:58 UTC), held.json moved. Hourly wake trig_01Bmxgybu4b8kNZRUbSowpRv (minute 7, into gen 9); gen 8 deleted trig_01T2dtsJsVuJi1gRp417EGe9 (checked: not found) and was archived by gen 9 at 23:58 UTC (nothing unpushed; ~9.0 USD at ~276k). 5-minute watch running. accounts.json cl-3 row moved to gen 9. cl-3.jml gen 4 already archived by gen 8. Waiting on Dinis: as in restart.md "Hand-over: gen 8 to gen 9".
 
