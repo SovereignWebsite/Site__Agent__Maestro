@@ -1,0 +1,50 @@
+{
+  "id": "cl-3.security-accountant-4",
+  "generation": 4,
+  "agent": "cl-3.security-accountant@dinis",
+  "session": "https://claude.ai/code/session_01Kw9UwBuLQgpZ7MNuvNbYVW",
+  "status": "superseded",
+  "fingerprint": "sha256:fbd68c2343bbb8f2",
+  "signing_fingerprint": "sha256:69e95302ee739445",
+  "ssh": "ecdsa-sha2-nistp256 AAAAE2VjZHNhLXNoYTItbmlzdHAyNTYAAAAIbmlzdHAyNTYAAABBBEn4cDP6kyulb86qOJdqfgFEluCE1hi9kSuKtxk/JBg8kMRg8X2YHeBLY7ooMn74ynPfURwFoSvGUEs8iJ8ffaA=",
+  "bundle": {
+    "v": 1,
+    "encrypt": "-----BEGIN PUBLIC KEY-----\nMIICIjANBgkqhkiG9w0BAQEFAAOCAg8AMIICCgKCAgEAzyceyBtT1y89sh5+zlnh\naB/N69Rv+JlhBRRVfQpFSH9WA1dbz47VxxcKZXZ0b3wbPaYtSzem+oS8nw/bg31J\nEIlSXMXCJHSGWMrbFkQkqIJQKBfxNpEVcVSWtgv2KvJuCJhQ4wbXNxEfx47zlg3R\nGHO/J19i7KlKAswoyNxlR3wECHOoxxiclxNo6NWgvbQ7/aUuSAAlePD7IXfuoCSo\nqrhLpa/iPPJ7VrAUO3BeutAQ5qKlrMzYp0j5dNE7bdaK8LjAPSn6Ppp4VhubBCxC\nYSfPe5VFib+6J9zxFODBcKx71EEQ0rhUeRP8nyQKHV0Fbq4YPPMsc9Bw/G3heZpb\nicaiod8asuG0wUeQ7WftxLNmpVVII+QKbrgALD5zJ4vMbNHCKo3NmV3Vg4eZHTnc\n7JSZShxKC/xNuH25rSMSff9PKqeFJi1u8Ynj6Ys+zb5dUR+pMoLXCRNBG+dljacm\n8KE8LAOoI5WcUXmvUCoc3vzgOZ9cjNta8cZQmX0zk0DQtLxyUKPJCbBy1mfyG3tt\nyPeALR8SYiXV5d0d4bf7aRgfiGY2Dw9vKHjvLR/Bmcx2CixjHpV92q2+6+Sm4YD1\ne2rpvtmu9n4ZiXRoARKk9nD12ZxrCHzXrY5f7iO1eXotHZSZOWeYEQGCq7hwjeRJ\nguh3uBbV+eKsUY1+xYMa6G8CAwEAAQ==\n-----END PUBLIC KEY-----\n",
+    "sign": "-----BEGIN PUBLIC KEY-----\nMFkwEwYHKoZIzj0CAQYIKoZIzj0DAQcDQgAESfhwM/qTK6Vvzqo4l2p+AUSW4ITW\nGL2RK4q3GT8kGDyQxGDxfZgd4EtjuigyfvjKc99RHAWhK8ZQSzyInx99oA==\n-----END PUBLIC KEY-----\n",
+    "label": "cl-3-security-accountant-sovereignwebsite",
+    "fingerprint": "sha256:fbd68c2343bbb8f2",
+    "signing_fingerprint": "sha256:69e95302ee739445"
+  },
+  "how": "Made by the agent in its own session with sgit pki keygen (tools/setup-signing.sh). Only the public half is here. A session key: it ends with its session.",
+  "supersedes": [
+    {
+      "generation": 3,
+      "session": "https://claude.ai/code/session_01Kw9UwCo97n7so1om5SpPaF",
+      "signing_fingerprint": "sha256:b1e305417281587b",
+      "status": "superseded",
+      "superseded_at": "2026-12-07T00:31Z",
+      "superseded_by": "sha256:69e95302ee739445 (gen 4)",
+      "record": "site/keys/retired/cl-3.security-accountant-gen3.json"
+    },
+    {
+      "generation": 2,
+      "session": "https://claude.ai/code/session_01Kw9UwBiTJGcTB7vwQSMdwK",
+      "signing_fingerprint": "sha256:7635d19e03862217",
+      "status": "superseded",
+      "superseded_at": "2026-12-06T23:12Z",
+      "superseded_by": "sha256:b1e305417281587b (gen 3)",
+      "record": "site/keys/retired/cl-3.security-accountant-gen2.json"
+    },
+    {
+      "generation": 1,
+      "session": "https://claude.ai/code/session_01Kw9UwFBNPhbGqUt3mwaPyT",
+      "signing_fingerprint": "sha256:97f870b7133dd06f",
+      "status": "superseded",
+      "superseded_at": "2026-12-06T19:37Z",
+      "superseded_by": "sha256:7635d19e03862217 (gen 2)",
+      "record": "site/keys/retired/cl-3.security-accountant-gen1.json"
+    }
+  ],
+  "superseded_at": "2026-12-07T15:12Z",
+  "superseded_by": "sha256:a2ee69139a0d68a9 (gen 5)"
+}
