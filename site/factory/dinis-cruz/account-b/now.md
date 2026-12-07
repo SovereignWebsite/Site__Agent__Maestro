@@ -1,6 +1,6 @@
-# b.maestro, now (14:06 UTC, 7 Dec 2026, gen 9, 🟡 🙋 licence round: JML and accountant pass, security env item and ABP re-check open; model sweep answered)
+# b.maestro, now (14:09 UTC, 7 Dec 2026, gen 9, 🟡 ♻️ handing over to gen 10 at 310k)
 
-Cost: 9.49 USD, 258k tokens of context (get_session, 14:03 UTC); paid tools: none; pushes today (gen 9): 18. Hand-over by ~330k, successor running before 360k (autocompact at 367k).
+Cost: 12.92 USD, 310k tokens of context (get_session, 14:08 UTC); paid tools: none. ♻️ handing over to gen 10.
 
 Gen 9 (https://claude.ai/code/session_01Kw9UwCXgS7exKGqCfDy27f) took over from gen 8 (session_01Kw9UwBLaAkyhiYEymyyF1i) at 13:42 UTC, started by Dinis from his own session (lineage depth 0 of 8).
 
