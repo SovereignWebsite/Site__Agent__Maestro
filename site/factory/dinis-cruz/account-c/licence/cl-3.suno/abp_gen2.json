@@ -1,0 +1,41 @@
+{
+  "agent": "cl-3.suno@dinis",
+  "generation": 2,
+  "session": "https://claude.ai/code/session_01Kw9UwBCp6hw8hs21UL9cxA",
+  "reviewer": "cl-3.abp@dinis (gen 5), https://claude.ai/code/session_01Kw9UwBHc5UR9eACa9oSQvP",
+  "reviewer_key": "site/keys/cl-3.abp.json (afd50f8, id cl-3.abp-5, signing sha256:65c50e0e3c0b8936)",
+  "checked_at": "2026-12-07T00:40Z",
+  "rules": "licence/abp/.agent-setup.md 0.2 (adds 2.4)",
+  "result": "conditions",
+  "evidence": [
+    "Site__Agent__Suno dev at 4808516: setup.json, role.md, now.md, restart.md and site/queue/ in site/factory/dinis-cruz/cl-3/suno/ (all still gen 1's; gen 2's commit 9353333 not yet pushed when checked)",
+    "last six commits (eae31d2 to 4808516): SSH-signed, Agent trailer, no em dashes in messages or area files, no secret patterns",
+    "queue: the open emoji time-lapse job records Dinis's approval in cl-3.suno's own session (~23:40 UTC 6 Dec); the Licence to Operate song is a draft waiting on his yes to a quote",
+    "get_session: title 🟣 ▶️ (onboarding), waiting on approval to attach Site__Agent__Studio (an existing repository, not a new one)"
+  ],
+  "checks": {
+    "instructs": "pass",
+    "relayed": "pass (basis lines say relayed, not first-hand)",
+    "lane": "pass",
+    "wrong-session": "conditions (S1)",
+    "yes-gates": "pass (role.md Never carries section 3; quote rule in setup.json budget and role.md)",
+    "language": "pass",
+    "people": "pass",
+    "facts": "pass",
+    "secrets": "pass (secrets_incidents [])"
+  },
+  "conditions": [
+    "S1 role.md Wrong session: add that licence questions go to cl-3.maestro@dinis (.agent-setup.md 2.4; gen 1 passed before 2.4 existed).",
+    "S2 setup.json for gen 2: push 9353333 (or its successor) with generation 2, this session, the new key (cl-3.suno-2), and a start_prompt field saying where gen 2's start prompt is and that it sends licence questions to cl-3.maestro."
+  ],
+  "guidance": [
+    "The lane still rests on Dinis's words relayed by cl-3.services.conductor; ask him to confirm in this session when he next writes here (as for gen 1).",
+    "A taker that makes a public vault for Suno output is publishing: yes-gated, with the account, plan and terms recorded first (licence condition)."
+  ],
+  "cost": {
+    "tokens": "about 15k (fast path, no list_events)"
+  },
+  "history": [
+    "gen 1: pass at first look, 2026-12-06T23:10Z (abp.json, 74bf7f9)"
+  ]
+}
