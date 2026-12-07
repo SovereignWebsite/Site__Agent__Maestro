@@ -1,4 +1,4 @@
-# Recycle point for gen 9 (set 7 Dec 2026 14:08 UTC)
+# Recycle point for gen 9 (set 7 Dec 2026 14:04 UTC)
 
 This session autocompacts at 367k (get_session autocompact_state), before the 375k maestro point: gen 9 sets ♻️ and writes its hand-over here by about 330k, and has its successor running before 360k. Gen 9 is at lineage depth 0, so it starts gen 10 itself.
 
