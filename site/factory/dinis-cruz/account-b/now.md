@@ -1,4 +1,4 @@
-# b.maestro, now (13:46 UTC, 7 Dec 2026, gen 9, 🟢 ⏳ took over; aws and services conductors started, waiting on their keys)
+# b.maestro, now (13:48 UTC, 7 Dec 2026, gen 9, 🟢 ⏳ both conductors set up; services needs Dinis in its session for Site__Factory push)
 
 Gen 9 (https://claude.ai/code/session_01Kw9UwCXgS7exKGqCfDy27f) took over from gen 8 (session_01Kw9UwBLaAkyhiYEymyyF1i) at 13:42 UTC, started by Dinis from his own session (lineage depth 0 of 8).
 
@@ -10,7 +10,10 @@ Gen 9 (https://claude.ai/code/session_01Kw9UwCXgS7exKGqCfDy27f) took over from g
 ## 13:44 the two conductors (Dinis, 7 Dec), started as gen 9's children
 - cl-2.aws.conductor@dinis gen 1: https://claude.ai/code/session_01Kw9UwDvYsf1PP8JsS9Rx9Q (Site__Agent__Conductor dev; area site/factory/dinis-cruz/cl-2/aws/). 🟣 until its key and area are pushed.
 - cl-2.services.conductor@dinis gen 1: https://claude.ai/code/session_01Kw9UwFWwNEQ3Wd2nebG4Ej (Site__Agent__Conductor dev; area site/factory/dinis-cruz/cl-2/services/; works in SovereignWeb-Site/Site__Factory). 🟣 until its key and area are pushed.
-- Next: check each key by clone; reseal any vault key they need from the master vault.
+- 13:47 both keys checked by fresh clone of Site__Agent__Conductor dev: cl-2.aws.conductor 3e731da (enc sha256:2c10a5517a04d374, signing sha256:fcfa7c6e41275665), area 610447a with a hand-back note for cl-8; cl-2.services.conductor 5723396 (enc sha256:f77465ca6f65b3b1, signing sha256:7605e74d4da05f04), area 38d02d8. Each names its session. Gen 8 archived itself (13:45).
+- cl-2.aws.conductor: 🟡 🙋, waits on Dinis in its session to name which cell agents (iam, security, lambda) to start. No spend, nothing of cl-8's touched.
+- cl-2.services.conductor: blocked: its permission check refused attaching SovereignWeb-Site/Site__Factory with push, so no key in Site__Factory keys/, no board claim. A decisions agent cannot lift a session's permission check: it needs Dinis's word in that session.
+- No vault key asked for by either yet. Gen 8's "~13:50" for Dinis's AWS word was ahead of the clock (cl-2.aws.conductor's date -u read 13:44 at its start); the exact time is in gen 8's session events.
 
 ## Gen 8
 
