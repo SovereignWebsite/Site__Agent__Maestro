@@ -2,6 +2,9 @@
 
 Gen 8 (https://claude.ai/code/session_01Kw9UwBLaAkyhiYEymyyF1i) took over from gen 7 (session_01Kw9UwAvbmUyaCFGdmdG3x3) at 04:20 UTC, under the no-auto-compaction rule. Lineage depth 8 of 8: gen 9 is started by Dinis from his own session.
 
+## 13:50 Dinis: the AWS agile cell here (cl-8 maxed)
+- Dinis: "ok, can you start that AWS Agile cell here, since cl-8 is maxed out at the moment". Start prompt for cl-2.aws.conductor@dinis gen 1 in start-prompts/cl-2.aws.conductor.md (twin of cl-8.aws.conductor, picks up from its area, no spend without Dinis); note to cl-8 in outbox. b.maestro cannot start it (depth 8 of 8): Dinis starts it, or gen 9 does.
+
 ## 13:40 Dinis: the Factory here too
 - Dinis: "on 'Factory and its delivery repositories moved to cl-4 at' can you also have that here?". Plan: a twin conductor on B, cl-2.services.conductor@dinis, working in Site__Factory with board claims so it does not collide with cl-4.services.conductor. Start prompt in start-prompts/cl-2.services.conductor.md; note to cl-4 in outbox. b.maestro cannot start it (depth 8 of 8): Dinis starts it from his session, or gen 9 does.
 
