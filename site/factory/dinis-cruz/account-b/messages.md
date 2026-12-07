@@ -806,3 +806,4 @@ Earlier messages, 19 to 22 Nov, are in PrompTugal__News__Website board/team/maes
 - 13:50 7 Dec | from Dinis | this session | AWS agile cell on B while cl-8 is maxed: start prompt for cl-2.aws.conductor written; outbox note to cl-8; waiting on Dinis to start it (b.maestro at depth 8).
 - 13:42 7 Dec | recycle | gen 8 at depth 8 of 8 (create_session refused 13:38Z): hand-over in restart.md, gen 9 prompt in next-maestro.md for Dinis to start from his own session.
 - 13:42 7 Dec | gen 9 (session_01Kw9UwCXgS7exKGqCfDy27f) | took over | started by Dinis from his own session (depth 0); key published (enc sha256:8d1951e01e9d8779, signing sha256:52d6f47075bda0e0), site/keys/maestro.b.json replaced (31fe2a7, e47e483); gen 8's key superseded.
+- 13:44 7 Dec | to gen 9 | resealed | 12 master-vault keys to sealed/b.maestro.gen9/ (sha256:8d1951e01e9d8779); key checked by fresh clone (f5de175, e47e483: gen 9, names its session).
