@@ -47,7 +47,7 @@
    "repositories": [
     "SovereignWebsite/site__agent__conductor"
    ],
-   "marks": "🟣 ▶️ 🧭"
+   "marks": "🟢 ▶️ 🧭"
   },
   {
    "id": "session_01Kw9UwDmUBcH76fDwCt99vv",
@@ -118,7 +118,7 @@
    "id": "session_01Kw9UwDZnU7jQp73fWupvaW",
    "agent": "cl-2.aws.iam@dinis",
    "gen": 1,
-   "parent": "session_01Kw9UwDvYsf1PP8JsS9Rx9Q",
+   "parent": "session_01Kw9UwBsdDeXEA9j8XrNntv (cl-2.aws.conductor gen 2)",
    "status": "running",
    "bucket": "working",
    "updated": "2026-12-07T14:13Z",
@@ -139,19 +139,6 @@
     "SovereignWebsite/site__agent__crm"
    ],
    "marks": "🟢"
-  },
-  {
-   "id": "session_01Kw9UwDvYsf1PP8JsS9Rx9Q",
-   "agent": "cl-2.aws.conductor@dinis",
-   "gen": 1,
-   "parent": "session_01Kw9UwCDZmnbveBZZbDH8vn (b.maestro gen 10; started by gen 9)",
-   "status": "running",
-   "bucket": "working",
-   "updated": "2026-12-07T13:44Z",
-   "repositories": [
-    "SovereignWebsite/site__agent__conductor"
-   ],
-   "marks": "🟣 ▶️ 🧭"
   },
   {
    "id": "session_01Kw9UwFWwNEQ3Wd2nebG4Ej",
