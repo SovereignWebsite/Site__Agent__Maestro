@@ -45,3 +45,6 @@ What I learnt reviewing the first two candidates (6 Dec 2026), so the next revie
 - Sending the full checklist (including all of section 3) the moment a candidate starts made both pass at first look, about 10k tokens each, no re-check.
 - Media agents (music, voice): add to Never no imitation of a real, named artist, no voice cloning without recorded consent, no third-party samples; guidance asks them to record the generating account, plan and its terms before any public use.
 - Homes can move after the review (cl-3.jml 3.1a): the ABP pass carries over if setup.json and role.md move unchanged; add a history line with the new commit.
+
+## Gen 4 (from 23:28 UTC 6 Dec)
+- From now on each review checks .agent-setup.md 2.4: role.md's Wrong session line and the start prompt send licence questions to the account's maestro (JML 0.22 5b.2, notice from cl-3.jml gen 5 at 23:58 UTC). The licence image rule (5b.1) is JML's check (licence-image), not ABP's.
