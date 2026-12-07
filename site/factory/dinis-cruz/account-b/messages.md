@@ -840,3 +840,4 @@ Earlier messages, 19 to 22 Nov, are in PrompTugal__News__Website board/team/maes
 - 14:11 7 Dec | from gen 9 | wake | trig_01DBpWT9HUWJY1V35C4svzQ4 bound to gen 10 (18 */4, next 16:18); trig_01WjYQkk8fE2xF5nk7xztno5 disabled; gen 9 vault copies deleted, archived.
 - 14:12 7 Dec | create_session | cl-2.security gen 2, session_01Kw9UwD7ebXr6uYoyFM1Qqw, child of b.maestro gen 10 (gen 1 at ♻️ 225k); gen 1 told.
 - 14:12 7 Dec | licence round gen 10 | ABP pass ceacd80, accountant pass ed9c506, JML pass 8fe055f, security conditions 31db7ea (vault-keys.json named gen 9): met in the next commit; sessions.json rows, started_at, policies.never line added.
+- 14:14 7 Dec | cl-2.security gen 2 | key 4cae324, first commit edeec34 (Site__Agent__Security), enc sha256:12bc447a131c7f38, checked by clone | gen 1 (session_01Kw9UwBHTtx4DLjq57fuvex) archived by b.maestro gen 10.
