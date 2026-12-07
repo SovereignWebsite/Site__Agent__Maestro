@@ -58,7 +58,7 @@
     "wrong_session": "see role.md",
     "budget": "account B budget mode: no broadcasts"
   },
-  "licence": "gen 12 round to be run by cl-2.licence-to-operate gen 3 (reviewers cl-2.jml, cl-2.abp, cl-2.security, cl-2.accountant); gen 11 licensed 15:16 7 Dec (d68be97)",
+  "licence": "gen 12 licensed 22:29 7 Dec by cl-2.licence-to-operate gen 3 (Site__Agent__Licence-to-Operate 3d53336); copy licence/gen12/licence.json (240b981)",
   "budget": {
     "owner": "Dinis Cruz (account B, cl-2)",
     "model": "read from get_session (no model names in pushed files)",
@@ -89,5 +89,6 @@
     ],
     "note": "names only; no values"
   },
-  "started_at": "2026-12-07T22:24Z"
+  "started_at": "2026-12-07T22:24Z",
+  "updated_at": "2026-12-07T22:29Z"
 }

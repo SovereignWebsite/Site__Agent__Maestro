@@ -1,6 +1,6 @@
 # b.maestro, now (22:27 UTC, 7 Dec 2026, gen 12, 🟢 taking over)
 
-Gen 12 (https://claude.ai/code/session_01Kw9UwDArLLMyJmn7bdzhqF) took over from gen 11 (session_01Kw9UwDes48qdb4264DkdMb) at 22:24 UTC, started by gen 11 (lineage depth 3 of 8). Licence: round opened 22:27 by cl-2.licence-to-operate gen 3.
+Gen 12 (https://claude.ai/code/session_01Kw9UwDArLLMyJmn7bdzhqF) took over from gen 11 (session_01Kw9UwDes48qdb4264DkdMb) at 22:24 UTC, started by gen 11 (lineage depth 3 of 8). Licence: https://github.com/SovereignWebsite/Site__Agent__Maestro/blob/240b981/site/factory/dinis-cruz/account-b/licence/gen12/licence.json (issued 22:29 by cl-2.licence-to-operate gen 3, 3d53336; conditions: standing environment note, yes-gates, no private repositories, recycle with a hand-over).
 
 Cost: 1.94 USD, 162,521 tokens of context (get_session, 22:27 UTC); pushes today: 7 (gen 12, this one included); paid tools: none. Wake: trig_01A3AGDcwv7mJ97MfqbVgHDp (18 */4, next 00:18), created by gen 11 at 22:26 and checked by get_trigger; gen 11's trig_01QRxhn6Qd8ZKKBEAGk4toqv disabled. Gen 11 ended at 615,403 tokens and 49.23 USD by its own get_session (accountant reads 50.56 USD) and archived.
 
@@ -8,7 +8,7 @@ Cost: 1.94 USD, 162,521 tokens of context (get_session, 22:27 UTC); pushes today
 - Key: enc sha256:f0b61b1882db8d00, signing sha256:64cf323dc231e3a5. Gen 11 published the area key and resealed the 12 master-vault keys (e1837db), deleted its site/keys/maestro.b.json (dd0f3b1); gen 12 added its own alone (19b8df5). All 12 open (not printed, mode 600). vault-keys.json, setup.json, agent.json, sessions.json at gen 12 (ee01996).
 - cl-2.jml gen 4 session_01Kw9UwCv45tmyK1Mz999Dfe started by gen 11 (gen 3 at ~370k), parent gen 12: key d7bcdc8 checked by clone (signature verified against gen 3's retired key; enc sha256:2dc02790e59ae089, signing sha256:7cb9f1145225c44f); gen 3 archived 22:28 (18.37 USD, 378k).
 - 22:28 cl-2.licence-to-operate gen 3 at ♻️ ~516k (hand-over 993ee5f): gen 4 started, https://claude.ai/code/session_01Kw9UwETvGxf4sAJuCGcsNM; gen 3 signs the key swap, then I check and archive it.
-- Licence round gen 12: ABP pass (047e7ee), accountant pass after conditions (9a7845a); JML with cl-2.jml gen 4, security with gen 4.
+- 22:29 licence issued (3d53336): JML pass (f4d819b), ABP pass (047e7ee), security pass (0b54394), accountant pass after conditions (9a7845a); published licence/gen12/ (240b981), rendered and shown. Guidance noted: security (outgoing generation could write the site key too; retire old sealed/ folders), JML G1 setup.json updated_at (set), G3 (already met f4c1f1a), G4 name question for Dinis.
 
 # Gen 11 (earlier)
 
