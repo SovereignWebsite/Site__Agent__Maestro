@@ -883,3 +883,4 @@ Earlier messages, 19 to 22 Nov, are in PrompTugal__News__Website board/team/maes
 - 15:15 7 Dec | create_session | cl-2.abp gen 3 session_01Kw9UwD3V4xCADAZMHSWohy (gen 2 at ♻️ 244k), child of b.maestro gen 11.
 - 15:14 7 Dec | from cl-2.abp gen 2 | Dinis's services-factory idea relayed to cl-2.services.conductor; account A route left to b.maestro (outbox at 16:18 wake).
 - 15:15 7 Dec | from cl-2.licence-to-operate gen 3 | published licence byte-identical to the ledger; gen 10's licence expired (d1a5142).
+- 15:16 7 Dec | from cl-2.abp gen 2 | Dinis: recycle at 380k (a862c58); gen 3 held, gen 2 continues. ABP protection measure (protection.md) proposed to the issuer.

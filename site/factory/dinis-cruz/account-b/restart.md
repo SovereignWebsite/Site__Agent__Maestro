@@ -1,7 +1,7 @@
 # Standing note from gen 11 (7 Dec 2026 15:12 UTC), for every next generation
 
 - **Site key swap signed by the outgoing generation (ABP guidance, Site__Agent__ABP 57dd2e7):** the outgoing generation makes BOTH key commits for its successor while its key still stands: the area key and reseal (as bc697a3), and the delete of site/keys/maestro.b.json. The successor then adds its own file alone. No relayed "Owner override" yes needed.
-- **cl-2.abp gen 3** session_01Kw9UwD3V4xCADAZMHSWohy started 15:15 (gen 2 session_01Kw9UwBY5y6pybvG4co7kVB to archive after key check). **To do at 16:18 wake:** outbox to cl-1's maestro with Dinis's services-factory idea (Site__Agent__ABP record after 7e96592); look for cl-3.abp's review of cl-2.abp.
+- **cl-2.abp gen 3** session_01Kw9UwD3V4xCADAZMHSWohy started 15:15 then HELD 15:16: Dinis moved cl-2.abp's recycle to 380k (a862c58); gen 2 session_01Kw9UwBY5y6pybvG4co7kVB continues. Resume gen 3 near 380k or archive it. Watch for Dinis's note on 380k for all agents. **To do at 16:18 wake:** outbox to cl-1's maestro with Dinis's services-factory idea (Site__Agent__ABP record after 7e96592); look for cl-3.abp's review of cl-2.abp.
 - **cl-2.jml gen 3** session_01Kw9UwFMqgmTgUJ4fKx3iPA started by gen 11 at 15:11 (gen 2 session_01Kw9UwFA8UPdowpbws3t7d3 to archive once gen 3's key is checked by clone).
 
 # Hand-over, 7 Dec 2026 15:05 UTC: gen 10 (session_01Kw9UwCDZmnbveBZZbDH8vn) at 326k tokens (mark 330k; autocompact 784k reported, maestro point 375k); gen 11 started by gen 10 (lineage depth 2)
