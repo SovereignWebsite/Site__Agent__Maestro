@@ -169,3 +169,8 @@ dl.json dl.json>div{border-bottom:0;padding:.2rem 0}
 .site-foot{border-top:1px solid var(--line);margin-top:1rem;padding-top:1rem;padding-bottom:1rem;font-size:.85rem;color:var(--muted)}
 .site-foot p{margin:.3rem 0}
 @media print{.site-head,.crumbs,.toc-side,.toc-m{display:none}}
+
+/* Licence image (_render/licence_png.py), phone width */
+.licence-image { margin: 1rem 0 1.5rem; }
+.licence-image img { display: block; width: 100%; max-width: 540px; height: auto; border-radius: 12px; }
+.licence-image figcaption { font-size: .9rem; margin-top: .4rem; }

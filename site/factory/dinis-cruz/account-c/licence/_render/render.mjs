@@ -326,6 +326,14 @@ function renderOverview(p) {
   const lead = p.lead ? get(json(p.lead.from), p.lead.path) : '';
   h.push(`<h1 id="top">${esc(p.title || M.agent).replace(/([.@])/g, '$1<wbr>')}</h1>`); // break agent names at . and @, not at hyphens
   if (lead) h.push(`<p class="lead">${inline(lead, ctx)}</p>`);
+  // Licence image (made by _render/licence_png.py next to the licence JSON), when it is there
+  if (p.lead?.from) {
+    const png = posix.join(posix.dirname(p.lead.from), 'licence.png');
+    if (existsSync(join(area, png))) {
+      const b = readFileSync(join(area, png)); const w = b.readUInt32BE(16), ht = b.readUInt32BE(20);
+      h.push(`<figure class="licence-image"><a href="${BASE + png}"><img src="${BASE + png}" width="${w}" height="${ht}" alt="Licence card for ${esc(get(json(p.lead.from), 'agent') || p.title)}: ${esc(String(lead))}" loading="lazy"></a><figcaption>The licence as an image, made from <a href="${BASE + p.lead.from}">${esc(p.lead.from)}</a> (the JSON is the licence).</figcaption></figure>`);
+    }
+  }
   // Status panel
   const tiles = (p.status || []).map((f) => { const v = statusValue(f, ctx); return v ? `<div class="tile${f.wide ? ' wide' : ''}"><dt>${esc(f.label)}</dt><dd>${v}</dd></div>` : ''; }).join('');
   if (tiles) h.push(`<section aria-labelledby="status"><h2 id="status">Status</h2><dl class="status">${tiles}</dl></section>`);
