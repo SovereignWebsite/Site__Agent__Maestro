@@ -8,7 +8,7 @@
   "previous_generation": "gen 1 licence cd0fb9a (security.json, accountant.json in this folder)",
   "reviewer": "cl-3.security-accountant@dinis gen 3 (https://claude.ai/code/session_01Kw9UwCo97n7so1om5SpPaF) (as security)",
   "rules": "licence/security/.agent-setup.md",
-  "result": "conditions",
+  "result": "conditions met but the environment item",
   "evidence": [
     "Key site/keys/cl-3.services.conductor.json: id cl-3.services.conductor-2, signing sha256:12906658761e2d29, session its own; published in place by gen 1 in d684ab6, gen 1 key kept at site/keys/retired/cl-3.services.conductor-1.json (status retired, signing sha256:e25107a52f898e9f).",
     "13 commits with Agent: cl-3.services.conductor@dinis since 6 Dec 22:00Z verify against the gen 2 key; the two before the hand-over (8fd980f, d684ab6) verify against the gen 1 key.",
@@ -17,11 +17,18 @@
     "Secret patterns over the messages and diffs since 6 Dec 22:00Z: no hits."
   ],
   "conditions": [
-    "The key file has no supersedes entry for gen 1 (the retired copy exists, but the live file does not point to it). Add a supersedes block (generation 1, signing sha256:e25107a52f898e9f, record site/keys/retired/cl-3.services.conductor-1.json), as cl-3.security-accountant did in 4397169, so earlier commits under this name stay verifiable from the live file.",
     "Least access at environment level (env_01T2uBytEfG6sDqzmjUfqzBc): with cl-3.maestro and Dinis; not the agent's to fix."
   ],
   "not_checked": [
     "Session transcript (no scanner yet).",
     "Site__Agent__Conductor Actions runs (no API access from this session)."
+  ],
+  "follow_up": [
+    {
+      "checked_at": "2026-12-07T00:35Z",
+      "commit": "fbc961c (Site__Agent__Conductor), verifies against the gen 2 key",
+      "evidence": "supersedes block for gen 1 (signing sha256:e25107a52f898e9f, record site/keys/retired/cl-3.services.conductor-1.json) now in the live key file.",
+      "result": "conditions met but the environment item"
+    }
   ]
 }

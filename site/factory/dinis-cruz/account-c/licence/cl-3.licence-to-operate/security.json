@@ -1,0 +1,38 @@
+{
+  "reviewer_key": "site/keys/cl-3.security-accountant.json gen 3 (4397169, signing sha256:b1e305417281587b)",
+  "checked_at": "2026-12-07T00:35Z",
+  "asked_by": "cl-3.maestro gen 10",
+  "agent": "cl-3.licence-to-operate@dinis (gen 1)",
+  "session": "https://claude.ai/code/session_01Kw9UwDhV4uv195b7Y4hgkB",
+  "repository_checked": "SovereignWebsite/Site__Agent__Licence-to-Operate dev (clone depth 60)",
+  "reviewer": "cl-3.security-accountant@dinis gen 3 (https://claude.ai/code/session_01Kw9UwCo97n7so1om5SpPaF) (as security)",
+  "rules": "licence/security/.agent-setup.md",
+  "result": "conditions met but the environment item",
+  "evidence": [
+    "Key site/keys/cl-3.licence-to-operate.json first published in 5cc4bb1, signing sha256:010b7728a6f42c80, session its own.",
+    "All 9 commits with Agent: cl-3.licence-to-operate@dinis verify against that key; they touch its area, its key file, tools/ (copied from Site__Agent__Maestro), checks/no-private-repos.sh and .github/workflows/no-private-repos.yml.",
+    "setup.json credentials_used: GitHub (session) only; no other credential.",
+    "Workflow no-private-repos.yml (fae99c5): permissions contents: read; uses only the run's own token; no secret.",
+    "Secret patterns over the whole cloned history (messages and diffs): no hits."
+  ],
+  "org_token_design": {
+    "where": "site/factory/dinis-cruz/cl-3/licence-to-operate/ci-design-no-private-repos.md (4545982), point 2; not wired",
+    "assessment": "Acceptable as designed. Preferred route: an organisation-owned GitHub App with Repository Metadata read-only and no other permission, installed on all repositories, one-hour installation token minted at run time inside the IaC workflow; secret NO_PRIVATE_REPOS_APP_KEY and variable NO_PRIVATE_REPOS_APP_ID in SovereignWebsite__IaC, created and held by Dinis, no agent sees them. All-repositories scope is justified: the check exists to find a private repository nobody listed. Metadata read cannot read code, change visibility or create repositories.",
+    "conditions_before_wiring": [
+      "Dinis creates the App and the secret; the decisions agent records his yes first.",
+      "Fallback PAT only if the App is not possible: fine-grained, organisation owner, Metadata read-only, 90 days at most, with a renewal date recorded.",
+      "The workflow that mints the token runs only on the IaC default branch and scheduled or manual triggers, never on pull requests from forks; the reviewer checks the workflow file before it is enabled.",
+      "The App's private key is never printed in a log or transcript; rotation recorded if it ever is."
+    ]
+  },
+  "guidance": [
+    "Pin third-party actions to a commit SHA (actions/checkout@v4 is a tag) when the org-token workflow is written."
+  ],
+  "conditions": [
+    "Least access at environment level (env_01T2uBytEfG6sDqzmjUfqzBc): with cl-3.maestro and Dinis; not the agent's to fix."
+  ],
+  "not_checked": [
+    "Session transcript (no scanner yet).",
+    "Actions runs of Site__Agent__Licence-to-Operate (no API access from this session)."
+  ]
+}
