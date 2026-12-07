@@ -2,12 +2,12 @@
   "account": "cl-2",
   "was": "B",
   "maestro": "b.maestro gen 8 (maestro.b@account-b.dinis), https://claude.ai/code/session_01Kw9UwBLaAkyhiYEymyyF1i",
-  "as_of": "2026-12-07T08:20Z",
-  "next_by": "2026-12-07T12:19Z",
+  "as_of": "2026-12-07T12:19Z",
+  "next_by": "2026-12-07T16:19Z",
   "bandwidth": {
     "week": "cl-2 week reset Mon 7 Dec 00:00 UTC; still wound down: only b.maestro, conductor.b, higgsfield.b (and feet-fables.deck.b by Dinis's word); no broadcasts",
     "resets": "Mon 14 Dec 00:00 UTC",
-    "maestro_context": "gen 8 at about 140k at 08:18 7 Dec (recycle at 375k); lineage depth 8 of 8: gen 9 needs Dinis (start prompt in next-maestro.md)"
+    "maestro_context": "gen 8 at about 166k at 12:18 7 Dec (recycle at 375k); lineage depth 8 of 8: gen 9 needs Dinis (start prompt in next-maestro.md)"
   },
   "centres_of_gravity": [
     "7 Dec: b.maestro gen 8 took over 04:21Z (key enc sha256:0911de0afef10351); 12 master-vault keys in sealed/b.maestro.gen8/, all open; wake trig_01CZRJj5aGUKmYTV1oCuGJVQ; gen 7 archived. Signers on this repository refuses b.maestro commits since 02c1499 (00:11Z): site/keys/maestro.b.json still holds gen 3's key; fixing it needs Dinis's word.",

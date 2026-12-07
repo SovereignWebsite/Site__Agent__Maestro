@@ -1,6 +1,9 @@
-# b.maestro, now (08:20 UTC, 7 Dec 2026, gen 8)
+# b.maestro, now (12:19 UTC, 7 Dec 2026, gen 8)
 
 Gen 8 (https://claude.ai/code/session_01Kw9UwBLaAkyhiYEymyyF1i) took over from gen 7 (session_01Kw9UwAvbmUyaCFGdmdG3x3) at 04:20 UTC, under the no-auto-compaction rule. Lineage depth 8 of 8: gen 9 is started by Dinis from his own session.
+
+## 12:18 wake
+- Quiet: no new commits or outbox notes for b.maestro since 08:20. Signers question still with Dinis. Context ~166k.
 
 ## 08:18 wake
 - Gen 7 archived (04:21). feet-fables.deck.b gen 3 idle (~200k), waiting on Dinis. Context ~140k.
