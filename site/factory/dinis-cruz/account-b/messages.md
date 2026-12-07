@@ -943,3 +943,4 @@ Earlier messages, 19 to 22 Nov, are in PrompTugal__News__Website board/team/maes
 - 23:31 7 Dec | vault | lw6wfak9 (blackhat-eu) re-sealed to gen 12 (Site__Agent__CRM d744e86), opens; added to the master vault sealed/b.maestro.gen12/ (13 keys) and vault-keys.json.
 - 23:52 7 Dec | from Dinis | this session | "is the repo for that __GCP agent exist?": answered: no Site__Agent__GCP among the repositories this account sees (list_repos); cl-2.gcp lives in Site__Agent__Conductor cl-2/gcp/; offered to create it on his yes.
 - 23:54 7 Dec | from Dinis | this session | "yes, create it and move the GCP agent there": creating SovereignWebsite/Site__Agent__GCP; cl-2.gcp to move its area and key.
+- 23:55 7 Dec | b.maestro | Site__Agent__GCP created directly by b.maestro (gh api, private: the only kind this session can create), dev 0c7dc6c; then Dinis asked "btw you do that via the infra agent right?": no, done directly; asked him whether to hand it to infra.
