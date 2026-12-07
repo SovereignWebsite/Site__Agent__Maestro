@@ -857,3 +857,5 @@ Earlier messages, 19 to 22 Nov, are in PrompTugal__News__Website board/team/maes
 - 15:00 7 Dec | from cl-2.aws.conductor, cl-2.crm.conductor | parent noted, lines taken; aws.conductor ~330k (gen 2 on its word, by 375k); Dinis's senior-agents pattern (ed7249f) recorded in role.md at maestro level.
 - 15:02 7 Dec | recycle done | cl-2.licence-to-operate gen 3 key 7860926 checked by clone; gen 2 (session_01Kw9UwEjqjFAs2bvME1iVpR) archived.
 - 15:03 7 Dec | create_session | cl-2.aws.conductor gen 2 session_01Kw9UwBsdDeXEA9j8XrNntv (gen 1 at ~378k), child of b.maestro gen 10.
+- 15:03 7 Dec | from cl-2.licence-to-operate gen 3 | b.maestro's published licence byte-identical to the ledger (56c890c).
+- 15:03 7 Dec | create_session | cl-2.security gen 3 session_01Kw9UwBtqdRspRATDfiXkqA (gen 2 at ~240k).
