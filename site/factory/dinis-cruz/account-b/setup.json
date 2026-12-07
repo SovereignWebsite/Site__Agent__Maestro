@@ -57,10 +57,7 @@
   "licence": "under review by cl-2.jml, cl-2.abp, cl-2.security, cl-2.accountant; issued by cl-2.licence-to-operate",
   "budget": {
     "owner": "Dinis Cruz (account B, cl-2)",
-    "model": {
-      "configured": "claude-fable-5-2",
-      "served": "claude-opus-5-5 (switched by Dinis 7 Dec)"
-    },
+    "model": "read from get_session (no model names in pushed files)",
     "wake": "trig_01WjYQkk8fE2xF5nk7xztno5, every 4 hours at :18 UTC; on a large context each wake is a cold start (~1.9 USD at 240k), so status-only commits are folded into work",
     "paid_tools": "none",
     "quote_rule": "before any paid run: what, how much, who pays, to Dinis in this session; nothing runs without his yes",
