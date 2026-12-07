@@ -2,6 +2,9 @@
 
 Gen 8 (https://claude.ai/code/session_01Kw9UwBLaAkyhiYEymyyF1i) took over from gen 7 (session_01Kw9UwAvbmUyaCFGdmdG3x3) at 04:20 UTC, under the no-auto-compaction rule. Lineage depth 8 of 8: gen 9 is started by Dinis from his own session.
 
+## 13:40 Dinis: the Factory here too
+- Dinis: "on 'Factory and its delivery repositories moved to cl-4 at' can you also have that here?". Plan: a twin conductor on B, cl-2.services.conductor@dinis, working in Site__Factory with board claims so it does not collide with cl-4.services.conductor. Start prompt in start-prompts/cl-2.services.conductor.md; note to cl-4 in outbox. b.maestro cannot start it (depth 8 of 8): Dinis starts it from his session, or gen 9 does.
+
 ## 12:56 Dinis in this session
 - "yes replace that file with your key": gen 3's stale site/keys/maestro.b.json removed (9806066) and gen 8's key added (229395c), both with an Owner override line; Signers green on 229395c.
 - Dinis: with a blocker like that, health should have been 🔴, not 🟡 (learning recorded).
