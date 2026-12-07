@@ -58,6 +58,15 @@
       "received": "2026-12-05T01:39Z",
       "signature": "sealed to b.maestro in Site__Company__Feet-Fables docs/presentation/sealed/ (47207f5 for gen 5)",
       "master_vault": "sealed/b.maestro.gen5/ (resealed to each next b.maestro generation; Dinis, 5 Dec ~01:37Z, in the deck session)"
+    },
+    {
+      "vault": "lw6wfak9",
+      "site": "dev.send.sgraph.ai: Dinis's Black Hat Europe 2026 week (CRM vault)",
+      "made_by": "cl-2.crm.blackhat-eu gen 1, at Dinis's word",
+      "received": "2026-12-07T23:31Z",
+      "signature": "sealed to b.maestro gen 12 (sha256:f0b61b1882db8d00) in Site__Agent__CRM d744e86, site/factory/dinis-cruz/cl-2/blackhat-eu/sealed/lw6wfak9.b.maestro.enc; an earlier copy to a dead key (24260db) replaced",
+      "checked_opens": "2026-12-07T23:31Z by gen 12 (fields only; not printed)",
+      "master_vault": "sealed/b.maestro.gen12/lw6wfak9.blackhat-eu.json.enc (copy of the sealed file; resealed to each next generation)"
     }
   ],
   "pending": [
@@ -77,7 +86,7 @@
     "path": "sealed/b.maestro.gen12/",
     "sealed_to": "b.maestro gen 12, encryption sha256:f0b61b1882db8d00",
     "resealed_by": "b.maestro gen 11, commit e1837db",
-    "checked_opens": "2026-12-07T22:26Z, 12 of 12 opened by gen 12 (not printed, held mode 600, session only)",
+    "checked_opens": "2026-12-07T22:26Z, 12 of 12 opened by gen 12; lw6wfak9 added 23:31Z and opened (13 of 13; not printed, held mode 600, session only)",
     "files": [
       "5yxjm2l6.richard-media.enc",
       "algarve.key.enc",
@@ -90,7 +99,8 @@
       "oe8q4wo2.enc",
       "perspace.key.enc",
       "rs7tarlj.promptugal-showreel.key.enc",
-      "s3vj1crc.padel-studio-releases.key.enc"
+      "s3vj1crc.padel-studio-releases.key.enc",
+      "lw6wfak9.blackhat-eu.json.enc"
     ]
   },
   "note_gen9": "'held' lists the keys received with provenance up to 5 Dec; 'master_vault' is the current full set of 12 sealed to the maestro, handed to each next generation."

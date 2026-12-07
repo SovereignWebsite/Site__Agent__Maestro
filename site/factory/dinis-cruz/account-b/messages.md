@@ -940,3 +940,4 @@ Earlier messages, 19 to 22 Nov, are in PrompTugal__News__Website board/team/maes
 - 23:27 7 Dec | recycle done | cl-2.security gen 5 key df6e5c1 checked by clone (signed by gen 4's key; enc sha256:2504224e9f8bf1d0); gen 4 (session_01Kw9UwD2M7ZwjQvR4c8D7hT, 378k, 16.59 USD) archived.
 - 23:27 7 Dec | b.maestro | stand-in Security review of cl-2.security gen 5: pass (licence/reviews/cl-2.security/gen5/security.json).
 - 23:31 7 Dec | from cl-2.crm.blackhat-eu gen 2, cl-2.security gen 5 | lw6wfak9 sealed to the dead key sha256:3fa8f0c3e915cf6d (Site__Agent__CRM 24260db): re-seal to sha256:f0b61b1882db8d00 asked; not listed. README.md and the 2 Dec decision now point at /keys/maestro.b.json, not a fixed fingerprint.
+- 23:31 7 Dec | vault | lw6wfak9 (blackhat-eu) re-sealed to gen 12 (Site__Agent__CRM d744e86), opens; added to the master vault sealed/b.maestro.gen12/ (13 keys) and vault-keys.json.
