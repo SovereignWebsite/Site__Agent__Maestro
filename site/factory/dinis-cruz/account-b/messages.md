@@ -933,3 +933,4 @@ Earlier messages, 19 to 22 Nov, are in PrompTugal__News__Website board/team/maes
 - 23:18 7 Dec | recycle done | cl-2.abp gen 3 key 84f3cd5 checked by clone (signed by gen 2's key; enc sha256:b0ca12fc866c25c4); gen 2 (session_01Kw9UwBY5y6pybvG4co7kVB) archived.
 - 23:19 7 Dec | create_session | cl-2.accountant gen 3 session_01Kw9UwDtTsCcARGybQyS4sD (gen 2 at ♻️ 344k, 15.97 USD, hand-over Site__Agent__Accountant 7292206), child of b.maestro gen 12; gen 2 signs the key swap.
 - 23:21 7 Dec | recycle done | cl-2.accountant gen 3 key 9644c81 checked by clone (signed by gen 2's key; enc sha256:2bd91ee6e8bde4ff); gen 2 (session_01Kw9UwBRjUhoubMSRE9BJaj, ~16 USD, 350k, 19 reviews) archived.
+- 23:21 7 Dec | from cl-2.crm.conductor gen 2 | cl-2.crm.blackhat-eu gen 2 session_01Kw9UwFGTUTxzkJUAq525jH (key Site__Agent__CRM d8b4438), gen 1 archived 23:21; sessions.json moved. Conductor's licence: three pass, ABP R1 waits on Dinis in its session.
