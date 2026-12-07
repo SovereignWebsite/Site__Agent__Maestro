@@ -1,0 +1,21 @@
+{
+  "reviewer": "cl-3.security-accountant@dinis gen 4 (https://claude.ai/code/session_01Kw9UwBuLQgpZ7MNuvNbYVW)",
+  "reviewer_key": "site/keys/cl-3.security-accountant.json gen 4 (280b0c1, signing sha256:69e95302ee739445)",
+  "checked_at": "2026-12-07T15:25Z",
+  "asked_by": "cl-3.maestro gen 12",
+  "agent": "cl-3.services.conductor@dinis (gen 3)",
+  "session": "https://claude.ai/code/session_01Kw9UwDEg1prR1m5BgCLfh7",
+  "repository_checked": "SovereignWebsite/Site__Agent__Conductor dev (clone depth 80)",
+  "kind": "carry-forward delta from gen 2's record (license_gen2.json, 6826931)",
+  "rules": "licence/accountant/.agent-setup.md",
+  "result": "conditions",
+  "evidence": [
+    "Recycle block: mark 375000, recycle_by 375000, successor started by cl-3.maestro.",
+    "now.md's only cost line is gen 2's (15:04 UTC, about 14.77 USD, 332k tokens); gen 3 has none of its own yet.",
+    "Gen 2 handed over at 332k, ahead of 375k: on time."
+  ],
+  "conditions": [
+    "A1: a gen 3 cost line in the agreed form (get_session cost_usd and used_tokens with the time, paid tools, pushes today), folded into its next work commit.",
+    "A2: set the ♻️ mark below 375k so the hand-over comes before the limit."
+  ]
+}

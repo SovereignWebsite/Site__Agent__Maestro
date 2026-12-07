@@ -38,7 +38,7 @@ Gen 4: https://claude.ai/code/session_01Kw9UwBuLQgpZ7MNuvNbYVW. Maestro now cl-3
 Done by gen 4: licence.png check (images match license.json); cl-3.suno gen 2 (security conditions met but the environment item, accountant pass; 050c2b4, 1df05a2; f2ae812 adds pushes today; its setup.json credentials_used still empty); account A's five candidates by reference (61fdf13, security-accountant/account-a/, recorded by the maestro in 4750108); cl-3.conductor gen 7 delta (security_gen7.json, accountant_gen7.json, conditions S1 key supersedes and retired copies, A1 cost line, A2 mark below 375k).
 
 Open:
-1. cl-3.conductor gen 7: verify S1, A1 and A2 when it reports.
+1. cl-3.conductor gen 7: verify S1, A1 and A2 when it reports. cl-3.services.conductor gen 3: verify A1 and A2 (security_gen3.json, accountant_gen3.json).
 2. Account A follow-ups: cl-1.maestro gen 2's explanation of 19c72cb and its 15 unsealed vault keys; cl-1.infra IaC commits and any IaC workflow; cl-1.services.conductor Site__Factory commits.
 3. cl-3.elevenlabs move to Site__Agent__Studio (not done at 00:55 UTC).
 4. cl-3.licence-to-operate IaC workflow: review before it is enabled.
