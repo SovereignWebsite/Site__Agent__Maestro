@@ -42,13 +42,13 @@
    "agent": "cl-2.aws.conductor@dinis",
    "gen": 2,
    "parent": "session_01Kw9UwCDZmnbveBZZbDH8vn",
-   "status": "running",
-   "bucket": "working",
+   "status": "archived",
+   "bucket": "completed",
    "updated": "2026-12-07T15:03Z",
    "repositories": [
     "SovereignWebsite/site__agent__conductor"
    ],
-   "marks": "🟢 ▶️ 🧭"
+   "marks": "⚫"
   },
   {
    "id": "session_01Kw9UwDmUBcH76fDwCt99vv",
