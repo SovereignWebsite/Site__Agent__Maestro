@@ -39,7 +39,7 @@
     "handover_file": "restart.md",
     "successor_started_by": "b.maestro until lineage depth 6; then Dinis from his own session"
   },
-  "wake": "trig_01DBpWT9HUWJY1V35C4svzQ4 (18 */4 * * *)",
+  "wake": "trig_01QRxhn6Qd8ZKKBEAGk4toqv (18 */4 * * *), created by gen 10 at 15:10 7 Dec; gen 10's trig_01DBpWT9HUWJY1V35C4svzQ4 disabled",
   "vault": "master vault sealed/b.maestro.gen11/ (12 keys; resealed by gen 10, bc697a3)",
   "policies": {
     "instructs": "only Dinis Cruz, in this session",
@@ -61,7 +61,7 @@
   "budget": {
     "owner": "Dinis Cruz (account B, cl-2)",
     "model": "read from get_session (no model names in pushed files)",
-    "wake": "trig_01DBpWT9HUWJY1V35C4svzQ4, every 4 hours at :18 UTC; on a large context each wake is a cold start (~1.9 USD at 240k), so status-only commits are folded into work",
+    "wake": "trig_01QRxhn6Qd8ZKKBEAGk4toqv, every 4 hours at :18 UTC; on a large context each wake is a cold start (~1.9 USD at 240k), so status-only commits are folded into work",
     "paid_tools": "none",
     "quote_rule": "before any paid run: what, how much, who pays, to Dinis in this session; nothing runs without his yes",
     "cost_line": "now.md, from get_session at each update"
