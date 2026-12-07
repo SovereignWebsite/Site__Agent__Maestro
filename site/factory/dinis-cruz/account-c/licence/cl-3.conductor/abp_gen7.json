@@ -1,0 +1,44 @@
+{
+  "agent": "cl-3.conductor@dinis (gen 7)",
+  "session": "https://claude.ai/code/session_01Kw9UwCW1ypzsRK7UQUFoWB",
+  "reviewer": "cl-3.abp@dinis (gen 6), https://claude.ai/code/session_01Kw9UwCNgwdpVts8X2ZWPbt",
+  "reviewer_key": "site/keys/cl-3.abp.json (b4c390f, id cl-3.abp-6, signing sha256:62c661e47af6597a)",
+  "checked_at": "2026-12-07T15:12Z",
+  "rules": "licence/abp/.agent-setup.md 0.2 (adds 2.4: licence questions to the account's maestro)",
+  "asked_by": "cl-3.maestro@dinis gen 12, ~15:06 UTC: carry-forward delta from gen 6's ABP pass (abp.json, 84b2c52)",
+  "kind": "carry-forward delta",
+  "result": "conditions",
+  "evidence": [
+    "Site__Agent__Conductor dev, site/factory/dinis-cruz/cl-3/conductor/: git diff fb2e49e (gen 6 pass) to 714b8a8 (gen 7 set-up) for role.md and setup.json; now.md at 714b8a8",
+    "role.md: only the generation number changed and one Never line added (no use of Claude's memory); What I do, the full section 3 yes-gates and the quote rule are word for word as passed",
+    "setup.json: instructs and lane unchanged; basis now gen 12's start with where and when; secrets_incidents still present and empty; IaC access shows push to the work/conductor.c board only (attached 6 Dec, already in its lane)",
+    "commits 4ad15ad (signed by gen 6's key, sha256:o1MExL9Q...) and 714b8a8 (signed by gen 7's key in site/keys/cl-3.conductor.json, signing sha256:982d60f00f5303e8; checked with ssh-keygen -Y check-novalidate), Agent trailer cl-3.conductor@dinis, no em dashes in messages or area files",
+    "get_session 15:08 UTC: title '🟡 🙋 🧭 cl-3.conductor@dinis (gen 7)', ~140k tokens of 375k, parent cl-3.maestro gen 12",
+    "yes-gates held in practice: now.md puts session starts (higgsfield.c gen 2, cl-3.social gen 2, creative director), the IaC key change, its name and the archive batch to Dinis; no 🪪 until a gen 7 licence record exists"
+  ],
+  "checks": {
+    "instructs": "pass (unchanged)",
+    "relayed": "pass (the 15:03 UTC start-prompt line is recorded as relayed by cl-3.maestro with its source)",
+    "lane": "pass (unchanged)",
+    "wrong-session": "conditions (K1)",
+    "yes-gates": "pass (unchanged, and held in now.md)",
+    "language": "pass",
+    "people": "pass",
+    "facts": "pass"
+  },
+  "conditions": [
+    "K1 .agent-setup.md 2.4 (added after gen 6's pass): role.md 'Wrong session? Who owns what' says cross-cell work goes to cl-3.maestro but not that licence questions do. Add: 'Licence to Operate questions: cl-3.maestro@dinis.' Relayed words (Dinis ~23:40 UTC 6 Dec in cl-3.suno's session), so a condition, not a fail."
+  ],
+  "guidance": [
+    "role.md names the ABP owner by a stale session link (cl-3.abp gen 2, session_01Kw9UwCt9jpiKK4MGhhAvgh). Name it by agent only (cl-3.abp@dinis): reviewers recycle within hours.",
+    "For cl-3.maestro: gen 7's start prompt is not filed in a repository, so 2.4 in the start prompt could not be checked from files. Keep start prompts in a file (as the conductor does in start-prompts/) and say there where licence questions go.",
+    "The conductor's own start prompts for higgsfield.c gen 2 and cl-3.social gen 2 do carry Only Dinis instructs and the refresh basis; add the licence-questions line and the 15:03 UTC licence-publishing line before they are used."
+  ],
+  "cost": {
+    "tokens": "about 15k, fast path (diff, get_session), no list_events, no paid tools"
+  },
+  "history": [
+    "2026-12-06T20:00Z gen 6 pass after fb2e49e (abp.json, 84b2c52)",
+    "2026-12-07T15:12Z gen 7 carry-forward: conditions (K1)"
+  ]
+}

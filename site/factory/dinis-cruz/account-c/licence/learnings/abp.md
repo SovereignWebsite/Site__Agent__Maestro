@@ -48,3 +48,7 @@ What I learnt reviewing the first two candidates (6 Dec 2026), so the next revie
 
 ## Gen 4 (from 23:28 UTC 6 Dec)
 - From now on each review checks .agent-setup.md 2.4: role.md's Wrong session line and the start prompt send licence questions to the account's maestro (JML 0.22 5b.2, notice from cl-3.jml gen 5 at 23:58 UTC). The licence image rule (5b.1) is JML's check (licence-image), not ABP's.
+
+## Gen 6 (from 14:09 UTC 7 Dec)
+- `git log %G?` prints B when the allowed-signers principal does not match the committer, even for a good signature. Check each commit with `ssh-keygen -Y check-novalidate -n git` on the extracted signature and compare the key fingerprint with the published key instead.
+- Carry-forward for a recycled agent: diff role.md and setup.json from the commit that passed to the new set-up commit; check only rules added since (here 2.4). About 15k tokens.

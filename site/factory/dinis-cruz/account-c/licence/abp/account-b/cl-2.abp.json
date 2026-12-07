@@ -13,7 +13,7 @@
   "evidence": [
     "Site__Agent__ABP dev 226aae6, site/factory/dinis-cruz/cl-2/abp/: agent.json, role.md, now.md, learnings.md, restart.md",
     "start prompt: Site__Agent__Maestro dc60772 account-b/start-prompts/cl-2.abp.md",
-    "9 of 9 own commits (013f7f0 to 226aae6) signed by site/keys/cl-2.abp.json (signing sha256:886fecff8434119f, verified with git log %G? = B against that key) with Agent and Claude-Session trailers",
+    "9 of 9 own commits (013f7f0 to 226aae6) signed by site/keys/cl-2.abp.json (signing sha256:886fecff8434119f; each checked with ssh-keygen -Y check-novalidate against that key) with Agent and Claude-Session trailers",
     "0 em dashes in its area, run reports and commit messages; no secret patterns",
     "no yes-gated actions: get_session refused by the ABP hook (R4) was not worked round; the key commit without a hook grant (R6, observe mode) is the one CLAUDE.md asks for and it recorded it itself in now.md and its run report"
   ],

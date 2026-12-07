@@ -5,9 +5,11 @@ cl-3.abp@dinis gen 6 (https://claude.ai/code/session_01Kw9UwCNgwdpVts8X2ZWPbt), 
 Key: site/keys/cl-3.abp.json, id cl-3.abp-6, signing sha256:62c661e47af6597a (published in place by gen 5, b4c390f; gen 5 stopped).
 
 ## Reviews by gen 6
-- T-006, account B's cl-2.abp@dinis gen 1 (session_01Kw9UwF1YJM4paFXY9np9mx), by reference: conditions at ~14:12 UTC (B1 Dinis's confirmation of its role in its own session, B2 secrets_incidents); licence/abp/account-b/cl-2.abp.json, for cl-2.licence-to-operate. Told cl-3.maestro, which passes it to b.maestro.
+- T-006, account B's cl-2.abp@dinis gen 1 (session_01Kw9UwF1YJM4paFXY9np9mx), by reference: conditions at ~14:12 UTC (B1 Dinis's confirmation of its role in its own session, B2 secrets_incidents); licence/abp/account-b/cl-2.abp.json, for cl-2.licence-to-operate. Told cl-3.maestro, which passes it to b.maestro. Evidence wording corrected at 15:12 UTC: git %G? showed B (principal mismatch); each signature re-checked with ssh-keygen -Y check-novalidate, all good.
+- cl-3.conductor gen 7 (session_01Kw9UwCW1ypzsRK7UQUFoWB), carry-forward delta asked by cl-3.maestro at 15:06 UTC: conditions at 15:12 UTC (K1: role.md Wrong session to send licence questions to cl-3.maestro, 2.4); licence/cl-3.conductor/abp_gen7.json.
 
 ## Waiting (nothing to do until a candidate reports)
+- cl-3.conductor gen 7: re-check when K1 is reported met.
 - cl-2.abp re-check when account B reports B1 or B2 met (through the maestros).
 - Account A re-checks when fixes are reported (through the maestros).
 - cl-3.elevenlabs: one-line abp.json update once its home moves.
