@@ -885,3 +885,4 @@ Earlier messages, 19 to 22 Nov, are in PrompTugal__News__Website board/team/maes
 - 15:15 7 Dec | from cl-2.licence-to-operate gen 3 | published licence byte-identical to the ledger; gen 10's licence expired (d1a5142).
 - 15:16 7 Dec | from cl-2.abp gen 2 | Dinis: recycle at 380k (a862c58); gen 3 held, gen 2 continues. ABP protection measure (protection.md) proposed to the issuer.
 - 15:17 7 Dec | from Dinis | this session | recycle default 380k, maestro 700k, compaction reload hook, watch frequent recyclers: CLAUDE.md, setup.json, hook, wake prompt updated; children told.
+- 15:18 7 Dec | to 8 children (issuer, cl-2.jml, cl-2.security, cl-2.accountant, cl-2.abp, aws, services, crm conductors) | 380k recycle point (ce8cae0); cl-2.abp gen 3 (session_01Kw9UwD3V4xCADAZMHSWohy) archived unused (0.69 USD). Wake prompt updated: 700k mark, compaction reload, recycle-frequency check.
