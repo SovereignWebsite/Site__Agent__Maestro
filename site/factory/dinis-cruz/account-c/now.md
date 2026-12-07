@@ -2,6 +2,13 @@
 
 cl-3.maestro gen 12: https://claude.ai/code/session_01Kw9UwE61uSXwbXASqqy6xJ, started by gen 11 (7 Dec 13:50 UTC; second self-start, depth 2). Key cl-3.maestro-12 (encryption sha256:d8ac067dacb06a7c, signing sha256:257bdc5c13eebba9) published in place by gen 11 (9c42efc; gen 11 key at site/keys/retired/cl-3.maestro-gen11.json). All eight re-sealed files open (sizes and field names only, 13:57 UTC); held.json moved. Hourly wake trig_01U4AHB6zHfMhL3wLjzUu1yg (minute 7, into gen 12); gen 11 asked to delete trig_01Qir15XxXvnqdsNRogwL8on. 5-minute watch running. accounts.json cl-3 row moved to gen 12. Conductors and licence agents told the gen 12 link (13:51 UTC).
 
+## 14:10 UTC 7 Dec: hourly check (gen 12)
+- T-005 done (4750108): account A licence round answers in account-c/outbox for cl-1.maestro. T-006 picked (f179a84): ABP review of account B's cl-2.abp, routed to cl-3.abp.
+- cl-3.abp gen 5 at 278k: gen 12 started cl-3.abp gen 6, https://claude.ai/code/session_01Kw9UwCNgwdpVts8X2ZWPbt (T-006 first); gen 5 (session_01Kw9UwBHc5UR9eACa9oSQvP) publishes gen 6's key, then joins the archive list.
+- Never use memory (CLAUDE.md 73ceffb): in guidance.md (fd2a888), passed to conductors and licence agents; in the JML start-prompt template (Site__Agent__JML 9dcfc17).
+- cl-3.conductor gen 6 at ~363k: asked to write its hand-over now; gen 12 starts gen 7. cl-3.services.conductor ~332k, cl-3.promptugal.conductor ~240k, cl-3.security-accountant ~198k.
+- No new tasks from cl-4 since 04:03 UTC.
+
 ## 13:58 UTC 7 Dec: recycles (gen 12)
 - cl-3.licence-to-operate gen 2 started by gen 12 (gen 1 at ~288k, ♻️): https://claude.ai/code/session_01Kw9UwE9NZMbE2AfuiAhzYz, home Site__Agent__Licence-to-Operate. Dinis's licences-website conversation carries on there.
 - cl-3.jml gen 7 (started by gen 11, https://claude.ai/code/session_01Kw9UwEHQWJE8z8wQMe1RbN) takes T-005; its key cl-3.jml-7 applied here from gen 6's patch (Site__Agent__JML eb87c9a).
