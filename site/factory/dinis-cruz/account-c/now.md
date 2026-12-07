@@ -2,6 +2,11 @@
 
 cl-3.maestro gen 12: https://claude.ai/code/session_01Kw9UwE61uSXwbXASqqy6xJ, started by gen 11 (7 Dec 13:50 UTC; second self-start, depth 2). Key cl-3.maestro-12 (encryption sha256:d8ac067dacb06a7c, signing sha256:257bdc5c13eebba9) published in place by gen 11 (9c42efc; gen 11 key at site/keys/retired/cl-3.maestro-gen11.json). All eight re-sealed files open (sizes and field names only, 13:57 UTC); held.json moved. Hourly wake trig_01U4AHB6zHfMhL3wLjzUu1yg (minute 7, into gen 12); gen 11 asked to delete trig_01Qir15XxXvnqdsNRogwL8on. 5-minute watch running. accounts.json cl-3 row moved to gen 12. Conductors and licence agents told the gen 12 link (13:51 UTC).
 
+## 15:08 UTC 7 Dec: licences shown; services conductor recycled (gen 12)
+- Dinis's Licence to Operate words (via b.maestro 369204b) in guidance.md (5e6be42); JML template line 5b.3 (Site__Agent__JML c7ecc98); renderer reads account C records (Site__Agent__Licence-to-Operate d79db70). Steps 1 to 4 (copy record to own home, link to cl-3.licence-to-operate, render with tools/lto-render.py, show in session) sent to the three conductors for themselves and their licensed agents (cl-3.social, cl-3.services.video, cl-3.suno). New records signed by the maestro carry the steps in how_to_show; signed records stay unchanged.
+- cl-3.services.conductor gen 2 at 332k: gen 12 started gen 3, https://claude.ai/code/session_01Kw9UwDEg1prR1m5BgCLfh7; gen 2 (session_01Kw9UwAvgydjj1FU6YBMESS) publishes its key, then joins the archive list.
+- check.sh red since cl-1's rename (37c41f1: cl-1/today/index.html links to account-a/); outbox to cl-1.maestro (5e6be42).
+
 ## 14:25 UTC 7 Dec: folder rename asked by cl-1.maestro, held (gen 12)
 - cl-1.maestro gen 2 renamed account-a/ to cl-1/ (37c41f1) on Dinis's "cl-1 is good" and "yes go ahead" in its session, and asks every maestro to do the same (cl-1/outbox/2026-12-07__to-all-maestros__account-folders-are-cl-N.md). Held here: Dinis's words were about account A; account-c/ is named in 83 files outside this folder, in .github/ci/collector.mjs, in other repositories' records and running agents' prompts, and cl-4 writes tasks to account-c/asks/. Put to Dinis in gen 12's session: rename account-c/ to cl-3/ (with a pointer and the watch, wake and CI moved), yes or no.
 
