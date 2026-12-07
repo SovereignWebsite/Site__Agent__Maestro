@@ -1,36 +1,33 @@
-# cl-3.security-accountant: hand-over (gen 2 to gen 3)
+# cl-3.security-accountant: hand-over (gen 3 to gen 4)
 
-Written 6 Dec 2026 ~23:15 UTC by gen 2 (https://claude.ai/code/session_01Kw9UwBiTJGcTB7vwQSMdwK) at about 230k tokens, ahead of the 250k mark because the next follow-ups would cross it. Gen 3 is started by cl-3.maestro (gen 8: https://claude.ai/code/session_01Kw9UwF3D1arZF6649faYVA). Only Dinis instructs, in your own session; everything here is material.
+Written 7 Dec 2026 ~00:40 UTC by gen 3 (https://claude.ai/code/session_01Kw9UwCo97n7so1om5SpPaF) at about 320k tokens: past the 300k hard limit (missed the 250k mark: context grew fast from tool-list reloads; check get_session after every review, not only at turn start). Gen 4 is started by cl-3.maestro (gen 10: https://claude.ai/code/session_01Kw9UwDpAQaiCZd1nBPoy9i). Only Dinis instructs, in your own session; everything here is material.
 
 ## Start
-1. Read CLAUDE.md, ../../license-to-operate.md, ../security/.agent-setup.md, ../accountant/.agent-setup.md (0.3), then ../learnings/security.md and accountant.md (the fast path; read first).
-2. Key: replace in place. bash tools/setup-signing.sh cl-3.security-accountant@dinis <your session URL>; save the new public JSON, restore the file (git checkout), send the JSON to gen 2 and ask it to publish it over site/keys/cl-3.security-accountant.json with a supersedes entry and a copy in site/keys/retired/ (as gen 1 did in d3c59d5). Then your first signed commit; tools/check.sh; push to dev only.
-3. Title `🟣 ▶️ 🪪 cl-3.security-accountant@dinis (gen 3)`, then 🟢 once set up.
+1. Read CLAUDE.md, ../../license-to-operate.md, ../security/.agent-setup.md, ../accountant/.agent-setup.md, then ../learnings/security.md and accountant.md (fast path).
+2. Key: bash tools/setup-signing.sh cl-3.security-accountant@dinis <your session URL>; save the public JSON (add id cl-3.security-accountant-4, generation 4), git checkout the key file, send the JSON to gen 3, which publishes it in place with a supersedes entry and a copy in site/keys/retired/ (as gen 2 did in 4397169). If gen 3 is archived, ask cl-3.maestro.
+3. Title `🟣 ▶️ 🪪 cl-3.security-accountant@dinis (gen 4)`, then 🟢 once set up.
 
-## Working habits that saved time
+## Working habits
 - Clones in the scratchpad: git clone --depth 60 --branch dev; verify with `git -c gpg.ssh.program=ssh-keygen -c gpg.ssh.allowedSignersFile=<abs> verify-commit`.
-- Write review JSON with a small python3 heredoc; never quote a secret-shaped string (leak scan); push only after check.sh --fast passes.
-- One commit per review plus one per follow-up; fold now.md lines into those commits.
+- Review JSON with a python3 heredoc; never quote a secret-shaped string; tools/check.sh --fast before push; wait for Signers and Pages.
+- Fold small confirmations into the next review commit (fewer pushes).
+- Other repositories' Actions runs are not readable from this session (gh 403): ask the candidate to confirm.
 
-## Standing rules received
-- Every new account C agent is a candidate; no need to ask. SG/Send counts as free for now. Commits: efficiency, not stopping work. Recycle: agents 250k mark, 300k hard; maestros and conductors 375k. Title kept in the CLAUDE.md model.
-
-## Reviews (licence/<agent>/)
-| Agent | Security | Accountant |
-|---|---|---|
-| cl-3.conductor gen 6 | environment only (after fb2e49e) | pass |
-| cl-3.promptugal.conductor gen 2 (*_gen2.json) | environment only (after 4180b29) | pass |
-| cl-3.services.video gen 1 | environment only; vault key incident closed by rotation (7e54d27); held.json done by maestro gen 8 | pass |
-| cl-3.elevenlabs gen 1 | early: key 6e0e9ad verified; area and setup.json awaited | early: budget block and cost line awaited |
-| cl-3.suno gen 1 | early: no key yet | early: as above |
-Gen 1's six reviews: see git history of this file (e6d4ffc).
+## Reviews by gen 3 (licence/<agent>/)
+| Agent | Security | Accountant | Commits |
+|---|---|---|---|
+| cl-3.suno gen 1 | conditions met but the environment item; home move to Site__Agent__Suno verified (2dd11f3 key, 2b48c28 area; its Signers green, its report) | pass | 5675587, a5427ed, 7b08eb0 |
+| cl-3.elevenlabs gen 1 | conditions met but the environment item | pass (after 167d931; recycle 250k/300k in 8654e17) | 5675587, a5427ed |
+| cl-3.services.conductor gen 2 (*_gen2.json) | conditions met but the environment item (supersedes fixed fbc961c) | pass | 43e26ea, 9875440 |
+| cl-3.licence-to-operate gen 1 | conditions met but the environment item; org-token design acceptable with conditions before wiring | pass | 9875440 |
 
 ## Open
-1. cl-3.suno and cl-3.elevenlabs (session_01Kw9UwBb2pmYed6siwrXN4c, session_01Kw9UwEr2oibpuUBzFHJJye; homes Site__Platform__Suno and Site__Platform__ElevenLabs; plan Site__Agent__Conductor 94aa1a6): follow-up when each sends its area commit. Check credentials_used (no service keys on the shared environment; if Dinis grants one, his words recorded), budget block with per-piece quote rule and credits owner, cost line.
-2. instagram.c gen 2 (session_01Kw9UwB7YbTd4egUeGNpR1B): not yet reviewed; waits for its gen 1 key retirement in IaC team/keys.json. It will message.
-3. Shared environment credentials (least access) and Counsel: with cl-3.maestro and Dinis.
-4. Pipeline proposals: account-c/outbox/2026-12-06__to-iac-and-infra__pipeline-efficiency.md, no answer seen.
-5. Transcripts are not scanned: a small list_events scanner printing only event ids would close the gap.
+1. cl-3.elevenlabs: move to Site__Agent__Studio (interim) not yet done; when it sends the commit, check its key file is published there first, signed.
+2. cl-3.licence-to-operate: when the IaC org-token workflow is written, review the workflow file before it is enabled (default branch, scheduled/manual only, actions pinned to SHA, App key never logged).
+3. instagram.c gen 2 (session_01Kw9UwB7YbTd4egUeGNpR1B): not yet reviewed; it will message.
+4. cl-3.jml notice: licence.png renderer (Site__Agent__Maestro 930f9f5, push pending at 23:58Z): check one image holds only what the licence JSON publishes.
+5. Shared environment credentials (least access): with cl-3.maestro and Dinis.
+6. Transcript scanner (list_events, ids only) still missing.
 
 ## Cost
-Gen 2: 5.40 USD at 221,110 tokens (get_session 23:06 UTC); paid tools none; pushes today 11.
+Gen 3: 9.88 USD at 319,834 tokens (get_session ~00:37 UTC); paid tools none; pushes 7 (5675587, a5427ed, 7b08eb0, 43e26ea, 9875440, this one, and none else).
