@@ -34,7 +34,7 @@
    "repositories": [
     "SovereignWebsite/site__agent__licence-to-operate"
    ],
-   "marks": "🟣 ▶️ 🪪"
+   "marks": "🟢 ▶️ 🪪"
   },
   {
    "id": "session_01Kw9UwBRjUhoubMSRE9BJaj",
@@ -74,19 +74,6 @@
     "SovereignWebsite/site__agent__jml"
    ],
    "marks": "🟢 💤 📋"
-  },
-  {
-   "id": "session_01Kw9UwEjqjFAs2bvME1iVpR",
-   "agent": "cl-2.licence-to-operate@dinis",
-   "gen": 2,
-   "parent": "session_01Kw9UwCDZmnbveBZZbDH8vn",
-   "status": "running",
-   "bucket": "working",
-   "updated": "2026-12-07T14:49Z",
-   "repositories": [
-    "SovereignWebsite/site__agent__licence-to-operate"
-   ],
-   "marks": "🟢 ▶️ 🪪"
   },
   {
    "id": "session_01Kw9UwD7ebXr6uYoyFM1Qqw",
