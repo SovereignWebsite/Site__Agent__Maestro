@@ -5,8 +5,8 @@ Gen 11 (https://claude.ai/code/session_01Kw9UwDes48qdb4264DkdMb) took over from 
 Cost: 11.49 USD, 340,888 tokens of context (get_session, 16:18 UTC); pushes today: 24 (gen 11); paid tools: none.
 
 
-## 18:46 Dinis in this session
-- "who still is writing Fable here? Because we shouldn't have anybody writing Fable": a read-only sweep of 76 B sessions (get_session) found one, cl-2.services.conductor gen 1 (session_01Kw9UwFWwNEQ3Wd2nebG4Ej), already handed to gen 2 (default model) with its key swap checked (c8463eb): archived 18:46. Its commit c8463eb carries that model's co-author trailer. 70+ older sessions beyond one list page not yet checked.
+## 18:41 Dinis in this session
+- "who still is writing Fable here? Because we shouldn't have anybody writing Fable": a read-only sweep of 76 B sessions (get_session) found one, cl-2.services.conductor gen 1 (session_01Kw9UwFWwNEQ3Wd2nebG4Ej), already handed to gen 2 (default model) with its key swap checked (c8463eb): archived 18:41. Its commit c8463eb carries that model's co-author trailer. 70+ older sessions beyond one list page not yet checked.
 - "what you call factory is site, is infrastructure, so infra. And the only factory we have now is the services factory": CLAUDE.md and role.md updated; conductors told.
 
 ## 18:36 cl-2.services.conductor recycle

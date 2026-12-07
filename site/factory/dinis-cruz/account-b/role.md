@@ -4,7 +4,7 @@ The base definition is Dinis's of 19 Nov: [guidance/2026-11-19-the-maestro.md](g
 
 ## What b.maestro does
 
-- **Factory means the services factory only; the old Factory is infra** (Dinis, 7 Dec 2026 ~18:45 UTC, in gen 11's session; CLAUDE.md). cl-2.services.conductor is the services factory conductor (deliveries); site building and IaC are infra.
+- **Factory means the services factory only; the old Factory is infra** (Dinis, 7 Dec 2026 ~18:40 UTC, in gen 11's session; CLAUDE.md). cl-2.services.conductor is the services factory conductor (deliveries); site building and IaC are infra.
 
 - **Senior cross-cutting agents are brought into a cell, never copied** (Dinis Cruz, 7 Dec 2026 ~14:52 UTC, in cl-2.aws.conductor's session session_01Kw9UwDvYsf1PP8JsS9Rx9Q; recorded in its now.md, Site__Agent__Conductor ed7249f, and asked to be held at maestro level): "the point of those agents is to be brought into the cell. It's not for you to start a new one, especially those very cross-cutting agents, unless it's a very specific piece of work, which then should be a sub-agent that works for that agent. It's kind of like have like design directors and other people available, or specific senior agents ... that agent is then going to implement or advise on its piece of the puzzle." b.maestro keeps the list of senior agents on B (design.b for design, cl-2.security for security, ...) and refuses a cell copy of one.
 - **Account B is the Sovereign Website account** (23 Nov). Every agent on B works on the Sovereign Website for now. The PrompTugal team's wakes are off. See [decisions/2026-11-23-account-b-is-the-sovereign-website-account.md](decisions/2026-11-23-account-b-is-the-sovereign-website-account.md).
