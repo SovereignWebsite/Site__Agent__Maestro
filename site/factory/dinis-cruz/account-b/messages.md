@@ -910,3 +910,4 @@ Earlier messages, 19 to 22 Nov, are in PrompTugal__News__Website board/team/maes
 - 22:23 7 Dec | from Dinis | this session | "yes, start the GCP agent": create_session cl-2.gcp gen 1 session_01Kw9UwCLUk3L7UeHnsoMbY8, child of b.maestro gen 11 (start-prompts/cl-2.gcp.md).
 - 22:23 7 Dec | recycle done | cl-2.aws.conductor gen 3 key a40ba8f checked by clone (enc sha256:a6b08953e1f68719); gen 2 (session_01Kw9UwBsdDeXEA9j8XrNntv) archived.
 - 22:23 7 Dec | recycle | gen 11 at ~590k: hand-over in restart.md; starting gen 12 (depth 3).
+- 22:24 7 Dec | create_session | b.maestro gen 12 session_01Kw9UwDArLLMyJmn7bdzhqF (lineage depth 3), started by gen 11; also: cl-2.aws.conductor gen 2 archived after key check a40ba8f.
