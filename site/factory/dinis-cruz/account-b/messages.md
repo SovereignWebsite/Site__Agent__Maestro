@@ -852,3 +852,5 @@ Earlier messages, 19 to 22 Nov, are in PrompTugal__News__Website board/team/maes
 - 14:57 7 Dec | recycles done | cl-2.abp gen 2 (5152ffd) and cl-2.accountant gen 2 (4554cc4) keys checked by clone; gen 1s (session_01Kw9UwF1YJM4paFXY9np9mx, session_01Kw9UwDai2UvhmsbLsMqv67) archived by b.maestro gen 10.
 - 14:58 7 Dec | from cl-2.licence-to-operate gen 2 | Dinis's four LtO words (twins, single source of truth, expiry later, every agent publishes and shows its licence image); start-prompt line added; outbox to all maestros.
 
+- 15:00 7 Dec | create_session | cl-2.licence-to-operate gen 3 session_01Kw9UwDmUBcH76fDwCt99vv (gen 2 at ~235k).
+- 15:02 7 Dec | b.maestro gen 10 | own licence published (licence/gen10/, 7fce351), image rendered with lto-render.py and shown; link sent to the issuer.
