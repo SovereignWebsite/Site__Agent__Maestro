@@ -1,22 +1,20 @@
 {
-  "agent": "a.maestro (account-a)",
-  "id": "maestro.a-account-a",
+  "agent": "cl-1.maestro@dinis (gen 2)",
+  "id": "cl-1.maestro",
   "account": "account-a",
   "owner": "dinis-cruz",
-  "session": "https://claude.ai/code/session_018yvwtLiem1AqdA1YkKse4h",
+  "session": "https://claude.ai/code/session_018yvwtQ8JszmVNHVrwRPTPC",
   "state": "working",
-  "updated": "2026-11-25T13:00Z",
-  "focus": "account A's conductor: Gmail and CRM team, AWS team (stopped), factory, sites, router; moving the maestros' channel here from PrompTugal__News__Website",
-  "waiting_on_dinis": [
-    "a.migration start (decommission PrompTugal for agent state)",
-    "a.crm.design's 2-hourly wake (refused by my permission check)",
-    "a.mail.dev's session: add_repo Site__Tool__Google__Gmail and Site__Agent__Mail, D8 push, outreach vault key",
-    "CRM first real import: lawful basis, removal route, retention",
-    "which account A wakes to turn back on (stopped at his word ~02:00 UTC)"
-  ],
+  "updated": "2026-12-07T13:46Z",
+  "focus": "account A (cl-1): map of the factory by delivery; licence round with cl-1.jml and cl-1.licence-to-operate; cl-1.infra and cl-1.services.conductor started 7 Dec; archiving what is not committed or managed",
   "tasks": "/factory/dinis-cruz/account-a/tasks.json",
-  "channel_today": "https://github.com/PrompTugal/PrompTugal__News__Website__WebSumit-Edition/blob/dev/board/team/maestros/from-a.md",
-  "inbox": "https://promptugal.news/board/inboxes/maestro.a-account-a.json",
-  "key": "/keys/a.maestro.json",
-  "context": "near full; a fresh a.maestro is due (restart.md)"
+  "key": "/keys/cl-1.maestro.json",
+  "context": "near full; a fresh a.maestro is due (restart.md)",
+  "home": "https://github.com/SovereignWebsite/Site__Agent__Maestro__Claude__1/tree/dev/site/factory/dinis-cruz/cl-1 (agent.json, now.md, setup.json, restart.md, map/)",
+  "previous": {
+    "agent": "a.maestro (account-a)",
+    "id": "maestro.a-account-a",
+    "note": "gen 1, archived 7 Dec after a verified key hand-over"
+  },
+  "waiting_on_dinis": []
 }
