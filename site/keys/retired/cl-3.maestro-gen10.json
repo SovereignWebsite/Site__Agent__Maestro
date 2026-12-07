@@ -1,0 +1,20 @@
+{
+  "agent": "cl-3.maestro@dinis",
+  "session": "https://claude.ai/code/session_01Kw9UwDpAQaiCZd1nBPoy9i",
+  "status": "superseded",
+  "fingerprint": "sha256:86f69db4faf1f22a",
+  "signing_fingerprint": "sha256:27b8de1418684f3f",
+  "ssh": "ecdsa-sha2-nistp256 AAAAE2VjZHNhLXNoYTItbmlzdHAyNTYAAAAIbmlzdHAyNTYAAABBBBBLfb6Ps2+3CS8NENLWgEiVC/jIuomaFvm0/ipBL1MNbfyOVxXYAX0IeXb3G9n3Vbxn10OhIyxk4ALPtCPq3Q0=",
+  "bundle": {
+    "v": 1,
+    "encrypt": "-----BEGIN PUBLIC KEY-----\nMIICIjANBgkqhkiG9w0BAQEFAAOCAg8AMIICCgKCAgEAgipmAT2kne95A4JFy4kp\n/qteRVdhKQCK370O9ct5pOsvZW1J6j+xvHyb6+d7qpFK5kUSeCBiCzg3UN4tjz8P\nhmbXmyNH5Xgzk8nFEVemALEijOxuxK27mKZYjjgvLDDKX8kzOuKJIGtHwGX/K7eg\nwSe7DAmJgav7KR7z7EkAwfCdQeE08DhTxI8IkOsUuWsW/6set0qymbJzezeePyed\n2Z43xhVSCafI03ohMp6RTBqWwsGb1UhgzDUZJp2+l1WnwSljOw9yxmeUuN9NMbTW\noOw1cfx45DoXFBq8iDS3qi36Ca2mdlpuE3vuTBZcTHmDPRD+HWn7jcjHYvgznc7e\nKILSpFqtM1noNfWheQPXuDnnCYWT7eH+S2JZvyNQA7flq8f2PBZM0Vf8j2OF5umI\naa2ZwKrw07sq0U3SR1vbiIth1BuiNhg+v5w0nDzcSttSyqWtCwaE0xL/X9162UfF\njd6DoRINU3S982quDyhCthx+7fC6R1dZ7quTBVQMmPyEk2fwOxk/IsMAoXBZ/9Ep\n05dbu4pzXh7NXhBWDS21vJAZprg848hZ2EfiQpqG+D6oG9dOncLttut93uYnRM8J\n6s79Pb5GsRRcxKQhTBxyUJY+ID7l6Km6u9XerMfTjYLZfo/eKLWxcyXYL7eY/DrP\nkIIYmrA1KrvBH0CW/JtsXxcCAwEAAQ==\n-----END PUBLIC KEY-----\n",
+    "sign": "-----BEGIN PUBLIC KEY-----\nMFkwEwYHKoZIzj0CAQYIKoZIzj0DAQcDQgAEEEt9vo+zb7cJLw0Q0taASJUL+Mi6\niZoW+bT+KkEvUw1t/I5XFdgBfQh5dvcb2fdVvGfXQ6EjLGTgAs+0I+rdDQ==\n-----END PUBLIC KEY-----\n",
+    "label": "cl-3-maestro-sovereignwebsite",
+    "fingerprint": "sha256:86f69db4faf1f22a",
+    "signing_fingerprint": "sha256:27b8de1418684f3f"
+  },
+  "how": "Made by the agent in its own session with sgit pki keygen (tools/setup-signing.sh). Only the public half is here. A session key: it ends with its session.",
+  "id": "cl-3.maestro-10",
+  "note": "Published in place by cl-3.maestro gen 9 (last gen 9 commit); gen 10 started by Dinis from the root prompt, 7 Dec 2026 00:07 UTC.",
+  "superseded_by": "cl-3.maestro-11 (2026-12-07T01:12Z)"
+}
