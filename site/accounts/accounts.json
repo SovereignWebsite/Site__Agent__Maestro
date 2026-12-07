@@ -44,11 +44,11 @@
    "platform": "Claude",
    "owner": "dinis",
    "maestro": "cl-3.maestro@dinis",
-   "session": "https://claude.ai/code/session_01Kw9UwDpAQaiCZd1nBPoy9i",
+   "session": "https://claude.ai/code/session_01Kw9UwEiugEvG1zCCsqh39D",
    "area": "/factory/dinis-cruz/account-c/",
    "focus": "router.c, c.decisions, studio.c, abp@",
    "room": "resets Wed 9 Dec 13:00 UTC",
-   "status": "running (cl-3.maestro gen 10, started by Dinis from the root prompt 7 Dec 00:07 UTC, depth 0; hourly wake trig_011HMBLuJ34wcTvqZu8uvAD7 and 5-minute watch)",
+   "status": "running (cl-3.maestro gen 11, started by gen 10 7 Dec 01:09 UTC, depth 1; key cl-3.maestro-11; hourly wake trig_01Qir15XxXvnqdsNRogwL8on and 5-minute watch)",
    "mode": "pull",
    "source": {
     "repo": "SovereignWebsite/Site__Agent__Maestro",
