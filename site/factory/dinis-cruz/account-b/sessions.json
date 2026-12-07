@@ -2,7 +2,7 @@
  "owner": "dinis-cruz",
  "account": "account-b",
  "kept_by": "b.maestro (maestro.b@account-b.dinis)",
- "updated": "2026-12-04T03:05Z",
+ "updated": "2026-12-07T14:13Z",
  "about": "Every session on account B that is not archived, from list_sessions and get_session (no transcripts). Same shape as cl-8's sessions.json. Rebuilt at b.maestro's wakes; read by the estate observability cell. Titles are not copied (they can carry private detail); only their status marks are.",
  "counts": {
   "live": 206,
@@ -11,23 +11,62 @@
  },
  "sessions": [
   {
-   "id": "session_01Kw9UwCXgS7exKGqCfDy27f",
+   "id": "session_01Kw9UwCDZmnbveBZZbDH8vn",
    "agent": "maestro.b@account-b.dinis",
-   "gen": 9,
-   "parent": "Dinis (root, lineage depth 0)",
+   "gen": 10,
+   "parent": "session_01Kw9UwCXgS7exKGqCfDy27f (gen 9, archived; lineage depth 1)",
    "status": "running",
    "bucket": "working",
-   "updated": "2026-12-07T13:45Z",
+   "updated": "2026-12-07T14:13Z",
    "repositories": [
     "SovereignWebsite/site__agent__maestro"
    ],
-   "marks": "🟢 ▶️ 🎼"
+   "marks": "🟢 ⏳ 🎼"
+  },
+  {
+   "id": "session_01Kw9UwD7ebXr6uYoyFM1Qqw",
+   "agent": "cl-2.security@dinis",
+   "gen": 2,
+   "parent": "session_01Kw9UwCDZmnbveBZZbDH8vn",
+   "status": "running",
+   "bucket": "working",
+   "updated": "2026-12-07T14:13Z",
+   "repositories": [
+    "SovereignWebsite/site__agent__security"
+   ],
+   "marks": "🟣 ▶️ 🛡️"
+  },
+  {
+   "id": "session_01Kw9UwDZnU7jQp73fWupvaW",
+   "agent": "cl-2.aws.iam@dinis",
+   "gen": 1,
+   "parent": "session_01Kw9UwDvYsf1PP8JsS9Rx9Q",
+   "status": "running",
+   "bucket": "working",
+   "updated": "2026-12-07T14:13Z",
+   "repositories": [
+    "SovereignWebsite/site__agent__aws"
+   ],
+   "marks": "🟢"
+  },
+  {
+   "id": "session_01Kw9UwF4VuHAtp1CbEBHw92",
+   "agent": "cl-2.crm.design-agencies@dinis",
+   "gen": 1,
+   "parent": "session_01Kw9UwBbExvodxKdstb3zWA",
+   "status": "running",
+   "bucket": "working",
+   "updated": "2026-12-07T14:13Z",
+   "repositories": [
+    "SovereignWebsite/site__agent__crm"
+   ],
+   "marks": "🟢"
   },
   {
    "id": "session_01Kw9UwDvYsf1PP8JsS9Rx9Q",
    "agent": "cl-2.aws.conductor@dinis",
    "gen": 1,
-   "parent": "session_01Kw9UwCXgS7exKGqCfDy27f",
+   "parent": "session_01Kw9UwCDZmnbveBZZbDH8vn (b.maestro gen 10; started by gen 9)",
    "status": "running",
    "bucket": "working",
    "updated": "2026-12-07T13:44Z",
@@ -40,7 +79,7 @@
    "id": "session_01Kw9UwFWwNEQ3Wd2nebG4Ej",
    "agent": "cl-2.services.conductor@dinis",
    "gen": 1,
-   "parent": "session_01Kw9UwCXgS7exKGqCfDy27f",
+   "parent": "session_01Kw9UwCDZmnbveBZZbDH8vn (b.maestro gen 10; started by gen 9)",
    "status": "running",
    "bucket": "working",
    "updated": "2026-12-07T13:44Z",
@@ -53,7 +92,7 @@
    "id": "session_01Kw9UwBbExvodxKdstb3zWA",
    "agent": "cl-2.crm.conductor@dinis",
    "gen": 1,
-   "parent": "session_01Kw9UwCXgS7exKGqCfDy27f",
+   "parent": "session_01Kw9UwCDZmnbveBZZbDH8vn (b.maestro gen 10; started by gen 9)",
    "status": "running",
    "bucket": "working",
    "updated": "2026-12-07T13:59Z",
@@ -66,7 +105,7 @@
    "id": "session_01Kw9UwEBQLuKRq4bXWMM55d",
    "agent": "cl-2.licence-to-operate@dinis",
    "gen": 1,
-   "parent": "session_01Kw9UwCXgS7exKGqCfDy27f",
+   "parent": "session_01Kw9UwCDZmnbveBZZbDH8vn (b.maestro gen 10; started by gen 9)",
    "status": "running",
    "bucket": "working",
    "updated": "2026-12-07T13:59Z",
@@ -79,7 +118,7 @@
    "id": "session_01Kw9UwCjAjjjDmN9DYymL1u",
    "agent": "cl-2.jml@dinis",
    "gen": 1,
-   "parent": "session_01Kw9UwCXgS7exKGqCfDy27f",
+   "parent": "session_01Kw9UwCDZmnbveBZZbDH8vn (b.maestro gen 10; started by gen 9)",
    "status": "running",
    "bucket": "working",
    "updated": "2026-12-07T13:59Z",
@@ -92,7 +131,7 @@
    "id": "session_01Kw9UwF1YJM4paFXY9np9mx",
    "agent": "cl-2.abp@dinis",
    "gen": 1,
-   "parent": "session_01Kw9UwCXgS7exKGqCfDy27f",
+   "parent": "session_01Kw9UwCDZmnbveBZZbDH8vn (b.maestro gen 10; started by gen 9)",
    "status": "running",
    "bucket": "working",
    "updated": "2026-12-07T13:59Z",
@@ -105,20 +144,20 @@
    "id": "session_01Kw9UwBHTtx4DLjq57fuvex",
    "agent": "cl-2.security@dinis",
    "gen": 1,
-   "parent": "session_01Kw9UwCXgS7exKGqCfDy27f",
+   "parent": "session_01Kw9UwCDZmnbveBZZbDH8vn (b.maestro gen 10; started by gen 9)",
    "status": "running",
    "bucket": "working",
    "updated": "2026-12-07T13:59Z",
    "repositories": [
     "SovereignWebsite/site__agent__security"
    ],
-   "marks": "🟣 ▶️ 🛡️"
+   "marks": "♻️ (gen 2 taking over)"
   },
   {
    "id": "session_01Kw9UwDai2UvhmsbLsMqv67",
    "agent": "cl-2.accountant@dinis",
    "gen": 1,
-   "parent": "session_01Kw9UwCXgS7exKGqCfDy27f",
+   "parent": "session_01Kw9UwCDZmnbveBZZbDH8vn (b.maestro gen 10; started by gen 9)",
    "status": "running",
    "bucket": "working",
    "updated": "2026-12-07T13:59Z",

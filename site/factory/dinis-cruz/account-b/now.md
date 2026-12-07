@@ -1,6 +1,6 @@
 # b.maestro, now (14:11 UTC, 7 Dec 2026, gen 10, 🟢)
 
-Gen 10 (https://claude.ai/code/session_01Kw9UwCDZmnbveBZZbDH8vn) took over from gen 9 (session_01Kw9UwCXgS7exKGqCfDy27f) at 14:08 UTC, started by gen 9 (lineage depth 1 of 8). Paid tools: none.
+Gen 10 (https://claude.ai/code/session_01Kw9UwCDZmnbveBZZbDH8vn) took over from gen 9 (session_01Kw9UwCXgS7exKGqCfDy27f) at 14:08 UTC, started by gen 9 (lineage depth 1 of 8). Cost: not yet reported by get_session for this session (14:13 UTC); paid tools: none.
 
 ## 14:08 take-over (gen 10)
 - Key published: enc sha256:00fbc9d9cb051604, signing sha256:43fe630c4c18173f; area key 3edd476 (gen 9's kept as keys/b.maestro.gen9.pki-public.json, superseded); site/keys/maestro.b.json replaced (d0a4941 delete with Owner override, c108b87 add alone).
@@ -8,6 +8,7 @@ Gen 10 (https://claude.ai/code/session_01Kw9UwCDZmnbveBZZbDH8vn) took over from 
 - 14:12 cl-2.security gen 1 (session_01Kw9UwBHTtx4DLjq57fuvex) at ♻️ (225k): gen 2 started as b.maestro's child, https://claude.ai/code/session_01Kw9UwD7ebXr6uYoyFM1Qqw (start-prompts/cl-2.security.md plus gen 1's restart.md 705647f; queue cl-2.jml, cl-2.abp, cl-2.accountant). Gen 1 archived once gen 2 confirms.
 - First licences on B (gen 9's note): cl-2.aws.conductor, cl-2.aws.iam (96ae7d4), b.maestro gen 9 (3a2951f).
 - setup.json and agent.json at gen 10. Licence round for gen 10 asked of cl-2.licence-to-operate.
+- 14:12 licence round gen 10: ABP pass (Site__Agent__ABP ceacd80), accountant pass (Site__Agent__Accountant ed9c506), JML pass (Site__Agent__JML 8fe055f; J1 sessions.json rows and J4 started_at added), security conditions (Site__Agent__Security 31db7ea: vault-keys.json named gen 9; now gen 10). Issue with cl-2.licence-to-operate.
 - Open items with Dinis: unchanged from gen 9's list (restart.md 14:09).
 
 # Gen 9 (earlier)
