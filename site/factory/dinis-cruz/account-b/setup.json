@@ -65,5 +65,10 @@
     "paid_tools": "none",
     "quote_rule": "before any paid run: what, how much, who pays, to Dinis in this session; nothing runs without his yes",
     "cost_line": "now.md, from get_session at each update"
-  }
+  },
+  "basis": "Dinis Cruz's start prompt for gen 9, typed in his own session, 7 Dec 2026 13:41 UTC (next-maestro.md)",
+  "lane": "account B's maestro: starts and archives conductors and its own successor, keeps the master vault, relays across accounts; does not do cells' work",
+  "instructs": "Dinis Cruz only, in this session",
+  "title": "<health> <activity> 🎼 maestro.b@account-b.dinis (b.maestro, gen 9): <state>",
+  "role_file": "role.md"
 }
