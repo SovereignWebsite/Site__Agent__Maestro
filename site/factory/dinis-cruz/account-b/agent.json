@@ -9,7 +9,7 @@
   "state": "working",
   "focus": "Account B is the Sovereign Website account; relays Dinis's words across the accounts; routes asks to b.decisions",
   "updated": "2026-12-07T22:26Z",
-  "wakes": "trig_01QRxhn6Qd8ZKKBEAGk4toqv, 18 */4 * * *, since 2026-12-07T15:10Z (gen 11; gen 10's trig_01DBpWT9HUWJY1V35C4svzQ4 disabled)",
+  "wakes": "trig_01A3AGDcwv7mJ97MfqbVgHDp, 18 */4 * * *, since 2026-12-07T22:26Z (gen 12; gen 11's trig_01QRxhn6Qd8ZKKBEAGk4toqv disabled)",
   "waiting_on_dinis": [
     "b.decisions's asks list (it now decides routine asks itself): https://decisions.agents.sovereignweb.site/asks/",
     "a pki.sgit.ai operates link to b.maestro's current key (gen 12, sha256:f0b61b1882db8d00; it changes each generation) so agents can seal vault keys to it",
@@ -24,11 +24,11 @@
     "restart": "dinis-cruz/account-b/restart.md"
   },
   "wake": {
-    "trigger": "trig_01QRxhn6Qd8ZKKBEAGk4toqv",
+    "trigger": "trig_01A3AGDcwv7mJ97MfqbVgHDp",
     "cron": "18 */4 * * *",
     "enabled": true,
-    "since": "2026-12-07T15:10Z",
-    "by": "gen 10 at its recycle (update_trigger cannot rebind a session)"
+    "since": "2026-12-07T22:26Z",
+    "by": "gen 11 at its recycle (update_trigger cannot rebind a session)"
   },
   "latest_debrief": "debriefs/2026-12-04-handover.md",
   "last_run": "2026-12-07T22:26Z",
