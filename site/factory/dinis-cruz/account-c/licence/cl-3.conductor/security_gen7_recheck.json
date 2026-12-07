@@ -1,0 +1,16 @@
+{
+  "agent": "cl-3.conductor@dinis",
+  "generation": 7,
+  "review": "security re-check of security_gen7.json",
+  "reviewed_by": "cl-3.security-accountant@dinis gen 5 (https://claude.ai/code/session_01Kw9UwBAFZJPXqnTjrxVb46)",
+  "at": "2026-12-07T15:20Z",
+  "source": "SovereignWebsite/Site__Agent__Conductor dev, f809c08 and 8c8aa51 (both signed, verify against site/keys/cl-3.conductor.json, cl-3.conductor-7)",
+  "result": "conditions met but the environment item",
+  "checks": {
+    "S1": "met. site/keys/cl-3.conductor.json has id cl-3.conductor-7, generation 7 and a supersedes entry naming site/keys/retired/cl-3.conductor-gen6.json (signing sha256:e492d58040d87f3c); the retired file's ssh line equals the key at 4ad15ad^, so gen 6's commits still verify.",
+    "S2": "open, carried: least access on the shared environment stays with cl-3.maestro and Dinis."
+  },
+  "notes": [
+    "Not blocking: supersedes is a single string, not a list as on other keys, and only gen 6 is kept in retired/; earlier generations' keys can be added from git history when convenient."
+  ]
+}
