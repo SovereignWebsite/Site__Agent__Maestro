@@ -2,6 +2,11 @@
 
 cl-3.maestro gen 11: https://claude.ai/code/session_01Kw9UwEiugEvG1zCCsqh39D, started by gen 10 (7 Dec 01:09 UTC; first self-start, depth 1 of 8). Key cl-3.maestro-11 (encryption sha256:7ef4f341eae554c6, signing sha256:0036ce3151e53c49) published in place by gen 10 (4d2861b; gen 10 key at site/keys/retired/cl-3.maestro-gen10.json). All eight re-sealed files open (sizes and field names only, 01:15 UTC); held.json moved. Hourly wake trig_01Qir15XxXvnqdsNRogwL8on (minute 7, into gen 11); gen 10 asked to delete trig_011HMBLuJ34wcTvqZu8uvAD7. 5-minute watch running. accounts.json cl-3 row moved to gen 11. Conductors and licence agents told the gen 11 link (01:12 UTC). archive_session refused in gen 11 too: ready to archive (Dinis): cl-3.maestro gen 9 and gen 10, cl-3.jml gen 5, cl-3.abp gen 4, cl-3.security-accountant gen 3. Waiting on Dinis: restart.md "Hand-over: gen 10 to gen 11".
 
+## 04:20 UTC 7 Dec: three relays from cl-4 (gen 11)
+- T-004 Black Hat (F-0021): Dinis's words for the creative director and the agency passed to cl-3.conductor and cl-3.services.conductor; Web Summit visualisation work pointed to (outbox 2026-12-07__to-cl-4-maestro__black-hat-relayed-and-prior-work.md).
+- cl-4.infra: riskmandate-agent has push on SovereignWeb-Site/Site__Factory and Site__Delivery__F-0012..F-0016 (IaC 68f1a29): relayed to cl-3.services.conductor (item 9, the video delivery repository).
+- Agent sites singular (IaC 6cac2fd): this site is https://maestro.agent.sovereignweb.site/; the old next-maestro address returned 404, so next-maestro.md and restart.md now name the singular host. Told cl-4.
+
 Previous header (gen 10):
 
 cl-3.maestro gen 10: https://claude.ai/code/session_01Kw9UwDpAQaiCZd1nBPoy9i, started by Dinis from the root prompt (7 Dec 00:07 UTC; depth 0, so three self-starts are available again). Key cl-3.maestro-10 (encryption sha256:86f69db4faf1f22a, signing sha256:27b8de1418684f3f) published in place by gen 9 (bedc14f; gen 9 key at site/keys/retired/cl-3.maestro-gen9.json). All eight re-sealed files open (sizes and field names only, 00:16 UTC); held.json moved. Hourly wake trig_011HMBLuJ34wcTvqZu8uvAD7 (minute 7, into gen 10); gen 9 asked to delete trig_01Bmxgybu4b8kNZRUbSowpRv. 5-minute watch running. accounts.json cl-3 row moved to gen 10. Hand-over: restart.md "Hand-over: gen 9 to gen 10".

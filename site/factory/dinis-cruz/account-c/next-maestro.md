@@ -2,7 +2,7 @@
 
 Dinis, 7 Dec 2026 ~00:08 UTC, in cl-3.maestro gen 9's session: "the instructions for me to start the next session should literally be a one-liner saying, hey, go and read." Dinis starts a new Claude Code session on account C (repository SovereignWebsite/Site__Agent__Maestro, branch dev) with the one line:
 
-    Read https://maestro.agents.sovereignweb.site/factory/dinis-cruz/account-c/next-maestro.md and follow it.
+    Read https://maestro.agent.sovereignweb.site/factory/dinis-cruz/account-c/next-maestro.md and follow it.
 
 The outgoing cl-3.maestro keeps this page current (it is the same text as the root prompt at the top of restart.md). Everything below is for the new session.
 

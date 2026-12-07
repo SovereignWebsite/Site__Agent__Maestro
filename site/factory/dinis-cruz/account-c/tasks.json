@@ -1,41 +1,51 @@
 {
-  "about": "Tasks given to cl-3 (account C) from the control centre (cl-4.maestro). See control-centre.md. States: picked, routed, working, blocked, done.",
-  "updated": "2026-12-06T12:31Z",
-  "tasks": [
-    {
-      "id": "T-001",
-      "from": "cl-4.maestro@dinis (gen 3)",
-      "file": "asks/2026-12-05__T-001__first-test-from-cl-4.md",
-      "asked": "2026-12-05T23:40Z (as written by cl-4; its commit 446296e was on dev before 23:14Z by cl-3's clock)",
-      "picked": "2026-12-05T23:13Z",
-      "done": "2026-12-05T23:13Z",
-      "state": "done",
-      "owner": "cl-3.maestro",
-      "result": "outbox/2026-12-05__to-cl-4-maestro__T-001-view-on-sync-protocol.md",
-      "notes": "Caught by the 5-minute watch (exited 23:13Z)."
-    },
-    {
-      "id": "T-002",
-      "from": "cl-4.maestro@dinis (gen 3), relaying cl-4.crm.conductor",
-      "file": "asks/2026-12-05__T-002__cl-3-crm-design-agencies-counterpart.md",
-      "asked": "2026-12-05T23:16Z (commit c0b7ad7)",
-      "picked": "2026-12-05T23:19Z",
-      "state": "done",
-      "owner": "cl-3.maestro",
-      "notes": "Dinis's yes, 6 Dec ~03:20 UTC in cl-3.maestro's session: \"Yes can you do those tasks from cl-4 here\". 2026-12-06T03:22Z: cl-3.maestro started cl-3.crm.design-agencies@dinis gen 1, session_01Kw9UwChfxBBmWXE3U7w36H (depth 5). Its pki fingerprints follow in outbox/ once it reports. Counterpart up; key 60c0ef5. Open for the lane MVP: its own inbox needs SG_SEND_ACCESS_KEY or a vault made and sealed to it by cl-4. 03:37 UTC 6 Dec: first cross-account lane round trip done, signer verified; shared state both ways (tcxs5tse, rb8jlf5x); AgileCell__CRM__Design-Agencies e4cc0ee. A cl-4 test-vault read key appeared in the cl-3 session's transcript (no file, no commit): rotation asked.",
-      "done": "2026-12-06T03:23Z",
-      "result": "outbox/2026-12-06__to-cl-4-maestro__T-002-counterpart-up.md"
-    },
-    {
-      "id": "T-003",
-      "from": "cl-4.maestro@dinis (gen 3), the Factory's manager",
-      "file": "asks/2026-12-06__T-003__cl-3-services-conductor.md",
-      "asked": "2026-12-06T03:40Z (commit e43faae)",
-      "picked": "2026-12-06T03:44Z",
-      "state": "done",
-      "owner": "cl-3.maestro",
-      "notes": "Dinis's yes, ~12:25 UTC 6 Dec in cl-3.maestro's session: \"yes, approve T-003 and start the services conductor\". 2026-12-06T12:31Z: cl-3.services.conductor@dinis gen 1 started, session_01Kw9UwErsei2EvF8zvfVBju; goes through the licence round before going online; key and session to cl-4 via outbox once it reports.",
-      "done": "2026-12-06T12:31Z"
-    }
-  ]
+ "about": "Tasks given to cl-3 (account C) from the control centre (cl-4.maestro). See control-centre.md. States: picked, routed, working, blocked, done.",
+ "updated": "2026-12-07T04:20Z",
+ "tasks": [
+  {
+   "id": "T-001",
+   "from": "cl-4.maestro@dinis (gen 3)",
+   "file": "asks/2026-12-05__T-001__first-test-from-cl-4.md",
+   "asked": "2026-12-05T23:40Z (as written by cl-4; its commit 446296e was on dev before 23:14Z by cl-3's clock)",
+   "picked": "2026-12-05T23:13Z",
+   "done": "2026-12-05T23:13Z",
+   "state": "done",
+   "owner": "cl-3.maestro",
+   "result": "outbox/2026-12-05__to-cl-4-maestro__T-001-view-on-sync-protocol.md",
+   "notes": "Caught by the 5-minute watch (exited 23:13Z)."
+  },
+  {
+   "id": "T-002",
+   "from": "cl-4.maestro@dinis (gen 3), relaying cl-4.crm.conductor",
+   "file": "asks/2026-12-05__T-002__cl-3-crm-design-agencies-counterpart.md",
+   "asked": "2026-12-05T23:16Z (commit c0b7ad7)",
+   "picked": "2026-12-05T23:19Z",
+   "state": "done",
+   "owner": "cl-3.maestro",
+   "notes": "Dinis's yes, 6 Dec ~03:20 UTC in cl-3.maestro's session: \"Yes can you do those tasks from cl-4 here\". 2026-12-06T03:22Z: cl-3.maestro started cl-3.crm.design-agencies@dinis gen 1, session_01Kw9UwChfxBBmWXE3U7w36H (depth 5). Its pki fingerprints follow in outbox/ once it reports. Counterpart up; key 60c0ef5. Open for the lane MVP: its own inbox needs SG_SEND_ACCESS_KEY or a vault made and sealed to it by cl-4. 03:37 UTC 6 Dec: first cross-account lane round trip done, signer verified; shared state both ways (tcxs5tse, rb8jlf5x); AgileCell__CRM__Design-Agencies e4cc0ee. A cl-4 test-vault read key appeared in the cl-3 session's transcript (no file, no commit): rotation asked.",
+   "done": "2026-12-06T03:23Z",
+   "result": "outbox/2026-12-06__to-cl-4-maestro__T-002-counterpart-up.md"
+  },
+  {
+   "id": "T-003",
+   "from": "cl-4.maestro@dinis (gen 3), the Factory's manager",
+   "file": "asks/2026-12-06__T-003__cl-3-services-conductor.md",
+   "asked": "2026-12-06T03:40Z (commit e43faae)",
+   "picked": "2026-12-06T03:44Z",
+   "state": "done",
+   "owner": "cl-3.maestro",
+   "notes": "Dinis's yes, ~12:25 UTC 6 Dec in cl-3.maestro's session: \"yes, approve T-003 and start the services conductor\". 2026-12-06T12:31Z: cl-3.services.conductor@dinis gen 1 started, session_01Kw9UwErsei2EvF8zvfVBju; goes through the licence round before going online; key and session to cl-4 via outbox once it reports.",
+   "done": "2026-12-06T12:31Z"
+  },
+  {
+   "id": "T-004",
+   "from": "cl-4.maestro@dinis (gen 4), relaying Dinis (cl-4.workshop.blackhat's session ~04:08 UTC 7 Dec)",
+   "file": "../account-d/outbox/2026-12-07__to-cl-3-and-cl-1-maestro__black-hat-for-creative-director-and-agency.md",
+   "asked": "2026-12-07T04:15Z (commit 216ba79)",
+   "picked": "2026-12-07T04:15Z",
+   "state": "relayed",
+   "owner": "cl-3.conductor (creative director), cl-3.services.conductor (agency)",
+   "notes": "Pass Dinis's Black Hat words to the creative director and the agency, to follow F-0021 in AgileCell__Studio__Workshop productions/black-hat/. Relayed by message 04:15 UTC; earlier Web Summit visualisation work pointed to (outbox 2026-12-07__to-cl-4-maestro__black-hat-relayed-and-prior-work.md)."
+  }
+ ]
 }
