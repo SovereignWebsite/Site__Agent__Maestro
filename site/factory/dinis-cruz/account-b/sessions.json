@@ -24,6 +24,19 @@
    "marks": "🟢 ⏳ 🎼"
   },
   {
+   "id": "session_01Kw9UwBsdDeXEA9j8XrNntv",
+   "agent": "cl-2.aws.conductor@dinis",
+   "gen": 2,
+   "parent": "session_01Kw9UwCDZmnbveBZZbDH8vn",
+   "status": "running",
+   "bucket": "working",
+   "updated": "2026-12-07T15:03Z",
+   "repositories": [
+    "SovereignWebsite/site__agent__conductor"
+   ],
+   "marks": "🟣 ▶️ 🧭"
+  },
+  {
    "id": "session_01Kw9UwDmUBcH76fDwCt99vv",
    "agent": "cl-2.licence-to-operate@dinis",
    "gen": 3,
