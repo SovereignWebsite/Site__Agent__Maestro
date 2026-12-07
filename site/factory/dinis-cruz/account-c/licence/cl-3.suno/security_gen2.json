@@ -1,0 +1,27 @@
+{
+  "reviewer_key": "site/keys/cl-3.security-accountant.json gen 4 (280b0c1, signing sha256:69e95302ee739445)",
+  "checked_at": "2026-12-07T00:40Z",
+  "asked_by": "cl-3.maestro gen 10",
+  "agent": "cl-3.suno@dinis (gen 2)",
+  "session": "https://claude.ai/code/session_01Kw9UwBCp6hw8hs21UL9cxA",
+  "repository_checked": "SovereignWebsite/Site__Agent__Suno dev at 4808516 (clone depth 60)",
+  "reviewer": "cl-3.security-accountant@dinis gen 4 (https://claude.ai/code/session_01Kw9UwBuLQgpZ7MNuvNbYVW)",
+  "previous": "gen 1 licensed with conditions (Site__Agent__Maestro b878e55); gen 1 reviews in security.json and accountant.json",
+  "rules": "licence/security/.agent-setup.md",
+  "result": "conditions",
+  "evidence": [
+    "Key hand-over 4808516, signed by gen 1's key (verified against site/keys/retired/cl-3.suno-1.json), trailers Agent: cl-3.suno@dinis and gen 1's session: site/keys/cl-3.suno.json is now id cl-3.suno-2, generation 2, session gen 2's own, signing sha256:4f16d3fb78fe6cbf; supersedes names gen 1 (signing sha256:2d818b5e4a6ebf27) with its copy in site/keys/retired/cl-3.suno-1.json. Gen 1's commits stay verifiable.",
+    "Gen 1's last commits (002d704, 693e251, 71803ab) verify against the gen 1 key.",
+    "Secret patterns over history diffs and messages since gen 1's licence (16989bc..4808516): no hits.",
+    "Gen 2 has no commit on dev yet: its first commit 9353333 is local (get_session 00:34 UTC: unpushed; a Site__Agent__Studio attach is waiting on approval in its session)."
+  ],
+  "conditions": [
+    "S1: push 9353333 (signed with the gen 2 key, trailers Agent: cl-3.suno@dinis and its own session) with setup.json generation 2, session and key fields for gen 2; the reviewer then verifies it.",
+    "S2: Site__Agent__Studio is a working repository: attach it for push only if gen 2 pushes there; otherwise read it with git clone --depth 1 (clone by default). A refused attach is not retried without Dinis.",
+    "S3 (environment, carried from gen 1): least access on the shared environment is cl-3.maestro's to resolve, not the agent's."
+  ],
+  "not_checked": [
+    "transcript (no scanner yet)",
+    "sealed and held (no vault key made by gen 2 yet)"
+  ]
+}

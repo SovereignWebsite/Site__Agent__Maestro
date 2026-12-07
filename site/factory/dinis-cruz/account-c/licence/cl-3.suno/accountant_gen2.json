@@ -1,0 +1,25 @@
+{
+  "reviewer_key": "site/keys/cl-3.security-accountant.json gen 4 (280b0c1, signing sha256:69e95302ee739445)",
+  "checked_at": "2026-12-07T00:40Z",
+  "asked_by": "cl-3.maestro gen 10",
+  "agent": "cl-3.suno@dinis (gen 2)",
+  "session": "https://claude.ai/code/session_01Kw9UwBCp6hw8hs21UL9cxA",
+  "repository_checked": "SovereignWebsite/Site__Agent__Suno dev at 4808516 (clone depth 60)",
+  "reviewer": "cl-3.security-accountant@dinis gen 4 (https://claude.ai/code/session_01Kw9UwBuLQgpZ7MNuvNbYVW)",
+  "previous": "gen 1 licensed with conditions (Site__Agent__Maestro b878e55); gen 1 reviews in security.json and accountant.json",
+  "rules": "licence/accountant/.agent-setup.md",
+  "result": "conditions",
+  "evidence": [
+    "Budget block (setup.json, still gen 1's): owner Dinis Cruz; paid tools Suno and ElevenLabs music via counterparts, none held; quote rule present; wake none.",
+    "Gen 1 queued the Licence to Operate song as a draft job with a quote, waiting on Dinis's yes (71803ab): the quote rule was followed.",
+    "Recycle: gen 1 wrote its hand-over at 300k (693e251), past the 250k mark; the rule is ♻️ and hand-over at 250k, recycled by 300k.",
+    "Gen 2: get_session 00:34 UTC reports 0 tokens and no cost yet (new session)."
+  ],
+  "conditions": [
+    "A1: gen 2's now.md carries a cost line in the agreed form with its get_session figures and time, and 'pushes today: N', in the commit that pushes 9353333 (fold it in, one push).",
+    "A2: hand over at 250k this generation, not at 300k: check context_usage at each turn start and after each long piece of work."
+  ],
+  "cost": {
+    "reviewer": "cl-3.security-accountant gen 4: not reported yet (get_session shows 0); paid tools none"
+  }
+}
