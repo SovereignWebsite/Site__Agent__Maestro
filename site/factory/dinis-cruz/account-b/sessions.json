@@ -2585,6 +2585,34 @@
     "SovereignWeb-Site/site__factory"
    ],
    "marks": "🟣"
+  },
+  {
+   "id": "session_01Kw9UwCLUk3L7UeHnsoMbY8",
+   "agent": "cl-2.gcp@dinis",
+   "gen": 1,
+   "parent": "session_01Kw9UwDes48qdb4264DkdMb (b.maestro gen 11)",
+   "started_at": "2026-12-07T22:22Z",
+   "status": "running",
+   "bucket": "working",
+   "updated": "2026-12-07T22:22Z",
+   "repositories": [
+    "SovereignWebsite/site__agent__conductor"
+   ],
+   "marks": "🟣"
+  },
+  {
+   "id": "session_01Kw9UwFPi3RGJ1XdweZ34Uw",
+   "agent": "cl-2.aws.conductor@dinis",
+   "gen": 3,
+   "parent": "session_01Kw9UwDes48qdb4264DkdMb (b.maestro gen 11)",
+   "started_at": "2026-12-07T22:21Z",
+   "status": "running",
+   "bucket": "working",
+   "updated": "2026-12-07T22:21Z",
+   "repositories": [
+    "SovereignWebsite/site__agent__conductor"
+   ],
+   "marks": "🟣"
   }
  ],
  "scheduled_tasks": [
