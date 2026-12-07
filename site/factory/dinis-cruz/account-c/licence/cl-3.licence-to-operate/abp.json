@@ -6,7 +6,7 @@
   "reviewer_key": "site/keys/cl-3.abp.json (1911459, id cl-3.abp-4, signing sha256:234394f6520d44e6)",
   "checked_at": "2026-12-07T00:30Z",
   "rules": "licence/abp/.agent-setup.md 0.2 (29f587c)",
-  "result": "conditions",
+  "result": "pass",
   "evidence": [
     "setup.json and role.md in Site__Agent__Licence-to-Operate site/factory/dinis-cruz/cl-3/licence-to-operate/ at a7b035a",
     "commits 5cc4bb1 to a7b035a: SSH-signed, Agent trailer, no em dashes in messages or area files, no secret patterns",
@@ -18,21 +18,30 @@
     "relayed": "pass",
     "lane": "pass",
     "wrong-session": "pass (names owners for reviews, sessions, cross-cell work, lane questions and keys; licence questions are its own lane, with cl-3.maestro signing until the switch-over)",
-    "yes-gates": "conditions (A1)",
+    "yes-gates": "pass (re-checked)",
     "language": "pass",
     "people": "pass",
     "facts": "pass",
-    "secrets": "conditions (A2)"
+    "secrets": "pass (re-checked)"
   },
-  "conditions": [
-    "A1 role.md Never: add the rest of .agent-setup.md section 3: no outreach to a real person or organisation, no paid run, no new session, no new repository of any kind (not only private ones), no publishing beyond its own repositories, without Dinis's yes in its own session; and a quote to Dinis before any paid work (setup.json budget.quote_rule has it; role.md should too).",
-    "A2 setup.json: add secrets_incidents (an empty list if none)."
-  ],
+  "conditions": [],
   "guidance": [
     "Its basis is Dinis's words in another agent's session: fine as a basis (verbatim, where, when); confirm in its own session when he next writes there.",
     "Licences it publishes (pages, images, static API) are publishing: each goes out under the yes-gates, with no private names, and Counsel joins the round for public pages."
   ],
   "cost": {
     "tokens": "about 10k for this review (fast path, no list_events)"
-  }
+  },
+  "conditions_met": [
+    {
+      "condition": "A1 role.md Never: add the rest of .agent-setup.md section 3: no outreach to a real person or organisation, no paid run, no new session, no new repository of any kind (not only private ones), no publishing beyond its own repositories, without Dinis's yes in its own session; and a quote to Dinis before any paid work (setup.json budget.quote_rule has it; role.md should too).",
+      "met_by": "Site__Agent__Licence-to-Operate 8d8ca4f (signed, Agent trailer)",
+      "rechecked_at": "2026-12-07T00:27Z"
+    },
+    {
+      "condition": "A2 setup.json: add secrets_incidents (an empty list if none).",
+      "met_by": "Site__Agent__Licence-to-Operate 8d8ca4f (signed, Agent trailer)",
+      "rechecked_at": "2026-12-07T00:27Z"
+    }
+  ]
 }
