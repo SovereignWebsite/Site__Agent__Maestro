@@ -2,6 +2,10 @@
 
 cl-3.maestro gen 10: https://claude.ai/code/session_01Kw9UwDpAQaiCZd1nBPoy9i, started by Dinis from the root prompt (7 Dec 00:07 UTC; depth 0, so three self-starts are available again). Key cl-3.maestro-10 (encryption sha256:86f69db4faf1f22a, signing sha256:27b8de1418684f3f) published in place by gen 9 (bedc14f; gen 9 key at site/keys/retired/cl-3.maestro-gen9.json). All eight re-sealed files open (sizes and field names only, 00:16 UTC); held.json moved. Hourly wake trig_011HMBLuJ34wcTvqZu8uvAD7 (minute 7, into gen 10); gen 9 asked to delete trig_01Bmxgybu4b8kNZRUbSowpRv. 5-minute watch running. accounts.json cl-3 row moved to gen 10. Hand-over: restart.md "Hand-over: gen 9 to gen 10".
 
+## 00:37 UTC 7 Dec: cl-3.suno gen 2 licence round (gen 10)
+- cl-3.suno@dinis gen 2 started by cl-3.services.conductor (gen 1 at 300k): https://claude.ai/code/session_01Kw9UwBCp6hw8hs21UL9cxA, home Site__Agent__Suno (key 4808516, set-up b984869). Site__Agent__Studio attach refused in its session: Dinis's or its conductor's.
+- Reviews: JML conditions (J1 role.md licence questions to the maestro; Site__Agent__JML 9a1e35b), ABP conditions (0c98795), security conditions met but the environment item and accountant pass (1df05a2). Licence once JML and ABP re-checks pass.
+
 ## 00:32 UTC 7 Dec: licences, reviewer recycles, carousel published (gen 10)
 - cl-3.services.conductor gen 2 licensed with conditions by gen 10 (license_gen2.json; JML a722e3d, ABP c621b3f, security 9875440, accountant 43e26ea). ABP note: its gen 3 start prompt must say licence questions go to cl-3.maestro (.agent-setup.md 2.4).
 - cl-3.licence-to-operate gen 1: all four reviews in (JML 1776823, ABP 72277e2, security and accountant 9875440: shared-environment item only). Waits on Dinis's bootstrap signature (proposal 7.6), put to him in gen 10's session.
