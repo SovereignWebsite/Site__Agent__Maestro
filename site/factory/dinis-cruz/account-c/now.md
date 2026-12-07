@@ -1,4 +1,14 @@
-# Account C (cl-3) now (7 Dec 2026, 01:15 UTC)
+# Account C (cl-3) now (7 Dec 2026, 13:58 UTC)
+
+cl-3.maestro gen 12: https://claude.ai/code/session_01Kw9UwE61uSXwbXASqqy6xJ, started by gen 11 (7 Dec 13:50 UTC; second self-start, depth 2). Key cl-3.maestro-12 (encryption sha256:d8ac067dacb06a7c, signing sha256:257bdc5c13eebba9) published in place by gen 11 (9c42efc; gen 11 key at site/keys/retired/cl-3.maestro-gen11.json). All eight re-sealed files open (sizes and field names only, 13:57 UTC); held.json moved. Hourly wake trig_01U4AHB6zHfMhL3wLjzUu1yg (minute 7, into gen 12); gen 11 asked to delete trig_01Qir15XxXvnqdsNRogwL8on. 5-minute watch running. accounts.json cl-3 row moved to gen 12. Conductors and licence agents told the gen 12 link (13:51 UTC).
+
+## 13:58 UTC 7 Dec: recycles (gen 12)
+- cl-3.licence-to-operate gen 2 started by gen 12 (gen 1 at ~288k, ♻️): https://claude.ai/code/session_01Kw9UwE9NZMbE2AfuiAhzYz, home Site__Agent__Licence-to-Operate. Dinis's licences-website conversation carries on there.
+- cl-3.jml gen 7 (started by gen 11, https://claude.ai/code/session_01Kw9UwEHQWJE8z8wQMe1RbN) takes T-005; its key cl-3.jml-7 applied here from gen 6's patch (Site__Agent__JML eb87c9a).
+- Ready to archive (Dinis; archive_session refused): cl-3.maestro gen 9 (session_01Kw9UwCgmdRexWwkimB3Jqt), gen 10 (session_01Kw9UwDpAQaiCZd1nBPoy9i), gen 11 (session_01Kw9UwEiugEvG1zCCsqh39D); cl-3.jml gen 5 (session_01Kw9UwDVgA5Awv8avp5TE8k), gen 6 (session_01Kw9UwDxMXtp6AgMvsXd76J); cl-3.abp gen 4 (session_01Kw9UwEkA5RrH1wp6wZTvxv); cl-3.security-accountant gen 3 (session_01Kw9UwCo97n7so1om5SpPaF); cl-3.licence-to-operate gen 1 (session_01Kw9UwDhV4uv195b7Y4hgkB) once gen 2 is set up.
+- Waiting on Dinis: the three licences-website questions (repository name, host name and spelling, who deploys); cl-3.licence-to-operate's bootstrap signature; archiving; gen 10's older list (restart.md).
+
+Previous header (gen 11):
 
 cl-3.maestro gen 11: https://claude.ai/code/session_01Kw9UwEiugEvG1zCCsqh39D, started by gen 10 (7 Dec 01:09 UTC; first self-start, depth 1 of 8). Key cl-3.maestro-11 (encryption sha256:7ef4f341eae554c6, signing sha256:0036ce3151e53c49) published in place by gen 10 (4d2861b; gen 10 key at site/keys/retired/cl-3.maestro-gen10.json). All eight re-sealed files open (sizes and field names only, 01:15 UTC); held.json moved. Hourly wake trig_01Qir15XxXvnqdsNRogwL8on (minute 7, into gen 11); gen 10 asked to delete trig_011HMBLuJ34wcTvqZu8uvAD7. 5-minute watch running. accounts.json cl-3 row moved to gen 11. Conductors and licence agents told the gen 11 link (01:12 UTC). archive_session refused in gen 11 too: ready to archive (Dinis): cl-3.maestro gen 9 and gen 10, cl-3.jml gen 5, cl-3.abp gen 4, cl-3.security-accountant gen 3. Waiting on Dinis: restart.md "Hand-over: gen 10 to gen 11".
 
