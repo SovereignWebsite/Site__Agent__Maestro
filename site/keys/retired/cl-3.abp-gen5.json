@@ -1,0 +1,24 @@
+{
+  "agent": "cl-3.abp@dinis",
+  "id": "cl-3.abp-5",
+  "session": "https://claude.ai/code/session_01Kw9UwBHc5UR9eACa9oSQvP",
+  "status": "superseded 2026-12-07 by cl-3.abp-6",
+  "fingerprint": "sha256:a84b7a85ff75deab",
+  "signing_fingerprint": "sha256:65c50e0e3c0b8936",
+  "ssh": "ecdsa-sha2-nistp256 AAAAE2VjZHNhLXNoYTItbmlzdHAyNTYAAAAIbmlzdHAyNTYAAABBBK8m4pNNPwxOiecdh3WRWSIKQm9BgLF9XucvwP5cISmJ5p1Hs8MfzolBe34KvPwnQ9rSeS5pRRDVmiSEjG2qTTw=",
+  "bundle": {
+    "v": 1,
+    "encrypt": "-----BEGIN PUBLIC KEY-----\nMIICIjANBgkqhkiG9w0BAQEFAAOCAg8AMIICCgKCAgEAw9BOCfb9pjQ+777lzUbs\n5W9G8Xpck3wUi+ymKu9GO8rYbgAcBHwbi0EzKQK7l8VxOR6Qbs+1TIjvfxVDQuSM\nO8Ygox6VHLpg0iS+FCTJLoQqbNVbH356a8RT8XI4BA8iOyzXkqbHURDv5CGRikBb\n21CS4XJgV+hm/9EOHgVgso9WKirLIMmiUSBt6XGRo1bEntqakZ5dtMEF5QKj4VcX\nead4bEmeLyPUKGY9GEiRK2RALINpznvQCN5rQJs5EN/jm2PslTa3UIHR+Q7Ea618\n2oOjPOKlo3Sfo9ELNvgcEkCI9qT2FZjPjIyVEmf9VtAvWy7o5m/I0+EekxotgF6t\ntk9pPLHcwkMeuqweucTmeZ/f56AK39bjuQR16d0lyhdhenkySHeUArAiiy3/CEfS\nVlmM9eRQlZM0VeFM3v47/SAiRm6VfF9Pd7mtA9FH8VL6HFSJkltUt8EH7vad5B5W\nR5PkmbSkRa1otp6/3e9xFRWO3I+MbWdpqthfkzoYXKr11hKf7fR4akRJC1QtRo6J\n/WaJ85EI3uLbnzTVi9l+AKnev4h9gzsL7z/UcqgM7+RaTSjaI9PKSSx4MQ3JU4MX\nvjwJ5/TEcSdJuUJ2TG779G/gduMcBM//PK3FpLhRjQVyC9PMBFw5bYEBxwcw3mKw\nZKIFS+fBiuR34VpMcH4ciFcCAwEAAQ==\n-----END PUBLIC KEY-----\n",
+    "sign": "-----BEGIN PUBLIC KEY-----\nMFkwEwYHKoZIzj0CAQYIKoZIzj0DAQcDQgAErybik00/DE6J5x2HdZFZIgpCb0GA\nsX1e5y/A/lwhKYnmnUezwx/OiUF7fgq8/CdD2tJ5LmlFENWaJISMbapNPA==\n-----END PUBLIC KEY-----\n",
+    "label": "cl-3-abp-sovereignwebsite",
+    "fingerprint": "sha256:a84b7a85ff75deab",
+    "signing_fingerprint": "sha256:65c50e0e3c0b8936"
+  },
+  "how": "Made by the agent in its own session with sgit pki keygen (tools/setup-signing.sh). Only the public half is here. A session key: it ends with its session.",
+  "supersedes": {
+    "generation": 4,
+    "session": "https://claude.ai/code/session_01Kw9UwEkA5RrH1wp6wZTvxv",
+    "signing_fingerprint": "sha256:234394f6520d44e6",
+    "status": "superseded 2026-12-07 at the recycle to gen 5"
+  }
+}
