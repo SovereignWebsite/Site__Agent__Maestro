@@ -4,15 +4,15 @@
   "owner": "dinis-cruz",
   "account": "account-b",
   "role": "Dinis Cruz's maestro on account B: the conductor of the conductors",
-  "session": "https://claude.ai/code/session_01Kw9UwDes48qdb4264DkdMb",
+  "session": "https://claude.ai/code/session_01Kw9UwDArLLMyJmn7bdzhqF",
   "key": "/keys/maestro.b.json (and account-b/keys/b.maestro.pki-public.json)",
   "state": "working",
   "focus": "Account B is the Sovereign Website account; relays Dinis's words across the accounts; routes asks to b.decisions",
-  "updated": "2026-12-07T15:10Z",
+  "updated": "2026-12-07T22:26Z",
   "wakes": "trig_01QRxhn6Qd8ZKKBEAGk4toqv, 18 */4 * * *, since 2026-12-07T15:10Z (gen 11; gen 10's trig_01DBpWT9HUWJY1V35C4svzQ4 disabled)",
   "waiting_on_dinis": [
     "b.decisions's asks list (it now decides routine asks itself): https://decisions.agents.sovereignweb.site/asks/",
-    "a pki.sgit.ai operates link to b.maestro's current key (gen 11, sha256:31406b3da7f45bee; it changes each generation) so agents can seal vault keys to it",
+    "a pki.sgit.ai operates link to b.maestro's current key (gen 12, sha256:f0b61b1882db8d00; it changes each generation) so agents can seal vault keys to it",
     "b.conductor's hourly wake, re-pointed to its new session",
     "account E kit: security's two must-fix items"
   ],
@@ -31,7 +31,7 @@
     "by": "gen 10 at its recycle (update_trigger cannot rebind a session)"
   },
   "latest_debrief": "debriefs/2026-12-04-handover.md",
-  "last_run": "2026-12-07T15:15Z",
-  "generation": 11,
+  "last_run": "2026-12-07T22:26Z",
+  "generation": 12,
   "setup": "setup.json"
 }

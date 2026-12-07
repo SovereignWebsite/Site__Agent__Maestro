@@ -11,14 +11,28 @@
  },
  "sessions": [
   {
+   "id": "session_01Kw9UwDArLLMyJmn7bdzhqF",
+   "agent": "maestro.b@account-b.dinis",
+   "gen": 12,
+   "parent": "session_01Kw9UwDes48qdb4264DkdMb (gen 11, archiving; lineage depth 3)",
+   "started_at": "2026-12-07T22:24Z",
+   "status": "running",
+   "bucket": "working",
+   "updated": "2026-12-07T22:26Z",
+   "repositories": [
+    "SovereignWebsite/site__agent__maestro"
+   ],
+   "marks": "🟢 ⏳ 🎼"
+  },
+  {
    "id": "session_01Kw9UwDes48qdb4264DkdMb",
    "agent": "maestro.b@account-b.dinis",
    "gen": 11,
    "parent": "session_01Kw9UwCDZmnbveBZZbDH8vn (gen 10, archiving; lineage depth 2)",
    "started_at": "2026-12-07T15:05Z",
-   "status": "running",
+   "status": "archiving",
    "bucket": "working",
-   "updated": "2026-12-07T15:10Z",
+   "updated": "2026-12-07T22:26Z",
    "repositories": [
     "SovereignWebsite/site__agent__maestro"
    ],
