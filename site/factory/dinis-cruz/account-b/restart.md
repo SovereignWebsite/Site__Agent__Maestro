@@ -2,6 +2,7 @@
 
 Gen 8: read this, then the 12:20 5 Dec block below, now.md and the last 20 lines of messages.md.
 - Key gen 7: keys/b.maestro.pki-public.json (enc sha256:29e788e9ab5b1d31, signing sha256:9914ba014ba6772e). Master vault: 12 keys in sealed/b.maestro.gen7/, all open with gen 7 (12:22 5 Dec). Gen 7 reseals all 12 to sealed/b.maestro.gen8/ once gen 8 publishes its key (keep gen 7's as keys/b.maestro.gen7.pki-public.json, superseded), moves the wake trig_01LJh1yNc2Ms4PCvv4pzVJfm (18 */4) and archives itself.
+- **Site key:** each new gen also replaces site/keys/maestro.b.json (delete, then add alone), or Signers refuses its commits.
 - **Lineage limit:** gen 7 is at depth 7 of 8; gen 8 is at 8 and cannot start gen 9 with create_session. Before gen 8's own recycle, write a one-line start prompt for gen 9 (like cl-3's next-maestro.md) and ask Dinis, with the link, to start gen 9 from his own session so the lineage resets.
 - Week: cl-2 reset Mon 7 Dec 00:00 UTC (last week ended at 98%). Still wound down (Dinis, 4 Dec): only b.maestro, conductor.b, higgsfield.b and feet-fables.deck.b. Budget mode.
 - The Factory (cl-8.services, SovereignWeb-Site/Site__Factory) and the Site__Delivery__F-NNNN-<Name> repositories moved to cl-4 at Dinis's word (6 Dec ~03:30Z); debrief in outbox/2026-12-06__to-cl-4-maestro__factory-debrief.md. cl-4 now runs gen 4 (relays in this repository 03:22-04:03Z 7 Dec). Cross-account send_message does not reach cl-4 or cl-8: use outbox files.
