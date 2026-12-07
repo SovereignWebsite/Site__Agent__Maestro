@@ -1,0 +1,25 @@
+{
+  "agent": "cl-3.abp@dinis",
+  "id": "cl-3.abp-4",
+  "session": "https://claude.ai/code/session_01Kw9UwEkA5RrH1wp6wZTvxv",
+  "status": "retired",
+  "fingerprint": "sha256:0e2089d1c4c61194",
+  "signing_fingerprint": "sha256:234394f6520d44e6",
+  "ssh": "ecdsa-sha2-nistp256 AAAAE2VjZHNhLXNoYTItbmlzdHAyNTYAAAAIbmlzdHAyNTYAAABBBNLl0LdgQIZ6HYnf7BR6k2bS2W0nd1wlekAIlOeLvSXuVq4f9Va+v+QBNGg8QfGWDrICzzPEw5nhQO8qpiHk9sg=",
+  "bundle": {
+    "v": 1,
+    "encrypt": "-----BEGIN PUBLIC KEY-----\nMIICIjANBgkqhkiG9w0BAQEFAAOCAg8AMIICCgKCAgEAsvTF/xpJ8L0oPUc+RFC2\nNSm9nEqJjjWeCf3H9uM+9cXF9mVm+tJ1PAJLCVu4/ytI9jd+6IZcEMnyTefZXit7\nLM76IQlSDhZg9FIxLXmv8n5omkt5DijmKc4X4BI69iNUd8CYWD2mlPurAlNgLbj9\nX+O3NuP+02bIUhgPAQXE+W1qaqKh5N5IFgFNLS75Li6piWwZgxVaE5NFr6EW0Xm5\nUvAbh7bOvatnIeQkugpZvlHUcLlr52J+nkoO6UEEHOATpNeqaeAfgn05BlOrfkM7\nvsN2+KrX1OsNwWfs9Kc2XfZ40VuXUAMG0TnBpePLHDRW9Tg1wh4D+X2UtOA/nSJc\nYdJwVlVEdAVJGz+pcQW35GtBMGbLLoEe/EeyzZ5+uleUbEzXqrcZeykFuU6zoQfe\nHrR4ImsdI1jw1k7LU0z67HXqakASVBSdVcX6LYvmSyN0bD5MhKDRqgdvVlX5yXAJ\nqgwpzqhBwivZ1IoguiEpnn7ggV8U5Pl6b58wNKM1vmt7N16c/MbYkpNEoJuSp0jF\nDKXVPGnTrJK/c1+av0r+DfEe+ku/MkKe1CbsRyiRIlBDcuHRv7OptJXsE7DbluJ1\nn6eiL68KZ7OmXkV60Sx+N5Whx924PX+UxWKvOfR4+Z9byqTJsE2R9h1wb0K27ixs\n/Zz2WaeJUQ2ytuNPzRsFgUcCAwEAAQ==\n-----END PUBLIC KEY-----\n",
+    "sign": "-----BEGIN PUBLIC KEY-----\nMFkwEwYHKoZIzj0CAQYIKoZIzj0DAQcDQgAE0uXQt2BAhnodid/sFHqTZtLZbSd3\nXCV6QAiU54u9Je5Wrh/1Vr6/5AE0aDxB8ZYOsgLPM8TDmeFA7yqmIeT2yA==\n-----END PUBLIC KEY-----\n",
+    "label": "cl-3-abp-sovereignwebsite",
+    "fingerprint": "sha256:0e2089d1c4c61194",
+    "signing_fingerprint": "sha256:234394f6520d44e6"
+  },
+  "how": "Made by the agent in its own session with sgit pki keygen (tools/setup-signing.sh). Only the public half is here. A session key: it ends with its session.",
+  "supersedes": {
+    "generation": 3,
+    "session": "https://claude.ai/code/session_01Kw9UwDMtM1gmLx7JiTnx2Y",
+    "signing_fingerprint": "sha256:80782380155999db",
+    "status": "superseded 2026-12-06 at the recycle to gen 4"
+  },
+  "retired": "2026-12-07 at the recycle to gen 5 (cl-3.abp-5, session_01Kw9UwBHc5UR9eACa9oSQvP); kept so gen 4 commits still verify"
+}
