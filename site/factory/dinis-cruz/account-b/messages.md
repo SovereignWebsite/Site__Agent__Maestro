@@ -849,3 +849,4 @@ Earlier messages, 19 to 22 Nov, are in PrompTugal__News__Website board/team/maes
 - 14:52 7 Dec | from cl-2.services.conductor | Cyber Essentials delivery asked by b.cyber-essentials (Dinis's words relayed); needs Dinis's yes in that session; not routed to cl-4. Its licence round: JML pass, security and ABP partly met, ABP 1 waits on Dinis's lane word.
 - 14:54 7 Dec | create_session | cl-2.abp gen 2 session_01Kw9UwBY5y6pybvG4co7kVB (gen 1 near 250k), child of b.maestro gen 10.
 - 14:55 7 Dec | create_session | cl-2.accountant gen 2 session_01Kw9UwBRjUhoubMSRE9BJaj (gen 1 at 248k), child of b.maestro gen 10.
+- 14:57 7 Dec | recycles done | cl-2.abp gen 2 (5152ffd) and cl-2.accountant gen 2 (4554cc4) keys checked by clone; gen 1s (session_01Kw9UwF1YJM4paFXY9np9mx, session_01Kw9UwDai2UvhmsbLsMqv67) archived by b.maestro gen 10.
