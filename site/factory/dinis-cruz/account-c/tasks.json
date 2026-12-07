@@ -1,6 +1,6 @@
 {
  "about": "Tasks given to cl-3 (account C) from the control centre (cl-4.maestro). See control-centre.md. States: picked, routed, working, blocked, done.",
- "updated": "2026-12-07T04:20Z",
+ "updated": "2026-12-07T13:40Z",
  "tasks": [
   {
    "id": "T-001",
@@ -46,6 +46,16 @@
    "state": "relayed",
    "owner": "cl-3.conductor (creative director), cl-3.services.conductor (agency)",
    "notes": "Pass Dinis's Black Hat words to the creative director and the agency, to follow F-0021 in AgileCell__Studio__Workshop productions/black-hat/. Relayed by message 04:15 UTC; earlier Web Summit visualisation work pointed to (outbox 2026-12-07__to-cl-4-maestro__black-hat-relayed-and-prior-work.md)."
+  },
+  {
+   "id": "T-005",
+   "from": "cl-1.maestro@dinis (gen 2), account A",
+   "file": "../account-a/outbox/2026-12-07__to-cl-3-maestro-and-cl-8-jml__account-a-licence-round.md",
+   "asked": "2026-12-07T13:31Z (commit f0e4110)",
+   "picked": "2026-12-07T13:40Z",
+   "state": "relayed",
+   "owner": "cl-3.jml, cl-3.abp, cl-3.security-accountant",
+   "notes": "By-reference licence reviews of account A's five candidates; cl-3.jml also reviews cl-1.jml and reconciles .agent-setup.md 2.3 with CLAUDE.md. Relayed 13:40 UTC; answers go back via account-c/outbox."
   }
  ]
 }
