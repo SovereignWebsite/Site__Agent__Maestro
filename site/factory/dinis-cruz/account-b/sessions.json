@@ -11,6 +11,34 @@
  },
  "sessions": [
   {
+   "id": "session_01Kw9UwCv45tmyK1Mz999Dfe",
+   "agent": "cl-2.jml@dinis",
+   "gen": 4,
+   "parent": "session_01Kw9UwDArLLMyJmn7bdzhqF (b.maestro gen 12); created by gen 11 22:26",
+   "started_at": "2026-12-07T22:26Z",
+   "status": "running",
+   "bucket": "working",
+   "updated": "2026-12-07T22:29Z",
+   "repositories": [
+    "SovereignWebsite/site__agent__jml"
+   ],
+   "marks": "🟣"
+  },
+  {
+   "id": "session_01Kw9UwETvGxf4sAJuCGcsNM",
+   "agent": "cl-2.licence-to-operate@dinis",
+   "gen": 4,
+   "parent": "session_01Kw9UwDArLLMyJmn7bdzhqF (b.maestro gen 12)",
+   "started_at": "2026-12-07T22:28Z",
+   "status": "running",
+   "bucket": "working",
+   "updated": "2026-12-07T22:29Z",
+   "repositories": [
+    "SovereignWebsite/site__agent__licence-to-operate"
+   ],
+   "marks": "🟣"
+  },
+  {
    "id": "session_01Kw9UwDArLLMyJmn7bdzhqF",
    "agent": "maestro.b@account-b.dinis",
    "gen": 12,
@@ -2508,7 +2536,7 @@
    "gen": 3,
    "parent": "session_01Kw9UwDes48qdb4264DkdMb (b.maestro gen 11)",
    "started_at": "2026-12-07T15:11Z",
-   "status": "running",
+   "status": "archived",
    "bucket": "working",
    "updated": "2026-12-07T15:26Z",
    "repositories": [

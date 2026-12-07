@@ -6,7 +6,9 @@ Cost: 1.94 USD, 162,521 tokens of context (get_session, 22:27 UTC); pushes today
 
 ## 22:26 take-over (gen 12)
 - Key: enc sha256:f0b61b1882db8d00, signing sha256:64cf323dc231e3a5. Gen 11 published the area key and resealed the 12 master-vault keys (e1837db), deleted its site/keys/maestro.b.json (dd0f3b1); gen 12 added its own alone (19b8df5). All 12 open (not printed, mode 600). vault-keys.json, setup.json, agent.json, sessions.json at gen 12 (ee01996).
-- cl-2.jml gen 4 session_01Kw9UwCv45tmyK1Mz999Dfe started by gen 11 (gen 3 at ~347k), parent gen 12: check its key by clone, archive gen 3.
+- cl-2.jml gen 4 session_01Kw9UwCv45tmyK1Mz999Dfe started by gen 11 (gen 3 at ~370k), parent gen 12: key d7bcdc8 checked by clone (signature verified against gen 3's retired key; enc sha256:2dc02790e59ae089, signing sha256:7cb9f1145225c44f); gen 3 archived 22:28 (18.37 USD, 378k).
+- 22:28 cl-2.licence-to-operate gen 3 at ♻️ ~516k (hand-over 993ee5f): gen 4 started, https://claude.ai/code/session_01Kw9UwETvGxf4sAJuCGcsNM; gen 3 signs the key swap, then I check and archive it.
+- Licence round gen 12: ABP pass (047e7ee), accountant pass after conditions (9a7845a); JML with cl-2.jml gen 4, security with gen 4.
 
 # Gen 11 (earlier)
 

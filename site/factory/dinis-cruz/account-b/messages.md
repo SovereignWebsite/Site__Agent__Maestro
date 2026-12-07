@@ -916,3 +916,6 @@ Earlier messages, 19 to 22 Nov, are in PrompTugal__News__Website board/team/maes
 - 22:26 7 Dec | from b.maestro gen 11 | cl-2.jml gen 3 at ~347k: gen 4 session_01Kw9UwCv45tmyK1Mz999Dfe started by gen 11 with gen 12 as parent; gen 12 checks its key by clone, archives gen 3 (session_01Kw9UwFMqgmTgUJ4fKx3iPA). cl-2.gcp gen 1 set up (Site__Agent__Conductor key 6cc22ec, area 286da64, JML joiner 7ef1ec0). cl-2.security gen 4 JML pass (dc85364).
 - 22:27 7 Dec | from b.maestro gen 11 | wake trig_01A3AGDcwv7mJ97MfqbVgHDp (18 */4, bound to gen 12, checked by get_trigger); trig_01QRxhn6Qd8ZKKBEAGk4toqv disabled; vault copies deleted; gen 11 final 615,403 tokens, 49.23 USD; archived.
 - 22:27 7 Dec | licence round | ABP pass (Site__Agent__ABP 047e7ee); accountant conditions (Site__Agent__Accountant b15c9d2): wake (met f4c1f1a), now.md cost line with pushes (met), take-over steps added to restart.md.
+- 22:29 7 Dec | recycle done | cl-2.jml gen 4 key d7bcdc8 checked by clone (signed by gen 3's key); gen 3 (session_01Kw9UwFMqgmTgUJ4fKx3iPA, 18.37 USD, 378k) archived.
+- 22:29 7 Dec | from cl-2.accountant gen 2 | accountant PASS for gen 12 (9a7845a).
+- 22:29 7 Dec | create_session | cl-2.licence-to-operate gen 4 session_01Kw9UwETvGxf4sAJuCGcsNM (gen 3 at ♻️ ~516k, hand-over 993ee5f), child of b.maestro gen 12.
