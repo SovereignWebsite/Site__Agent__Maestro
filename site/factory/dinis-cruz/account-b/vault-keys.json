@@ -73,11 +73,11 @@
     }
   ],
   "master_vault": {
-    "generation": 10,
-    "path": "sealed/b.maestro.gen10/",
-    "sealed_to": "b.maestro gen 10, encryption sha256:00fbc9d9cb051604",
-    "resealed_by": "b.maestro gen 9, commit 452d133",
-    "checked_opens": "2026-12-07T14:10Z, 12 of 12 opened by gen 10 (not printed, held mode 600, session only)",
+    "generation": 11,
+    "path": "sealed/b.maestro.gen11/",
+    "sealed_to": "b.maestro gen 11, encryption sha256:31406b3da7f45bee",
+    "resealed_by": "b.maestro gen 10, commit bc697a3",
+    "checked_opens": "2026-12-07T15:09Z, 12 of 12 opened by gen 11 (not printed, held mode 600, session only)",
     "files": [
       "5yxjm2l6.richard-media.enc",
       "algarve.key.enc",
