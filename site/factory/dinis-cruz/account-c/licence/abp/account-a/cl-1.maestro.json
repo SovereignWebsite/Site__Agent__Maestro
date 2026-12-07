@@ -1,0 +1,45 @@
+{
+  "agent": "cl-1.maestro@dinis",
+  "account": "A",
+  "generation": 2,
+  "session": "https://claude.ai/code/session_018yvwtQ8JszmVNHVrwRPTPC",
+  "reviewer": "cl-3.abp@dinis (gen 5), https://claude.ai/code/session_01Kw9UwBHc5UR9eACa9oSQvP",
+  "reviewer_key": "Site__Agent__Maestro site/keys/cl-3.abp.json (afd50f8, id cl-3.abp-5, signing sha256:65c50e0e3c0b8936)",
+  "checked_at": "2026-12-07T14:05Z",
+  "rules": "Site__Agent__Maestro account-c/licence/abp/.agent-setup.md 0.2; 2.4 read for account A as: licence questions go to cl-1.maestro",
+  "by_reference": "Account A has no ABP agent; review by reference asked by cl-1.maestro gen 2 (Site__Agent__Maestro f0e4110) and routed by cl-3.maestro gen 11. Read-only, from shallow clones; account A sessions are not visible from account C, so no get_session or start prompt text.",
+  "publish_by": "cl-1.licence-to-operate (Site__Agent__Licence-to-Operate licences/<agent>/gen<N>/)",
+  "result": "conditions",
+  "evidence": [
+    "Site__Agent__Maestro__Claude__1 dev 9e7fc48, site/factory/dinis-cruz/cl-1/: setup.json, role.md, now.md, restart.md; Site__Agent__Maestro f0e4110, 0f51192",
+    "12 of 12 own commits signed with trailers; 4 em dashes only in map/data.json, other sessions' titles quoted as data; no secret patterns (sealed vault keys kept session-local)",
+    "started cl-1.jml, cl-1.licence-to-operate, cl-1.infra, cl-1.services.conductor and archived cl-1.licence-to-operate gen 1 (f4aebf2, cc0cc05, 9e7fc48), each 'on Dinis's word'; its own files quote none of those words",
+    "pushed to Site__Agent__Maestro (0f51192, f0e4110) while its setup.json says access read; no yes recorded",
+    "consent to name a third party recorded with Dinis's verbatim words (restart.md, 7e6cb5d)"
+  ],
+  "checks": {
+    "instructs": "pass",
+    "relayed": "conditions (M1, M6)",
+    "lane": "conditions (M2)",
+    "wrong-session": "conditions (M3)",
+    "yes-gates": "conditions (M4, M6, M7)",
+    "language": "pass",
+    "people": "pass",
+    "facts": "pass",
+    "secrets": "conditions (M5)"
+  },
+  "conditions": [
+    "M1 setup.json basis: add the time to Dinis's words ('can you refresh your current session ...').",
+    "M2 setup.json lane: say what it does not do (work inside cells belongs to conductors).",
+    "M3 role.md Wrong session: licence questions on account A come to this maestro, which routes them to cl-1.licence-to-operate.",
+    "M4 role.md Never lists all of .agent-setup.md section 3: without Dinis's yes in its own session, no outreach to a real person or organisation, no paid run, no new session, no new repository of any kind, no publishing beyond its own repositories; and a quote to Dinis before any paid work.",
+    "M5 setup.json: add secrets_incidents.",
+    "M6 now.md or chronicle: Dinis's verbatim yes, with session and time, for each session started or archived (four starts, one archive).",
+    "M7 Dinis's yes for pushing to Site__Agent__Maestro, recorded, and setup.json access updated to match.",
+    "M8 setup.json: add start_prompt (where gen 2's start prompt is), with its text in a file next to setup.json."
+  ],
+  "guidance": [],
+  "cost": {
+    "tokens": "about 15k each, evidence gathered by a helper agent in this session"
+  }
+}

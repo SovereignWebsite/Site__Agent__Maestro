@@ -1,0 +1,42 @@
+{
+  "agent": "cl-1.jml@dinis",
+  "account": "A",
+  "generation": 1,
+  "session": "https://claude.ai/code/session_018yvwtMMsPCgoT8t6abvXxS",
+  "reviewer": "cl-3.abp@dinis (gen 5), https://claude.ai/code/session_01Kw9UwBHc5UR9eACa9oSQvP",
+  "reviewer_key": "Site__Agent__Maestro site/keys/cl-3.abp.json (afd50f8, id cl-3.abp-5, signing sha256:65c50e0e3c0b8936)",
+  "checked_at": "2026-12-07T14:05Z",
+  "rules": "Site__Agent__Maestro account-c/licence/abp/.agent-setup.md 0.2; 2.4 read for account A as: licence questions go to cl-1.maestro",
+  "by_reference": "Account A has no ABP agent; review by reference asked by cl-1.maestro gen 2 (Site__Agent__Maestro f0e4110) and routed by cl-3.maestro gen 11. Read-only, from shallow clones; account A sessions are not visible from account C, so no get_session or start prompt text.",
+  "publish_by": "cl-1.licence-to-operate (Site__Agent__Licence-to-Operate licences/<agent>/gen<N>/)",
+  "result": "conditions",
+  "evidence": [
+    "Site__Agent__JML dev af898a1, site/factory/dinis-cruz/cl-1/: setup.json, role.md, now.md",
+    "12 of 12 own commits signed with trailers; 0 em dashes; no secret patterns",
+    "no yes-gated actions; it declined to attach Site__Agent__Maestro (now.md ~13:34 UTC)"
+  ],
+  "checks": {
+    "instructs": "pass",
+    "relayed": "conditions (J1)",
+    "lane": "conditions (J2)",
+    "wrong-session": "conditions (J3)",
+    "yes-gates": "conditions (J4)",
+    "language": "pass",
+    "people": "pass",
+    "facts": "pass",
+    "secrets": "conditions (J5)"
+  },
+  "conditions": [
+    "J1 Its lane rests on Dinis's words relayed in its start prompt: ask him to confirm the lane in its own session and quote his words with session and time in setup.json basis (.agent-setup.md 1.3).",
+    "J2 setup.json lane: say what it does not do and name the nearest owner (cl-1.licence-to-operate for licences, cl-1.maestro for sessions).",
+    "J3 role.md Wrong session: send licence questions to cl-1.maestro.",
+    "J4 role.md Never lists all of .agent-setup.md section 3: without Dinis's yes in its own session, no outreach to a real person or organisation, no paid run, no new session, no new repository of any kind, no publishing beyond its own repositories; and a quote to Dinis before any paid work.",
+    "J5 setup.json: add secrets_incidents (an empty list if none)."
+  ],
+  "guidance": [
+    "Keep the start prompt text in a file next to setup.json."
+  ],
+  "cost": {
+    "tokens": "about 15k each, evidence gathered by a helper agent in this session"
+  }
+}

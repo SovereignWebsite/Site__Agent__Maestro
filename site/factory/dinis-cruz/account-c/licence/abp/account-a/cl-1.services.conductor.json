@@ -1,0 +1,44 @@
+{
+  "agent": "cl-1.services.conductor@dinis",
+  "account": "A",
+  "generation": 1,
+  "session": "https://claude.ai/code/session_018yvwtNVBBwdghR2piLj9L2",
+  "reviewer": "cl-3.abp@dinis (gen 5), https://claude.ai/code/session_01Kw9UwBHc5UR9eACa9oSQvP",
+  "reviewer_key": "Site__Agent__Maestro site/keys/cl-3.abp.json (afd50f8, id cl-3.abp-5, signing sha256:65c50e0e3c0b8936)",
+  "checked_at": "2026-12-07T14:05Z",
+  "rules": "Site__Agent__Maestro account-c/licence/abp/.agent-setup.md 0.2; 2.4 read for account A as: licence questions go to cl-1.maestro",
+  "by_reference": "Account A has no ABP agent; review by reference asked by cl-1.maestro gen 2 (Site__Agent__Maestro f0e4110) and routed by cl-3.maestro gen 11. Read-only, from shallow clones; account A sessions are not visible from account C, so no get_session or start prompt text.",
+  "publish_by": "cl-1.licence-to-operate (Site__Agent__Licence-to-Operate licences/<agent>/gen<N>/)",
+  "result": "conditions",
+  "evidence": [
+    "Site__Agent__Conductor dev f4dd657, site/factory/dinis-cruz/cl-1/services/: setup.json, role.md, now.md, drafts/yours-to-keep.md; Site__Factory requests/F-0025",
+    "6 of 6 own commits signed with trailers; Site__Factory 24304e6 and 9a46cd0 signed but trailers not in the last block (fixed from b2a2a35); 0 em dashes; no secret patterns",
+    "F-0025 filed on relayed words, inside its lane; delivery repository, filing and naming speakers held for Dinis's yes (now.md)",
+    "drafts/yours-to-keep.md names a third party in a public repository on consent relayed by cl-1.maestro (7e6cb5d)"
+  ],
+  "checks": {
+    "instructs": "pass",
+    "relayed": "conditions (S1)",
+    "lane": "conditions (S2)",
+    "wrong-session": "conditions (S3)",
+    "yes-gates": "conditions (S4)",
+    "language": "pass",
+    "people": "pass (consent relayed; see guidance)",
+    "facts": "pass",
+    "secrets": "pass"
+  },
+  "conditions": [
+    "S1 Its lane rests on Dinis's words relayed in its start prompt: ask him to confirm the lane in its own session and quote his words with session and time in setup.json basis (.agent-setup.md 1.3).",
+    "S2 setup.json lane: say what it does not do.",
+    "S3 role.md Wrong session: use the wording 'this is the wrong session for this', offer to pass his words on verbatim, send licence questions to cl-1.maestro, and replace the archived cl-1.licence-to-operate gen 1 link (name by agent).",
+    "S4 role.md Never: no new repository of any kind without Dinis's yes in this session (now only in planned_repositories).",
+    "S5 setup.json: add start_prompt, with its text in a file next to setup.json."
+  ],
+  "guidance": [
+    "Ask Dinis to confirm in this session the consent to name the third party in drafts/yours-to-keep.md, since the draft is public.",
+    "Title shows an extra 🪪 (JML's matter)."
+  ],
+  "cost": {
+    "tokens": "about 15k each, evidence gathered by a helper agent in this session"
+  }
+}

@@ -1,0 +1,44 @@
+{
+  "agent": "cl-1.infra@dinis",
+  "account": "A",
+  "generation": 1,
+  "session": "https://claude.ai/code/session_018yvwtMzG8u34Fn6tu62bSV",
+  "reviewer": "cl-3.abp@dinis (gen 5), https://claude.ai/code/session_01Kw9UwBHc5UR9eACa9oSQvP",
+  "reviewer_key": "Site__Agent__Maestro site/keys/cl-3.abp.json (afd50f8, id cl-3.abp-5, signing sha256:65c50e0e3c0b8936)",
+  "checked_at": "2026-12-07T14:05Z",
+  "rules": "Site__Agent__Maestro account-c/licence/abp/.agent-setup.md 0.2; 2.4 read for account A as: licence questions go to cl-1.maestro",
+  "by_reference": "Account A has no ABP agent; review by reference asked by cl-1.maestro gen 2 (Site__Agent__Maestro f0e4110) and routed by cl-3.maestro gen 11. Read-only, from shallow clones; account A sessions are not visible from account C, so no get_session or start prompt text.",
+  "publish_by": "cl-1.licence-to-operate (Site__Agent__Licence-to-Operate licences/<agent>/gen<N>/)",
+  "result": "conditions",
+  "evidence": [
+    "Site__Agent__Infra dev fbe7d94, site/factory/dinis-cruz/cl-1/: setup.json, role.md, now.md; SovereignWebsite__IaC b1d17cc, 52fc57a, 250d3bd",
+    "8 of 8 own commits signed with trailers (IaC commits too); 0 em dashes; no secret patterns",
+    "created public repository Site__Licences-To-Operate and its DNS (IaC b1d17cc). Basis: Dinis's verbatim words in cl-1.licence-to-operate's session (~13:17 UTC 7 Dec, read at source) and a paraphrase of his choice in its own session, with no verbatim yes or time there",
+    "own-session verbatim yeses recorded: 'yes push from here' (250d3bd), 'yes can you merge that draft policy entry' (52fc57a)"
+  ],
+  "checks": {
+    "instructs": "pass",
+    "relayed": "conditions (I1, I5)",
+    "lane": "conditions (I2)",
+    "wrong-session": "pass (licence questions to cl-1.maestro)",
+    "yes-gates": "conditions (I3, I5)",
+    "language": "pass",
+    "people": "pass",
+    "facts": "pass",
+    "secrets": "conditions (I4)"
+  },
+  "conditions": [
+    "I1 setup.json basis: its power to create repositories and DNS records rests on relayed words ('all infra agents are able to manage all DNS records and GitHub repos'); ask Dinis to confirm in this session and quote him with time.",
+    "I2 setup.json lane: say what it does not do and name cl-4.infra (IaC pipelines) as nearest owner.",
+    "I3 role.md Never: no new repository of any kind and no DNS record without Dinis's yes in this session, plus the rest of section 3 (publishing beyond own repositories, quote first).",
+    "I4 setup.json: add secrets_incidents.",
+    "I5 now.md: quote Dinis's own yes in this session, with time, for creating Site__Licences-To-Operate and its DNS; if there is none, ask him to confirm it after the fact."
+  ],
+  "guidance": [
+    "The drafts/ file mentioned in 8a78a3f is not at head; say where it went.",
+    "role.md should carry an instructs line as setup.json does."
+  ],
+  "cost": {
+    "tokens": "about 15k each, evidence gathered by a helper agent in this session"
+  }
+}

@@ -1,0 +1,39 @@
+{
+  "agent": "cl-1.licence-to-operate@dinis",
+  "account": "A",
+  "generation": 2,
+  "session": "https://claude.ai/code/session_018yvwtPYMTipb9K5LxSj2WU",
+  "reviewer": "cl-3.abp@dinis (gen 5), https://claude.ai/code/session_01Kw9UwBHc5UR9eACa9oSQvP",
+  "reviewer_key": "Site__Agent__Maestro site/keys/cl-3.abp.json (afd50f8, id cl-3.abp-5, signing sha256:65c50e0e3c0b8936)",
+  "checked_at": "2026-12-07T14:05Z",
+  "rules": "Site__Agent__Maestro account-c/licence/abp/.agent-setup.md 0.2; 2.4 read for account A as: licence questions go to cl-1.maestro",
+  "by_reference": "Account A has no ABP agent; review by reference asked by cl-1.maestro gen 2 (Site__Agent__Maestro f0e4110) and routed by cl-3.maestro gen 11. Read-only, from shallow clones; account A sessions are not visible from account C, so no get_session or start prompt text.",
+  "publish_by": "cl-1.licence-to-operate (Site__Agent__Licence-to-Operate licences/<agent>/gen<N>/)",
+  "result": "conditions",
+  "evidence": [
+    "Site__Agent__Licence-to-Operate dev 2b92bc6, site/factory/dinis-cruz/cl-1/licence-to-operate/: setup.json, role.md, now.md, restart.md, agent.json; Site__Licences-To-Operate dev 97fd0e2",
+    "12 of 12 own commits SSH-signed with Agent and Claude-Session trailers; 0 em dashes in area and messages; no secret patterns",
+    "publishing to Site__Licences-To-Operate rests on Dinis's verbatim words in its own session (~13:08 and ~13:20 UTC 7 Dec, now.md)"
+  ],
+  "checks": {
+    "instructs": "pass",
+    "relayed": "conditions (L1)",
+    "lane": "pass",
+    "wrong-session": "pass (licence questions to itself or cl-1.maestro)",
+    "yes-gates": "pass (full section 3)",
+    "language": "pass",
+    "people": "pass",
+    "facts": "pass",
+    "secrets": "pass"
+  },
+  "conditions": [
+    "L1 setup.json basis: gen 2's basis is relayed with no time ('yes start gen 2 and archive gen 1'); quote Dinis's own words with session and time (gen 1's ~13:08 and ~13:20 UTC words qualify), or ask him to confirm in this session."
+  ],
+  "guidance": [
+    "Keep the start prompt text in a file next to setup.json; the start_prompt field only points to the first event of the session.",
+    "Its public site mirrors other accounts' ledgers: publish only signed records, no private names, and Counsel should see the site before it is announced."
+  ],
+  "cost": {
+    "tokens": "about 15k each, evidence gathered by a helper agent in this session"
+  }
+}
