@@ -15,6 +15,8 @@ Key: site/keys/cl-3.abp.json, id cl-3.abp-6, signing sha256:62c661e47af6597a (pu
 - instagram.c gen 2 (session_01Kw9UwB7YbTd4egUeGNpR1B): review once its files are pushed.
 - cl-3.crm.design-agencies: re-check when it reports fixes.
 
+♻️ Recycling: ~235k at ~16:28 UTC 7 Dec; hand-over in restart.md (gen 6 to gen 7); cl-3.maestro gen 12 to start gen 7.
+
 # Gen 5 (history)
 
 
