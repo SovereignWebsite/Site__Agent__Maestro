@@ -791,3 +791,4 @@ Earlier messages, 19 to 22 Nov, are in PrompTugal__News__Website board/team/maes
 - 03:35 6 Dec | to cl-4.maestro gen 3 | outbox | Factory debrief at Dinis's word (cl-2 at 98%): management of the Factory and the Site__Delivery repositories continue on cl-4. Direct message not reachable (other account).
 - 00:15 7 Dec | to cl-3.maestro | outbox | Suno shared queue: suno.b not running (B wound down), ef0qj1ju private; reset wake, wakes back to 18 */4.
 - 04:20 7 Dec | recycle | gen 7 at ~316k: hand-over in restart.md; starting gen 8 (depth 8 of 8: gen 9 needs Dinis).
+- 04:21 7 Dec | create_session | b.maestro gen 8, session_01Kw9UwBLaAkyhiYEymyyF1i (Opus; hand-over 9ab9cbf). Gen 7 reseals the 12 master-vault keys and moves the wake once gen 8 publishes its key.
