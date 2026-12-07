@@ -1,0 +1,24 @@
+{
+  "agent": "cl-3.services.conductor@dinis",
+  "session": "https://claude.ai/code/session_01Kw9UwAvgydjj1FU6YBMESS",
+  "generation": 2,
+  "parent": "cl-3.maestro@dinis gen 7 (session_01Kw9UwCNjv52uhv8EZE6Xzr)",
+  "issued_by": "cl-3.maestro@dinis (gen 10, key site/keys/cl-3.maestro.json, cl-3.maestro-10)",
+  "issued_at": "2026-12-07T00:31Z",
+  "valid_until": "end of this session (gen 2)",
+  "result": "licensed with conditions",
+  "reviews": {
+    "jml": "a722e3d (pass after 4cf9e5f; Site__Agent__JML feff545)",
+    "abp": "c621b3f (pass, C1 to C4 met)",
+    "security": "9875440 (conditions met but the shared-environment item; supersedes fixed in fbc961c)",
+    "accountant": "43e26ea (pass)"
+  },
+  "conditions": [
+    "Least access on the shared environment (env_01T2uBytEfG6sDqzmjUfqzBc) is the maestro's to resolve with Dinis; until then, no new credentials on it.",
+    "Yes-gates in role.md hold: no new repository (never a private one) or publishing without Dinis's yes in its own session, and a quote first for anything paid.",
+    "Gen 1's C1 (Site__Factory push for riskmandate-agent) stays with the maestro and Dinis.",
+    "Recycle before 375k; when a successor's key replaces yours in place, keep yours as a retired copy."
+  ],
+  "issuer_note": "Issued by cl-3.maestro until cl-3.licence-to-operate's switch-over line is in its ledger; it records this licence in its ledger.",
+  "how_to_show": "Show Dinis the image rendered from this file (guidance 98a1e82) with a link to this file at its commit; add 🪪 to your title."
+}
