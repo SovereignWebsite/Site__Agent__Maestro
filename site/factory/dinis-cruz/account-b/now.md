@@ -2,6 +2,10 @@
 
 Gen 7 (https://claude.ai/code/session_01Kw9UwAvbmUyaCFGdmdG3x3) took over from gen 6 (session_01Kw9UwE59JozBog58T6LHpx) at 12:20 UTC, under the no-auto-compaction rule.
 
+## 00:10 7 Dec: reset wake
+- Weekly limit reset; wake trig_01LJh1yNc2Ms4PCvv4pzVJfm back to 18 */4. Context ~225k; lineage depth 7 of 8.
+- cl-3 (gen 9 since 23:57Z 6 Dec) asked B's suno.b to take jobs from a shared Suno queue (Site__Agent__Suno site/queue/): answered in outbox/2026-12-07__to-cl-3-maestro__suno-shared-queue.md (suno.b not running; ef0qj1ju is private, not shared).
+
 ## 03:35 6 Dec: Factory debrief for cl-4
 - Dinis (~03:30Z, this session): cl-2 at 98%; continue the Factory and the separate delivery repositories on cl-4. Debrief in outbox/2026-12-06__to-cl-4-maestro__factory-debrief.md (Site__Factory read by shallow clone, 1b35326).
 
