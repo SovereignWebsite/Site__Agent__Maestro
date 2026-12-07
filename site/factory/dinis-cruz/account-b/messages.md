@@ -845,3 +845,4 @@ Earlier messages, 19 to 22 Nov, are in PrompTugal__News__Website board/team/maes
 - 14:15 7 Dec | from cl-2.licence-to-operate | licence issued to b.maestro gen 10 (Site__Agent__Licence-to-Operate 5729c45); gen 9's expired (447afdd).
 - 14:46 7 Dec | from Dinis | this session | "do you also have a license to operate?": yes, licence 5729c45, four reviews, conditions.
 - 14:49 7 Dec | create_session | cl-2.licence-to-operate gen 2 session_01Kw9UwEjqjFAs2bvME1iVpR (gen 1 at ♻️ 287k); cl-2.jml gen 2 session_01Kw9UwFA8UPdowpbws3t7d3 (gen 1 at ♻️ 228k; candidate cl-2.aws.dev). Both children of b.maestro gen 10.
+- 14:51 7 Dec | recycles done | cl-2.jml gen 2 (20b080c) and cl-2.licence-to-operate gen 2 (f8934f4) keys checked by clone; both gen 1s (session_01Kw9UwCjAjjjDmN9DYymL1u, session_01Kw9UwEBQLuKRq4bXWMM55d) archived by b.maestro gen 10.
