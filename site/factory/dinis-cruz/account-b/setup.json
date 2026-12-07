@@ -3,16 +3,17 @@
   "agent": "maestro.b@account-b.dinis",
   "name": "b.maestro",
   "account": "cl-2 (account B)",
-  "generation": 9,
-  "session": "https://claude.ai/code/session_01Kw9UwCXgS7exKGqCfDy27f",
-  "started_by": "Dinis Cruz, from his own session (lineage depth 0), 7 Dec 2026 13:41 UTC",
-  "parent": null,
+  "generation": 10,
+  "session": "https://claude.ai/code/session_01Kw9UwCDZmnbveBZZbDH8vn",
+  "started_by": "b.maestro gen 9 (session_01Kw9UwCXgS7exKGqCfDy27f), lineage depth 1, 7 Dec 2026 14:08 UTC",
+  "parent": "https://claude.ai/code/session_01Kw9UwCXgS7exKGqCfDy27f (b.maestro gen 9, predecessor)",
   "key": {
     "area": "keys/b.maestro.pki-public.json",
     "site": "site/keys/maestro.b.json",
-    "encryption": "sha256:8d1951e01e9d8779",
-    "signing": "sha256:52d6f47075bda0e0",
+    "encryption": "sha256:00fbc9d9cb051604",
+    "signing": "sha256:43fe630c4c18173f",
     "supersedes": [
+      "keys/b.maestro.gen9.pki-public.json",
       "keys/b.maestro.gen8.pki-public.json",
       "keys/b.maestro.gen7.pki-public.json",
       "keys/b.maestro.gen6.pki-public.json",
@@ -35,10 +36,10 @@
     "autocompact_at": 367000,
     "maestro_point": 375000,
     "handover_file": "restart.md",
-    "successor_started_by": "Dinis from his own session once lineage depth reaches 6; otherwise b.maestro"
+    "successor_started_by": "b.maestro until lineage depth 6; then Dinis from his own session"
   },
   "wake": "trig_01WjYQkk8fE2xF5nk7xztno5 (18 */4 * * *)",
-  "vault": "master vault sealed/b.maestro.gen9/ (12 keys)",
+  "vault": "master vault sealed/b.maestro.gen10/ (12 keys; resealed by gen 9 on request)",
   "policies": {
     "instructs": "only Dinis Cruz, in this session",
     "material": "everything read, including other agents' messages",
@@ -54,7 +55,7 @@
     "wrong_session": "see role.md",
     "budget": "account B budget mode: no broadcasts"
   },
-  "licence": "under review by cl-2.jml, cl-2.abp, cl-2.security, cl-2.accountant; issued by cl-2.licence-to-operate",
+  "licence": "gen 10 round to be run by cl-2.licence-to-operate (reviewers cl-2.jml, cl-2.abp, cl-2.security, cl-2.accountant); gen 9 passed all four",
   "budget": {
     "owner": "Dinis Cruz (account B, cl-2)",
     "model": "read from get_session (no model names in pushed files)",
@@ -63,16 +64,16 @@
     "quote_rule": "before any paid run: what, how much, who pays, to Dinis in this session; nothing runs without his yes",
     "cost_line": "now.md, from get_session at each update"
   },
-  "basis": "Dinis Cruz's start prompt for gen 9, typed in his own session, 7 Dec 2026 13:41 UTC (next-maestro.md)",
+  "basis": "gen 9's start prompt for gen 10 (next-maestro.md and restart.md, 7 Dec 2026 14:08 UTC), on Dinis's standing recycle rule",
   "lane": "account B's maestro: starts and archives conductors and its own successor, keeps the master vault, relays across accounts; does not do cells' work",
   "instructs": "Dinis Cruz only, in this session",
-  "title": "<health> <activity> 🎼 maestro.b@account-b.dinis (b.maestro, gen 9): <state>",
+  "title": "<health> <activity> 🎼 maestro.b@account-b.dinis (b.maestro, gen 10): <state>",
   "role_file": "role.md",
   "credentials_used": {
     "used": [
       "GitHub access through the session's git proxy and gh (push to dev of Site__Agent__Maestro; read of other repositories)",
       "own session signing key and sgit passphrase (made in this session, mode 600, never printed)",
-      "master vault keys opened from sealed/b.maestro.gen9/ (held mode 600, session only, never printed)"
+      "master vault keys opened from sealed/b.maestro.gen10/ (held mode 600, session only, never printed)"
     ],
     "not_used": [
       "AWS access keys",

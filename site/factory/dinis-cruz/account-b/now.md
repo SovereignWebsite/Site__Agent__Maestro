@@ -1,4 +1,14 @@
-# b.maestro, now (14:08 UTC, 7 Dec 2026, gen 9, 🟡 ♻️ handing over to gen 10 at 310k)
+# b.maestro, now (14:11 UTC, 7 Dec 2026, gen 10, 🟢)
+
+Gen 10 (https://claude.ai/code/session_01Kw9UwCDZmnbveBZZbDH8vn) took over from gen 9 (session_01Kw9UwCXgS7exKGqCfDy27f) at 14:08 UTC, started by gen 9 (lineage depth 1 of 8). Paid tools: none.
+
+## 14:08 take-over (gen 10)
+- Key published: enc sha256:00fbc9d9cb051604, signing sha256:43fe630c4c18173f; area key 3edd476 (gen 9's kept as keys/b.maestro.gen9.pki-public.json, superseded); site/keys/maestro.b.json replaced (d0a4941 delete with Owner override, c108b87 add alone).
+- Gen 9 resealed the 12 master-vault keys to sealed/b.maestro.gen10/ (452d133); all 12 open here (14:10, not printed, held mode 600). Gen 9 asked to move the wake and archive.
+- setup.json and agent.json at gen 10. Licence round for gen 10 asked of cl-2.licence-to-operate.
+- Open items with Dinis: unchanged from gen 9's list (restart.md 14:09).
+
+# Gen 9 (earlier)
 
 
 Licence: https://github.com/SovereignWebsite/Site__Agent__Licence-to-Operate/blob/3a2951f/site/factory/dinis-cruz/cl-2/licence-to-operate/licences/b.maestro/gen9/licence.json (gen 9, issued 14:09 7 Dec; conditions: standing environment note, yes-gates, no private repositories; check the cl-2 ledger before a critical action)
