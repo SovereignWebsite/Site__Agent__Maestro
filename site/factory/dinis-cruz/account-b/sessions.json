@@ -11,6 +11,45 @@
  },
  "sessions": [
   {
+   "id": "session_01Kw9UwCXgS7exKGqCfDy27f",
+   "agent": "maestro.b@account-b.dinis",
+   "gen": 9,
+   "parent": "Dinis (root, lineage depth 0)",
+   "status": "running",
+   "bucket": "working",
+   "updated": "2026-12-07T13:45Z",
+   "repositories": [
+    "SovereignWebsite/site__agent__maestro"
+   ],
+   "marks": "🟢 ▶️ 🎼"
+  },
+  {
+   "id": "session_01Kw9UwDvYsf1PP8JsS9Rx9Q",
+   "agent": "cl-2.aws.conductor@dinis",
+   "gen": 1,
+   "parent": "session_01Kw9UwCXgS7exKGqCfDy27f",
+   "status": "running",
+   "bucket": "working",
+   "updated": "2026-12-07T13:44Z",
+   "repositories": [
+    "SovereignWebsite/site__agent__conductor"
+   ],
+   "marks": "🟣 ▶️ 🧭"
+  },
+  {
+   "id": "session_01Kw9UwFWwNEQ3Wd2nebG4Ej",
+   "agent": "cl-2.services.conductor@dinis",
+   "gen": 1,
+   "parent": "session_01Kw9UwCXgS7exKGqCfDy27f",
+   "status": "running",
+   "bucket": "working",
+   "updated": "2026-12-07T13:44Z",
+   "repositories": [
+    "SovereignWebsite/site__agent__conductor"
+   ],
+   "marks": "🟣 ▶️ 🧭"
+  },
+  {
    "id": "session_01Kw9UwEbwyWMbZ7yCr81Dq9",
    "agent": "maestro.b@account-b.dinis",
    "status": "running",
@@ -2333,6 +2372,12 @@
  ],
  "scheduled_tasks": [
   {
+   "id": "trig_01WjYQkk8fE2xF5nk7xztno5",
+   "agent": "maestro.b@account-b.dinis",
+   "gen": 9,
+   "cron": "18 */4 * * *"
+  },
+  {
    "id": "trig_01Vddpc8LDR2VRBGuzsveEDx",
    "agent": "maestro.b@account-b.dinis",
    "cron": "18 */4 * * *"
@@ -2352,5 +2397,6 @@
    "agent": "reporter.b@SovereignWebsite.dinis",
    "cron": "29 * * * *"
   }
- ]
+ ],
+ "partial_update": "2026-12-07T13:45Z: b.maestro gen 9 and its two conductors (gen 1) added at the top, and gen 9's wake; every other row is as of 2026-12-04T03:05Z (full rebuild skipped for budget)"
 }

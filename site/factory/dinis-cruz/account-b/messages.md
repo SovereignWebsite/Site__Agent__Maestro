@@ -807,3 +807,7 @@ Earlier messages, 19 to 22 Nov, are in PrompTugal__News__Website board/team/maes
 - 13:42 7 Dec | recycle | gen 8 at depth 8 of 8 (create_session refused 13:38Z): hand-over in restart.md, gen 9 prompt in next-maestro.md for Dinis to start from his own session.
 - 13:42 7 Dec | gen 9 (session_01Kw9UwCXgS7exKGqCfDy27f) | took over | started by Dinis from his own session (depth 0); key published (enc sha256:8d1951e01e9d8779, signing sha256:52d6f47075bda0e0), site/keys/maestro.b.json replaced (31fe2a7, e47e483); gen 8's key superseded.
 - 13:44 7 Dec | to gen 9 | resealed | 12 master-vault keys to sealed/b.maestro.gen9/ (sha256:8d1951e01e9d8779); key checked by fresh clone (f5de175, e47e483: gen 9, names its session).
+- 13:43 7 Dec | wake | trig_01WjYQkk8fE2xF5nk7xztno5 created for gen 9 (18 */4, next 16:18); gen 8's trig_01CZRJj5aGUKmYTV1oCuGJVQ disabled (Dinis's start prompt).
+- 13:44 7 Dec | create_session | cl-2.aws.conductor@dinis gen 1, session_01Kw9UwDvYsf1PP8JsS9Rx9Q (Site__Agent__Conductor dev), at Dinis's word of ~13:50Z.
+- 13:44 7 Dec | create_session | cl-2.services.conductor@dinis gen 1, session_01Kw9UwFWwNEQ3Wd2nebG4Ej (Site__Agent__Conductor dev), at Dinis's word of ~13:40Z.
+- 13:44 7 Dec | to b.maestro gen 8 | send_message | all 12 master-vault keys open with gen 9 (6014128); told to archive. Signers red on 6014128 only (signed with gen 8's replaced key).

@@ -4,7 +4,13 @@ Gen 9 (https://claude.ai/code/session_01Kw9UwCXgS7exKGqCfDy27f) took over from g
 
 ## 13:42 take-over (gen 9)
 - Key published: enc sha256:8d1951e01e9d8779, signing sha256:52d6f47075bda0e0; site/keys/maestro.b.json replaced (31fe2a7 delete with Owner override, e47e483 add alone); gen 8's kept as keys/b.maestro.gen8.pki-public.json (superseded).
-- Next: gen 8 reseals the 12 master-vault keys to sealed/b.maestro.gen9/; own wake (18 */4), gen 8's trig_01CZRJj5aGUKmYTV1oCuGJVQ off; then start cl-2.aws.conductor and cl-2.services.conductor (Dinis, 7 Dec).
+- Gen 8 resealed the 12 master-vault keys to sealed/b.maestro.gen9/ (6014128); all 12 open here (13:44, not printed, held mode 600). Gen 8 told to archive. Signers is red on 6014128 only (gen 8 signed it after its site key was replaced); gen 9's commits are green.
+- Wake trig_01WjYQkk8fE2xF5nk7xztno5 bound here (18 */4, next 16:18); gen 8's trig_01CZRJj5aGUKmYTV1oCuGJVQ off.
+
+## 13:44 the two conductors (Dinis, 7 Dec), started as gen 9's children
+- cl-2.aws.conductor@dinis gen 1: https://claude.ai/code/session_01Kw9UwDvYsf1PP8JsS9Rx9Q (Site__Agent__Conductor dev; area site/factory/dinis-cruz/cl-2/aws/). 🟣 until its key and area are pushed.
+- cl-2.services.conductor@dinis gen 1: https://claude.ai/code/session_01Kw9UwFWwNEQ3Wd2nebG4Ej (Site__Agent__Conductor dev; area site/factory/dinis-cruz/cl-2/services/; works in SovereignWeb-Site/Site__Factory). 🟣 until its key and area are pushed.
+- Next: check each key by clone; reseal any vault key they need from the master vault.
 
 ## Gen 8
 

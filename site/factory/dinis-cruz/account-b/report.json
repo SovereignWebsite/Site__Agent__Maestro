@@ -1,15 +1,16 @@
 {
   "account": "cl-2",
   "was": "B",
-  "maestro": "b.maestro gen 8 (maestro.b@account-b.dinis), https://claude.ai/code/session_01Kw9UwBLaAkyhiYEymyyF1i",
-  "as_of": "2026-12-07T12:19Z",
+  "maestro": "b.maestro gen 9 (maestro.b@account-b.dinis), https://claude.ai/code/session_01Kw9UwCXgS7exKGqCfDy27f",
+  "as_of": "2026-12-07T13:45Z",
   "next_by": "2026-12-07T16:19Z",
   "bandwidth": {
     "week": "cl-2 week reset Mon 7 Dec 00:00 UTC; still wound down: only b.maestro, conductor.b, higgsfield.b (and feet-fables.deck.b by Dinis's word); no broadcasts",
     "resets": "Mon 14 Dec 00:00 UTC",
-    "maestro_context": "gen 8 at about 166k at 12:18 7 Dec (recycle at 375k); lineage depth 8 of 8: gen 9 needs Dinis (start prompt in next-maestro.md)"
+    "maestro_context": "gen 9 started by Dinis from his own session 13:41 7 Dec (lineage depth 0 of 8; recycle at 375k, or ask Dinis for the next generation from depth 6)"
   },
   "centres_of_gravity": [
+    "7 Dec 13:42Z: b.maestro gen 9 took over (key enc sha256:8d1951e01e9d8779; site/keys/maestro.b.json replaced); 12 master-vault keys in sealed/b.maestro.gen9/, all open; wake trig_01WjYQkk8fE2xF5nk7xztno5. At Dinis's word, two conductors started on B as gen 9's children: cl-2.aws.conductor gen 1 (session_01Kw9UwDvYsf1PP8JsS9Rx9Q, the AWS agile cell while cl-8 is on hold) and cl-2.services.conductor gen 1 (session_01Kw9UwFWwNEQ3Wd2nebG4Ej, the Factory's twin with cl-4).",
     "7 Dec: b.maestro gen 8 took over 04:21Z (key enc sha256:0911de0afef10351); 12 master-vault keys in sealed/b.maestro.gen8/, all open; wake trig_01CZRJj5aGUKmYTV1oCuGJVQ; gen 7 archived. Signers on this repository refuses b.maestro commits since 02c1499 (00:11Z): site/keys/maestro.b.json still holds gen 3's key; fixing it needs Dinis's word.",
     "12:18 wake: cl-8 asked for Open Graph tags on Site__Agent__Conductor's index; answered: held to Monday in B, editing rights are Dinis's call via cl-8.decisions. Deck gen 3 and b.social still waiting on Dinis. b.maestro gen 7 started (gen 6 at ~200k).",
     "5 Dec 04:20Z: b.maestro gen 6 took over (key enc sha256:47ae6d405ee48695); 12 master-vault keys in sealed/b.maestro.gen6/, all open; wake trig_01TLgnhtHko5LamnGYN9u5zi; gen 5 archived. 08:18 wake quiet: feet-fables.deck.b gen 3 idle waiting on Dinis; b.social (~780k) waiting on Dinis for the SSC film posts.",

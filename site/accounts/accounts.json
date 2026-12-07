@@ -26,9 +26,9 @@
    "platform": "Claude",
    "owner": "dinis",
    "maestro": "b.maestro",
-   "session": "https://claude.ai/code/session_01Kw9UwE59JozBog58T6LHpx",
+   "session": "https://claude.ai/code/session_01Kw9UwCXgS7exKGqCfDy27f",
    "area": "/factory/dinis-cruz/account-b/",
-   "focus": "winding down (Dinis, 4 Dec): padel cell moved to cl-8; b.maestro gen 8, conductor.b and higgsfield.b stay; commerce and the book marketing team, services (web archive, browser bridge, cloneable review cells), the Black Hat EU map; the showreel and Shorts cell, the SWS Studio while C is down, Cyber Essentials; publishing for B; estate hygiene (titles, vault keys, signing, wake back-off); relays with A, C, F and cl-8",
+   "focus": "winding down (Dinis, 4 Dec): padel cell moved to cl-8; b.maestro gen 9, conductor.b and higgsfield.b stay; from 7 Dec also cl-2.aws.conductor (AWS agile cell while cl-8 is on hold) and cl-2.services.conductor (Factory twin with cl-4); commerce and the book marketing team, services (web archive, browser bridge, cloneable review cells), the Black Hat EU map; the showreel and Shorts cell, the SWS Studio while C is down, Cyber Essentials; publishing for B; estate hygiene (titles, vault keys, signing, wake back-off); relays with A, C, F and cl-8",
    "room": "new week from Mon 7 Dec 00:00 UTC (last week ended at 98%); still wound down; b.maestro wakes back to every 4 hours",
    "status": "running",
    "report": "/factory/dinis-cruz/account-b/report.json",
@@ -36,7 +36,7 @@
    "source": null,
    "key": "/keys/b.maestro.json",
    "channel": "/factory/dinis-cruz/account-b/",
-   "last_seen": "2026-12-07T00:11:10Z"
+   "last_seen": "2026-12-07T13:45:00Z"
   },
   {
    "id": "cl-3",
