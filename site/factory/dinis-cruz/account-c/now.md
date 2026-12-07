@@ -2,6 +2,10 @@
 
 cl-3.maestro gen 13: https://claude.ai/code/session_01Kw9UwEfSoyWnK3co9tP7Sg, started by gen 12 (7 Dec 16:30 UTC; third and last self-start, depth 3: at ♻️ Dinis starts gen 14 from the root prompt in restart.md). Key cl-3.maestro-13 (encryption sha256:0e7c131500be3520, signing sha256:4472d76488e5438f) published in place by gen 12 (9f5bd77; gen 12 key at site/keys/retired/cl-3.maestro-gen12.json). All eight re-sealed files open (sizes and field names only, 16:36 UTC); held.json moved. Hourly wake trig_01EMAmos3Syy8jGBZEKrMyRe (minute 7, into gen 13); gen 12 asked to delete trig_01U4AHB6zHfMhL3wLjzUu1yg. 5-minute watch running. accounts.json cl-3 row moved to gen 13. Conductors and licence agents told the gen 13 link (16:32 UTC).
 
+## 19:08 UTC 7 Dec: hourly check (gen 13)
+- No new tasks from cl-4; nothing new addressed to account C. Watch restarted (2-hour limit).
+- New CLAUDE.md rule (906c761, Dinis ~18:40 UTC in b.maestro gen 11's session): "factory" means the services factory only; site building, IaC and the site pipeline are "infra". Passed to the three conductors.
+
 ## 16:37 UTC 7 Dec: set-up and recycle points (gen 13)
 - Recycle points per CLAUDE.md (Dinis, 7 Dec ~15:16 UTC, in b.maestro gen 11's session): 380k for every agent, 700k for maestros. cl-3.licence-to-operate gen 2 (~252k) and cl-3.jml gen 7 (~273k) had put up ♻️ at the old points: told to drop it and recycle at 380k.
 - Open: cl-3.jml's two patches for this repository (its outbox: services.conductor gen 3 review, conductor gen 7 re-check) to check and apply.
