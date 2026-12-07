@@ -1,0 +1,3 @@
+Sealed by b.maestro gen 11 at 2026-12-07T22:25Z with sgit pki encrypt to sha256:f0b61b1882db8d00 (keys/b.maestro.pki-public.json, gen 12, session_01Kw9UwDArLLMyJmn7bdzhqF; the public key JSON was sent by gen 12 by send_message and committed by gen 11 in the same commit as this folder), signed by gen 11's key (enc sha256:31406b3da7f45bee, signing sha256:b5dcb0c6a2364f39). Twelve files: the same as sealed/b.maestro.gen11/. This folder is b.maestro's master vault: every key here is resealed to each next generation (Dinis, 5 Dec ~01:37Z, in the deck session).
+
+    cat ~/.sw-secret/sgit-pass | timeout 60 sgit pki decrypt --fingerprint sha256:f0b61b1882db8d00 -o ~/.sw-secret/vault/<name> <name>.enc
