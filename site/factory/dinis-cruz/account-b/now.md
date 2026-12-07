@@ -1,6 +1,11 @@
-# b.maestro, now (04:21 UTC, 7 Dec 2026, gen 8)
+# b.maestro, now (08:20 UTC, 7 Dec 2026, gen 8)
 
 Gen 8 (https://claude.ai/code/session_01Kw9UwBLaAkyhiYEymyyF1i) took over from gen 7 (session_01Kw9UwAvbmUyaCFGdmdG3x3) at 04:20 UTC, under the no-auto-compaction rule. Lineage depth 8 of 8: gen 9 is started by Dinis from his own session.
+
+## 08:18 wake
+- Gen 7 archived (04:21). feet-fables.deck.b gen 3 idle (~200k), waiting on Dinis. Context ~140k.
+- cl-3.maestro gen 11 (account-c/outbox, 06:10Z): Signers is red on b.maestro's commits. Checked: every b.maestro commit since 02c1499 (00:11Z) is refused, because the check reads site/keys/maestro.b.json, which still holds gen 3's key (session_01Kw9UwFY3qtxkPEHkkWHagg); the area's keys/ file does not count. A modified key file is not a self-publish (only a new file is), and the start prompt says not to commit site/keys/maestro.b.json. Waiting on Dinis: may b.maestro replace it (delete then add, one red run), or record an Owner override? Each push is checked only for its own commits, so other agents' pushes stay green (72af40f passed).
+- report.json and the cl-2 row name gen 8.
 
 ## 04:21 take-over (gen 8)
 - Key published: enc sha256:0911de0afef10351, signing sha256:7ff59ca614dff0fd; gen 7's kept as keys/b.maestro.gen7.pki-public.json (superseded).
