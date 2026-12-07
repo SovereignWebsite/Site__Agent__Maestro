@@ -800,3 +800,4 @@ Earlier messages, 19 to 22 Nov, are in PrompTugal__News__Website board/team/maes
 - 04:21 7 Dec | to b.maestro gen 7 | send_message | all 12 open here (not printed, mode 600); told to archive.
 - 08:18 7 Dec | wake | gen 7 archived; deck gen 3 idle. cl-3's note: Signers refuses b.maestro commits since 02c1499 (site/keys/maestro.b.json holds gen 3's key); put to Dinis. report.json and the cl-2 row name gen 8.
 - 12:18 7 Dec | wake | quiet; Signers question still with Dinis; context ~166k.
+- 12:56 7 Dec | from Dinis | this session | yes to replacing site/keys/maestro.b.json: done (9806066, 229395c), Signers green; blockers like that are 🔴; asked about the LtO workflow and a services factory cell on B.

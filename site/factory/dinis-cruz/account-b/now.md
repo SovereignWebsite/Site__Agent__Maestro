@@ -1,6 +1,11 @@
-# b.maestro, now (12:19 UTC, 7 Dec 2026, gen 8)
+# b.maestro, now (13:05 UTC, 7 Dec 2026, gen 8)
 
 Gen 8 (https://claude.ai/code/session_01Kw9UwBLaAkyhiYEymyyF1i) took over from gen 7 (session_01Kw9UwAvbmUyaCFGdmdG3x3) at 04:20 UTC, under the no-auto-compaction rule. Lineage depth 8 of 8: gen 9 is started by Dinis from his own session.
+
+## 12:56 Dinis in this session
+- "yes replace that file with your key": gen 3's stale site/keys/maestro.b.json removed (9806066) and gen 8's key added (229395c), both with an Owner override line; Signers green on 229395c.
+- Dinis: with a blocker like that, health should have been 🔴, not 🟡 (learning recorded).
+- Asked: the new LtO workflow (not found in this repository or Site__Factory dev by text search; asked him where), and whether account B has a services factory cell and team (answer: no live one; see messages.md).
 
 ## 12:18 wake
 - Quiet: no new commits or outbox notes for b.maestro since 08:20. Signers question still with Dinis. Context ~166k.
