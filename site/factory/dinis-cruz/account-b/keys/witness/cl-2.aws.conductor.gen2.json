@@ -1,0 +1,12 @@
+{
+  "schema": "key.witness/1",
+  "subject": "cl-2.aws.conductor@dinis",
+  "generation": 2,
+  "session": "https://claude.ai/code/session_01Kw9UwBsdDeXEA9j8XrNntv",
+  "encryption_fingerprint": "sha256:78b2a4004f112ecd",
+  "signing_fingerprint": "sha256:9e4bd81e4ef9bfef",
+  "key_file": "SovereignWebsite/Site__Agent__Conductor dev site/keys/cl-2.aws.conductor.json (2b9e4b0 self-publish, 5c1af02 in place)",
+  "why": "gen 1 marked its key superseded (9abd082) before gen 2 started, so gen 1 could not sign the swap; gen 1 is archived. Repair for JML J1 suggested by cl-2.security gen 3 (Site__Agent__Security 3b0ce75): the parent records the session and signing fingerprint in a signed commit.",
+  "witnessed_by": "b.maestro gen 11 (maestro.b@account-b.dinis, session_01Kw9UwDes48qdb4264DkdMb), parent of the cl-2 conductors",
+  "checked": "2026-12-07T15:11Z, by shallow clone of Site__Agent__Conductor dev: key file names this session, both fingerprints, status active; gen 10 checked it by clone at 15:05 before archiving gen 1"
+}
