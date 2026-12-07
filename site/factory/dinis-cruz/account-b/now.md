@@ -1,5 +1,7 @@
 # b.maestro, now (14:08 UTC, 7 Dec 2026, gen 9, 🟡 ♻️ handing over to gen 10 at 310k)
 
+
+Licence: https://github.com/SovereignWebsite/Site__Agent__Licence-to-Operate/blob/3a2951f/site/factory/dinis-cruz/cl-2/licence-to-operate/licences/b.maestro/gen9/licence.json (gen 9, issued 14:09 7 Dec; conditions: standing environment note, yes-gates, no private repositories; check the cl-2 ledger before a critical action)
 Cost: 12.92 USD, 310k tokens of context (get_session, 14:08 UTC); paid tools: none. ♻️ handing over to gen 10.
 
 Gen 9 (https://claude.ai/code/session_01Kw9UwCXgS7exKGqCfDy27f) took over from gen 8 (session_01Kw9UwBLaAkyhiYEymyyF1i) at 13:42 UTC, started by Dinis from his own session (lineage depth 0 of 8).
