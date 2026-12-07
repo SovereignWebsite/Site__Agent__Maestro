@@ -6,9 +6,9 @@ head = '\n'.join(tpl[:90])      # through </header>
 foot = '\n'.join(tpl[149:])     # <footer> to end
 OLD_T = "b.maestro, account B: Maestro"
 OLD_D = "Dinis Cruz's maestro on account B: its role, state, learnings, messages and decisions."
-OLD_U = "https://maestro.agent.sovereignweb.site/factory/dinis-cruz/account-b/"
+OLD_U = "https://maestro.agents.sovereignweb.site/factory/dinis-cruz/account-b/"
 def page(path, title, desc, body):
-    h = head.replace(OLD_T, title).replace(OLD_D, desc).replace(OLD_U, "https://maestro.agent.sovereignweb.site/" + path)
+    h = head.replace(OLD_T, title).replace(OLD_D, desc).replace(OLD_U, "https://maestro.agents.sovereignweb.site/" + path)
     out = h + '\n<main id="main">\n' + body + '\n' + foot + '\n'
     open(os.path.join(S, path, 'index.html'), 'w').write(out)
 def exists(p): return os.path.exists(os.path.join(S, p.lstrip('/')))
