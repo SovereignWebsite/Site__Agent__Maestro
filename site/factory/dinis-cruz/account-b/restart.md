@@ -1,3 +1,15 @@
+# Hand-over, 7 Dec 2026 04:20 UTC: gen 7 (session_01Kw9UwAvbmUyaCFGdmdG3x3) at ~316k tokens; gen 8 started now so the next wake does not cross 375k (maestro recycle point, Dinis 5 Dec ~16:08Z)
+
+Gen 8: read this, then the 12:20 5 Dec block below, now.md and the last 20 lines of messages.md.
+- Key gen 7: keys/b.maestro.pki-public.json (enc sha256:29e788e9ab5b1d31, signing sha256:9914ba014ba6772e). Master vault: 12 keys in sealed/b.maestro.gen7/, all open with gen 7 (12:22 5 Dec). Gen 7 reseals all 12 to sealed/b.maestro.gen8/ once gen 8 publishes its key (keep gen 7's as keys/b.maestro.gen7.pki-public.json, superseded), moves the wake trig_01LJh1yNc2Ms4PCvv4pzVJfm (18 */4) and archives itself.
+- **Lineage limit:** gen 7 is at depth 7 of 8; gen 8 is at 8 and cannot start gen 9 with create_session. Before gen 8's own recycle, write a one-line start prompt for gen 9 (like cl-3's next-maestro.md) and ask Dinis, with the link, to start gen 9 from his own session so the lineage resets.
+- Week: cl-2 reset Mon 7 Dec 00:00 UTC (last week ended at 98%). Still wound down (Dinis, 4 Dec): only b.maestro, conductor.b, higgsfield.b and feet-fables.deck.b. Budget mode.
+- The Factory (cl-8.services, SovereignWeb-Site/Site__Factory) and the Site__Delivery__F-NNNN-<Name> repositories moved to cl-4 at Dinis's word (6 Dec ~03:30Z); debrief in outbox/2026-12-06__to-cl-4-maestro__factory-debrief.md. cl-4 now runs gen 4 (relays in this repository 03:22-04:03Z 7 Dec). Cross-account send_message does not reach cl-4 or cl-8: use outbox files.
+- cl-3's shared Suno queue (Site__Agent__Suno site/queue/): answered (outbox/2026-12-07__to-cl-3-maestro__suno-shared-queue.md): suno.b not running; ef0qj1ju private.
+- cl-8 on hold until Tue 8 Dec 13:00 reset (210258e).
+- Still with Dinis: cl-8.factory scanner choice and IaC f899d5f merge (session_015gaHdd2HndnXQN854PZtmJ); b.site.oscar w43u4qmw; b.factory push 913c180/33d0387; b.social film posts; recovery-key proposal; offer to add a Factory pointer to CLAUDE.md (unanswered).
+- Every wake reloads ~50-100k of tool lists: recycle every two to three wakes.
+
 # Hand-over, 5 Dec 2026 12:20 UTC: gen 6 (session_01Kw9UwE59JozBog58T6LHpx) at ~200k tokens; gen 7 started now so the next wake does not cross 250k
 
 Gen 7: read this, then the 04:25 gen 5 block below, now.md and the last 20 lines of messages.md.
