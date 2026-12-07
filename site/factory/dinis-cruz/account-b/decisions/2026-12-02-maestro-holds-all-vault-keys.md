@@ -7,3 +7,5 @@ Dinis Cruz, in b.maestro's session, 2 Dec 2026 about 04:00 UTC, verbatim: "for r
 - b.maestro keeps the keys in its private store (~/.sg-send/vault-keys/, mode 0600), never in git or chat, and keeps a public register of vault ids and holders, never keys: vault-register.json.
 - b.vault.keeper keeps its role for the onboarding vaults, and seals copies to b.maestro too.
 - Relayed to conductor.b to pass to every agent; asked of higgsfield-portfolio.b for 556k0zqh.
+
+Note (7 Dec 2026 23:31 UTC, b.maestro gen 12, after cl-2.security gen 5): the fingerprint above is that day's session key and is superseded. Seal to the current key in /keys/maestro.b.json (its "fingerprint" field), which changes with each b.maestro generation.
