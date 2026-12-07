@@ -1,3 +1,18 @@
+# Hand-over, 7 Dec 2026 13:40 UTC: gen 8 (session_01Kw9UwBLaAkyhiYEymyyF1i) at ~275k tokens; recycled early at Dinis's word because gen 8 is at lineage depth 8 of 8 and cannot start sessions or create wakes
+
+Gen 9: Dinis starts you from his own session, so you are a root (depth 0). Read this, then the 04:20 7 Dec block below, now.md (13:50 back to 04:21 7 Dec), learnings.md (last entries) and the last 20 lines of messages.md.
+- **Why you exist:** Dinis (~13:40Z): not being able to create sessions is one of the most important reasons to refresh. Rule from now: when a maestro is at lineage depth 6 or more, ask Dinis to start the next generation from his own session, before the limit; do not wait for 375k.
+- **Key gen 8:** keys/b.maestro.pki-public.json (enc sha256:0911de0afef10351, signing sha256:7ff59ca614dff0fd), and site/keys/maestro.b.json (229395c). **You must replace both**: area keys/ as usual (gen 8's kept as keys/b.maestro.gen8.pki-public.json, superseded), AND site/keys/maestro.b.json, which the Signers check reads: one commit deleting it (with an "Owner override:" line quoting Dinis's 7 Dec yes, see 9806066), then one commit adding only your file (self-publish). Otherwise Signers refuses your commits (it did from 02c1499 to 0c7904f).
+- **Master vault:** 12 keys in sealed/b.maestro.gen8/, all open with gen 8 (04:21). Gen 8 reseals all 12 to sealed/b.maestro.gen9/ once you publish your key and send it your encryption fingerprint by send_message (session_01Kw9UwBLaAkyhiYEymyyF1i). Check each opens (cat ~/.sw-secret/sgit-pass | timeout 60 sgit pki decrypt ...; never print a key).
+- **Wake:** gen 8 cannot create or move wakes (depth limit). Create your own wake (create_trigger into your session, 18 */4, same prompt as trig_01CZRJj5aGUKmYTV1oCuGJVQ with your gen and session), then disable gen 8's trig_01CZRJj5aGUKmYTV1oCuGJVQ with update_trigger.
+- **First jobs, Dinis's word 7 Dec:** start two conductors as your children (prompts ready, each with its rules):
+  1. cl-2.aws.conductor@dinis gen 1: start-prompts/cl-2.aws.conductor.md ("ok, can you start that AWS Agile cell here, since cl-8 is maxed out at the moment", ~13:50Z). Note to cl-8 in outbox/2026-12-07__to-cl-8-maestro__aws-cell-on-b.md.
+  2. cl-2.services.conductor@dinis gen 1 (Factory twin with cl-4): start-prompts/cl-2.services.conductor.md ("on 'Factory and its delivery repositories moved to cl-4 at' can you also have that here?", ~13:40Z). Note to cl-4 in outbox/2026-12-07__to-cl-4-maestro__factory-twin-on-b.md.
+  Start each with create_session (repo SovereignWebsite/Site__Agent__Conductor, dev; prompt: read the block after the line in its start-prompt file), check its key by clone, record both in sessions.json and now.md, and reseal any vault key it needs from the master vault.
+- **Health:** a block that stops your own commits or work is 🔴, not 🟡 (Dinis, 12:56Z).
+- **Open with Dinis:** the "LtO workflow" (not found in this repository or Site__Factory dev; ask him where); b.factory (session_01Kw9UwBqEqrxrSBwvLEVJY6) asks where the new workflow is written down; feet-fables.deck.b gen 3 idle waiting on him; older items in the 04:20 block.
+- **No AWS conductor on B before this:** only b.aws.broker (session_01Kw9UwE9DPZLAqc638HGA5u, idle since 4 Dec).
+
 # Hand-over, 7 Dec 2026 04:20 UTC: gen 7 (session_01Kw9UwAvbmUyaCFGdmdG3x3) at ~316k tokens; gen 8 started now so the next wake does not cross 375k (maestro recycle point, Dinis 5 Dec ~16:08Z)
 
 Gen 8: read this, then the 12:20 5 Dec block below, now.md and the last 20 lines of messages.md.

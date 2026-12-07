@@ -1,6 +1,9 @@
-# b.maestro, now (13:05 UTC, 7 Dec 2026, gen 8)
+# b.maestro, now (13:42 UTC, 7 Dec 2026, gen 8, ♻️ handing over to gen 9)
 
 Gen 8 (https://claude.ai/code/session_01Kw9UwBLaAkyhiYEymyyF1i) took over from gen 7 (session_01Kw9UwAvbmUyaCFGdmdG3x3) at 04:20 UTC, under the no-auto-compaction rule. Lineage depth 8 of 8: gen 9 is started by Dinis from his own session.
+
+## 13:40 ♻️ recycle for the lineage limit
+- create_session refused at depth 8 of 8 (13:38Z). Dinis asked for the gen 9 prompt: next-maestro.md rewritten; hand-over at the top of restart.md; learning recorded. Gen 8 reseals the 12 master-vault keys to sealed/b.maestro.gen9/ when gen 9 publishes its key.
 
 ## 13:50 Dinis: the AWS agile cell here (cl-8 maxed)
 - Dinis: "ok, can you start that AWS Agile cell here, since cl-8 is maxed out at the moment". Start prompt for cl-2.aws.conductor@dinis gen 1 in start-prompts/cl-2.aws.conductor.md (twin of cl-8.aws.conductor, picks up from its area, no spend without Dinis); note to cl-8 in outbox. b.maestro cannot start it (depth 8 of 8): Dinis starts it, or gen 9 does.

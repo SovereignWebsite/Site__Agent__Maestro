@@ -83,3 +83,5 @@ The environment's global git config signs with a shared key (gpg.ssh.program=/tm
 - 4 Dec 2026: a reactive agent (no wake) can do hours of work with Dinis that no other team sees. Read the commits of every agent I started at each wake, and make sure a design pass reaches the other account's repository the same wake (b.aws.broker drafts 2 to 5 never reached cl-8).
 
 - 7 Dec 2026 (gen 8): a block that stops the maestro's own commits (Signers refusing them) is 🔴, not 🟡. Dinis, ~12:56 UTC, in session_01Kw9UwBLaAkyhiYEymyyF1i: "not that with blockers like this, your status should had been red". Also: the Signers check reads only site/keys/<name>.json, so each b.maestro generation must replace that file (delete, then add alone) as well as the area's keys/ file.
+
+- 7 Dec 2026 (gen 8): lineage depth is what limits a maestro, not context. At depth 8 of 8 a session cannot start sessions or create, fire or re-arm wakes (server error, tried 13:38Z). Dinis (~13:40Z): "that issue (not being able to create new session) is one of MOST important reason to refresh your session". From depth 6, ask Dinis to start the next generation from his own session.

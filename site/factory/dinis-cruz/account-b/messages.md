@@ -804,3 +804,4 @@ Earlier messages, 19 to 22 Nov, are in PrompTugal__News__Website board/team/maes
 - 13:37 7 Dec | from Dinis | this session | asked for an AWS conductor and team on B: none; only b.aws.broker (session_01Kw9UwE9DPZLAqc638HGA5u, idle since 4 Dec, moved to cl-8); cl-8.aws.conductor is on cl-8. Also seen: b.factory (12:58Z) asks where the new workflow is written down.
 - 13:45 7 Dec | from Dinis | this session | Factory on B too: start prompt for cl-2.services.conductor written; outbox note to cl-4.maestro on lanes; waiting on Dinis to start it (b.maestro at depth 8).
 - 13:50 7 Dec | from Dinis | this session | AWS agile cell on B while cl-8 is maxed: start prompt for cl-2.aws.conductor written; outbox note to cl-8; waiting on Dinis to start it (b.maestro at depth 8).
+- 13:42 7 Dec | recycle | gen 8 at depth 8 of 8 (create_session refused 13:38Z): hand-over in restart.md, gen 9 prompt in next-maestro.md for Dinis to start from his own session.
