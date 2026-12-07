@@ -847,3 +847,4 @@ Earlier messages, 19 to 22 Nov, are in PrompTugal__News__Website board/team/maes
 - 14:49 7 Dec | create_session | cl-2.licence-to-operate gen 2 session_01Kw9UwEjqjFAs2bvME1iVpR (gen 1 at ♻️ 287k); cl-2.jml gen 2 session_01Kw9UwFA8UPdowpbws3t7d3 (gen 1 at ♻️ 228k; candidate cl-2.aws.dev). Both children of b.maestro gen 10.
 - 14:51 7 Dec | recycles done | cl-2.jml gen 2 (20b080c) and cl-2.licence-to-operate gen 2 (f8934f4) keys checked by clone; both gen 1s (session_01Kw9UwCjAjjjDmN9DYymL1u, session_01Kw9UwEBQLuKRq4bXWMM55d) archived by b.maestro gen 10.
 - 14:52 7 Dec | from cl-2.services.conductor | Cyber Essentials delivery asked by b.cyber-essentials (Dinis's words relayed); needs Dinis's yes in that session; not routed to cl-4. Its licence round: JML pass, security and ABP partly met, ABP 1 waits on Dinis's lane word.
+- 14:54 7 Dec | create_session | cl-2.abp gen 2 session_01Kw9UwBY5y6pybvG4co7kVB (gen 1 near 250k), child of b.maestro gen 10.
