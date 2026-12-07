@@ -12,7 +12,7 @@
   "wakes": "trig_01QRxhn6Qd8ZKKBEAGk4toqv, 18 */4 * * *, since 2026-12-07T15:10Z (gen 11; gen 10's trig_01DBpWT9HUWJY1V35C4svzQ4 disabled)",
   "waiting_on_dinis": [
     "b.decisions's asks list (it now decides routine asks itself): https://decisions.agents.sovereignweb.site/asks/",
-    "a pki.sgit.ai operates link to b.maestro's key (sha256:856ff3f56ae32658) so agents can seal vault keys to it",
+    "a pki.sgit.ai operates link to b.maestro's current key (gen 11, sha256:31406b3da7f45bee; it changes each generation) so agents can seal vault keys to it",
     "b.conductor's hourly wake, re-pointed to its new session",
     "account E kit: security's two must-fix items"
   ],
@@ -31,7 +31,7 @@
     "by": "gen 10 at its recycle (update_trigger cannot rebind a session)"
   },
   "latest_debrief": "debriefs/2026-12-04-handover.md",
-  "last_run": "2026-11-29T02:18Z",
+  "last_run": "2026-12-07T15:15Z",
   "generation": 11,
   "setup": "setup.json"
 }
