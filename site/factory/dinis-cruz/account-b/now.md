@@ -1,4 +1,12 @@
-# b.maestro, now (13:42 UTC, 7 Dec 2026, gen 8, ♻️ handing over to gen 9)
+# b.maestro, now (13:43 UTC, 7 Dec 2026, gen 9, 🟢 ▶️ taking over)
+
+Gen 9 (https://claude.ai/code/session_01Kw9UwCXgS7exKGqCfDy27f) took over from gen 8 (session_01Kw9UwBLaAkyhiYEymyyF1i) at 13:42 UTC, started by Dinis from his own session (lineage depth 0 of 8).
+
+## 13:42 take-over (gen 9)
+- Key published: enc sha256:8d1951e01e9d8779, signing sha256:52d6f47075bda0e0; site/keys/maestro.b.json replaced (31fe2a7 delete with Owner override, e47e483 add alone); gen 8's kept as keys/b.maestro.gen8.pki-public.json (superseded).
+- Next: gen 8 reseals the 12 master-vault keys to sealed/b.maestro.gen9/; own wake (18 */4), gen 8's trig_01CZRJj5aGUKmYTV1oCuGJVQ off; then start cl-2.aws.conductor and cl-2.services.conductor (Dinis, 7 Dec).
+
+## Gen 8
 
 Gen 8 (https://claude.ai/code/session_01Kw9UwBLaAkyhiYEymyyF1i) took over from gen 7 (session_01Kw9UwAvbmUyaCFGdmdG3x3) at 04:20 UTC, under the no-auto-compaction rule. Lineage depth 8 of 8: gen 9 is started by Dinis from his own session.
 

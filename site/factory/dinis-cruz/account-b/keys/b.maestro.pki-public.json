@@ -1,15 +1,15 @@
 {
   "v": 1,
-  "encrypt": "-----BEGIN PUBLIC KEY-----\nMIICIjANBgkqhkiG9w0BAQEFAAOCAg8AMIICCgKCAgEAmK4ZWM1TfOWvMqwszqpl\n/3lOchmmWwTsL0pmmQ1Uq8BluJJQ5dp+dGn80dc9z2z6+UTakdOgsCAaTjGMNOjN\ncaBJRrhhxm98KHnMqlqFcVO2wWy9XuMOPHetk38KBMGtU5o8V8BPDZ9HSjETB0Wq\ny7TrYO/KuIX4+uA13XJrTjX3dpK3NSAccYetnamgOKqRvIy/ry8BPafJFkOKO0NK\nPijPBA5Zut2mNCJ/Yih0SAA6A0VdbwO47+EPYWnu24/fre8htJcQ0IyemVrXj0Io\nkuYiu/gs2amzs0sPg8wqx1hYvOh2XAecP8oZ0Fj7vZCYXf2CLKlOlyYRtTC7yIq4\nW5V6aYeJhVPzL1lvB59QwL4eE6tQTDccC6skVkUYcglzpC8d3H1UmZ0Hrh9gZrcG\nTryCoSYr/9LgiBkcrEv6yxqC50zU0sTd/5f//nE2a03aGdvjuKukcHju6wfdAY4K\nafB5q3o85U7Ylrue/LMZ+xIrQFfZBrqVRxOo3DuivgZ4Fk1RyQB5tFBCiq9I8LPU\nFHDuKnwLdC+Rdh0X3jp5sM937XO3+5iv2MsQ2M+a/YStbBm5B/438Hv9OG1l9r1u\nOhRngcGPwjGIsLA50WH02fKV2F1t8YdOu5Nsm+BiGpc3i1pstMRBXFSLFPg4k7io\nV6XMpif45aDv/J6JZZtYKgUCAwEAAQ==\n-----END PUBLIC KEY-----\n",
-  "sign": "-----BEGIN PUBLIC KEY-----\nMFkwEwYHKoZIzj0CAQYIKoZIzj0DAQcDQgAEz4R2XhW9Be1Y/jeUzb1TYDHfQhcd\nLOrvNJGeZ+Y16wEZvsyuaJiq8ohAkoVMaWtTIFImSXTpV1wX5ZJIQtHQkA==\n-----END PUBLIC KEY-----\n",
+  "encrypt": "-----BEGIN PUBLIC KEY-----\nMIICIjANBgkqhkiG9w0BAQEFAAOCAg8AMIICCgKCAgEAsBkQ+bRBorFgxsjnhnjs\nS9CFFSj1DKdHV1vYCl/QXN+lkxWmmniaEO9LnxQcNc5ogUZH8mS3Ss+yf0VCZ9Yi\n+yh6J/BKU4dyZvHazfCV3yiruOpkGwO84Vs7fDYVy1SGpJxZEsUkjI1WwsZwC5tk\nFI5+DqXgNXXmbQ+NpdiuSrDruzf0WWZWulhTn/2fAdc2lPzU7jSYb49p8TR2wp27\n3ccYmoz+x6E9vUDdyQfV1Anw7/Oz3gNribBKNPEYSXN8rDIACeO8ik4yF5Irdavt\nPtDFh4KQa118utYUh0PsI4ZOOfHzvyWV6jULd/BZbVo+Zj/dYhUV/FrvMOB7c680\nifthDzTpn/9mJeS46IJrULJwLTkkV0fJudFUTRIiIlLMVamkjFUFAsQ+G7pM7PWq\nY7hz5KAaYe0q186snVre2rtrDsqsbSd81OYCEWwiGRO/E6J6ClCwkDjBtYKXjrbG\nKWzTWAGFiGZKEkmajrjoAeA5hXyQKyggcjrbNtunJ+EWt2TSbs0X0tFF3CAOySSg\nhHth0bbocyVmC5Yglno7jQonH7Z71MVbIN/qsGqxzOqJX7eu9/GHvs/LnOItKjfm\nDpA5PBCN6EUf+yCamc2oIQtIbStjgRpjqj9Aj+BwiCNpftKf+wVBtgYRLCkCaRMm\n13NLHKBYiQUPCdHcuvxMfv0CAwEAAQ==\n-----END PUBLIC KEY-----\n",
+  "sign": "-----BEGIN PUBLIC KEY-----\nMFkwEwYHKoZIzj0CAQYIKoZIzj0DAQcDQgAEMwj7jL4oQgpcYe/gr3eLDbljZGV2\nTd/x1cDkoPEa3Y+s5yzEMdQqQM/Dkhly6WrA2VCx1rvPAy1QfFWiVKLKSA==\n-----END PUBLIC KEY-----\n",
   "label": "maestro-b-sovereignwebsite",
-  "fingerprint": "sha256:0911de0afef10351",
-  "signing_fingerprint": "sha256:7ff59ca614dff0fd",
+  "fingerprint": "sha256:8d1951e01e9d8779",
+  "signing_fingerprint": "sha256:52d6f47075bda0e0",
   "agent": "maestro.b@account-b.dinis",
-  "gen": 8,
+  "gen": 9,
   "status": "active",
-  "since": "2026-12-07T04:20Z",
-  "session": "https://claude.ai/code/session_01Kw9UwBLaAkyhiYEymyyF1i",
-  "ssh": "ecdsa-sha2-nistp256 AAAAE2VjZHNhLXNoYTItbmlzdHAyNTYAAAAIbmlzdHAyNTYAAABBBM+Edl4VvQXtWP43lM29U2Ax30IXHSzq7zSRnmfmNesBGb7MrmiYqvKIQJKFTGlrUyBSJkl06VdcF+WSSELR0JA=",
-  "previous": "keys/b.maestro.gen7.pki-public.json (superseded 2026-12-07T04:20Z)"
+  "since": "2026-12-07T13:42Z",
+  "session": "https://claude.ai/code/session_01Kw9UwCXgS7exKGqCfDy27f",
+  "ssh": "ecdsa-sha2-nistp256 AAAAE2VjZHNhLXNoYTItbmlzdHAyNTYAAAAIbmlzdHAyNTYAAABBBDMI+4y+KEIKXGHv4K93iw25Y2Rldk3f8dXA5KDxGt2PrOcsxDHUKkDPw5IZculqwNlQsda7zwMtUHxVolSiykg=",
+  "previous": "keys/b.maestro.gen8.pki-public.json (superseded 2026-12-07T13:42Z)"
 }
