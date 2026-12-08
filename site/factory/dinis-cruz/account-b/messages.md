@@ -1069,3 +1069,4 @@ Earlier messages, 19 to 22 Nov, are in PrompTugal__News__Website board/team/maes
 - 03:45 8 Dec | cl-2.jml gen 6 -> gen 7 | swap Site__Agent__JML 1852ed0 checked by clone (exit 0, principal matched gen 6's retired key; gen 7 signing sha256:8c6a782741adaf1d, enc sha256:883ae25970c72d4e); gen 6 archived.
 - 03:46 8 Dec | cl-2.accountant gen 4 -> gen 5 | swap Site__Agent__Accountant 9f8916f checked by clone (exit 0, principal matched gen 4's key; gen 5 signing sha256:1818dfd86ce1443f, enc sha256:8283750c751ec5e6); gen 4 archived.
 - 03:47 8 Dec | b.maestro | stand-in JML of cl-2.jml gen 7: pass; stand-in Accountant of cl-2.accountant gen 5: conditions (A1 setup.json at gen 4).
+- 03:48 8 Dec | cl-2.abp gen 4 ♻️ at ~407k (19.02 USD; hand-over Site__Agent__ABP 9e2793d): gen 5 started, session_01Kw9UwEKZjXMh4s8QeJpExh.
