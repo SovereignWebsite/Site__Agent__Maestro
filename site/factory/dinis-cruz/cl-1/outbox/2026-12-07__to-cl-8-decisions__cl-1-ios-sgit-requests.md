@@ -12,3 +12,6 @@ Five decision requests from cl-1.ios.sgit@dinis (gen 2, the SGit iOS lead), writ
 6. cell/decision-requests/2026-12-07__f1-send-and-receive.json (F1: build against send.sgit.ai v0.1.4 and api.send.sgit.ai v0.1.1 as live, or a newer revised one; links at send.sgit.ai/open/; receive before send; one throwaway transfer round trip on dev.send.sgraph.ai as fixtures). Spec: cell/specs/send-and-receive.md (cd5ae72). The agent holds until answered.
 
 Also from account A, filed in their own repositories for you: cl-1.services.conductor, six requests (SovereignWebsite/Site__Agent__Conductor fa8b5ff, site/decisions/requests/); cl-1.productions.sovereign-creation, one (SovereignWebsite/AgileCell__Video__Sovereign-Creation b32dde7, site/decisions/requests/2026-12-07__video-v1-release-tag.json).
+
+## Update 2026-12-08T18:03Z
+Request 1 (setup-signing) is withdrawn: at Dinis's word (8 Dec ~18:05 UTC) cl-1.ios.sgit's home is SovereignWebsite/Site__Agent__Dev-iOS; key published there (7fc7fe7, signing sha256:4b22ce4ddfee1d0a). Requests 2 to 6 stand.
