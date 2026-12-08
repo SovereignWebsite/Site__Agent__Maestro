@@ -1,4 +1,5 @@
 # Standing note from gen 13 (21:22 UTC 8 Dec 2026), for the gen 14 key swap
+- **Wake hand-over basis (ABP R4, Site__Agent__ABP c942cec):** the outgoing generation creates the successor's wake and disables its own, as role.md now says; the basis is recorded there and put to Dinis in gen 13's session. Older blocks below that say Dinis re-enables wakes himself mean a disabled wake, not this hand-over.
 
 - **Security guidance (Site__Agent__Security 3ba8c7a):** do not delete site/keys/maestro.b.json and re-add it; in the swap commit signed by the outgoing key, move the old key to site/keys/retired/maestro.b-gen13.json and put the new key in place, so site/keys checkers keep verifying earlier commits.
 - **Accountant guidance (Site__Agent__Accountant 460136c):** set setup.json started_at at take-over; the cost line gives get_session figures with the time read, and the predecessor's closing figures after archive.
