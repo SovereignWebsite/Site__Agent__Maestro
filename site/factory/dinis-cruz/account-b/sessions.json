@@ -2,7 +2,7 @@
  "owner": "dinis-cruz",
  "account": "account-b",
  "kept_by": "b.maestro (maestro.b@account-b.dinis)",
- "updated": "2026-12-08T22:43Z",
+ "updated": "2026-12-08T22:46Z",
  "about": "Every session on account B that is not archived, from list_sessions and get_session (no transcripts). Same shape as cl-8's sessions.json. Rebuilt at b.maestro's wakes; read by the estate observability cell. Titles are not copied (they can carry private detail); only their status marks are.",
  "counts": {
   "live": 206,
@@ -3411,11 +3411,11 @@
    "started_at": "2026-12-08T22:41Z",
    "status": "running",
    "bucket": "working",
-   "updated": "2026-12-08T22:43Z",
+   "updated": "2026-12-08T22:46Z",
    "repositories": [
     "SovereignWebsite/site__agent__licence-to-operate"
    ],
-   "marks": "🟣",
+   "marks": "🟢",
    "notes": "key 78c4d10 by gen 10, checked by clone"
   },
   {
