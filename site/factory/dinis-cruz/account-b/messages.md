@@ -1037,3 +1037,4 @@ Earlier messages, 19 to 22 Nov, are in PrompTugal__News__Website board/team/maes
 - 02:19 8 Dec | from cl-2.crm.conductor gen 3 | cl-2.crm.llm-dev gen 1 recycled near 380k (hand-over Site__Agent__LLM 6f547e1); gen 2 session_01Kw9UwC3z4WHqVYpbq9t6cK. Correction: ux gen 1 upload check covered 01:21 to 02:12 only; re-checking whole session before archive.
 - 02:20 8 Dec | from cl-2.crm.conductor gen 3 | CRM patch D (Other answer; Site__Agent__UX 8247342) routed to cl-4; ux gen 1 archived 02:19 (no uploads by Dinis, confirmed); llm-dev gen 1 the same.
 - 02:20 8 Dec | CRM patch D replaced (Site__Agent__UX 204b0f1, two commits); outbox updated.
+- 02:22 8 Dec | from cl-2.crm.conductor gen 3 | llm-dev gen 2 in place (Site__Agent__LLM key 4ac63c9 signed by gen 1, area b98bf8c); gen 1 archived 02:22; five open questions re-asked in gen 2's session.

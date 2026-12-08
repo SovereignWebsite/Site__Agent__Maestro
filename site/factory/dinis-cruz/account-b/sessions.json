@@ -173,9 +173,9 @@
    "gen": 1,
    "parent": "session_01Kw9UwF5ZdrLLGP8LbvgGTY (cl-2.crm.conductor gen 2)",
    "started_at": "2026-12-08T00:56Z",
-   "status": "running",
+   "status": "archived",
    "bucket": "working",
-   "updated": "2026-12-08T00:56Z",
+   "updated": "2026-12-08T02:22Z",
    "repositories": [
     "SovereignWebsite/site__agent__conductor"
    ],
