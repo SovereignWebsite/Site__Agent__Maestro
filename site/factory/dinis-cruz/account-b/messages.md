@@ -998,3 +998,6 @@ Earlier messages, 19 to 22 Nov, are in PrompTugal__News__Website board/team/maes
 - 01:09 8 Dec | create_session | cl-2.security gen 6 session_01Kw9UwAxTPfm9zdk9cjZGNj (gen 5 at ♻️ 380k, 15.43 USD, hand-over a44e824), child of b.maestro gen 12.
 - 01:09 8 Dec | vault | iyrukqrv (design studios) sealed to gen 12 (Site__Agent__Conductor b5d342d), opens; added to the master vault (14 keys). lw6wfak9 already held (Site__Agent__CRM d744e86).
 - 01:11 8 Dec | recycle done | cl-2.security gen 6 key 7d0b0eb checked by clone (signed by gen 5's key; enc sha256:594614826fe9ec5c); gen 5 (session_01Kw9UwEkm3a1YbKrtBdJEGv, 380k, 15.43 USD) archived. Accountant gen 4 key 000744d checked; gen 3 archived when gen 4 reports.
+- 01:11 8 Dec | recycle done | cl-2.accountant gen 3 archived (349,654 tokens, 13.94 USD) after gen 4 confirmed key 000744d.
+- 01:11 8 Dec | b.maestro | stand-in Accountant review of cl-2.accountant gen 4: pass (licence/reviews/cl-2.accountant/gen4/accountant.json).
+- 01:11 8 Dec | from b.factory | on Dinis's word (01:03, its session, "push all and fix GCP and Cyber Essentials"): share-check fixed (IaC 0bf97aa); Site__Agent__LLM and Site__Agent__UX created (90f2a6a, run 47959407547); Cyber-Essentials deploys. GCP 404: Signers step failed on b.maestro's first commit; b.maestro's public key added to Site__Agent__GCP alone (e0ff100).
