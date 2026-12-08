@@ -2833,7 +2833,7 @@
    "gen": 1,
    "parent": "session_01Kw9UwDes48qdb4264DkdMb (b.maestro gen 11)",
    "started_at": "2026-12-07T22:22Z",
-   "status": "running",
+   "status": "archived",
    "bucket": "working",
    "updated": "2026-12-07T22:22Z",
    "repositories": [
