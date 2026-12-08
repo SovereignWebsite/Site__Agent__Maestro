@@ -2918,9 +2918,9 @@
    "gen": 7,
    "parent": "session_01Kw9UwDArLLMyJmn7bdzhqF (b.maestro gen 12)",
    "started_at": "2026-12-08T01:27Z",
-   "status": "running",
+   "status": "archived",
    "bucket": "working",
-   "updated": "2026-12-08T02:59Z",
+   "updated": "2026-12-08T03:01Z",
    "repositories": [
     "SovereignWebsite/site__agent__licence-to-operate"
    ],
