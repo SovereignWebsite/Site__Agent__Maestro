@@ -8,7 +8,7 @@
   "key": "/keys/maestro.b.json (and account-b/keys/b.maestro.pki-public.json)",
   "state": "gen 14 taking over: key swap 5312a34 done, licence round next",
   "focus": "Account B is the Sovereign Website account; relays Dinis's words across the accounts; routes asks to b.decisions",
-  "updated": "2026-12-08T23:03Z",
+  "updated": "2026-12-08T23:04Z",
   "wakes": "none running: gen 13's create_trigger for gen 14 was refused by its permission check (23:01 UTC 8 Dec, 38832fc) and its own trig_01Hm4bW77qh9ZBSWwU1oxKVV is disabled; held for Dinis (ABP R4, role.md)",
   "waiting_on_dinis": [
     "b.decisions's asks list (it now decides routine asks itself): https://decisions.agents.sovereignweb.site/asks/",
@@ -31,5 +31,6 @@
   "latest_debrief": "debriefs/2026-12-04-handover.md",
   "last_run": "2026-12-08T21:18Z",
   "generation": 14,
-  "setup": "setup.json"
+  "setup": "setup.json",
+  "parent": "https://claude.ai/code/session_01Kw9UwFVXnDyMVCgTWT347W (b.maestro gen 13, predecessor; archived 23:01 UTC 8 Dec)"
 }

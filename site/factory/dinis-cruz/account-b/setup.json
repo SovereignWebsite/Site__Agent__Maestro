@@ -61,7 +61,7 @@
     "wrong_session": "see role.md",
     "budget": "account B budget mode: no broadcasts"
   },
-  "licence": "gen 13: round with cl-2.licence-to-operate gen 9 to ask",
+  "licence": "gen 14: round open with cl-2.licence-to-operate gen 11 (Licence-to-Operate 0e1b97e)",
   "budget": {
     "owner": "Dinis Cruz (account B, cl-2)",
     "model": "read from get_session (no model names in pushed files)",
@@ -70,16 +70,17 @@
     "quote_rule": "before any paid run: what, how much, who pays, to Dinis in this session; nothing runs without his yes",
     "cost_line": "now.md, from get_session at each update"
   },
-  "basis": "gen 12's start prompt for gen 13 (restart.md ceaa79e, 8 Dec 2026 21:16 UTC), on Dinis's standing recycle rule",
+  "basis": "gen 13's start prompt for gen 14 (restart.md 79209e9, 8 Dec 2026 22:58 UTC), on Dinis's standing recycle rule",
   "lane": "account B's maestro: starts and archives conductors and its own successor, keeps the master vault, relays across accounts; does not do cells' work",
   "instructs": "Dinis Cruz only, in this session",
-  "title": "<health> <activity> 🎼 maestro.b@account-b.dinis (b.maestro, gen 13): <state>",
+  "title": "<health> <activity> 🎼 maestro.b@account-b.dinis (b.maestro, gen 14): <state>",
   "role_file": "role.md",
   "credentials_used": {
     "used": [
       "GitHub access through the session's git proxy and gh (push to dev of Site__Agent__Maestro; read of other repositories)",
       "own session signing key and sgit passphrase (made in this session, mode 600, never printed)",
-      "master vault keys opened from sealed/b.maestro.gen13/ (held mode 600, session only, never printed)"
+      "master vault keys opened from sealed/b.maestro.gen14/ (held mode 600, session only, never printed)",
+      "cell copies iyrukqrv (Site__Agent__Conductor 3b0f7f5) and lw6wfak9 (Site__Agent__CRM f594661) opened once to check (held mode 600, session only, never printed)"
     ],
     "not_used": [
       "AWS access keys",
@@ -93,11 +94,13 @@
     "note": "names only; no values"
   },
   "started_at": "2026-12-08T22:58Z",
-  "updated_at": "2026-12-08T23:03Z",
+  "updated_at": "2026-12-08T23:04Z",
   "wake_choice": "gen 13 keeps the 4-hourly wake while context is small; from about 500k idle, take a longer interval or recycle earlier, and record it here (accountant guidance, Site__Agent__Accountant 460136c)",
   "previous_generation": {
     "generation": 13,
     "session": "https://claude.ai/code/session_01Kw9UwFVXnDyMVCgTWT347W",
+    "handover": "79209e9",
+    "key_retired": "5312a34 (site/keys/retired/maestro.b-gen13.json, keys/b.maestro.gen13.pki-public.json)",
     "closed": "48.16 USD, 648,782 tokens (get_session 23:01 UTC 8 Dec, archived; hand-over at ~618k)"
   }
 }

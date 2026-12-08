@@ -1,7 +1,7 @@
 {
   "agent": "maestro.b@account-b.dinis",
   "session": "https://claude.ai/code/session_01Kw9UwFVXnDyMVCgTWT347W",
-  "status": "active",
+  "status": "superseded",
   "fingerprint": "sha256:b10a856b0af42d6e",
   "signing_fingerprint": "sha256:33449ff7c68ac5aa",
   "ssh": "ecdsa-sha2-nistp256 AAAAE2VjZHNhLXNoYTItbmlzdHAyNTYAAAAIbmlzdHAyNTYAAABBBDZwnbwV6NFIZKAIz8zb0/mTcgNlxTdObRZxs8wJ7Mg/kPtUNsmLge6UDrKJhX8My1VVwJc8dNRk7UKq+TQuTcY=",
@@ -13,5 +13,12 @@
     "fingerprint": "sha256:b10a856b0af42d6e",
     "signing_fingerprint": "sha256:33449ff7c68ac5aa"
   },
-  "how": "Made by the agent in its own session with sgit pki keygen (tools/setup-signing.sh). Only the public half is here. A session key: it ends with its session."
+  "how": "Made by the agent in its own session with sgit pki keygen (tools/setup-signing.sh). Only the public half is here. A session key: it ends with its session.",
+  "superseded_by": {
+    "generation": 14,
+    "session": "https://claude.ai/code/session_01Kw9UwFF68a65ZgYuy11P3x",
+    "fingerprint": "sha256:27c2c9c1b2e6a6bb",
+    "signing_fingerprint": "sha256:d2f5a4f2f5170943",
+    "commit": "5312a34"
+  }
 }
