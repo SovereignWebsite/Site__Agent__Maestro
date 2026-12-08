@@ -45,7 +45,7 @@
    "parent": "session_01Kw9UwDArLLMyJmn7bdzhqF (b.maestro gen 12)",
    "started_at": "2026-12-07T23:13Z",
    "key": "Site__Agent__Conductor 27823bd (signed by gen 1), enc sha256:0e6181dd9dc31661",
-   "status": "running",
+   "status": "archived",
    "bucket": "working",
    "updated": "2026-12-07T23:13Z",
    "repositories": [

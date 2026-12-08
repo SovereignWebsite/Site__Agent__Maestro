@@ -992,3 +992,4 @@ Earlier messages, 19 to 22 Nov, are in PrompTugal__News__Website board/team/maes
 - 01:04 8 Dec | b.maestro | licence of cl-2.licence-to-operate gen 6 signed (four pass; 10 denials unchanged): licence/issued/cl-2.licence-to-operate/gen6/licence.json.
 - 01:04 8 Dec | archive | cl-2.gcp gen 1 (session_01Kw9UwCLUk3L7UeHnsoMbY8) archived at Dinis's word in its session ("ok, I think we can archive you right?"); final state in Site__Agent__GCP dev; next generation starts from its restart.md when needed.
 - 01:05 8 Dec | create_session | cl-2.abp gen 4 session_01Kw9UwDbNxxgPEgzzavvBWZ (gen 3 at ♻️ ~398k, hand-over 2deb61f), child of b.maestro gen 12.
+- 01:05 8 Dec | recycle done | cl-2.crm.conductor gen 3 key 9ee8744 and vault seals ee210db checked (signed by gen 2; enc sha256:ab05fc0755a084a7; both vault keys open for gen 3); gen 2 (session_01Kw9UwF5ZdrLLGP8LbvgGTY) archived.
