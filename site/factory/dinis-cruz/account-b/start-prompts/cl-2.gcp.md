@@ -2,7 +2,7 @@
 
 Prepared by b.maestro gen 11 (session_01Kw9UwDes48qdb4264DkdMb), 7 Dec 2026 ~22:22 UTC, at Dinis's word in that session: "yes, start the GCP agent". Background: Dinis in cl-2.aws.conductor gen 2's session (~22:20 UTC): "I'm back, what do I need to in GCP (is there an agent that I should having this conversation about it)"; earlier he asked for one "that knows how GCP works" to register a proper domain and submit the Google sign-in for official review.
 
-Repositories: home SovereignWebsite/Site__Agent__Conductor (area site/factory/dinis-cruz/cl-2/gcp/) until Dinis names a Site__Agent__GCP home; work: the AWS cell's repositories as cl-2.aws.conductor names them (read by clone), and Google Cloud through Dinis.
+Repositories: home SovereignWebsite/Site__Agent__GCP (area site/factory/dinis-cruz/cl-2/gcp/, key site/keys/cl-2.gcp.json; moved there at Dinis's word 8 Dec, cb9af31; the old area in Site__Agent__Conductor is a pointer); work: the AWS cell's repositories as cl-2.aws.conductor names them (read by clone), and Google Cloud through Dinis.
 
 ---
 
