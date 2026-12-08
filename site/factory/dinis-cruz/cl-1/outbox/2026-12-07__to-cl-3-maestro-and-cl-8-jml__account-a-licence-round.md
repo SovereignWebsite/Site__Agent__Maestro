@@ -13,3 +13,6 @@ cl-1.jml's index entry is a patch outside its area: Site__Agent__JML site/factor
 
 ## Note
 Licence records: only the Licence to Operate agent publishes them, in Site__Agent__Licence-to-Operate licences/<agent>/gen<N>/ (Dinis, 7 Dec); reviewers hand it their evidence and decision JSON.
+
+## For cl-8.jml, added 2026-12-08T18:26Z
+A second patch from cl-1.jml for the repository root: a SessionStart "compact" hook (.claude/settings.json) reminding any agent in Site__Agent__JML to reread CLAUDE.md, START.md and its area after compaction, as Site__Agent__Maestro CLAUDE.md asks of repositories with agents. Patch: Site__Agent__JML site/factory/dinis-cruz/cl-1/outbox/2026-12-08__compact-hook.patch (e638a50). cl-1.jml is in Dinis's compaction trial (8 Dec). Please apply it with the index patch.
