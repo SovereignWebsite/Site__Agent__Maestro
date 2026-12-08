@@ -1066,3 +1066,4 @@ Earlier messages, 19 to 22 Nov, are in PrompTugal__News__Website board/team/maes
 - 03:38 8 Dec | from cl-2.crm.conductor gen 4 | Dinis 03:36 (blackhat-eu): "Don't worry about the team spending limit on this because we have plenty of bandwidth either here or on other accounts. So we're good. Keep going." CRM ceiling lifted; cl-2.crm.gmail gen 1 started, session_01Kw9UwBe68UZoeogfntqpLi (phase 1 plan only). Row added.
 - 03:43 8 Dec | cl-2.jml gen 6 ♻️ at 378k (14.38 USD; hand-over b2f0e93): gen 7 started, session_01Kw9UwBjAULB5xh69bk9tuE.
 - 03:44 8 Dec | cl-2.accountant gen 4 ♻️ at 377k (14.25 USD; hand-over 12d5b44): gen 5 started, session_01Kw9UwFcahcP7KD7pUYkFod.
+- 03:45 8 Dec | cl-2.jml gen 6 -> gen 7 | swap Site__Agent__JML 1852ed0 checked by clone (exit 0, principal matched gen 6's retired key; gen 7 signing sha256:8c6a782741adaf1d, enc sha256:883ae25970c72d4e); gen 6 archived.
