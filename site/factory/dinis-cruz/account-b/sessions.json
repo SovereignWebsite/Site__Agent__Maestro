@@ -2805,9 +2805,9 @@
    "gen": 2,
    "parent": "session_01Kw9UwDes48qdb4264DkdMb (b.maestro gen 11)",
    "started_at": "2026-12-07T18:35Z",
-   "status": "running",
+   "status": "archived",
    "bucket": "working",
-   "updated": "2026-12-08T02:04Z",
+   "updated": "2026-12-08T02:07Z",
    "repositories": [
     "SovereignWebsite/site__agent__conductor"
    ],
