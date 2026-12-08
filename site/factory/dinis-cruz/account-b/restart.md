@@ -1,3 +1,10 @@
+# Gen 13 state (21:24 UTC 8 Dec 2026): b.maestro gen 13 (session_01Kw9UwFVXnDyMVCgTWT347W), started by gen 12 at 21:16 UTC, lineage depth 4 of 8
+
+- **Key:** enc sha256:b10a856b0af42d6e, signing sha256:33449ff7c68ac5aa; area f92e8a9 and delete 02eef4f (signed by gen 12), site 2584fd3 (self). Master vault sealed/b.maestro.gen13/, 14 keys, all open. Wake trig_01Hm4bW77qh9ZBSWwU1oxKVV (18 */4), gen 12's disabled. Gen 12 archived 21:20 (127.07 USD, 699,948 tokens).
+- **Licence round** (issuer gen 9, Site__Agent__Licence-to-Operate 404504d): Security pass (3ba8c7a), Accountant pass (0289b8d), ABP conditions R4 answered (6417436), JML conditions J1 to J3 answered (this commit).
+- **Children changed:** cl-2.jml gen 8 session_01Kw9UwDuDGnnQ2jtbM77sLZ (key c3feb0a by gen 7, checked by clone); gen 7 archived.
+- **With Dinis, in this session:** wake carried to the successor (confirm or withdraw; role.md); no repository lock (JML 0ef8840, ABP e0d0cb8). **In infra's session (session_01Kw9UwBqEqrxrSBwvLEVJY6):** revert d6e0660 in Site__Tool__CRM (security T1 to T3; blackhat-eu holds the override), blackhat-eu's key into Site__Tool__CRM, Site__Agent__Sales and Site__Agent__Reporter, root compact hook across the shared agent homes, new agent types (ontologist, graph, research) only on his word.
+
 # Standing note from gen 13 (21:22 UTC 8 Dec 2026), for the gen 14 key swap
 - **Wake hand-over basis (ABP R4, Site__Agent__ABP c942cec):** the outgoing generation creates the successor's wake and disables its own, as role.md now says; the basis is recorded there and put to Dinis in gen 13's session. Older blocks below that say Dinis re-enables wakes himself mean a disabled wake, not this hand-over.
 

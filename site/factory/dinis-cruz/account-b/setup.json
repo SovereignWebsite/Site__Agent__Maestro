@@ -13,6 +13,7 @@
     "encryption": "sha256:b10a856b0af42d6e",
     "signing": "sha256:33449ff7c68ac5aa",
     "supersedes": [
+      "keys/b.maestro.gen12.pki-public.json",
       "keys/b.maestro.gen11.pki-public.json",
       "keys/b.maestro.gen10.pki-public.json",
       "keys/b.maestro.gen9.pki-public.json",
@@ -91,6 +92,6 @@
     "note": "names only; no values"
   },
   "started_at": "2026-12-08T21:16Z",
-  "updated_at": "2026-12-08T21:22Z",
+  "updated_at": "2026-12-08T21:24Z",
   "wake_choice": "gen 13 keeps the 4-hourly wake while context is small; from about 500k idle, take a longer interval or recycle earlier, and record it here (accountant guidance, Site__Agent__Accountant 460136c)"
 }
