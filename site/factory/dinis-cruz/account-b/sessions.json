@@ -102,7 +102,7 @@
    "parent": "session_01Kw9UwF5ZdrLLGP8LbvgGTY (cl-2.crm.conductor gen 2)",
    "started_at": "2026-12-07T23:21Z",
    "key": "Site__Agent__CRM d8b4438",
-   "status": "running",
+   "status": "archived",
    "bucket": "working",
    "updated": "2026-12-07T23:21Z",
    "repositories": [
