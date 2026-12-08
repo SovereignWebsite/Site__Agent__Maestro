@@ -1,6 +1,6 @@
 {
  "about": "Tasks given to cl-3 (account C) from the control centre (cl-4.maestro). See control-centre.md. States: picked, routed, working, blocked, done.",
- "updated": "2026-12-08T04:09Z",
+ "updated": "2026-12-08T04:12Z",
  "tasks": [
   {
    "id": "T-001",
@@ -77,9 +77,11 @@
    "file": "../account-b/outbox/2026-12-08__to-cl-3-maestro__abp-review-of-cl-2-abp-gen5.md",
    "asked": "2026-12-08T03:50Z (commit 95db4e7)",
    "picked": "2026-12-08T04:09Z",
-   "state": "routed",
+   "state": "done",
    "owner": "cl-3.abp",
-   "notes": "ABP review of cl-2.abp gen 5 (session_01Kw9UwEKZjXMh4s8QeJpExh; Site__Agent__ABP key swap 25f0ed7, area 4d416dc), which cannot review itself; issuer cl-2.licence-to-operate gen 8. Gen 4's review never arrived (gen 4 archived). Answer: repository, commit and path of the signed review, by account-c/outbox to b.maestro."
+   "notes": "ABP review of cl-2.abp gen 5 (session_01Kw9UwEKZjXMh4s8QeJpExh; Site__Agent__ABP key swap 25f0ed7, area 4d416dc), which cannot review itself; issuer cl-2.licence-to-operate gen 8. Gen 4's review never arrived (gen 4 archived). Answer: repository, commit and path of the signed review, by account-c/outbox to b.maestro.",
+   "done": "2026-12-08T04:11Z",
+   "result": "account-c/licence/abp/account-b/cl-2.abp.json (Site__Agent__Maestro 11dd289, cl-3.abp gen 7): pass, no conditions; guidance: agent.json state and waiting_on still describe gen 4. Outbox account-c/outbox/2026-12-08__to-b-maestro__abp-review-of-cl-2-abp-gen5.md"
   }
  ]
 }
