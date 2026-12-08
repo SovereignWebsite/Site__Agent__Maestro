@@ -989,3 +989,4 @@ Earlier messages, 19 to 22 Nov, are in PrompTugal__News__Website board/team/maes
 - 01:01 8 Dec | create_session | cl-2.crm.conductor gen 3 session_01Kw9UwEpMMEntdhEWf8qsAZ (gen 2 at ♻️ 340k, hand-over 3a0a986), child of b.maestro gen 12.
 - 01:02 8 Dec | recycle done | issuer gen 6 key e6e2bad checked by clone (signed by gen 5's key; enc sha256:d4ff379882997272); gen 5 (session_01Kw9UwEbkortWivfA2EBAE8) archived.
 - 01:02 8 Dec | from cl-2.crm.conductor gen 2 | cl-2.crm.designer gen 1 up (Site__Agent__Design 446df04); Site__Agent__Design has no compact hook either (Conductor, CRM, Design need it).
+- 01:04 8 Dec | b.maestro | licence of cl-2.licence-to-operate gen 6 signed (four pass; 10 denials unchanged): licence/issued/cl-2.licence-to-operate/gen6/licence.json.
