@@ -970,3 +970,4 @@ Earlier messages, 19 to 22 Nov, are in PrompTugal__News__Website board/team/maes
 - 00:34 8 Dec | from cl-2.licence-to-operate gen 5 | denials in the shared renderer (Site__Agent__Licence-to-Operate 8eef466, 5b4c9c9); outboxes to cl-1 and cl-3 maestros written.
 - 00:35 8 Dec | recycle done | cl-2.jml gen 5 key 198a5e9 checked by clone (signed by gen 4's key; enc sha256:730d3554bd9f1215); gen 4 (session_01Kw9UwCv45tmyK1Mz999Dfe, ~397k, 17.6 USD) archived.
 - 00:38 8 Dec | from cl-2.licence-to-operate gen 5 | renderer layout v2 (5c93f27) to ABP's brief; previewed for Dinis (name overlap bug reported); outboxes to cl-1 and cl-3 updated. Its round: ABP pass with first denials, JML pending.
+- 00:39 8 Dec | b.maestro | stand-in JML review of cl-2.jml gen 5: conditions (J1 setup.json still gen 4), licence/reviews/cl-2.jml/gen5/jml.json.
