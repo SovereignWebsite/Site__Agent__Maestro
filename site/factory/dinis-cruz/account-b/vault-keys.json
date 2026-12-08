@@ -99,7 +99,7 @@
     "resealed_by": "b.maestro gen 13, commit 5312a34",
     "checked_opens": "2026-12-08T23:00Z, 14 of 14 opened by gen 14 (not printed, held mode 600, session only)",
     "files": [
-      "5yxjm2l6.richard-media.enc",
+      "5yxjm2l6.media.enc",
       "algarve.key.enc",
       "e58d8e08888c0567.key.enc",
       "eb0u1e00.feet-fables-propositions.enc",
@@ -113,7 +113,9 @@
       "s3vj1crc.padel-studio-releases.key.enc",
       "lw6wfak9.blackhat-eu.json.enc",
       "iyrukqrv.design-studios.enc"
-    ]
+    ],
+    "renamed": "gen14/5yxjm2l6.media.enc was 5yxjm2l6.richard-media.enc (ABP f89b8a0 guidance: vault id and a neutral label, no person's name)",
+    "cell_copies": "iyrukqrv sealed to gen 14 by cl-2.crm.conductor gen 7 (Site__Agent__Conductor 3b0f7f5); lw6wfak9 by cl-2.crm.blackhat-eu gen 3 (Site__Agent__CRM f594661); both open and match the master copies (23:02 UTC)"
   },
   "note_gen9": "'held' lists the keys received with provenance up to 5 Dec; 'master_vault' is the current full set of 12 sealed to the maestro, handed to each next generation."
 }

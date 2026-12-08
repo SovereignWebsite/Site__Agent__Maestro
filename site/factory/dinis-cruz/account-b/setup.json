@@ -43,7 +43,7 @@
     "handover_file": "restart.md",
     "successor_started_by": "b.maestro until lineage depth 6; then Dinis from his own session"
   },
-  "wake": "trig_01Hm4bW77qh9ZBSWwU1oxKVV (gen 13), to be replaced by a gen 14 wake created by gen 13 at its archive",
+  "wake": "none running: gen 13's create_trigger for gen 14 was refused by its permission check (23:01 UTC 8 Dec, 38832fc) and its own trig_01Hm4bW77qh9ZBSWwU1oxKVV is disabled; held for Dinis (ABP R4, role.md)",
   "vault": "master vault sealed/b.maestro.gen14/ (14 keys resealed by gen 13, 5312a34; all 14 opened by gen 14)",
   "policies": {
     "instructs": "only Dinis Cruz, in this session",
@@ -65,7 +65,7 @@
   "budget": {
     "owner": "Dinis Cruz (account B, cl-2)",
     "model": "read from get_session (no model names in pushed files)",
-    "wake": "trig_01Hm4bW77qh9ZBSWwU1oxKVV, every 4 hours at :18 UTC; on a large context each wake is a cold start (~1.9 USD at 240k), so status-only commits are folded into work",
+    "wake": "none running (held for Dinis, R4); the last was trig_01Hm4bW77qh9ZBSWwU1oxKVV, every 4 hours at :18 UTC, disabled 23:01 8 Dec",
     "paid_tools": "none",
     "quote_rule": "before any paid run: what, how much, who pays, to Dinis in this session; nothing runs without his yes",
     "cost_line": "now.md, from get_session at each update"
@@ -93,6 +93,11 @@
     "note": "names only; no values"
   },
   "started_at": "2026-12-08T22:58Z",
-  "updated_at": "2026-12-08T21:24Z",
-  "wake_choice": "gen 13 keeps the 4-hourly wake while context is small; from about 500k idle, take a longer interval or recycle earlier, and record it here (accountant guidance, Site__Agent__Accountant 460136c)"
+  "updated_at": "2026-12-08T23:03Z",
+  "wake_choice": "gen 13 keeps the 4-hourly wake while context is small; from about 500k idle, take a longer interval or recycle earlier, and record it here (accountant guidance, Site__Agent__Accountant 460136c)",
+  "previous_generation": {
+    "generation": 13,
+    "session": "https://claude.ai/code/session_01Kw9UwFVXnDyMVCgTWT347W",
+    "closed": "48.16 USD, 648,782 tokens (get_session 23:01 UTC 8 Dec, archived; hand-over at ~618k)"
+  }
 }
