@@ -168,6 +168,48 @@
    "marks": "🟣"
   },
   {
+   "id": "session_01Kw9UwBggPojt1Lm4Lv8pSs",
+   "agent": "cl-2.crm.llm-dev@dinis",
+   "gen": 1,
+   "parent": "session_01Kw9UwF5ZdrLLGP8LbvgGTY (cl-2.crm.conductor gen 2)",
+   "started_at": "2026-12-08T00:56Z",
+   "status": "running",
+   "bucket": "working",
+   "updated": "2026-12-08T00:56Z",
+   "repositories": [
+    "SovereignWebsite/site__agent__conductor"
+   ],
+   "marks": "🟣"
+  },
+  {
+   "id": "session_01Kw9UwBkPPFbX4x7zYNQj1A",
+   "agent": "cl-2.crm.designer@dinis",
+   "gen": 1,
+   "parent": "session_01Kw9UwF5ZdrLLGP8LbvgGTY (cl-2.crm.conductor gen 2)",
+   "started_at": "2026-12-08T00:56Z",
+   "status": "running",
+   "bucket": "working",
+   "updated": "2026-12-08T00:56Z",
+   "repositories": [
+    "SovereignWebsite/site__agent__design"
+   ],
+   "marks": "🟣"
+  },
+  {
+   "id": "session_01Kw9UwCGMC2Fup3yrkdGsdi",
+   "agent": "cl-2.crm.ux@dinis",
+   "gen": 1,
+   "parent": "session_01Kw9UwF5ZdrLLGP8LbvgGTY (cl-2.crm.conductor gen 2)",
+   "started_at": "2026-12-08T00:56Z",
+   "status": "running",
+   "bucket": "working",
+   "updated": "2026-12-08T00:56Z",
+   "repositories": [
+    "SovereignWebsite/site__agent__conductor"
+   ],
+   "marks": "🟣"
+  },
+  {
    "id": "session_01Kw9UwDArLLMyJmn7bdzhqF",
    "agent": "maestro.b@account-b.dinis",
    "gen": 12,
