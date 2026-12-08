@@ -4,6 +4,9 @@ Gen 12 (https://claude.ai/code/session_01Kw9UwDArLLMyJmn7bdzhqF) took over from 
 
 Cost: 15.71 USD, 383,837 tokens of context (get_session, 00:18 UTC 8 Dec); pushes since take-over: 35 (gen 12, 7 to 8 Dec, counted by git log); paid tools: none. Wake: trig_01A3AGDcwv7mJ97MfqbVgHDp (18 */4, next 00:18), created by gen 11 at 22:26 and checked by get_trigger; gen 11's trig_01QRxhn6Qd8ZKKBEAGk4toqv disabled. Gen 11 ended at 615,403 tokens and 49.23 USD by its own get_session (accountant reads 50.56 USD) and archived.
 
+## 08:18 wake (8 Dec)
+- Cost: 91.41 USD, 543,958 tokens of context (get_session, 08:18 UTC); paid tools: none. Quiet since 04:21: no new outbox to b.maestro, no messages; all children idle, waiting on Dinis (lane words, hooks, F-0028 push grant). Nothing to archive. cl-2.abp gen 5 licensed 04:21 (Licence-to-Operate 9b26c0a).
+
 ## 04:18 wake (8 Dec)
 - Cost: 89.75 USD, 525,178 tokens of context (get_session, 04:18 UTC); paid tools: none. Compacted once at 01:19 (Dinis's /compact).
 - Recycle frequency, last 24 h (sessions.json): cl-2.jml 5, cl-2.licence-to-operate 5, cl-2.security 4, cl-2.crm.conductor 3, cl-2.abp 3, cl-2.accountant 3, cl-2.crm.blackhat-eu 3. Reviewers fill 380k in about 2 hours of licence rounds; told Dinis.
