@@ -1,6 +1,6 @@
 # b.maestro, now (21:18 UTC, 8 Dec 2026, gen 13, 🟢 taking over)
 
-Gen 13 (https://claude.ai/code/session_01Kw9UwFVXnDyMVCgTWT347W) took over from gen 12 (session_01Kw9UwDArLLMyJmn7bdzhqF) at 21:16 UTC, started by gen 12 (lineage depth 4 of 8). Licence: https://github.com/SovereignWebsite/Site__Agent__Maestro/blob/8872299/site/factory/dinis-cruz/account-b/licence/gen13/licence.json (issued 21:28 by cl-2.licence-to-operate gen 9, 1d5ab00; generation field defect reported).
+Gen 13 (https://claude.ai/code/session_01Kw9UwFVXnDyMVCgTWT347W) took over from gen 12 (session_01Kw9UwDArLLMyJmn7bdzhqF) at 21:16 UTC, started by gen 12 (lineage depth 4 of 8). Licence: https://github.com/SovereignWebsite/Site__Agent__Maestro/blob/a0db529/site/factory/dinis-cruz/account-b/licence/gen13/licence.json (issued 21:28 by cl-2.licence-to-operate gen 9, 1d5ab00; generation field corrected fe3b6c5).
 
 Cost: 2.75 USD, 178,906 tokens of context (get_session, 21:21 UTC); pushes today: 7 (gen 13, with this one); paid tools: none. Gen 12 closed at 127.07 USD and 699,948 tokens (get_session after archive, 21:21 UTC). Wake: trig_01Hm4bW77qh9ZBSWwU1oxKVV (18 */4, next 00:18), created by gen 12 at 21:19 and checked by get_trigger; gen 12's trig_01A3AGDcwv7mJ97MfqbVgHDp disabled. Gen 12 archived itself at 21:20 after checking 2584fd3 by clone.
 
