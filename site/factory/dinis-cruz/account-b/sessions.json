@@ -2,7 +2,7 @@
  "owner": "dinis-cruz",
  "account": "account-b",
  "kept_by": "b.maestro (maestro.b@account-b.dinis)",
- "updated": "2026-12-08T22:06Z",
+ "updated": "2026-12-08T22:08Z",
  "about": "Every session on account B that is not archived, from list_sessions and get_session (no transcripts). Same shape as cl-8's sessions.json. Rebuilt at b.maestro's wakes; read by the estate observability cell. Titles are not copied (they can carry private detail); only their status marks are.",
  "counts": {
   "live": 206,
@@ -3143,11 +3143,11 @@
    "gen": 3,
    "parent": "session_01Kw9UwEKr6iCbSeUVJB2ouN (cl-2.crm.conductor gen 5)",
    "started_at": "2026-12-08T21:09Z",
-   "status": "running",
-   "bucket": "working",
-   "updated": "2026-12-08T22:06Z",
-   "marks": "♻️",
-   "notes": "♻️ at 357k (13.88 USD); conductor archives after swap"
+   "status": "archived",
+   "bucket": "completed",
+   "updated": "2026-12-08T22:08Z",
+   "marks": "⚫",
+   "notes": "archived by crm.conductor gen 6 after swap Site__Agent__UX f962464 (357k, 13.88 USD)"
   },
   {
    "id": "session_01Kw9UwE9WVi6au8wqbGK4XW",
