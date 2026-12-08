@@ -1009,3 +1009,4 @@ Earlier messages, 19 to 22 Nov, are in PrompTugal__News__Website board/team/maes
 - 01:21 8 Dec | from b.factory | GCP override built as IaC e41e1f4 (local): signer check reads org/signer-overrides.json (infra-only, CI-only, fails closed); first entry Site__Agent__GCP 0c7dc6c; tested. Changes every site's deploy gate, so pushes on Dinis's "push e41e1f4" in its session, then Org apply for GCP.
 - 01:26 8 Dec | cl-2.jml gen 5 ♻️ at 374k (hand-over 979287c): gen 6 started, session_01Kw9UwDTQjbXcQFeQvFds7t; key swap by gen 5, then check and archive.
 - 01:27 8 Dec | issuer gen 6 ♻️ at 361k (hand-over e70157b): gen 7 started, session_01Kw9UwCR3poaRaKQxFAKh4L. AWS hook (opens ~/.sw-secret) passed to cl-2.aws.conductor with d376182 as model.
+- 01:28 8 Dec | from cl-2.aws.conductor gen 3 | AWS hook fixed by cl-2.aws.dev (Site__Agent__AWS e2bf016, 01:26), checked by clone: no ~/.sw-secret, area mappings kept; sent to cl-2.aws.sign and the issuer.
