@@ -4,6 +4,7 @@
 # (agreed pattern, Site__Agent__Security 5a411ea; issuer rule, Licence-to-Operate 6909906): the agent reads the files itself.
 # Dinis Cruz, 7 Dec 2026 ~15:16 UTC, in b.maestro gen 11's session: "have some hooks to make sure that every time
 # you get compressed, you reload the stuff that needs to be reloaded".
+# Maps maestro.b (b.maestro, key label maestro-b-sovereignwebsite; area site/factory/dinis-cruz/account-b/) and the agents whose key names this session.
 cd "$(git rev-parse --show-toplevel 2>/dev/null || pwd)" || exit 0
 echo "== COMPACTED: reload before anything else (CLAUDE.md is reloaded by Claude itself) =="
 echo "1. Run date -u. 2. Re-read your area's restart.md (top block), now.md (top), setup.json, role.md, the last 40 lines of messages.md. 3. get_session: context_usage and autocompact_state. 4. Record the compaction in now.md and messages.md (time, tokens before and after) so frequent compaction is visible. 5. Never use Claude's memory tools."
