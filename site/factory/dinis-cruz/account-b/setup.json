@@ -41,7 +41,7 @@
     "handover_file": "restart.md",
     "successor_started_by": "b.maestro until lineage depth 6; then Dinis from his own session"
   },
-  "wake": "pending: gen 12 creates gen 13's wake (same prompt as trig_01A3AGDcwv7mJ97MfqbVgHDp) and disables its own",
+  "wake": "trig_01Hm4bW77qh9ZBSWwU1oxKVV (18 */4 * * *), created by gen 12 at 21:19 8 Dec, checked by get_trigger; gen 12's trig_01A3AGDcwv7mJ97MfqbVgHDp disabled",
   "vault": "master vault sealed/b.maestro.gen13/ (14 keys resealed by gen 12, f92e8a9; all 14 opened by gen 13)",
   "policies": {
     "instructs": "only Dinis Cruz, in this session",
@@ -63,7 +63,7 @@
   "budget": {
     "owner": "Dinis Cruz (account B, cl-2)",
     "model": "read from get_session (no model names in pushed files)",
-    "wake": "trig_01A3AGDcwv7mJ97MfqbVgHDp, every 4 hours at :18 UTC; on a large context each wake is a cold start (~1.9 USD at 240k), so status-only commits are folded into work",
+    "wake": "trig_01Hm4bW77qh9ZBSWwU1oxKVV, every 4 hours at :18 UTC; on a large context each wake is a cold start (~1.9 USD at 240k), so status-only commits are folded into work",
     "paid_tools": "none",
     "quote_rule": "before any paid run: what, how much, who pays, to Dinis in this session; nothing runs without his yes",
     "cost_line": "now.md, from get_session at each update"
