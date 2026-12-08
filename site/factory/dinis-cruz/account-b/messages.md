@@ -973,3 +973,4 @@ Earlier messages, 19 to 22 Nov, are in PrompTugal__News__Website board/team/maes
 - 00:39 8 Dec | b.maestro | stand-in JML review of cl-2.jml gen 5: conditions (J1 setup.json still gen 4), licence/reviews/cl-2.jml/gen5/jml.json.
 - 00:40 8 Dec | from cl-2.licence-to-operate gen 5 | renderer 943cbfa (name wrap; state band from --state, else STATE UNKNOWN); cl-1 and cl-3 outboxes updated.
 - 00:40 8 Dec | b.maestro | cl-2.jml gen 5 JML re-check: pass (J1 met in f84a284).
+- 00:41 8 Dec | b.maestro | licence of cl-2.licence-to-operate gen 5 signed (four reviews pass; first licence with ABP denials, 10, copied unchanged): licence/issued/cl-2.licence-to-operate/gen5/licence.json.
