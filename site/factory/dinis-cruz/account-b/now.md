@@ -4,6 +4,10 @@ Gen 12 (https://claude.ai/code/session_01Kw9UwDArLLMyJmn7bdzhqF) took over from 
 
 Cost: 15.71 USD, 383,837 tokens of context (get_session, 00:18 UTC 8 Dec); pushes since take-over: 35 (gen 12, 7 to 8 Dec, counted by git log); paid tools: none. Wake: trig_01A3AGDcwv7mJ97MfqbVgHDp (18 */4, next 00:18), created by gen 11 at 22:26 and checked by get_trigger; gen 11's trig_01QRxhn6Qd8ZKKBEAGk4toqv disabled. Gen 11 ended at 615,403 tokens and 49.23 USD by its own get_session (accountant reads 50.56 USD) and archived.
 
+## 01:19 compaction (8 Dec)
+- Manual compaction by Dinis at ~01:18 (about 702k before; get_session reads 735k after, stale until next turn). Reload hook ran; restart.md, now.md, messages.md re-read.
+- Dinis, ~01:18: "So then the infrastructure needs to fix this and override it and remove that check. But only the infrastructure should be making these changes ... the idea is for the infrastructure to have the ability to fix this, but just from them, and also from the CI pipeline. Also ... add that to the next line ... That hook. When we restart the session, we'll add that." Passed verbatim to infra (b.factory, session_01Kw9UwBqEqrxrSBwvLEVJY6): infra fixes the GCP 404 by override; override power is infra's and CI's only. Compact hook for shared homes is the next line, added at their restart.
+
 ## 00:18 wake (8 Dec)
 - Context 384k (mark 700k, autocompact 784k), lineage depth 3. No new outbox to b.maestro since cl-3's 16:26.
 - Recycle frequency, last 24 h: cl-2.security 4 (gens 2 to 5), cl-2.licence-to-operate 3, cl-2.jml 3, cl-2.abp 2, cl-2.accountant 2, cl-2.aws.conductor 2, cl-2.crm.conductor 1. Most were under the old 250k mark before 15:16; since the 380k rule each recycled once at its mark (reviewers fill ~380k in 4 to 8 hours). Told Dinis.
