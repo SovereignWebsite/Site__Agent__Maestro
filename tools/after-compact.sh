@@ -8,11 +8,14 @@
 cd "$(git rev-parse --show-toplevel 2>/dev/null || pwd)" || exit 0
 echo "== COMPACTED: reload before anything else (CLAUDE.md is reloaded by Claude itself) =="
 echo "1. Run date -u. 2. Re-read your area's restart.md (top block), now.md (top), setup.json, role.md, the last 40 lines of messages.md. 3. get_session: context_usage and autocompact_state. 4. Record the compaction in now.md and messages.md (time, tokens before and after) so frequent compaction is visible. 5. Never use Claude's memory tools."
-LABEL=$(python3 -c "import json,os;print(json.load(open(os.path.expanduser('~/.sw-secret/bundle.json')))['label'])" 2>/dev/null || true)
-echo "Session key label: ${LABEL:-none found (make your key with tools/setup-signing.sh)}"
-echo "Git signer in this clone: $(git config --local --get user.signingkey 2>/dev/null || echo 'NOT SET: run tools/setup-signing.sh again before committing')"
+# Finds the agent from public files that name this session (no secret folder is read or named; issuer rule, Licence-to-Operate 09e4126).
+SID="${CLAUDE_CODE_REMOTE_SESSION_ID:-}"; SID="session_${SID#cse_}"
+KEYFILE=$(grep -l -- "$SID" site/keys/*.json 2>/dev/null | head -1)
+echo "Session: $SID; public key file naming it: ${KEYFILE:-none found (make your key with tools/setup-signing.sh)}"
+if git config --local --get user.signingkey >/dev/null 2>&1; then echo "Git signing: set in this clone"; else echo "Git signing: NOT SET, run tools/setup-signing.sh again before committing"; fi
 AREA=""
-case "$LABEL" in maestro-b-*) AREA=site/factory/dinis-cruz/account-b ;; esac
+AREA=$(dirname "$(grep -l -- "$SID" site/factory/dinis-cruz/*/setup.json 2>/dev/null | head -1)" 2>/dev/null)
+[ "$AREA" = "." ] && AREA=""
 if [ -n "$AREA" ] && [ -d "$AREA" ]; then
   echo "== $AREA/restart.md (top 40 lines) =="; sed -n 1,40p "$AREA/restart.md"
   echo "== $AREA/now.md (top 25 lines) =="; sed -n 1,25p "$AREA/now.md"
@@ -20,5 +23,4 @@ if [ -n "$AREA" ] && [ -d "$AREA" ]; then
 else
   echo "Your area is not mapped in tools/after-compact.sh: find it from your start prompt and read the files listed above."
 fi
-[ -d "$HOME/.sw-secret/vault" ] && echo "Vault copies held this session: $(ls "$HOME/.sw-secret/vault" | wc -l) (names only, never print contents)."
 exit 0
