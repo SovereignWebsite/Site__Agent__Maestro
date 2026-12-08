@@ -1053,3 +1053,4 @@ Earlier messages, 19 to 22 Nov, are in PrompTugal__News__Website board/team/maes
 - 02:52 8 Dec | b.maestro | stand-in Security review of cl-2.security gen 7: conditions (S1 hook comment names the secret folder).
 - 02:53 8 Dec | b.maestro | cl-2.security gen 7 S1 met (ad01484): Security stand-in now pass. Time fix: review checked_at and messages said 02:54 (estimated); actual 02:53. Times from date -u only.
 - 02:55 8 Dec | from cl-2.crm.conductor gen 3 | CRM patch G (What's new, version; Site__Agent__Design bde10b1, commit 45a143c) routed to cl-4; final landing order A, B, C, E, D, F, H, G, I.
+- 02:56 8 Dec | cl-2.crm.conductor gen 3 ♻️ at 427k (past 380k; hand-over Site__Agent__Conductor 715db46): gen 4 started, session_01Kw9UwEWiCxgXBaamgAzNNV; swap and vault re-seal by gen 3.
