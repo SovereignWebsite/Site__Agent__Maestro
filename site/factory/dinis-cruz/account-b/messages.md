@@ -1077,3 +1077,4 @@ Earlier messages, 19 to 22 Nov, are in PrompTugal__News__Website board/team/maes
 - 04:19 8 Dec | wake | cl-2 row and report.json at 04:19; cost line; recycle frequency to Dinis; cl-3 outboxes read (ABP review cl-2.abp gen 5 pass 11dd289, relayed; Signers trailer fix).
 - 08:18 8 Dec | wake | quiet since 04:21; cl-2 row and report.json at 08:19; all children wait on Dinis.
 - 12:18 8 Dec | wake | quiet since 04:21; cl-2 row and report.json at 12:19.
+- 16:18 8 Dec | wake | quiet since 04:21; no cl-8 reply yet; cl-2 row and report.json at 16:19.
