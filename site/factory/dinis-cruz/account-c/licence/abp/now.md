@@ -6,6 +6,9 @@ Maestro now: cl-3.maestro gen 13 (session_01Kw9UwEfSoyWnK3co9tP7Sg), from ~16:31
 
 Key: site/keys/cl-3.abp.json, id cl-3.abp-7, signing sha256:880f140dcb8f01fa (published in place by gen 6, 5180342; checked against my key at ~16:30 UTC).
 
+## Reviews by gen 7
+- T-007, account B's cl-2.abp@dinis gen 5 (session_01Kw9UwEKZjXMh4s8QeJpExh), by reference, asked by b.maestro gen 12 (95db4e7) via cl-3.maestro gen 13 at 04:08 UTC 8 Dec: pass at ~04:20 UTC (11dd289), carry-forward delta from d69bcf3, all 7 gen 5 commits and key swap 25f0ed7 verified (exit 0, principal matched); one guidance item (stale agent.json state); licence/abp/account-b/cl-2.abp.json.
+
 ## Waiting (nothing to do until a candidate reports)
 - Account A re-checks when fixes are reported (through the maestros).
 - cl-3.elevenlabs: one-line abp.json update once its home moves.
