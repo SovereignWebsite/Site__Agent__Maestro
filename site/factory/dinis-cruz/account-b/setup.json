@@ -90,6 +90,7 @@
     ],
     "note": "names only; no values"
   },
-  "started_at": "2026-12-07T22:24Z",
-  "updated_at": "2026-12-08T21:18Z"
+  "started_at": "2026-12-08T21:16Z",
+  "updated_at": "2026-12-08T21:22Z",
+  "wake_choice": "gen 13 keeps the 4-hourly wake while context is small; from about 500k idle, take a longer interval or recycle earlier, and record it here (accountant guidance, Site__Agent__Accountant 460136c)"
 }

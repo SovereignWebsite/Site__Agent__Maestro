@@ -66,7 +66,8 @@
       "received": "2026-12-07T23:31Z",
       "signature": "sealed to b.maestro gen 12 (sha256:f0b61b1882db8d00) in Site__Agent__CRM d744e86, site/factory/dinis-cruz/cl-2/blackhat-eu/sealed/lw6wfak9.b.maestro.enc; an earlier copy to a dead key (24260db) replaced",
       "checked_opens": "2026-12-07T23:31Z by gen 12 (fields only; not printed)",
-      "master_vault": "sealed/b.maestro.gen12/lw6wfak9.blackhat-eu.json.enc (copy of the sealed file; resealed to each next generation)"
+      "master_vault": "sealed/b.maestro.gen13/lw6wfak9.blackhat-eu.json.enc (copy of the sealed file; resealed to each next generation)",
+      "route_gen13": "the cell copy is sealed to gen 12 only; gen 13 reads the master-vault copy in sealed/b.maestro.gen13/ (opened 21:18Z); cell copies to gen 13 at the owners' next re-seal (security guidance, Site__Agent__Security 3ba8c7a)"
     },
     {
       "vault": "iyrukqrv",
@@ -75,7 +76,8 @@
       "received": "2026-12-08T01:09Z",
       "signature": "sealed to b.maestro gen 12 (sha256:f0b61b1882db8d00) in Site__Agent__Conductor b5d342d, site/factory/dinis-cruz/cl-2/crm/sealed/iyrukqrv.b.maestro-gen12.enc",
       "checked_opens": "2026-12-08T01:09Z by gen 12 (not printed)",
-      "master_vault": "sealed/b.maestro.gen12/iyrukqrv.design-studios.enc"
+      "master_vault": "sealed/b.maestro.gen13/iyrukqrv.design-studios.enc",
+      "route_gen13": "the cell copy is sealed to gen 12 only; gen 13 reads the master-vault copy in sealed/b.maestro.gen13/ (opened 21:18Z); cell copies to gen 13 at the owners' next re-seal (security guidance, Site__Agent__Security 3ba8c7a)"
     }
   ],
   "pending": [
