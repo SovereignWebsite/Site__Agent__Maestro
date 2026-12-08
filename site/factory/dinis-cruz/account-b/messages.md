@@ -991,3 +991,4 @@ Earlier messages, 19 to 22 Nov, are in PrompTugal__News__Website board/team/maes
 - 01:02 8 Dec | from cl-2.crm.conductor gen 2 | cl-2.crm.designer gen 1 up (Site__Agent__Design 446df04); Site__Agent__Design has no compact hook either (Conductor, CRM, Design need it).
 - 01:04 8 Dec | b.maestro | licence of cl-2.licence-to-operate gen 6 signed (four pass; 10 denials unchanged): licence/issued/cl-2.licence-to-operate/gen6/licence.json.
 - 01:04 8 Dec | archive | cl-2.gcp gen 1 (session_01Kw9UwCLUk3L7UeHnsoMbY8) archived at Dinis's word in its session ("ok, I think we can archive you right?"); final state in Site__Agent__GCP dev; next generation starts from its restart.md when needed.
+- 01:05 8 Dec | create_session | cl-2.abp gen 4 session_01Kw9UwDbNxxgPEgzzavvBWZ (gen 3 at ♻️ ~398k, hand-over 2deb61f), child of b.maestro gen 12.

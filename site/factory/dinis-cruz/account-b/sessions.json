@@ -238,6 +238,20 @@
    "marks": "🟣"
   },
   {
+   "id": "session_01Kw9UwDbNxxgPEgzzavvBWZ",
+   "agent": "cl-2.abp@dinis",
+   "gen": 4,
+   "parent": "session_01Kw9UwDArLLMyJmn7bdzhqF (b.maestro gen 12)",
+   "started_at": "2026-12-08T01:05Z",
+   "status": "running",
+   "bucket": "working",
+   "updated": "2026-12-08T01:05Z",
+   "repositories": [
+    "SovereignWebsite/site__agent__abp"
+   ],
+   "marks": "🟣"
+  },
+  {
    "id": "session_01Kw9UwDArLLMyJmn7bdzhqF",
    "agent": "maestro.b@account-b.dinis",
    "gen": 12,
