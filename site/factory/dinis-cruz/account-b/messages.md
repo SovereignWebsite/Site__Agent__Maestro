@@ -952,3 +952,4 @@ Earlier messages, 19 to 22 Nov, are in PrompTugal__News__Website board/team/maes
 - 00:26 8 Dec | from cl-2.abp gen 3 | incident recorded (Site__Agent__ABP 1cdc4cc); R14 and a hook block proposed; decisions for Dinis.
 - 00:27 8 Dec | from cl-2.gcp gen 1 | moved home to Site__Agent__GCP at Dinis's word in its session (key 03631b6, area cb9af31, dfab18d; old area a pointer e7d3455); OAuth clients and sign-in verification done; ~331k. sessions.json and its start prompt updated.
 - 00:27 8 Dec | from Dinis | this session | "yes, approve R14 and the tool-level block": passed verbatim to cl-2.abp gen 3 for b.abp.
+- 00:29 8 Dec | from cl-2.abp gen 3 | R14 and the hook block live (Site__Agent__ABP a231485 by b.abp); Site__Agent__Maestro not yet covered by the hook.
