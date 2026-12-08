@@ -2,7 +2,7 @@
  "owner": "dinis-cruz",
  "account": "account-b",
  "kept_by": "b.maestro (maestro.b@account-b.dinis)",
- "updated": "2026-12-08T01:59Z",
+ "updated": "2026-12-08T02:04Z",
  "about": "Every session on account B that is not archived, from list_sessions and get_session (no transcripts). Same shape as cl-8's sessions.json. Rebuilt at b.maestro's wakes; read by the estate observability cell. Titles are not copied (they can carry private detail); only their status marks are.",
  "counts": {
   "live": 206,
@@ -2807,11 +2807,11 @@
    "started_at": "2026-12-07T18:35Z",
    "status": "running",
    "bucket": "working",
-   "updated": "2026-12-07T18:44Z",
+   "updated": "2026-12-08T02:04Z",
    "repositories": [
     "SovereignWebsite/site__agent__conductor"
    ],
-   "marks": "🟣"
+   "marks": "♻️"
   },
   {
    "id": "session_01Kw9UwCkV86N31ccGxYGbA6",
@@ -2968,6 +2968,21 @@
    ],
    "marks": "🟢",
    "notes": "key 7f02252, area a43fd64; no recycle until F-0028 delivered (Dinis ~01:59)"
+  },
+  {
+   "id": "session_01Kw9UwCSsxvwz3Ufcq9SQ9a",
+   "agent": "cl-2.services.conductor@dinis",
+   "gen": 3,
+   "parent": "session_01Kw9UwDArLLMyJmn7bdzhqF (b.maestro gen 12)",
+   "started_at": "2026-12-08T02:04Z",
+   "status": "running",
+   "bucket": "working",
+   "updated": "2026-12-08T02:04Z",
+   "repositories": [
+    "SovereignWebsite/site__agent__conductor",
+    "SovereignWeb-Site/Site__Factory"
+   ],
+   "marks": "🟣"
   }
  ],
  "scheduled_tasks": [
