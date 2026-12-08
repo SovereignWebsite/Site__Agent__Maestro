@@ -2791,9 +2791,9 @@
    "gen": 1,
    "parent": "session_01Kw9UwBkRdJ1TQEsshuX4A6 (cl-2.services.conductor gen 2)",
    "started_at": "2026-12-07T18:41Z",
-   "status": "running",
+   "status": "archived",
    "bucket": "working",
-   "updated": "2026-12-08T01:59Z",
+   "updated": "2026-12-08T02:00Z",
    "repositories": [
     "SovereignWeb-Site/site__factory"
    ],
@@ -2966,7 +2966,8 @@
    "repositories": [
     "SovereignWeb-Site/Site__Factory"
    ],
-   "marks": "🟢"
+   "marks": "🟢",
+   "notes": "key 7f02252, area a43fd64; no recycle until F-0028 delivered (Dinis ~01:59)"
   }
  ],
  "scheduled_tasks": [
