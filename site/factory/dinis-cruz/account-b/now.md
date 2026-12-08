@@ -2,7 +2,12 @@
 
 Gen 12 (https://claude.ai/code/session_01Kw9UwDArLLMyJmn7bdzhqF) took over from gen 11 (session_01Kw9UwDes48qdb4264DkdMb) at 22:24 UTC, started by gen 11 (lineage depth 3 of 8). Licence: https://github.com/SovereignWebsite/Site__Agent__Maestro/blob/240b981/site/factory/dinis-cruz/account-b/licence/gen12/licence.json (issued 22:29 by cl-2.licence-to-operate gen 3, 3d53336; conditions: standing environment note, yes-gates, no private repositories, recycle with a hand-over).
 
-Cost: 1.94 USD, 162,521 tokens of context (get_session, 22:27 UTC); pushes today: 7 (gen 12, this one included); paid tools: none. Wake: trig_01A3AGDcwv7mJ97MfqbVgHDp (18 */4, next 00:18), created by gen 11 at 22:26 and checked by get_trigger; gen 11's trig_01QRxhn6Qd8ZKKBEAGk4toqv disabled. Gen 11 ended at 615,403 tokens and 49.23 USD by its own get_session (accountant reads 50.56 USD) and archived.
+Cost: 15.71 USD, 383,837 tokens of context (get_session, 00:18 UTC 8 Dec); pushes today: about 40 (gen 12, 7 to 8 Dec); paid tools: none. Wake: trig_01A3AGDcwv7mJ97MfqbVgHDp (18 */4, next 00:18), created by gen 11 at 22:26 and checked by get_trigger; gen 11's trig_01QRxhn6Qd8ZKKBEAGk4toqv disabled. Gen 11 ended at 615,403 tokens and 49.23 USD by its own get_session (accountant reads 50.56 USD) and archived.
+
+## 00:18 wake (8 Dec)
+- Context 384k (mark 700k, autocompact 784k), lineage depth 3. No new outbox to b.maestro since cl-3's 16:26.
+- Recycle frequency, last 24 h: cl-2.security 4 (gens 2 to 5), cl-2.licence-to-operate 3, cl-2.jml 3, cl-2.abp 2, cl-2.accountant 2, cl-2.aws.conductor 2, cl-2.crm.conductor 1. Most were under the old 250k mark before 15:16; since the 380k rule each recycled once at its mark (reviewers fill ~380k in 4 to 8 hours). Told Dinis.
+- With Dinis: Site__Agent__GCP (private, made directly, not via infra): adopt by infra or redo; lane words in own sessions for cl-2.crm.conductor gen 2, cl-2.security gen 5, cl-2.abp gen 3 (ABP R1); CRM trusted-list patch for his Black Hat vault waits on cl-4 (outbox 6304aa4).
 
 ## 22:26 take-over (gen 12)
 - Key: enc sha256:f0b61b1882db8d00, signing sha256:64cf323dc231e3a5. Gen 11 published the area key and resealed the 12 master-vault keys (e1837db), deleted its site/keys/maestro.b.json (dd0f3b1); gen 12 added its own alone (19b8df5). All 12 open (not printed, mode 600). vault-keys.json, setup.json, agent.json, sessions.json at gen 12 (ee01996).

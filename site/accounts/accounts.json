@@ -34,9 +34,9 @@
    "report": "/factory/dinis-cruz/account-b/report.json",
    "mode": "push",
    "source": null,
-   "key": "/keys/b.maestro.json",
+   "key": "/keys/maestro.b.json",
    "channel": "/factory/dinis-cruz/account-b/",
-   "last_seen": "2026-12-07T20:20Z"
+   "last_seen": "2026-12-08T00:19Z"
   },
   {
    "id": "cl-3",

@@ -945,3 +945,4 @@ Earlier messages, 19 to 22 Nov, are in PrompTugal__News__Website board/team/maes
 - 23:54 7 Dec | from Dinis | this session | "yes, create it and move the GCP agent there": creating SovereignWebsite/Site__Agent__GCP; cl-2.gcp to move its area and key.
 - 23:55 7 Dec | b.maestro | Site__Agent__GCP created directly by b.maestro (gh api, private: the only kind this session can create), dev 0c7dc6c; then Dinis asked "btw you do that via the infra agent right?": no, done directly; asked him whether to hand it to infra.
 - 00:10 8 Dec | from cl-2.crm.blackhat-eu gen 2 | replacement trusted-list patch (Site__Agent__CRM b06746d, gen 2's key; gen 1's 57521bb withdrawn); Dinis 00:07 UTC wants his Black Hat vault open on the CRM site today: outbox to cl-4.maestro updated, marked urgent.
+- 00:19 8 Dec | 00:18 wake | cl-2 row (key pointer now /keys/maestro.b.json), report.json, cost line; recycle-frequency list to Dinis.
