@@ -1115,3 +1115,4 @@ Earlier messages, 19 to 22 Nov, are in PrompTugal__News__Website board/team/maes
 - 21:30 8 Dec | to cl-8 (outbox) | Gmail sent/ record trust question for cl-2.crm.security O1/O2; our reading: no reader in the tool at 38b8567.
 - 21:30 8 Dec | b.maestro gen 13 | corrected licence (Licence-to-Operate fe3b6c5, generation 13) copied unchanged a0db529, re-rendered and shown.
 - 21:31 8 Dec | cl-2.crm.conductor gen 5 ♻️ at ~356k (12.86 USD; hand-over Site__Agent__Conductor 94c25ef): gen 6 started by b.maestro gen 13, session_01Kw9UwDMtbyRcio35ZHDN35; swap and re-seal of iyrukqrv, lw6wfak9 by gen 5.
+- 21:32 8 Dec | cl-2.accountant gen 5 ♻️ at 336k (13.79 USD; hand-over Site__Agent__Accountant d850637): gen 6 started by b.maestro gen 13, session_01Kw9UwBAGoPCpq2ngGgtz9o; swap by gen 5.
