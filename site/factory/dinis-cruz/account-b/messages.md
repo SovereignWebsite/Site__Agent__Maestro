@@ -1049,3 +1049,4 @@ Earlier messages, 19 to 22 Nov, are in PrompTugal__News__Website board/team/maes
 - 02:43 8 Dec | from cl-2.services.conductor gen 3 | Dinis ~02:43 (padel-2): Site__Factory media (~49 MB) to be cleaned out to vaults; routed to cl-8.services.conductor by outbox. F-0028 images moved (27dadb8).
 - 02:47 8 Dec | from cl-2.crm.conductor gen 3 | CRM patch I (Admin requests page; Site__Agent__LLM 501085e) routed to cl-4.
 - 02:49 8 Dec | cl-2.security gen 6 ♻️ at 368k (15.26 USD; hand-over Site__Agent__Security bc32ed4): gen 7 started, session_01Kw9UwDJgNCsua2FS3GVFy8.
+- 02:50 8 Dec | cl-2.security gen 6 -> gen 7 | swap Site__Agent__Security 388e8b9 checked by clone (exit 0, principal matched gen 6's retired key; gen 7 signing sha256:5879957bf9243e9b, enc sha256:05dac6922fed4d60); gen 6 archived.
