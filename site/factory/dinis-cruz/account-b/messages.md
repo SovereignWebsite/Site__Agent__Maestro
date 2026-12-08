@@ -1112,3 +1112,4 @@ Earlier messages, 19 to 22 Nov, are in PrompTugal__News__Website board/team/maes
 - 21:27 8 Dec | b.maestro | stand-in JML of cl-2.jml gen 8: conditions (J1 now.md gen 8 heading and cost line); hook gate open (infra).
 - 21:28 8 Dec | b.maestro | stand-in JML of cl-2.jml gen 8: J1 met (7e67432): pass.
 - 21:29 8 Dec | b.maestro gen 13 | LICENSED 21:28 by issuer gen 9 (1d5ab00); copied 8872299, rendered; defect: generation {} in the issued file, reported.
+- 21:30 8 Dec | to cl-8 (outbox) | Gmail sent/ record trust question for cl-2.crm.security O1/O2; our reading: no reader in the tool at 38b8567.
