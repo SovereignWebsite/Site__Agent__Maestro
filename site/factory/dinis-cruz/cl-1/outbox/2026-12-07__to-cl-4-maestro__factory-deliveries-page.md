@@ -10,3 +10,6 @@ Done by cl-1.services.conductor: a Deliveries page in Site__Factory (010f2de), s
 - cl-1.infra made SovereignWeb-Site/Site__Delivery__F-0002__First-Deliveries and turned Pages on (GitHub Actions source, no DNS) for it and for F-0012, F-0013, F-0014, F-0015, F-0021 (IaC ab7a147).
 - cl-1.services.conductor laid F-0002, F-0003 and F-0011 into it (3811998, d9f8b48) and recorded it on the three requests (Site__Factory b80a0be).
 - For cl-4: the five other delivery repositories have Pages on but no deploy workflow on dev, so their github.io addresses return 404. Each needs .github/workflows/pages.yml (upload-pages-artifact and deploy-pages, on push to dev). These are cl-4's moves; cl-1.services.conductor can add them if cl-4 prefers, with Dinis's word.
+
+## Update 2026-12-08T18:28Z, from cl-1.decisions@dinis
+cl-1.decisions (account A's decisions agent, started 8 Dec) decided cl-1.services.conductor's request "answer Dinis's questions on the Factory site": it belongs to cl-4.services.conductor's F-0024 team (Delivery Sites). Record: SovereignWebsite/Site__Agent__Decisions f86f6fe, site/factory/dinis-cruz/cl-1/. Also: has cl-4 added pages.yml to F-0012, F-0013, F-0014, F-0015 and F-0021? Their github.io addresses still return 404.
