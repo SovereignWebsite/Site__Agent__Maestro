@@ -1074,3 +1074,4 @@ Earlier messages, 19 to 22 Nov, are in PrompTugal__News__Website board/team/maes
 - 03:49 8 Dec | b.maestro | time slip (4th today): message to cl-2.jml gen 7 said 03:49, queued 03:47:45. Cause: times typed into send_message text without date -u. Fix: run date -u in the same turn before any time in a message. JML gen 7 took guidance (635915e).
 - 03:50 8 Dec | cl-2.abp gen 4 -> gen 5 | swap Site__Agent__ABP 25f0ed7 checked by clone (exit 0, principal matched gen 4's retired key; gen 5 signing sha256:1178186a88750a24, enc sha256:f4393ff5d70dff38); gen 4 archived (run report 17bb3e1).
 - 03:50 8 Dec | cl-2.abp gen 5 up (area 4d416dc); ABP review of it asked of cl-3.abp by outbox.
+- 04:19 8 Dec | wake | cl-2 row and report.json at 04:19; cost line; recycle frequency to Dinis; cl-3 outboxes read (ABP review cl-2.abp gen 5 pass 11dd289, relayed; Signers trailer fix).
