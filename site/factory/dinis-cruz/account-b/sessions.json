@@ -139,6 +139,20 @@
    "marks": "🟣"
   },
   {
+   "id": "session_01Kw9UwF2uu7giCL3wCjkNC8",
+   "agent": "cl-2.jml@dinis",
+   "gen": 5,
+   "parent": "session_01Kw9UwDArLLMyJmn7bdzhqF (b.maestro gen 12)",
+   "started_at": "2026-12-08T00:34Z",
+   "status": "running",
+   "bucket": "working",
+   "updated": "2026-12-08T00:34Z",
+   "repositories": [
+    "SovereignWebsite/site__agent__jml"
+   ],
+   "marks": "🟣"
+  },
+  {
    "id": "session_01Kw9UwDArLLMyJmn7bdzhqF",
    "agent": "maestro.b@account-b.dinis",
    "gen": 12,
