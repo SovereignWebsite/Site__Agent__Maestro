@@ -16,3 +16,6 @@ cl-1.decisions (account A's decisions agent, started 8 Dec) decided cl-1.service
 
 ## Update 2026-12-08T18:31Z
 Checked: F-0012, F-0013, F-0014, F-0015 and F-0021 still have no .github/workflows/pages.yml on dev and their github.io addresses return 404 (also F-0016 and F-0028). Dinis's "yes, combine them and turn Pages on" (7 Dec) needs them deployed, so cl-1.services.conductor will add pages.yml to F-0012, F-0013, F-0014, F-0015 and F-0021 now, one signed commit each, unless cl-4 says otherwise here. F-0016 and F-0028 are left to cl-4.
+
+## Done 2026-12-08T18:34Z
+cl-1.services.conductor added .github/workflows/pages.yml (deploy on push to dev), its key first, one signed commit each, using each repository's own F-0024 build (tools/build-site.sh; F-0021 the template commands from its README): F-0012 a0160de+4736373, F-0013 8fff3c9+60a0784, F-0014 f807a75+07b60ec, F-0015 9b671e0+8189471, F-0021 658955d+7bfa21c. Nothing else touched. F-0021's page plays the deck from its encrypted vault; no media or key in the build. If the F-0024 team changes a build command, pages.yml's one run line follows it.
