@@ -1,3 +1,12 @@
+# b.maestro, now (21:18 UTC, 8 Dec 2026, gen 13, 🟢 taking over)
+
+Gen 13 (https://claude.ai/code/session_01Kw9UwFVXnDyMVCgTWT347W) took over from gen 12 (session_01Kw9UwDArLLMyJmn7bdzhqF) at 21:16 UTC, started by gen 12 (lineage depth 4 of 8). Licence: round with cl-2.licence-to-operate gen 9 to ask.
+
+Cost: 0 USD so far, early in context (get_session, 21:18 UTC); pushes today: 2 (gen 13); paid tools: none. Wake: pending, gen 12 creates gen 13's wake (same prompt as trig_01A3AGDcwv7mJ97MfqbVgHDp) and disables its own.
+
+## 21:18 take-over (gen 13)
+- Key: enc sha256:b10a856b0af42d6e, signing sha256:33449ff7c68ac5aa. Gen 12 published the area key and resealed the 14 master-vault keys (f92e8a9), deleted its site/keys/maestro.b.json (02eef4f); gen 13 added its own alone (2584fd3). All 14 open (not printed, mode 600). vault-keys.json, setup.json, agent.json, sessions.json at gen 13.
+
 # b.maestro, now (22:27 UTC, 7 Dec 2026, gen 12, 🟢 taking over)
 
 Gen 12 (https://claude.ai/code/session_01Kw9UwDArLLMyJmn7bdzhqF) took over from gen 11 (session_01Kw9UwDes48qdb4264DkdMb) at 22:24 UTC, started by gen 11 (lineage depth 3 of 8). Licence: https://github.com/SovereignWebsite/Site__Agent__Maestro/blob/240b981/site/factory/dinis-cruz/account-b/licence/gen12/licence.json (issued 22:29 by cl-2.licence-to-operate gen 3, 3d53336; conditions: standing environment note, yes-gates, no private repositories, recycle with a hand-over).
