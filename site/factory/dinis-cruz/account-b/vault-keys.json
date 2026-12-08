@@ -64,10 +64,10 @@
       "site": "dev.send.sgraph.ai: Dinis's Black Hat Europe 2026 week (CRM vault)",
       "made_by": "cl-2.crm.blackhat-eu gen 1, at Dinis's word",
       "received": "2026-12-07T23:31Z",
-      "signature": "sealed to b.maestro gen 12 (sha256:f0b61b1882db8d00) in Site__Agent__CRM d744e86, site/factory/dinis-cruz/cl-2/blackhat-eu/sealed/lw6wfak9.b.maestro.enc; an earlier copy to a dead key (24260db) replaced",
-      "checked_opens": "2026-12-07T23:31Z by gen 12 (fields only; not printed)",
+      "signature": "sealed to b.maestro gen 13 (sha256:b10a856b0af42d6e) in Site__Agent__CRM 41680eb, site/factory/dinis-cruz/cl-2/blackhat-eu/sealed/lw6wfak9.b.maestro.enc (replaces gen 12's)",
+      "checked_opens": "2026-12-08T22:37Z by gen 13 (fields only; matches the master-vault copy; not printed)",
       "master_vault": "sealed/b.maestro.gen13/lw6wfak9.blackhat-eu.json.enc (copy of the sealed file; resealed to each next generation)",
-      "route_gen13": "the cell copy is sealed to gen 12 only; gen 13 reads the master-vault copy in sealed/b.maestro.gen13/ (opened 21:18Z); cell copies to gen 13 at the owners' next re-seal (security guidance, Site__Agent__Security 3ba8c7a)"
+      "route_gen13": "cell copy and master-vault copy both sealed to gen 13"
     },
     {
       "vault": "iyrukqrv",
