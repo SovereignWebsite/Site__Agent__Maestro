@@ -1051,3 +1051,4 @@ Earlier messages, 19 to 22 Nov, are in PrompTugal__News__Website board/team/maes
 - 02:49 8 Dec | cl-2.security gen 6 ♻️ at 368k (15.26 USD; hand-over Site__Agent__Security bc32ed4): gen 7 started, session_01Kw9UwDJgNCsua2FS3GVFy8.
 - 02:50 8 Dec | cl-2.security gen 6 -> gen 7 | swap Site__Agent__Security 388e8b9 checked by clone (exit 0, principal matched gen 6's retired key; gen 7 signing sha256:5879957bf9243e9b, enc sha256:05dac6922fed4d60); gen 6 archived.
 - 02:52 8 Dec | b.maestro | stand-in Security review of cl-2.security gen 7: conditions (S1 hook comment names the secret folder).
+- 02:53 8 Dec | b.maestro | cl-2.security gen 7 S1 met (ad01484): Security stand-in now pass. Time fix: review checked_at and messages said 02:54 (estimated); actual 02:53. Times from date -u only.
