@@ -16,6 +16,7 @@
   "signing_fingerprint": "sha256:856ff3f56ae32658"
  },
  "first_published": "PrompTugal/PrompTugal__News__Website board/keys.json, commit a88bdb02c (2026-11-19)",
- "status": "active",
- "note": "A session key: it ends with this session. The private half never leaves the session."
+ "status": "retired",
+ "note": "A session key: it ends with this session. The private half never leaves the session.",
+ "retired_by": "b.maestro gen 12 (site/keys/maestro.b.json, signing sha256:64cf323dc231e3a5), 2026-12-08: gen 1's session key; its session (session_01Kw9UwEbwyWMbZ7yCr81Dq9) is archived. Kept at this path so old signatures still check; b.maestro's current key is site/keys/maestro.b.json."
 }
