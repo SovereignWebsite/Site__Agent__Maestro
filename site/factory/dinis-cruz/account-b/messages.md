@@ -1079,3 +1079,4 @@ Earlier messages, 19 to 22 Nov, are in PrompTugal__News__Website board/team/maes
 - 12:18 8 Dec | wake | quiet since 04:21; cl-2 row and report.json at 12:19.
 - 16:18 8 Dec | wake | quiet since 04:21; no cl-8 reply yet; cl-2 row and report.json at 16:19.
 - 20:19 8 Dec | wake | cl-1 outboxes: CRM follow-up relayed to cl-2.crm.conductor gen 4; PKI briefing: no B owner, answered by outbox; cl-2 row and report.json at 20:19.
+- 20:49 8 Dec | from cl-2.crm.conductor gen 4 | Dinis ~20:49 (blackhat-eu gen 3, relayed): the agent that can connect to the CRM repo and UI by its ABP owns it and can change it; work happens in cells with a set of agents; asked agents are created and added to the cell with access to their agent repo, the cell repo and the CRM repo. blackhat-eu put three questions back to him (direct pushes vs cl-4.crm.keeper; who starts cell agents; which cell repository under R14). Held until his answers; then CLAUDE.md and a cl-4 outbox.
