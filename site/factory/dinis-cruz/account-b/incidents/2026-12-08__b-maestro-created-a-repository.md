@@ -34,3 +34,6 @@ Dinis Cruz, in b.maestro gen 12's session: "yes, approve R14 and the tool-level 
 - R14 in abp/policies.json and the hook block (repository create, delete, rename, edit, archive, fork; gh api, gh repo and curl forms) by b.abp: Site__Agent__ABP a231485; recorded by cl-2.abp fa006cf. Policy side closed.
 - Limits: only sessions in repositories carrying the ABP hook are covered (Site__Agent__Maestro does not carry it yet); infra has no grant in Site__Agent__ABP yet; a hard block is account-wide or a GitHub organisation setting (Dinis).
 - Still open: b.factory adopting Site__Agent__GCP as public (needs Dinis's word in its session).
+
+## Closed (00:31 UTC 8 Dec)
+b.factory adopted Site__Agent__GCP on Dinis's word in its session (IaC dev ae1fca8, org apply run 47954220128); Dinis made it public himself. Nothing left open.
