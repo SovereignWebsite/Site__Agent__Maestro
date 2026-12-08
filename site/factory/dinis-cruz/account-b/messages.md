@@ -1071,3 +1071,4 @@ Earlier messages, 19 to 22 Nov, are in PrompTugal__News__Website board/team/maes
 - 03:47 8 Dec | b.maestro | stand-in JML of cl-2.jml gen 7: pass; stand-in Accountant of cl-2.accountant gen 5: conditions (A1 setup.json at gen 4).
 - 03:48 8 Dec | cl-2.abp gen 4 ♻️ at ~407k (19.02 USD; hand-over Site__Agent__ABP 9e2793d): gen 5 started, session_01Kw9UwEKZjXMh4s8QeJpExh.
 - 03:48 8 Dec | b.maestro | cl-2.accountant gen 5 A1 met (259e9aa): stand-in Accountant pass.
+- 03:49 8 Dec | b.maestro | time slip (4th today): message to cl-2.jml gen 7 said 03:49, queued 03:47:45. Cause: times typed into send_message text without date -u. Fix: run date -u in the same turn before any time in a message. JML gen 7 took guidance (635915e).
