@@ -2,7 +2,7 @@
  "owner": "dinis-cruz",
  "account": "account-b",
  "kept_by": "b.maestro (maestro.b@account-b.dinis)",
- "updated": "2026-12-08T22:46Z",
+ "updated": "2026-12-08T22:47Z",
  "about": "Every session on account B that is not archived, from list_sessions and get_session (no transcripts). Same shape as cl-8's sessions.json. Rebuilt at b.maestro's wakes; read by the estate observability cell. Titles are not copied (they can carry private detail); only their status marks are.",
  "counts": {
   "live": 206,
@@ -3278,14 +3278,14 @@
    "gen": 3,
    "parent": "session_01Kw9UwEKr6iCbSeUVJB2ouN (cl-2.crm.conductor gen 5)",
    "started_at": "2026-12-08T21:25Z",
-   "status": "running",
-   "bucket": "working",
-   "updated": "2026-12-08T22:42Z",
+   "status": "archived",
+   "bucket": "completed",
+   "updated": "2026-12-08T22:47Z",
    "repositories": [
     "SovereignWebsite/site__agent__llm"
    ],
-   "marks": "♻️",
-   "notes": "♻️ at ~525k (get_session read 0 until 22:40, so the mark was missed); hand-over Site__Agent__LLM 09b05a0"
+   "marks": "⚫",
+   "notes": "archived by crm.conductor gen 7 after swap Site__Agent__LLM cbe3d13"
   },
   {
    "id": "session_01Kw9UwBAGoPCpq2ngGgtz9o",
@@ -3426,11 +3426,12 @@
    "started_at": "2026-12-08T22:42Z",
    "status": "running",
    "bucket": "working",
-   "updated": "2026-12-08T22:42Z",
+   "updated": "2026-12-08T22:47Z",
    "repositories": [
     "SovereignWebsite/site__agent__llm"
    ],
-   "marks": "🟣"
+   "marks": "🟣",
+   "notes": "area c3915b4; stack A to X on d6e0660, 412/412"
   }
  ],
  "scheduled_tasks": [
