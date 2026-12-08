@@ -995,3 +995,4 @@ Earlier messages, 19 to 22 Nov, are in PrompTugal__News__Website board/team/maes
 - 01:05 8 Dec | recycle done | cl-2.crm.conductor gen 3 key 9ee8744 and vault seals ee210db checked (signed by gen 2; enc sha256:ab05fc0755a084a7; both vault keys open for gen 3); gen 2 (session_01Kw9UwF5ZdrLLGP8LbvgGTY) archived.
 - 01:06 8 Dec | recycle done | cl-2.abp gen 4 key aa6941f checked by clone (signed by gen 3's key; enc sha256:839334193c1857ef); gen 3 (session_01Kw9UwDFn16qsAhV245Ba8S) archived.
 - 01:08 8 Dec | create_session | cl-2.accountant gen 4 session_01Kw9UwFYVPKmnu7tRiGeSMg (gen 3 at ♻️ 325k, 12.27 USD, hand-over 5e74686; asked to use the full 380k mark), child of b.maestro gen 12.
+- 01:09 8 Dec | create_session | cl-2.security gen 6 session_01Kw9UwAxTPfm9zdk9cjZGNj (gen 5 at ♻️ 380k, 15.43 USD, hand-over a44e824), child of b.maestro gen 12.
