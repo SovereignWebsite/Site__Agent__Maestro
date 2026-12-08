@@ -229,9 +229,9 @@
    "gen": 3,
    "parent": "session_01Kw9UwDArLLMyJmn7bdzhqF (b.maestro gen 12)",
    "started_at": "2026-12-08T01:01Z",
-   "status": "running",
+   "status": "archived",
    "bucket": "working",
-   "updated": "2026-12-08T02:55Z",
+   "updated": "2026-12-08T02:58Z",
    "repositories": [
     "SovereignWebsite/site__agent__conductor"
    ],
