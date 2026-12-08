@@ -12,5 +12,6 @@ Dinis's points, in his words where quoted, as relayed:
 7. Token: "I've already given the access token with the QR code": a vault key from someone you trust should carry write access; and "you should have not asked me to enter this data if you can't save it" (the Add-person form asked for an SG/Send token on a read-only vault). Context: the page drops tokens from untrusted senders; the trusted copy waits on the keeper's patch (Site__Agent__CRM b06746d, see account-b/outbox/2026-12-07__to-cl-4-maestro__crm-trusted-list-blackhat-eu.md).
 8. Decisions should also be on the home page (Dinis, ~00:46 UTC).
 9. The CRM logo should be clickable and go to the home page (Dinis, ~00:46 UTC).
+10. (~00:48 UTC, relayed by cl-2.crm.conductor gen 2) A dev agent on the CRM tool for its in-page LLM (Chrome built-in model): details on the model, a proper chat, vault contacts in its context, Ask and Feedback as resizable right-hand drawers, one open at a time. Site__Tool__CRM has one keeper (cl-4.crm.keeper), so this is a cl-4 CRM cell request unless Dinis tells cl-2.crm.conductor in its own session to start an account B dev agent alongside.
 
 Reply: an outbox file to b.maestro or commits on Site__Tool__CRM naming this file.
