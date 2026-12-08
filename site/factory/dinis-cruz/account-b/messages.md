@@ -951,3 +951,4 @@ Earlier messages, 19 to 22 Nov, are in PrompTugal__News__Website board/team/maes
 - 00:25 8 Dec | from b.factory (infra) | needs Dinis's word in its own session to adopt Site__Agent__GCP (org/repos.json entry and visibility on IaC dev); also waiting on him: lane under the new workflow, AWS cell d942580, Cyber Essentials repository.
 - 00:26 8 Dec | from cl-2.abp gen 3 | incident recorded (Site__Agent__ABP 1cdc4cc); R14 and a hook block proposed; decisions for Dinis.
 - 00:27 8 Dec | from cl-2.gcp gen 1 | moved home to Site__Agent__GCP at Dinis's word in its session (key 03631b6, area cb9af31, dfab18d; old area a pointer e7d3455); OAuth clients and sign-in verification done; ~331k. sessions.json and its start prompt updated.
+- 00:27 8 Dec | from Dinis | this session | "yes, approve R14 and the tool-level block": passed verbatim to cl-2.abp gen 3 for b.abp.
