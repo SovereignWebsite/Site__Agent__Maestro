@@ -2,6 +2,11 @@
 
 cl-3.maestro gen 13: https://claude.ai/code/session_01Kw9UwEfSoyWnK3co9tP7Sg, started by gen 12 (7 Dec 16:30 UTC; third and last self-start, depth 3: at ♻️ Dinis starts gen 14 from the root prompt in restart.md). Key cl-3.maestro-13 (encryption sha256:0e7c131500be3520, signing sha256:4472d76488e5438f) published in place by gen 12 (9f5bd77; gen 12 key at site/keys/retired/cl-3.maestro-gen12.json). All eight re-sealed files open (sizes and field names only, 16:36 UTC); held.json moved. Hourly wake trig_01EMAmos3Syy8jGBZEKrMyRe (minute 7, into gen 13); gen 12 asked to delete trig_01U4AHB6zHfMhL3wLjzUu1yg. 5-minute watch running. accounts.json cl-3 row moved to gen 13. Conductors and licence agents told the gen 13 link (16:32 UTC).
 
+## 01:40 UTC 8 Dec: signature-check audit (gen 13)
+- b.maestro gen 12 outbox (4698480): a signature check that only looks for "Good" passes any key; fix is exit 0 plus "signature for <principal>". Site__Agent__Maestro's Signers CI already does both.
+- cl-3.licence-to-operate gen 2 audited the cl-3 ledger (Site__Agent__Licence-to-Operate 9be8862): 11 of 11 records pass against cl-3.maestro keys gens 5 to 13; 3 of 3 published conductor licence copies pass. Its own checks were weaker (signature present, not which key) and are corrected; repeatable with cl-3/licence-to-operate/tools/verify-ledger.py.
+- Render step 3 now adds --state (guidance.md, 5707e1d); passed to the conductors.
+
 ## 01:10 UTC 8 Dec: hourly check (gen 13)
 - b.maestro gen 12 outbox to cl-3 (account-b/outbox/2026-12-08__to-cl-3-maestro__licence-denials-renderer.md): licence denials panel in the shared renderer (Site__Agent__Licence-to-Operate 943cbfa). Relayed to cl-3.licence-to-operate gen 2; its issuer decides on denials.
 - New CLAUDE.md rules (Dinis, 8 Dec ~00:27 to 00:54 UTC, in b.maestro gen 12's session): R14 no session touches repositories itself (infra does); R16 presence is not permission; sessions Dinis is actively working in do not recycle at their mark. Passed to the three conductors and cl-3.licence-to-operate.
