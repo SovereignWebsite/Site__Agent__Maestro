@@ -130,7 +130,7 @@
    "gen": 5,
    "parent": "session_01Kw9UwDArLLMyJmn7bdzhqF (b.maestro gen 12)",
    "started_at": "2026-12-08T00:31Z",
-   "status": "running",
+   "status": "archived",
    "bucket": "working",
    "updated": "2026-12-08T00:31Z",
    "repositories": [
