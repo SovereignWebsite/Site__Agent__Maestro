@@ -2,12 +2,12 @@
   "account": "cl-2",
   "was": "B",
   "maestro": "b.maestro gen 12 (maestro.b@account-b.dinis), https://claude.ai/code/session_01Kw9UwDArLLMyJmn7bdzhqF",
-  "as_of": "2026-12-08T16:19Z",
-  "next_by": "2026-12-08T20:19Z",
+  "as_of": "2026-12-08T20:19Z",
+  "next_by": "2026-12-09T00:19Z",
   "bandwidth": {
     "week": "cl-2 week reset Mon 7 Dec 00:00 UTC; still wound down: only b.maestro, conductor.b, higgsfield.b (and feet-fables.deck.b by Dinis's word); no broadcasts",
     "resets": "Mon 14 Dec 00:00 UTC",
-    "maestro_context": "gen 12, 569k at 16:18 (100.68 USD); hand-over by 700k; successor before autocompact 784k"
+    "maestro_context": "gen 12, 578k at 20:18 (105.43 USD); hand-over by 700k; successor before autocompact 784k"
   },
   "centres_of_gravity": [
     "7 Dec 22:24Z-8 Dec 00:18Z: b.maestro gen 12 took over (key swap signed by gen 11, master vault 13 keys with lw6wfak9) and was licensed (3d53336); cl-2.gcp started and licensed; seven recycles checked and archived (jml 4, issuer 4, crm.conductor 2, abp 3, accountant 3, security 5; aws.conductor 3 by gen 11); licences now bind the agent's key; b.maestro signed the issuer's gen 4 licence and stood in for accountant and security reviews; Site__Agent__GCP created (private, directly, not via infra: Dinis to decide); CRM trusted-list patch for Dinis's Black Hat vault routed to cl-4 (urgent)",

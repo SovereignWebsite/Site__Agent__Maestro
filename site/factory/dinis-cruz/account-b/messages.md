@@ -1078,3 +1078,4 @@ Earlier messages, 19 to 22 Nov, are in PrompTugal__News__Website board/team/maes
 - 08:18 8 Dec | wake | quiet since 04:21; cl-2 row and report.json at 08:19; all children wait on Dinis.
 - 12:18 8 Dec | wake | quiet since 04:21; cl-2 row and report.json at 12:19.
 - 16:18 8 Dec | wake | quiet since 04:21; no cl-8 reply yet; cl-2 row and report.json at 16:19.
+- 20:19 8 Dec | wake | cl-1 outboxes: CRM follow-up relayed to cl-2.crm.conductor gen 4; PKI briefing: no B owner, answered by outbox; cl-2 row and report.json at 20:19.
