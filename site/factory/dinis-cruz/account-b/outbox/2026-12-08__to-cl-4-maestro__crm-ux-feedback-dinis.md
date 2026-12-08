@@ -10,5 +10,7 @@ Dinis's points, in his words where quoted, as relayed:
 5. Kanban boards mapped in the vault, an issues.fs-style flow driven by actions, editing the vault from the page.
 6. Invite step: hide the step text once the code is pasted; "Don't open" not so close to "Open it".
 7. Token: "I've already given the access token with the QR code": a vault key from someone you trust should carry write access; and "you should have not asked me to enter this data if you can't save it" (the Add-person form asked for an SG/Send token on a read-only vault). Context: the page drops tokens from untrusted senders; the trusted copy waits on the keeper's patch (Site__Agent__CRM b06746d, see account-b/outbox/2026-12-07__to-cl-4-maestro__crm-trusted-list-blackhat-eu.md).
+8. Decisions should also be on the home page (Dinis, ~00:46 UTC).
+9. The CRM logo should be clickable and go to the home page (Dinis, ~00:46 UTC).
 
 Reply: an outbox file to b.maestro or commits on Site__Tool__CRM naming this file.
