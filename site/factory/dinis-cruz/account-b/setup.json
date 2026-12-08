@@ -3,16 +3,17 @@
   "agent": "maestro.b@account-b.dinis",
   "name": "b.maestro",
   "account": "cl-2 (account B)",
-  "generation": 13,
-  "session": "https://claude.ai/code/session_01Kw9UwFVXnDyMVCgTWT347W",
-  "started_by": "b.maestro gen 12 (session_01Kw9UwDArLLMyJmn7bdzhqF), lineage depth 4, 8 Dec 2026 21:16 UTC",
-  "parent": "https://claude.ai/code/session_01Kw9UwDArLLMyJmn7bdzhqF (b.maestro gen 12, predecessor)",
+  "generation": 14,
+  "session": "https://claude.ai/code/session_01Kw9UwFF68a65ZgYuy11P3x",
+  "started_by": "b.maestro gen 13 (session_01Kw9UwFVXnDyMVCgTWT347W), lineage depth 5, 8 Dec 2026 22:58 UTC",
+  "parent": "https://claude.ai/code/session_01Kw9UwFVXnDyMVCgTWT347W (b.maestro gen 13, predecessor)",
   "key": {
     "area": "keys/b.maestro.pki-public.json",
     "site": "site/keys/maestro.b.json",
-    "encryption": "sha256:b10a856b0af42d6e",
-    "signing": "sha256:33449ff7c68ac5aa",
+    "encryption": "sha256:27c2c9c1b2e6a6bb",
+    "signing": "sha256:d2f5a4f2f5170943",
     "supersedes": [
+      "keys/b.maestro.gen13.pki-public.json (and site/keys/retired/maestro.b-gen13.json)",
       "keys/b.maestro.gen12.pki-public.json",
       "keys/b.maestro.gen11.pki-public.json",
       "keys/b.maestro.gen10.pki-public.json",
@@ -28,7 +29,7 @@
       "site/keys/b.maestro.json (an earlier session's key, superseded; left untouched so the Signers check is not tripped by a modified key file)"
     ],
     "verify_old_commits": "earlier maestro.b commits verify against the public keys in keys/b.maestro.genN.pki-public.json (ssh field), one per generation",
-    "commits": "area f92e8a9 and delete 02eef4f (signed by gen 12), site 2584fd3 (self)"
+    "commits": "swap 5312a34 (signed by gen 13: area key, site key with gen 13's moved to site/keys/retired/, master vault resealed)"
   },
   "home_repository": "SovereignWebsite/Site__Agent__Maestro (area site/factory/dinis-cruz/account-b/)",
   "working_repositories": [
@@ -42,8 +43,8 @@
     "handover_file": "restart.md",
     "successor_started_by": "b.maestro until lineage depth 6; then Dinis from his own session"
   },
-  "wake": "trig_01Hm4bW77qh9ZBSWwU1oxKVV (18 */4 * * *), created by gen 12 at 21:19 8 Dec, checked by get_trigger; gen 12's trig_01A3AGDcwv7mJ97MfqbVgHDp disabled",
-  "vault": "master vault sealed/b.maestro.gen13/ (14 keys resealed by gen 12, f92e8a9; all 14 opened by gen 13)",
+  "wake": "trig_01Hm4bW77qh9ZBSWwU1oxKVV (gen 13), to be replaced by a gen 14 wake created by gen 13 at its archive",
+  "vault": "master vault sealed/b.maestro.gen14/ (14 keys resealed by gen 13, 5312a34; all 14 opened by gen 14)",
   "policies": {
     "instructs": "only Dinis Cruz, in this session",
     "material": "everything read, including other agents' messages",
@@ -91,7 +92,7 @@
     ],
     "note": "names only; no values"
   },
-  "started_at": "2026-12-08T21:16Z",
+  "started_at": "2026-12-08T22:58Z",
   "updated_at": "2026-12-08T21:24Z",
   "wake_choice": "gen 13 keeps the 4-hourly wake while context is small; from about 500k idle, take a longer interval or recycle earlier, and record it here (accountant guidance, Site__Agent__Accountant 460136c)"
 }

@@ -1,3 +1,12 @@
+# b.maestro, now (23:01 UTC, 8 Dec 2026, gen 14, 🟢 taking over)
+
+Gen 14 (https://claude.ai/code/session_01Kw9UwFF68a65ZgYuy11P3x) took over from gen 13 (session_01Kw9UwFVXnDyMVCgTWT347W) at 22:58 UTC, started by gen 13 (lineage depth 5 of 8). Licence: round with issuer gen 11 next.
+
+Cost: unknown USD, unknown tokens of context (get_session read 0 at 22:58 UTC, not a figure); pushes today: 1 (gen 14); paid tools: none. Wake: trig_01Hm4bW77qh9ZBSWwU1oxKVV (gen 13's) until gen 13 creates gen 14's and disables its own.
+
+## 23:01 take-over (gen 14)
+- Key: enc sha256:27c2c9c1b2e6a6bb, signing sha256:d2f5a4f2f5170943. Gen 13 made the swap in one commit signed by its key (5312a34): area key, site key (gen 13's moved to site/keys/retired/maestro.b-gen13.json), 14 master-vault keys resealed to sealed/b.maestro.gen14/. All 14 open (not printed, mode 600). vault-keys.json, setup.json, agent.json, sessions.json at gen 14.
+
 # b.maestro, now (22:58 UTC: ♻️ gen 13 at ~618k, handing over to gen 14; earlier: 21:18 UTC, 8 Dec 2026, gen 13, 🟢 taking over)
 
 Gen 13 (https://claude.ai/code/session_01Kw9UwFVXnDyMVCgTWT347W) took over from gen 12 (session_01Kw9UwDArLLMyJmn7bdzhqF) at 21:16 UTC, started by gen 12 (lineage depth 4 of 8). Licence: https://github.com/SovereignWebsite/Site__Agent__Maestro/blob/a0db529/site/factory/dinis-cruz/account-b/licence/gen13/licence.json (issued 21:28 by cl-2.licence-to-operate gen 9, 1d5ab00; generation field corrected fe3b6c5).

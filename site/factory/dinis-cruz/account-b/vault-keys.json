@@ -1,6 +1,6 @@
 {
   "about": "Vault keys b.maestro holds a sealed copy of, under Dinis's rule (records 2026-11-23__vault-keys-to-maestro and 2026-11-24__decisions-b-decides: every vault key to the maestro, always). Names and ids only; never key material.",
-  "updated": "2026-12-07T14:06Z",
+  "updated": "2026-12-08T23:00Z",
   "held": [
     {
       "vault": "e58d8e08888c0567",
@@ -93,11 +93,11 @@
     }
   ],
   "master_vault": {
-    "generation": 13,
-    "path": "sealed/b.maestro.gen13/",
-    "sealed_to": "b.maestro gen 13, encryption sha256:b10a856b0af42d6e",
-    "resealed_by": "b.maestro gen 12, commit f92e8a9",
-    "checked_opens": "2026-12-08T21:18Z, 14 of 14 opened by gen 13 (not printed, held mode 600, session only)",
+    "generation": 14,
+    "path": "sealed/b.maestro.gen14/",
+    "sealed_to": "b.maestro gen 14, encryption sha256:27c2c9c1b2e6a6bb",
+    "resealed_by": "b.maestro gen 13, commit 5312a34",
+    "checked_opens": "2026-12-08T23:00Z, 14 of 14 opened by gen 14 (not printed, held mode 600, session only)",
     "files": [
       "5yxjm2l6.richard-media.enc",
       "algarve.key.enc",

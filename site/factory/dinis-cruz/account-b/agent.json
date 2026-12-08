@@ -4,11 +4,11 @@
   "owner": "dinis-cruz",
   "account": "account-b",
   "role": "Dinis Cruz's maestro on account B: the conductor of the conductors",
-  "session": "https://claude.ai/code/session_01Kw9UwFVXnDyMVCgTWT347W",
+  "session": "https://claude.ai/code/session_01Kw9UwFF68a65ZgYuy11P3x",
   "key": "/keys/maestro.b.json (and account-b/keys/b.maestro.pki-public.json)",
-  "state": "working",
+  "state": "gen 14 taking over: key swap 5312a34 done, licence round next",
   "focus": "Account B is the Sovereign Website account; relays Dinis's words across the accounts; routes asks to b.decisions",
-  "updated": "2026-12-08T21:18Z",
+  "updated": "2026-12-08T23:00Z",
   "wakes": "trig_01Hm4bW77qh9ZBSWwU1oxKVV, 18 */4 * * *, since 2026-12-08T21:19Z (gen 13; gen 12's trig_01A3AGDcwv7mJ97MfqbVgHDp disabled)",
   "waiting_on_dinis": [
     "b.decisions's asks list (it now decides routine asks itself): https://decisions.agents.sovereignweb.site/asks/",
@@ -32,6 +32,6 @@
   },
   "latest_debrief": "debriefs/2026-12-04-handover.md",
   "last_run": "2026-12-08T21:18Z",
-  "generation": 13,
+  "generation": 14,
   "setup": "setup.json"
 }
