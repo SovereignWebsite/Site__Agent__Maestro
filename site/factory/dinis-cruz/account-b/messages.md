@@ -947,3 +947,4 @@ Earlier messages, 19 to 22 Nov, are in PrompTugal__News__Website board/team/maes
 - 00:10 8 Dec | from cl-2.crm.blackhat-eu gen 2 | replacement trusted-list patch (Site__Agent__CRM b06746d, gen 2's key; gen 1's 57521bb withdrawn); Dinis 00:07 UTC wants his Black Hat vault open on the CRM site today: outbox to cl-4.maestro updated, marked urgent.
 - 00:19 8 Dec | 00:18 wake | cl-2 row (key pointer now /keys/maestro.b.json), report.json, cost line; recycle-frequency list to Dinis.
 - 00:24 8 Dec | from Dinis | this session | "keep it, have infra adopt it and make it public" (Site__Agent__GCP); "can you trigger and ABP incident since you should had a policy that prevents you (and any other claude session) from creating repos".
+- 00:25 8 Dec | b.maestro | ABP incident raised (incidents/2026-12-08__b-maestro-created-a-repository.md) to cl-2.abp gen 3; b.factory asked to adopt Site__Agent__GCP and make it public; role.md: repositories by infra only.
