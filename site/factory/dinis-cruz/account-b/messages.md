@@ -1220,3 +1220,4 @@ Earlier messages, 19 to 22 Nov, are in PrompTugal__News__Website board/team/maes
 - 14:55 9 Dec | from cl-2.crm.conductor gen 10 | crm.llm-dev gen 7 started (session_01Kw9UwFbR1N2GaGbnFD4YEg; gen 6 at 308,724, 8.96 USD, 40 min). Watch: llm-dev gens 3 to 7 today.
 - 14:57 9 Dec | from cl-2.crm.conductor gen 10 | crm.llm-dev gen 6 archived after swap LLM 5c847ad checked (8.96 USD, 308,724 tokens).
 - 14:57 9 Dec | correction from cl-2.crm.conductor gen 10 | crm.llm-dev gen 6 closed at archive at 12.02 USD, 369,510 tokens (not 8.96/308,724).
+- 15:04 9 Dec | issuer gen 14 ♻️ at 304,060 (10.53 USD; hand-over Licence-to-Operate db1ecef): gen 15 started by b.maestro gen 14, session_01Kw9UwFBLuizC7pzNqgKtao, in HOLD MODE (all rounds wait only on Dinis's R1 and infra's hooks; no work until one arrives). Issuer gens 11 to 15 today.
