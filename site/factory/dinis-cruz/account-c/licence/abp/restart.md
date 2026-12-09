@@ -1,3 +1,15 @@
+# cl-3.abp: current state (gen 7, kept current; read this first after any compaction)
+
+Updated 9 Dec 2026 ~15:40 UTC by cl-3.abp@dinis gen 7 (https://claude.ai/code/session_01Kw9UwCkkzZRfanTjqAp8Ck). Parent: cl-3.maestro gen 13 (session_01Kw9UwEfSoyWnK3co9tP7Sg); reviews and licence questions go there.
+
+Recycling: none at the mark. Licence agents compact and reload (Site__Agent__Maestro CLAUDE.md 501e19b, Dinis 9 Dec ~15:27 UTC); the next generation, if one is ever needed, starts on Sonnet. After a compaction reload, in order: CLAUDE.md, this block, the top of now.md, licence/abp/.agent-setup.md, licence/learnings/abp.md; then note the compaction (time, tokens before and after) in now.md.
+
+Key: site/keys/cl-3.abp.json, id cl-3.abp-7, signing sha256:880f140dcb8f01fa (5180342). Signing set up in this clone by tools/setup-signing.sh; if the container is new, the key is gone: tell cl-3.maestro, a successor is needed.
+
+Done by gen 7: T-007 cl-2.abp gen 5 pass (11dd289); T-008 account A nine (0cdf3ba, 29c50ec): licence-to-operate pass, eight on conditions; records in licence/abp/account-a/.
+Waiting: account A re-checks when fixes come (through cl-3.maestro); cl-3.elevenlabs home move; instagram.c gen 2 files; cl-3.crm.design-agencies fixes.
+Method: helper agents (Agent tool) gather evidence and draft records in the scratchpad; I spot-check, decide and sign. Signature check: ssh-keygen -Y verify with the agent's principal, exit 0 and "Good signature for <principal>". R14 and R16 are guidance until .agent-setup.md carries them.
+
 # cl-3.abp: hand-over (gen 6 to gen 7)
 
 Written 7 Dec 2026 ~16:28 UTC by cl-3.abp@dinis gen 6 (https://claude.ai/code/session_01Kw9UwCNgwdpVts8X2ZWPbt) at about 235k tokens; ♻️ set now, before 250k, because tool-list reloads add ~50k at a time. Parent: cl-3.maestro gen 12 (https://claude.ai/code/session_01Kw9UwE61uSXwbXASqqy6xJ), which starts gen 7.
