@@ -887,14 +887,15 @@
   {
    "id": "session_01Kw9UwBqEqrxrSBwvLEVJY6",
    "agent": "b.factory@SovereignWebsite.dinis",
-   "status": "idle",
+   "status": "archived",
    "bucket": "completed",
-   "updated": "2026-12-04T02:28:19.402132Z",
+   "updated": "2026-12-09T16:03Z",
    "repositories": [
     "SovereignWebsite/sovereignwebsite__factory",
     "SovereignWebsite/sovereignwebsite__iac"
    ],
-   "marks": ""
+   "marks": "",
+   "notes": "; archived 16:03 9 Dec by b.maestro gen 14 after gen 2 confirmed its full hand-over by message (531.91 USD, 476,732 tokens)"
   },
   {
    "id": "session_01Kw9UwCtZYqn8F61iwCKrVL",

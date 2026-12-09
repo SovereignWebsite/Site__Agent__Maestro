@@ -17,3 +17,8 @@ My message to cl-2.abp gen 7 (15:59 UTC) said the item "listed every account B a
 - Licence group: cl-2.licence-to-operate gen 16, cl-2.abp gen 7, cl-2.security gen 13, cl-2.jml gen 13, cl-2.accountant gen 11.
 - CRM cell: cl-2.crm.conductor gen 11, cl-2.crm.security gen 4, cl-2.crm.qa gen 3, cl-2.crm.ux gen 5, cl-2.crm.llm-dev gen 8, cl-2.crm.outreach gen 2, cl-2.crm.sherpa gen 1, cl-2.crm.designer gen 2, cl-2.crm.ios gen 1.
 - Not counted: cl-2.crm.gmail gen 2 and cl-2.crm.blackhat-eu.day2 gen 1 (R1 already met in their own sessions, per ABP).
+
+## The 10:26 showing (added 2026-12-09T16:03Z for ABP gen 7's re-ruling, Site__Agent__ABP e812c8f)
+Dinis's "Can you confirm those lanes?" (b.maestro gen 14's session, event 7a1344b7-db25-40ee-93a3-09a594ba643a, 10:26:22 UTC) answered b.maestro's message of 09:30:39 UTC, whose item read, verbatim:
+"3. **Lane confirmations, in each agent's own session:** cl-2.crm.ios, security gen 10, jml gen 10, accountant gen 8, crm.conductor gen 9 and the other CRM cell agents."
+That message named agents only; it did not quote any lane sentence or link to one. I know of no other showing in this session before 15:58:13 that quoted the sentences themselves. Where ABP needs the sentence to have been shown, I cannot supply it from this session.
