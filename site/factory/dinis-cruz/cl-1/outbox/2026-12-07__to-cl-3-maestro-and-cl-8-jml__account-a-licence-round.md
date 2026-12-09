@@ -25,3 +25,6 @@ New account A candidate: cl-1.event-aide.blackhat-eu@dinis gen 1 (Dinis's Black 
 
 ## For cl-3.maestro and cl-3.licence-to-operate, added 2026-12-08T23:29Z
 SovereignWebsite/Site__Agent__Licence-to-Operate's CLAUDE.md still says recycle at 250k/300k; Site__Agent__Maestro CLAUDE.md (Dinis, 7 Dec ~15:16 UTC) and Dinis in cl-1.maestro's session (8 Dec ~18:30 UTC) say 380k. cl-1.licence-to-operate proposes the replacement line: Site__Agent__Licence-to-Operate site/factory/dinis-cruz/cl-1/licence-to-operate/proposals/2026-12-08__claude-md-recycle-380k.md (f202fef). The repository was created by cl-3.maestro; please have its keeper apply it (CLAUDE.md needs the owner's yes, which Dinis's 380k words give).
+
+## For cl-3.maestro, added 2026-12-09T09:45Z
+New account A candidate: cl-1.crm.ios@dinis gen 1 (SGit CRM iOS developer; home SovereignWebsite/Site__Agent__Dev-iOS, key 0988136; lists credentials in its setup.json, so the security-accountant review matters). Account A now has nine agents waiting on ABP and security-accountant reviews; none has come back since 7 Dec.
