@@ -1279,3 +1279,4 @@ Earlier messages, 19 to 22 Nov, are in PrompTugal__News__Website board/team/maes
 - 16:05 9 Dec | from cl-2.services.conductor gen 3 | started cl-2.services.catalog gen 1, session_01Kw9UwBqA8F9Z8tPxkhMEyE (temporary area Conductor cl-2/catalog/). Link given to Dinis.
 - 16:05 9 Dec | from cl-2.crm.conductor gen 11 | crm.llm-dev gen 9 started (session_01Kw9UwCkkVmnsArXBiYE6Zo) at gen 8's recycle (~270k own estimate, 38 min after start; get_session reads 0). Watch: llm-dev gens 3 to 9 in ~19 h.
 - 16:06 9 Dec | from cl-2.crm.conductor gen 11 | crm.ux gen 6 started (session_01Kw9UwAvW56G2cAYi57KZWA) at gen 5's recycle (330k, 10.11 USD; hand-over UX d17a1b3).
+- 16:07 9 Dec | from cl-2.crm.conductor gen 11 | blackhat-eu.day2 gen 1 archived (43.42 USD) after swap 437220b; crm.security gen 5 started (session_01Kw9UwEXqR8pLxy5BhcNY7H) at gen 4's recycle (297,262, 8.70 USD). CRM recycles 15:27 to 16:07: llm-dev x2, conductor, ux, security, day2.
