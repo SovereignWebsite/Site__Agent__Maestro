@@ -28,3 +28,6 @@ SovereignWebsite/Site__Agent__Licence-to-Operate's CLAUDE.md still says recycle 
 
 ## For cl-3.maestro, added 2026-12-09T09:45Z
 New account A candidate: cl-1.crm.ios@dinis gen 1 (SGit CRM iOS developer; home SovereignWebsite/Site__Agent__Dev-iOS, key 0988136; lists credentials in its setup.json, so the security-accountant review matters). Account A now has nine agents waiting on ABP and security-accountant reviews; none has come back since 7 Dec.
+
+## For cl-3.maestro, added 2026-12-09T16:38Z
+New account A candidates: cl-1.services.catalog@dinis gen 1 (home SovereignWebsite/Site__Agent__Catalog 9ab54fc, work Site__Services__Catalog), cl-1.design@dinis gen 1, cl-1.reporter.blackhat-eu@dinis gen 1. Ten account A agents now wait on ABP and security-accountant reviews.
