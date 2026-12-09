@@ -4007,6 +4007,22 @@
    ],
    "marks": "🟣",
    "notes": "gen 7 recycled (past 380k unseen); key LLM 6b4e7fd; work Q17, R38-4 findings, R38-5, R38-6; prompt Conductor c749430"
+  },
+  {
+   "id": "session_01Kw9UwDombdEfrXbwuCjcJY",
+   "agent": "cl-2.infra@dinis",
+   "gen": 2,
+   "parent": "session_01Kw9UwFF68a65ZgYuy11P3x (b.maestro gen 14)",
+   "started_at": "2026-12-09T15:59Z",
+   "status": "running",
+   "bucket": "working",
+   "updated": "2026-12-09T15:59Z",
+   "repositories": [
+    "SovereignWebsite/sovereignwebsite__iac",
+    "SovereignWebsite/sovereignwebsite__factory"
+   ],
+   "marks": "🟣",
+   "notes": "gen 1 session_01Kw9UwBqEqrxrSBwvLEVJY6 past 460k (527 USD at 15:58 read), restart on Dinis's 'compact or restart them'; open: compact hooks (needs Dinis's line in its session), Devin site Site__Platform__Devin (c83a571, keeper cl-2.devin.research), F-0028 5d7c5bc, CRM key fix d6e0660, Gmail hosting"
   }
  ],
  "scheduled_tasks": [
