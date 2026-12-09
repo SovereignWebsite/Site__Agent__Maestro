@@ -3620,14 +3620,14 @@
    "gen": 13,
    "parent": "session_01Kw9UwFF68a65ZgYuy11P3x (b.maestro gen 14)",
    "started_at": "2026-12-09T09:13Z",
-   "status": "running",
-   "bucket": "working",
-   "updated": "2026-12-09T09:17Z",
+   "status": "archived",
+   "bucket": "completed",
+   "updated": "2026-12-09T14:30Z",
    "repositories": [
     "SovereignWebsite/site__agent__licence-to-operate"
    ],
    "marks": "🟣",
-   "notes": "gen 12 ♻️ at ~301k (10.81 USD), hand-over e60904a; key b4dd17a by gen 12, checked by clone"
+   "notes": "gen 12 ♻️ at ~301k (10.81 USD), hand-over e60904a; key b4dd17a by gen 12, checked by clone; archived by b.maestro gen 14 after swap 88bd235 checked (19.82 USD, 384,947 tokens; unpushed_work flag at archive)"
   },
   {
    "id": "session_01Kw9UwFH9QiRBhbJopwoCpg",
@@ -3728,12 +3728,12 @@
    "started_at": "2026-12-09T14:28Z",
    "status": "running",
    "bucket": "working",
-   "updated": "2026-12-09T14:28Z",
+   "updated": "2026-12-09T14:30Z",
    "repositories": [
     "SovereignWebsite/site__agent__licence-to-operate"
    ],
    "marks": "🟣",
-   "notes": "gen 13 ♻️ at 371,199 (18.68 USD), hand-over 1d50473"
+   "notes": "gen 13 ♻️ at 371,199 (18.68 USD), hand-over 1d50473; key 88bd235 by gen 13, checked by clone"
   },
   {
    "id": "session_01Kw9UwFERSJMQGSo4vugf1E",
