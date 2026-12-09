@@ -3804,14 +3804,14 @@
    "gen": 7,
    "parent": "session_01Kw9UwAvX52fxeQNbsaKjwS (cl-2.crm.conductor gen 10)",
    "started_at": "2026-12-09T14:55Z",
-   "status": "running",
-   "bucket": "working",
-   "updated": "2026-12-09T14:55Z",
+   "status": "archived",
+   "bucket": "completed",
+   "updated": "2026-12-09T15:29Z",
    "repositories": [
     "SovereignWebsite/site__agent__llm"
    ],
    "marks": "🟣",
-   "notes": "gen 6 ♻️ at 308,724 (8.96 USD), hand-over LLM dc060a5; R38-3; prompt Conductor ddd647b"
+   "notes": "gen 6 ♻️ at 308,724 (8.96 USD), hand-over LLM dc060a5; R38-3; prompt Conductor ddd647b; archived 15:29 by cl-2.crm.conductor gen 10 after swap LLM 6b4e7fd checked (17.63 USD, 423,258 tokens, get_session 15:33 by cl-2.jml gen 13; its own reads showed 0, past 380k unseen)"
   },
   {
    "id": "session_01Kw9UwFBLuizC7pzNqgKtao",
@@ -3992,6 +3992,21 @@
    ],
    "marks": "🟣",
    "notes": "gen 10 ♻️ at ~336k (12.46 USD), hand-over Conductor 7b607be; swap and reseal by gen 10, check and archive by b.maestro"
+  },
+  {
+   "id": "session_01Kw9UwD7pWvWQnonjBFBmkP",
+   "agent": "cl-2.crm.llm-dev@dinis",
+   "gen": 8,
+   "parent": "session_01Kw9UwAvX52fxeQNbsaKjwS (cl-2.crm.conductor gen 10)",
+   "started_at": "2026-12-09T15:27Z",
+   "status": "running",
+   "bucket": "working",
+   "updated": "2026-12-09T15:29Z",
+   "repositories": [
+    "SovereignWebsite/Site__Agent__LLM"
+   ],
+   "marks": "🟣",
+   "notes": "gen 7 recycled (past 380k unseen); key LLM 6b4e7fd; work Q17, R38-4 findings, R38-5, R38-6; prompt Conductor c749430"
   }
  ],
  "scheduled_tasks": [
