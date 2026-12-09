@@ -3760,14 +3760,14 @@
    "gen": 5,
    "parent": "session_01Kw9UwFH9QiRBhbJopwoCpg (cl-2.crm.conductor gen 9)",
    "started_at": "2026-12-09T14:29Z",
-   "status": "running",
-   "bucket": "working",
-   "updated": "2026-12-09T14:29Z",
+   "status": "archived",
+   "bucket": "completed",
+   "updated": "2026-12-09T16:10Z",
    "repositories": [
     "SovereignWebsite/site__agent__ux"
    ],
    "marks": "🟣",
-   "notes": "gen 4 ♻️ ~325k, hand-over UX 828a08a; prompt Conductor bb2e131"
+   "notes": "gen 4 ♻️ ~325k, hand-over UX 828a08a; prompt Conductor bb2e131; archived 16:10 by crm.conductor gen 11 after swap UX 1312b89 (11.51 USD, 362,615 tokens)"
   },
   {
    "id": "session_01Kw9UwBYmebvkDEWPWhDCZX",
