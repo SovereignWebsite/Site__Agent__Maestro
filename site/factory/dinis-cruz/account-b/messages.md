@@ -1278,3 +1278,4 @@ Earlier messages, 19 to 22 Nov, are in PrompTugal__News__Website board/team/maes
 - 16:04 9 Dec | b.maestro gen 14 | 14 lane sentences (ABP 9ccbfd0, copied unchanged to licence/r1/2026-12-09__lanes-shown-to-dinis.md) shown to Dinis in this session for one yes.
 - 16:05 9 Dec | from cl-2.services.conductor gen 3 | started cl-2.services.catalog gen 1, session_01Kw9UwBqA8F9Z8tPxkhMEyE (temporary area Conductor cl-2/catalog/). Link given to Dinis.
 - 16:05 9 Dec | from cl-2.crm.conductor gen 11 | crm.llm-dev gen 9 started (session_01Kw9UwCkkVmnsArXBiYE6Zo) at gen 8's recycle (~270k own estimate, 38 min after start; get_session reads 0). Watch: llm-dev gens 3 to 9 in ~19 h.
+- 16:06 9 Dec | from cl-2.crm.conductor gen 11 | crm.ux gen 6 started (session_01Kw9UwAvW56G2cAYi57KZWA) at gen 5's recycle (330k, 10.11 USD; hand-over UX d17a1b3).
