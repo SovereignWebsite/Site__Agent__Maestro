@@ -2,7 +2,7 @@
  "owner": "dinis-cruz",
  "account": "account-b",
  "kept_by": "b.maestro (maestro.b@account-b.dinis)",
- "updated": "2026-12-09T14:41Z",
+ "updated": "2026-12-09T14:55Z",
  "about": "Every session on account B that is not archived, from list_sessions and get_session (no transcripts). Same shape as cl-8's sessions.json. Rebuilt at b.maestro's wakes; read by the estate observability cell. Titles are not copied (they can carry private detail); only their status marks are.",
  "counts": {
   "live": 206,
@@ -3796,6 +3796,21 @@
    ],
    "marks": "🟣",
    "notes": "gen 9 ♻️ at ~412k (20.58 USD), hand-over 5840c41; key 7ada37e, vaults a54eb0b by gen 9, checked by clone"
+  },
+  {
+   "id": "session_01Kw9UwFbR1N2GaGbnFD4YEg",
+   "agent": "cl-2.crm.llm-dev@dinis",
+   "gen": 7,
+   "parent": "session_01Kw9UwAvX52fxeQNbsaKjwS (cl-2.crm.conductor gen 10)",
+   "started_at": "2026-12-09T14:55Z",
+   "status": "running",
+   "bucket": "working",
+   "updated": "2026-12-09T14:55Z",
+   "repositories": [
+    "SovereignWebsite/site__agent__llm"
+   ],
+   "marks": "🟣",
+   "notes": "gen 6 ♻️ at 308,724 (8.96 USD), hand-over LLM dc060a5; R38-3; prompt Conductor ddd647b"
   }
  ],
  "scheduled_tasks": [
