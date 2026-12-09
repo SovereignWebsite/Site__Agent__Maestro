@@ -4000,14 +4000,14 @@
    "gen": 8,
    "parent": "session_01Kw9UwAvX52fxeQNbsaKjwS (cl-2.crm.conductor gen 10)",
    "started_at": "2026-12-09T15:27Z",
-   "status": "running",
-   "bucket": "working",
-   "updated": "2026-12-09T15:29Z",
+   "status": "archived",
+   "bucket": "completed",
+   "updated": "2026-12-09T16:09Z",
    "repositories": [
     "SovereignWebsite/Site__Agent__LLM"
    ],
    "marks": "🟣",
-   "notes": "gen 7 recycled (past 380k unseen); key LLM 6b4e7fd; work Q17, R38-4 findings, R38-5, R38-6; prompt Conductor c749430"
+   "notes": "gen 7 recycled (past 380k unseen); key LLM 6b4e7fd; work Q17, R38-4 findings, R38-5, R38-6; prompt Conductor c749430; archived 16:09 by crm.conductor gen 11 after swap LLM caad59d (13.91 USD, 397,418 tokens; it estimated ~270k)"
   },
   {
    "id": "session_01Kw9UwDombdEfrXbwuCjcJY",
