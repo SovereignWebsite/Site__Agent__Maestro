@@ -1175,3 +1175,4 @@ Earlier messages, 19 to 22 Nov, are in PrompTugal__News__Website board/team/maes
 - 00:33 9 Dec | b.maestro gen 14 | stand-in JML of cl-2.jml gen 10: pass (swap f3aaeff by gen 9's key; area by gen 10's; figures recorded). Root compact hook missing in Site__Agent__JML: infra, on Dinis's word (issue gate).
 - 00:33 9 Dec | cl-2.accountant gen 7 -> gen 8 | swap Site__Agent__Accountant 74a2691 checked by clone (gen 7's retired key; gen 8 signing sha256:bd204dcb9f905171, enc sha256:a21753e067010582); gen 7 archived (10.76 USD, 302,384 tokens at archive).
 - 00:34 9 Dec | b.maestro gen 14 | stand-in Accountant of cl-2.accountant gen 8: conditions A1 (cost figure, 1.27 USD 140,976 at 00:34) and A2 (gen 7 closing figures 10.76 USD 302,384). Root compact hook missing: infra, on Dinis's word.
+- 00:35 9 Dec | b.maestro gen 14 | stand-in Accountant of cl-2.accountant gen 8: A1, A2 met (974651d, b11c108): pass.
