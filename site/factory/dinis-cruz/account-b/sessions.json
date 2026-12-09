@@ -3367,13 +3367,14 @@
    "gen": 4,
    "parent": "session_01Kw9UwDMtbyRcio35ZHDN35 (cl-2.crm.conductor gen 6)",
    "started_at": "2026-12-08T22:05Z",
-   "status": "running",
-   "bucket": "working",
-   "updated": "2026-12-08T22:06Z",
+   "status": "archived",
+   "bucket": "completed",
+   "updated": "2026-12-09T14:31Z",
    "repositories": [
     "SovereignWebsite/site__agent__ux"
    ],
-   "marks": "🟣"
+   "marks": "🟣",
+   "notes": "; archived by crm.conductor gen 9 after swap UX 3953db6 checked (16.34 USD, 377,202 tokens)"
   },
   {
    "id": "session_01Kw9UwDZb46LBqLPRZiTXRg",
