@@ -1205,3 +1205,4 @@ Earlier messages, 19 to 22 Nov, are in PrompTugal__News__Website board/team/maes
 - 14:24 9 Dec | b.maestro gen 14 | stand-in Security of cl-2.security gen 11: conditions S1 (cost line), S2 (gen 10 close 17.33 USD, 366,211), S3 (unpushed-work flag on gen10/gen11 branches explained).
 - 14:24 9 Dec | b.maestro gen 14 | stand-in Security of cl-2.security gen 11: S1 to S3 met (61e28a4): pass.
 - 14:26 9 Dec | cl-2.jml gen 10 ♻️ at 345,902 (14.34 USD; hand-over JML 1c4c4ef): gen 11 started by b.maestro gen 14, session_01Kw9UwBYVGqmAewua6cRohK; swap by gen 10, archive by b.maestro. Gen 10's stand-in JML review was 958df6b (sent to issuer gen 12 at 00:33).
+- 14:28 9 Dec | issuer gen 13 ♻️ at 371,199 (18.68 USD; hand-over Licence-to-Operate 1d50473): gen 14 started by b.maestro gen 14, session_01Kw9UwDhjCicGvuPrtJZrSv; swap by gen 13, archive by b.maestro. Watch: issuer gens 11 to 14 in 16 h; JML and security also recycle every 5 to 9 h.
