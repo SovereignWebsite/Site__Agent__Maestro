@@ -1,9 +1,9 @@
 {
- "title": "Account B usage baseline before the Licence to Operate change (Opus, recycle at 380k)",
+ "title": "Account B usage baseline before the Licence to Operate change (the earlier model, recycle at 380k)",
  "captured_at": "2026-12-09T15:28Z",
  "captured_by": "b.maestro gen 14 (maestro.b@account-b.dinis, session_01Kw9UwFF68a65ZgYuy11P3x)",
  "asked_by": "Dinis Cruz, in b.maestro gen 14's session, ~15:27 UTC 9 Dec 2026: \"Let's also capture this data (the accountant and its repo would be a good place to put it) of the data we have so far of this usage and costs, so that we can compare it with what happens after the changes described above\"",
- "change_after": "Dinis, same message: \"can you change the license process (which is don't really want to change) to use sonnet agents and let Claude do the compression\": issuer and the four reviewers move to Sonnet and compact (autocompact plus the after-compact reload hook) instead of recycling at 380k; the round itself is unchanged.",
+ "change_after": "Dinis, same message: \"can you change the license process (which is don't really want to change) to use [the lighter model Dinis named] agents and let Claude do the compression\": issuer and the four reviewers move to the lighter model and compact (autocompact plus the after-compact reload hook) instead of recycling at 380k; the round itself is unchanged.",
  "source": "closing figures are get_session reads at or after archive, as recorded in Site__Agent__Maestro site/factory/dinis-cruz/account-b/sessions.json notes; cost_usd is the session's reported cost, not the account's seven-day meter",
  "account_meter": {
   "seven_day_status": "allowed_warning",
@@ -27,7 +27,7 @@
    "usd": 76.53,
    "tokens": 269567,
    "read_at": "2026-12-09T15:27Z",
-   "note": "Opus, Dinis works here (compacts, does not recycle); compacted once at ~781k at 15:08",
+   "note": "the earlier model, Dinis works here (compacts, does not recycle); compacted once at ~781k at 15:08",
    "gen13_close_usd": 48.16
   },
   "licence_recycles_today": "issuer gens 11 to 15 (5), security 9 to 12, jml 9 to 12, accountant 7 to 10, abp 5 to 6; all four reviewers recycled 15:08 to 15:20",
@@ -114,7 +114,6 @@
    "started_at": "2026-12-08T02:49Z",
    "status": "archived",
    "ended_at": "2026-12-08T21:57Z",
-   "model": "opus",
    "minutes": 1148
   },
   {
@@ -125,7 +124,6 @@
    "started_at": "2026-12-08T02:55Z",
    "status": "archived",
    "ended_at": "2026-12-08T21:08Z",
-   "model": "opus",
    "minutes": 1093
   },
   {
@@ -136,7 +134,6 @@
    "started_at": "2026-12-08T02:59Z",
    "status": "archived",
    "ended_at": "2026-12-08T21:12Z",
-   "model": "opus",
    "minutes": 1093
   },
   {
@@ -147,7 +144,6 @@
    "started_at": "2026-12-08T03:38Z",
    "status": "archived",
    "ended_at": "2026-12-09T00:04Z",
-   "model": "opus",
    "minutes": 1226
   },
   {
@@ -158,7 +154,6 @@
    "started_at": "2026-12-08T03:43Z",
    "status": "archived",
    "ended_at": "2026-12-08T21:22Z",
-   "model": "opus",
    "minutes": 1059
   },
   {
@@ -169,7 +164,6 @@
    "started_at": "2026-12-08T03:44Z",
    "status": "archived",
    "ended_at": "2026-12-08T21:34Z",
-   "model": "opus",
    "minutes": 1070
   },
   {
@@ -180,7 +174,6 @@
    "started_at": "2026-12-08T03:48Z",
    "status": "archived",
    "ended_at": "2026-12-09T15:11Z",
-   "model": "opus",
    "close_usd": 61.23,
    "close_tokens": 671186,
    "minutes": 2123
@@ -193,7 +186,6 @@
    "started_at": "2026-12-08T21:06Z",
    "status": "archived",
    "ended_at": "2026-12-08T21:33Z",
-   "model": "opus",
    "minutes": 27
   },
   {
@@ -203,8 +195,7 @@
    "group": "crm",
    "started_at": "2026-12-08T21:09Z",
    "status": "running",
-   "ended_at": null,
-   "model": "opus"
+   "ended_at": null
   },
   {
    "agent": "cl-2.crm.ux@dinis",
@@ -214,7 +205,6 @@
    "started_at": "2026-12-08T21:09Z",
    "status": "archived",
    "ended_at": "2026-12-08T22:08Z",
-   "model": "opus",
    "minutes": 59
   },
   {
@@ -225,7 +215,6 @@
    "started_at": "2026-12-08T21:11Z",
    "status": "archived",
    "ended_at": "2026-12-08T21:56Z",
-   "model": "opus",
    "minutes": 45
   },
   {
@@ -235,8 +224,7 @@
    "group": "crm",
    "started_at": "2026-12-08T21:17Z",
    "status": "running",
-   "ended_at": null,
-   "model": "opus"
+   "ended_at": null
   },
   {
    "agent": "cl-2.crm.outreach@dinis",
@@ -246,7 +234,6 @@
    "started_at": "2026-12-08T21:17Z",
    "status": "archived",
    "ended_at": "2026-12-08T21:56Z",
-   "model": "opus",
    "minutes": 39
   },
   {
@@ -257,7 +244,6 @@
    "started_at": "2026-12-08T21:17Z",
    "status": "archived",
    "ended_at": "2026-12-08T22:29Z",
-   "model": "opus",
    "minutes": 72
   },
   {
@@ -268,7 +254,6 @@
    "started_at": "2026-12-08T21:17Z",
    "status": "archived",
    "ended_at": "2026-12-08T21:56Z",
-   "model": "opus",
    "minutes": 39
   },
   {
@@ -279,7 +264,6 @@
    "started_at": "2026-12-08T21:21Z",
    "status": "archived",
    "ended_at": "2026-12-08T22:51Z",
-   "model": "opus",
    "minutes": 90
   },
   {
@@ -290,7 +274,6 @@
    "started_at": "2026-12-08T21:31Z",
    "status": "archived",
    "ended_at": "2026-12-08T22:32Z",
-   "model": "opus",
    "minutes": 61
   },
   {
@@ -301,7 +284,6 @@
    "started_at": "2026-12-08T21:25Z",
    "status": "archived",
    "ended_at": "2026-12-08T22:47Z",
-   "model": "opus",
    "minutes": 82
   },
   {
@@ -312,7 +294,6 @@
    "started_at": "2026-12-08T21:32Z",
    "status": "archived",
    "ended_at": "2026-12-08T22:55Z",
-   "model": "opus",
    "minutes": 83
   },
   {
@@ -323,7 +304,6 @@
    "started_at": "2026-12-08T21:51Z",
    "status": "archived",
    "ended_at": "2026-12-08T22:43Z",
-   "model": "opus",
    "minutes": 52
   },
   {
@@ -334,7 +314,6 @@
    "started_at": "2026-12-08T21:55Z",
    "status": "archived",
    "ended_at": "2026-12-08T22:59Z",
-   "model": "opus",
    "minutes": 64
   },
   {
@@ -345,7 +324,6 @@
    "started_at": "2026-12-08T21:45Z",
    "status": "archived",
    "ended_at": "2026-12-09T09:30Z",
-   "model": "opus",
    "close_usd": 20.77,
    "close_tokens": 411866,
    "minutes": 705
@@ -357,8 +335,7 @@
    "group": "crm",
    "started_at": "2026-12-08T21:42Z",
    "status": "running",
-   "ended_at": null,
-   "model": "opus"
+   "ended_at": null
   },
   {
    "agent": "cl-2.crm.ux@dinis",
@@ -368,7 +345,6 @@
    "started_at": "2026-12-08T22:05Z",
    "status": "archived",
    "ended_at": "2026-12-09T14:31Z",
-   "model": "opus",
    "close_usd": 16.34,
    "close_tokens": 377202,
    "minutes": 986
@@ -381,7 +357,6 @@
    "started_at": "2026-12-08T22:16Z",
    "status": "archived",
    "ended_at": "2026-12-09T14:39Z",
-   "model": "opus",
    "close_usd": 19.88,
    "close_tokens": 388180,
    "minutes": 983
@@ -394,7 +369,6 @@
    "started_at": "2026-12-08T22:30Z",
    "status": "archived",
    "ended_at": "2026-12-09T00:08Z",
-   "model": "opus",
    "close_usd": 17.26,
    "close_tokens": 403236,
    "minutes": 98
@@ -407,7 +381,6 @@
    "started_at": "2026-12-08T22:41Z",
    "status": "archived",
    "ended_at": "2026-12-09T00:06Z",
-   "model": "opus",
    "close_usd": 14.03,
    "close_tokens": 330005,
    "minutes": 85
@@ -420,7 +393,6 @@
    "started_at": "2026-12-08T22:42Z",
    "status": "archived",
    "ended_at": "2026-12-09T00:12Z",
-   "model": "opus",
    "close_usd": 10.52,
    "close_tokens": 304930,
    "minutes": 90
@@ -433,7 +405,6 @@
    "started_at": "2026-12-08T22:50Z",
    "status": "archived",
    "ended_at": "2026-12-09T00:32Z",
-   "model": "opus",
    "close_usd": 12.68,
    "close_tokens": 327258,
    "minutes": 102
@@ -446,7 +417,6 @@
    "started_at": "2026-12-08T22:53Z",
    "status": "archived",
    "ended_at": "2026-12-09T00:33Z",
-   "model": "opus",
    "close_usd": 10.76,
    "close_tokens": 302384,
    "minutes": 100
@@ -459,7 +429,6 @@
    "started_at": "2026-12-08T22:58Z",
    "status": "archived",
    "ended_at": "2026-12-09T00:27Z",
-   "model": "opus",
    "close_usd": 11.36,
    "close_tokens": 334883,
    "minutes": 89
@@ -471,8 +440,7 @@
    "group": "crm",
    "started_at": "2026-12-08T23:54Z",
    "status": "running",
-   "ended_at": null,
-   "model": "opus"
+   "ended_at": null
   },
   {
    "agent": "cl-2.crm.conductor@dinis",
@@ -482,7 +450,6 @@
    "started_at": "2026-12-09T00:05Z",
    "status": "archived",
    "ended_at": "2026-12-09T09:30Z",
-   "model": "opus",
    "close_usd": 17.66,
    "close_tokens": 406869,
    "minutes": 565
@@ -495,7 +462,6 @@
    "started_at": "2026-12-09T00:05Z",
    "status": "archived",
    "ended_at": "2026-12-09T09:17Z",
-   "model": "opus",
    "close_usd": 15.97,
    "close_tokens": 367342,
    "minutes": 552
@@ -508,7 +474,6 @@
    "started_at": "2026-12-09T00:09Z",
    "status": "archived",
    "ended_at": "2026-12-09T14:17Z",
-   "model": "opus",
    "close_usd": 16.19,
    "close_tokens": 370366,
    "minutes": 848
@@ -521,7 +486,6 @@
    "started_at": "2026-12-09T00:25Z",
    "status": "archived",
    "ended_at": "2026-12-09T14:22Z",
-   "model": "opus",
    "close_usd": 17.33,
    "close_tokens": 366211,
    "minutes": 837
@@ -534,7 +498,6 @@
    "started_at": "2026-12-09T00:30Z",
    "status": "archived",
    "ended_at": "2026-12-09T14:30Z",
-   "model": "opus",
    "close_usd": 16.78,
    "close_tokens": 374210,
    "minutes": 840
@@ -547,7 +510,6 @@
    "started_at": "2026-12-09T00:31Z",
    "status": "archived",
    "ended_at": "2026-12-09T14:31Z",
-   "model": "opus",
    "close_usd": 12.83,
    "close_tokens": 323540,
    "minutes": 840
@@ -559,8 +521,7 @@
    "group": "crm",
    "started_at": "2026-12-09T09:10Z",
    "status": "running",
-   "ended_at": null,
-   "model": "opus"
+   "ended_at": null
   },
   {
    "agent": "cl-2.licence-to-operate@dinis",
@@ -570,7 +531,6 @@
    "started_at": "2026-12-09T09:13Z",
    "status": "archived",
    "ended_at": "2026-12-09T14:30Z",
-   "model": "opus",
    "close_usd": 19.82,
    "close_tokens": 384947,
    "minutes": 317
@@ -583,7 +543,6 @@
    "started_at": "2026-12-09T09:26Z",
    "status": "archived",
    "ended_at": "2026-12-09T14:41Z",
-   "model": "opus",
    "close_usd": 23.74,
    "close_tokens": 445953,
    "minutes": 315
@@ -596,7 +555,6 @@
    "started_at": "2026-12-09T09:26Z",
    "status": "archived",
    "ended_at": "2026-12-09T15:07Z",
-   "model": "opus",
    "close_usd": 11.42,
    "close_tokens": 336415,
    "minutes": 341
@@ -608,8 +566,7 @@
    "group": "crm",
    "started_at": "2026-12-09T10:28Z",
    "status": "running",
-   "ended_at": null,
-   "model": "opus"
+   "ended_at": null
   },
   {
    "agent": "cl-2.crm.llm-dev@dinis",
@@ -619,7 +576,6 @@
    "started_at": "2026-12-09T14:14Z",
    "status": "archived",
    "ended_at": "2026-12-09T14:57Z",
-   "model": "opus",
    "close_usd": 12.02,
    "close_tokens": 369510,
    "minutes": 43
@@ -632,7 +588,6 @@
    "started_at": "2026-12-09T14:20Z",
    "status": "archived",
    "ended_at": "2026-12-09T15:14Z",
-   "model": "opus",
    "close_usd": 11.81,
    "close_tokens": 347501,
    "minutes": 54
@@ -645,7 +600,6 @@
    "started_at": "2026-12-09T14:26Z",
    "status": "archived",
    "ended_at": "2026-12-09T15:18Z",
-   "model": "opus",
    "close_usd": 12.5,
    "close_tokens": 355340,
    "minutes": 52
@@ -658,7 +612,6 @@
    "started_at": "2026-12-09T14:28Z",
    "status": "archived",
    "ended_at": "2026-12-09T15:05Z",
-   "model": "opus",
    "close_usd": 12.0,
    "close_tokens": 323612,
    "minutes": 37
@@ -671,7 +624,6 @@
    "started_at": "2026-12-09T14:29Z",
    "status": "archived",
    "ended_at": "2026-12-09T15:22Z",
-   "model": "opus",
    "close_usd": 10.89,
    "close_tokens": 333645,
    "minutes": 53
@@ -683,8 +635,7 @@
    "group": "crm",
    "started_at": "2026-12-09T14:29Z",
    "status": "running",
-   "ended_at": null,
-   "model": "opus"
+   "ended_at": null
   },
   {
    "agent": "cl-2.crm.qa@dinis",
@@ -693,8 +644,7 @@
    "group": "crm",
    "started_at": "2026-12-09T14:37Z",
    "status": "running",
-   "ended_at": null,
-   "model": "opus"
+   "ended_at": null
   },
   {
    "agent": "cl-2.crm.conductor@dinis",
@@ -703,8 +653,7 @@
    "group": "crm",
    "started_at": "2026-12-09T14:38Z",
    "status": "running",
-   "ended_at": null,
-   "model": "opus"
+   "ended_at": null
   },
   {
    "agent": "cl-2.crm.llm-dev@dinis",
@@ -713,8 +662,7 @@
    "group": "crm",
    "started_at": "2026-12-09T14:55Z",
    "status": "running",
-   "ended_at": null,
-   "model": "opus"
+   "ended_at": null
   },
   {
    "agent": "cl-2.licence-to-operate@dinis",
@@ -723,8 +671,7 @@
    "group": "licence",
    "started_at": "2026-12-09T15:04Z",
    "status": "running",
-   "ended_at": null,
-   "model": "opus"
+   "ended_at": null
   },
   {
    "agent": "cl-2.crm.security@dinis",
@@ -733,8 +680,7 @@
    "group": "crm",
    "started_at": "2026-12-09T15:05Z",
    "status": "running",
-   "ended_at": null,
-   "model": "opus"
+   "ended_at": null
   },
   {
    "agent": "cl-2.abp@dinis",
@@ -743,8 +689,7 @@
    "group": "licence",
    "started_at": "2026-12-09T15:08Z",
    "status": "running",
-   "ended_at": null,
-   "model": "opus"
+   "ended_at": null
   },
   {
    "agent": "cl-2.security@dinis",
@@ -753,8 +698,7 @@
    "group": "licence",
    "started_at": "2026-12-09T15:10Z",
    "status": "running",
-   "ended_at": null,
-   "model": "opus"
+   "ended_at": null
   },
   {
    "agent": "cl-2.jml@dinis",
@@ -763,8 +707,7 @@
    "group": "licence",
    "started_at": "2026-12-09T15:16Z",
    "status": "running",
-   "ended_at": null,
-   "model": "opus"
+   "ended_at": null
   },
   {
    "agent": "cl-2.accountant@dinis",
@@ -773,8 +716,7 @@
    "group": "licence",
    "started_at": "2026-12-09T15:20Z",
    "status": "running",
-   "ended_at": null,
-   "model": "opus"
+   "ended_at": null
   }
  ]
 }

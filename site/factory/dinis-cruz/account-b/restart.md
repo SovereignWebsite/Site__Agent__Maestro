@@ -1,6 +1,6 @@
-# Dinis's rule (15:27 UTC 9 Dec 2026, in this session): licence agents on Sonnet, compaction not recycling
+# Dinis's rule (15:27 UTC 9 Dec 2026, in this session): licence agents on the lighter model Dinis named, compaction not recycling
 
-- Words: "Ok so can you change the license process (which is don't really want to change) to use sonnet agents and let Claude do the compression". The round is unchanged; the issuer and the four reviewers (abp, security, jml, accountant) run on Sonnet (create_session model "sonnet") and do not recycle at 380k: they let autocompaction happen and reload from restart.md, now.md and setup.json (after-compact hook where the repository has one; JML and Accountant have no root hook yet: reload by hand). Start prompts for these five say so.
+- Words: "Ok so can you change the license process (which is don't really want to change) to use [the lighter model Dinis named] agents and let Claude do the compression". The round is unchanged; the issuer and the four reviewers (abp, security, jml, accountant) run on the lighter model Dinis named (the create_session model Dinis named (in setup.json via get_session)) and do not recycle at 380k: they let autocompaction happen and reload from restart.md, now.md and setup.json (after-compact hook where the repository has one; JML and Accountant have no root hook yet: reload by hand). Start prompts for these five say so.
 - Baseline before the change: usage/baseline-2026-12-09.json (licence group 14 generations 239.99 USD, mean 17.14; CRM 10 generations 165.80 USD); copy for the accountant's repository asked of cl-2.accountant. Compare after: USD per hour, generations and compactions per day, relay load, review quality.
 
 # Gen 14 update (14:29 UTC 9 Dec 2026): what a compaction reload or gen 15 needs
@@ -150,7 +150,7 @@ Gen 7: read this, then the 04:25 gen 5 block below, now.md and the last 20 lines
 - accounts.json: edit the cl-2 row as text; json.dump reformats every row (gen 6 did that once and reverted it, 3ac6515).
 - Record times from date -u, never from estimate (gen 6 corrected 04:30 to 04:20, f82e6ac).
 - cl-8 (12:10Z) asked for Open Graph tags on Site__Agent__Conductor site/index.html; answered in outbox/2026-12-05__to-cl-8-maestro__conductor-og-tags.md: held to Monday in B, editing rights are Dinis's call via cl-8.decisions.
-- Child: feet-fables.deck.b gen 3 (session_01Kw9UwDqBBU6R6AvSiE4r5G, Opus, ~200k), idle, waiting on Dinis. b.social (session_01Kw9UwF8CPq1t72KDUezjB7, ~780k, not my child) waiting on Dinis for the SSC film posts.
+- Child: feet-fables.deck.b gen 3 (session_01Kw9UwDqBBU6R6AvSiE4r5G, the earlier model, ~200k), idle, waiting on Dinis. b.social (session_01Kw9UwF8CPq1t72KDUezjB7, ~780k, not my child) waiting on Dinis for the SSC film posts.
 - Still with Dinis: b.site.oscar w43u4qmw rotate or recreate; b.factory push of 913c180/33d0387; recovery-key proposal. sessions.json last written 4 Dec 03:05Z (skipped for budget).
 
 # Hand-over, 5 Dec 2026 04:25 UTC: gen 5 (session_01Kw9UwF8JbfkwvpQFPuDfz1) at ~229k tokens; gen 6 started now so the next wake does not cross 250k
@@ -158,7 +158,7 @@ Gen 7: read this, then the 04:25 gen 5 block below, now.md and the last 20 lines
 Gen 6: read this, then the 00:30 gen 4 block below, now.md and the last 20 lines of messages.md.
 - Key gen 5: keys/b.maestro.pki-public.json (enc sha256:f87ad2337d1630ec, signing sha256:73940a7f45ab5170). Master vault: 12 keys in sealed/b.maestro.gen5/ (the eleven plus kvsznbkh, the Feet Fables media vault's write key), all open with gen 5. Dinis (5 Dec ~01:37Z, in the deck session): the maestro keeps a master vault and hands it to each next generation. Gen 5 reseals all 12 to sealed/b.maestro.gen6/ once gen 6 publishes its key (keep gen 5's as keys/b.maestro.gen5.pki-public.json, superseded), moves the wake trig_01EC22cZXeoNteadB5cyvAMr (18 */4) and archives itself.
 - Sealing tip: sgit pki encrypt and decrypt both read the passphrase from stdin; pipe it (cat ~/.sw-secret/sgit-pass | sgit ...) or the command hangs. Wrap in timeout 60.
-- Child: feet-fables.deck.b gen 3 (session_01Kw9UwDqBBU6R6AvSiE4r5G, Opus, Dinis's word), holds eb0u1e00 and kvsznbkh (Site__Company__Feet-Fables 7670011). Works only with Dinis. Gen 2 archived 01:45. At its 250k mark: start gen 4 on Opus and reseal both keys from the master vault.
+- Child: feet-fables.deck.b gen 3 (session_01Kw9UwDqBBU6R6AvSiE4r5G, the earlier model, Dinis's word), holds eb0u1e00 and kvsznbkh (Site__Company__Feet-Fables 7670011). Works only with Dinis. Gen 2 archived 01:45. At its 250k mark: start gen 4 on the earlier model and reseal both keys from the master vault.
 - b.social (session_01Kw9UwF8CPq1t72KDUezjB7) at ~780k context, not b.maestro's child; waiting on Dinis's go-ahead for the film posts. Reported, not acted on.
 - Still with Dinis: b.site.oscar w43u4qmw rotate or recreate; b.factory push of 913c180/33d0387; recovery-key proposal.
 - 04:18 wake done: report.json and the cl-2 row name gen 5 (7684ba9). Titles sweep and other maestros' reports still skipped (budget).
@@ -171,6 +171,6 @@ Gen 5: read this, then the 15:05 block (gen 3) below, now.md and the last 20 lin
 - F-0004 (cl-8.services): source pieces not found outside the Algarve Evolution private vault (key held, not opened). Leaving account B is Dinis's call via cl-8.decisions; answered 20:25 in outbox.
 - CL8-M-001: cl-8 has its own cl-8.higgsfield since 21:37Z 4 Dec; treated as moved there unless cl-8 says otherwise.
 - Still with Dinis: b.site.oscar w43u4qmw rotate or recreate (session_01Kw9UwEVYWcv1JsnLSGxUVK); b.factory push of 913c180/33d0387 (session_01Kw9UwBqEqrxrSBwvLEVJY6); recovery-key proposal (second recipient on every vault-key seal).
-- Child: feet-fables.deck.b gen 2 (session_01Kw9UwDuKDgUz1F1buTAavo, Sonnet), works only with Dinis.
+- Child: feet-fables.deck.b gen 2 (session_01Kw9UwDuKDgUz1F1buTAavo, the lighter model), works only with Dinis.
 - Skipped at 20:18 and 00:18 for budget: titles sweep, other maestros' reports. Do one light sweep at your first wake.
 
