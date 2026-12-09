@@ -3744,14 +3744,14 @@
    "gen": 9,
    "parent": "session_01Kw9UwFF68a65ZgYuy11P3x (b.maestro gen 14)",
    "started_at": "2026-12-09T14:29Z",
-   "status": "running",
-   "bucket": "working",
-   "updated": "2026-12-09T14:31Z",
+   "status": "archived",
+   "bucket": "completed",
+   "updated": "2026-12-09T15:22Z",
    "repositories": [
     "SovereignWebsite/site__agent__accountant"
    ],
    "marks": "🟣",
-   "notes": "gen 8 ♻️ at 311,833 (12.00 USD), hand-over 1b24a46; key 6624f83 by gen 8, checked by clone"
+   "notes": "gen 8 ♻️ at 311,833 (12.00 USD), hand-over 1b24a46; key 6624f83 by gen 8, checked by clone; archived 15:22 9 Dec by b.maestro gen 14 after swap Accountant 3270b7b checked by clone (10.89 USD, 333,645 tokens)"
   },
   {
    "id": "session_01Kw9UwFQ67qNUBu7TjnRVM1",
