@@ -16,6 +16,8 @@ Key: site/keys/cl-3.abp.json, id cl-3.abp-7, signing sha256:880f140dcb8f01fa (pu
 
 - T-009, account A (asked 16:41 UTC 9 Dec): cl-1.services.catalog gen 1 conditions SC1 to SC4; cl-1.design gen 1 and cl-1.reporter.blackhat-eu gen 1 not ready (no set-up pushed; reporter's home not yet created); full reviews once pushed.
 
+- T-010 (asked 16:57 UTC 9 Dec): cl-1.design gen 1 re-check, conditions DS1 to DS4 (6ff6b21); cl-1.security.semgrep gen 1 conditions SS1 to SS4.
+
 ## Waiting (nothing to do until a candidate reports)
 - Account A re-checks when fixes are reported (through the maestros).
 - cl-3.elevenlabs: one-line abp.json update once its home moves.
