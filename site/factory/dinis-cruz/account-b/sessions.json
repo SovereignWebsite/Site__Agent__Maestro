@@ -2,7 +2,7 @@
  "owner": "dinis-cruz",
  "account": "account-b",
  "kept_by": "b.maestro (maestro.b@account-b.dinis)",
- "updated": "2026-12-09T00:33Z",
+ "updated": "2026-12-09T09:10Z",
  "about": "Every session on account B that is not archived, from list_sessions and get_session (no transcripts). Same shape as cl-8's sessions.json. Rebuilt at b.maestro's wakes; read by the estate observability cell. Titles are not copied (they can carry private detail); only their status marks are.",
  "counts": {
   "live": 206,
@@ -3595,6 +3595,23 @@
    ],
    "marks": "🟣",
    "notes": "gen 7 ♻️ at ~295k (9.54 USD), hand-over 7212b42; key 74a2691 by gen 7, checked by clone"
+  },
+  {
+   "id": "session_01Kw9UwEAvZmx9oFPrQGSKXs",
+   "agent": "cl-2.crm.ios@dinis",
+   "gen": 1,
+   "parent": "session_01Kw9UwBsmeerBViYWycS3aT (cl-2.crm.conductor gen 8)",
+   "started_at": "2026-12-09T09:10Z",
+   "status": "running",
+   "bucket": "working",
+   "updated": "2026-12-09T09:10Z",
+   "repositories": [
+    "SovereignWebsite/site__agent__dev-ios",
+    "SovereignWebsite/agilecell__event__blackhat-eu-2026",
+    "SovereignWebsite/site__tool__crm"
+   ],
+   "marks": "🟣",
+   "notes": "Black Hat cell; at Dinis's word 09:08 9 Dec in b.maestro's session; prompt Conductor 4547a69; quote 10 to 30 USD onboarding and first plan"
   }
  ],
  "scheduled_tasks": [
