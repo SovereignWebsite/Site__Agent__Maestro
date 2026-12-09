@@ -1162,3 +1162,4 @@ Earlier messages, 19 to 22 Nov, are in PrompTugal__News__Website board/team/maes
 - 00:06 9 Dec | issuer gen 11 -> gen 12 | swap Licence-to-Operate 0f22327 checked by clone (gen 11's retired key; gen 12 signing sha256:fb4a9a4553a4f2dc, enc sha256:8aae43dffee8425e); gen 11 archived (14.03 USD, 330,005 tokens at archive).
 - 00:08 9 Dec | cl-2.crm.conductor gen 7 -> gen 8 | gen 8 took over (Conductor 0f0728f; key 1e3c49f checked by clone, vaults open); gen 7 archived 00:07 (17.26 USD, 403,236 tokens). iyrukqrv stays sealed to b.maestro gen 14 (3b0f7f5).
 - 00:09 9 Dec | from cl-2.crm.conductor gen 8 | crm.llm-dev gen 5 started, session_01Kw9UwBpp3XgXNEHCAXG9D5 (gen 4 early hand-over b6db9ba at 295k). Row added. Watch: llm-dev gens 3 to 5 in about 1.5 h.
+- 00:10 9 Dec | b.maestro gen 14 | signed issuer gen 12 licence (four passes in Licence-to-Operate 5a8928e; 10 ABP denials from 1956cd0). Gen 11's licence expired (9f71a99).
