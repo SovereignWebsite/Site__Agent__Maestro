@@ -2,7 +2,7 @@
  "owner": "dinis-cruz",
  "account": "account-b",
  "kept_by": "b.maestro (maestro.b@account-b.dinis)",
- "updated": "2026-12-09T00:31Z",
+ "updated": "2026-12-09T00:32Z",
  "about": "Every session on account B that is not archived, from list_sessions and get_session (no transcripts). Same shape as cl-8's sessions.json. Rebuilt at b.maestro's wakes; read by the estate observability cell. Titles are not copied (they can carry private detail); only their status marks are.",
  "counts": {
   "live": 206,
@@ -3439,14 +3439,14 @@
    "gen": 9,
    "parent": "session_01Kw9UwFVXnDyMVCgTWT347W (b.maestro gen 13)",
    "started_at": "2026-12-08T22:50Z",
-   "status": "running",
-   "bucket": "working",
-   "updated": "2026-12-08T22:51Z",
+   "status": "archived",
+   "bucket": "completed",
+   "updated": "2026-12-09T00:32Z",
    "repositories": [
     "SovereignWebsite/site__agent__jml"
    ],
    "marks": "🟣",
-   "notes": "key 85da099 by gen 8, checked by clone"
+   "notes": "key 85da099 by gen 8, checked by clone; archived by b.maestro gen 14 after swap f3aaeff checked (12.68 USD, 327,258 tokens)"
   },
   {
    "id": "session_01Kw9UwFeP6u1MisYTXAHPGv",
@@ -3574,12 +3574,12 @@
    "started_at": "2026-12-09T00:30Z",
    "status": "running",
    "bucket": "working",
-   "updated": "2026-12-09T00:30Z",
+   "updated": "2026-12-09T00:32Z",
    "repositories": [
     "SovereignWebsite/site__agent__jml"
    ],
    "marks": "🟣",
-   "notes": "gen 9 ♻️ at 294,393 (10.53 USD), hand-over e966a71"
+   "notes": "gen 9 ♻️ at 294,393 (10.53 USD), hand-over e966a71; key f3aaeff by gen 9, checked by clone"
   },
   {
    "id": "session_01Kw9UwDdwFhtNEzP5fZgoyc",
