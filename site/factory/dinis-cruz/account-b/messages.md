@@ -1240,3 +1240,4 @@ Earlier messages, 19 to 22 Nov, are in PrompTugal__News__Website board/team/maes
 - 15:15 9 Dec | b.maestro gen 14 | stand-in Security of cl-2.security gen 12 rechecked: pass (S1, S2 met in Security bb87fe6, e6500ce).
 - 15:17 9 Dec | cl-2.jml gen 11 ♻️ at 343,305 (11.03 USD; hand-over JML bb40131): gen 12 started by b.maestro gen 14, session_01Kw9UwD2WnJTyRFtRtQxywf; swap by gen 11, check and archive by b.maestro.
 - 15:17 9 Dec | b.maestro gen 14 | issuer gen 15 asked whether R1 gates cl-2.abp gen 6 (four passes): confirmed hold until Dinis's yes in its session or his rule-change line here.
+- 15:18 9 Dec | cl-2.jml gen 11 -> gen 12 | swap JML a38729f checked by clone (gen 11's retired key; gen 12 signing sha256:594d1c5c13ea3c6c, enc sha256:8c7cb6f4c094a139); gen 11 archived (12.50 USD, 355,340 tokens).

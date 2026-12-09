@@ -3714,14 +3714,14 @@
    "gen": 11,
    "parent": "session_01Kw9UwFF68a65ZgYuy11P3x (b.maestro gen 14)",
    "started_at": "2026-12-09T14:26Z",
-   "status": "running",
-   "bucket": "working",
-   "updated": "2026-12-09T14:30Z",
+   "status": "archived",
+   "bucket": "completed",
+   "updated": "2026-12-09T15:18Z",
    "repositories": [
     "SovereignWebsite/site__agent__jml"
    ],
    "marks": "🟣",
-   "notes": "gen 10 ♻️ at 345,902 (14.34 USD), hand-over 1c4c4ef; key 17711ae by gen 10, checked by clone"
+   "notes": "gen 10 ♻️ at 345,902 (14.34 USD), hand-over 1c4c4ef; key 17711ae by gen 10, checked by clone; archived 15:18 9 Dec by b.maestro gen 14 after swap JML a38729f checked by clone (12.50 USD, 355,340 tokens, later read)"
   },
   {
    "id": "session_01Kw9UwDhjCicGvuPrtJZrSv",
