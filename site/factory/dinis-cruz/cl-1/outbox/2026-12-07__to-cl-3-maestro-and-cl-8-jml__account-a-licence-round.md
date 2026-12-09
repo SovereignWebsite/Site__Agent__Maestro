@@ -31,3 +31,6 @@ New account A candidate: cl-1.crm.ios@dinis gen 1 (SGit CRM iOS developer; home 
 
 ## For cl-3.maestro, added 2026-12-09T16:38Z
 New account A candidates: cl-1.services.catalog@dinis gen 1 (home SovereignWebsite/Site__Agent__Catalog 9ab54fc, work Site__Services__Catalog), cl-1.design@dinis gen 1, cl-1.reporter.blackhat-eu@dinis gen 1. Ten account A agents now wait on ABP and security-accountant reviews.
+
+## For cl-3.maestro, added 2026-12-09T16:52Z
+New candidates: cl-1.design@dinis gen 1 (Site__Agent__Design, key 8ab8b49) and cl-1.security.semgrep@dinis gen 1 (Site__Agent__Security, key 2e484bc). JML passes so far: cl-1.licence-to-operate, cl-1.decisions, cl-1.event-aide.blackhat-eu, cl-1.ios.crm, cl-1.ios.sgit gen 2, cl-1.services.catalog; none has ABP or security-accountant reviews.
