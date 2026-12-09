@@ -3728,14 +3728,14 @@
    "gen": 14,
    "parent": "session_01Kw9UwFF68a65ZgYuy11P3x (b.maestro gen 14)",
    "started_at": "2026-12-09T14:28Z",
-   "status": "running",
-   "bucket": "working",
-   "updated": "2026-12-09T14:30Z",
+   "status": "archived",
+   "bucket": "completed",
+   "updated": "2026-12-09T15:05Z",
    "repositories": [
     "SovereignWebsite/site__agent__licence-to-operate"
    ],
    "marks": "🟣",
-   "notes": "gen 13 ♻️ at 371,199 (18.68 USD), hand-over 1d50473; key 88bd235 by gen 13, checked by clone"
+   "notes": "gen 13 ♻️ at 371,199 (18.68 USD), hand-over 1d50473; key 88bd235 by gen 13, checked by clone; archived by b.maestro gen 14 after swap 0ef9e7a checked (12.00 USD, 323,612 tokens)"
   },
   {
    "id": "session_01Kw9UwFERSJMQGSo4vugf1E",
@@ -3820,12 +3820,12 @@
    "started_at": "2026-12-09T15:04Z",
    "status": "running",
    "bucket": "working",
-   "updated": "2026-12-09T15:04Z",
+   "updated": "2026-12-09T15:05Z",
    "repositories": [
     "SovereignWebsite/site__agent__licence-to-operate"
    ],
    "marks": "🟣",
-   "notes": "gen 14 ♻️ at 304,060 (10.53 USD), hand-over db1ecef; started in hold mode (no work until R1 or hooks arrive)"
+   "notes": "gen 14 ♻️ at 304,060 (10.53 USD), hand-over db1ecef; started in hold mode (no work until R1 or hooks arrive); key 0ef9e7a by gen 14, checked by clone"
   },
   {
    "id": "session_01Kw9UwDGH1S4YaU7n2DX3qd",
