@@ -3699,14 +3699,14 @@
    "gen": 11,
    "parent": "session_01Kw9UwFF68a65ZgYuy11P3x (b.maestro gen 14)",
    "started_at": "2026-12-09T14:20Z",
-   "status": "running",
-   "bucket": "working",
-   "updated": "2026-12-09T14:22Z",
+   "status": "archived",
+   "bucket": "completed",
+   "updated": "2026-12-09T15:14Z",
    "repositories": [
     "SovereignWebsite/site__agent__security"
    ],
    "marks": "🟣",
-   "notes": "gen 10 ♻️ at 338,061 (13.23 USD), hand-over ffb5f06; key 7c56c1c by gen 10, checked by clone"
+   "notes": "gen 10 ♻️ at 338,061 (13.23 USD), hand-over ffb5f06; key 7c56c1c by gen 10, checked by clone; archived 15:14 9 Dec by b.maestro gen 14 after swap Security d925c0b checked by clone (11.81 USD, 347,501 tokens)"
   },
   {
    "id": "session_01Kw9UwBYVGqmAewua6cRohK",
