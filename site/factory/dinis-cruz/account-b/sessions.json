@@ -2,7 +2,7 @@
  "owner": "dinis-cruz",
  "account": "account-b",
  "kept_by": "b.maestro (maestro.b@account-b.dinis)",
- "updated": "2026-12-09T09:30Z",
+ "updated": "2026-12-09T10:28Z",
  "about": "Every session on account B that is not archived, from list_sessions and get_session (no transcripts). Same shape as cl-8's sessions.json. Rebuilt at b.maestro's wakes; read by the estate observability cell. Titles are not copied (they can carry private detail); only their status marks are.",
  "counts": {
   "live": 206,
@@ -3658,6 +3658,22 @@
    ],
    "marks": "🟣",
    "notes": "gen 2 ♻️ at 389,118 (16.45 USD), hand-over Security cb51cd8; prompt Conductor 33deed2"
+  },
+  {
+   "id": "session_01Kw9UwBcy9sg3SWH5FszvSR",
+   "agent": "cl-2.crm.blackhat-eu.day2@dinis",
+   "gen": 1,
+   "parent": "session_01Kw9UwFH9QiRBhbJopwoCpg (cl-2.crm.conductor gen 9)",
+   "started_at": "2026-12-09T10:28Z",
+   "status": "running",
+   "bucket": "working",
+   "updated": "2026-12-09T10:28Z",
+   "repositories": [
+    "SovereignWebsite/site__agent__crm",
+    "SovereignWebsite/agilecell__event__blackhat-eu-2026"
+   ],
+   "marks": "🟣",
+   "notes": "Black Hat day 2 at Dinis's 7a1344b7; prompt Conductor c991f1b; quote 10 to 30 USD; blackhat-eu gen 3 narrowed to day 1 follow-ups"
   }
  ],
  "scheduled_tasks": [
