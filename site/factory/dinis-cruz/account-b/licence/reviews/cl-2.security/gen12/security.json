@@ -20,7 +20,7 @@
     "now.md records the stale local dev ref reset to origin/dev before any work"
   ],
   "conditions": [
-    "S1: now.md has no gen 12 cost figure; b.maestro's get_session read at 15:15 UTC: 1.34 USD, 139,377 tokens; put it in the standard form",
+    "S1: now.md has no gen 12 cost figure; b.maestro's get_session read at 15:14 UTC: 1.34 USD, 139,377 tokens; put it in the standard form",
     "S2: record gen 11's closing figures at archive: 11.81 USD, 347,501 tokens (get_session 15:13 UTC, Site__Agent__Maestro 930141f)"
   ],
   "open_not_its_own": [
