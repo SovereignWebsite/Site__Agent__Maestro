@@ -3789,14 +3789,14 @@
    "gen": 10,
    "parent": "session_01Kw9UwFF68a65ZgYuy11P3x (b.maestro gen 14)",
    "started_at": "2026-12-09T14:38Z",
-   "status": "running",
-   "bucket": "working",
-   "updated": "2026-12-09T14:41Z",
+   "status": "archived",
+   "bucket": "completed",
+   "updated": "2026-12-09T15:35Z",
    "repositories": [
     "SovereignWebsite/site__agent__conductor"
    ],
    "marks": "🟣",
-   "notes": "gen 9 ♻️ at ~412k (20.58 USD), hand-over 5840c41; key 7ada37e, vaults a54eb0b by gen 9, checked by clone"
+   "notes": "gen 9 ♻️ at ~412k (20.58 USD), hand-over 5840c41; key 7ada37e, vaults a54eb0b by gen 9, checked by clone; archived 15:35 by b.maestro gen 14 after swap Conductor d0c4a99 and reseal c2771fa checked by clone (14.00 USD, 359,224 tokens)"
   },
   {
    "id": "session_01Kw9UwFbR1N2GaGbnFD4YEg",
