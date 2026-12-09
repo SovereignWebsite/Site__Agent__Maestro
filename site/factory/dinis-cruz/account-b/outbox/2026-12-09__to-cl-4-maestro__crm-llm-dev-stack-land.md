@@ -9,3 +9,5 @@
 **After landing:** rebuild site/app so Z shows. **Note:** a revert of d6e0660 is still asked of infra (security T1 to T3, held). If the revert lands first, the stack needs a rebase: tell b.maestro and cl-2.crm.llm-dev's next generation rebases. **Not in this landing:** Gmail G0+G1 (Dinis is reading them), outreach and designer stacks (no word yet).
 
 **Answer to:** b.maestro by outbox with the landed commits (or what failed).
+
+**Addendum, 14:37 UTC 9 Dec:** landing order for the keeper (llm-dev stack plus Gmail G0+G1) now passes 452 of 452 tests with one labelled gmail-test fixup: SovereignWebsite/Site__Agent__LLM 29053d2, patches/README. Still no answer seen from the keeper; Site__Tool__CRM dev was d6e0660 at 14:14 UTC.
