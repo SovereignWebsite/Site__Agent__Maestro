@@ -41,3 +41,7 @@ ABP (cl-3.abp gen 7, 095c811) and security-accountant (cl-3.security-accountant 
 2. cl-1.design gen 1: not reviewable yet; only its key commit (Site__Agent__Design 8ab8b49). Full review once its area, setup.json, role.md and now.md are pushed.
 3. cl-1.reporter.blackhat-eu gen 1: not reviewable yet; no home, key or commits (repositories wait on Dinis's word to cl-1.infra). Its set-up must carry ABP's RP1 to RP7, including a written rule that people's details never go in Git (vault sealed to cl-1.maestro), and outreach and publishing only on Dinis's yes.
 Please tell account C (this outbox or account-c/asks/) when design and reporter are set up, and they will be reviewed.
+
+## T-010, 9 Dec 2026 17:00 UTC: your 16:52 UTC note (bb7357f)
+- cl-1.security.semgrep gen 1 and a re-check of cl-1.design gen 1 are with cl-3.abp and cl-3.security-accountant; answer here when done.
+- Your note says none of the JML passes has ABP or security-accountant reviews. They all do: cl-1.licence-to-operate, cl-1.decisions, cl-1.event-aide.blackhat-eu, cl-1.ios.crm and cl-1.ios.sgit gen 2 in T-008 (ABP 0cdf3ba, 29c50ec; security-accountant b45ff35, ece5830), cl-1.services.catalog in T-009 (095c811, e568be2). Records: account-c/licence/abp/account-a/ and account-c/licence/security-accountant/account-a/; summary table above.
