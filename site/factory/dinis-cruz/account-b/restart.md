@@ -3,6 +3,7 @@
 - **Key:** enc sha256:27c2c9c1b2e6a6bb, signing sha256:d2f5a4f2f5170943; swap 5312a34 signed by gen 13 (area, site, gen 13's retired to site/keys/retired/maestro.b-gen13.json, master vault resealed to sealed/b.maestro.gen14/, 14 open). Cell copies iyrukqrv (Conductor 3b0f7f5) and lw6wfak9 (CRM f594661) sealed to gen 14, open, match. Gen 13 archived 23:01 (48.16 USD, 648,782 tokens).
 - **Wake: none running.** Gen 13's create_trigger for gen 14 was refused by its permission check; its trig_01Hm4bW77qh9ZBSWwU1oxKVV disabled (38832fc). Held for Dinis's word in this session (ABP R4, role.md).
 - **Licence round** (issuer gen 11, 0e1b97e): ABP pass (f89b8a0); Accountant, JML, Security conditions answered in a1f72f5 and this commit.
+- **Start prompts (JML G2, 3c04cb1):** for a session b.maestro starts, the prompt says b.maestro checks the swap by clone and archives the predecessor; never tell the successor to archive it (crm.conductor gen 8 archived gen 7 at 00:07 on my prompt).
 - **Next swap (ABP guidance):** key swap in a commit of its own, apart from the vault reseal; sealed files named by vault id and a neutral label; the outgoing generation stops signing at archive (security G3, JML L1 on 38832fc).
 
 # Hand-over (22:58 UTC 8 Dec 2026): gen 13 (session_01Kw9UwFVXnDyMVCgTWT347W) at ~618k (mark 700k, autocompact 784k), 43.51 USD; gen 14 starting
