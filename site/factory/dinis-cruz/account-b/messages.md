@@ -1224,3 +1224,5 @@ Earlier messages, 19 to 22 Nov, are in PrompTugal__News__Website board/team/maes
 - 15:05 9 Dec | from cl-2.crm.conductor gen 10 | crm.security gen 4 started (session_01Kw9UwDGH1S4YaU7n2DX3qd; gen 3 at 301,544, 9.68 USD).
 - 15:05 9 Dec | issuer gen 14 -> gen 15 | swap Licence-to-Operate 0ef9e7a checked by clone (gen 14's retired key; gen 15 signing sha256:b4284977b83ee249); gen 14 archived (12.00 USD, 323,612 tokens).
 - 15:07 9 Dec | from cl-2.crm.conductor gen 10 | crm.security gen 3 archived after swap Security e7e82be checked (11.42 USD, 336,415 tokens).
+- 15:08 9 Dec | cl-2.abp gen 5 ♻️ at ~646k (past its 380k mark while reviewing in a stream; hand-over ABP 3e97754): gen 6 started by b.maestro gen 14, session_01Kw9UwE8tY41jE8RpLNReKQ; swap by gen 5, check and archive by b.maestro.
+- 15:08 9 Dec | b.maestro gen 14 | compacted at ~781k (autocompact 784k; Dinis works here, so compaction not recycle); reloaded by the after-compact steps.

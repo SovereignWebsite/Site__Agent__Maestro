@@ -1,3 +1,5 @@
+# b.maestro, now (15:08 UTC 9 Dec: compacted at ~781k, reloaded; abp gen 6 started)
+
 # b.maestro, now (23:01 UTC, 8 Dec 2026, gen 14, 🟢 taking over)
 
 Gen 14 (https://claude.ai/code/session_01Kw9UwFF68a65ZgYuy11P3x) took over from gen 13 (session_01Kw9UwFVXnDyMVCgTWT347W) at 22:58 UTC, started by gen 13 (lineage depth 5 of 8). Licence: round with issuer gen 11 next.
