@@ -1,0 +1,780 @@
+{
+ "title": "Account B usage baseline before the Licence to Operate change (Opus, recycle at 380k)",
+ "captured_at": "2026-12-09T15:28Z",
+ "captured_by": "b.maestro gen 14 (maestro.b@account-b.dinis, session_01Kw9UwFF68a65ZgYuy11P3x)",
+ "asked_by": "Dinis Cruz, in b.maestro gen 14's session, ~15:27 UTC 9 Dec 2026: \"Let's also capture this data (the accountant and its repo would be a good place to put it) of the data we have so far of this usage and costs, so that we can compare it with what happens after the changes described above\"",
+ "change_after": "Dinis, same message: \"can you change the license process (which is don't really want to change) to use sonnet agents and let Claude do the compression\": issuer and the four reviewers move to Sonnet and compact (autocompact plus the after-compact reload hook) instead of recycling at 380k; the round itself is unchanged.",
+ "source": "closing figures are get_session reads at or after archive, as recorded in Site__Agent__Maestro site/factory/dinis-cruz/account-b/sessions.json notes; cost_usd is the session's reported cost, not the account's seven-day meter",
+ "account_meter": {
+  "seven_day_status": "allowed_warning",
+  "dinis_reading": "81% of the seven-day limit (Dinis, ~15:24 UTC 9 Dec)"
+ },
+ "window": "generations active from 21:00 UTC 8 Dec to 15:27 UTC 9 Dec",
+ "summary": {
+  "licence": {
+   "generations_with_close": 14,
+   "usd": 239.99,
+   "mean_usd": 17.14,
+   "mean_close_tokens": 367290
+  },
+  "crm": {
+   "generations_with_close": 10,
+   "usd": 165.8,
+   "mean_usd": 16.58,
+   "mean_close_tokens": 381452
+  },
+  "b_maestro_gen14": {
+   "usd": 76.53,
+   "tokens": 269567,
+   "read_at": "2026-12-09T15:27Z",
+   "note": "Opus, Dinis works here (compacts, does not recycle); compacted once at ~781k at 15:08",
+   "gen13_close_usd": 48.16
+  },
+  "licence_recycles_today": "issuer gens 11 to 15 (5), security 9 to 12, jml 9 to 12, accountant 7 to 10, abp 5 to 6; all four reviewers recycled 15:08 to 15:20",
+  "cascade": "each new reviewer or issuer generation opens a licence round needing the other three reviews and a stand-in by b.maestro; every licence then waits on Dinis's R1 (and root hooks), so rounds finish without issuing"
+ },
+ "by_agent": {
+  "cl-2.abp@dinis": {
+   "generations": 1,
+   "usd": 61.23
+  },
+  "cl-2.crm.security@dinis": {
+   "generations": 2,
+   "usd": 32.19
+  },
+  "cl-2.crm.ux@dinis": {
+   "generations": 1,
+   "usd": 16.34
+  },
+  "cl-2.crm.qa@dinis": {
+   "generations": 1,
+   "usd": 19.88
+  },
+  "cl-2.crm.conductor@dinis": {
+   "generations": 3,
+   "usd": 58.66
+  },
+  "cl-2.licence-to-operate@dinis": {
+   "generations": 4,
+   "usd": 61.82
+  },
+  "cl-2.crm.llm-dev@dinis": {
+   "generations": 3,
+   "usd": 38.73
+  },
+  "cl-2.jml@dinis": {
+   "generations": 3,
+   "usd": 41.96
+  },
+  "cl-2.accountant@dinis": {
+   "generations": 3,
+   "usd": 34.48
+  },
+  "cl-2.security@dinis": {
+   "generations": 3,
+   "usd": 40.5
+  }
+ },
+ "live_reads_at_capture": {
+  "cl-2.abp gen 6": {
+   "usd": 4.63,
+   "tokens": 205941,
+   "read_at": "15:23Z",
+   "note": "~73k tokens in 12 min of reviewing"
+  },
+  "cl-2.security gen 12": {
+   "usd": 1.34,
+   "tokens": 139377,
+   "read_at": "15:14Z"
+  },
+  "cl-2.jml gen 12": {
+   "usd": 1.17,
+   "tokens": 134296,
+   "read_at": "15:19Z"
+  },
+  "cl-2.accountant gen 10": {
+   "usd": 1.36,
+   "tokens": 135205,
+   "read_at": "15:23Z"
+  }
+ },
+ "compare_after": [
+  "USD per hour for the licence group (issuer plus four reviewers)",
+  "generations started per day per licence agent (target: no recycles; compactions instead)",
+  "compactions per agent per day and whether the after-compact reload held",
+  "b.maestro relay load (messages per hour from the licence group)",
+  "review quality: conditions found per review, missed checks"
+ ],
+ "generations": [
+  {
+   "agent": "cl-2.security@dinis",
+   "gen": 7,
+   "session": "session_01Kw9UwDJgNCsua2FS3GVFy8",
+   "group": "licence",
+   "started_at": "2026-12-08T02:49Z",
+   "status": "archived",
+   "ended_at": "2026-12-08T21:57Z",
+   "model": "opus",
+   "minutes": 1148
+  },
+  {
+   "agent": "cl-2.crm.conductor@dinis",
+   "gen": 4,
+   "session": "session_01Kw9UwEWiCxgXBaamgAzNNV",
+   "group": "crm",
+   "started_at": "2026-12-08T02:55Z",
+   "status": "archived",
+   "ended_at": "2026-12-08T21:08Z",
+   "model": "opus",
+   "minutes": 1093
+  },
+  {
+   "agent": "cl-2.licence-to-operate@dinis",
+   "gen": 8,
+   "session": "session_01Kw9UwBpfNWfhovy1YKvKyL",
+   "group": "licence",
+   "started_at": "2026-12-08T02:59Z",
+   "status": "archived",
+   "ended_at": "2026-12-08T21:12Z",
+   "model": "opus",
+   "minutes": 1093
+  },
+  {
+   "agent": "cl-2.crm.gmail@dinis",
+   "gen": 1,
+   "session": "session_01Kw9UwBe68UZoeogfntqpLi",
+   "group": "crm",
+   "started_at": "2026-12-08T03:38Z",
+   "status": "archived",
+   "ended_at": "2026-12-09T00:04Z",
+   "model": "opus",
+   "minutes": 1226
+  },
+  {
+   "agent": "cl-2.jml@dinis",
+   "gen": 7,
+   "session": "session_01Kw9UwBjAULB5xh69bk9tuE",
+   "group": "licence",
+   "started_at": "2026-12-08T03:43Z",
+   "status": "archived",
+   "ended_at": "2026-12-08T21:22Z",
+   "model": "opus",
+   "minutes": 1059
+  },
+  {
+   "agent": "cl-2.accountant@dinis",
+   "gen": 5,
+   "session": "session_01Kw9UwFcahcP7KD7pUYkFod",
+   "group": "licence",
+   "started_at": "2026-12-08T03:44Z",
+   "status": "archived",
+   "ended_at": "2026-12-08T21:34Z",
+   "model": "opus",
+   "minutes": 1070
+  },
+  {
+   "agent": "cl-2.abp@dinis",
+   "gen": 5,
+   "session": "session_01Kw9UwEKZjXMh4s8QeJpExh",
+   "group": "licence",
+   "started_at": "2026-12-08T03:48Z",
+   "status": "archived",
+   "ended_at": "2026-12-09T15:11Z",
+   "model": "opus",
+   "close_usd": 61.23,
+   "close_tokens": 671186,
+   "minutes": 2123
+  },
+  {
+   "agent": "cl-2.crm.conductor@dinis",
+   "gen": 5,
+   "session": "session_01Kw9UwEKr6iCbSeUVJB2ouN",
+   "group": "crm",
+   "started_at": "2026-12-08T21:06Z",
+   "status": "archived",
+   "ended_at": "2026-12-08T21:33Z",
+   "model": "opus",
+   "minutes": 27
+  },
+  {
+   "agent": "cl-2.crm.designer@dinis",
+   "gen": 2,
+   "session": "session_01Kw9UwBbcYchSt2Kz8b1YGz",
+   "group": "crm",
+   "started_at": "2026-12-08T21:09Z",
+   "status": "running",
+   "ended_at": null,
+   "model": "opus"
+  },
+  {
+   "agent": "cl-2.crm.ux@dinis",
+   "gen": 3,
+   "session": "session_01Kw9UwEg8FKswKKDGQb4rce",
+   "group": "crm",
+   "started_at": "2026-12-08T21:09Z",
+   "status": "archived",
+   "ended_at": "2026-12-08T22:08Z",
+   "model": "opus",
+   "minutes": 59
+  },
+  {
+   "agent": "cl-2.licence-to-operate@dinis",
+   "gen": 9,
+   "session": "session_01Kw9UwE9WVi6au8wqbGK4XW",
+   "group": "licence",
+   "started_at": "2026-12-08T21:11Z",
+   "status": "archived",
+   "ended_at": "2026-12-08T21:56Z",
+   "model": "opus",
+   "minutes": 45
+  },
+  {
+   "agent": "cl-2.crm.sherpa@dinis",
+   "gen": 1,
+   "session": "session_01Kw9UwDyG6gV854eeFQXjtS",
+   "group": "crm",
+   "started_at": "2026-12-08T21:17Z",
+   "status": "running",
+   "ended_at": null,
+   "model": "opus"
+  },
+  {
+   "agent": "cl-2.crm.outreach@dinis",
+   "gen": 1,
+   "session": "session_01Kw9UwDPoSjsM193oVh3Tdk",
+   "group": "crm",
+   "started_at": "2026-12-08T21:17Z",
+   "status": "archived",
+   "ended_at": "2026-12-08T21:56Z",
+   "model": "opus",
+   "minutes": 39
+  },
+  {
+   "agent": "cl-2.crm.qa@dinis",
+   "gen": 1,
+   "session": "session_01Kw9UwEHetC5zMW286hVMUg",
+   "group": "crm",
+   "started_at": "2026-12-08T21:17Z",
+   "status": "archived",
+   "ended_at": "2026-12-08T22:29Z",
+   "model": "opus",
+   "minutes": 72
+  },
+  {
+   "agent": "cl-2.crm.security@dinis",
+   "gen": 1,
+   "session": "session_01Kw9UwC37yC9vThbVF31qzq",
+   "group": "crm",
+   "started_at": "2026-12-08T21:17Z",
+   "status": "archived",
+   "ended_at": "2026-12-08T21:56Z",
+   "model": "opus",
+   "minutes": 39
+  },
+  {
+   "agent": "cl-2.jml@dinis",
+   "gen": 8,
+   "session": "session_01Kw9UwDuDGnnQ2jtbM77sLZ",
+   "group": "licence",
+   "started_at": "2026-12-08T21:21Z",
+   "status": "archived",
+   "ended_at": "2026-12-08T22:51Z",
+   "model": "opus",
+   "minutes": 90
+  },
+  {
+   "agent": "cl-2.crm.conductor@dinis",
+   "gen": 6,
+   "session": "session_01Kw9UwDMtbyRcio35ZHDN35",
+   "group": "crm",
+   "started_at": "2026-12-08T21:31Z",
+   "status": "archived",
+   "ended_at": "2026-12-08T22:32Z",
+   "model": "opus",
+   "minutes": 61
+  },
+  {
+   "agent": "cl-2.crm.llm-dev@dinis",
+   "gen": 3,
+   "session": "session_01Kw9UwBnyB2i5icazZ8Mmcd",
+   "group": "crm",
+   "started_at": "2026-12-08T21:25Z",
+   "status": "archived",
+   "ended_at": "2026-12-08T22:47Z",
+   "model": "opus",
+   "minutes": 82
+  },
+  {
+   "agent": "cl-2.accountant@dinis",
+   "gen": 6,
+   "session": "session_01Kw9UwBAGoPCpq2ngGgtz9o",
+   "group": "licence",
+   "started_at": "2026-12-08T21:32Z",
+   "status": "archived",
+   "ended_at": "2026-12-08T22:55Z",
+   "model": "opus",
+   "minutes": 83
+  },
+  {
+   "agent": "cl-2.licence-to-operate@dinis",
+   "gen": 10,
+   "session": "session_01Kw9UwFiNx7cDbSAJuEHJZ2",
+   "group": "licence",
+   "started_at": "2026-12-08T21:51Z",
+   "status": "archived",
+   "ended_at": "2026-12-08T22:43Z",
+   "model": "opus",
+   "minutes": 52
+  },
+  {
+   "agent": "cl-2.security@dinis",
+   "gen": 8,
+   "session": "session_01Kw9UwF3oirQYtAHN8JuQ3o",
+   "group": "licence",
+   "started_at": "2026-12-08T21:55Z",
+   "status": "archived",
+   "ended_at": "2026-12-08T22:59Z",
+   "model": "opus",
+   "minutes": 64
+  },
+  {
+   "agent": "cl-2.crm.security@dinis",
+   "gen": 2,
+   "session": "session_01Kw9UwEvyD22qYxdxP6dZwY",
+   "group": "crm",
+   "started_at": "2026-12-08T21:45Z",
+   "status": "archived",
+   "ended_at": "2026-12-09T09:30Z",
+   "model": "opus",
+   "close_usd": 20.77,
+   "close_tokens": 411866,
+   "minutes": 705
+  },
+  {
+   "agent": "cl-2.crm.outreach@dinis",
+   "gen": 2,
+   "session": "session_01Kw9UwF3h2srrSDTZdbpumY",
+   "group": "crm",
+   "started_at": "2026-12-08T21:42Z",
+   "status": "running",
+   "ended_at": null,
+   "model": "opus"
+  },
+  {
+   "agent": "cl-2.crm.ux@dinis",
+   "gen": 4,
+   "session": "session_01Kw9UwFixvCJciTjbjwGry3",
+   "group": "crm",
+   "started_at": "2026-12-08T22:05Z",
+   "status": "archived",
+   "ended_at": "2026-12-09T14:31Z",
+   "model": "opus",
+   "close_usd": 16.34,
+   "close_tokens": 377202,
+   "minutes": 986
+  },
+  {
+   "agent": "cl-2.crm.qa@dinis",
+   "gen": 2,
+   "session": "session_01Kw9UwDZb46LBqLPRZiTXRg",
+   "group": "crm",
+   "started_at": "2026-12-08T22:16Z",
+   "status": "archived",
+   "ended_at": "2026-12-09T14:39Z",
+   "model": "opus",
+   "close_usd": 19.88,
+   "close_tokens": 388180,
+   "minutes": 983
+  },
+  {
+   "agent": "cl-2.crm.conductor@dinis",
+   "gen": 7,
+   "session": "session_01Kw9UwFYzeLGiifmbmoK7kV",
+   "group": "crm",
+   "started_at": "2026-12-08T22:30Z",
+   "status": "archived",
+   "ended_at": "2026-12-09T00:08Z",
+   "model": "opus",
+   "close_usd": 17.26,
+   "close_tokens": 403236,
+   "minutes": 98
+  },
+  {
+   "agent": "cl-2.licence-to-operate@dinis",
+   "gen": 11,
+   "session": "session_01Kw9UwDLEsms82pvvtp6L8s",
+   "group": "licence",
+   "started_at": "2026-12-08T22:41Z",
+   "status": "archived",
+   "ended_at": "2026-12-09T00:06Z",
+   "model": "opus",
+   "close_usd": 14.03,
+   "close_tokens": 330005,
+   "minutes": 85
+  },
+  {
+   "agent": "cl-2.crm.llm-dev@dinis",
+   "gen": 4,
+   "session": "session_01Kw9UwFQhaQ3Cw6GLGrzr4k",
+   "group": "crm",
+   "started_at": "2026-12-08T22:42Z",
+   "status": "archived",
+   "ended_at": "2026-12-09T00:12Z",
+   "model": "opus",
+   "close_usd": 10.52,
+   "close_tokens": 304930,
+   "minutes": 90
+  },
+  {
+   "agent": "cl-2.jml@dinis",
+   "gen": 9,
+   "session": "session_01Kw9UwBAoYpfk9xqec6655q",
+   "group": "licence",
+   "started_at": "2026-12-08T22:50Z",
+   "status": "archived",
+   "ended_at": "2026-12-09T00:32Z",
+   "model": "opus",
+   "close_usd": 12.68,
+   "close_tokens": 327258,
+   "minutes": 102
+  },
+  {
+   "agent": "cl-2.accountant@dinis",
+   "gen": 7,
+   "session": "session_01Kw9UwFeP6u1MisYTXAHPGv",
+   "group": "licence",
+   "started_at": "2026-12-08T22:53Z",
+   "status": "archived",
+   "ended_at": "2026-12-09T00:33Z",
+   "model": "opus",
+   "close_usd": 10.76,
+   "close_tokens": 302384,
+   "minutes": 100
+  },
+  {
+   "agent": "cl-2.security@dinis",
+   "gen": 9,
+   "session": "session_01Kw9UwDkBnVaezvj527156N",
+   "group": "licence",
+   "started_at": "2026-12-08T22:58Z",
+   "status": "archived",
+   "ended_at": "2026-12-09T00:27Z",
+   "model": "opus",
+   "close_usd": 11.36,
+   "close_tokens": 334883,
+   "minutes": 89
+  },
+  {
+   "agent": "cl-2.crm.gmail@dinis",
+   "gen": 2,
+   "session": "session_01Kw9UwC5RcyUq5qcobVQjwJ",
+   "group": "crm",
+   "started_at": "2026-12-08T23:54Z",
+   "status": "running",
+   "ended_at": null,
+   "model": "opus"
+  },
+  {
+   "agent": "cl-2.crm.conductor@dinis",
+   "gen": 8,
+   "session": "session_01Kw9UwBsmeerBViYWycS3aT",
+   "group": "crm",
+   "started_at": "2026-12-09T00:05Z",
+   "status": "archived",
+   "ended_at": "2026-12-09T09:30Z",
+   "model": "opus",
+   "close_usd": 17.66,
+   "close_tokens": 406869,
+   "minutes": 565
+  },
+  {
+   "agent": "cl-2.licence-to-operate@dinis",
+   "gen": 12,
+   "session": "session_01Kw9UwCPHun3eUTBTwSV5bD",
+   "group": "licence",
+   "started_at": "2026-12-09T00:05Z",
+   "status": "archived",
+   "ended_at": "2026-12-09T09:17Z",
+   "model": "opus",
+   "close_usd": 15.97,
+   "close_tokens": 367342,
+   "minutes": 552
+  },
+  {
+   "agent": "cl-2.crm.llm-dev@dinis",
+   "gen": 5,
+   "session": "session_01Kw9UwBpp3XgXNEHCAXG9D5",
+   "group": "crm",
+   "started_at": "2026-12-09T00:09Z",
+   "status": "archived",
+   "ended_at": "2026-12-09T14:17Z",
+   "model": "opus",
+   "close_usd": 16.19,
+   "close_tokens": 370366,
+   "minutes": 848
+  },
+  {
+   "agent": "cl-2.security@dinis",
+   "gen": 10,
+   "session": "session_01Kw9UwENP9j5nRy4KxqSdA2",
+   "group": "licence",
+   "started_at": "2026-12-09T00:25Z",
+   "status": "archived",
+   "ended_at": "2026-12-09T14:22Z",
+   "model": "opus",
+   "close_usd": 17.33,
+   "close_tokens": 366211,
+   "minutes": 837
+  },
+  {
+   "agent": "cl-2.jml@dinis",
+   "gen": 10,
+   "session": "session_01Kw9UwCTNiwjSMzEuRBQTpR",
+   "group": "licence",
+   "started_at": "2026-12-09T00:30Z",
+   "status": "archived",
+   "ended_at": "2026-12-09T14:30Z",
+   "model": "opus",
+   "close_usd": 16.78,
+   "close_tokens": 374210,
+   "minutes": 840
+  },
+  {
+   "agent": "cl-2.accountant@dinis",
+   "gen": 8,
+   "session": "session_01Kw9UwDdwFhtNEzP5fZgoyc",
+   "group": "licence",
+   "started_at": "2026-12-09T00:31Z",
+   "status": "archived",
+   "ended_at": "2026-12-09T14:31Z",
+   "model": "opus",
+   "close_usd": 12.83,
+   "close_tokens": 323540,
+   "minutes": 840
+  },
+  {
+   "agent": "cl-2.crm.ios@dinis",
+   "gen": 1,
+   "session": "session_01Kw9UwEAvZmx9oFPrQGSKXs",
+   "group": "crm",
+   "started_at": "2026-12-09T09:10Z",
+   "status": "running",
+   "ended_at": null,
+   "model": "opus"
+  },
+  {
+   "agent": "cl-2.licence-to-operate@dinis",
+   "gen": 13,
+   "session": "session_01Kw9UwEcxzQMFsi5gvHNToc",
+   "group": "licence",
+   "started_at": "2026-12-09T09:13Z",
+   "status": "archived",
+   "ended_at": "2026-12-09T14:30Z",
+   "model": "opus",
+   "close_usd": 19.82,
+   "close_tokens": 384947,
+   "minutes": 317
+  },
+  {
+   "agent": "cl-2.crm.conductor@dinis",
+   "gen": 9,
+   "session": "session_01Kw9UwFH9QiRBhbJopwoCpg",
+   "group": "crm",
+   "started_at": "2026-12-09T09:26Z",
+   "status": "archived",
+   "ended_at": "2026-12-09T14:41Z",
+   "model": "opus",
+   "close_usd": 23.74,
+   "close_tokens": 445953,
+   "minutes": 315
+  },
+  {
+   "agent": "cl-2.crm.security@dinis",
+   "gen": 3,
+   "session": "session_01Kw9UwBhZyRXzyzWsbH3uGW",
+   "group": "crm",
+   "started_at": "2026-12-09T09:26Z",
+   "status": "archived",
+   "ended_at": "2026-12-09T15:07Z",
+   "model": "opus",
+   "close_usd": 11.42,
+   "close_tokens": 336415,
+   "minutes": 341
+  },
+  {
+   "agent": "cl-2.crm.blackhat-eu.day2@dinis",
+   "gen": 1,
+   "session": "session_01Kw9UwBcy9sg3SWH5FszvSR",
+   "group": "crm",
+   "started_at": "2026-12-09T10:28Z",
+   "status": "running",
+   "ended_at": null,
+   "model": "opus"
+  },
+  {
+   "agent": "cl-2.crm.llm-dev@dinis",
+   "gen": 6,
+   "session": "session_01Kw9UwDcjL13CZph3bvm59d",
+   "group": "crm",
+   "started_at": "2026-12-09T14:14Z",
+   "status": "archived",
+   "ended_at": "2026-12-09T14:57Z",
+   "model": "opus",
+   "close_usd": 12.02,
+   "close_tokens": 369510,
+   "minutes": 43
+  },
+  {
+   "agent": "cl-2.security@dinis",
+   "gen": 11,
+   "session": "session_01Kw9UwE8vGhUo3PvLrzJjQm",
+   "group": "licence",
+   "started_at": "2026-12-09T14:20Z",
+   "status": "archived",
+   "ended_at": "2026-12-09T15:14Z",
+   "model": "opus",
+   "close_usd": 11.81,
+   "close_tokens": 347501,
+   "minutes": 54
+  },
+  {
+   "agent": "cl-2.jml@dinis",
+   "gen": 11,
+   "session": "session_01Kw9UwBYVGqmAewua6cRohK",
+   "group": "licence",
+   "started_at": "2026-12-09T14:26Z",
+   "status": "archived",
+   "ended_at": "2026-12-09T15:18Z",
+   "model": "opus",
+   "close_usd": 12.5,
+   "close_tokens": 355340,
+   "minutes": 52
+  },
+  {
+   "agent": "cl-2.licence-to-operate@dinis",
+   "gen": 14,
+   "session": "session_01Kw9UwDhjCicGvuPrtJZrSv",
+   "group": "licence",
+   "started_at": "2026-12-09T14:28Z",
+   "status": "archived",
+   "ended_at": "2026-12-09T15:05Z",
+   "model": "opus",
+   "close_usd": 12.0,
+   "close_tokens": 323612,
+   "minutes": 37
+  },
+  {
+   "agent": "cl-2.accountant@dinis",
+   "gen": 9,
+   "session": "session_01Kw9UwFERSJMQGSo4vugf1E",
+   "group": "licence",
+   "started_at": "2026-12-09T14:29Z",
+   "status": "archived",
+   "ended_at": "2026-12-09T15:22Z",
+   "model": "opus",
+   "close_usd": 10.89,
+   "close_tokens": 333645,
+   "minutes": 53
+  },
+  {
+   "agent": "cl-2.crm.ux@dinis",
+   "gen": 5,
+   "session": "session_01Kw9UwFQ67qNUBu7TjnRVM1",
+   "group": "crm",
+   "started_at": "2026-12-09T14:29Z",
+   "status": "running",
+   "ended_at": null,
+   "model": "opus"
+  },
+  {
+   "agent": "cl-2.crm.qa@dinis",
+   "gen": 3,
+   "session": "session_01Kw9UwBYmebvkDEWPWhDCZX",
+   "group": "crm",
+   "started_at": "2026-12-09T14:37Z",
+   "status": "running",
+   "ended_at": null,
+   "model": "opus"
+  },
+  {
+   "agent": "cl-2.crm.conductor@dinis",
+   "gen": 10,
+   "session": "session_01Kw9UwAvX52fxeQNbsaKjwS",
+   "group": "crm",
+   "started_at": "2026-12-09T14:38Z",
+   "status": "running",
+   "ended_at": null,
+   "model": "opus"
+  },
+  {
+   "agent": "cl-2.crm.llm-dev@dinis",
+   "gen": 7,
+   "session": "session_01Kw9UwFbR1N2GaGbnFD4YEg",
+   "group": "crm",
+   "started_at": "2026-12-09T14:55Z",
+   "status": "running",
+   "ended_at": null,
+   "model": "opus"
+  },
+  {
+   "agent": "cl-2.licence-to-operate@dinis",
+   "gen": 15,
+   "session": "session_01Kw9UwFBLuizC7pzNqgKtao",
+   "group": "licence",
+   "started_at": "2026-12-09T15:04Z",
+   "status": "running",
+   "ended_at": null,
+   "model": "opus"
+  },
+  {
+   "agent": "cl-2.crm.security@dinis",
+   "gen": 4,
+   "session": "session_01Kw9UwDGH1S4YaU7n2DX3qd",
+   "group": "crm",
+   "started_at": "2026-12-09T15:05Z",
+   "status": "running",
+   "ended_at": null,
+   "model": "opus"
+  },
+  {
+   "agent": "cl-2.abp@dinis",
+   "gen": 6,
+   "session": "session_01Kw9UwE8tY41jE8RpLNReKQ",
+   "group": "licence",
+   "started_at": "2026-12-09T15:08Z",
+   "status": "running",
+   "ended_at": null,
+   "model": "opus"
+  },
+  {
+   "agent": "cl-2.security@dinis",
+   "gen": 12,
+   "session": "session_01Kw9UwCazs2smMMH3TBkyq7",
+   "group": "licence",
+   "started_at": "2026-12-09T15:10Z",
+   "status": "running",
+   "ended_at": null,
+   "model": "opus"
+  },
+  {
+   "agent": "cl-2.jml@dinis",
+   "gen": 12,
+   "session": "session_01Kw9UwD2WnJTyRFtRtQxywf",
+   "group": "licence",
+   "started_at": "2026-12-09T15:16Z",
+   "status": "running",
+   "ended_at": null,
+   "model": "opus"
+  },
+  {
+   "agent": "cl-2.accountant@dinis",
+   "gen": 10,
+   "session": "session_01Kw9UwBiJcrRtgNaQBRSwMR",
+   "group": "licence",
+   "started_at": "2026-12-09T15:20Z",
+   "status": "running",
+   "ended_at": null,
+   "model": "opus"
+  }
+ ]
+}

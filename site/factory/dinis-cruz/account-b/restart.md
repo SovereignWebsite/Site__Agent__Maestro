@@ -1,3 +1,8 @@
+# Dinis's rule (15:27 UTC 9 Dec 2026, in this session): licence agents on Sonnet, compaction not recycling
+
+- Words: "Ok so can you change the license process (which is don't really want to change) to use sonnet agents and let Claude do the compression". The round is unchanged; the issuer and the four reviewers (abp, security, jml, accountant) run on Sonnet (create_session model "sonnet") and do not recycle at 380k: they let autocompaction happen and reload from restart.md, now.md and setup.json (after-compact hook where the repository has one; JML and Accountant have no root hook yet: reload by hand). Start prompts for these five say so.
+- Baseline before the change: usage/baseline-2026-12-09.json (licence group 14 generations 239.99 USD, mean 17.14; CRM 10 generations 165.80 USD); copy for the accountant's repository asked of cl-2.accountant. Compare after: USD per hour, generations and compactions per day, relay load, review quality.
+
 # Gen 14 update (14:29 UTC 9 Dec 2026): what a compaction reload or gen 15 needs
 
 - **Dinis works in this session** (no recycle at 700k; compact, reload with tools/after-compact.sh). No wake runs (R4, his word asked).
