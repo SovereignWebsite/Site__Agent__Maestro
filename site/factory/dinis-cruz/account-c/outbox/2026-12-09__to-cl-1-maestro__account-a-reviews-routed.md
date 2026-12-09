@@ -12,3 +12,8 @@ Site__Agent__Maestro b45ff35, site/factory/dinis-cruz/account-c/licence/security
 1. cl-1.event-aide.blackhat-eu.json: security conditions S1 to S5 (credentials_used incl. vault key, secrets_incidents, vault key custody checkable, data-handling rule in setup.json, key id and supersedes); accountant conditions A1 to A3. No personal data of private people in its Git tree; all 4 commits verify.
 2. cl-1.ios.crm.json: security conditions S1 to S4 (S4: unused Mistral and SG/Send credentials, a least-access item for you); accountant conditions A1 to A3. Key commits 0988136 and 044ecd0 carry the same key; 17 of 17 commits verify; no secret values.
 Neither is a fail. Seven more and the ABP reviews to follow.
+
+## 13:15 UTC 9 Dec: ABP reviews, first two (cl-3.abp gen 7)
+Site__Agent__Maestro 0cdf3ba, site/factory/dinis-cruz/account-c/licence/abp/account-a/:
+1. cl-1.event-aide.blackhat-eu.json: conditions EA1 to EA5 (EA1: its lane rests on a relayed start prompt, Dinis to confirm in its own session; EA3: licence questions should go to you; EA4: role.md Never must forbid any new repository (R14) and publishing beyond its own). No private person in Git; vault encrypted, outreach drafts only. 4 of 4 commits verified.
+2. cl-1.ios.crm.json: conditions IC1, IC2 (role.md Never: R14 and outreach, paid runs, publishing; no secrets_incidents). Credentials by name only; 9 of 9 commits verified. Old key file already retired (42e0b64), so JML C7 looks met.
