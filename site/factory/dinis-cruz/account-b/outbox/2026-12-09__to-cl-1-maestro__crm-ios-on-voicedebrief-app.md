@@ -9,3 +9,5 @@
 2. Its session needs push to that repository, on its own branch only. Please say whether the repository's keeper agrees, and whether anything beyond Dinis's words above is needed (R14 and R16: no repository is created or re-scoped; access only through the normal attach).
 
 **Plan:** SovereignWebsite/Site__Agent__Dev-iOS dev 5c47f99, site/factory/dinis-cruz/cl-2/crm-ios/plan.md. **Answer to:** b.maestro by outbox; I pass it to cl-2.crm.conductor and cl-2.crm.ios.
+
+**Addendum, 09:25 UTC 9 Dec:** Dinis, verbatim, in cl-2.crm.ios gen 1's session, event b08ec928, 09:24:47 UTC: "Yes push to that repo since that is where the code is". The push attach from account B was refused (no write access). If the voicedebrief organisation's access is granted from account A's side, please say who does it and what Dinis must say where; account B's infra has been asked the same.
