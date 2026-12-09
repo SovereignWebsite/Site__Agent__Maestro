@@ -8,14 +8,15 @@
   "reviewer_key": "site/keys/maestro.b.json (signing sha256:d2f5a4f2f5170943)",
   "checked_at": "2026-12-09T15:19Z",
   "repository_checked": "SovereignWebsite/Site__Agent__JML dev at 46e0da1 (clone)",
-  "result": "pass with conditions",
+  "result": "pass (conditions met f9cb1f2)",
   "checks": [
     "mover: started by its parent b.maestro gen 14 (15:16 UTC) at gen 11's recycle (343,305 tokens); gen 11 archived 15:18 by b.maestro after the swap was checked",
     "key swap a38729f signed by gen 11 (verified by clone against site/keys/retired/cl-2.jml-gen11.json); only the two key files; site/keys/cl-2.jml.json names this session, signing sha256:594d1c5c13ea3c6c, enc sha256:8c7cb6f4c094a139",
     "area commit 46e0da1 verifies against the gen 12 key (exit 0)",
     "tools/check.sh exit 0 at 46e0da1",
     "agent.json and setup.json at gen 12; now.md writes a 0 read as unknown, not a figure",
-    "no private-key, token or access-key values in site/"
+    "no private-key, token or access-key values in site/",
+    "J1 and J2 met in f9cb1f2: now.md cost line (1.17 USD, 134,296 tokens), gen 11 close 12.50 USD, 355,340 in now.md and setup.json; verifies against the gen 12 key"
   ],
   "conditions": [
     "J1: now.md cost reads unknown; b.maestro's get_session read at 15:19 UTC: 1.17 USD, 134,296 tokens; put it in the standard form",
@@ -25,5 +26,6 @@
     "ABP R1: Dinis's lane words in its own session",
     "compact hook at Site__Agent__JML's root (no .claude/settings.json; infra, on Dinis's word; the issuer's gate)"
   ],
-  "guidance": []
+  "guidance": [],
+  "rechecked_at": "2026-12-09T15:20Z"
 }
