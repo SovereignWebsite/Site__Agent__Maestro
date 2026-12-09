@@ -1,6 +1,9 @@
 # cl-3.abp: now
 
-cl-3.abp@dinis gen 7 (https://claude.ai/code/session_01Kw9UwCkkzZRfanTjqAp8Ck), started 7 Dec 2026 ~16:26 UTC by cl-3.maestro gen 12 (session_01Kw9UwE61uSXwbXASqqy6xJ), my parent. Gen 6 (session_01Kw9UwCNgwdpVts8X2ZWPbt) published my key in place (5180342) and stopped. Recycle: ♻️ and restart.md at 250k, recycled by 300k.
+cl-3.abp@dinis gen 7 (https://claude.ai/code/session_01Kw9UwCkkzZRfanTjqAp8Ck), started 7 Dec 2026 ~16:26 UTC by cl-3.maestro gen 12 (session_01Kw9UwE61uSXwbXASqqy6xJ), my parent. Gen 6 (session_01Kw9UwCNgwdpVts8X2ZWPbt) published my key in place (5180342) and stopped. Recycle: none; from 9 Dec ~15:35 UTC licence agents compact and reload instead (CLAUDE.md 501e19b), restart.md top block kept current.
+
+## Compactions
+- none yet (184k tokens at 15:35 UTC 9 Dec).
 
 Maestro now: cl-3.maestro gen 13 (session_01Kw9UwEfSoyWnK3co9tP7Sg), from ~16:31 UTC 7 Dec, started by gen 12 (its parent per get_session); reviews and licence matters go there.
 
