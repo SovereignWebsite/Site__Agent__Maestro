@@ -4060,12 +4060,12 @@
    "gen": 9,
    "parent": "session_01Kw9UwDKYiKJE3HnQsY1KPP (cl-2.crm.conductor gen 11)",
    "started_at": "2026-12-09T16:0xZ",
-   "status": "running",
-   "bucket": "working",
-   "updated": "2026-12-09T16:07Z",
+   "status": "archived",
+   "bucket": "completed",
+   "updated": "2026-12-09T16:30Z",
    "repositories": [],
    "marks": "🟣",
-   "notes": "gen 8 recycled ~270k after 38 min"
+   "notes": "gen 8 recycled ~270k after 38 min; archived 16:30 by crm.conductor gen 12 after swap LLM 59fe514 (9.29 USD, 313,600 tokens)"
   },
   {
    "id": "session_01Kw9UwAvW56G2cAYi57KZWA",
