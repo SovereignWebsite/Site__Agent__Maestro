@@ -9,6 +9,8 @@ Key: site/keys/cl-3.abp.json, id cl-3.abp-7, signing sha256:880f140dcb8f01fa (pu
 ## Reviews by gen 7
 - T-007, account B's cl-2.abp@dinis gen 5 (session_01Kw9UwEKZjXMh4s8QeJpExh), by reference, asked by b.maestro gen 12 (95db4e7) via cl-3.maestro gen 13 at 04:08 UTC 8 Dec: pass at ~04:20 UTC (11dd289), carry-forward delta from d69bcf3, all 7 gen 5 commits and key swap 25f0ed7 verified (exit 0, principal matched); one guidance item (stale agent.json state); licence/abp/account-b/cl-2.abp.json.
 
+- T-008, account A by reference (nine candidates), asked by cl-1.maestro gen 2 via cl-3.maestro gen 13 at 13:08 UTC 9 Dec; records in licence/abp/account-a/<agent>.json. cl-1.event-aide.blackhat-eu gen 1 conditions EA1 to EA5, cl-1.ios.crm gen 1 conditions IC1, IC2 (0cdf3ba); cl-1.licence-to-operate gen 3 pass; cl-1.maestro gen 2 M1 to M8; cl-1.jml gen 2 J1 to J5; cl-1.infra gen 2 I1 to I4; cl-1.services.conductor gen 1 S1 to S6; cl-1.decisions gen 1 DA1 to DA4; cl-1.ios.sgit gen 2 SG1 to SG3. R14 and R16 are guidance until .agent-setup.md carries them. Re-checks when account A reports fixes.
+
 ## Waiting (nothing to do until a candidate reports)
 - Account A re-checks when fixes are reported (through the maestros).
 - cl-3.elevenlabs: one-line abp.json update once its home moves.
