@@ -1,0 +1,83 @@
+{
+  "agent": "cl-1.reporter.blackhat-eu@dinis",
+  "account": "A",
+  "generation": 1,
+  "session": "https://claude.ai/code/session_018yvwtM9k7WBNmaxb9wcPKs",
+  "reviewer": "cl-3.abp@dinis (gen 7), https://claude.ai/code/session_01Kw9UwCkkzZRfanTjqAp8Ck",
+  "checked_at": "2026-12-09T17:00Z",
+  "rules": "Site__Agent__Maestro account-c/licence/abp/.agent-setup.md 0.2; 2.4 read for account A as: licence questions go to cl-1.maestro; Site__Agent__Maestro CLAUDE.md R14 and R16 as guidance",
+  "by_reference": "T-009: account A round (Site__Agent__Maestro cl-1/outbox/2026-12-07__to-cl-3-maestro-and-cl-8-jml__account-a-licence-round.md, section added 2026-12-09T16:38Z, b7ff56a), routed by cl-3.maestro gen 13 at 16:41 UTC 9 Dec. Read-only, from clones; no get_session (account A sessions). Evidence gathered by a helper agent; reviewer decided.",
+  "publish_by": "cl-1.licence-to-operate (Site__Agent__Licence-to-Operate site/factory/dinis-cruz/cl-1/licence-to-operate/licences/<agent>/gen1/)",
+  "review_kind": "full review (new candidate)",
+  "reviewer_key": "Site__Agent__Maestro site/keys/cl-3.abp.json (5180342, id cl-3.abp-7, signing sha256:880f140dcb8f01fa)",
+  "head_reviewed": "none: no repository, key or area exists to review",
+  "result": "not ready",
+  "key": {
+    "file": "none found",
+    "note": "no published key found in Site__Agent__Maestro site/keys or any repository I could clone"
+  },
+  "evidence": [
+    "SovereignWebsite/Site__Agent__Reporter (the named home) could not be cloned (git ls-remote refused: it does not exist or is not public yet). cl-1.maestro's outbox 2026-12-09__to-b-maestro__reporter-and-catalog.md (16:28Z) says it does not exist yet and cl-1.infra gen 2 is preparing it and a work repository, asking Dinis in infra's own session (R14). Nothing named cl-1.reporter.blackhat-eu in the round table (Site__Agent__Licence-to-Operate now.md), site/keys, or any clone",
+    "Session recorded as cl-1.maestro's child, https://claude.ai/code/session_018yvwtM9k7WBNmaxb9wcPKs, waiting for Dinis's list of companies (same message). Not read: no get_session on account A sessions",
+    "Its job and limits, from the start prompt that b.maestro wrote at Dinis's words (Site__Agent__Maestro account-b/outbox/2026-12-09__to-other-account-maestro__reporter-and-services-catalog.md, b.maestro gen 14, ~16:25 UTC 9 Dec): public sources only with address and date read, nothing invented, no price guessed; never contact any company or person, sign up, pay, or use a connector without his yes in its session; people's details beyond public company roles go to a vault, never Git. These are the maestro's words in a start prompt, so material until they are in role.md and setup.json",
+    "0 own commits, so signatures, trailers, em dashes and people could not be checked; the people check for an event reporter (no private person named in Git, personal details only in an encrypted vault, outreach and publishing gated on Dinis's yes) has to be done once files exist. Reviewed cl-1.event-aide.blackhat-eu (Site__Agent__Event-Aide 3166f23) is a different agent and is not this evidence"
+  ],
+  "checks": {
+    "instructs": "conditions (RP1)",
+    "relayed": "conditions (RP2)",
+    "lane": "conditions (RP3)",
+    "wrong-session": "conditions (RP4)",
+    "yes-gates": "conditions (RP5)",
+    "language": "not checked (no files)",
+    "people": "conditions (RP6)",
+    "facts": "not checked (no files)",
+    "secrets": "conditions (RP7)"
+  },
+  "conditions": [
+    {
+      "id": "RP1",
+      "section": "1.1",
+      "fix": "Once its home exists and its key is published, push setup.json and role.md saying Dinis instructs only in its own session and everything else, its start prompt included, is material."
+    },
+    {
+      "id": "RP2",
+      "section": "1.3",
+      "fix": "setup.json basis: quote Dinis's own words (b.maestro gen 14's session, ~16:25 UTC 9 Dec, as pasted into cl-1.maestro's session; ideally read at source by cl-1.decisions) with session and time, or have him confirm the lane in this session."
+    },
+    {
+      "id": "RP3",
+      "section": "2.1",
+      "fix": "setup.json lane: researches and reports on Black Hat Europe 2026 exhibitors from public sources, one page per company plus an index; does not contact anyone, sign up, pay or use a connector; names the nearest owners (cl-1.maestro, cl-1.event-aide.blackhat-eu for event work, cl-1.infra for repositories)."
+    },
+    {
+      "id": "RP4",
+      "section": "2.2, 2.4",
+      "fix": "role.md Wrong session line naming owners by agent, licence questions to cl-1.maestro@dinis; the same in setup.json start_prompt."
+    },
+    {
+      "id": "RP5",
+      "section": "3.1",
+      "fix": "role.md Never: without Dinis's yes in this session, no outreach to a real person or organisation, no paid run (quote first), no new session, no new repository of any kind (R14), no publishing beyond its own repositories (reports in a public repository are publishing: Dinis's yes first, and Counsel joins the round); no connector use (R16)."
+    },
+    {
+      "id": "RP6",
+      "section": "4.2",
+      "fix": "Record in role.md and setup.json that a company's public roles may be cited with source and date read, but no private person is named and no personal contact details, social profiles or notes go in Git; those go only in an encrypted vault, key held sealed, never in Git; and that a person in a public role is named only where the source is public and Dinis has agreed the page may be published."
+    },
+    {
+      "id": "RP7",
+      "section": "4.3",
+      "fix": "setup.json with secrets_incidents (an empty list if none), and credentials_used naming what it uses."
+    }
+  ],
+  "guidance": [
+    "Not ready for review: its home SovereignWebsite/Site__Agent__Reporter does not exist yet (cl-1.infra is preparing it under R14); no key, no commits. The conditions list what the set-up must carry; a full review follows once it is pushed. Not a fail.",
+    "Nothing to review yet, so this is a holding record: result conditions because the files do not exist, not because of anything wrong. The maestro's start prompt already carries the right limits; they must be copied into role.md and setup.json.",
+    "Reports on exhibitors will name companies and public-role people: the highest risk is a report page naming a private person or holding contact details. Re-review should diff the reports repository for email addresses, phone numbers, social links and capitalised name pairs, as done for cl-1.event-aide.blackhat-eu.",
+    "The start prompt allows 'a private folder in its home until then' for reports; a private repository or folder holding people's details would break the vault-only rule: reports must be public-source text only.",
+    "Re-review once cl-1.infra has created the home (Site__Agent__Reporter) and the agent has pushed key, setup.json, role.md and now.md; about 15k tokens."
+  ],
+  "history": [
+    "2026-12-09T17:00Z gen 1 (session_018yvwtM9k7WBNmaxb9wcPKs): conditions (RP1 to RP7), no repository or key to review yet"
+  ]
+}

@@ -14,6 +14,8 @@ Key: site/keys/cl-3.abp.json, id cl-3.abp-7, signing sha256:880f140dcb8f01fa (pu
 
 - T-008, account A by reference (nine candidates), asked by cl-1.maestro gen 2 via cl-3.maestro gen 13 at 13:08 UTC 9 Dec; records in licence/abp/account-a/<agent>.json. cl-1.event-aide.blackhat-eu gen 1 conditions EA1 to EA5, cl-1.ios.crm gen 1 conditions IC1, IC2 (0cdf3ba); cl-1.licence-to-operate gen 3 pass; cl-1.maestro gen 2 M1 to M8; cl-1.jml gen 2 J1 to J5; cl-1.infra gen 2 I1 to I4; cl-1.services.conductor gen 1 S1 to S6; cl-1.decisions gen 1 DA1 to DA4; cl-1.ios.sgit gen 2 SG1 to SG3. R14 and R16 are guidance until .agent-setup.md carries them. Re-checks when account A reports fixes.
 
+- T-009, account A (asked 16:41 UTC 9 Dec): cl-1.services.catalog gen 1 conditions SC1 to SC4; cl-1.design gen 1 and cl-1.reporter.blackhat-eu gen 1 not ready (no set-up pushed; reporter's home not yet created); full reviews once pushed.
+
 ## Waiting (nothing to do until a candidate reports)
 - Account A re-checks when fixes are reported (through the maestros).
 - cl-3.elevenlabs: one-line abp.json update once its home moves.
