@@ -1,3 +1,7 @@
+# Dinis's answers (15:58 UTC 9 Dec 2026, this session, event 93a56c22)
+
+- OWASP interview: not published yet. Devin: https://devin.ai, yes (site with infra, research agent after). Freelance AI engineer task: CRM and BH follow-up via the CRM vault. iOS external group: closed for now. Services catalog: yes (services.conductor). Infra: yes, root compaction hooks. Lanes: "Yes for all those lanes" (ABP gen 7 to rule on option b). CRM daily agents (day2 now, day3 tomorrow): onto the model he named; "And now you can compact or restart them".
+
 # Dinis's rule (15:27 UTC 9 Dec 2026, in this session): licence agents on the lighter model Dinis named, compaction not recycling
 
 - Words: "Ok so can you change the license process (which is don't really want to change) to use [the lighter model Dinis named] agents and let Claude do the compression". The round is unchanged; the issuer and the four reviewers (abp, security, jml, accountant) run on the lighter model Dinis named (the create_session model Dinis named (in setup.json via get_session)) and do not recycle at 380k: they let autocompaction happen and reload from restart.md, now.md and setup.json (after-compact hook where the repository has one; JML and Accountant have no root hook yet: reload by hand). Start prompts for these five say so.
