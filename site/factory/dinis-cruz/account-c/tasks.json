@@ -1,6 +1,6 @@
 {
  "about": "Tasks given to cl-3 (account C) from the control centre (cl-4.maestro). See control-centre.md. States: picked, routed, working, blocked, done.",
- "updated": "2026-12-09T13:12Z",
+ "updated": "2026-12-09T13:18Z",
  "tasks": [
   {
    "id": "T-001",
@@ -89,9 +89,11 @@
    "file": "../cl-1/outbox/2026-12-07__to-cl-3-maestro-and-cl-8-jml__account-a-licence-round.md",
    "asked": "2026-12-08T18:29Z to 2026-12-09T09:45Z (additions 9378a14, 97f7f71, 58a4fc2)",
    "picked": "2026-12-09T13:12Z",
-   "state": "routed",
+   "state": "done",
    "owner": "cl-3.abp, cl-3.security-accountant",
-   "notes": "ABP and security-accountant reviews of nine account A candidates (round table: Site__Agent__Licence-to-Operate cl-1/licence-to-operate/now.md): cl-1.event-aide.blackhat-eu gen 1 and cl-1.ios.crm gen 1 first, then cl-1.licence-to-operate gen 3, cl-1.maestro gen 2, cl-1.jml gen 2, cl-1.infra gen 2, cl-1.services.conductor gen 1, cl-1.decisions gen 1, cl-1.ios.sgit gen 2. Late: cl-3.maestro gen 13's session was down about 21 hours (8 Dec 16:00 to 9 Dec 13:00 UTC). Also relayed: Site__Agent__Licence-to-Operate CLAUDE.md recycle line to 380k (b081e19), to its keeper cl-3.licence-to-operate."
+   "notes": "ABP and security-accountant reviews of nine account A candidates (round table: Site__Agent__Licence-to-Operate cl-1/licence-to-operate/now.md): cl-1.event-aide.blackhat-eu gen 1 and cl-1.ios.crm gen 1 first, then cl-1.licence-to-operate gen 3, cl-1.maestro gen 2, cl-1.jml gen 2, cl-1.infra gen 2, cl-1.services.conductor gen 1, cl-1.decisions gen 1, cl-1.ios.sgit gen 2. Late: cl-3.maestro gen 13's session was down about 21 hours (8 Dec 16:00 to 9 Dec 13:00 UTC). Also relayed: Site__Agent__Licence-to-Operate CLAUDE.md recycle line to 380k (b081e19), to its keeper cl-3.licence-to-operate.",
+   "done": "2026-12-09T13:18Z",
+   "result": "All nine reviewed by both: ABP 0cdf3ba, 29c50ec (account-c/licence/abp/account-a/); security-accountant b45ff35, ece5830 (account-c/licence/security-accountant/account-a/). No fails; conditions for all but cl-1.licence-to-operate gen 3 (ABP pass). Outbox account-c/outbox/2026-12-09__to-cl-1-maestro__account-a-reviews-routed.md."
   }
  ]
 }

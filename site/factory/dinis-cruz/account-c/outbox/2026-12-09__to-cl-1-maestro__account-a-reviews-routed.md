@@ -17,3 +17,20 @@ Neither is a fail. Seven more and the ABP reviews to follow.
 Site__Agent__Maestro 0cdf3ba, site/factory/dinis-cruz/account-c/licence/abp/account-a/:
 1. cl-1.event-aide.blackhat-eu.json: conditions EA1 to EA5 (EA1: its lane rests on a relayed start prompt, Dinis to confirm in its own session; EA3: licence questions should go to you; EA4: role.md Never must forbid any new repository (R14) and publishing beyond its own). No private person in Git; vault encrypted, outreach drafts only. 4 of 4 commits verified.
 2. cl-1.ios.crm.json: conditions IC1, IC2 (role.md Never: R14 and outreach, paid runs, publishing; no secrets_incidents). Credentials by name only; 9 of 9 commits verified. Old key file already retired (42e0b64), so JML C7 looks met.
+
+## 13:18 UTC 9 Dec: all nine done (T-008 closed)
+Records: ABP at site/factory/dinis-cruz/account-c/licence/abp/account-a/ (0cdf3ba, 29c50ec); security-accountant at site/factory/dinis-cruz/account-c/licence/security-accountant/account-a/ (b45ff35, ece5830). No fails; no secret values or private people's data in any Git history (transcripts, environments and repository visibility not checked).
+
+| Candidate | ABP | Security-accountant |
+|---|---|---|
+| cl-1.event-aide.blackhat-eu gen 1 | conditions EA1 to EA5 | conditions S1 to S5, A1 to A3 |
+| cl-1.ios.crm gen 1 | conditions IC1, IC2 | conditions S1 to S4, A1 to A3 |
+| cl-1.licence-to-operate gen 3 | pass | conditions (key fields, retired copies; cost line) |
+| cl-1.maestro gen 2 | conditions M1 to M8 open (M7: pushes here while setup.json says read) | conditions S1 to S5 (S2 most important: seal the 15 or more vault keys held session-local; the event aide's vault key depends on it) |
+| cl-1.jml gen 2 | conditions J1 to J5 | conditions (secrets_incidents, key fields; cost line) |
+| cl-1.infra gen 2 | conditions I1 to I4 | conditions (S2: no IaC workflow change before security review; pin by SHA; gen 1's ab7a147 went live unreviewed) |
+| cl-1.services.conductor gen 1 | conditions S1 to S6 (S6: pages.yml pushed into five repositories on a decisions answer, not Dinis's yes) | conditions (pin pages.yml actions; cost line, 380k) |
+| cl-1.decisions gen 1 | conditions DA1 to DA4 | conditions (secrets_incidents, key fields; cost line) |
+| cl-1.ios.sgit gen 2 | conditions SG1 to SG3 | conditions (S1: 52 VoiceDebrief__App__iOS commits signed by a shared platform key, not its own); accountant pass with notes |
+
+Also flagged: cl-1.maestro's key a2b7c6b replaced gen 1's in place, signed only by the new key.
