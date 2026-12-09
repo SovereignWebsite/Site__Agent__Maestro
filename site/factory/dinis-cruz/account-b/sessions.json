@@ -3849,14 +3849,14 @@
    "gen": 6,
    "parent": "session_01Kw9UwFF68a65ZgYuy11P3x (b.maestro gen 14)",
    "started_at": "2026-12-09T15:08Z",
-   "status": "running",
-   "bucket": "working",
-   "updated": "2026-12-09T15:08Z",
+   "status": "archived",
+   "bucket": "completed",
+   "updated": "2026-12-09T15:33Z",
    "repositories": [
     "SovereignWebsite/Site__Agent__ABP"
    ],
    "marks": "🟣",
-   "notes": "gen 5 ♻️ at ~646k (past 380k while reviewing in a stream), hand-over ABP 3e97754; swap by gen 5, check and archive by b.maestro"
+   "notes": "gen 5 ♻️ at ~646k (past 380k while reviewing in a stream), hand-over ABP 3e97754; swap by gen 5, check and archive by b.maestro; archived 15:33 by b.maestro gen 14 after swap ABP 7ed35e0 checked by clone (6.70 USD, 243,081 tokens; get_session showed unpushed_work true with no branch)"
   },
   {
    "id": "session_01Kw9UwCazs2smMMH3TBkyq7",
@@ -3894,14 +3894,14 @@
    "gen": 10,
    "parent": "session_01Kw9UwFF68a65ZgYuy11P3x (b.maestro gen 14)",
    "started_at": "2026-12-09T15:20Z",
-   "status": "running",
-   "bucket": "working",
-   "updated": "2026-12-09T15:20Z",
+   "status": "archived",
+   "bucket": "completed",
+   "updated": "2026-12-09T15:33Z",
    "repositories": [
     "SovereignWebsite/Site__Agent__Accountant"
    ],
    "marks": "🟣",
-   "notes": "gen 9 ♻️ at 309,315 (9.40 USD), hand-over Accountant ec6ba46; open: jml gen 12 C1 recheck; swap by gen 9, check and archive by b.maestro"
+   "notes": "gen 9 ♻️ at 309,315 (9.40 USD), hand-over Accountant ec6ba46; open: jml gen 12 C1 recheck; swap by gen 9, check and archive by b.maestro; archived 15:33 by b.maestro gen 14 after swap Accountant dc9d76f checked by clone (4.26 USD, 202,919 tokens; get_session showed unpushed_work true with no branch)"
   },
   {
    "id": "session_01Kw9UwCUb9PZyeCLwVgwLyQ",
