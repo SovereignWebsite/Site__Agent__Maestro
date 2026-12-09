@@ -3819,14 +3819,14 @@
    "gen": 15,
    "parent": "session_01Kw9UwFF68a65ZgYuy11P3x (b.maestro gen 14)",
    "started_at": "2026-12-09T15:04Z",
-   "status": "running",
-   "bucket": "working",
-   "updated": "2026-12-09T15:05Z",
+   "status": "archived",
+   "bucket": "completed",
+   "updated": "2026-12-09T15:33Z",
    "repositories": [
     "SovereignWebsite/site__agent__licence-to-operate"
    ],
    "marks": "🟣",
-   "notes": "gen 14 ♻️ at 304,060 (10.53 USD), hand-over db1ecef; started in hold mode (no work until R1 or hooks arrive); key 0ef9e7a by gen 14, checked by clone"
+   "notes": "gen 14 ♻️ at 304,060 (10.53 USD), hand-over db1ecef; started in hold mode (no work until R1 or hooks arrive); key 0ef9e7a by gen 14, checked by clone; archived 15:33 by b.maestro gen 14 after swap Licence-to-Operate 67db96f checked by clone (10.64 USD, 304,119 tokens)"
   },
   {
    "id": "session_01Kw9UwDGH1S4YaU7n2DX3qd",
