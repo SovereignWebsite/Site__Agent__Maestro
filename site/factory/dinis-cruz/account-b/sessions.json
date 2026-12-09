@@ -3835,14 +3835,14 @@
    "gen": 4,
    "parent": "session_01Kw9UwAvX52fxeQNbsaKjwS (cl-2.crm.conductor gen 10)",
    "started_at": "2026-12-09T15:05Z",
-   "status": "running",
-   "bucket": "working",
-   "updated": "2026-12-09T15:05Z",
+   "status": "archived",
+   "bucket": "completed",
+   "updated": "2026-12-09T16:12Z",
    "repositories": [
     "SovereignWebsite/site__agent__security"
    ],
    "marks": "🟣",
-   "notes": "gen 3 ♻️ at 301,544 (9.68 USD), hand-over Security 427d2cc; R38-3; prompt Conductor 808d408"
+   "notes": "gen 3 ♻️ at 301,544 (9.68 USD), hand-over Security 427d2cc; R38-3; prompt Conductor 808d408; archived 16:12 by crm.conductor gen 11 after swap Security fef9b80 (9.95 USD, 321,311 tokens)"
   },
   {
    "id": "session_01Kw9UwE8tY41jE8RpLNReKQ",
