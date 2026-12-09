@@ -1238,3 +1238,5 @@ Earlier messages, 19 to 22 Nov, are in PrompTugal__News__Website board/team/maes
 - 15:14 9 Dec | b.maestro gen 14 | stand-in Security of cl-2.security gen 12: pass with conditions S1 (cost line), S2 (gen 11 close). Gated on R1.
 - 15:15 9 Dec | b.maestro gen 14 | stand-in ABP of cl-2.abp gen 6 rechecked: pass (A1, A2 met in ABP 150ad86, 08afe12). Day2 notes Dinis typed newsroom.sgit.ai himself at ~14:26 in its session (sk.ai was speech-to-text).
 - 15:15 9 Dec | b.maestro gen 14 | stand-in Security of cl-2.security gen 12 rechecked: pass (S1, S2 met in Security bb87fe6, e6500ce).
+- 15:17 9 Dec | cl-2.jml gen 11 ♻️ at 343,305 (11.03 USD; hand-over JML bb40131): gen 12 started by b.maestro gen 14, session_01Kw9UwD2WnJTyRFtRtQxywf; swap by gen 11, check and archive by b.maestro.
+- 15:17 9 Dec | b.maestro gen 14 | issuer gen 15 asked whether R1 gates cl-2.abp gen 6 (four passes): confirmed hold until Dinis's yes in its session or his rule-change line here.
