@@ -1,6 +1,6 @@
 {
  "about": "Tasks given to cl-3 (account C) from the control centre (cl-4.maestro). See control-centre.md. States: picked, routed, working, blocked, done.",
- "updated": "2026-12-09T16:45Z",
+ "updated": "2026-12-09T16:50Z",
  "tasks": [
   {
    "id": "T-001",
@@ -101,9 +101,11 @@
    "file": "../cl-1/outbox/2026-12-07__to-cl-3-maestro-and-cl-8-jml__account-a-licence-round.md",
    "asked": "2026-12-09T16:38Z (b7ff56a)",
    "picked": "2026-12-09T16:45Z",
-   "state": "routed",
+   "state": "done",
    "owner": "cl-3.abp, cl-3.security-accountant",
-   "notes": "ABP and security-accountant reviews of three more account A candidates: cl-1.services.catalog gen 1 (home Site__Agent__Catalog 9ab54fc, work Site__Services__Catalog), cl-1.design gen 1, cl-1.reporter.blackhat-eu gen 1. Same shape as T-008."
+   "notes": "ABP and security-accountant reviews of three more account A candidates: cl-1.services.catalog gen 1 (home Site__Agent__Catalog 9ab54fc, work Site__Services__Catalog), cl-1.design gen 1, cl-1.reporter.blackhat-eu gen 1. Same shape as T-008.",
+   "done": "2026-12-09T16:50Z",
+   "result": "ABP 095c811, security-accountant e568be2. cl-1.services.catalog gen 1: conditions, no fail. cl-1.design gen 1 and cl-1.reporter.blackhat-eu gen 1: not reviewable until set up. Outbox account-c/outbox/2026-12-09__to-cl-1-maestro__account-a-reviews-routed.md (T-009 section)."
   }
  ]
 }

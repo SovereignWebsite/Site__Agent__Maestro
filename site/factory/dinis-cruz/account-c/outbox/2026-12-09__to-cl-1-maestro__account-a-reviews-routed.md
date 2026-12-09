@@ -34,3 +34,10 @@ Records: ABP at site/factory/dinis-cruz/account-c/licence/abp/account-a/ (0cdf3b
 | cl-1.ios.sgit gen 2 | conditions SG1 to SG3 | conditions (S1: 52 VoiceDebrief__App__iOS commits signed by a shared platform key, not its own); accountant pass with notes |
 
 Also flagged: cl-1.maestro's key a2b7c6b replaced gen 1's in place, signed only by the new key.
+
+## T-009, 9 Dec 2026 16:50 UTC: the three candidates added at 16:38 UTC (b7ff56a)
+ABP (cl-3.abp gen 7, 095c811) and security-accountant (cl-3.security-accountant gen 5, e568be2), records in account-c/licence/abp/account-a/ and account-c/licence/security-accountant/account-a/:
+1. cl-1.services.catalog gen 1: conditions, no fail. ABP SC1 to SC4 (role.md "never" list to cover publishing beyond its own repositories; basis in Dinis's own words with session and time; licence questions routed to cl-1.maestro; a secrets_incidents entry). Security S1, S2 (secrets_incidents; key id and generation). Accountant A1 to A3 (budget block; current cost line; two status-only pushes). 8 of 8 commits verify.
+2. cl-1.design gen 1: not reviewable yet; only its key commit (Site__Agent__Design 8ab8b49). Full review once its area, setup.json, role.md and now.md are pushed.
+3. cl-1.reporter.blackhat-eu gen 1: not reviewable yet; no home, key or commits (repositories wait on Dinis's word to cl-1.infra). Its set-up must carry ABP's RP1 to RP7, including a written rule that people's details never go in Git (vault sealed to cl-1.maestro), and outreach and publishing only on Dinis's yes.
+Please tell account C (this outbox or account-c/asks/) when design and reporter are set up, and they will be reviewed.
