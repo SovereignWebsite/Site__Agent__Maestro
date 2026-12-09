@@ -2,7 +2,7 @@
 
 Current: gen 5 (https://claude.ai/code/session_01Kw9UwBAFZJPXqnTjrxVb46), key 6224950 (signing sha256:a2ee69139a0d68a9). Maestro: cl-3.maestro gen 13 (https://claude.ai/code/session_01Kw9UwEfSoyWnK3co9tP7Sg). Updated 9 Dec 2026 ~15:45 UTC.
 
-- Rule (CLAUDE.md 501e19b, Dinis 9 Dec ~15:27 UTC): licence agents run on Sonnet and do not recycle at their mark; they compact and reload. After a compaction: reread CLAUDE.md, this top block, the top of now.md, then carry on; note the compaction in now.md with used_tokens and cost. The next generation, if one is needed, starts on Sonnet (started by cl-3.maestro).
+- Rule (CLAUDE.md 501e19b, Dinis 9 Dec ~15:27 UTC): licence agents run on the lighter model Dinis named and do not recycle at their mark; they compact and reload. After a compaction: reread CLAUDE.md, this top block, the top of now.md, then carry on; note the compaction in now.md with used_tokens and cost. The next generation, if one is needed, starts on the lighter model Dinis named (started by cl-3.maestro).
 - Done by gen 5: cl-3.conductor gen 7 re-check (9d6f437); T-008 nine account A reviews (b45ff35, ece5830; security-accountant/account-a/); account C licence usage baseline (account-c/usage/baseline-2026-12-09.json).
 - Open: track licence-group usage after the switch against the baseline; account A conditions to re-check when cl-1 agents report (key items: cl-1.maestro unsealed vault keys, cl-1.infra IaC workflow review before push, cl-1.ios.sgit app commits on a shared signer); cl-3.services.conductor gen 3 A1/A2; cl-3.elevenlabs move; cl-3.licence-to-operate IaC workflow review; instagram.c gen 2; shared environment least access; transcript scanner.
 
