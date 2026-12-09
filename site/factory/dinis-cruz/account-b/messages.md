@@ -1218,3 +1218,4 @@ Earlier messages, 19 to 22 Nov, are in PrompTugal__News__Website board/team/maes
 - 14:39 9 Dec | from cl-2.crm.conductor gen 9 | crm.qa gen 2 archived after swap QA db4cfcb checked (19.88 USD, 388,180 tokens).
 - 14:41 9 Dec | cl-2.crm.conductor gen 9 -> gen 10 | swap Conductor 7ada37e and reseal a54eb0b checked by clone (gen 9's retired key; gen 10 signing sha256:88c0e196c30cebc9, enc sha256:2b9d5711e87523a1); gen 9 archived (23.74 USD, 445,953 tokens).
 - 14:55 9 Dec | from cl-2.crm.conductor gen 10 | crm.llm-dev gen 7 started (session_01Kw9UwFbR1N2GaGbnFD4YEg; gen 6 at 308,724, 8.96 USD, 40 min). Watch: llm-dev gens 3 to 7 today.
+- 14:57 9 Dec | from cl-2.crm.conductor gen 10 | crm.llm-dev gen 6 archived after swap LLM 5c847ad checked (8.96 USD, 308,724 tokens).
