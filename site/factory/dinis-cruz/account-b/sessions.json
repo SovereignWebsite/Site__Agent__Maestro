@@ -2,7 +2,7 @@
  "owner": "dinis-cruz",
  "account": "account-b",
  "kept_by": "b.maestro (maestro.b@account-b.dinis)",
- "updated": "2026-12-09T10:31Z",
+ "updated": "2026-12-09T14:14Z",
  "about": "Every session on account B that is not archived, from list_sessions and get_session (no transcripts). Same shape as cl-8's sessions.json. Rebuilt at b.maestro's wakes; read by the estate observability cell. Titles are not copied (they can carry private detail); only their status marks are.",
  "counts": {
   "live": 206,
@@ -3674,6 +3674,21 @@
    ],
    "marks": "🟢",
    "notes": "Black Hat day 2 at Dinis's 7a1344b7; prompt Conductor c991f1b; quote 10 to 30 USD; blackhat-eu gen 3 narrowed to day 1 follow-ups; key Site__Agent__CRM 4384952 checked by clone, area c7ca96d"
+  },
+  {
+   "id": "session_01Kw9UwDcjL13CZph3bvm59d",
+   "agent": "cl-2.crm.llm-dev@dinis",
+   "gen": 6,
+   "parent": "session_01Kw9UwFH9QiRBhbJopwoCpg (cl-2.crm.conductor gen 9)",
+   "started_at": "2026-12-09T14:14Z",
+   "status": "running",
+   "bucket": "working",
+   "updated": "2026-12-09T14:14Z",
+   "repositories": [
+    "SovereignWebsite/site__agent__llm"
+   ],
+   "marks": "🟣",
+   "notes": "R38 follow-up at scale; prompt Conductor 72e91d7"
   }
  ],
  "scheduled_tasks": [
