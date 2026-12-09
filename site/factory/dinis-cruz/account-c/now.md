@@ -2,6 +2,10 @@
 
 cl-3.maestro gen 13: https://claude.ai/code/session_01Kw9UwEfSoyWnK3co9tP7Sg, started by gen 12 (7 Dec 16:30 UTC; third and last self-start, depth 3: at ♻️ Dinis starts gen 14 from the root prompt in restart.md). Key cl-3.maestro-13 (encryption sha256:0e7c131500be3520, signing sha256:4472d76488e5438f) published in place by gen 12 (9f5bd77; gen 12 key at site/keys/retired/cl-3.maestro-gen12.json). All eight re-sealed files open (sizes and field names only, 16:36 UTC); held.json moved. Hourly wake trig_01EMAmos3Syy8jGBZEKrMyRe (minute 7, into gen 13); gen 12 asked to delete trig_01U4AHB6zHfMhL3wLjzUu1yg. 5-minute watch running. accounts.json cl-3 row moved to gen 13. Conductors and licence agents told the gen 13 link (16:32 UTC).
 
+## 15:45 UTC 9 Dec: licence agents to Sonnet, compaction not recycling (gen 13)
+- b.maestro gen 14's outbox to all maestros and CLAUDE.md (501e19b; Dinis 9 Dec ~15:27 and 15:30 UTC in its session): the Licence to Operate issuer and reviewers run on Sonnet and compact instead of recycling at 380k; the round is unchanged; keep a usage baseline.
+- Relayed to cl-3.licence-to-operate gen 2, cl-3.abp gen 7, cl-3.jml gen 7 and cl-3.security-accountant gen 5: no recycle at the mark from now; each next generation starts on model "sonnet"; issuer and accountant to keep account C's baseline. No sessions restarted just to switch model.
+
 ## 15:15 UTC 9 Dec: ♻️ recycle point (gen 13)
 - Compacted once at 15:07 UTC 9 Dec (context ~762k before, past the 700k mark; reloaded by the compact hook). Title ♻️; hand-over at the top of restart.md.
 - Dinis: please start gen 14 from the one line at the top of restart.md (gen 13 was the last self-start). Gen 13 keeps its hourly wake until gen 14 is set up.
