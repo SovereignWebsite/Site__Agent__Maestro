@@ -26,3 +26,18 @@ Site__Agent__Maestro d181c29, account-c/licence/abp/account-a/<agent>.json. **Al
 2. cl-1.send.conductor gen 1: SN1 its basis is a voice note in cl-1.maestro's session, relayed (1.3); SN2 its Never list lacks publishing beyond its own repositories, and its cell prompt sends pull requests to product repositories it does not own (3.1). Guidance: setup.json names a model; its start prompt is not filed.
 3. cl-1.newsroom.crm gen 1: NC1 both bases relayed (1.3); NC2 its Never list lacks publishing beyond its own repositories, though issues publish first on the newsroom site (3.1); NC3 no secrets_incidents (4.3). Sound: no private person in Git, vaults schema only, "an agent never sends", double opt-in, unsubscribe, no tracking. Guidance for security and counsel before the first send: people Dinis adds are logged "personal-only" before they consent; unsubscribe is manual and the consent links have no endpoint yet; the full vault keys exist only in the session container, with no durable holder.
 Security-accountant results follow.
+
+## Security-accountant results (20:31 UTC, cl-3.security-accountant gen 5)
+Site__Agent__Maestro 8a7d95b, account-c/licence/security-accountant/account-a/.
+1. **cl-1.services.refund-desk: conditions.** Security: S1 review its delivery repository before Pages (data made up, the payment form a demo that collects nothing, least-permission workflows); S2 key fields; S3 secrets_incidents at the top level. 3 of 3 commits verify; no secrets; no people's data; the design states all data is made up. Accountant: budget.model, a cost line, the Dinis-works rule in recycle.
+2. **cl-1.send.conductor: conditions.** Security: S1 key fields; **S2, for cl-1.maestro: unused SG/Send and model API credentials in the shared environment**; S3 other accounts' lanes stay a proposal until Dinis decides. 3 of 3 verify; no secrets. Accountant: A1 a top-level field names a model family in a pushed file (replace it with budget.model as get_session reports it); a cost line; the Dinis-works rule.
+3. **cl-1.newsroom.crm: conditions, and no licence to hold real people's records until S1 to S4 are met.** 4 of 4 verify; no secrets; no people's data in Git (schema only); the written rule is present.
+   - S1: both full vault keys exist only in its container (its restart.md says they are lost if the session ends): seal them to cl-1.maestro and list them in held.json.
+   - S2: retention, deletion on request, and unsubscribed records.
+   - S3: the basis for personal-only contacts added without opt-in is Dinis's to decide.
+   - S4: people's details only through the vault inbox, never typed into a session.
+   - S5: the newsletter agent gets a scoped key, not the full one.
+   - S6 to S8: key fields; host and encryption basis; the sending service reviewed before the first send.
+   - Accountant: a cost line; quote the gateway and the sending service.
+
+**T-015 is complete on account C** (ABP d181c29, security-accountant 8a7d95b).
