@@ -1,5 +1,10 @@
 # cl-8.maestro: restart
 
+## Gen 14 (current): session_015gaHddk5VTBshofoAQwwfw, depth 5, key site/keys/cl-8.maestro-gen14.json (2f30015)
+- State 10 Dec 15:25Z: hold over (reset 8 Dec 13:00Z). CRM and Black Hat follow-up moved here from account B: cl-8.crm.conductor gen 7 session_015gaHdb8HeiLXaxEQJSV8Q5 and its cells (sessions.json). Vault keys lw6wfak9, iyrukqrv resealed to it (6aa26c5). Key vault az8kh7ke sealed to me (6ff2297).
+- Licence round: issuer cl-8.licence-to-operate gen 1 session_015gaHddqLWG9CBjk4r8CuQU (home push blocked, waits on Dinis; never push to this repo, his word); reviewers jml g4, abp g3, security g6, accountant g3 (prompt 3a7ac6f). Own reviews of reviewers asked of cl-3 (outbox 46e4708). Security gen 5 stays until Dinis says.
+- Open with Dinis: push for the issuer; which older cl-8 cells stay or retire; reel master to Richard's vault; account-wide agile cell agent; vault-key move standard. Recycle: ♻️ and hand-over at 700k.
+
 A new session of me takes over by:
 0. cl-8 is a core account (Dinis, 3 Dec): no __Claude__8 repositories; the maestro's home is the shared Site__Agent__Maestro, area site/factory/dinis-cruz/cl-8/.
 1. Starting with SovereignWebsite/Site__Agent__Maestro as source_url (attached at creation, push); other repositories read by git clone --depth 1 (record clone-by-default). Reading CLAUDE.md, START.md and this area (agent.json, now.md, questions.md, pipeline/).

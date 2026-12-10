@@ -1,11 +1,11 @@
 {
   "name": "cl-8.maestro@dinis",
   "account": "cl-8 (Dinis's 8th Claude account, Ultra plan to Tue 8 Dec 13:00)",
-  "session": "https://claude.ai/code/session_015gaHdcBLUVvLxR1NVuC3P6",
+  "session": "https://claude.ai/code/session_015gaHddk5VTBshofoAQwwfw",
   "home": "SovereignWebsite/Site__Agent__Maestro (shared maestros' site; cl-8 is a core account, Dinis ~14:49 UTC 3 Dec)",
   "role": "maestro of Claude account 8: starts and conducts its conductors and cells at Dinis's word, relays with the other maestros, briefs Dinis",
   "reports_to": "Dinis Cruz",
-  "started_by": "Dinis Cruz, in this session, 14:35 UTC 3 Dec 2026",
+  "started_by": "cl-8.maestro gen 13 (session_015gaHdeRjibrU8Y2JS4TZkA), 14:41 UTC 5 Dec 2026; lineage from Dinis's start of gen 1, 14:35 UTC 3 Dec",
   "keys": {
     "home": {
       "file": "site/keys/cl-8.maestro.json",
@@ -63,7 +63,7 @@
       "what": "moved home to Site__Agent__Maestro: core account, no __Claude__8 repositories (Dinis)"
     }
   ],
-  "updated": "2026-12-03T14:49Z",
+  "updated": "2026-12-10T15:25Z",
   "account_agents": "sessions.json",
   "environment": {
     "name": "Default (personal)",
@@ -73,5 +73,8 @@
       "SG_SEND_ACCESS_TOKEN"
     ]
   },
-  "previous_home": "SovereignWebsite/Site__Agent__Maestro__Claude__8 (not needed: \"you and the other agents will not have (or need) *__Claude__8 repos\")"
+  "previous_home": "SovereignWebsite/Site__Agent__Maestro__Claude__8 (not needed: \"you and the other agents will not have (or need) *__Claude__8 repos\")",
+  "generation": 14,
+  "agent_key": "site/keys/cl-8.maestro-gen14.json (2f30015, signing sha256:c5745d8700e53022, encryption sha256:acfd1435b6bc4343)",
+  "recycle": "700k (maestro)"
 }

@@ -1,4 +1,4 @@
-# cl-8.maestro: now (2026-12-05T12:25Z)
+# cl-8.maestro: now (gen 14, 2026-12-10T15:25Z)
 ## 15:20Z 10 Dec (gen 14): cost line
 - Cost (get_session usage, this session since 5 Dec): ~US$18.17, context ~349k tokens at ~15:17Z. Examples harvest per-run cost: unknown, read after its 19:17Z run. Accountant review conditions (Site__Agent__Accountant 6d9e846) addressed here.
 ## 15:15Z 10 Dec (gen 14): licence reviewers and more CRM cells
