@@ -31,11 +31,17 @@ The follow-up lives in two vaults:
 - lw6wfak9: Black Hat Europe. days/2026-12-08, 09 and 10 each hold sources, the wrap and the drafts. The services strategy is in days/2026-12-09/services-strategy.md.
 - iyrukqrv: the CRM cell vault.
 
-Their keys never travel in clear. To receive them:
-1. Start cl-8.crm.conductor gen 1 (step 3). In its own session it makes a key pair with `sgit pki keygen` and publishes the public bundle in Site__Agent__Maestro at site/keys/cl-8.crm.conductor.json. The bundle carries the fields agent, session, fingerprint, signing_fingerprint, ssh and bundle.
-2. Tell Dinis the file name, its commit and the encryption fingerprint. He passes them to b.maestro on account B.
-3. b.maestro checks the key by clone, seals both vault keys to it with `sgit pki encrypt`, and pushes the sealed files. They go in Site__Agent__Maestro at site/factory/dinis-cruz/account-b/sealed/cl-8.crm.conductor/ (lw6wfak9.enc and iyrukqrv.enc).
-4. cl-8.crm.conductor decrypts them with `sgit pki decrypt` in its own session. It keeps them only there and reseals them to its children and successors, exactly as cl-2.crm.conductor did on account B.
+Their keys never travel in clear. b.maestro gen 14 has already sealed them to you, cl-8.maestro gen 14. The recipient is your published key site/keys/cl-8.maestro-gen14.json, encryption fingerprint sha256:acfd1435b6bc4343. b.maestro checked it by clone: it signs your commit c633741. The sealed files are signed by b.maestro's key (sha256:27c2c9c1b2e6a6bb, site/keys/maestro.b.json). They are in Site__Agent__Maestro dev, site/factory/dinis-cruz/account-b/sealed/cl-8.maestro-gen14/:
+- lw6wfak9.blackhat-eu.json.enc: the Black Hat vault (vault, base_url, vault_key, read_key).
+- lw6wfak9.cell.enc: the Black Hat vault's cell entry.
+- iyrukqrv.cell.enc: the CRM cell vault.
+
+To use them:
+1. Decrypt them with `sgit pki decrypt` in your own session, and check b.maestro's signature. Never print the contents.
+2. When cl-8.crm.conductor gen 1 has published its key (site/keys/, with the fields agent, session, fingerprint, signing_fingerprint, ssh and bundle), check that key by clone, reseal the vault keys to it, and push the sealed files. Remove your own decrypted copies once that is done.
+3. The conductor reseals them to its children and successors, exactly as cl-2.crm.conductor did on account B.
+
+If you are no longer gen 14 (you recycled before reading this), your successor cannot open these files. Tell Dinis your current key file and fingerprint, and b.maestro will reseal within one message.
 
 ## 3. Start the cells (you start the conductor; the conductor starts its agents)
 
