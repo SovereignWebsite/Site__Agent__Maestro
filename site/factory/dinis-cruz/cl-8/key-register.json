@@ -101,6 +101,34 @@
       ],
       "note": "names only, never values (Dinis, 5 Dec ~10:48Z: \"env vars names can go on registry\")",
       "last_rotated": "unknown"
+    },
+    {
+      "id": "vault lw6wfak9",
+      "kind": "SG/Send vault (Black Hat Europe follow-up)",
+      "what": "vault key and read key; days 2026-12-08 to 10 sources, wraps, drafts",
+      "owner": "made on account B (b.maestro / cl-2 CRM); held on cl-8 since 10 Dec",
+      "holders": [
+        "cl-8.maestro gen 14 (sealed by maestro.b, e3a4311; decrypted copy deleted 10 Dec ~15:08Z)",
+        "cl-8.crm.conductor gen 7 (6aa26c5), then gen 8 on reseal",
+        "cl-8.crm.blackhat-eu gen 1: full (single writer, writes after Dinis's yes; Site__Agent__Conductor 44b9f6c)",
+        "read key only: crm.llm-dev g1-g3, ontologist, researcher, librarian, outreach, designer (bc35ec4, 965c848, e2e74db, 1bd8641)",
+        "withdrawn 15:14Z: full copies to llm-dev g1 (opened, plaintext deleted ~15:23Z, session archived) and ontologist (never opened)"
+      ],
+      "last_resealed": "2026-12-10",
+      "last_rotated": "never; no sign of a leak (crm.conductor gen 7, Site__Agent__Conductor 7a5d3e8)"
+    },
+    {
+      "id": "vault iyrukqrv",
+      "kind": "SG/Send vault (CRM cell)",
+      "what": "cell vault key",
+      "owner": "made on account B; held on cl-8 since 10 Dec",
+      "holders": [
+        "cl-8.maestro gen 14 (sealed by maestro.b; decrypted copy deleted)",
+        "cl-8.crm.conductor gen 7, then gen 8",
+        "cl-8.crm.blackhat-eu gen 1 (44b9f6c; to delete, not needed)"
+      ],
+      "last_resealed": "2026-12-10",
+      "last_rotated": "never"
     }
   ],
   "to_fill": "every cl-8 agent sends the maestro its vaults and service keys (id, what, read or write), per the policy",
