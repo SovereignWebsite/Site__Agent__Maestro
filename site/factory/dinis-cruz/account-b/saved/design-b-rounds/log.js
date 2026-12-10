@@ -1,0 +1,6 @@
+const { chromium } = require('playwright');
+(async () => { const b = await chromium.launch(); const out = {};
+ for (const w of [390, 1366]) { const p = await b.newPage({ viewport: { width: w, height: 900 } }); await p.goto('https://aws.platform.sovereignweb.site/poc/grant/?example', { waitUntil: 'networkidle' }); await p.waitForTimeout(1200);
+  out[w] = await p.evaluate(() => { const t = [...document.querySelectorAll('table')].find(t => /WHAT|What/.test(t.innerText)); if (!t) return 'no table'; t.scrollIntoView(); const hs = [...t.querySelectorAll('thead th')].map(h => { const cs = getComputedStyle(h); return h.textContent.trim() + (h.getClientRects().length && cs.display !== 'none' && cs.visibility !== 'hidden' ? '' : ' [hidden]') + ' ' + cs.fontSize; }); const r = t.getBoundingClientRect(); const row = t.querySelector('tbody tr'); return { headers: hs, tableW: Math.round(r.width), scrollW: t.scrollWidth, parentScroll: t.parentElement.scrollWidth > t.parentElement.clientWidth, firstRow: row && [...row.children].filter(c => c.getClientRects().length && getComputedStyle(c).display !== 'none').map(c => c.textContent.trim().slice(0, 25) + ' ' + getComputedStyle(c).fontSize) }; });
+  await p.screenshot({ path: `log-${w}.png` }); await p.close(); }
+ console.log(JSON.stringify(out, null, 1)); await b.close(); })();

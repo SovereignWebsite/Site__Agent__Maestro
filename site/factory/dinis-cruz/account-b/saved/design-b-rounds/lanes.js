@@ -1,0 +1,8 @@
+const { chromium } = require('playwright');
+(async () => { const b = await chromium.launch(); const out = {};
+ for (const w of [390, 1024, 1366]) for (const u of ['https://aws.platform.sovereignweb.site/poc/grant/', 'https://aws.platform.sovereignweb.site/poc/grant/?example']) { const p = await b.newPage({ viewport: { width: w, height: 900 } }); await p.goto(u, { waitUntil: 'networkidle' }); await p.waitForTimeout(1200);
+  out[w + (u.includes('example') ? ' ex' : ' idle')] = await p.evaluate(() => { const R = e => { const r = e.getBoundingClientRect(); return Math.round(r.left) + ',' + Math.round(r.top + scrollY) + ' ' + Math.round(r.width) + 'x' + Math.round(r.height); };
+   const offs = [...document.querySelectorAll('body *')].filter(e => e.getBoundingClientRect().right > innerWidth + 1 && e.getClientRects().length); const leaf = offs.filter(e => !offs.some(o => o !== e && e.contains(o))).slice(0, 5).map(e => e.tagName + '.' + String(e.className).slice(0, 20) + ' right=' + Math.round(e.getBoundingClientRect().right) + ' :' + (e.textContent || '').trim().slice(0, 40));
+   return { scrollW: document.documentElement.scrollWidth, overflow: document.documentElement.scrollWidth > innerWidth, leaf, mainW: Math.round(document.querySelector('main').getBoundingClientRect().width), lanes: [...document.querySelectorAll('.lane')].map(e => e.textContent.trim() + ' ' + R(e) + ' ' + getComputedStyle(e).fontSize), steps: [...document.querySelectorAll('ol li, [class*=step]')].slice(0, 6).map(e => R(e)) }; });
+  await p.screenshot({ path: `flow-${w}-${u.includes('example') ? 'ex' : 'idle'}.png`, fullPage: false }); await p.close(); }
+ console.log(JSON.stringify(out, null, 1)); await b.close(); })();

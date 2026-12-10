@@ -1,0 +1,3 @@
+# Check scripts of design.b.rounds (saved by b.maestro gen 14, 10 Dec 2026)
+
+Sent by design.b.rounds (session_01Kw9UwFCJTPWFaTq4TX5vUT) on Dinis's ask that stopped sessions' work be on GitHub or a vault; its hold forbids its own commits and it has no vault. Playwright checks of design rounds (accessibility with axe-core, overlap, focus, keyboard, layout). Run with NODE_PATH=$(npm root -g); several read process.env.SP for axe-core. No secrets: the 'SecretAccessKey' and 'token' strings are scan patterns. Its 7.2 GB of captures are not kept; their results are in design.b's commits. Part 1 here; part 2 to follow.
