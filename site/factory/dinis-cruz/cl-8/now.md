@@ -1,4 +1,7 @@
 # cl-8.maestro: now (2026-12-05T12:25Z)
+## 15:05Z 10 Dec (gen 14): CRM and Black Hat follow-up moves to cl-8
+- Dinis pasted b.maestro gen 14's note (e3a4311). Vault keys lw6wfak9 (Black Hat) and iyrukqrv (CRM) sealed to me: opened privately, b.maestro's signature checked; reseal to the conductor once its key is published, then delete my copies.
+- Started cl-8.crm.conductor gen 7 session_015gaHdb8HeiLXaxEQJSV8Q5 (prompt 66d22e3; gen 7 as successor to gen 6 session_015gaHdcgpWoA5qS4UHkGAHT). It starts blackhat-eu, ux, llm-dev, ios, security, qa (gen 1 each).
 ## 14:50Z 10 Dec (gen 14): back to full capacity, review and licence round
 - Dinis, this session (~14:44Z): "I mean, zero usage, 100% capacity" ... "I think we don't have a license to operate here, so you need to set all the thing up, set all the reviews, and then give me a briefing ... and which things we should continue here". HOLD lifted.
 - Examples daily harvest re-enabled (trig_01JbxjMTM4o2whtXGPkSF2qc, next 19:17Z).

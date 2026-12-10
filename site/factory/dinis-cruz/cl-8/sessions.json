@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-05T11:18Z",
+  "updated": "2026-12-10T15:05Z",
   "account": "cl-8",
   "sessions": [
     {
@@ -1260,6 +1260,22 @@
       "agent": "cl-8.send.conductor@dinis",
       "generation": 3,
       "status": "archived 11:14Z 5 Dec by cl-8.maestro gen 10; gen 4 key 0ea2107 and set-up de6264d verified; nothing unpushed"
+    },
+    {
+      "id": "session_015gaHddqLWG9CBjk4r8CuQU",
+      "url": "https://claude.ai/code/session_015gaHddqLWG9CBjk4r8CuQU",
+      "title": "cl-8.licence-to-operate@dinis (gen 1)",
+      "agent": "cl-8.licence-to-operate@dinis",
+      "generation": 1,
+      "status": "started 14:48Z 10 Dec by cl-8.maestro gen 14 (prompt c633741); 🔴 no push on Site__Agent__Licence-to-Operate, waits on Dinis"
+    },
+    {
+      "id": "session_015gaHdb8HeiLXaxEQJSV8Q5",
+      "url": "https://claude.ai/code/session_015gaHdb8HeiLXaxEQJSV8Q5",
+      "title": "cl-8.crm.conductor@dinis (gen 7)",
+      "agent": "cl-8.crm.conductor@dinis",
+      "generation": 7,
+      "status": "started 15:01Z 10 Dec by cl-8.maestro gen 14 (prompt 66d22e3): CRM and Black Hat follow-up moved from account B"
     }
   ],
   "scheduled_tasks": [],

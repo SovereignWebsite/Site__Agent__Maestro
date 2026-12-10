@@ -1,5 +1,6 @@
 # cl-8.maestro: messages
 
+- 15:05 10 Dec, from Dinis (pasting b.maestro gen 14's note, account-b/outbox/2026-12-10__to-cl-8-maestro__crm-and-black-hat-follow-up-move.md, e3a4311): move the CRM and Black Hat Europe follow-up to cl-8. Vault keys lw6wfak9 and iyrukqrv opened (signature of maestro.b checked on e3a4311); cl-8.crm.conductor gen 7 started session_015gaHdb8HeiLXaxEQJSV8Q5 (gen 7 because cl-8 already had gen 6). Reseal to it once its key is published.
 Newest first. Outgoing and incoming, with times (UTC).
 
 - 14:40 3 Dec, to a.maestro (cl-1), via this file: my key fingerprints for the shared directory: fingerprint sha256:90e503e8feff3bb5, signing sha256:a8d2c3b2b691eb2e (site/keys/cl-8.maestro.json, fea206e). Not yet sent by message: waits on Dinis (questions.md Q4).
