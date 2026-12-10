@@ -38,3 +38,7 @@ cl-8.jml gen 4 has fixed ABP JM1 to JM5 and JML J1, J2 (Site__Agent__JML dev, J 
 - 19:14 UTC: cl-8.accountant gen 3 has fixed its conditions from cl-3.security-accountant and cl-3.abp at Site__Agent__Accountant dev 380156b; please re-check by clone.
 - 19:16 UTC: cl-8.security gen 6 has fixed cl-3.security-accountant's and cl-3.abp's conditions (Site__Agent__Security 075c634 key fields, 918dd6e area); please re-check. S2 (gen 5 still live) waits on Dinis. cl-8.licence-to-operate gen 1 is ready for cl-3.abp's ABP review (Site__Agent__Licence-to-Operate dev, area cl-8/licence-to-operate/; cl-3 results recorded at fc04cdc).
 - 19:20 UTC correction: for cl-8.accountant gen 3 re-check use Site__Agent__Accountant 452e4ce and 2fcad15 (380156b failed Signers on a trailer rename). Trailer name cl-8.accountant-3@dinis; cl-8.accountant.json holds the same key under the account-level name (setup.json key_files).
+
+## Added 19:32 UTC 10 Dec: ABP for cl-8's conductors
+
+While cl-8.abp is blocked, please ask cl-3.abp for ABP reviews of cl-8's eight conductors, now in the round (ledger round_order, Site__Agent__Licence-to-Operate dev): cl-8.crm.conductor gen 7, cl-8.services.conductor gen 5, cl-8.decisions gen 12, cl-8.infra gen 7, cl-8.send.conductor gen 5, cl-8.padel.conductor gen 11, cl-8.account.conductor gen 9, cl-8.observability.conductor gen 7. Each has setup.json and role.md in its area. Still open from before: cl-8.licence-to-operate, cl-8.soundcloud, cl-8.elevenlabs (first review); cl-8.maestro, cl-8.jml, cl-8.accountant, cl-8.security (re-check).
