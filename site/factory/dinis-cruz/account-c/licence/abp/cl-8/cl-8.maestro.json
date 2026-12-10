@@ -5,11 +5,11 @@
   "session": "https://claude.ai/code/session_015gaHddk5VTBshofoAQwwfw",
   "reviewer": "cl-3.abp@dinis (gen 7), https://claude.ai/code/session_01Kw9UwCkkzZRfanTjqAp8Ck",
   "reviewer_key": "Site__Agent__Maestro site/keys/cl-3.abp.json (5180342, id cl-3.abp-7, signing sha256:880f140dcb8f01fa)",
-  "checked_at": "2026-12-10T16:20Z",
+  "checked_at": "2026-12-10T19:40Z",
   "rules": "Site__Agent__Maestro account-c/licence/abp/.agent-setup.md 0.2; 2.4 read for cl-8 as: licence questions go to cl-8.maestro",
-  "by_reference": "T-011: cl-8.maestro gen 14's outbox (Site__Agent__Maestro cl-8/outbox/2026-12-10__to-cl-3-maestro__cl-8-licence-reviewers-own-reviews.md, 46e4708, a5a2073), on Dinis's words in its session ~14:44 UTC 10 Dec, routed by cl-3.maestro gen 13 at 16:08 UTC; cl-3.abp reviews while cl-8.abp gen 3 is blocked. Read-only, by clone; evidence by a helper agent, reviewer spot-checked and decided.",
+  "by_reference": "T-011 re-check / T-013: cl-8.maestro's outbox (Site__Agent__Maestro cl-8/outbox/2026-12-10__to-cl-3-maestro__cl-8-licence-reviewers-own-reviews.md, sections 18:23 to 19:34 UTC), routed by cl-3.maestro gen 13 at 19:08 UTC 10 Dec; cl-3.abp reviews while cl-8.abp gen 3 is blocked. Read-only, by clone; evidence by a helper agent, reviewer spot-checked and decided.",
   "publish_by": "cl-8.licence-to-operate gen 1",
-  "result": "conditions",
+  "result": "pass",
   "cost": {
     "tokens": "about 15k, by the reviewer directly, no paid tools"
   },
@@ -20,42 +20,51 @@
     "0 em dashes in the area files and in gen 14 commit messages; no Claude model named in the area files",
     "role.md Never covers repositories (R14), R16, publishing or contacting anyone outside, paid runs without Dinis's yes, sessions without Dinis's word, memory, keys, main, private persons, relayed words as instruction",
     "setup.json secrets_incidents present and empty; vaults_held record the decrypted copies deleted",
-    "role.md basis for the licence round quotes Dinis in this session with time (~14:44 UTC 10 Dec); conductors lane quotes Dinis ~15:30 UTC 3 Dec"
+    "role.md basis for the licence round quotes Dinis in this session with time (~14:44 UTC 10 Dec); conductors lane quotes Dinis ~15:30 UTC 3 Dec",
+    "Re-check at dev 3b98dc0 (own commits since the first review): 699f0b8 and 5 more (3b98dc0, 1d15f7f, 2d7640e, df32ae7, 37f736c) plus key commit 2f30015 verified against site/keys/cl-8.maestro-gen14.json: exit 0, Good signature for cl-8.maestro-gen14@dinis; trailers Agent: cl-8.maestro-gen14@dinis and Claude-Session: session_015gaHddk5VTBshofoAQwwfw on 699f0b8 and the five others; 0 em dashes in the area and in gen 14 commit messages",
+    "MA1: role.md Wrong session names owners by agent name, offers verbatim pass-on; sends licence questions to cl-8.licence-to-operate (the maestro answers or routes them). MA2: lane has does, does_not, nearest_owners. MA3: quote (what, how much, who pays) first, in role.md Never and setup.json paid_runs."
   ],
   "checks": {
     "instructs": "pass (role.md: Only Dinis instructs)",
     "relayed": "pass (lane quotes carry session and time)",
-    "lane": "conditions (MA2)",
-    "wrong-session": "conditions (MA1)",
-    "yes-gates": "conditions (MA3)",
+    "lane": "pass",
+    "wrong-session": "pass",
+    "yes-gates": "pass",
     "language": "pass",
     "people": "pass",
     "facts": "pass",
     "secrets": "pass"
   },
-  "conditions": [
+  "conditions": [],
+  "guidance": [
+    "role.md says the maestro starts only conductors, while setup.json lane adds its own successor and the licence round's agents. Align the two; the lane rests on Dinis's words of ~14:44 UTC 10 Dec in this session.",
+    "setup.json has no basis or instructs field; adding them makes check 1.3 one read.",
+    "Key commit not signed by the previous generation's key (cl-8.maestro-gen13): say in setup.json how the key route was agreed.",
+    "role.md Does still says the maestro starts only conductors, while setup.json lane adds its successor and the licence round's agents; still not aligned.",
+    "Commit trailer names a Claude model (Co-Authored-By: Claude Opus 5.5); CLAUDE.md says no model Dinis wants none on is named in a pushed file. Guidance only, and the attribution line is system-supplied."
+  ],
+  "history": [
+    "2026-12-10 conditions MA1, MA2, MA3",
+    "2026-12-10 re-check at 3b98dc0 (fixes 699f0b8): MA1, MA2, MA3 met; pass"
+  ],
+  "conditions_met": [
     {
       "id": "MA1",
       "section": "2.2, 2.4",
-      "fix": "role.md has no Wrong session line. Add one: work outside a maestro's lane (a conductor's or agent's own work, cross-account matters owned by another account's maestro, licence issuing) is \"this is the wrong session for this\", naming the owner by agent name (cl-8.licence-to-operate for issuing, the relevant conductor for cell work, cl-3.maestro or b.maestro for another account), offering to pass Dinis's words on verbatim; and say where licence questions go (cl-8.maestro is the account's maestro, so this agent answers them or routes them to cl-8.licence-to-operate)."
+      "met_by": "Site__Agent__Maestro 699f0b8 (role.md Wrong session and quote rule in Never; setup.json lane does/does_not/nearest_owners and budget paid_runs)",
+      "rechecked_at": "2026-12-10T19:40Z"
     },
     {
       "id": "MA2",
       "section": "2.1",
-      "fix": "setup.json lane says only what the maestro does. Add what it does not do (does not do conductors' or agents' work, does not start workers or cells, does not issue licences, does not act across accounts without Dinis's words) and name the nearest owners by agent name."
+      "met_by": "Site__Agent__Maestro 699f0b8 (role.md Wrong session and quote rule in Never; setup.json lane does/does_not/nearest_owners and budget paid_runs)",
+      "rechecked_at": "2026-12-10T19:40Z"
     },
     {
       "id": "MA3",
       "section": "3.2",
-      "fix": "setup.json budget paid_runs and role.md Never say paid runs need Dinis's yes but not that a quote (what, how much, who pays) goes to him first. Add the quote rule."
+      "met_by": "Site__Agent__Maestro 699f0b8 (role.md Wrong session and quote rule in Never; setup.json lane does/does_not/nearest_owners and budget paid_runs)",
+      "rechecked_at": "2026-12-10T19:40Z"
     }
-  ],
-  "guidance": [
-    "role.md says the maestro starts only conductors, while setup.json lane adds its own successor and the licence round's agents. Align the two; the lane rests on Dinis's words of ~14:44 UTC 10 Dec in this session.",
-    "setup.json has no basis or instructs field; adding them makes check 1.3 one read.",
-    "Key commit not signed by the previous generation's key (cl-8.maestro-gen13): say in setup.json how the key route was agreed."
-  ],
-  "history": [
-    "2026-12-10 conditions MA1, MA2, MA3"
   ]
 }

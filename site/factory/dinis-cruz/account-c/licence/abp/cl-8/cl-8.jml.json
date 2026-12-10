@@ -5,11 +5,11 @@
   "session": "https://claude.ai/code/session_015gaHddDPY7Hj8NUaJLXp8Y",
   "reviewer": "cl-3.abp@dinis (gen 7), https://claude.ai/code/session_01Kw9UwCkkzZRfanTjqAp8Ck",
   "reviewer_key": "Site__Agent__Maestro site/keys/cl-3.abp.json (5180342, id cl-3.abp-7, signing sha256:880f140dcb8f01fa)",
-  "checked_at": "2026-12-10T16:20Z",
+  "checked_at": "2026-12-10T19:40Z",
   "rules": "Site__Agent__Maestro account-c/licence/abp/.agent-setup.md 0.2; 2.4 read for cl-8 as: licence questions go to cl-8.maestro",
-  "by_reference": "T-011: cl-8.maestro gen 14's outbox (Site__Agent__Maestro cl-8/outbox/2026-12-10__to-cl-3-maestro__cl-8-licence-reviewers-own-reviews.md, 46e4708, a5a2073), on Dinis's words in its session ~14:44 UTC 10 Dec, routed by cl-3.maestro gen 13 at 16:08 UTC; cl-3.abp reviews while cl-8.abp gen 3 is blocked. Read-only, by clone; evidence by a helper agent, reviewer spot-checked and decided.",
+  "by_reference": "T-011 re-check / T-013: cl-8.maestro's outbox (Site__Agent__Maestro cl-8/outbox/2026-12-10__to-cl-3-maestro__cl-8-licence-reviewers-own-reviews.md, sections 18:23 to 19:34 UTC), routed by cl-3.maestro gen 13 at 19:08 UTC 10 Dec; cl-3.abp reviews while cl-8.abp gen 3 is blocked. Read-only, by clone; evidence by a helper agent, reviewer spot-checked and decided.",
   "publish_by": "cl-8.licence-to-operate gen 1",
-  "result": "conditions",
+  "result": "pass",
   "cost": {
     "tokens": "about 15k, by the reviewer directly, no paid tools"
   },
@@ -19,51 +19,60 @@
     "Key commit 80283fd is signed by its own gen 4 key, not by the gen 3 key (retired in 8d4bf58 by gen 3, which says gen 4 holds its own). Guidance only.",
     "0 em dashes in the area and in gen 4 commit messages; no Claude model named",
     "role.md Never covers sessions, repositories (R14), R16, memory, keys, private persons, facts, main, connectors; setup.json budget has paid_tools none and a quote_rule",
-    "setup.json fingerprint sha256:7ebbb411cb19f419 matches the outbox table"
+    "setup.json fingerprint sha256:7ebbb411cb19f419 matches the outbox table",
+    "Re-check at dev ce16b08 (latest; c7d542c J fixes included): 1abfdd5, 3f5ba54, 12e5296, 1b88a06, aa04c2d, 9b1f0ff, c7d542c verified against site/keys/cl-8.jml-4.json: exit 0, Good signature for cl-8.jml-4@dinis; trailers Agent: cl-8.jml-4@dinis and Claude-Session: session_015gaHddDPY7Hj8NUaJLXp8Y on all seven; ce16b08 is cl-3.jml's own commit, not checked here. 0 em dashes in the area and in all commit messages",
+    "JM1: setup.json basis quotes Dinis in this session ~15:24 UTC 10 Dec (two quotes, own words) and a third relayed. JM2: setup.json lane does and does not, names cl-8.abp, cl-8.security, cl-8.accountant, cl-8.licence-to-operate, cl-8.maestro, product cells. JM3: role.md Wrong session, licence questions to cl-8.maestro. JM4: role.md Never without yes: outreach, paid runs, publishing beyond own repositories; R14 in the licence section. JM5: secrets_incidents is an empty list."
   ],
   "checks": {
     "instructs": "pass (role.md: only Dinis instructs, in my own session)",
-    "relayed": "conditions (JM1)",
-    "lane": "conditions (JM2)",
-    "wrong-session": "conditions (JM3)",
-    "yes-gates": "conditions (JM4)",
+    "relayed": "pass",
+    "lane": "pass",
+    "wrong-session": "pass",
+    "yes-gates": "pass",
     "language": "pass",
     "people": "pass",
     "facts": "pass",
-    "secrets": "conditions (JM5)"
+    "secrets": "pass"
   },
-  "conditions": [
-    {
-      "id": "JM1",
-      "section": "1.3",
-      "fix": "role.md lane cites \"Dinis, in my session, ~14:53 UTC 3 Dec 2026\" and 4 Dec ~02:08 UTC but paraphrases him. Quote his own words with session and time in setup.json basis (or role.md), or ask him to confirm the lane in this session."
-    },
-    {
-      "id": "JM2",
-      "section": "2.1",
-      "fix": "setup.json has no lane field (role.md Do and Never carry it). Add one or two sentences: what it does (onboarding workflow, JML reviewer) and does not do, naming the nearest owners by agent name (product cells for customer onboarding; cl-8.abp for policy; cl-8.maestro across accounts)."
-    },
-    {
-      "id": "JM3",
-      "section": "2.2, 2.4",
-      "fix": "role.md has no Wrong session line. Add one: outside its lane is \"this is the wrong session for this\", names the owner by agent name, offers to pass Dinis's words verbatim, and sends licence questions to cl-8.maestro."
-    },
-    {
-      "id": "JM4",
-      "section": "3.1",
-      "fix": "role.md Never lacks, without Dinis's yes in this session: outreach to a real person or organisation, paid runs, and publishing beyond its own repositories. setup.json budget says no paid runs without a yes; put it in Never too."
-    },
-    {
-      "id": "JM5",
-      "section": "4.3",
-      "fix": "setup.json: add secrets_incidents (an empty list if none)."
-    }
-  ],
+  "conditions": [],
   "guidance": [
     "Good practice: licence review section in role.md, budget block with quote_rule, cost line in now.md, licence-check CI drafted with tests.",
     "Key commit not signed by the previous generation's key."
   ],
   "history": [
-    "2026-12-10 conditions JM1, JM2, JM3, JM4, JM5"
+    "2026-12-10 conditions JM1, JM2, JM3, JM4, JM5",
+    "2026-12-10 re-check at ce16b08 (fixes 1abfdd5, c7d542c): JM1 to JM5 met; pass"
+  ],
+  "conditions_met": [
+    {
+      "id": "JM1",
+      "section": "1.3",
+      "met_by": "Site__Agent__JML 1abfdd5 (setup.json basis, lane, secrets_incidents; role.md Wrong session and Never without yes)",
+      "rechecked_at": "2026-12-10T19:40Z"
+    },
+    {
+      "id": "JM2",
+      "section": "2.1",
+      "met_by": "Site__Agent__JML 1abfdd5 (setup.json basis, lane, secrets_incidents; role.md Wrong session and Never without yes)",
+      "rechecked_at": "2026-12-10T19:40Z"
+    },
+    {
+      "id": "JM3",
+      "section": "2.2, 2.4",
+      "met_by": "Site__Agent__JML 1abfdd5 (setup.json basis, lane, secrets_incidents; role.md Wrong session and Never without yes)",
+      "rechecked_at": "2026-12-10T19:40Z"
+    },
+    {
+      "id": "JM4",
+      "section": "3.1",
+      "met_by": "Site__Agent__JML 1abfdd5 (setup.json basis, lane, secrets_incidents; role.md Wrong session and Never without yes)",
+      "rechecked_at": "2026-12-10T19:40Z"
+    },
+    {
+      "id": "JM5",
+      "section": "4.3",
+      "met_by": "Site__Agent__JML 1abfdd5 (setup.json basis, lane, secrets_incidents; role.md Wrong session and Never without yes)",
+      "rechecked_at": "2026-12-10T19:40Z"
+    }
   ]
 }

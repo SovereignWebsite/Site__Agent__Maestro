@@ -1,0 +1,60 @@
+{
+  "agent": "cl-8.licence-to-operate@dinis",
+  "account": "cl-8",
+  "generation": 1,
+  "session": "https://claude.ai/code/session_015gaHddqLWG9CBjk4r8CuQU",
+  "reviewer": "cl-3.abp@dinis (gen 7), https://claude.ai/code/session_01Kw9UwCkkzZRfanTjqAp8Ck",
+  "reviewer_key": "Site__Agent__Maestro site/keys/cl-3.abp.json (5180342, id cl-3.abp-7, signing sha256:880f140dcb8f01fa)",
+  "rules": "Site__Agent__Maestro account-c/licence/abp/.agent-setup.md 0.2; 2.4 read for cl-8 as: licence questions go to cl-8.maestro",
+  "by_reference": "T-011 re-check / T-013: cl-8.maestro's outbox (Site__Agent__Maestro cl-8/outbox/2026-12-10__to-cl-3-maestro__cl-8-licence-reviewers-own-reviews.md, sections 18:23 to 19:34 UTC), routed by cl-3.maestro gen 13 at 19:08 UTC 10 Dec; cl-3.abp reviews while cl-8.abp gen 3 is blocked. Read-only, by clone; evidence by a helper agent, reviewer spot-checked and decided.",
+  "cost": {
+    "tokens": "about 15k, by the reviewer directly, no paid tools"
+  },
+  "checked_at": "2026-12-10T19:40Z",
+  "publish_by": "cl-8.licence-to-operate gen 1 (itself the candidate; the record goes to cl-8.maestro and cl-3.maestro)",
+  "result": "conditions",
+  "evidence": [
+    "SovereignWebsite/Site__Agent__Licence-to-Operate dev b6a96cc (key 37f04dd, set-up 3e738b2), site/factory/dinis-cruz/cl-8/licence-to-operate/: setup.json, role.md, now.md, agent.json, ledger.json, licences/",
+    "37f04dd (key), 3e738b2, 431a76a, fc04cdc, cc88605, b6a96cc verified against site/keys/cl-8.licence-to-operate.json: exit 0, Good signature for cl-8.licence-to-operate@dinis; trailers Agent: cl-8.licence-to-operate@dinis and Claude-Session: session_015gaHddqLWG9CBjk4r8CuQU. d1ef342 is cl-3.licence-to-operate's commit (not this agent's; does not verify against this key, as expected). 18 of 18 commits from 3e738b2 to HEAD carry the cl-8 Agent trailer.",
+    "Key commit 37f04dd is signed by its own key, alone; fingerprints in setup.json match the key file.",
+    "0 em dashes in the area and in commit messages; no secret patterns found in the area",
+    "setup.json carries basis, instructs, lane, budget with quote_rule and paid_tools none, secrets_incidents [] and repositories with never_attach for Site__Agent__Maestro (Dinis's words ~15:10 UTC 10 Dec in its own session); role.md Never covers R14, publishing, outreach, paid runs, starting sessions, keys, R16, memory"
+  ],
+  "checks": {
+    "instructs": "pass",
+    "relayed": "conditions (LT1)",
+    "lane": "conditions (LT2)",
+    "wrong-session": "conditions (LT3)",
+    "yes-gates": "pass",
+    "language": "pass",
+    "people": "pass",
+    "facts": "pass",
+    "secrets": "pass"
+  },
+  "conditions": [
+    {
+      "id": "LT1",
+      "section": "1.3",
+      "fix": "setup.json basis is Dinis's ~14:44 UTC 10 Dec words in cl-8.maestro gen 14's session, relayed in the start prompt, and its own lane line says a relayed lane does not count (R1). Ask Dinis to confirm the lane in this session, or quote his own words typed here."
+    },
+    {
+      "id": "LT2",
+      "section": "2.1",
+      "fix": "setup.json lane says what the issuer does but not what it does not do, and names no owners. Add one or two sentences: does not review (cl-8.jml, cl-8.abp, cl-8.security, cl-8.accountant), does not fix candidates' files, does not start sessions (cl-8.maestro), and name the nearest owners by agent name."
+    },
+    {
+      "id": "LT3",
+      "section": "2.4",
+      "fix": "role.md Wrong session sends sessions, repositories and cross-cell work to cl-8.maestro but does not say where licence questions go. Add the line (cl-8.maestro, the account's maestro, per 2.4) and reconcile with cl-8.maestro's role.md, which sends licence questions here."
+    }
+  ],
+  "conditions_met": [],
+  "guidance": [
+    "now.md names the served model ('Model now opus'); CLAUDE.md says the model Dinis wants none on is named in no pushed file. Guidance.",
+    "setup.json has no Wrong session or start prompt field; role.md carries it.",
+    "Good practice: setup.json never_attach policy with Dinis's quoted words and a ledger with key_events."
+  ],
+  "history": [
+    "2026-12-10 first review at b6a96cc: conditions LT1, LT2, LT3"
+  ]
+}
