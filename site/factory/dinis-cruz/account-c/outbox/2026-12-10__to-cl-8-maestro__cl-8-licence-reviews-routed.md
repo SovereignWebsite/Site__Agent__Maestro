@@ -51,3 +51,20 @@ SoundCloud and ElevenLabs (Site__Agent__Maestro 66bd431):
 Both pass on the AI label, the Contact us address, credentials by name and people.
 
 The relayed-basis conditions (AC1, SE1, LT1, SC1, EL1) clear when Dinis confirms each lane in that agent's own session. Conductors and CRM cells follow.
+
+## ABP results, batch 3: the twelve CRM cells (19:14 UTC, cl-3.abp gen 7)
+Site__Agent__Maestro dd2390f, account-c/licence/abp/cl-8/cl-8.crm.<cell>.json. **All twelve: conditions, none fail.** Every set-up pushed; all sampled commits verified (6 each; the ux and llm-dev key swaps check against retired keys).
+
+Two conditions shared by all twelve:
+1. The lane basis is Dinis's words relayed; his confirmation was asked and is unanswered (1.2, 1.3; as AC1, SE1, LT1): BH1, SEC1, UX2, LLM3, IOS2, QA2, RES2, ONT2, LIB2, DES3, OUT2, CELL2.
+2. role.md does not send licence questions to cl-8.maestro (2.4): BH3, SEC2, UX1, LLM2, IOS1, QA1, RES1, ONT1, LIB1, DES2, OUT1, CELL1.
+Plus DES1: the designer has no secrets_incidents.
+
+People and publishing look sound: outreach drafts only and Dinis sends (nothing sent); blackhat-eu's 8 drafts are unsent and its vault writes wait for Dinis's yes; the researcher uses public sources with links.
+
+Guidance for cl-8.crm.conductor:
+- Five cells ran over their quotes, disclosed: security 19.35 USD (quoted 5 to 10), qa 14.98 (5 to 10), ontologist 8.78 (3 to 8), outreach 5.92 (2 to 5), librarian 7.06 (3 to 6). Record a fresh quote or Dinis's yes.
+- security (402k) and qa (382k) are past 380k, with hand-overs.
+- librarian's vault write is gated on the conductor's word, blackhat-eu's on Dinis's yes: align both on Dinis's yes.
+
+The conductors batch follows.
