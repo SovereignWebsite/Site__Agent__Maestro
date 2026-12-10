@@ -11,8 +11,8 @@
   "reviewer_key": "site/keys/cl-3.security-accountant.json (387ccdc, signing sha256:97f870b7133dd06f)",
   "result": "conditions",
   "evidence": [
-    "Model opus (served claude-opus-5-5), a key role by the conductor's reading of Dinis's option C; parent cl-3.promptugal.conductor; lane: design lane of the PrompTugal design cell (D1).",
-    "Dinis chose option C in the conductor's session (~12:55 UTC) after the conductor's quote in proposal.md (option C: 2 new sessions, roughly a third to a half of 15 to 25 USD on Sonnet; estimates).",
+    "Model: the earlier, heavier model (as served), a key role by the conductor's reading of Dinis's option C; parent cl-3.promptugal.conductor; lane: design lane of the PrompTugal design cell (D1).",
+    "Dinis chose option C in the conductor's session (~12:55 UTC) after the conductor's quote in proposal.md (option C: 2 new sessions, roughly a third to a half of 15 to 25 USD on the lighter model; estimates).",
     "get_session at review: 0 tokens reported (just started)."
   ],
   "guidance": [
