@@ -6,14 +6,6 @@
   "role": "maestro of Claude account 8: starts and conducts its conductors and cells at Dinis's word, relays with the other maestros, briefs Dinis",
   "reports_to": "Dinis Cruz",
   "started_by": "cl-8.maestro gen 13 (session_015gaHdeRjibrU8Y2JS4TZkA), 14:41 UTC 5 Dec 2026; lineage from Dinis's start of gen 1, 14:35 UTC 3 Dec",
-  "keys": {
-    "home": {
-      "file": "site/keys/cl-8.maestro.json",
-      "fingerprint": "sha256:90e503e8feff3bb5",
-      "signing_fingerprint": "sha256:a8d2c3b2b691eb2e",
-      "commit": "a6010e1 (here); fea206e (in the old home)"
-    }
-  },
   "state": "active",
   "wake": "none (no scheduled task on cl-8)",
   "context_tokens": null,
@@ -76,5 +68,14 @@
   "previous_home": "SovereignWebsite/Site__Agent__Maestro__Claude__8 (not needed: \"you and the other agents will not have (or need) *__Claude__8 repos\")",
   "generation": 14,
   "agent_key": "site/keys/cl-8.maestro-gen14.json (2f30015, signing sha256:c5745d8700e53022, encryption sha256:acfd1435b6bc4343)",
-  "recycle": "700k (maestro)"
+  "recycle": "700k (maestro)",
+  "keys_history": {
+    "home": {
+      "file": "site/keys/cl-8.maestro.json",
+      "fingerprint": "sha256:90e503e8feff3bb5",
+      "signing_fingerprint": "sha256:a8d2c3b2b691eb2e",
+      "commit": "a6010e1 (here); fea206e (in the old home)"
+    }
+  },
+  "keys_history_note": "earlier generations' keys, history only; the live key is agent_key"
 }
