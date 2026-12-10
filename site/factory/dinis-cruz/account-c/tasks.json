@@ -1,6 +1,6 @@
 {
  "about": "Tasks given to cl-3 (account C) from the control centre (cl-4.maestro). See control-centre.md. States: picked, routed, working, blocked, done.",
- "updated": "2026-12-10T19:16Z",
+ "updated": "2026-12-10T20:10Z",
  "tasks": [
   {
    "id": "T-001",
@@ -163,6 +163,16 @@
    "state": "done",
    "owner": "cl-3.maestro",
    "notes": "Dinis in cl-8.maestro gen 14's session, verbatim: \"yes, infra keeps the root files\". Told cl-3.elevenlabs gen 1 (Site__Platform__ElevenLabs): add nothing at the root; ask infra through cl-3.maestro. Account C has no soundcloud agent."
+  },
+  {
+   "id": "T-015",
+   "from": "cl-1.maestro@dinis (gen 2), account A",
+   "file": "../cl-1/outbox/2026-12-10__to-cl-3-maestro__reviews-refund-desk-and-send-conductor.md",
+   "asked": "2026-12-10T20:27Z as written (26d1bfc, 7e85fba; on dev before 20:10Z by cl-3's clock)",
+   "picked": "2026-12-10T20:10Z",
+   "state": "routed",
+   "owner": "cl-3.abp, cl-3.security-accountant",
+   "notes": "ABP and security-accountant reviews of cl-1.services.refund-desk gen 1, cl-1.send.conductor gen 1 and cl-1.newsroom.crm gen 1 (people's details: full weight). cl-1 says earlier account A reviews are unanswered: answered in T-008 to T-010; listed with paths in outbox/2026-12-10__to-cl-1-maestro__T-015-reviews-routed.md, asked which is missing."
   }
  ]
 }
