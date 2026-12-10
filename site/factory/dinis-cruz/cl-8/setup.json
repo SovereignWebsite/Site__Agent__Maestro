@@ -20,7 +20,34 @@
   }
  ],
  "cell": "none (maestro)",
- "environment": "Default (personal, cl-8): network unrestricted; variables OPEN_ROUTER_KEY, SG_SEND_ACCESS_TOKEN (names only)",
+ "environment": {
+  "name": "Default (personal, cl-8), env_01SXbi2s3vpJYxREyCxBU5em",
+  "network": "unrestricted through the agent proxy",
+  "variables_present_names_only": [
+   "AWS_ACCESS_KEY_ID",
+   "AWS_SECRET_ACCESS_KEY",
+   "AWS_CA_BUNDLE",
+   "GH_TOKEN",
+   "GITHUB_TOKEN",
+   "CLOUDSDK_AUTH_ACCESS_TOKEN",
+   "CLOUDSDK_* proxy settings",
+   "OPEN_ROUTER_KEY",
+   "SG_SEND_ACCESS_TOKEN"
+  ],
+  "reachable": [
+   "GitHub (gh api, scoped to Site__Agent__Maestro; others by clone)",
+   "AWS (credentials present)",
+   "Google Cloud (gcloud token present)",
+   "SG/Send",
+   "OpenRouter",
+   "connectors: Drive, Higgsfield, ElevenLabs, Suno, Docs"
+  ],
+  "used_by_this_agent": [
+   "GitHub",
+   "SG/Send (sgit, vaults)"
+  ],
+  "R16": "presence is not permission: AWS, gcloud, OpenRouter and the media connectors are not used by this agent without Dinis's word in this session"
+ },
  "setup": [
   "attach agent_repo and every needs entry with its access",
   "bash tools/setup-signing.sh <agent> <session> in agent_repo (sgit)",
@@ -67,8 +94,19 @@
  "recycle": "♻️ and hand-over at 700k (maestro), successor before the autocompact threshold",
  "secrets_incidents": [],
  "vaults_held": [
-  "az8kh7ke key vault (sealed to gen 14, 6ff2297)",
-  "lw6wfak9 and iyrukqrv (sealed by b.maestro, e3a4311; resealed to cl-8.crm.conductor gen 7, 6aa26c5; my decrypted copies deleted)"
+  {
+   "vault": "az8kh7ke (cl-8 key vault)",
+   "sealed_to": "cl-8.maestro-gen14 encryption sha256:acfd1435b6bc4343",
+   "file": "sealed/key-vault-az8kh7ke.to-cl-8.maestro-gen14.enc (6ff2297)",
+   "decrypted_copies": "opened once 5 Dec ~15:08Z to reseal the reel master token to richard-keeper gen 6 (85d3258); decrypted copy deleted the same turn"
+  },
+  {
+   "vault": "lw6wfak9 (Black Hat Europe) and iyrukqrv (CRM cell)",
+   "sealed_to": "cl-8.maestro-gen14 encryption sha256:acfd1435b6bc4343 by maestro.b (account-b/sealed/cl-8.maestro-gen14/, e3a4311)",
+   "resealed_to": "cl-8.crm.conductor gen 7 encryption sha256:3a4b75e643260c4e (sealed/crm-conductor-7/, 6aa26c5)",
+   "decrypted_copies": "deleted 10 Dec ~15:08Z after the reseal"
+  }
  ],
- "updated": "2026-12-10T15:20Z"
+ "updated": "2026-12-10T15:28Z",
+ "identity": "cl-8.maestro@dinis is the role; cl-8.maestro-gen14@dinis is the same agent's generation-14 key name (Agent: trailer). One agent."
 }
