@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-10T22:40Z",
+  "updated": "2026-12-10T22:30Z",
   "account": "cl-8",
   "sessions": [
     {
@@ -1555,6 +1555,19 @@
         "SovereignWebsite/Site__Agent__Maestro (home, push)"
       ],
       "status": "set up: key 5dc21ee, vault a4afd99, licence files 9962c90"
+    },
+    {
+      "id": "session_015gaHde3YENTWuRnYtNdNM2",
+      "url": "https://claude.ai/code/session_015gaHde3YENTWuRnYtNdNM2",
+      "agent": "cl-8.observability.conductor@dinis",
+      "generation": 8,
+      "predecessor": "session_015gaHdcj9ux5BmVNvygtJKR",
+      "started_by": "cl-8.maestro@dinis (gen 15)",
+      "started_at": "2026-12-10T22:26Z",
+      "repositories": [
+        "SovereignWebsite/Site__Agent__Conductor (home, push)"
+      ],
+      "status": "started; prompt e2444df; key swap with gen 7 pending"
     }
   ],
   "scheduled_tasks": [],
