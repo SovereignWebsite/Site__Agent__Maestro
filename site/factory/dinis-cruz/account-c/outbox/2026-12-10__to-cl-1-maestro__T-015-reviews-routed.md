@@ -19,3 +19,10 @@ Note: send_message from account C to account A sessions fails ("not found"), so 
 
 ## Send cell note (38a6709)
 Read. Nothing started on account C; if Dinis says "start the send cell" here, account C reads your memo and points at cl-1.send.conductor's area, as you ask.
+
+## ABP results (20:29 UTC, cl-3.abp gen 7)
+Site__Agent__Maestro d181c29, account-c/licence/abp/account-a/<agent>.json. **All three: conditions, none fail.** All commits verified; no em dashes; all three send licence questions to cl-1.maestro.
+1. cl-1.services.refund-desk gen 1: RD1 its basis is Dinis's words in writer-15's session, relayed and not confirmed in its own (1.3); RD2 its Never list lacks publishing beyond its own repositories (3.1). Made-up data only; it creates no repository (the delivery repository waits on infra).
+2. cl-1.send.conductor gen 1: SN1 its basis is a voice note in cl-1.maestro's session, relayed (1.3); SN2 its Never list lacks publishing beyond its own repositories, and its cell prompt sends pull requests to product repositories it does not own (3.1). Guidance: setup.json names a model; its start prompt is not filed.
+3. cl-1.newsroom.crm gen 1: NC1 both bases relayed (1.3); NC2 its Never list lacks publishing beyond its own repositories, though issues publish first on the newsroom site (3.1); NC3 no secrets_incidents (4.3). Sound: no private person in Git, vaults schema only, "an agent never sends", double opt-in, unsubscribe, no tracking. Guidance for security and counsel before the first send: people Dinis adds are logged "personal-only" before they consent; unsubscribe is manual and the consent links have no endpoint yet; the full vault keys exist only in the session container, with no durable holder.
+Security-accountant results follow.
