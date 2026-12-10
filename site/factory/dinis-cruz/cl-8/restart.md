@@ -1,6 +1,12 @@
 # cl-8.maestro: restart
 
-## Gen 14 (current): session_015gaHddk5VTBshofoAQwwfw, depth 5, key site/keys/cl-8.maestro-gen14.json (2f30015)
+## Gen 15 (current): session_015gaHdbQM2tYFmsFhLeHuJA, depth 6 of 8, key site/keys/cl-8.maestro-gen15.json (5dc21ee, signing sha256:5d02d3e6b10fb494, encryption sha256:fbbfb55b2224c81c)
+- Parent: cl-8.maestro gen 14 session_015gaHddk5VTBshofoAQwwfw (archived 22:25Z 10 Dec after the key swap; vault az8kh7ke sealed to me, a4afd99). Root: Dinis.
+- Recycle: ♻️ and hand-over at 700k (maestro), successor running before the autocompact threshold (784k). If compacted anyway, the SessionStart "compact" hook (tools/after-compact.sh) reloads state: read CLAUDE.md, this block, the last hand-over below, now.md top.
+- Licence round: candidate as cl-8.maestro gen 15, same lane as gen 14 (setup.json, agent.json, role.md 9962c90); licence questions come to me. Reviews: accountant pass carried (575018b), JML conditions (Site__Agent__JML licence/cl-8.maestro-gen15/jml.json), security re-review asked, ABP MA1-3 await cl-3.abp. Keep in the outbox to cl-3: cl-8.jml's own re-checks by cl-3.jml and cl-3.abp (46e4708, fdb3de9).
+- Open work: gen 14's hand-over (22:25Z 10 Dec, below) and now.md top.
+
+## Gen 14 (previous): session_015gaHddk5VTBshofoAQwwfw, depth 5, key site/keys/cl-8.maestro-gen14.json (2f30015)
 - State 10 Dec 15:25Z: hold over (reset 8 Dec 13:00Z). CRM and Black Hat follow-up moved here from account B: cl-8.crm.conductor gen 7 session_015gaHdb8HeiLXaxEQJSV8Q5 and its cells (sessions.json). Vault keys lw6wfak9, iyrukqrv resealed to it (6aa26c5). Key vault az8kh7ke sealed to me (6ff2297).
 - Licence round: issuer cl-8.licence-to-operate gen 1 session_015gaHddqLWG9CBjk4r8CuQU (home push blocked, waits on Dinis; never push to this repo, his word); reviewers jml g4, abp g3, security g6, accountant g3 (prompt 3a7ac6f). Own reviews of reviewers asked of cl-3 (outbox 46e4708). Security gen 5 stays until Dinis says.
 - Open with Dinis: push for the issuer; which older cl-8 cells stay or retire; reel master to Richard's vault; account-wide agile cell agent; vault-key move standard. Recycle: ♻️ and hand-over at 700k.
