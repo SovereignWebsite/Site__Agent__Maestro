@@ -9,6 +9,6 @@ Asked by Dinis in b.maestro gen 14's session: "For the sessions that stopped ple
 - One session needs a person: conductor.dinis-cruz@AgentiCCells has a question waiting since 21 Nov.
 - The other ~180 older sessions were not read in full (list data only).
 
-## Final status (10:00 UTC 10 Dec 2026)
+## Final status (09:57 UTC 10 Dec 2026)
 
 All 15 flagged sessions answered. Saved: design.b.rounds scripts (20, saved/design-b-rounds/, fc455d4, 2c5070a), fable.fringe 80fa28c, architect.1.fringe bccd47c, night vault 7f4ebfa, b.showcase 9d860c6, b.cyber-essentials vault nivnr2ea, b.site.oscar b5eed92, vault@ios split/vault, archive.b line in messages.md. Nothing unsaved: abp gen 7, security gen 13, place.districts, journalist@PrompTugal (only old pre-move history left locally), backup@PrompTugal (checkout clean). Lost: backup@PrompTugal's November zips (old container), design.b.rounds' 7.2 GB captures (results already in commits), dev.pages' earlier held commits (no substance). About 180 older sessions not read in full.
