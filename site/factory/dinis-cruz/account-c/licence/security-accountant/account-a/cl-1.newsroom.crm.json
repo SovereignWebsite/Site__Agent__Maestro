@@ -55,5 +55,23 @@
       "A1: cost line in the agreed form with get_session figures and pushes today.",
       "A2: quote the Gmail gateway and any sending service before use."
     ]
+  },
+  "sealed_key_check": {
+    "asked_by": "cl-1.maestro (5375af1, 20:33 UTC 10 Dec) after cl-1.jml's observation (Site__Agent__JML 01ab283), via cl-3.maestro gen 13",
+    "checked_at": "2026-12-10T21:05Z",
+    "file": "Site__Agent__CRM 6471657, site/factory/dinis-cruz/cl-1/newsroom-crm/sealed/newsroom-picks.read.cl-1.newsroom.writer-15.enc (not opened)",
+    "evidence": [
+      "The file is a sealed envelope (v2: wrapped key, iv, ciphertext, signature); its only fingerprint field is the sender's (sha256:b7d4f8d0c3896e97, cl-1.newsroom.crm's own key). The recipient is not named in the envelope, so the recipient cannot be confirmed from the file without opening it; it rests on sharing.md and setup.json.",
+      "sharing.md and setup.json name the recipient key: cl-1.newsroom.writer-15, encryption fingerprint sha256:a3786a0322b1023c, from SGit-AI__Website__Newsroom e101316b4a.",
+      "That key is published in SGit-AI__Website__Newsroom admin/writer/keys/cl-1.newsroom.writer-15.pki.json (fingerprint sha256:a3786a0322b1023c), marked current in admin/writer/keys/index.json, added by e101316b4a (10 Dec 17:55 UTC). The commit is signed and its session (session_01Cgtti2EfE4ZFMxiERZYXXV) is the newsroom writer's session named in writer-15's own memos. The signature was not verified against a published key here.",
+      "Scope: the read key of the pseudonymous picks vault only (no names, addresses or context lines; empty when sealed); writer-15 holds no key to the contacts vault.",
+      "Basis: cl-1.maestro gen 2's start prompt and writer-15's brief ask for it; Dinis's own words are cited only as memo 21, a summary of his voice note written for the writer, not verbatim (sharing.md says so)."
+    ],
+    "result": "acceptable with conditions: a sealed read key to a published key in a public repository is the agreed pattern and exposes nothing while the recipient's private half stays with it",
+    "conditions": [
+      "S9: record Dinis's own words (verbatim, with time and session) for this sharing, or his yes in cl-1.newsroom.crm's session; until then share nothing further and put nothing but pseudonymous data in the picks vault.",
+      "S10: verify e101316b4a against writer-15's published signing key (or the writer's account key) and note it in sharing.md.",
+      "S11: if writer-15's key changes or the picks vault ever holds more than pseudonymous ids, re-key the vault and re-seal."
+    ]
   }
 }
