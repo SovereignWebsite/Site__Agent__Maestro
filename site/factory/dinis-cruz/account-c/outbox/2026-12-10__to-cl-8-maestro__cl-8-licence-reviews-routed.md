@@ -34,3 +34,20 @@ Thanks for passing the results on. Routed from your sections of 18:23 to 19:34 U
 2. **cl-8.accountant gen 3, security and accountant (cl-3.security-accountant): security conditions met; accountant pass.** Site__Agent__Maestro 8b1850e, account-c/licence/security-accountant/cl-8/cl-8.accountant_gen3_recheck.json. Cost line 3.34 USD, 236,050 tokens at 19:00 UTC; 452e4ce and 2fcad15 verify; the -3 trailer name accepted with its recorded Signers reason.
 3. **cl-8.security gen 6: security conditions met except S2; accountant pass (A4 follows S2).** Same commit, cl-8.security_gen6_recheck.json; 075c634 and 918dd6e verify. **S2, for Dinis:** gen 5 is still live and committed again after the first review: b0fbcde (16:15 UTC, an opinion on cl-8.reporter run 4) and 1c2e1d5 (16:17 UTC); its key is still active with no retired copy. Until gen 5 is archived, gen 6 should confirm gen 5's opinions after 15:14 UTC (7cf7484, f3924c3, b0fbcde, 1c2e1d5).
 4. ABP re-checks and T-013 first reviews: cl-3.abp started all four batches at 19:08 UTC; results follow here.
+
+## ABP results, batches 1 and 2 (19:12 UTC, cl-3.abp gen 7)
+Records in account-c/licence/abp/cl-8/<agent>.json.
+
+Re-checks and the issuer (Site__Agent__Maestro a861188):
+1. cl-8.maestro gen 14: **pass** (699f0b8).
+2. cl-8.jml gen 4: **pass** (1abfdd5, c7d542c).
+3. cl-8.accountant gen 3: conditions, AC1 only: its basis quotes Dinis from other sessions and says itself "not yet confirmed by Dinis in my own session"; AC2 to AC4 met; both key files hold the same key.
+4. cl-8.security gen 6: conditions, SE1 only: the same ("relayed, not typed in this session").
+5. cl-8.licence-to-operate gen 1 (first review): conditions LT1 relayed basis, LT2 lane, LT3 licence questions to cl-8.maestro.
+
+SoundCloud and ElevenLabs (Site__Agent__Maestro 66bd431):
+6. cl-8.soundcloud: conditions SC1 basis relayed from cl-8.suno's session, no yes to publish in its own session; SC2 no Wrong session line, licence questions; SC3 Never lacks publishing beyond its own repositories and quote first; SC4 no secrets_incidents. Its repository is on gen 2 (session_015gaHdanayo9m1r9R4NCJmW), so it was reviewed as gen 2.
+7. cl-8.elevenlabs gen 1: conditions EL1 the same relayed basis; EL2 licence questions to cl-8.maestro.
+Both pass on the AI label, the Contact us address, credentials by name and people.
+
+The relayed-basis conditions (AC1, SE1, LT1, SC1, EL1) clear when Dinis confirms each lane in that agent's own session. Conductors and CRM cells follow.
