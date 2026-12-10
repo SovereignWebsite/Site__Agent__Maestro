@@ -1,0 +1,9 @@
+const { chromium } = require('playwright');
+const S = [['oscar','https://oscar.padel.sport.sovereignweb.site',['/','/d/2/','/d/3/','/d/4/','/d/5/']],['richard','https://richard.padel.sport.sovereignweb.site',['/designs/board/','/designs/passport/','/designs/scouting/','/designs/draw/','/designs/ticket/']],['dima','http://dima.padel.sport.sovereignweb.site',['/designs/1/','/designs/2/','/designs/3/','/designs/4/','/designs/5/']],['tpl','https://padel-coach.sport.template.sovereignweb.site',['/','/designs/1/','/designs/2/','/designs/3/','/designs/4/','/designs/5/']]];
+(async () => { const b = await chromium.launch(); const out = {};
+ for (const [k, B, ps] of S) for (const path of ps) { const p = await b.newPage({ viewport: { width: 390, height: 844 } }); await p.goto(B + path, { waitUntil: 'networkidle' });
+  const vis = () => p.evaluate(() => [...document.querySelectorAll('a, button, summary')].filter(e => { const bb = e.getBoundingClientRect(); const t = (e.textContent + ' ' + (e.getAttribute('aria-label') || '')).trim(); return /design/i.test(t) && bb.height > 0 && bb.bottom > 0 && bb.top < innerHeight && !e.closest('details:not([open]) > :not(summary)') && !e.closest('footer'); }).map(e => { const bb = e.getBoundingClientRect(); return (e.textContent || e.getAttribute('aria-label')).trim().replace(/\s+/g,' ').slice(0, 20) + '@' + Math.round(bb.top) + (getComputedStyle(e).position === 'fixed' || getComputedStyle(e.parentElement).position === 'fixed' ? ' fixed' : ''); }));
+  await p.evaluate(() => scrollTo(0, (document.documentElement.scrollHeight - innerHeight) / 2)); await p.waitForTimeout(500); const half = await vis();
+  await p.evaluate(() => scrollTo(0, document.documentElement.scrollHeight)); await p.waitForTimeout(500); const end = await vis();
+  out[k + path] = { half, end }; await p.close(); }
+ console.log(JSON.stringify(out, null, 1)); await b.close(); })();
