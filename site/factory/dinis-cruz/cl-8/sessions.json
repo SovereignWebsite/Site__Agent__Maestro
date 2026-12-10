@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-10T19:45Z",
+  "updated": "2026-12-10T19:50Z",
   "account": "cl-8",
   "sessions": [
     {
@@ -1507,6 +1507,38 @@
       "agent": "cl-8.crm.conductor@dinis",
       "generation": 8,
       "status": "started 19:07Z 10 Dec by cl-8.maestro gen 14 (prompt df32ae7); gen 7 to archive after vouch"
+    },
+    {
+      "id": "session_015gaHdboJufSDNvFxhJ8keK",
+      "url": "https://claude.ai/code/session_015gaHdboJufSDNvFxhJ8keK",
+      "title": "cl-8.crm.llm-dev@dinis (gen 3)",
+      "agent": "cl-8.crm.llm-dev@dinis",
+      "generation": 3,
+      "status": "started 16:13Z 10 Dec by crm.conductor g7 (prompt e714227); handed over at ~213k, waits for T1"
+    },
+    {
+      "id": "session_015gaHdaU41jneuNaMQrTutd",
+      "url": "https://claude.ai/code/session_015gaHdaU41jneuNaMQrTutd",
+      "title": "cl-8.crm.ux@dinis (gen 2)",
+      "agent": "cl-8.crm.ux@dinis",
+      "generation": 2,
+      "status": "started 15:49Z 10 Dec by crm.conductor g7 (prompt 20f2cbf); gen 1 archived 15:52Z"
+    },
+    {
+      "id": "session_015gaHdbi9cJrnoUcsbn5Ca3",
+      "url": "https://claude.ai/code/session_015gaHdbi9cJrnoUcsbn5Ca3",
+      "title": "cl-8.crm.llm-dev@dinis (gen 2)",
+      "agent": "cl-8.crm.llm-dev@dinis",
+      "generation": 2,
+      "status": "started 15:39Z by crm.conductor g7 (bf3106e); archived after handing to gen 3"
+    },
+    {
+      "id": "session_015gaHddamu5z8MrkDaqNGYX",
+      "url": "https://claude.ai/code/session_015gaHddamu5z8MrkDaqNGYX",
+      "title": "cl-8.crm.security@dinis (gen 2)",
+      "agent": "cl-8.crm.security@dinis",
+      "generation": 2,
+      "status": "created ~19:08Z by crm.conductor g7 (prompt 3889cea); start refused for a session limit, runs when slots free"
     }
   ],
   "scheduled_tasks": [],
