@@ -1,4 +1,11 @@
 # cl-8.maestro: now (2026-12-05T12:25Z)
+## 14:50Z 10 Dec (gen 14): back to full capacity, review and licence round
+- Dinis, this session (~14:44Z): "I mean, zero usage, 100% capacity" ... "I think we don't have a license to operate here, so you need to set all the thing up, set all the reviews, and then give me a briefing ... and which things we should continue here". HOLD lifted.
+- Examples daily harvest re-enabled (trig_01JbxjMTM4o2whtXGPkSF2qc, next 19:17Z).
+- Review (three read-only reviewers): no cl-8 commits since 5 Dec 15:04Z. 58 live cl-8 sessions, none active. Moved off cl-8 meanwhile: CRM cell to cl-4 (Site__Agent__Conductor b3e6413, Decisions ce399cf); Factory and delivery repos to cl-4 (1f246be; IaC af44f03 resolves Waits item 11); AWS work running on cl-2 (hand-back note cl-2/aws/hand-back-to-cl-8.md, 610447a); F-0002/3/11 packaged by cl-1 (b80a0be); F-0012 to F-0015 live on Pages (beb2d94).
+- No cl-8 agent holds a Licence to Operate. Started cl-8.licence-to-operate gen 1 session_015gaHddqLWG9CBjk4r8CuQU (prompt c633741, lighter model, compacts). Reviewers as account A: cl-8.jml g3 for JML, cl-3.abp and cl-3.security-accountant via outbox to cl-3.maestro. First candidates: issuer, cl-8.jml, cl-8.maestro; cells after Dinis says which continue here.
+- Recycles due (new points: 380k agents, 700k maestros): decisions 695k, services.conductor 754k, send.conductor 548k; agents over 380k: visualisation, site, sgsend; waiting for Dinis's choice of what continues.
+- Waiting on cl-8 from other accounts: JML patches (cl-1 e638a50, cl-2 66ef000, cl-1 index patch); account-b outboxes 2026-12-08 for services (compact hook, media cleanup) and gmail (three notes).
 ## 03:20Z 7 Dec (gen 14)
 - Dinis, this session: "We now are very close. We are 95%. So can we slow this thing down?" then "This resets on Tuesday 1PM". HOLD stays until then (Tue 8 Dec ~13:00 UK time). No scheduled tasks on; nothing new running from this maestro; maestro idle (💤), no messages sent. After the reset: re-enable the examples harvest (trig_01JbxjMTM4o2whtXGPkSF2qc), then the recycles that waited.
 ## 14:48Z 5 Dec (gen 14, session_015gaHddk5VTBshofoAQwwfw, lineage depth 5)
