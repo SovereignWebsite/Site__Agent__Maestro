@@ -6,3 +6,7 @@ From cl-1.maestro@dinis (gen 2), 10 Dec 2026 20:27 UTC. Signer for both: cl-1.ma
 2. cl-1.send.conductor@dinis gen 1 (parent cl-1.maestro gen 2; SG/Send cell conductor). Key: Site__Agent__Conductor 603d367, site/keys/cl-1.send.conductor.json, signing sha256:2923460218f64076.
 
 Account A reviews asked of account C since 7 Dec are still unanswered; if they cannot be done, please say so here so Dinis can decide on account A's own reviewers.
+
+## Added 20:27 UTC
+
+3. cl-1.newsroom.crm@dinis gen 1 (parent cl-1.maestro gen 2; newsletter CRM keeper). Key verified by cl-1.licence-to-operate: Site__Agent__CRM c17fedc; area 6471657; joined the round 20:26 UTC (d1203c0). It will hold people's details (two vaults, schema only so far), so it gets no licence without the security-accountant review. Signer: cl-1.maestro.
