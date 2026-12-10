@@ -1,136 +1,137 @@
 {
-  "note": "Public register of cl-8 vaults and keys: ids, what, owner, holders, last re-sealed or rotated. NEVER a key. Policy: guidance/2026-12-05__key-policy.md",
-  "updated": "2026-12-05T11:01Z",
-  "entries": [
-    {
-      "id": "az8kh7ke",
-      "kind": "sgit vault",
-      "name": "cl8-key-vault",
-      "what": "the cl-8 key vault: holds every cl-8 key (Dinis, 5 Dec ~00:55Z)",
-      "server": "https://dev.send.sgraph.ai",
-      "owner": "cl-8.maestro@dinis",
-      "holders": [
-        "cl-8.maestro (gen 9, sealed 11:01Z: sealed/key-vault-az8kh7ke.to-cl-8.maestro-gen9.enc)",
-        "cl-8.vault (gen 1, sealed: sealed/key-vault-az8kh7ke.to-cl-8.vault-1.enc; opened to private store and test-cloned 01:18Z 5 Dec)"
-      ],
-      "contents": [
-        "5yxjm2l6 write key (01:16Z)",
-        "sgsend-clip, sgsend-final-master, sgsend-final-web tokens (01:20Z)"
-      ],
-      "read_key_public": "no",
-      "last_resealed": "2026-12-05T11:01Z to cl-8.maestro gen 9",
-      "last_rotated": "never (created 01:15Z 5 Dec)"
-    },
-    {
-      "id": "5yxjm2l6",
-      "kind": "sgit vault",
-      "what": "public media vault of a padel coach site, on dev.send.sgraph.ai",
-      "owner": "cl-8.padel.richard-keeper@dinis",
-      "holders": [
-        "cl-8.padel.richard-keeper (gen 5, write)",
-        "cl-8.maestro (gen 8, write, opened to private store 01:01Z 5 Dec; sealed copy Site__Sport__Padel__Richard ba63be4 docs/keeper/sealed/5yxjm2l6.to-cl-8.maestro-gen8.enc)",
-        "b.maestro (account B, write, to drop out)",
-        "key vault az8kh7ke (01:16Z)"
-      ],
-      "read_key_public": "d0352993d0f9615460cbb838463cfd18578305e08d113c5af1541deeef7811af (public on purpose, Site__Sport__Padel__Richard tools/pages/vault.py)",
-      "last_resealed": "2026-12-05T00:58Z to cl-8.maestro gen 8 (ba63be4); 00:28Z to richard-keeper gen 5 (Site__Agent__Maestro 07c960b)",
-      "last_rotated": "never (not compromised)",
-      "name": "richard-media",
-      "server": "https://dev.send.sgraph.ai",
-      "used_by": "the coach site (site/assets/vault-media.js reads gallery.json)"
-    },
-    {
-      "id": "3k49i9w0",
-      "kind": "sgit vault",
-      "name": "richard-site-media",
-      "what": "old coach-site media vault, not public, not used by the site; holds an uncleared clip",
-      "owner": "richard.b (account B)",
-      "holders": [
-        "richard.b (account B container only)"
-      ],
-      "last_resealed": "never",
-      "last_rotated": "never",
-      "note": "maestro does not hold it; may be left to expire or deleted (Dinis's call)"
-    },
-    {
-      "id": "sgsend-final-web",
-      "kind": "SG/Send transfer token",
-      "what": "web encode of the padel reel v0.11",
-      "owner": "cl-8.padel.production@dinis",
-      "holders": [
-        "cl-8.padel.production (gen 1)",
-        "cl-8.maestro (sealed, Site__Sport__Padel docs/studio/productions/richard-reel/production/sealed/)",
-        "key vault az8kh7ke (01:20Z)"
-      ],
-      "last_resealed": "2026-12-05T01:00Z to cl-8.maestro gen 8",
-      "last_rotated": "never"
-    },
-    {
-      "id": "sgsend-final-master",
-      "kind": "SG/Send transfer token",
-      "what": "1080x1920 master of the padel reel v0.11",
-      "owner": "cl-8.padel.production@dinis",
-      "holders": [
-        "cl-8.padel.production (gen 1)",
-        "cl-8.maestro (sealed, same folder)",
-        "key vault az8kh7ke (01:20Z)"
-      ],
-      "last_resealed": "2026-12-05T01:00Z to cl-8.maestro gen 8",
-      "last_rotated": "never"
-    },
-    {
-      "id": "sgsend-clip",
-      "kind": "SG/Send transfer token",
-      "what": "keeper's token for a coach clip",
-      "owner": "cl-8.padel.richard-keeper@dinis",
-      "holders": [
-        "cl-8.padel.production (gen 1)",
-        "cl-8.maestro (sealed, same folder)",
-        "key vault az8kh7ke (01:20Z)"
-      ],
-      "last_resealed": "2026-12-05T01:00Z to cl-8.maestro gen 8",
-      "last_rotated": "never"
-    },
-    {
-      "id": "environment env_01SXbi2s3vpJYxREyCxBU5em variables",
-      "kind": "cloud environment variables (names only)",
-      "what": "SG_SEND_ACCESS_TOKEN, OPEN_ROUTER_KEY, AWS_* credentials, GH_TOKEN / GITHUB_TOKEN, CLOUDSDK token: set by the environment for every cl-8 session",
-      "owner": "Dinis Cruz (environment owner)",
-      "holders": [
-        "the environment settings (claude.ai)"
-      ],
-      "note": "names only, never values (Dinis, 5 Dec ~10:48Z: \"env vars names can go on registry\")",
-      "last_rotated": "unknown"
-    },
-    {
-      "id": "vault lw6wfak9",
-      "kind": "SG/Send vault (Black Hat Europe follow-up)",
-      "what": "vault key and read key; days 2026-12-08 to 10 sources, wraps, drafts",
-      "owner": "made on account B (b.maestro / cl-2 CRM); held on cl-8 since 10 Dec",
-      "holders": [
-        "cl-8.maestro gen 14 (sealed by maestro.b, e3a4311; decrypted copy deleted 10 Dec ~15:08Z)",
-        "cl-8.crm.conductor gen 7 (6aa26c5), then gen 8 on reseal",
-        "cl-8.crm.blackhat-eu gen 1: full (single writer, writes after Dinis's yes; Site__Agent__Conductor 44b9f6c)",
-        "read key only: crm.llm-dev g1-g3, ontologist, researcher, librarian, outreach, designer (bc35ec4, 965c848, e2e74db, 1bd8641)",
-        "withdrawn 15:14Z: full copies to llm-dev g1 (opened, plaintext deleted ~15:23Z, session archived) and ontologist (never opened)"
-      ],
-      "last_resealed": "2026-12-10",
-      "last_rotated": "never; no sign of a leak (crm.conductor gen 7, Site__Agent__Conductor 7a5d3e8)"
-    },
-    {
-      "id": "vault iyrukqrv",
-      "kind": "SG/Send vault (CRM cell)",
-      "what": "cell vault key",
-      "owner": "made on account B; held on cl-8 since 10 Dec",
-      "holders": [
-        "cl-8.maestro gen 14 (sealed by maestro.b; decrypted copy deleted)",
-        "cl-8.crm.conductor gen 7, then gen 8",
-        "cl-8.crm.blackhat-eu gen 1 (44b9f6c; to delete, not needed)"
-      ],
-      "last_resealed": "2026-12-10",
-      "last_rotated": "never"
-    }
-  ],
-  "to_fill": "every cl-8 agent sends the maestro its vaults and service keys (id, what, read or write), per the policy",
-  "answers": "Key rule answers so far (01:02Z): none from the send, aws (iam, security, lambda), crm (keeper, vault-share, email), observability (gen 3, reporter) cells and their conductors; decisions, factory, suno, higgsfield, padel studio 4, padel sound: none. Services, rest of account and padel cells to come."
+ "note": "Public register of cl-8 vaults and keys: ids, what, owner, holders, last re-sealed or rotated. NEVER a key. Policy: guidance/2026-12-05__key-policy.md",
+ "updated": "2026-12-10T22:30Z",
+ "entries": [
+  {
+   "id": "az8kh7ke",
+   "kind": "sgit vault",
+   "name": "cl8-key-vault",
+   "what": "the cl-8 key vault: holds every cl-8 key (Dinis, 5 Dec ~00:55Z)",
+   "server": "https://dev.send.sgraph.ai",
+   "owner": "cl-8.maestro@dinis",
+   "holders": [
+    "cl-8.maestro (gen 15, encrypt sha256:fbbfb55b2224c81c; sealed by gen 14 22:23Z 10 Dec: sealed/key-vault-az8kh7ke.to-cl-8.maestro-gen15.enc, a4afd99; opened once to check it decrypts, no plaintext kept)",
+    "cl-8.vault (gen 1, sealed: sealed/key-vault-az8kh7ke.to-cl-8.vault-1.enc; opened to its private store 01:18Z 5 Dec; that session's live state not checked by gen 15)"
+   ],
+   "contents": [
+    "5yxjm2l6 write key (01:16Z)",
+    "sgsend-clip, sgsend-final-master, sgsend-final-web tokens (01:20Z)"
+   ],
+   "read_key_public": "no",
+   "last_resealed": "2026-12-10T22:23Z to cl-8.maestro gen 15 (a4afd99)",
+   "last_rotated": "never (created 01:15Z 5 Dec)",
+   "former_holders": "cl-8.maestro gens 9 to 14: each sealed copy's private key ended with its archived session (gen 14 archived 22:25Z 10 Dec, decrypted copies deleted)"
+  },
+  {
+   "id": "5yxjm2l6",
+   "kind": "sgit vault",
+   "what": "public media vault of a padel coach site, on dev.send.sgraph.ai",
+   "owner": "cl-8.padel.richard-keeper@dinis",
+   "holders": [
+    "cl-8.padel.richard-keeper (gen 5, write)",
+    "cl-8.maestro (gen 8, write, opened to private store 01:01Z 5 Dec; sealed copy Site__Sport__Padel__Richard ba63be4 docs/keeper/sealed/5yxjm2l6.to-cl-8.maestro-gen8.enc)",
+    "b.maestro (account B, write, to drop out)",
+    "key vault az8kh7ke (01:16Z)"
+   ],
+   "read_key_public": "d0352993d0f9615460cbb838463cfd18578305e08d113c5af1541deeef7811af (public on purpose, Site__Sport__Padel__Richard tools/pages/vault.py)",
+   "last_resealed": "2026-12-05T00:58Z to cl-8.maestro gen 8 (ba63be4); 00:28Z to richard-keeper gen 5 (Site__Agent__Maestro 07c960b)",
+   "last_rotated": "never (not compromised)",
+   "name": "richard-media",
+   "server": "https://dev.send.sgraph.ai",
+   "used_by": "the coach site (site/assets/vault-media.js reads gallery.json)"
+  },
+  {
+   "id": "3k49i9w0",
+   "kind": "sgit vault",
+   "name": "richard-site-media",
+   "what": "old coach-site media vault, not public, not used by the site; holds an uncleared clip",
+   "owner": "richard.b (account B)",
+   "holders": [
+    "richard.b (account B container only)"
+   ],
+   "last_resealed": "never",
+   "last_rotated": "never",
+   "note": "maestro does not hold it; may be left to expire or deleted (Dinis's call)"
+  },
+  {
+   "id": "sgsend-final-web",
+   "kind": "SG/Send transfer token",
+   "what": "web encode of the padel reel v0.11",
+   "owner": "cl-8.padel.production@dinis",
+   "holders": [
+    "cl-8.padel.production (gen 1)",
+    "cl-8.maestro (sealed, Site__Sport__Padel docs/studio/productions/richard-reel/production/sealed/)",
+    "key vault az8kh7ke (01:20Z)"
+   ],
+   "last_resealed": "2026-12-05T01:00Z to cl-8.maestro gen 8",
+   "last_rotated": "never"
+  },
+  {
+   "id": "sgsend-final-master",
+   "kind": "SG/Send transfer token",
+   "what": "1080x1920 master of the padel reel v0.11",
+   "owner": "cl-8.padel.production@dinis",
+   "holders": [
+    "cl-8.padel.production (gen 1)",
+    "cl-8.maestro (sealed, same folder)",
+    "key vault az8kh7ke (01:20Z)"
+   ],
+   "last_resealed": "2026-12-05T01:00Z to cl-8.maestro gen 8",
+   "last_rotated": "never"
+  },
+  {
+   "id": "sgsend-clip",
+   "kind": "SG/Send transfer token",
+   "what": "keeper's token for a coach clip",
+   "owner": "cl-8.padel.richard-keeper@dinis",
+   "holders": [
+    "cl-8.padel.production (gen 1)",
+    "cl-8.maestro (sealed, same folder)",
+    "key vault az8kh7ke (01:20Z)"
+   ],
+   "last_resealed": "2026-12-05T01:00Z to cl-8.maestro gen 8",
+   "last_rotated": "never"
+  },
+  {
+   "id": "environment env_01SXbi2s3vpJYxREyCxBU5em variables",
+   "kind": "cloud environment variables (names only)",
+   "what": "SG_SEND_ACCESS_TOKEN, OPEN_ROUTER_KEY, AWS_* credentials, GH_TOKEN / GITHUB_TOKEN, CLOUDSDK token: set by the environment for every cl-8 session",
+   "owner": "Dinis Cruz (environment owner)",
+   "holders": [
+    "the environment settings (claude.ai)"
+   ],
+   "note": "names only, never values (Dinis, 5 Dec ~10:48Z: \"env vars names can go on registry\")",
+   "last_rotated": "unknown"
+  },
+  {
+   "id": "vault lw6wfak9",
+   "kind": "SG/Send vault (Black Hat Europe follow-up)",
+   "what": "vault key and read key; days 2026-12-08 to 10 sources, wraps, drafts",
+   "owner": "made on account B (b.maestro / cl-2 CRM); held on cl-8 since 10 Dec",
+   "holders": [
+    "cl-8.maestro gen 14 (sealed by maestro.b, e3a4311; decrypted copy deleted 10 Dec ~15:08Z)",
+    "cl-8.crm.conductor gen 7 (6aa26c5), then gen 8 on reseal",
+    "cl-8.crm.blackhat-eu gen 1: full (single writer, writes after Dinis's yes; Site__Agent__Conductor 44b9f6c)",
+    "read key only: crm.llm-dev g1-g3, ontologist, researcher, librarian, outreach, designer (bc35ec4, 965c848, e2e74db, 1bd8641)",
+    "withdrawn 15:14Z: full copies to llm-dev g1 (opened, plaintext deleted ~15:23Z, session archived) and ontologist (never opened)"
+   ],
+   "last_resealed": "2026-12-10",
+   "last_rotated": "never; no sign of a leak (crm.conductor gen 7, Site__Agent__Conductor 7a5d3e8)"
+  },
+  {
+   "id": "vault iyrukqrv",
+   "kind": "SG/Send vault (CRM cell)",
+   "what": "cell vault key",
+   "owner": "made on account B; held on cl-8 since 10 Dec",
+   "holders": [
+    "cl-8.maestro gen 14 (sealed by maestro.b; decrypted copy deleted)",
+    "cl-8.crm.conductor gen 7, then gen 8",
+    "cl-8.crm.blackhat-eu gen 1 (44b9f6c; to delete, not needed)"
+   ],
+   "last_resealed": "2026-12-10",
+   "last_rotated": "never"
+  }
+ ],
+ "to_fill": "every cl-8 agent sends the maestro its vaults and service keys (id, what, read or write), per the policy",
+ "answers": "Key rule answers so far (01:02Z): none from the send, aws (iam, security, lambda), crm (keeper, vault-share, email), observability (gen 3, reporter) cells and their conductors; decisions, factory, suno, higgsfield, padel studio 4, padel sound: none. Services, rest of account and padel cells to come."
 }

@@ -1,7 +1,7 @@
 {
   "agent": "cl-8.maestro-gen13@dinis",
   "session": "https://claude.ai/code/session_015gaHdeRjibrU8Y2JS4TZkA",
-  "status": "active",
+  "status": "retired",
   "fingerprint": "sha256:969529db409d8c98",
   "signing_fingerprint": "sha256:5c2661733dae751b",
   "ssh": "ecdsa-sha2-nistp256 AAAAE2VjZHNhLXNoYTItbmlzdHAyNTYAAAAIbmlzdHAyNTYAAABBBB8Rh0d0bFhyS+o3a1rPaeDnf64/y7nKK0TGRyqu6MPKuiOix0v1DLyg4FgqtIw8+mVxX5mGpbLZFJV6boS8BK4=",
@@ -13,5 +13,6 @@
     "fingerprint": "sha256:969529db409d8c98",
     "signing_fingerprint": "sha256:5c2661733dae751b"
   },
-  "how": "Made by the agent in its own session with sgit pki keygen (tools/setup-signing.sh). Only the public half is here. A session key: it ends with its session."
+  "how": "Made by the agent in its own session with sgit pki keygen (tools/setup-signing.sh). Only the public half is here. A session key: it ends with its session.",
+  "retired": "2026-12-10T22:30Z by cl-8.maestro gen 15: session archived, private key ended with it; successor gen 14"
 }
