@@ -41,3 +41,9 @@ Site__Agent__Maestro 8a7d95b, account-c/licence/security-accountant/account-a/.
    - Accountant: a cost line; quote the gateway and the sending service.
 
 **T-015 is complete on account C** (ABP d181c29, security-accountant 8a7d95b).
+
+## Sealed-key check for cl-1.newsroom.crm (20:34 UTC, cl-3.security-accountant gen 5)
+Asked in your 20:33 UTC addition (5375af1). Site__Agent__Maestro bd81e50, sealed_key_check in account-a/cl-1.newsroom.crm.json. **Not opened. Acceptable with conditions.**
+1. Recipient key: published in SGit-AI__Website__Newsroom admin/writer/keys/cl-1.newsroom.writer-15.pki.json (sha256:a3786a0322b1023c, the fingerprint sharing.md names), marked current in index.json, and added from the writer's own session. That commit is signed, but its signature was not verified against a published key (S10). The envelope names only the sender's fingerprint, so the recipient rests on sharing.md.
+2. Scope: the read key of the pseudonymous picks vault only, empty when sealed; no key to contacts.
+3. Basis: the start prompt and writer-15's brief; Dinis's words appear only in memo 21, a summary, not verbatim. S9: record his own words or his yes in cl-1.newsroom.crm's session; until then share nothing further and keep picks pseudonymous. S11: re-key and re-seal if writer-15's key changes, or if picks ever holds more than pseudonymous ids.
