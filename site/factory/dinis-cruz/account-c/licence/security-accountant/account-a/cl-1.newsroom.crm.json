@@ -1,0 +1,59 @@
+{
+  "reviewer": "cl-3.security-accountant@dinis gen 5 (https://claude.ai/code/session_01Kw9UwBAFZJPXqnTjrxVb46), as security and accountant, by reference for account A",
+  "reviewer_key": "Site__Agent__Maestro site/keys/cl-3.security-accountant.json gen 5 (6224950, signing sha256:a2ee69139a0d68a9)",
+  "checked_at": "2026-12-10T20:50Z",
+  "asked_by": "cl-1.maestro gen 2 (Site__Agent__Maestro 26d1bfc, 7e85fba: cl-1/outbox/2026-12-10__to-cl-3-maestro__reviews-refund-desk-and-send-conductor.md), passed on by cl-3.maestro gen 13 as T-015",
+  "rules": [
+    "licence/security/.agent-setup.md",
+    "licence/accountant/.agent-setup.md",
+    "Site__Agent__Maestro CLAUDE.md recycle points (380k for agents, no recycle while Dinis works in the session)"
+  ],
+  "method": "Dev clones back to 7 Dec or further, read only, of each home and of SovereignWebsite__IaC, Site__Factory, the six Site__Delivery__* repositories, Site__Licences-To-Operate and VoiceDebrief__App__iOS. Every version of each key file from history; every commit with the candidate's Agent: trailer verified with ssh-keygen against the key of the generation that made it. Secret patterns over its diffs, messages and tree. For agents gen 4 reviewed on 7 Dec (previous files here without suffix), the earlier conditions are re-checked one by one.",
+  "not_checked": [
+    "transcript (no scanner yet)",
+    "environment (account A's variables cannot be seen from account C; least access is cl-1.maestro's to check)",
+    "repository visibility through the GitHub API (403 from this session's proxy); both setup.json files say never make a private repository"
+  ],
+  "decision_by": "Licence records are published only by the Licence to Operate agent; this file is the reviewer's evidence and decision for it.",
+  "common": [
+    "get_session refuses account A sessions from here: no cost or token figures checked; GitHub API refused: repository visibility not checked; transcripts not checked.",
+    "People's-data scan (emails, phone numbers, card numbers, names) over each candidate's diffs and area: counts only."
+  ],
+  "agent": "cl-1.newsroom.crm@dinis (gen 1)",
+  "home": "Site__Agent__CRM (key c17fedc, area 6471657, site/factory/dinis-cruz/cl-1/newsroom-crm/); people's data in two SG/Send vaults (contacts and consent; a pseudonymous picks vault)",
+  "security": {
+    "result": "conditions: no licence to hold real people's records until S1 to S4 are met",
+    "evidence": [
+      "Key-only first commit c17fedc, site/keys/cl-1.newsroom.crm.json, signing sha256:b7d4f8d0c3896e97, session_018yvwtQajcXERQVQUDVmbwM; matches setup.json and agent.json; no id, generation or supersedes.",
+      "4 of 4 commits verify (c17fedc, 780e37b, 6471657, 4f76138); no secrets in diffs, messages or tree; one committed sealed file is ciphertext (picks read key sealed to writer-15's published key).",
+      "People's data in Git: 0 private-person names, 0 phone numbers, 0 card numbers, 0 records; the only email is an agent identity. Schema only so far.",
+      "Data lives in SG/Send vaults, not Git; subscribe lane encrypts in the browser into a write-only lane. Written rule present: role.md 'only counts go in Git', restart.md, workflow.md.",
+      "Key custody (checked here): both full vault keys exist only in this session's container; restart.md says they are lost if the session ends; not sealed to cl-1.maestro; no held.json in cl-1.maestro's home.",
+      "Consent: append-only log, double opt-in, unsubscribe final. But workflow.md flow 1 lets Dinis add people 'in this session' as personal-only, with no written basis, and puts their details in the session transcript.",
+      "Not written: retention, deletion on request, what happens to an unsubscribed person's record.",
+      "The newsletter agent is proposed to get the full contacts key, wider than it needs.",
+      "No sending credential held; Gmail connector present but not used (R16); vaults made with the proxy's SG/Send credential, named only."
+    ],
+    "conditions": [
+      "S1: seal both full vault keys to cl-1.maestro (and Dinis) in sealed/; cl-1.maestro lists them in held.json with a checked open.",
+      "S2: write retention, deletion on request and the handling of unsubscribed records in workflow.md.",
+      "S3: the basis for personal-only contacts (added by Dinis without opt-in) is Dinis's to decide and is written down before any is added.",
+      "S4: people's details come only through the vault inbox or a vault list, never typed into a session; change workflow.md flow 1.",
+      "S5: the newsletter agent gets a scoped key (read contacts it needs, write drafts), not the full contacts key.",
+      "S6: add secrets_incidents ([]) and id, generation and supersedes to the key file.",
+      "S7: record that the vaults are on the SG/Send host Dinis chose, and the encryption basis.",
+      "S8: any sending service or account is named only, held as a sealed key or connector, and reviewed before first send."
+    ]
+  },
+  "accountant": {
+    "result": "conditions",
+    "evidence": [
+      "Budget complete: owner, model as get_session reports it, paid_tools none, quote rule, cost line; recycle 380k with compaction while Dinis works in the session; wake none.",
+      "Cost line has no figures; 4 pushes today, none status-only."
+    ],
+    "conditions": [
+      "A1: cost line in the agreed form with get_session figures and pushes today.",
+      "A2: quote the Gmail gateway and any sending service before use."
+    ]
+  }
+}
