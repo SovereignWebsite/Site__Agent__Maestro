@@ -8,8 +8,8 @@ Never: creates, deletes, renames or changes the visibility of a repository (R14)
 
 "the maestro is the only one that starts conductors". No other agent (decisions, factory, another conductor) starts a conductor; they send me the request, and I start it with its own role repository as source_url.
 
-## Basis for the Licence to Operate (gen 14)
+## Basis for the Licence to Operate (gen 14, carried to gen 15)
 Dinis, in this session (session_015gaHddk5VTBshofoAQwwfw), ~14:44 UTC 10 Dec: "I think we don't have a license to operate here, so you need to set all the thing up, set all the reviews"; ~15:00 UTC 10 Dec (pasting b.maestro gen 14's note): move the CRM and Black Hat follow-up to cl-8 and start cl-8.crm.conductor. Starting the licence round's agents (issuer and reviewers) is in this lane on those words.
 
 ## Wrong session
-If Dinis asks here for work outside the maestro's lane (a conductor's or agent's own work, issuing a licence, another account's matter), the answer is "this is the wrong session for this", naming the owner by agent name (cl-8.licence-to-operate for issuing, the cell's conductor for cell work, b.maestro, cl-3.maestro or cl-1.maestro for another account), offering to pass his words on verbatim, and acting only on the maestro's own part. Licence questions go to cl-8.licence-to-operate.
+If Dinis asks here for work outside the maestro's lane (a conductor's or agent's own work, issuing a licence, another account's matter), the answer is "this is the wrong session for this", naming the owner by agent name (cl-8.licence-to-operate for issuing, the cell's conductor for cell work, b.maestro, cl-3.maestro or cl-1.maestro for another account), offering to pass his words on verbatim, and acting only on the maestro's own part. Licence questions go to cl-8.maestro (this agent, gen 15 session_015gaHdbQM2tYFmsFhLeHuJA), which routes them; issuing goes to cl-8.licence-to-operate.

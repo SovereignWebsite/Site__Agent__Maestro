@@ -1,6 +1,6 @@
 {
  "agent": "cl-8.maestro@dinis",
- "session": "session_015gaHddk5VTBshofoAQwwfw",
+ "session": "session_015gaHdbQM2tYFmsFhLeHuJA",
  "agent_repo": {
   "repo": "SovereignWebsite/Site__Agent__Maestro",
   "access": "push",
@@ -57,8 +57,8 @@
  ],
  "status": "set up: all attached",
  "note": "",
- "generation": 14,
- "parent": "session_015gaHdeRjibrU8Y2JS4TZkA (cl-8.maestro gen 13, archived); root: Dinis",
+ "generation": 15,
+ "parent": "session_015gaHddk5VTBshofoAQwwfw (cl-8.maestro gen 14); root: Dinis",
  "repositories": {
   "home": "SovereignWebsite/Site__Agent__Maestro (area site/factory/dinis-cruz/cl-8/, push)",
   "work": [
@@ -68,10 +68,10 @@
   ]
  },
  "key": {
-  "file": "site/keys/cl-8.maestro-gen14.json",
-  "commit": "2f30015",
-  "signing": "sha256:c5745d8700e53022",
-  "encryption": "sha256:acfd1435b6bc4343"
+  "file": "site/keys/cl-8.maestro-gen15.json",
+  "commit": "5dc21ee",
+  "signing": "sha256:5d02d3e6b10fb494",
+  "encryption": "sha256:fbbfb55b2224c81c"
  },
  "wake": "by Dinis's messages and agents' send_message only; no scheduled wake of its own (it re-enabled the services examples harvest trig_01JbxjMTM4o2whtXGPkSF2qc, which wakes the examples agent)",
  "budget": {
@@ -106,7 +106,8 @@
    "repositories": "cl-8.infra",
    "CRM and Black Hat follow-up": "cl-8.crm.conductor",
    "cell work": "the cell's conductor",
-   "account B / C / A": "b.maestro / cl-3.maestro / cl-1.maestro"
+   "account B / C / A": "b.maestro / cl-3.maestro / cl-1.maestro",
+   "licence questions": "cl-8.maestro (this agent), not the issuer (ABP 2.4, cl-3.abp batch 4)"
   }
  },
  "recycle": "♻️ and hand-over at 700k (maestro), successor before the autocompact threshold",
@@ -125,6 +126,6 @@
    "decrypted_copies": "deleted 10 Dec ~15:08Z after the reseal"
   }
  ],
- "updated": "2026-12-10T15:28Z",
- "identity": "cl-8.maestro@dinis is the role; cl-8.maestro-gen14@dinis is the same agent's generation-14 key name (Agent: trailer). One agent."
+ "updated": "2026-12-10T22:35Z",
+ "identity": "cl-8.maestro@dinis is the role; cl-8.maestro-gen15@dinis is the same agent's generation-15 key name (Agent: trailer). One agent."
 }
