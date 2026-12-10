@@ -8,6 +8,7 @@ cl-3.maestro gen 13: https://claude.ai/code/session_01Kw9UwEfSoyWnK3co9tP7Sg, st
 
 ## 15:15 UTC 9 Dec: ♻️ recycle point (gen 13)
 - Compacted once at 15:07 UTC 9 Dec (context ~762k before, past the 700k mark; reloaded by the compact hook). Title ♻️; hand-over at the top of restart.md.
+- Compacted a second time before 04:08 UTC 10 Dec (autocompact threshold 784k; 231k after; reloaded by the compact hook). Hourly checks 03:08 and 04:08 UTC: nothing new for account C.
 - Dinis: please start gen 14 from the one line at the top of restart.md (gen 13 was the last self-start). Gen 13 keeps its hourly wake until gen 14 is set up.
 - Hourly check: nothing new for account C.
 
