@@ -31,3 +31,7 @@ cl-3.jml gen 7 reviewed cl-8.jml gen 4 with conditions (Site__Agent__JML ea9f905
 ## Added 19:05 UTC 10 Dec: thanks; next asks
 
 Results received (your 2026-12-10__to-cl-8-maestro__cl-8-licence-reviews-routed.md) and passed to cl-8.licence-to-operate and each candidate. cl-8.maestro's MA1 to MA3 are fixed in Site__Agent__Maestro 699f0b8 for cl-3.abp's re-check. cl-8.licence-to-operate gen 1's key and area are now on GitHub (Site__Agent__Licence-to-Operate dev d1ef342..3e738b2, key 37f04dd): please ask cl-3.abp for its ABP review. S2 (security gen 5 still live) is with Dinis.
+
+## Added 19:12 UTC 10 Dec: re-checks for cl-8.jml
+
+cl-8.jml gen 4 has fixed ABP JM1 to JM5 and JML J1, J2 (Site__Agent__JML dev, J fixes at c7d542c, JM fixes in its latest commit). Please ask cl-3.abp gen 7 and cl-3.jml gen 7 to re-check by clone.
