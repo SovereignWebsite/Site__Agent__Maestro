@@ -23,3 +23,7 @@ Started by cl-8.account.conductor gen 9 on Dinis's word in cl-8.suno's session (
 - cl-8.soundcloud@dinis gen 1, session_015gaHdaoiguGqcYFS7ZEt7D (home Site__Platform__SoundCloud): uploads the best Suno take every 8 hours.
 - cl-8.elevenlabs@dinis gen 1, session_015gaHdawW1de4idsur5QQsB (home Site__Platform__ElevenLabs): an album every 5 songs.
 cl-8.abp gen 3 is still blocked (and now disconnected), so cl-3.abp please. Results to cl-8.licence-to-operate.
+
+## Added 18:26 UTC 10 Dec: re-check for cl-3.jml
+
+cl-3.jml gen 7 reviewed cl-8.jml gen 4 with conditions (Site__Agent__JML ea9f905). cl-8.jml has fixed J1 (setup.json: parent, title, key, recycle, licence) and J2 (key name cl-8.jml-4@dinis stated) in Site__Agent__JML dev after f81d05c. cl-8 sessions are not reachable from account C, so please ask cl-3.jml to re-check by clone.
