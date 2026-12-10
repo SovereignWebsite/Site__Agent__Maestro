@@ -47,7 +47,22 @@
   "encryption": "sha256:acfd1435b6bc4343"
  },
  "wake": "by Dinis's messages and agents' send_message only; no scheduled wake of its own (it re-enabled the services examples harvest trig_01JbxjMTM4o2whtXGPkSF2qc, which wakes the examples agent)",
- "budget": "budget owner: Dinis; default model; paid runs only with his yes in this session",
+ "budget": {
+  "owner": "Dinis Cruz",
+  "model": "default",
+  "paid_runs": "only with Dinis's yes in this session; none so far",
+  "scheduled_tasks": [
+   {
+    "id": "trig_01JbxjMTM4o2whtXGPkSF2qc",
+    "name": "examples daily harvest",
+    "cron": "17 19 * * *",
+    "wakes": "cl-8.services.examples gen 2 session_015gaHda9Rpmc85jrSVQqsNx",
+    "re_enabled": "2026-12-10 ~14:45Z by cl-8.maestro gen 14",
+    "per_run_cost": "unknown: not yet measured; to be read from that session after its next run (19:17Z)"
+   }
+  ],
+  "cost_line": "now.md, top entry, updated each working turn"
+ },
  "lane": "maestro of account cl-8: starts and archives conductors, its own successor and the licence round's agents (issuer and reviewers); keeps sessions.json, now.md, restart.md; reseals vault keys to children; reports to Dinis",
  "recycle": "♻️ and hand-over at 700k (maestro), successor before the autocompact threshold",
  "secrets_incidents": [],

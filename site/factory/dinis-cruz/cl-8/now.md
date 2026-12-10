@@ -1,4 +1,6 @@
 # cl-8.maestro: now (2026-12-05T12:25Z)
+## 15:20Z 10 Dec (gen 14): cost line
+- Cost (get_session usage, this session since 5 Dec): ~US$18.17, context ~349k tokens at ~15:17Z. Examples harvest per-run cost: unknown, read after its 19:17Z run. Accountant review conditions (Site__Agent__Accountant 6d9e846) addressed here.
 ## 15:15Z 10 Dec (gen 14): licence reviewers and more CRM cells
 - Dinis in crm.conductor gen 7's session (~15:09Z, relayed): Black Hat follow-up first, CRM built on it; vault-key moves across accounts to become a standard route; per-memo debriefs readable in CRM web and app; researchers, ontology, librarian, designer, outreach; every agent signed off by ABP, accountant, security, JML, then the licence agent; an agile cell agent with an org chart. crm.conductor started researcher, ontologist, librarian, designer, outreach, cell (gen 1, a115d2b).
 - Started licence reviewers (prompt 3a7ac6f, lighter model): jml g4 session_015gaHddDPY7Hj8NUaJLXp8Y, abp g3 session_015gaHdegAdq9ovmRr1zZcLc, security g6 session_015gaHdcmssPiGHn7Ky1YQHM, accountant g3 session_015gaHdeEZWfjN6rkoyfY4m4. Predecessors (jml g3, abp g2, security g5, accountant g2) vouch, then I archive.
