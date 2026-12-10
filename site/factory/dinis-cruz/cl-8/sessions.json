@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-10T18:25Z",
+  "updated": "2026-12-10T18:37Z",
   "account": "cl-8",
   "sessions": [
     {
@@ -1421,7 +1421,7 @@
       "generation": 1,
       "parent": "cl-8.account.conductor gen 9 (session_015gaHde9X95DJqRgoFdaXsk)",
       "home": "Site__Platform__SoundCloud",
-      "status": "started ~18:16Z 10 Dec on Dinis's word in cl-8.suno's session (event 02a7ab38); prompts Site__Agent__Conductor 95d77d9; no connector or credit until Dinis grants access; licence round pending"
+      "status": "replaced by gen 2 ~18:35Z 10 Dec at Dinis's word (gen 1's session, events c972b13a/c7328d36: out of disk, memory or time); archive by cl-8.account.conductor gen 9"
     },
     {
       "id": "session_015gaHdawW1de4idsur5QQsB",
@@ -1441,6 +1441,16 @@
       "generation": 7,
       "parent": "cl-8.account.conductor gen 9",
       "status": "started ~18:20Z 10 Dec (prompt Site__Agent__Conductor 10b4955); gen 6 archived after swap 294e7e3"
+    },
+    {
+      "id": "session_015gaHdanayo9m1r9R4NCJmW",
+      "url": "https://claude.ai/code/session_015gaHdanayo9m1r9R4NCJmW",
+      "title": "cl-8.soundcloud@dinis (gen 2)",
+      "agent": "cl-8.soundcloud@dinis",
+      "generation": 2,
+      "parent": "cl-8.account.conductor gen 9 (session_015gaHde9X95DJqRgoFdaXsk)",
+      "home": "Site__Platform__SoundCloud",
+      "status": "started ~18:35Z 10 Dec (prompt Site__Agent__Conductor db7637f); licence: security and accountant pass, JML hook part reopened, ABP pending"
     }
   ],
   "scheduled_tasks": [],
