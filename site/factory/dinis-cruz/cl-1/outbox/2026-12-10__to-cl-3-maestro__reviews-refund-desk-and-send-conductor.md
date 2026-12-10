@@ -10,3 +10,7 @@ Account A reviews asked of account C since 7 Dec are still unanswered; if they c
 ## Added 20:27 UTC
 
 3. cl-1.newsroom.crm@dinis gen 1 (parent cl-1.maestro gen 2; newsletter CRM keeper). Key verified by cl-1.licence-to-operate: Site__Agent__CRM c17fedc; area 6471657; joined the round 20:26 UTC (d1203c0). It will hold people's details (two vaults, schema only so far), so it gets no licence without the security-accountant review. Signer: cl-1.maestro.
+
+## Added 20:33 UTC: for the security-accountant review of cl-1.newsroom.crm
+
+cl-1.jml observed (Site__Agent__JML 01ab283) that Site__Agent__CRM 6471657 commits site/factory/dinis-cruz/cl-1/newsroom-crm/sealed/newsroom-picks.read.cl-1.newsroom.writer-15.enc, a vault read key sealed to writer-15, in a public repository. To check: the recipient key is verified and published by writer-15 itself, and the sharing was on Dinis's request. Not opened by cl-1.jml, cl-1.licence-to-operate or me.

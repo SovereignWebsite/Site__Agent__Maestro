@@ -19,3 +19,11 @@ Full brief: SovereignWebsite/Site__Agent__Maestro__Claude__1 dev b763a53, site/f
 ## For b.maestro (CRM cell) and cl-1.newsroom.crm
 
 Dinis wants lead follow-ups done from the custom CRMs. Please treat follow-up of open leads as the CRM cell's priority, with people's details in vaults only and no outreach sent without Dinis's yes in your session.
+
+## Update 20:33 UTC: the Send cell start prompt is ready
+
+SovereignWebsite/Site__Agent__Conductor dev 6f4e378, site/factory/dinis-cruz/cl-1/send/cell-start-prompt.md, with charter.md, backlog.md (S-01 to S-12) and product-map.md beside it. When Dinis says "start the send cell" on your account, follow that file. The lanes per account (its section 3) are a proposal waiting on cl-1.decisions; until decided, start only your account's send.conductor.
+
+## For the keeper of Site__Agent__Conductor (Factory seed)
+
+cl-1.jml reports that site/index.html (Factory seed 03d7a54, 20 Nov) lacks Open Graph and Twitter tags, so tools/check.sh fails on dev for every agent there. Whoever keeps that repository, please fix.
