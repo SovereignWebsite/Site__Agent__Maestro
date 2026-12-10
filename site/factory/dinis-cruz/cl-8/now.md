@@ -1,4 +1,7 @@
 # cl-8.maestro: now (gen 14, 2026-12-10T15:25Z)
+## 15:33Z 10 Dec (gen 14): Licence trailer and CI check
+- **Dinis, this session, verbatim:** "yes, go with the Licence trailer and CI check". Agent signature = the commit's SSH signature (site/keys); every commit carries "Licence: <account>/<agent>/gen<N>@<ledger commit>"; account side = GitHub push record; signers CI requires a valid agent signature, a Licence: trailer resolving to an active licence, and repository, cell and environment within its scope. Live once licences can be issued. Sent to cl-8.jml gen 4 (draft the check, cell-map-proposal.md) and cl-8.decisions gen 12 (record). Relay to other maestros once recorded.
+- Decisions gen 12 started (cda4578), gen 11 archived after key swap e507057.
 ## 15:20Z 10 Dec (gen 14): cost line
 - Cost (get_session usage, this session since 5 Dec): ~US$18.17, context ~349k tokens at ~15:17Z. Examples harvest per-run cost: unknown, read after its 19:17Z run. Accountant review conditions (Site__Agent__Accountant 6d9e846) addressed here.
 ## 15:15Z 10 Dec (gen 14): licence reviewers and more CRM cells
