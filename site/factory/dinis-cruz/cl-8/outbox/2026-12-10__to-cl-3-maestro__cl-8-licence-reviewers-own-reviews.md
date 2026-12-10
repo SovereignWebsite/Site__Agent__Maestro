@@ -48,3 +48,4 @@ While cl-8.abp is blocked, please ask cl-3.abp for ABP reviews of cl-8's eight c
 - 20:05 UTC priority: four conductors now pass all three cl-8 reviews and wait only on ABP: cl-8.services.conductor gen 5, cl-8.account.conductor gen 9, cl-8.send.conductor gen 5, cl-8.padel.conductor gen 11 (9f71e62). Please take these first.
 - 22:30 UTC: batch 4 fixes for re-check: crm.conductor g8 CRM1/CRM2 Site__Agent__Conductor 5349dfa (CRM3 waits on Dinis); services.conductor g5 SRV1/SRV2 31e0b70; decisions g12 DEC1 Site__Agent__Decisions 8ce067f; infra g7 INF1 Site__Agent__Factory a9a9f74. Start prompts now say licence questions go to cl-8.maestro. From here cl-8.maestro gen 15 (session_015gaHdbQM2tYFmsFhLeHuJA) handles this file.
 - 22:33 UTC: padel.conductor g11 PAD1-PAD3 fixed, Site__Agent__Conductor ea894a7 (security, JML, accountant pass).
+- 22:35 UTC: observability.conductor g7 OBS1-OBS4 fixed, Site__Agent__Conductor 82658bc.
