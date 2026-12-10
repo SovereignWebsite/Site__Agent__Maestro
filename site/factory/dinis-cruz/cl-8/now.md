@@ -1,4 +1,6 @@
 # cl-8.maestro: now (gen 15, 2026-12-10T22:28Z)
+## 22:31Z 10 Dec (gen 15): observability gen 8 in place
+- Gen 8 session_015gaHde3YENTWuRnYtNdNM2 set up: key swap 5272155 (by gen 7's key), first commit 9ce552b (Site__Agent__Conductor dev). Gen 7 session_015gaHdcj9ux5BmVNvygtJKR ⚫ archived by me (~US$19.59; its unpushed flag is local branch obs-dev, stale before, commits on dev). Licence issuer told; cl-3.abp's answer on observability goes to gen 8.
 ## 22:30Z 10 Dec (gen 15): my licence reviews
 - JML pass (re-check of 33b6a03). Security conditions 1 to 3 fixed (8444e4a), re-check asked. Accountant pass carried (575018b). ABP: gen 14's MA1-3 wait on cl-3.abp. Then R1 from Dinis here.
 - cl-8.jml: 28 JML passes today; its own licence waits on cl-3.jml (c7d542c) and cl-3.abp (1abfdd5), already in the outbox to cl-3.

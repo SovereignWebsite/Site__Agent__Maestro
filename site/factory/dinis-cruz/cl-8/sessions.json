@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-10T22:30Z",
+  "updated": "2026-12-10T22:31Z",
   "account": "cl-8",
   "sessions": [
     {
@@ -1483,7 +1483,8 @@
       "title": "cl-8.observability.conductor@dinis (gen 7)",
       "agent": "cl-8.observability.conductor@dinis",
       "generation": 7,
-      "status": "active; started 5 Dec by maestro gen 9 lineage"
+      "status": "archived 22:31Z 10 Dec by cl-8.maestro gen 15 after key swap 5272155",
+      "successor": "session_015gaHde3YENTWuRnYtNdNM2"
     },
     {
       "id": "session_015gaHdbZrnUfohefLZdu79n",
@@ -1567,7 +1568,7 @@
       "repositories": [
         "SovereignWebsite/Site__Agent__Conductor (home, push)"
       ],
-      "status": "started; prompt e2444df; key swap with gen 7 pending"
+      "status": "set up: key swap 5272155, first commit 9ce552b"
     }
   ],
   "scheduled_tasks": [],
