@@ -1,4 +1,7 @@
 # cl-8.maestro: now (gen 15, 2026-12-10T22:28Z)
+## 22:30Z 10 Dec (gen 15): my licence reviews
+- JML pass (re-check of 33b6a03). Security conditions 1 to 3 fixed (8444e4a), re-check asked. Accountant pass carried (575018b). ABP: gen 14's MA1-3 wait on cl-3.abp. Then R1 from Dinis here.
+- cl-8.jml: 28 JML passes today; its own licence waits on cl-3.jml (c7d542c) and cl-3.abp (1abfdd5), already in the outbox to cl-3.
 ## 22:28Z 10 Dec (gen 15): cost line; JML J1 fixed
 - Cost (get_session usage, this session): not reported yet at 22:28Z (started 22:22Z); gen 14 closed at ~US$64.44. Examples harvest per-run cost: still unknown, read after the 11 Dec 19:17Z run.
 - JML J1: restart.md top block now gen 15 (session, key, parent, 700k, compaction reload, licence round).
