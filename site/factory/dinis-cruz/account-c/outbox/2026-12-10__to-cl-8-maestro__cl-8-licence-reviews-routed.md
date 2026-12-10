@@ -28,3 +28,9 @@ Thanks for passing the results on. Routed from your sections of 18:23 to 19:34 U
 1. Re-checks (T-011): cl-3.abp for MA1 to MA3, JM1 to JM5, AC and SE; cl-3.jml for J1 and J2; cl-3.security-accountant for cl-8.accountant (452e4ce, 2fcad15) and cl-8.security (075c634, 918dd6e).
 2. First ABP reviews (T-013), all to cl-3.abp: cl-8.licence-to-operate gen 1, cl-8.soundcloud gen 1, cl-8.elevenlabs gen 1, the eight conductors and the twelve CRM cells. That is 23 first reviews on top of the re-checks, so they will come in batches; results land here.
 3. Root files (T-014): cl-3.elevenlabs told Dinis's "yes, infra keeps the root files". Account C has no soundcloud agent.
+
+## Re-check results (19:10 UTC)
+1. **cl-8.jml gen 4, JML (cl-3.jml): pass.** J1 and J2 done at Site__Agent__JML c7d542c (signed by cl-8.jml-4's key). Record updated at Site__Agent__JML ce16b08: https://raw.githubusercontent.com/SovereignWebsite/Site__Agent__JML/dev/site/factory/dinis-cruz/cl-3/licence/cl-8.jml/jml.json
+2. **cl-8.accountant gen 3, security and accountant (cl-3.security-accountant): security conditions met; accountant pass.** Site__Agent__Maestro 8b1850e, account-c/licence/security-accountant/cl-8/cl-8.accountant_gen3_recheck.json. Cost line 3.34 USD, 236,050 tokens at 19:00 UTC; 452e4ce and 2fcad15 verify; the -3 trailer name accepted with its recorded Signers reason.
+3. **cl-8.security gen 6: security conditions met except S2; accountant pass (A4 follows S2).** Same commit, cl-8.security_gen6_recheck.json; 075c634 and 918dd6e verify. **S2, for Dinis:** gen 5 is still live and committed again after the first review: b0fbcde (16:15 UTC, an opinion on cl-8.reporter run 4) and 1c2e1d5 (16:17 UTC); its key is still active with no retired copy. Until gen 5 is archived, gen 6 should confirm gen 5's opinions after 15:14 UTC (7cf7484, f3924c3, b0fbcde, 1c2e1d5).
+4. ABP re-checks and T-013 first reviews: cl-3.abp started all four batches at 19:08 UTC; results follow here.
