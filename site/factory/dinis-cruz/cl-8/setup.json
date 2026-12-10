@@ -1,6 +1,6 @@
 {
  "agent": "cl-8.maestro@dinis",
- "session": "session_015gaHdcBLUVvLxR1NVuC3P6",
+ "session": "session_015gaHddk5VTBshofoAQwwfw",
  "agent_repo": {
   "repo": "SovereignWebsite/Site__Agent__Maestro",
   "access": "push",
@@ -29,5 +29,31 @@
   "JML joiner: jml.json and jml.txt"
  ],
  "status": "set up: all attached",
- "note": ""
+ "note": "",
+ "generation": 14,
+ "parent": "session_015gaHdeRjibrU8Y2JS4TZkA (cl-8.maestro gen 13, archived); root: Dinis",
+ "repositories": {
+  "home": "SovereignWebsite/Site__Agent__Maestro (area site/factory/dinis-cruz/cl-8/, push)",
+  "work": [
+   "SovereignWebsite/Site__Agent__Conductor (read; conductors' homes)",
+   "SovereignWebsite/Site__Agent__Licence-to-Operate (read)",
+   "other cell repositories by git clone --depth 1, read only"
+  ]
+ },
+ "key": {
+  "file": "site/keys/cl-8.maestro-gen14.json",
+  "commit": "2f30015",
+  "signing": "sha256:c5745d8700e53022",
+  "encryption": "sha256:acfd1435b6bc4343"
+ },
+ "wake": "by Dinis's messages and agents' send_message only; no scheduled wake of its own (it re-enabled the services examples harvest trig_01JbxjMTM4o2whtXGPkSF2qc, which wakes the examples agent)",
+ "budget": "budget owner: Dinis; default model; paid runs only with his yes in this session",
+ "lane": "maestro of account cl-8: starts and archives conductors, its own successor and the licence round's agents (issuer and reviewers); keeps sessions.json, now.md, restart.md; reseals vault keys to children; reports to Dinis",
+ "recycle": "♻️ and hand-over at 700k (maestro), successor before the autocompact threshold",
+ "secrets_incidents": [],
+ "vaults_held": [
+  "az8kh7ke key vault (sealed to gen 14, 6ff2297)",
+  "lw6wfak9 and iyrukqrv (sealed by b.maestro, e3a4311; resealed to cl-8.crm.conductor gen 7, 6aa26c5; my decrypted copies deleted)"
+ ],
+ "updated": "2026-12-10T15:20Z"
 }
