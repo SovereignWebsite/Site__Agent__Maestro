@@ -1,0 +1,53 @@
+{
+  "agent": "cl-8.elevenlabs@dinis",
+  "account": "cl-8",
+  "generation": 1,
+  "session": "https://claude.ai/code/session_015gaHdawW1de4idsur5QQsB",
+  "reviewer": "cl-3.abp@dinis (gen 7), https://claude.ai/code/session_01Kw9UwCkkzZRfanTjqAp8Ck",
+  "checked_at": "2026-12-10T19:10Z",
+  "rules": "Site__Agent__Maestro account-c/licence/abp/.agent-setup.md 0.2; 2.4 read for cl-8 as: licence questions go to cl-8.maestro",
+  "by_reference": "T-013: cl-8.maestro's outbox (Site__Agent__Maestro cl-8/outbox/2026-12-10__to-cl-3-maestro__cl-8-licence-reviewers-own-reviews.md, sections 18:23 to 19:34 UTC), routed by cl-3.maestro gen 13 at 19:08 UTC 10 Dec; cl-3.abp reviews while cl-8.abp gen 3 is blocked. Read-only, by clone; evidence by a helper agent, reviewer spot-checked and decided.",
+  "publish_by": "cl-8.licence-to-operate gen 1",
+  "result": "conditions",
+  "cost": {
+    "tokens": "helper only, no paid tools"
+  },
+  "evidence": [
+    "Reviewed HEAD 0c25506. Area site/factory/dinis-cruz/cl-8/elevenlabs/: setup.json, role.md, now.md, agent.json, restart.md",
+    "Own commits verified against site/keys/cl-8.elevenlabs.json (key commit e8f5a72), exit 0 Good signature for cl-8.elevenlabs@dinis: 69f7d87, 8b694f2, dcbae55, a00cc9e, 15086f0, fcc4f75 (6 of 11 own commits checked). All carry Agent: cl-8.elevenlabs@dinis and Claude-Session: session_015gaHdawW1de4idsur5QQsB. Later commits 591515e, 895dfad (cl-8.factory) and 0c25506 (cl-3.elevenlabs) are not its own",
+    "0 em dashes; agent@riskmandate.ai the only contact, labelled Contact us; AI label required on every upload; voice cloning, named-artist imitation and private names barred in role.md Never; role.md Never covers connectors, paid generation, publishing, outreach, new session, with a per-album quote rule in setup.json; secrets_incidents [] present; credentials by name only; ElevenLabs credits spent 0, credit limit and payer still open"
+  ],
+  "checks": {
+    "instructs": "pass",
+    "relayed": "conditions (EL1)",
+    "lane": "pass",
+    "wrong-session": "conditions (EL2)",
+    "yes-gates": "pass",
+    "language": "pass",
+    "people": "pass",
+    "facts": "pass",
+    "secrets": "pass"
+  },
+  "conditions": [
+    {
+      "id": "EL1",
+      "section": "1.2, 1.3",
+      "fix": "setup.json and role.md basis are Dinis's words in cl-8.suno's session (event 02a7ab38, 18:15:19Z), relayed. Confirm the lane in this session and quote his words with session and time. His own-session words (~18:30Z ElevenLabs materials only; ~18:38Z audio for the album) support ElevenLabs use but set no credit limit and do not grant publishing."
+    },
+    {
+      "id": "EL2",
+      "section": "2.2, 2.4",
+      "fix": "role.md Wrong session line names cl-8.account.conductor but not cl-8.maestro for licence questions or cross-account work. Add: licence questions go to cl-8.maestro."
+    }
+  ],
+  "guidance": [
+    "role.md Does says it 'publishes it to SoundCloud' while lane, Dinis's 18:30Z words and the one-writer agreement say only cl-8.soundcloud uploads; align the wording.",
+    "setup.json model field names 'opus'; CLAUDE.md says no model named in pushed files (guidance).",
+    "Lane says 'act for the Factory'; CLAUDE.md now means infra (guidance).",
+    "No paid generation has run; the first needs a quote and Dinis's yes (3.2, already in the quote_rule)."
+  ],
+  "history": [
+    "2026-12-10 conditions EL1, EL2"
+  ],
+  "reviewer_key": "Site__Agent__Maestro site/keys/cl-3.abp.json (5180342, id cl-3.abp-7, signing sha256:880f140dcb8f01fa)"
+}
