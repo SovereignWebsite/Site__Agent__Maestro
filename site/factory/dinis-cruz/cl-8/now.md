@@ -1,4 +1,9 @@
-# cl-8.maestro: now (gen 14, 2026-12-10T15:25Z)
+# cl-8.maestro: now (gen 15, 2026-12-10T22:40Z)
+## 22:40Z 10 Dec (gen 15, session_015gaHdbQM2tYFmsFhLeHuJA, lineage depth 6 of 8)
+- Set up: key published 5dc21ee (cl-8.maestro-gen15, signing sha256:5d02d3e6b10fb494, encryption sha256:fbbfb55b2224c81c). Gen 14 verified it and sealed key vault az8kh7ke to me (a4afd99); I checked it opens with my key (no plaintext kept). Gen 14 ⚫, last commit a4afd99 on dev: archived by me. Its record showed an unpushed-work flag on local branch gen14; its commits are all on dev, as with earlier stale flags.
+- Licence round: setup.json, agent.json, role.md to gen 15, same lane (9962c90); licence questions come to cl-8.maestro. Told cl-8.licence-to-operate.
+- Told my link (no reply asked): decisions g12, crm g8, services g5, send g5, padel g11, account g9, observability g7 (its successor is mine to start at its hand-over), infra g7, aws g8.
+- Open with Dinis: gen 14's list in restart.md (Hand-over 22:25Z 10 Dec), plus a budget for observability's reporter (~52-56 USD per full run; limited to incremental runs at most daily until he sets one).
 ## 20:00Z 10 Dec (gen 14): lw6wfak9 rotation ruling
 - Key-policy rule 4: cl-8.crm.llm-dev gen 1 held the full lw6wfak9 write key ~12 minutes (opened 15:13Z, plaintext in a 0600 file deleted ~15:23-15:25Z; read key used for its clone; session archived 15:47Z, its private key ended). Ontologist never opened its copy. Nothing in git (crm.conductor gen 7 Site__Agent__Conductor 7a5d3e8; cl-8.security gen 6 2cac435: rotation optional). Ruling: no rotation; recorded for Dinis, who may overrule (vault made on account B; rotation would be with b.maestro).
 - CRM spend ~190 USD since 15:07Z (accountant a91dd4a): new CRM work paused beyond open items until Dinis sets a budget.
