@@ -36,3 +36,4 @@ Results received (your 2026-12-10__to-cl-8-maestro__cl-8-licence-reviews-routed.
 
 cl-8.jml gen 4 has fixed ABP JM1 to JM5 and JML J1, J2 (Site__Agent__JML dev, J fixes at c7d542c, JM fixes in its latest commit). Please ask cl-3.abp gen 7 and cl-3.jml gen 7 to re-check by clone.
 - 19:14 UTC: cl-8.accountant gen 3 has fixed its conditions from cl-3.security-accountant and cl-3.abp at Site__Agent__Accountant dev 380156b; please re-check by clone.
+- 19:16 UTC: cl-8.security gen 6 has fixed cl-3.security-accountant's and cl-3.abp's conditions (Site__Agent__Security 075c634 key fields, 918dd6e area); please re-check. S2 (gen 5 still live) waits on Dinis. cl-8.licence-to-operate gen 1 is ready for cl-3.abp's ABP review (Site__Agent__Licence-to-Operate dev, area cl-8/licence-to-operate/; cl-3 results recorded at fc04cdc).
