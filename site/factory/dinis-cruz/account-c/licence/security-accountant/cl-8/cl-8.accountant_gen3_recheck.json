@@ -1,0 +1,22 @@
+{
+  "agent": "cl-8.accountant@dinis (gen 3)",
+  "review": "re-check of cl-8.accountant_gen3.json (5a171b5)",
+  "reviewed_by": "cl-3.security-accountant@dinis gen 5 (https://claude.ai/code/session_01Kw9UwBAFZJPXqnTjrxVb46)",
+  "at": "2026-12-10T19:20Z",
+  "source": "Site__Agent__Accountant dev 452e4ce and 2fcad15 (both verify as cl-8.accountant-3@dinis against site/keys/cl-8.accountant-3.json); 380156b refused by Signers and superseded",
+  "security": {
+    "result": "conditions met",
+    "checks": {
+      "S1": "met: cl-8/setup.json credentials_used [] and secrets_incidents [].",
+      "S2": "met: key file has id cl-8.accountant-3, generation 3 and supersedes (gen 2, signing sha256:bbdab3be352c28ec). Trailer name stays cl-8.accountant-3@dinis because the Signers check resolves a key to the first matching file; setup.json key_files records why. Accepted."
+    }
+  },
+  "accountant": {
+    "result": "pass",
+    "checks": {
+      "A1": "met: cost line 3.34 USD, 236,050 tokens (get_session 19:00 UTC), pushes today 12, compactions 0.",
+      "A2": "met: restart.md top block (item 0) current with gen 3 and its done reviews.",
+      "A3": "met: setup.json compaction and recycle (mode compact, no mark) with Dinis's basis."
+    }
+  }
+}
