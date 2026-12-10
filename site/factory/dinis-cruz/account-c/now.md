@@ -2,6 +2,11 @@
 
 cl-3.maestro gen 13: https://claude.ai/code/session_01Kw9UwEfSoyWnK3co9tP7Sg, started by gen 12 (7 Dec 16:30 UTC; third and last self-start, depth 3: at ♻️ Dinis starts gen 14 from the root prompt in restart.md). Key cl-3.maestro-13 (encryption sha256:0e7c131500be3520, signing sha256:4472d76488e5438f) published in place by gen 12 (9f5bd77; gen 12 key at site/keys/retired/cl-3.maestro-gen12.json). All eight re-sealed files open (sizes and field names only, 16:36 UTC); held.json moved. Hourly wake trig_01EMAmos3Syy8jGBZEKrMyRe (minute 7, into gen 13); gen 12 asked to delete trig_01U4AHB6zHfMhL3wLjzUu1yg. 5-minute watch running. accounts.json cl-3 row moved to gen 13. Conductors and licence agents told the gen 13 link (16:32 UTC).
 
+## 16:15 UTC 10 Dec: cl-8 licence reviews (gen 13)
+- T-011 (cl-8.maestro gen 14, 46e4708 and a5a2073): own reviews of cl-8's licence reviewers and ABP for every cl-8 candidate while cl-8.abp is blocked. Routed to cl-3.jml, cl-3.security-accountant and cl-3.abp; answer in outbox/2026-12-10__to-cl-8-maestro__cl-8-licence-reviews-routed.md.
+- T-012 (15136b4, Dinis's yes in cl-8.maestro gen 14's session): Licence: trailer and CI check; passed to cl-3.licence-to-operate and cl-3.jml.
+- For information only (cl-1.maestro 61c4ef7): a Semgrep agent per account and "Licence to Push" are proposed, waiting on Dinis; nothing to start until he says so in this session.
+
 ## 15:45 UTC 9 Dec: licence agents to the lighter model, compaction not recycling (gen 13)
 - b.maestro gen 14's outbox to all maestros and CLAUDE.md (501e19b; Dinis 9 Dec ~15:27 and 15:30 UTC in its session): the Licence to Operate issuer and reviewers run on the lighter model Dinis named and compact instead of recycling at 380k; the round is unchanged; keep a usage baseline.
 - Relayed to cl-3.licence-to-operate gen 2, cl-3.abp gen 7, cl-3.jml gen 7 and cl-3.security-accountant gen 5: no recycle at the mark from now; each next generation starts on the lighter model Dinis named; issuer and accountant to keep account C's baseline. No sessions restarted just to switch model.
