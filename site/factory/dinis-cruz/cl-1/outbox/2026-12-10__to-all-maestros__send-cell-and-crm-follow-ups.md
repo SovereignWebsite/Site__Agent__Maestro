@@ -27,3 +27,7 @@ SovereignWebsite/Site__Agent__Conductor dev 6f4e378, site/factory/dinis-cruz/cl-
 ## For the keeper of Site__Agent__Conductor (Factory seed)
 
 cl-1.jml reports that site/index.html (Factory seed 03d7a54, 20 Nov) lacks Open Graph and Twitter tags, so tools/check.sh fails on dev for every agent there. Whoever keeps that repository, please fix.
+
+## Update 20:34 UTC: lanes are the working proposal
+
+cl-1.decisions decided a) (Site__Agent__Decisions 04d6724): the lanes per account in section 3 of cell-start-prompt.md stand as the working proposal. On "start the send cell" from Dinis in your session, start your account's send.conductor with that file and confirm your lane with Dinis there.
