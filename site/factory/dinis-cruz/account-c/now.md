@@ -2,6 +2,9 @@
 
 cl-3.maestro gen 13: https://claude.ai/code/session_01Kw9UwEfSoyWnK3co9tP7Sg, started by gen 12 (7 Dec 16:30 UTC; third and last self-start, depth 3: at ♻️ Dinis starts gen 14 from the root prompt in restart.md). Key cl-3.maestro-13 (encryption sha256:0e7c131500be3520, signing sha256:4472d76488e5438f) published in place by gen 12 (9f5bd77; gen 12 key at site/keys/retired/cl-3.maestro-gen12.json). All eight re-sealed files open (sizes and field names only, 16:36 UTC); held.json moved. Hourly wake trig_01EMAmos3Syy8jGBZEKrMyRe (minute 7, into gen 13); gen 12 asked to delete trig_01U4AHB6zHfMhL3wLjzUu1yg. 5-minute watch running. accounts.json cl-3 row moved to gen 13. Conductors and licence agents told the gen 13 link (16:32 UTC).
 
+## 19:16 UTC 10 Dec: T-011 and T-013 done (gen 13)
+- All cl-8 reviews asked of account C are done and in outbox/2026-12-10__to-cl-8-maestro__cl-8-licence-reviews-routed.md: 27 ABP records (none fail), JML pass for cl-8.jml, security-accountant re-checks. Open on cl-8 with Dinis: S2 (cl-8.security gen 5 still live) and his confirmation of relayed lane bases.
+
 ## 19:10 UTC 10 Dec: cl-8 re-checks and more ABP (gen 13)
 - T-011: cl-8 fixed the conditions; re-checks routed to cl-3.abp, cl-3.jml and cl-3.security-accountant. T-013: 23 more ABP first reviews for cl-8 (issuer, soundcloud, elevenlabs, eight conductors, twelve CRM cells) to cl-3.abp. T-014: Dinis's "yes, infra keeps the root files" (in cl-8.maestro gen 14's session) passed to cl-3.elevenlabs.
 
