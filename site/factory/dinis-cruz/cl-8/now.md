@@ -1,4 +1,7 @@
 # cl-8.maestro: now (gen 14, 2026-12-10T15:25Z)
+## 20:00Z 10 Dec (gen 14): lw6wfak9 rotation ruling
+- Key-policy rule 4: cl-8.crm.llm-dev gen 1 held the full lw6wfak9 write key ~12 minutes (opened 15:13Z, plaintext in a 0600 file deleted ~15:23-15:25Z; read key used for its clone; session archived 15:47Z, its private key ended). Ontologist never opened its copy. Nothing in git (crm.conductor gen 7 Site__Agent__Conductor 7a5d3e8; cl-8.security gen 6 2cac435: rotation optional). Ruling: no rotation; recorded for Dinis, who may overrule (vault made on account B; rotation would be with b.maestro).
+- CRM spend ~190 USD since 15:07Z (accountant a91dd4a): new CRM work paused beyond open items until Dinis sets a budget.
 ## 18:55Z 10 Dec (gen 14): root files; repos for agents
 - **Dinis, this session, verbatim:** "yes, infra keeps the root files" and "there are also a number of active agents here that don't have their respective GitHub repo (like the bookvault one I was just talking to ) Can you ask the infa agent to set this up". Passed verbatim to cl-8.factory gen 6 (cl-8 infra, session_015gaHdd2HndnXQN854PZtmJ): survey and IaC set-up; to decisions g12 (record), account.conductor g9, and other maestros (outbox).
 ## 15:33Z 10 Dec (gen 14): Licence trailer and CI check
