@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-10T15:05Z",
+  "updated": "2026-12-10T15:10Z",
   "account": "cl-8",
   "sessions": [
     {
@@ -1276,6 +1276,54 @@
       "agent": "cl-8.crm.conductor@dinis",
       "generation": 7,
       "status": "started 15:01Z 10 Dec by cl-8.maestro gen 14 (prompt 66d22e3): CRM and Black Hat follow-up moved from account B"
+    },
+    {
+      "id": "session_015gaHdd7nhGWd2Ub11t4N54",
+      "url": "https://claude.ai/code/session_015gaHdd7nhGWd2Ub11t4N54",
+      "title": "cl-8.crm.blackhat-eu@dinis (gen 1)",
+      "agent": "cl-8.crm.blackhat-eu@dinis",
+      "generation": 1,
+      "status": "started 15:07Z 10 Dec by cl-8.crm.conductor gen 7 (prompts Site__Agent__Conductor 79e6524)"
+    },
+    {
+      "id": "session_015gaHdcP8dzbvnoFoNFM8EE",
+      "url": "https://claude.ai/code/session_015gaHdcP8dzbvnoFoNFM8EE",
+      "title": "cl-8.crm.ux@dinis (gen 1)",
+      "agent": "cl-8.crm.ux@dinis",
+      "generation": 1,
+      "status": "started 15:07Z 10 Dec by cl-8.crm.conductor gen 7 (prompts Site__Agent__Conductor 79e6524)"
+    },
+    {
+      "id": "session_015gaHdaycG3HMGKV9kkMpvM",
+      "url": "https://claude.ai/code/session_015gaHdaycG3HMGKV9kkMpvM",
+      "title": "cl-8.crm.llm-dev@dinis (gen 1)",
+      "agent": "cl-8.crm.llm-dev@dinis",
+      "generation": 1,
+      "status": "started 15:07Z 10 Dec by cl-8.crm.conductor gen 7 (prompts Site__Agent__Conductor 79e6524)"
+    },
+    {
+      "id": "session_015gaHddMqnPVQsUs91NeEir",
+      "url": "https://claude.ai/code/session_015gaHddMqnPVQsUs91NeEir",
+      "title": "cl-8.crm.ios@dinis (gen 1)",
+      "agent": "cl-8.crm.ios@dinis",
+      "generation": 1,
+      "status": "started 15:07Z 10 Dec by cl-8.crm.conductor gen 7 (prompts Site__Agent__Conductor 79e6524)"
+    },
+    {
+      "id": "session_015gaHdeC6RnLKSKJmd7a61L",
+      "url": "https://claude.ai/code/session_015gaHdeC6RnLKSKJmd7a61L",
+      "title": "cl-8.crm.security@dinis (gen 1)",
+      "agent": "cl-8.crm.security@dinis",
+      "generation": 1,
+      "status": "started 15:07Z 10 Dec by cl-8.crm.conductor gen 7 (prompts Site__Agent__Conductor 79e6524)"
+    },
+    {
+      "id": "session_015gaHdc2J1nZnbk9zBLXrzi",
+      "url": "https://claude.ai/code/session_015gaHdc2J1nZnbk9zBLXrzi",
+      "title": "cl-8.crm.qa@dinis (gen 1)",
+      "agent": "cl-8.crm.qa@dinis",
+      "generation": 1,
+      "status": "started 15:07Z 10 Dec by cl-8.crm.conductor gen 7 (prompts Site__Agent__Conductor 79e6524)"
     }
   ],
   "scheduled_tasks": [],
