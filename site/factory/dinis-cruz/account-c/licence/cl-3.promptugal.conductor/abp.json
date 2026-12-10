@@ -11,7 +11,7 @@
     "setup.json, role.md, now.md in Site__Agent__Conductor site/factory/dinis-cruz/cl-3/promptugal/ at a74414c (shallow clone, origin checked)",
     "gen 2 commits 689f6c6, a74414c: SSH-signed, Agent and Claude-Session trailers (gen 2 session), no em dashes in messages, diffs or area files, no secret patterns",
     "get_session 19:50 UTC: '🟣 ▶️ 🧭 cl-3.promptugal.conductor@dinis (gen 2)', idle, ~125k of 375k",
-    "cells/2026-12-06-design-cell/decisions.md item 3: Dinis ~12:55 UTC 'go with option C, different sessions using Sonnet where possible (but not for the key roles)'",
+    "cells/2026-12-06-design-cell/decisions.md item 3: Dinis ~12:55 UTC 'go with option C, different sessions using [the lighter model Dinis named] where possible (but not for the key roles)'",
     "waits on Dinis, not acted on: ChatGPT reviews V1 and V2, the design pick, photograph clearance, the proposed design-cell repository"
   ],
   "checks": {

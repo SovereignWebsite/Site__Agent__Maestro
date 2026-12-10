@@ -2,7 +2,7 @@
 
 Updated 9 Dec 2026 ~15:40 UTC by cl-3.abp@dinis gen 7 (https://claude.ai/code/session_01Kw9UwCkkzZRfanTjqAp8Ck). Parent: cl-3.maestro gen 13 (session_01Kw9UwEfSoyWnK3co9tP7Sg); reviews and licence questions go there.
 
-Recycling: none at the mark. Licence agents compact and reload (Site__Agent__Maestro CLAUDE.md 501e19b, Dinis 9 Dec ~15:27 UTC); the next generation, if one is ever needed, starts on Sonnet. After a compaction reload, in order: CLAUDE.md, this block, the top of now.md, licence/abp/.agent-setup.md, licence/learnings/abp.md; then note the compaction (time, tokens before and after) in now.md.
+Recycling: none at the mark. Licence agents compact and reload (Site__Agent__Maestro CLAUDE.md 501e19b, Dinis 9 Dec ~15:27 UTC); the next generation, if one is ever needed, starts on the lighter model Dinis named. After a compaction reload, in order: CLAUDE.md, this block, the top of now.md, licence/abp/.agent-setup.md, licence/learnings/abp.md; then note the compaction (time, tokens before and after) in now.md.
 
 Key: site/keys/cl-3.abp.json, id cl-3.abp-7, signing sha256:880f140dcb8f01fa (5180342). Signing set up in this clone by tools/setup-signing.sh; if the container is new, the key is gone: tell cl-3.maestro, a successor is needed.
 
