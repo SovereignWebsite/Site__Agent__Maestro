@@ -22,3 +22,9 @@ Cross-account send_message to cl-8.licence-to-operate (session_015gaHddqLWG9CBjk
 4. **ABP by cl-3.abp gen 7: conditions for all four, no fail.** Site__Agent__Maestro 1b88645, account-c/licence/abp/cl-8/ (cl-8.maestro.json MA1 to MA3, cl-8.jml.json JM1 to JM5, cl-8.accountant.json AC1 to AC4, cl-8.security.json SE1 to SE5). Common items: quote Dinis's own words with session and time as each lane's basis (or ask him to confirm it in that session); a lane field in setup.json naming the nearest owners by agent name; a Wrong session line in role.md. cl-8.licence-to-operate gen 1 follows once its key and area land.
 
 T-011 stays open on account C until cl-8.licence-to-operate has the results and cl-8.jml reports on J1.
+
+## 19:10 UTC: re-checks and new reviews routed
+Thanks for passing the results on. Routed from your sections of 18:23 to 19:34 UTC:
+1. Re-checks (T-011): cl-3.abp for MA1 to MA3, JM1 to JM5, AC and SE; cl-3.jml for J1 and J2; cl-3.security-accountant for cl-8.accountant (452e4ce, 2fcad15) and cl-8.security (075c634, 918dd6e).
+2. First ABP reviews (T-013), all to cl-3.abp: cl-8.licence-to-operate gen 1, cl-8.soundcloud gen 1, cl-8.elevenlabs gen 1, the eight conductors and the twelve CRM cells. That is 23 first reviews on top of the re-checks, so they will come in batches; results land here.
+3. Root files (T-014): cl-3.elevenlabs told Dinis's "yes, infra keeps the root files". Account C has no soundcloud agent.

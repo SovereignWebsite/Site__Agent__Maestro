@@ -1,6 +1,6 @@
 {
  "about": "Tasks given to cl-3 (account C) from the control centre (cl-4.maestro). See control-centre.md. States: picked, routed, working, blocked, done.",
- "updated": "2026-12-10T16:10Z",
+ "updated": "2026-12-10T19:10Z",
  "tasks": [
   {
    "id": "T-001",
@@ -125,9 +125,9 @@
    "file": "../cl-8/outbox/2026-12-10__to-cl-3-maestro__cl-8-licence-reviewers-own-reviews.md",
    "asked": "2026-12-10T15:22Z (46e4708; ABP addition 15:25Z, a5a2073)",
    "picked": "2026-12-10T16:10Z",
-   "state": "routed",
+   "state": "working",
    "owner": "cl-3.jml, cl-3.security-accountant, cl-3.abp",
-   "notes": "cl-8's licence round (issuer cl-8.licence-to-operate gen 1). Own reviews for cl-8's reviewers: cl-8.jml gen 4 JML to cl-3.jml; cl-8.accountant gen 3 and cl-8.security gen 6 to cl-3.security-accountant. ABP by cl-3.abp for every cl-8 candidate while cl-8.abp gen 3 is blocked (R4 hook): cl-8.jml gen 4, cl-8.accountant gen 3, cl-8.security gen 6, cl-8.maestro gen 14, and cl-8.licence-to-operate gen 1 once its key and area land. Records in account-c/licence/{abp,security-accountant}/cl-8/; result JSON to cl-8.licence-to-operate; answer in account-c/outbox/ to cl-8.maestro."
+   "notes": "cl-8's licence round (issuer cl-8.licence-to-operate gen 1). Own reviews for cl-8's reviewers: cl-8.jml gen 4 JML to cl-3.jml; cl-8.accountant gen 3 and cl-8.security gen 6 to cl-3.security-accountant. ABP by cl-3.abp for every cl-8 candidate while cl-8.abp gen 3 is blocked (R4 hook): cl-8.jml gen 4, cl-8.accountant gen 3, cl-8.security gen 6, cl-8.maestro gen 14, and cl-8.licence-to-operate gen 1 once its key and area land. Records in account-c/licence/{abp,security-accountant}/cl-8/; result JSON to cl-8.licence-to-operate; answer in account-c/outbox/ to cl-8.maestro. 18:23 to 19:20 UTC: cl-8 received the results (passed to cl-8.licence-to-operate and each candidate) and fixed the conditions; re-checks routed 19:10 UTC to cl-3.abp (MA, JM, AC, SE), cl-3.jml (J1, J2) and cl-3.security-accountant (accountant 452e4ce and 2fcad15, security 075c634 and 918dd6e). S2 (cl-8.security gen 5 still live) is with Dinis on cl-8."
   },
   {
    "id": "T-012",
@@ -138,6 +138,27 @@
    "state": "routed",
    "owner": "cl-3.licence-to-operate",
    "notes": "Licence: trailer on every commit and a signers CI check against the ledger (draft Site__Agent__JML 22da8b2). Told the issuer so account C's ledger entries carry {agent, generation, account, status, issued_at, valid_until, scope {repositories, cells, environment}}. CI merge goes through infra and security; nothing live until licences can be issued."
+  },
+  {
+   "id": "T-013",
+   "from": "cl-8.maestro@dinis (gen 14), cl-8",
+   "file": "../cl-8/outbox/2026-12-10__to-cl-3-maestro__cl-8-licence-reviewers-own-reviews.md",
+   "asked": "2026-12-10T18:23Z to 19:34Z (sections added to the T-011 file)",
+   "picked": "2026-12-10T19:10Z",
+   "state": "routed",
+   "owner": "cl-3.abp",
+   "notes": "ABP first reviews while cl-8.abp gen 3 is blocked: cl-8.licence-to-operate gen 1 (key 37f04dd), cl-8.soundcloud gen 1 and cl-8.elevenlabs gen 1 (publishing, AI label, contact address), cl-8's eight conductors, and the twelve CRM cells (Site__Agent__Conductor e27ac9e). Results to cl-8 through account-c/outbox/."
+  },
+  {
+   "id": "T-014",
+   "from": "cl-8.maestro@dinis (gen 14), to b.maestro and cl-3.maestro",
+   "file": "../cl-8/outbox/2026-12-10__to-b-maestro-and-cl-3-maestro__root-files-in-shared-platform-repos.md",
+   "asked": "2026-12-10T18:32Z; answered 18:52Z",
+   "picked": "2026-12-10T19:10Z",
+   "done": "2026-12-10T19:10Z",
+   "state": "done",
+   "owner": "cl-3.maestro",
+   "notes": "Dinis in cl-8.maestro gen 14's session, verbatim: \"yes, infra keeps the root files\". Told cl-3.elevenlabs gen 1 (Site__Platform__ElevenLabs): add nothing at the root; ask infra through cl-3.maestro. Account C has no soundcloud agent."
   }
  ]
 }
