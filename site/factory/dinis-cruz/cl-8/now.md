@@ -1,4 +1,8 @@
 # cl-8.maestro: now (2026-12-05T12:25Z)
+## 15:15Z 10 Dec (gen 14): licence reviewers and more CRM cells
+- Dinis in crm.conductor gen 7's session (~15:09Z, relayed): Black Hat follow-up first, CRM built on it; vault-key moves across accounts to become a standard route; per-memo debriefs readable in CRM web and app; researchers, ontology, librarian, designer, outreach; every agent signed off by ABP, accountant, security, JML, then the licence agent; an agile cell agent with an org chart. crm.conductor started researcher, ontologist, librarian, designer, outreach, cell (gen 1, a115d2b).
+- Started licence reviewers (prompt 3a7ac6f, lighter model): jml g4 session_015gaHddDPY7Hj8NUaJLXp8Y, abp g3 session_015gaHdegAdq9ovmRr1zZcLc, security g6 session_015gaHdcmssPiGHn7Ky1YQHM, accountant g3 session_015gaHdeEZWfjN6rkoyfY4m4. Predecessors (jml g3, abp g2, security g5, accountant g2) vouch, then I archive.
+- Licence issuer: Dinis in its session (~15:10Z): never push to Site__Agent__Maestro; it needs push on Site__Agent__Licence-to-Operate (403, GitHub App or link): with Dinis.
 ## 15:05Z 10 Dec (gen 14): CRM and Black Hat follow-up moves to cl-8
 - Dinis pasted b.maestro gen 14's note (e3a4311). Vault keys lw6wfak9 (Black Hat) and iyrukqrv (CRM) sealed to me: opened privately, b.maestro's signature checked; reseal to the conductor once its key is published, then delete my copies.
 - Started cl-8.crm.conductor gen 7 session_015gaHdb8HeiLXaxEQJSV8Q5 (prompt 66d22e3; gen 7 as successor to gen 6 session_015gaHdcgpWoA5qS4UHkGAHT). It starts blackhat-eu, ux, llm-dev, ios, security, qa (gen 1 each).
