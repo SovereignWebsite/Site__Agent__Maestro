@@ -1,6 +1,6 @@
 # ACCOUNT B STOPPED (16:43 UTC 9 Dec 2026, Dinis in this session)
 
-- 14:24 10 Dec 2026, Dinis: account B stop lifted a little, for the Black Hat map step only (day keepers map the three days into the CRM; day 1 and day 3 may write to vault lw6wfak9). Fill later. No CRM app work here (built on another account). Everything here committed. The rest moves to another account on Dinis's instructions there.
+- 14:46 10 Dec 2026, Dinis: account B stop lifted a little, for the Black Hat map step only (day keepers map the three days into the CRM; day 1 and day 3 may write to vault lw6wfak9). Fill later. No CRM app work here (built on another account). Everything here committed. The rest moves to another account on Dinis's instructions there.
 
 "Can you also stop all work on this account (we are at 87% and I want to keep enough headroom for some specific work on some accounts)". Every session holds: no new work, no starts, no recycles, no relays. Open when he resumes: CRM T1 trust fix (infra gen 2 holds the swap); lanes (14 sentences, Maestro fc46758); day2 gen 2 services-strategy vault file (interrupted); catalogue memo is in day2 gen 1's session (events 1ed41f9a, f1a67e5d) and vault lw6wfak9 (not account A readable); prompt for another account's maestro in outbox (a56459e); catalogue repositories public or private.
 
