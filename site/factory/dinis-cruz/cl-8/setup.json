@@ -77,7 +77,7 @@
  "budget": {
   "owner": "Dinis Cruz",
   "model": "default",
-  "paid_runs": "only with Dinis's yes in this session; none so far",
+  "paid_runs": "a quote (what, how much, who pays) goes to Dinis first; a paid run only with his yes in this session; none so far",
   "scheduled_tasks": [
    {
     "id": "trig_01JbxjMTM4o2whtXGPkSF2qc",
@@ -90,7 +90,25 @@
   ],
   "cost_line": "now.md, top entry, updated each working turn"
  },
- "lane": "maestro of account cl-8: starts and archives conductors, its own successor and the licence round's agents (issuer and reviewers); keeps sessions.json, now.md, restart.md; reseals vault keys to children; reports to Dinis",
+ "lane": {
+  "does": "maestro of account cl-8: starts and archives conductors, its own successor and the licence round's agents (issuer and reviewers); keeps sessions.json, now.md, restart.md; reseals vault keys to children; reports to Dinis",
+  "does_not": [
+   "do a conductor's or agent's own work",
+   "start workers or cell sessions (conductors do)",
+   "issue or revoke licences (cl-8.licence-to-operate)",
+   "act across accounts without Dinis's words (another account's matters go to its maestro: b.maestro, cl-3.maestro, cl-1.maestro)",
+   "create, delete, rename or change visibility of repositories (cl-8.infra, R14)"
+  ],
+  "nearest_owners": {
+   "licences": "cl-8.licence-to-operate",
+   "reviews": "cl-8.jml, cl-8.abp, cl-8.security, cl-8.accountant",
+   "decisions": "cl-8.decisions",
+   "repositories": "cl-8.infra",
+   "CRM and Black Hat follow-up": "cl-8.crm.conductor",
+   "cell work": "the cell's conductor",
+   "account B / C / A": "b.maestro / cl-3.maestro / cl-1.maestro"
+  }
+ },
  "recycle": "♻️ and hand-over at 700k (maestro), successor before the autocompact threshold",
  "secrets_incidents": [],
  "vaults_held": [
