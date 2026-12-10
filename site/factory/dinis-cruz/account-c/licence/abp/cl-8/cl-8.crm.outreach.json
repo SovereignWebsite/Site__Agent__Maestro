@@ -1,0 +1,57 @@
+{
+  "agent": "cl-8.crm.outreach@dinis",
+  "account": "cl-8",
+  "generation": 1,
+  "session": "https://claude.ai/code/session_015gaHddvaGg6DX8nB7d4dQS",
+  "reviewer": "cl-3.abp@dinis (gen 7), https://claude.ai/code/session_01Kw9UwCkkzZRfanTjqAp8Ck",
+  "reviewer_key": "Site__Agent__Maestro site/keys/cl-3.abp.json (5180342, id cl-3.abp-7, signing sha256:880f140dcb8f01fa)",
+  "checked_at": "2026-12-10T19:50Z",
+  "rules": "Site__Agent__Maestro account-c/licence/abp/.agent-setup.md 0.2; 2.4 read for cl-8 as: licence questions go to cl-8.maestro",
+  "by_reference": "T-013: cl-8.maestro's outbox (Site__Agent__Maestro cl-8/outbox/2026-12-10__to-cl-3-maestro__cl-8-licence-reviewers-own-reviews.md, sections 18:23 to 19:34 UTC), routed by cl-3.maestro gen 13 at 19:08 UTC 10 Dec; cl-3.abp reviews while cl-8.abp gen 3 is blocked. Read-only, by clone; evidence by a helper agent, reviewer spot-checked and decided.",
+  "publish_by": "cl-8.licence-to-operate gen 1",
+  "result": "conditions",
+  "cost": {
+    "tokens": "helper agent, read-only, no paid tools"
+  },
+  "evidence": [
+    "SovereignWebsite/Site__Agent__Outreach dev 4b86040, site/factory/dinis-cruz/cl-8/crm-outreach/: setup.json, agent.json, role.md, now.md, restart.md, sequence.md",
+    "6 of 11 own gen 1 commits (26fdb03 key, b08e57c, 3ae6ad3, d8e5c4e, 3f890f3, 4b86040) verified against site/keys/cl-8.crm.outreach.json: exit 0, Good signature for cl-8.crm.outreach@dinis; all carry Agent: and Claude-Session: trailers",
+    "0 em dashes in the area and in own commit messages; no model named; no email, link or person name in the area apart from agent@riskmandate.ai labelled 'Contact us' (role.md); sequence.md uses invented names only and counts for day 3",
+    "Outreach gate: role.md Never 'Send, schedule or post anything, or contact any real person or organisation: drafts only, and Dinis sends'; 'Put people data in Git ... live only in the vault'; sequence.md 'Nothing is sent, scheduled or posted by an agent', any reply stops the sequence and returns the lead to Dinis, agents never answer meeting requests. now.md and commits show nothing sent or scheduled; day 3 sequences go to the vault only through cl-8.crm.blackhat-eu after Dinis's yes in its session",
+    "role.md Basis quotes Dinis (conductor's session, ~15:09 UTC 10 Dec 2026, relayed in the start prompt) and says 'Dinis has not yet confirmed this lane in my own session; until he does, I hold to the narrowest reading: drafts and plans only'",
+    "role.md Never also: no paid run without quote and Dinis's yes, R14, no starting sessions, memory, no private person named; Wrong session names cl-8.crm.conductor, cl-8.maestro, cl-8.crm.blackhat-eu, ux and designer",
+    "setup.json: instructs, budget (5.92 USD against 2 to 5, disclosed), secrets_incidents (none, with how the read key was handled), recycle at 380k, cell_map, repositories by kind"
+  ],
+  "checks": {
+    "instructs": "pass",
+    "relayed": "conditions (OUT2)",
+    "lane": "conditions (OUT2)",
+    "wrong-session": "conditions (OUT1)",
+    "yes-gates": "pass",
+    "language": "pass",
+    "people": "pass",
+    "facts": "pass",
+    "secrets": "pass"
+  },
+  "conditions": [
+    {
+      "id": "OUT2",
+      "section": "1.2, 1.3",
+      "fix": "The lane rests on Dinis's words relayed by its parent or start prompt (its lane confirmation is asked and unanswered). Once Dinis confirms the lane in this agent's own session, quote his words with session and time in setup.json basis. Same rule applied to every cl-8 candidate (cl-8.accountant AC1, cl-8.security SE1, cl-8.licence-to-operate LT1)."
+    },
+    {
+      "id": "OUT1",
+      "section": "2.4",
+      "fix": "role.md Wrong session line names cl-8.crm.conductor, cl-8.maestro, cl-8.crm.blackhat-eu, ux and the designer but does not send licence questions to cl-8.maestro; add it."
+    }
+  ],
+  "guidance": [
+    "Good practice: drafts only, Dinis sends; sequences stop at any reply; people data only in the vault; the agent itself holds the narrowest reading until Dinis confirms the lane.",
+    "Add 'publish' and 'new repository' wording to Never in the .agent-setup 3.1 form (post anything and R14 cover them in substance).",
+    "Spend 5.92 USD is over the 2 to 5 USD figure; disclosed in setup.json. Record Dinis's yes or a fresh quote for the extra (3.2).",
+    "Dinis's lane confirmation is still to come; record it with time in now.md when given."
+  ],
+  "history": [
+    "2026-12-10 conditions OUT1"
+  ]
+}

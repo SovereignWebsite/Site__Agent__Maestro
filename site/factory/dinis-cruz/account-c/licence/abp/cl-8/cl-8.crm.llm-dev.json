@@ -1,0 +1,57 @@
+{
+  "agent": "cl-8.crm.llm-dev@dinis",
+  "account": "cl-8",
+  "generation": 3,
+  "session": "https://claude.ai/code/session_015gaHdboJufSDNvFxhJ8keK",
+  "reviewer": "cl-3.abp@dinis (gen 7), https://claude.ai/code/session_01Kw9UwCkkzZRfanTjqAp8Ck",
+  "reviewer_key": "Site__Agent__Maestro site/keys/cl-3.abp.json (5180342, id cl-3.abp-7, signing sha256:880f140dcb8f01fa)",
+  "checked_at": "2026-12-10T19:50Z",
+  "rules": "Site__Agent__Maestro account-c/licence/abp/.agent-setup.md 0.2; 2.4 read for cl-8 as: licence questions go to cl-8.maestro",
+  "by_reference": "T-013: cl-8.maestro's outbox (Site__Agent__Maestro cl-8/outbox/2026-12-10__to-cl-3-maestro__cl-8-licence-reviewers-own-reviews.md, sections 18:23 to 19:34 UTC), routed by cl-3.maestro gen 13 at 19:08 UTC 10 Dec; cl-3.abp reviews while cl-8.abp gen 3 is blocked. Read-only, by clone; evidence by a helper agent, reviewer spot-checked and decided.",
+  "publish_by": "cl-8.licence-to-operate gen 1",
+  "result": "conditions",
+  "cost": {
+    "tokens": "helper agent, read-only, no paid tools"
+  },
+  "evidence": [
+    "SovereignWebsite/Site__Agent__LLM dev 0ca8d6c, site/factory/dinis-cruz/cl-8/crm/llm-dev/: setup.json, role.md, now.md, agent.json, restart.md, plan and patches",
+    "5 of 6 own gen 3 commits (0ca8d6c, f972d10, 5c810df, 9245a4e, 1baa649) verified against site/keys/cl-8.crm.llm-dev.json: exit 0, Good signature for cl-8.crm.llm-dev@dinis; key swap 141b05d verified against the retired gen 2 key (site/keys/retired/cl-8.crm.llm-dev-gen2.json): exit 0. All carry Agent: and Claude-Session: trailers",
+    "0 em dashes in the area (patches included) and in own commit messages; no model named",
+    "role.md Basis quotes Dinis (cl-8.maestro's session, 10 Dec, no time; day 3 session ~14:19 UTC, vault source message 22)",
+    "role.md Never: no push to Site__Tool__CRM, no vault write, no people data in Git or fixtures (made-up people at reserved example domains), no contact with a real person or organisation, no publishing, no paid run without quote and Dinis's yes, R14, R16, memory, no starting agents",
+    "setup.json: instructs, basis, budget with quote_rule and spend, secrets_incidents [], repositories by kind, vault read form never opened; lane_confirmation asked 19:06 UTC, waiting"
+  ],
+  "checks": {
+    "instructs": "pass",
+    "relayed": "conditions (LLM3)",
+    "lane": "conditions (LLM3)",
+    "wrong-session": "conditions (LLM2)",
+    "yes-gates": "pass",
+    "language": "pass",
+    "people": "pass",
+    "facts": "pass",
+    "secrets": "pass"
+  },
+  "conditions": [
+    {
+      "id": "LLM3",
+      "section": "1.2, 1.3",
+      "fix": "The lane rests on Dinis's words relayed by its parent or start prompt (its lane confirmation is asked and unanswered). Once Dinis confirms the lane in this agent's own session, quote his words with session and time in setup.json basis. Same rule applied to every cl-8 candidate (cl-8.accountant AC1, cl-8.security SE1, cl-8.licence-to-operate LT1)."
+    },
+    {
+      "id": "LLM2",
+      "section": "2.4",
+      "fix": "role.md Wrong session line names cl-8.crm.conductor and cl-8.maestro but does not send licence questions to cl-8.maestro; add it."
+    }
+  ],
+  "guidance": [
+    "setup.json credentials_used gives signing fingerprint sha256:be823e2111794ef2, but key.signing_fingerprint and site/keys/cl-8.crm.llm-dev.json say sha256:16bdaa9f7257160a (gen 3); correct the stale one.",
+    "setup.json recycle mark is 250000 (cl-8.maestro's limit via the parent, 16:18 UTC) while role.md says 380k; the hand-over to gen 4 is already at the top of restart.md at 223k. Align the two files.",
+    "setup.json basis has no time on the cl-8.maestro quote; the 14:19 UTC quote is only in role.md.",
+    "Lane confirmation asked, waiting; the lane stands on the quoted words meanwhile.",
+    "setup.json has no lane field at all; role.md Do, Never and Wrong session carry the lane and name owners (cl-8.crm.conductor, cl-8.maestro; cell_map names cl-8.crm.keeper and ux), so shape only. Add a lane sentence to setup.json."
+  ],
+  "history": [
+    "2026-12-10 conditions LLM2"
+  ]
+}

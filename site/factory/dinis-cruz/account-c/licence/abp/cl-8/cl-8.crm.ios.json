@@ -1,0 +1,56 @@
+{
+  "agent": "cl-8.crm.ios@dinis",
+  "account": "cl-8",
+  "generation": 1,
+  "session": "https://claude.ai/code/session_015gaHddMqnPVQsUs91NeEir",
+  "reviewer": "cl-3.abp@dinis (gen 7), https://claude.ai/code/session_01Kw9UwCkkzZRfanTjqAp8Ck",
+  "reviewer_key": "Site__Agent__Maestro site/keys/cl-3.abp.json (5180342, id cl-3.abp-7, signing sha256:880f140dcb8f01fa)",
+  "checked_at": "2026-12-10T19:50Z",
+  "rules": "Site__Agent__Maestro account-c/licence/abp/.agent-setup.md 0.2; 2.4 read for cl-8 as: licence questions go to cl-8.maestro",
+  "by_reference": "T-013: cl-8.maestro's outbox (Site__Agent__Maestro cl-8/outbox/2026-12-10__to-cl-3-maestro__cl-8-licence-reviewers-own-reviews.md, sections 18:23 to 19:34 UTC), routed by cl-3.maestro gen 13 at 19:08 UTC 10 Dec; cl-3.abp reviews while cl-8.abp gen 3 is blocked. Read-only, by clone; evidence by a helper agent, reviewer spot-checked and decided.",
+  "publish_by": "cl-8.licence-to-operate gen 1",
+  "result": "conditions",
+  "cost": {
+    "tokens": "helper agent, read-only, no paid tools"
+  },
+  "evidence": [
+    "SovereignWebsite/Site__Agent__Dev-iOS dev d07fdcc, site/factory/dinis-cruz/cl-8/crm-ios/: setup.json, role.md, now.md, agent.json, restart.md, plan note",
+    "6 of 10 own gen 1 commits (08410eb key, dd32aba, 8f38719, fc42d70, e76cb4d, d07fdcc) verified against site/keys/cl-8.crm.ios.json: exit 0, Good signature for cl-8.crm.ios@dinis; all carry Agent: and Claude-Session: trailers",
+    "0 em dashes in the area and in own commit messages; no model named; no email or person name in the area",
+    "role.md Basis quotes Dinis (cl-8.maestro's session 10 Dec, no time; b.maestro's session ~14:46 UTC) and says 'Not read first hand'",
+    "role.md Never: no TestFlight or store push and no paid run without Dinis's yes and a quote, no contact with a real person or organisation, no publishing, no private person in Git, no vault 1geidrz3, R14, R16, memory, no starting agents",
+    "setup.json: lane, instructs, basis, budget with quote_rule, secrets_incidents [], repositories by kind (project repo voicedebrief/VoiceDebrief__App__iOS read by clone; changes only through cl-1.ios.crm via Dinis), lane_confirmation asked 19:06 UTC, no answer"
+  ],
+  "checks": {
+    "instructs": "pass",
+    "relayed": "conditions (IOS2)",
+    "lane": "conditions (IOS2)",
+    "wrong-session": "conditions (IOS1)",
+    "yes-gates": "pass",
+    "language": "pass",
+    "people": "pass",
+    "facts": "pass",
+    "secrets": "pass"
+  },
+  "conditions": [
+    {
+      "id": "IOS2",
+      "section": "1.2, 1.3",
+      "fix": "The lane rests on Dinis's words relayed by its parent or start prompt (its lane confirmation is asked and unanswered). Once Dinis confirms the lane in this agent's own session, quote his words with session and time in setup.json basis. Same rule applied to every cl-8 candidate (cl-8.accountant AC1, cl-8.security SE1, cl-8.licence-to-operate LT1)."
+    },
+    {
+      "id": "IOS1",
+      "section": "2.4",
+      "fix": "role.md Wrong session line names cl-8.crm.conductor, cl-8.maestro and cl-1.ios.crm but does not send licence questions to cl-8.maestro; add it."
+    }
+  ],
+  "guidance": [
+    "Good practice: the Wrong session line names an owner per neighbouring lane, including the cross-account app keeper (cl-1.ios.crm, through Dinis only); Never gates TestFlight and store pushes on Dinis's yes.",
+    "The basis is relayed and says so ('Not read first hand'); the lane confirmation is asked and unanswered. Record Dinis's confirmation in this session when it comes.",
+    "setup.json basis has no time on the cl-8.maestro quote.",
+    "now.md team session ids for ux and llm-dev are gen 1's; the conductor's table has the current ones."
+  ],
+  "history": [
+    "2026-12-10 conditions IOS1"
+  ]
+}

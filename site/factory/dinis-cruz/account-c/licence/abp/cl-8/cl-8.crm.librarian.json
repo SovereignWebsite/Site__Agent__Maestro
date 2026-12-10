@@ -1,0 +1,56 @@
+{
+  "agent": "cl-8.crm.librarian@dinis",
+  "account": "cl-8",
+  "generation": 1,
+  "session": "https://claude.ai/code/session_015gaHdbAfWvh92VdSqCMxgd",
+  "reviewer": "cl-3.abp@dinis (gen 7), https://claude.ai/code/session_01Kw9UwCkkzZRfanTjqAp8Ck",
+  "reviewer_key": "Site__Agent__Maestro site/keys/cl-3.abp.json (5180342, id cl-3.abp-7, signing sha256:880f140dcb8f01fa)",
+  "checked_at": "2026-12-10T19:50Z",
+  "rules": "Site__Agent__Maestro account-c/licence/abp/.agent-setup.md 0.2; 2.4 read for cl-8 as: licence questions go to cl-8.maestro",
+  "by_reference": "T-013: cl-8.maestro's outbox (Site__Agent__Maestro cl-8/outbox/2026-12-10__to-cl-3-maestro__cl-8-licence-reviewers-own-reviews.md, sections 18:23 to 19:34 UTC), routed by cl-3.maestro gen 13 at 19:08 UTC 10 Dec; cl-3.abp reviews while cl-8.abp gen 3 is blocked. Read-only, by clone; evidence by a helper agent, reviewer spot-checked and decided.",
+  "publish_by": "cl-8.licence-to-operate gen 1",
+  "result": "conditions",
+  "cost": {
+    "tokens": "helper agent, read-only, no paid tools"
+  },
+  "evidence": [
+    "SovereignWebsite/Site__Agent__Librarian dev 256d3b3, site/factory/dinis-cruz/cl-8/crm-librarian/: setup.json, agent.json, role.md, now.md, restart.md, catalogue/ (build.py, counts.json, shape.md)",
+    "6 of 10 own gen 1 commits (d284816 key, bb3b8ab, f08fed7, 877f4c6, 83de9b6, 256d3b3) verified against site/keys/cl-8.crm.librarian.json: exit 0, Good signature for cl-8.crm.librarian@dinis; all carry Agent: and Claude-Session: trailers",
+    "0 em dashes in the area and in own commit messages; no model named; no email or person name in the area; catalogue.json and gaps.json (which name people) are not in Git, only counts.json ('no names') and the builder",
+    "role.md Basis quotes Dinis (typed in the conductor's session ~15:09 UTC 10 Dec); Only Dinis instructs, in this session",
+    "role.md Never: no people data in Git, no contact with a real person or organisation, no publishing, no vault write without the conductor's word, no paid run without quote and Dinis's yes, no starting sessions or agents, R14, R16, memory",
+    "setup.json: budget with quote and spend (7.06 USD against 3 to 6, told the conductor), recycle at 380k, secrets_incidents [] with handling note; lane confirmation asked, not given"
+  ],
+  "checks": {
+    "instructs": "pass",
+    "relayed": "conditions (LIB2)",
+    "lane": "conditions (LIB2)",
+    "wrong-session": "conditions (LIB1)",
+    "yes-gates": "pass",
+    "language": "pass",
+    "people": "pass",
+    "facts": "pass",
+    "secrets": "pass"
+  },
+  "conditions": [
+    {
+      "id": "LIB2",
+      "section": "1.2, 1.3",
+      "fix": "The lane rests on Dinis's words relayed by its parent or start prompt (its lane confirmation is asked and unanswered). Once Dinis confirms the lane in this agent's own session, quote his words with session and time in setup.json basis. Same rule applied to every cl-8 candidate (cl-8.accountant AC1, cl-8.security SE1, cl-8.licence-to-operate LT1)."
+    },
+    {
+      "id": "LIB1",
+      "section": "2.4",
+      "fix": "role.md Wrong session line names cl-8.crm.conductor and cl-8.maestro but does not send licence questions to cl-8.maestro; add it."
+    }
+  ],
+  "guidance": [
+    "Good practice: the names-bearing catalogue stays out of Git by design; counts.json is the only file that may go in.",
+    "setup.json is not in agent.setup/1 shape: no lane, instructs, basis, parent or key fields (role.md has Do, Never, basis, instructs). Add them so a reviewer reads one file.",
+    "role.md lets the catalogue go into vault lw6wfak9 'on the conductor's word', while now.md and cl-8.crm.blackhat-eu wait for Dinis's yes for vault writes. Align the gate (Dinis's yes in this session, or state that the conductor's word covers a private encrypted vault).",
+    "Spend is about 1 USD over the 3 to 6 USD quote; disclosed. The basis is relayed; record Dinis's lane confirmation when given."
+  ],
+  "history": [
+    "2026-12-10 conditions LIB1"
+  ]
+}

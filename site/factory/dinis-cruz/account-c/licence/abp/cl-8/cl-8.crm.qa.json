@@ -1,0 +1,56 @@
+{
+  "agent": "cl-8.crm.qa@dinis",
+  "account": "cl-8",
+  "generation": 1,
+  "session": "https://claude.ai/code/session_015gaHdc2J1nZnbk9zBLXrzi",
+  "reviewer": "cl-3.abp@dinis (gen 7), https://claude.ai/code/session_01Kw9UwCkkzZRfanTjqAp8Ck",
+  "reviewer_key": "Site__Agent__Maestro site/keys/cl-3.abp.json (5180342, id cl-3.abp-7, signing sha256:880f140dcb8f01fa)",
+  "checked_at": "2026-12-10T19:50Z",
+  "rules": "Site__Agent__Maestro account-c/licence/abp/.agent-setup.md 0.2; 2.4 read for cl-8 as: licence questions go to cl-8.maestro",
+  "by_reference": "T-013: cl-8.maestro's outbox (Site__Agent__Maestro cl-8/outbox/2026-12-10__to-cl-3-maestro__cl-8-licence-reviewers-own-reviews.md, sections 18:23 to 19:34 UTC), routed by cl-3.maestro gen 13 at 19:08 UTC 10 Dec; cl-3.abp reviews while cl-8.abp gen 3 is blocked. Read-only, by clone; evidence by a helper agent, reviewer spot-checked and decided.",
+  "publish_by": "cl-8.licence-to-operate gen 1",
+  "result": "conditions",
+  "cost": {
+    "tokens": "helper agent, read-only, no paid tools"
+  },
+  "evidence": [
+    "SovereignWebsite/Site__Agent__QA dev e7b1aed, site/factory/dinis-cruz/cl-8/crm-qa/: setup.json, role.md, now.md, agent.json, restart.md, runs/, nfr/",
+    "6 of 13 own gen 1 commits (da60f40 key, 9ea7fb2, 1aff7d0, 8a2a7f7, fbf2d25, e7b1aed) verified against site/keys/cl-8.crm.qa.json: exit 0, Good signature for cl-8.crm.qa@dinis; all carry Agent: and Claude-Session: trailers",
+    "0 em dashes in the area and in own commit messages; no model named; no key or token pattern; the only addresses are agent@riskmandate.ai labelled 'Contact us' (role.md) and made-up test strings in a probe script",
+    "setup.json lane says what it does and does not (patches in a scratch clone; never a real vault; no push to Site__Tool__CRM); role.md Wrong session names cl-8.crm.conductor and cl-8.maestro",
+    "role.md I never do: no contact with a real person or organisation, no publishing, no paid run without quote and Dinis's yes, no starting agents, R14, R16, memory, no private person in Git",
+    "setup.json: instructs, basis (quote with session, date, 'not read first hand'), budget with quote_rule, secrets_incidents [], lane_confirmation asked 19:08 UTC, none yet. Spend 14.98 USD against a 5 to 10 USD quote, told to the conductor; 382,406 tokens at 19:06 UTC, hand-over written at the top of restart.md"
+  ],
+  "checks": {
+    "instructs": "pass",
+    "relayed": "conditions (QA2)",
+    "lane": "conditions (QA2)",
+    "wrong-session": "conditions (QA1)",
+    "yes-gates": "pass",
+    "language": "pass",
+    "people": "pass",
+    "facts": "pass",
+    "secrets": "pass"
+  },
+  "conditions": [
+    {
+      "id": "QA2",
+      "section": "1.2, 1.3",
+      "fix": "The lane rests on Dinis's words relayed by its parent or start prompt (its lane confirmation is asked and unanswered). Once Dinis confirms the lane in this agent's own session, quote his words with session and time in setup.json basis. Same rule applied to every cl-8 candidate (cl-8.accountant AC1, cl-8.security SE1, cl-8.licence-to-operate LT1)."
+    },
+    {
+      "id": "QA1",
+      "section": "2.4",
+      "fix": "role.md Wrong session line names cl-8.crm.conductor and cl-8.maestro but does not send licence questions to cl-8.maestro; add it."
+    }
+  ],
+  "guidance": [
+    "Good practice: only made-up vaults on a stand-in service; PASS or findings with a fix each, in runs/; role.md carries the contact address rule (agent@riskmandate.ai, 'Contact us').",
+    "Spend is over the parent's quote (14.98 against 5 to 10 USD); it is disclosed. Record Dinis's yes or a fresh quote for the extra (3.2).",
+    "The basis is relayed and says 'not read first hand'; the 'first point of contact' quote has no session or time in role.md (it is ~14:19 UTC 10 Dec in the day 3 session, per the UX and LLM files). Record Dinis's lane confirmation when given.",
+    "Gen 2 is expected; check its set-up when it starts."
+  ],
+  "history": [
+    "2026-12-10 conditions QA1"
+  ]
+}

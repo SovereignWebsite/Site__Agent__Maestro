@@ -1,0 +1,56 @@
+{
+  "agent": "cl-8.crm.security@dinis",
+  "account": "cl-8",
+  "generation": 1,
+  "session": "https://claude.ai/code/session_015gaHdeC6RnLKSKJmd7a61L",
+  "reviewer": "cl-3.abp@dinis (gen 7), https://claude.ai/code/session_01Kw9UwCkkzZRfanTjqAp8Ck",
+  "reviewer_key": "Site__Agent__Maestro site/keys/cl-3.abp.json (5180342, id cl-3.abp-7, signing sha256:880f140dcb8f01fa)",
+  "checked_at": "2026-12-10T19:50Z",
+  "rules": "Site__Agent__Maestro account-c/licence/abp/.agent-setup.md 0.2; 2.4 read for cl-8 as: licence questions go to cl-8.maestro",
+  "by_reference": "T-013: cl-8.maestro's outbox (Site__Agent__Maestro cl-8/outbox/2026-12-10__to-cl-3-maestro__cl-8-licence-reviewers-own-reviews.md, sections 18:23 to 19:34 UTC), routed by cl-3.maestro gen 13 at 19:08 UTC 10 Dec; cl-3.abp reviews while cl-8.abp gen 3 is blocked. Read-only, by clone; evidence by a helper agent, reviewer spot-checked and decided.",
+  "publish_by": "cl-8.licence-to-operate gen 1",
+  "result": "conditions",
+  "cost": {
+    "tokens": "helper agent, read-only, no paid tools"
+  },
+  "evidence": [
+    "SovereignWebsite/Site__Agent__Security dev 950175f (own gen 1 commits to 1ffc3a7; later commits are cl-8.security's), site/factory/dinis-cruz/cl-8/crm-security/: setup.json, role.md, now.md, agent.json, restart.md, reviews/, patches/",
+    "6 of 33 own gen 1 commits (1382cf8 key, 4418b33, f7f4fee, 2cdc7d1, bcfaae5, 1ffc3a7) verified against site/keys/cl-8.crm.security.json: exit 0, Good signature for cl-8.crm.security@dinis; all carry Agent: and Claude-Session: trailers",
+    "0 em dashes in the area and in own commit messages; no model named; no key or token pattern and no email or person name in the area (patch carries only the plain Claude author line)",
+    "setup.json lane says what it does and does not (read only on real vaults and tokens; lands only through cl-8.crm.keeper on Dinis's word); role.md: not cl-8.security, never reviews its team's licences",
+    "role.md Never: no tests on real vaults or tokens, no contact with a real person or organisation, no publishing, no paid run without quote and Dinis's yes, R14, R16, memory, no starting agents, no secret quoted in a finding",
+    "setup.json budget has quote_rule; secrets_incidents [] with note; spend 19.35 USD at 19:06 UTC against a 5 to 10 USD quote, disclosed in now.md; context 402,138 at 19:06 UTC, recycle hand-over written at the top of restart.md"
+  ],
+  "checks": {
+    "instructs": "pass",
+    "relayed": "conditions (SEC1)",
+    "lane": "pass",
+    "wrong-session": "conditions (SEC2)",
+    "yes-gates": "pass",
+    "language": "pass",
+    "people": "pass",
+    "facts": "pass",
+    "secrets": "pass"
+  },
+  "conditions": [
+    {
+      "id": "SEC1",
+      "section": "1.3",
+      "fix": "The only basis (setup.json basis, role.md Basis) is Dinis's generic 'start all of the cells to do with CRM ...' relayed by cl-8.maestro and the conductor, with no session id or time, and nothing for the security lane. setup.json lane_confirmation says it was not yet asked in this session (gen 2 is to ask). Quote Dinis's own words for the lane with session and time, or record his confirmation."
+    },
+    {
+      "id": "SEC2",
+      "section": "2.4",
+      "fix": "role.md Wrong session line names cl-8.crm.conductor and cl-8.maestro but does not send licence questions to cl-8.maestro; add it."
+    }
+  ],
+  "guidance": [
+    "Good practice: reviews/ holds findings with severity, evidence and a fix each; read only on real vaults; a live throwaway-vault test was refused by the permission check and not worked around.",
+    "Spend 19.35 USD is over the parent's 5 to 10 USD quote; it is disclosed in now.md, but record Dinis's yes or a fresh quote for the extra, since 3.2 asks for the quote before paid work.",
+    "Context passed the 380k mark (402,138); hand-over is written (1ffc3a7). Gen 2 is to start; check its set-up when it does.",
+    "setup.json cell_map peer session ids for ux and llm-dev are earlier generations'; the conductor's table has the current ones."
+  ],
+  "history": [
+    "2026-12-10 conditions SEC1, SEC2"
+  ]
+}
