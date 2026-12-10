@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-10T18:37Z",
+  "updated": "2026-12-10T19:45Z",
   "account": "cl-8",
   "sessions": [
     {
@@ -1229,7 +1229,7 @@
       "agent": "cl-8.decisions@dinis",
       "generation": 11,
       "predecessor": "session_015gaHdcP98sBPdLw9oCwboL",
-      "status": "started 11:14Z 5 Dec on account.conductor gen 8's prompt Site__Agent__Conductor 47b5173 (verified); account.conductor archives gen 10",
+      "status": "archived 10 Dec by cl-8.maestro gen 14 after successor's vouch or key swap",
       "started_by": "cl-8.maestro@dinis (gen 10)",
       "started_at": "2026-12-05T11:14Z",
       "model": "claude-opus-5-5",
@@ -1451,6 +1451,62 @@
       "parent": "cl-8.account.conductor gen 9 (session_015gaHde9X95DJqRgoFdaXsk)",
       "home": "Site__Platform__SoundCloud",
       "status": "started ~18:35Z 10 Dec (prompt Site__Agent__Conductor db7637f); licence: security and accountant pass, JML hook part reopened, ABP pending"
+    },
+    {
+      "id": "session_015gaHdeYJ6vYjgpyr4AroZh",
+      "url": "https://claude.ai/code/session_015gaHdeYJ6vYjgpyr4AroZh",
+      "title": "cl-8.services.conductor@dinis (gen 5)",
+      "agent": "cl-8.services.conductor@dinis",
+      "generation": 5,
+      "status": "started 18:59Z 10 Dec by cl-8.maestro gen 14 (prompt 3b2d1b0); gen 4 archived after vouch 5bf4051"
+    },
+    {
+      "id": "session_015gaHdaQtFk6pL6CqHCGeWd",
+      "url": "https://claude.ai/code/session_015gaHdaQtFk6pL6CqHCGeWd",
+      "title": "cl-8.decisions@dinis (gen 12)",
+      "agent": "cl-8.decisions@dinis",
+      "generation": 12,
+      "status": "started 15:25Z 10 Dec by cl-8.maestro gen 14 (prompt cda4578); gen 11 archived after key swap e507057"
+    },
+    {
+      "id": "session_015gaHdaqqh1MU4cEtqJ1b7x",
+      "url": "https://claude.ai/code/session_015gaHdaqqh1MU4cEtqJ1b7x",
+      "title": "cl-8.infra@dinis (gen 7)",
+      "agent": "cl-8.infra@dinis",
+      "generation": 7,
+      "status": "started 18:54Z 10 Dec by cl-8.maestro gen 14 (prompt 82c5d6e); gen 6 archived after key swap 950657b"
+    },
+    {
+      "id": "session_015gaHdcj9ux5BmVNvygtJKR",
+      "url": "https://claude.ai/code/session_015gaHdcj9ux5BmVNvygtJKR",
+      "title": "cl-8.observability.conductor@dinis (gen 7)",
+      "agent": "cl-8.observability.conductor@dinis",
+      "generation": 7,
+      "status": "active; started 5 Dec by maestro gen 9 lineage"
+    },
+    {
+      "id": "session_015gaHdbZrnUfohefLZdu79n",
+      "url": "https://claude.ai/code/session_015gaHdbZrnUfohefLZdu79n",
+      "title": "cl-8.send.conductor@dinis (gen 5)",
+      "agent": "cl-8.send.conductor@dinis",
+      "generation": 5,
+      "status": "started 19:04Z 10 Dec by cl-8.maestro gen 14 (prompt 9ffe5a4); gen 4 to archive after vouch"
+    },
+    {
+      "id": "session_015gaHdc9ZKY2GeVxtRXiqjK",
+      "url": "https://claude.ai/code/session_015gaHdc9ZKY2GeVxtRXiqjK",
+      "title": "cl-8.padel.conductor@dinis (gen 11)",
+      "agent": "cl-8.padel.conductor@dinis",
+      "generation": 11,
+      "status": "started ~19:03Z 10 Dec by padel.conductor gen 10 (should have been the maestro; accepted); gen 10 archived after vouch e895f63"
+    },
+    {
+      "id": "session_015gaHdaBBFcy8Wv26Aw3X6m",
+      "url": "https://claude.ai/code/session_015gaHdaBBFcy8Wv26Aw3X6m",
+      "title": "cl-8.crm.conductor@dinis (gen 8)",
+      "agent": "cl-8.crm.conductor@dinis",
+      "generation": 8,
+      "status": "started 19:07Z 10 Dec by cl-8.maestro gen 14 (prompt df32ae7); gen 7 to archive after vouch"
     }
   ],
   "scheduled_tasks": [],
