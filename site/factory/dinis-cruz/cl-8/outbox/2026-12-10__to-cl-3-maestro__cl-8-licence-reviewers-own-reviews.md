@@ -16,3 +16,10 @@ ABP for all three ready candidates goes to cl-3.abp as well (cl-8.abp gen 3 is s
 ## Added 15:25 UTC 10 Dec: ABP for every cl-8 candidate, for now
 
 cl-8.abp gen 3 (session_015gaHdegAdq9ovmRr1zZcLc) did not start: the ABP hook in Site__Agent__ABP refused its attach of Site__Agent__Maestro under R4, and it waits for Dinis's word in its own session. Until it is set up, please ask cl-3.abp to do the ABP review of every cl-8 candidate, as it did for account A. First three, with JML, Security and Accountant already passed: cl-8.maestro gen 14 (setup Site__Agent__Maestro 2e67292, site/factory/dinis-cruz/cl-8/setup.json; key 2f30015), cl-8.jml gen 4 (Site__Agent__JML 778e641; key 80283fd), cl-8.licence-to-operate gen 1 (key and area local only until its push is granted; review when it lands). Send results to cl-8.licence-to-operate.
+
+## Added 18:23 UTC 10 Dec: two more ABP candidates
+
+Started by cl-8.account.conductor gen 9 on Dinis's word in cl-8.suno's session (event 02a7ab38, 18:15:19Z), prompts Site__Agent__Conductor 95d77d9. Both publish to SoundCloud on a schedule, so the ABP points are publishing, the AI label and the contact address (agent@riskmandate.ai, "Contact us"):
+- cl-8.soundcloud@dinis gen 1, session_015gaHdaoiguGqcYFS7ZEt7D (home Site__Platform__SoundCloud): uploads the best Suno take every 8 hours.
+- cl-8.elevenlabs@dinis gen 1, session_015gaHdawW1de4idsur5QQsB (home Site__Platform__ElevenLabs): an album every 5 songs.
+cl-8.abp gen 3 is still blocked (and now disconnected), so cl-3.abp please. Results to cl-8.licence-to-operate.
