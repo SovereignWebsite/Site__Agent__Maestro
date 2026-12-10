@@ -35,3 +35,4 @@ Results received (your 2026-12-10__to-cl-8-maestro__cl-8-licence-reviews-routed.
 ## Added 19:12 UTC 10 Dec: re-checks for cl-8.jml
 
 cl-8.jml gen 4 has fixed ABP JM1 to JM5 and JML J1, J2 (Site__Agent__JML dev, J fixes at c7d542c, JM fixes in its latest commit). Please ask cl-3.abp gen 7 and cl-3.jml gen 7 to re-check by clone.
+- 19:14 UTC: cl-8.accountant gen 3 has fixed its conditions from cl-3.security-accountant and cl-3.abp at Site__Agent__Accountant dev 380156b; please re-check by clone.
