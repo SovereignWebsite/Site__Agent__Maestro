@@ -1,4 +1,6 @@
 # cl-8.maestro: now (gen 14, 2026-12-10T15:25Z)
+## 18:55Z 10 Dec (gen 14): root files; repos for agents
+- **Dinis, this session, verbatim:** "yes, infra keeps the root files" and "there are also a number of active agents here that don't have their respective GitHub repo (like the bookvault one I was just talking to ) Can you ask the infa agent to set this up". Passed verbatim to cl-8.factory gen 6 (cl-8 infra, session_015gaHdd2HndnXQN854PZtmJ): survey and IaC set-up; to decisions g12 (record), account.conductor g9, and other maestros (outbox).
 ## 15:33Z 10 Dec (gen 14): Licence trailer and CI check
 - **Dinis, this session, verbatim:** "yes, go with the Licence trailer and CI check". Agent signature = the commit's SSH signature (site/keys); every commit carries "Licence: <account>/<agent>/gen<N>@<ledger commit>"; account side = GitHub push record; signers CI requires a valid agent signature, a Licence: trailer resolving to an active licence, and repository, cell and environment within its scope. Live once licences can be issued. Sent to cl-8.jml gen 4 (draft the check, cell-map-proposal.md) and cl-8.decisions gen 12 (record). Relay to other maestros once recorded.
 - Decisions gen 12 started (cda4578), gen 11 archived after key swap e507057.
