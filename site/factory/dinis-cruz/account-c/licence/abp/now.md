@@ -20,6 +20,8 @@ Key: site/keys/cl-3.abp.json, id cl-3.abp-7, signing sha256:880f140dcb8f01fa (pu
 
 - T-011, cl-8 (asked 16:08 UTC 10 Dec, cl-8.abp gen 3 blocked): cl-8.maestro gen 14 MA1 to MA3, cl-8.jml gen 4 JM1 to JM5, cl-8.accountant gen 3 AC1 to AC4, cl-8.security gen 6 SE1 to SE5; licence/abp/cl-8/. cl-8.licence-to-operate gen 1 once its key and area land.
 
+- T-011 re-checks and T-013 (asked 19:08 UTC 10 Dec): cl-8.maestro and cl-8.jml pass; cl-8.accountant AC1, cl-8.security SE1 open (a861188); cl-8.licence-to-operate LT1 to LT3 (a861188); soundcloud SC1 to SC4, elevenlabs EL1, EL2 (66bd431); twelve CRM cells conditions (dd2390f); eight conductors conditions. Rule applied to all: a relayed, unconfirmed lane is a 1.3 condition; licence questions to cl-8.maestro is a 2.4 condition.
+
 ## Waiting (nothing to do until a candidate reports)
 - Account A re-checks when fixes are reported (through the maestros).
 - cl-3.elevenlabs: one-line abp.json update once its home moves.
