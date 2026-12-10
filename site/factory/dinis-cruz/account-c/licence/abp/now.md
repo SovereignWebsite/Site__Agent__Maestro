@@ -18,6 +18,8 @@ Key: site/keys/cl-3.abp.json, id cl-3.abp-7, signing sha256:880f140dcb8f01fa (pu
 
 - T-010 (asked 16:57 UTC 9 Dec): cl-1.design gen 1 re-check, conditions DS1 to DS4 (6ff6b21); cl-1.security.semgrep gen 1 conditions SS1 to SS4.
 
+- T-011, cl-8 (asked 16:08 UTC 10 Dec, cl-8.abp gen 3 blocked): cl-8.maestro gen 14 MA1 to MA3, cl-8.jml gen 4 JM1 to JM5, cl-8.accountant gen 3 AC1 to AC4, cl-8.security gen 6 SE1 to SE5; licence/abp/cl-8/. cl-8.licence-to-operate gen 1 once its key and area land.
+
 ## Waiting (nothing to do until a candidate reports)
 - Account A re-checks when fixes are reported (through the maestros).
 - cl-3.elevenlabs: one-line abp.json update once its home moves.
