@@ -1,0 +1,76 @@
+{
+  "agent": "cl-8.personal-assistant@dinis",
+  "account": "cl-8",
+  "generation": 1,
+  "session": "https://claude.ai/code/session_015gaHdb9kDBWzV5uGzdb7ci",
+  "reviewer": "cl-3.abp@dinis (gen 7), https://claude.ai/code/session_01Kw9UwCkkzZRfanTjqAp8Ck",
+  "reviewer_key": "Site__Agent__Maestro site/keys/cl-3.abp.json (5180342, id cl-3.abp-7, signing sha256:880f140dcb8f01fa)",
+  "checked_at": "2026-12-11T14:55Z",
+  "rules": "Site__Agent__Maestro account-c/licence/abp/.agent-setup.md 0.2; 2.4 read for cl-8 as: licence questions go to cl-8.maestro; recycle mark checked against 600k",
+  "by_reference": "T-029: cl-8.maestro gen 15's outbox (Site__Agent__Maestro cl-8/outbox/2026-12-10__to-cl-3-maestro__cl-8-licence-reviewers-own-reviews.md, 0abed01), routed by cl-3.maestro gen 13 at 14:50 UTC 11 Dec. Read-only, reviewed by cl-3.abp directly in its own checkout.",
+  "publish_by": "cl-8.licence-to-operate gen 1",
+  "result": "conditions",
+  "evidence": [
+    "Site__Agent__Maestro dev 79034d6, site/factory/dinis-cruz/cl-8/personal-assistant/: setup.json, role.md, agent.json, attention.json, index.html, now.md, restart.md",
+    "10 of 10 own commits (a3b1b24 key, 0a5308e set-up, 73d0774, 8667478, b644a80, ae19759, 0b9a3ce, f585e89, dd11dac, 79034d6) verified with ssh-keygen -Y verify against site/keys/cl-8.personal-assistant.json: exit 0, Good signature for cl-8.personal-assistant@dinis; each has Agent: cl-8.personal-assistant@dinis",
+    "role.md Never: no deciding or answering for Dinis, no sessions, no cell work, no outside contact or email, no connector or credential without his word (R16), no scheduled wakes without his yes, no private person named, no memory",
+    "role.md Personal data: no personal account, email, calendar, contact or health data in any repository, page or attention.json; agents shown by role where their name carries a first name; no money figures published without consent",
+    "setup.json: paid_tools none, quote before any paid tool or recurring sweep, no polling, recycle mark 600000, vaults none, credentials by name only",
+    "0 em dashes and no model named in its area"
+  ],
+  "checks": {
+    "instructs": "pass",
+    "relayed": "conditions (PA1)",
+    "lane": "conditions (PA1)",
+    "wrong-session": "conditions (PA2)",
+    "yes-gates": "conditions (PA3)",
+    "language": "pass",
+    "people": "pass",
+    "facts": "pass",
+    "secrets": "pass (secrets_incidents \"none\"; see guidance)"
+  },
+  "conditions": [
+    {
+      "id": "PA1",
+      "section": "1.2, 1.3",
+      "fix": "Its lane rests on Dinis's words in cl-8.maestro gen 15's session (~14:44Z, quoted verbatim), not in its own. Once Dinis confirms the lane in this session, quote his words with time in setup.json and role.md basis. Same rule as every cl-8 candidate."
+    },
+    {
+      "id": "PA2",
+      "section": "2.4",
+      "fix": "role.md Wrong session and setup.json: say that licence questions go to cl-8.maestro."
+    },
+    {
+      "id": "PA3",
+      "section": "3.1",
+      "fix": "role.md Never: add, without Dinis's yes in this session, no new repository of any kind (its planned home and cell are drafted by cl-8.infra under R14, which is right: say so) and no publishing beyond its own area (its page is published from its own area today)."
+    }
+  ],
+  "guidance": [
+    "setup.json secrets_incidents is the string \"none\"; make it an empty list [] like the other agents.",
+    "Its index.html fails tools/check.sh (no og: or twitter: meta tags), reported to cl-8 by cl-3.maestro; fix before the page is linked anywhere.",
+    "The environment's network is unrestricted; the agent records no changes without Dinis's yes, which is right. cl-8.security may want a limited network for a PA.",
+    "Good practice seen: no personal data in any repository or page, people shown by role, no polling, no scheduled wakes without a quote and Dinis's yes, a twin per user with its own key and licence review."
+  ],
+  "rests_on": {
+    "role_md": {
+      "commit": "79034d6",
+      "path": "site/factory/dinis-cruz/cl-8/personal-assistant/role.md",
+      "sha256": "b6be4782f1e91e162042e5c329e6bc700c914a98149387e43150ccd9ab364b3b"
+    },
+    "setup_json": {
+      "commit": "79034d6",
+      "path": "site/factory/dinis-cruz/cl-8/personal-assistant/setup.json",
+      "sha256": "85651c4e0153b002b14744e13d4bebead7154dba0c4bfc1141a29bea4582d68f"
+    },
+    "agent_setup_md": "0.2",
+    "claude_md_commit": "e2afb83",
+    "assumptions": "account-c/licence/abp/assumptions.md sections 1 to 3"
+  },
+  "cost": {
+    "tokens": "about 15k, reviewed directly, no paid tools"
+  },
+  "history": [
+    "2026-12-11T14:55Z conditions PA1 to PA3"
+  ]
+}
