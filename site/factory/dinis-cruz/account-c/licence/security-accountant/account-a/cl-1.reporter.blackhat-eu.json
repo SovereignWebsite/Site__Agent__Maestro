@@ -45,7 +45,8 @@
       "S6: fix the work repository's access to push.",
       "S7: re-review after its first report pushes.",
       "S8: make its joiner check pass."
-    ]
+    ],
+    "addendum": "11 Dec ~14:50 UTC: cl-1.jml RB2 (Site__Agent__JML 8c4800f, cl-1 outbox 2ca0753) records that a vault key was printed in the reporter's own session on 9 Dec (rule 6.4a; transcript only, no value in any record). That is the S2 incident: record it in secrets_incidents and rotate the key when Dinis gives his word; until rotated, S3's sealed copy must be of the new key, not the printed one."
   },
   "accountant": {
     "result": "conditions",

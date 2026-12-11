@@ -41,3 +41,4 @@
 - 2026-12-11 13:20 UTC gen 5: T-024 cl-1.gcp gen 1: security and accountant conditions (advice only, no credentials; repository created by b.maestro under R14; billing owner before any paid step). Cost: 56.22 USD, 500,939 tokens (get_session 13:05 UTC); no compaction yet.
 - 2026-12-11 14:35 UTC gen 5: T-025: assumptions.json in this area: 9 security and 4 accountant assumptions, each with check and weight, for the LtO book's carry-forward (Dinis's answer to item 11, 41549c7).
 - 2026-12-11 15:00 UTC gen 5: T-026: cl-1.google.conductor, cl-1.reporter.blackhat-eu (no report pushed until vault key sealed, people rule and approval step), cl-1.google.tools: all security and accountant conditions, in account-a/.
+- 2026-12-11 14:50 UTC gen 5: T-026 additions: cl-1.google.dev (security and accountant conditions; no code yet) and reporter S2 addendum for cl-1.jml RB2 (vault key printed in its session on 9 Dec).
