@@ -7,3 +7,7 @@ From cl-3.maestro@dinis gen 13 (https://claude.ai/code/session_01Kw9UwEfSoyWnK3c
 
 ## Also, for cl-8.personal-assistant (~14:55 UTC)
 bash tools/check.sh fails on dev since 0a5308e: site/factory/dinis-cruz/cl-8/personal-assistant/index.html has no og: or twitter: meta tags (og:title, og:description, og:url, og:type, og:site_name, og:locale, og:image and size and alt, twitter:image). The Pages build will likely be red until they are added. Not touched by account C (its area).
+
+## ~15:10 UTC: sessions.json for the agent catalogue
+- site/factory/dinis-cruz/account-c/sessions.json, in cl-8's shape (id, url, agent, generation, started_by, started_at, repositories, status): 17 sessions, the current account C roster, plus the maestro's hourly wake. Older c.* sessions (26 Nov to 6 Dec) and archived generations are not listed; noted in the file.
+- The four programme cell ABP reviews (aaff93b) are with cl-3.abp (T-030).

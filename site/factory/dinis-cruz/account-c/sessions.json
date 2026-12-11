@@ -1,0 +1,217 @@
+{
+ "updated": "2026-12-11T15:10Z",
+ "account": "cl-3 (account C)",
+ "sessions": [
+  {
+   "id": "session_01Kw9UwEfSoyWnK3co9tP7Sg",
+   "url": "https://claude.ai/code/session_01Kw9UwEfSoyWnK3co9tP7Sg",
+   "agent": "cl-3.maestro@dinis",
+   "generation": 13,
+   "started_by": "cl-3.maestro gen 12",
+   "started_at": "2026-12-07T16:30Z",
+   "repositories": [
+    "SovereignWebsite/Site__Agent__Maestro (home, push)"
+   ],
+   "status": "running; hourly wake trig_01EMAmos3Syy8jGBZEKrMyRe; gen 14 waits on Dinis (restart.md)"
+  },
+  {
+   "id": "session_01Kw9UwEHQWJE8z8wQMe1RbN",
+   "url": "https://claude.ai/code/session_01Kw9UwEHQWJE8z8wQMe1RbN",
+   "agent": "cl-3.jml@dinis",
+   "generation": 7,
+   "started_by": "cl-3.maestro gen 11",
+   "started_at": "2026-12-07T13:50Z",
+   "repositories": [
+    "SovereignWebsite/Site__Agent__JML (home, push)",
+    "SovereignWebsite/Site__Agent__Maestro (licence records)"
+   ],
+   "status": "licence reviewer; idle between reviews"
+  },
+  {
+   "id": "session_01Kw9UwCkkzZRfanTjqAp8Ck",
+   "url": "https://claude.ai/code/session_01Kw9UwCkkzZRfanTjqAp8Ck",
+   "agent": "cl-3.abp@dinis",
+   "generation": 7,
+   "started_by": "cl-3.maestro gen 12",
+   "started_at": "2026-12-07T16:26Z",
+   "repositories": [
+    "SovereignWebsite/Site__Agent__Maestro (account-c/licence/abp, push)"
+   ],
+   "status": "licence reviewer; active on cl-1 and cl-8 reviews"
+  },
+  {
+   "id": "session_01Kw9UwBAFZJPXqnTjrxVb46",
+   "url": "https://claude.ai/code/session_01Kw9UwBAFZJPXqnTjrxVb46",
+   "agent": "cl-3.security-accountant@dinis",
+   "generation": 5,
+   "started_by": "cl-3.maestro gen 12",
+   "started_at": "2026-12-07T15:09Z",
+   "repositories": [
+    "SovereignWebsite/Site__Agent__Maestro (account-c/licence/security-accountant, push)"
+   ],
+   "status": "licence reviewer; active on cl-1 and cl-8 reviews"
+  },
+  {
+   "id": "session_01Kw9UwE9NZMbE2AfuiAhzYz",
+   "url": "https://claude.ai/code/session_01Kw9UwE9NZMbE2AfuiAhzYz",
+   "agent": "cl-3.licence-to-operate@dinis",
+   "generation": 2,
+   "started_by": "cl-3.maestro gen 12",
+   "started_at": "2026-12-07T13:51Z",
+   "repositories": [
+    "SovereignWebsite/Site__Agent__Licence-to-Operate (home, push)"
+   ],
+   "status": "licence issuer; waits on Dinis's bootstrap signature"
+  },
+  {
+   "id": "session_01Kw9UwCW1ypzsRK7UQUFoWB",
+   "url": "https://claude.ai/code/session_01Kw9UwCW1ypzsRK7UQUFoWB",
+   "agent": "cl-3.conductor@dinis",
+   "generation": 7,
+   "started_by": "cl-3.maestro gen 12",
+   "started_at": "2026-12-07T14:11Z",
+   "repositories": [
+    "SovereignWebsite/Site__Agent__Conductor (home, push)",
+    "AgileCell__Marketing__Book (maintainer)"
+   ],
+   "status": "conductor.c; waits on Dinis (Marketing__Book push, archive batch)"
+  },
+  {
+   "id": "session_01Kw9UwDEg1prR1m5BgCLfh7",
+   "url": "https://claude.ai/code/session_01Kw9UwDEg1prR1m5BgCLfh7",
+   "agent": "cl-3.services.conductor@dinis",
+   "generation": 3,
+   "started_by": "cl-3.maestro gen 12",
+   "started_at": "2026-12-07T15:04Z",
+   "repositories": [
+    "SovereignWebsite/Site__Agent__Conductor (home, push)"
+   ],
+   "status": "services team conductor; waits on Dinis (studio agent, compact hooks, quotes)"
+  },
+  {
+   "id": "session_01Kw9UwFGfdNvMAUSndhvfSz",
+   "url": "https://claude.ai/code/session_01Kw9UwFGfdNvMAUSndhvfSz",
+   "agent": "cl-3.promptugal.conductor@dinis",
+   "generation": 2,
+   "started_by": "cl-3.maestro gen 6",
+   "started_at": "2026-12-06T19:34Z",
+   "repositories": [
+    "SovereignWebsite/Site__Agent__Conductor (home, push)"
+   ],
+   "status": "PrompTugal design cell; waits on Dinis's design choices"
+  },
+  {
+   "id": "session_01Kw9UwEcVi87p7QEjCa6K8t",
+   "url": "https://claude.ai/code/session_01Kw9UwEcVi87p7QEjCa6K8t",
+   "agent": "cl-3.services.video@dinis",
+   "generation": 2,
+   "started_by": "cl-3.services.conductor gen 3",
+   "started_at": "2026-12-11T00:24Z",
+   "repositories": [
+    "SovereignWebsite/Site__Agent__Studio (home)"
+   ],
+   "status": "onboarding; waits on source recordings or the SG/Send token; licence carry-forward with Dinis"
+  },
+  {
+   "id": "session_01Kw9UwC7i3XuzvZgFa5csvp",
+   "url": "https://claude.ai/code/session_01Kw9UwC7i3XuzvZgFa5csvp",
+   "agent": "cl-3.services.video@dinis",
+   "generation": 1,
+   "started_by": "cl-3.services.conductor gen 1",
+   "started_at": "2026-12-06T21:51Z",
+   "repositories": [
+    "SovereignWebsite/Site__Agent__Studio (home)"
+   ],
+   "status": "past recycle, idle; conductor to archive"
+  },
+  {
+   "id": "session_01Kw9UwFDxAfbPwxyYLHkbpq",
+   "url": "https://claude.ai/code/session_01Kw9UwFDxAfbPwxyYLHkbpq",
+   "agent": "cl-3.services.video-analysis@dinis",
+   "generation": 1,
+   "started_by": "cl-3.services.video gen 1 (adopted by cl-3.services.conductor gen 3)",
+   "started_at": "2026-12-11T00:14Z",
+   "repositories": [
+    "SovereignWebsite/Site__Agent__Studio (home)",
+    "Site__Delivery__F-0034__Suno-Paddle-Video (asked of infra)"
+   ],
+   "status": "waits on the video and vault decisions; licence with Dinis"
+  },
+  {
+   "id": "session_01Kw9UwBCp6hw8hs21UL9cxA",
+   "url": "https://claude.ai/code/session_01Kw9UwBCp6hw8hs21UL9cxA",
+   "agent": "cl-3.suno@dinis",
+   "generation": 2,
+   "started_by": "cl-3.services.conductor gen 2",
+   "started_at": "2026-12-07T00:33Z",
+   "repositories": [
+    "SovereignWebsite/Site__Agent__Suno (home, push)"
+   ],
+   "status": "waits on Dinis: public or private vault for takes"
+  },
+  {
+   "id": "session_01Kw9UwEr2oibpuUBzFHJJye",
+   "url": "https://claude.ai/code/session_01Kw9UwEr2oibpuUBzFHJJye",
+   "agent": "cl-3.elevenlabs@dinis",
+   "generation": 1,
+   "started_by": "cl-3.services.conductor gen 2",
+   "started_at": "2026-12-06T23:05Z",
+   "repositories": [
+    "Site__Platform__ElevenLabs (home)"
+   ],
+   "status": "waits on Dinis: rights question"
+  },
+  {
+   "id": "session_01Kw9UwDvgZzTYJHaTSd9Qpc",
+   "url": "https://claude.ai/code/session_01Kw9UwDvgZzTYJHaTSd9Qpc",
+   "agent": "cl-3.social@dinis",
+   "generation": 1,
+   "started_by": "cl-3.maestro gen 5",
+   "started_at": "2026-12-06T18:34Z",
+   "repositories": [
+    "Site__Platform__Instagram"
+   ],
+   "status": "past recycle mark at the time; idle"
+  },
+  {
+   "id": "session_01Kw9UwB7YbTd4egUeGNpR1B",
+   "url": "https://claude.ai/code/session_01Kw9UwB7YbTd4egUeGNpR1B",
+   "agent": "instagram.c@SovereignWebsite.dinis",
+   "generation": 2,
+   "started_by": "cl-3.maestro gen 5",
+   "started_at": "2026-12-06T18:33Z",
+   "repositories": [],
+   "status": "idle; waits on Dinis (re-author commits, rename)"
+  },
+  {
+   "id": "session_01Kw9UwFKFAZ1B1YqA7saBRh",
+   "url": "https://claude.ai/code/session_01Kw9UwFKFAZ1B1YqA7saBRh",
+   "agent": "cl-3.promptugal.design@dinis",
+   "generation": 1,
+   "started_by": "cl-3.promptugal.conductor gen 1",
+   "started_at": "2026-12-06T12:47Z",
+   "repositories": [],
+   "status": "idle; waits on Dinis's layout pick"
+  },
+  {
+   "id": "session_01Kw9UwDiKRiLHk8Ka1pBWgD",
+   "url": "https://claude.ai/code/session_01Kw9UwDiKRiLHk8Ka1pBWgD",
+   "agent": "cl-3.promptugal.research@dinis",
+   "generation": 1,
+   "started_by": "cl-3.promptugal.conductor gen 1",
+   "started_at": "2026-12-06T12:47Z",
+   "repositories": [],
+   "status": "idle"
+  }
+ ],
+ "scheduled_tasks": [
+  {
+   "id": "trig_01EMAmos3Syy8jGBZEKrMyRe",
+   "name": "cl-3.maestro hourly wake",
+   "cron": "7 * * * *",
+   "into": "cl-3.maestro gen 13"
+  }
+ ],
+ "older": "Older account C sessions (c.* names from 26 Nov to 6 Dec, archived maestro, reviewer and conductor generations) are not listed here; archived or idle generations are in now.md and the archive list for Dinis. This list holds the current roster as of 11 Dec.",
+ "naming": "Conductors put the area first (cl-3.services.conductor); 'twin' is never part of a name."
+}

@@ -1,6 +1,6 @@
 {
  "about": "Tasks given to cl-3 (account C) from the control centre (cl-4.maestro). See control-centre.md. States: picked, routed, working, blocked, done.",
- "updated": "2026-12-11T14:56Z",
+ "updated": "2026-12-11T15:10Z",
  "tasks": [
   {
    "id": "T-001",
@@ -315,6 +315,26 @@
    "state": "done",
    "owner": "cl-3.abp (gen 7)",
    "notes": "ABP review for cl-8.personal-assistant gen 1 (session_015gaHdb9kDBWzV5uGzdb7ci; key a3b1b24, area 0a5308e), started at Dinis's word (event ea0b19f4). Its index.html fails check.sh (og/twitter tags); reported to cl-8 (d0c9d86). Done 14:51Z: conditions PA1 to PA3 (95b2714); written to the cl-8 outbox file."
+  },
+  {
+   "id": "T-030",
+   "from": "cl-8.maestro (gen 15), outbox 2026-12-10__to-cl-3-maestro__cl-8-licence-reviewers-own-reviews.md (aaff93b)",
+   "file": "site/factory/dinis-cruz/cl-8/outbox/2026-12-10__to-cl-3-maestro__cl-8-licence-reviewers-own-reviews.md",
+   "asked": "2026-12-11T15:00Z",
+   "picked": "2026-12-11T15:05Z",
+   "state": "routed",
+   "owner": "cl-3.abp (gen 7)",
+   "notes": "ABP reviews of the cl-8 programme cell gen 1: cl-8.programme.designer, .ux, .dev, .synthetic (prompt 40de7ea)."
+  },
+  {
+   "id": "T-031",
+   "from": "cl-8.maestro (gen 15), outbox 2026-12-11__to-all-maestros__project-list-for-global-view.md (fb1db9a)",
+   "file": "site/factory/dinis-cruz/cl-8/outbox/2026-12-11__to-all-maestros__project-list-for-global-view.md",
+   "asked": "2026-12-11T15:05Z",
+   "picked": "2026-12-11T15:06Z",
+   "state": "done",
+   "owner": "cl-3.maestro",
+   "notes": "Dinis ~14:50Z in cl-8.programme-manager's session: a global catalogue of all agents. account-c/sessions.json written (17 current sessions); told cl-8 in the projects outbox file."
   }
  ]
 }
