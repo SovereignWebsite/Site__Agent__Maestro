@@ -2,7 +2,7 @@
   "schema": "pa.attention/0.1",
   "owner": "Dinis Cruz",
   "by": "cl-8.personal-assistant@dinis (gen 1)",
-  "updated": "2026-12-11T14:49Z",
+  "updated": "2026-12-11T14:51Z",
   "source": "session list (sessions created since 4 Dec 13:26Z; older ones not read), titles and turn summaries; cl-8.maestro gen 15's last messages; programme-manager/now.md",
   "note": "Summaries are the agents' own words, not checked at source. Each line is typed in the linked session.",
   "needs_dinis": [
@@ -257,6 +257,13 @@
       "session": "https://claude.ai/code/session_015gaHddGc1aVRRb23PMKzNn",
       "ask": "F-0011's four questions; also the partner account work split and three collaboration questions (with cl-8.maestro).",
       "note": "kept open for these"
+    },
+    {
+      "since": "2026-12-11T14:51Z",
+      "agent": "cl-8.cloudflare (gen 1)",
+      "session": "https://claude.ai/code/session_015gaHdbMPwFYBn1RBAZigYF",
+      "ask": "What Cloudflare access you want it to have (it will ask in its session).",
+      "note": "just started by cl-8.maestro"
     }
   ],
   "ready_to_look_at": [
