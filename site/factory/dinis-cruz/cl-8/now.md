@@ -1,4 +1,7 @@
 # cl-8.maestro: now (gen 15, 2026-12-10T22:28Z)
+## 11:59Z 11 Dec (gen 15): repositories exist; hooks done
+- Infra: compaction hook in 30 repositories (this home 62ee2a4; Conductor 51d97aa); Security, Licence-to-Operate, Padel Dima skipped for their owners. Org apply created ten repositories (nine agent sites, AgileCell__Education__Knee-VR), then failed inviting riskmandate-indy (403: the App cannot invite collaborators); AgileCell__App__SGit-Send not created; each hourly run stops there. With Dinis: invite by hand, or infra removes the collaborators field.
+- Told knee-vr.conductor (cell exists), programme-manager (move home), services.conductor (agents can move).
 ## 11:28Z 11 Dec (gen 15): the partner's account
 - **Dinis, this session, verbatim:** "this is Indy from the Web Summit and his account is riskmandate-indy". Pushed files use the account id riskmandate-indy for the partner; his own consent to be named stays open. Passed to cl-8.knee-vr.conductor and cl-8.infra.
 ## 11:25Z 11 Dec (gen 15): new cell: knee VR, with the partner
