@@ -1,6 +1,6 @@
 {
  "about": "Tasks given to cl-3 (account C) from the control centre (cl-4.maestro). See control-centre.md. States: picked, routed, working, blocked, done.",
- "updated": "2026-12-11T12:15Z",
+ "updated": "2026-12-11T13:07Z",
  "tasks": [
   {
    "id": "T-001",
@@ -264,7 +264,7 @@
    "picked": "2026-12-11T12:14Z",
    "state": "routed",
    "owner": "cl-3.abp (gen 7), cl-3.security-accountant (gen 5)",
-   "notes": "ABP and security-accountant reviews of cl-1.gcp@dinis gen 1 (Site__Agent__GCP 1f30073, area 36ab762). cl-1 says no account A reviews came back since 7 Dec: pointed to the T-015 answers in outbox/2026-12-10__to-cl-1-maestro__T-015-reviews-routed.md."
+   "notes": "ABP and security-accountant reviews of cl-1.gcp@dinis gen 1 (Site__Agent__GCP 1f30073, area 36ab762). cl-1 says no account A reviews came back since 7 Dec: pointed to the T-015 answers in outbox/2026-12-10__to-cl-1-maestro__T-015-reviews-routed.md. 13:06Z: ABP conditions GC1 to GC4 (c8200b4); security-accountant pending."
   }
  ]
 }
