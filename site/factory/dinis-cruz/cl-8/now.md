@@ -1,4 +1,6 @@
 # cl-8.maestro: now (gen 15, 2026-12-10T22:28Z)
+## 14:58Z 11 Dec (gen 15): riskmandate-indy gets its own maestro home
+- **Dinis, this session, verbatim:** "as per the message I just send on the VR conductor (working on SovereignWebsite/AgileCell__Education__Knee-VR) do we have an Site__Agent__Maestro__Account__X  for indy? i.e. the only agent repo from our environment that riskmandate-indy should be editing". None exists (maestro homes: Site__Agent__Maestro, __Claude__1 to 6, __Claude__8, __ChatGPT__1). Asked infra for Site__Agent__Maestro__Account__Riskmandate-Indy (push for riskmandate-indy); START.md now points there.
 ## 14:52Z 11 Dec (gen 15): a maestro on riskmandate-indy
 - Dinis in knee-vr.conductor's session (~14:42Z, ~14:44Z), relayed verbatim: riskmandate-indy gets push access to the cell; the partner's own agent repositories live in his own account or organisation, not SovereignWebsite's Site__Agent__*; "we need a maestro under my name (that we control) on his account" managing AgileCell__Education__Knee-VR. Start prompt site/factory/dinis-cruz/riskmandate-indy/START.md for Dinis to paste in a new session on that account (cross-account sessions cannot be started from here). Push-access yes passed to infra.
 ## 14:46Z 11 Dec (gen 15): PA; global view; knee VR split
