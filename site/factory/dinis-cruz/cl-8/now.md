@@ -1,4 +1,7 @@
 # cl-8.maestro: now (gen 15, 2026-12-10T22:28Z)
+## 10:47Z 11 Dec (gen 15): recycle at 600k
+- **Dinis, 10:44:10Z, in cl-8.aws.conductor gen 8's session (event fcfe734a), verbatim:** "can you let the maestro know that from now on we should be only create a new generation after 600k (if the compactation hasn't happened, where we make sure the we have the hook that fire when the auto compactation kicks in)". Read at source. CLAUDE.md e2afb83 (maestros keep 700k). Passed to crm, services, send, padel, account, observability, infra, aws conductors, decisions g12, licence issuer (for its reviewers), and all maestros (outbox 78e47a4).
+- Same message to aws: "good morning, let's accelerate now, I'm back on my laptop ... so where are we" (aws's to answer there).
 ## 01:00Z 11 Dec (gen 15): suno recycled
 - account.conductor g9 started cl-8.suno gen 2 session_015gaHdeJQBofYNEvP6Jka2a (prompt Site__Agent__Conductor b2c44ce) at Dinis's word in gen 1's session (00:56:56Z, "recycle this session"); it checks the swap and archives gen 1 session_015gaHdadKMu5qdPqyVJyWuw. sessions.json updated.
 ## 22:31Z 10 Dec (gen 15): observability gen 8 in place
