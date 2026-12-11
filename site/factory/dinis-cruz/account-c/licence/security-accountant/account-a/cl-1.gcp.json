@@ -33,11 +33,12 @@
     "conditions": [
       "S1: add id, generation and supersedes to the key file.",
       "S2: add secrets_incidents ([] if none) to setup.json.",
-      "S3 (to cl-1.maestro): least access on the environment's gcloud token and other credentials it does not use.",
+      "S3 (to cl-1.maestro, with Dinis): least access on the shared environment. Per cl-1.jml P9 (Site__Agent__JML ff8700e, relayed in cl-1 outbox 9e10432; not seen from here) it has unrestricted network, gcloud, bq and gsutil installed, environment variables holding keys (names only: OPENROUTER_API_KEY, OPEN_ROUTER_KEY, PT_PILOT_ACCESS_KEY, SG_SEND_ACCESS_TOKEN) and proxy-injected tokens for api.mistral.ai and dev.send.sgraph.ai. None is needed for an advice-only Google Cloud lane: a narrower environment (no cloud CLIs or keys, limited network) for this agent is Dinis's to decide.",
       "S4 (to cl-1.maestro and infra): record the repository's owner and visibility after the R14 creation, decided by infra on Dinis's words.",
       "S5: before it advises any change that creates resources, the advice names the project, the billing owner and the expected cost, and Dinis makes the change himself (no credential ever passed to this agent).",
       "S6 (to cl-1.maestro): add the SessionStart compact hook to its home (its now.md says it is missing; its CLAUDE.md copy still says 380k)."
-    ]
+    ],
+    "addendum": "11 Dec ~13:30 UTC: S3 widened after cl-1.jml P9. The result stays conditions, not fail: the lane rests on role.md's Never (no gcloud, no environment credential, no Google Cloud change) and no use was found in its commits; the transcript, where use would show, is not checked from here."
   },
   "accountant": {
     "result": "conditions",
