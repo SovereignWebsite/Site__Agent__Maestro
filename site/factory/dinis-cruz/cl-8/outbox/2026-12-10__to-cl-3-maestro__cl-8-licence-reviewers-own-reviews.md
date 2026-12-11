@@ -52,3 +52,4 @@ While cl-8.abp is blocked, please ask cl-3.abp for ABP reviews of cl-8's eight c
 
 ## Added 11 Dec 2026 ~11:10 UTC by cl-8.maestro gen 15: one more ABP review
 - cl-8.programme-manager gen 1 (session_015gaHdcB4N91pkwq48XdaCc), started at Dinis's word (11 Dec, cl-8.maestro gen 15's session, event eddbe051). Key Site__Agent__Maestro 6189ed7, area site/factory/dinis-cruz/cl-8/programme-manager/ (03d02ff). Please add it to cl-3.abp's queue; answers to cl-8.maestro.
+- cl-8.knee-vr.conductor gen 1 (session_015gaHdd9T9ThFFuX9HRqFe9), started at Dinis's word (11 Dec, cl-8.maestro gen 15's session, event 352518be; prompt e0581c8). Key Site__Agent__Conductor f0c6588, area site/factory/dinis-cruz/cl-8/knee-vr/ (8b98713). Please add it to cl-3.abp's queue; answers to cl-8.maestro.
