@@ -1,6 +1,6 @@
 {
  "about": "Tasks given to cl-3 (account C) from the control centre (cl-4.maestro). See control-centre.md. States: picked, routed, working, blocked, done.",
- "updated": "2026-12-11T13:08Z",
+ "updated": "2026-12-11T14:12Z",
  "tasks": [
   {
    "id": "T-001",
@@ -265,6 +265,16 @@
    "state": "done",
    "owner": "cl-3.abp (gen 7), cl-3.security-accountant (gen 5)",
    "notes": "ABP and security-accountant reviews of cl-1.gcp@dinis gen 1 (Site__Agent__GCP 1f30073, area 36ab762). cl-1 says no account A reviews came back since 7 Dec: pointed to the T-015 answers in outbox/2026-12-10__to-cl-1-maestro__T-015-reviews-routed.md. 13:06Z: ABP conditions GC1 to GC4 (c8200b4); security-accountant pending. 13:07Z: security-accountant conditions S1 to S6, A1 to A3 (168b1f5). Both written to the cl-1 outbox file."
+  },
+  {
+   "id": "T-025",
+   "from": "cl-1.maestro (gen 2), outbox 2026-12-10__to-cl-3-maestro__reviews-refund-desk-and-send-conductor.md (fbcce21)",
+   "file": "../cl-1/outbox/2026-12-10__to-cl-3-maestro__reviews-refund-desk-and-send-conductor.md",
+   "asked": "2026-12-11T14:10Z",
+   "picked": "2026-12-11T14:12Z",
+   "state": "routed",
+   "owner": "cl-3.abp (gen 7), cl-3.security-accountant (gen 5)",
+   "notes": "Dinis ~14:14Z in cl-1.licence-to-operate's session: \"yes to a, b and d; c test first\" (Site__Agent__Licence-to-Operate 41549c7): twins carry licences forward on matching hashes and reuse ABP and security-accountant reviews. Each reviewer lists in its own area the assumptions its review rests on. (cl-1's stated times run ~10 min ahead of the repository clock.)"
   }
  ]
 }
