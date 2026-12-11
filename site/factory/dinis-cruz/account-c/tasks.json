@@ -1,6 +1,6 @@
 {
  "about": "Tasks given to cl-3 (account C) from the control centre (cl-4.maestro). See control-centre.md. States: picked, routed, working, blocked, done.",
- "updated": "2026-12-11T21:22Z",
+ "updated": "2026-12-11T22:10Z",
  "tasks": [
   {
    "id": "T-001",
@@ -375,6 +375,16 @@
    "state": "done",
    "owner": "cl-3.abp (gen 7), cl-3.security-accountant (gen 5)",
    "notes": "Reviews of cl-1.appsec.threat-modeling gen 1 (Site__Agent__AppSec-Threat-Modeling 456fc75; JML TM4 active testing, TM5 findings to a vault). cl-1.devrel moved home to Site__Agent__DevRel (1a58c9e): both reviewers to re-check (vault key now sealed to cl-1.maestro; Dinis's yes on publishing the read key to read at source). Done 21:20Z: threat-modeling ABP 980af2a, security-accountant 472e876 (conditions); devrel re-checks ABP c9750d9, security-accountant 5e47d4b (S3 met, S5 open). Written to the cl-1 outbox file."
+  },
+  {
+   "id": "T-036",
+   "from": "cl-1.maestro (gen 2), outbox 2026-12-10__to-cl-3-maestro__reviews-refund-desk-and-send-conductor.md item 13 (3274972)",
+   "file": "../cl-1/outbox/2026-12-10__to-cl-3-maestro__reviews-refund-desk-and-send-conductor.md",
+   "asked": "2026-12-11T22:00Z",
+   "picked": "2026-12-11T22:10Z",
+   "state": "routed",
+   "owner": "cl-3.abp (gen 7), cl-3.security-accountant (gen 5)",
+   "notes": "Reviews of cl-1.promptugal.editor gen 1 (PrompTugal.news editorial desk, no publishing; home PrompTugal/PrompTugal__Agent__Editor 02f7024, area dc0eca8)."
   }
  ]
 }
