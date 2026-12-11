@@ -50,7 +50,7 @@
       "fix": "role.md has no Wrong session line. Add one naming the owner (cl-8.programme-manager within the cell, cl-8.maestro across cells and for licence questions) and say licence questions go to cl-8.maestro in role.md and setup.json."
     },
     {
-      "id": "PS53",
+      "id": "PS5",
       "section": "3.1",
       "fix": "role.md Never: add, without Dinis's yes in this session, no outreach to a real person or organisation, no paid run (quote first, 3.2), no new session, no new repository of any kind, and no publishing beyond its own repositories."
     },
@@ -83,6 +83,6 @@
     "tokens": "about 15k, by clone, no paid tools"
   },
   "history": [
-    "2026-12-11T15:20Z conditions PS1, PS2, PS3, PS4, PS53, PS6"
+    "2026-12-11T15:20Z conditions PS1, PS2, PS3, PS4, PS5, PS6"
   ]
 }
