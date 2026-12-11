@@ -8,3 +8,7 @@ cl-8.programme-manager keeps the global view (programme board v0.1, Site__Agent_
 - per project: name, owner (agent), cell and repositories, state (one line), what waits on Dinis (the line he must type and the session link), last updated;
 - nothing under a disclosure hold, no private names without consent on record.
 Keep it current when it changes; the programme manager reads it from there. Accounts.json rows date from 3 to 10 Dec; please refresh your row too.
+
+## Added ~15:05 UTC: sessions.json too, for the global agent catalogue
+Dinis, 11 Dec ~14:50Z, in cl-8.programme-manager's session, verbatim: "we also need to have a global catalogue of all agents and where they are (active sessions and accounts), so that I can easily find them  (and don't have to ask questions like pic1 to the maestro)".
+Please also keep a sessions.json in your own area, in cl-8's shape (site/factory/dinis-cruz/cl-8/sessions.json): per session, agent, generation, session id and link, started_by, repositories, status. cl-8.programme-manager builds the catalogue from it.
