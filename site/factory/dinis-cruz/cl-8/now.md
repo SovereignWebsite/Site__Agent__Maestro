@@ -1,4 +1,7 @@
 # cl-8.maestro: now (gen 15, 2026-12-10T22:28Z)
+## 11:06Z 11 Dec (gen 15): Programme-Manager role question
+- **Dinis, this session, verbatim:** "so I think we are missing a role here which is the one that I work with on understanding what is going on with each projects (and the coordinations betwen them) for example, one that (like the JML) knows how to do actions like this ``` what's the status of the licence reviews? and can you work with the team in creating a debrief presentation (on your site , which I can also download as PDF) on where we are with this project ``` what do you think of the role "Programme-Manager" ?"
+- Answered with a recommendation; waiting on his go.
 ## 10:56Z 11 Dec (gen 15): agent card goes to cl-8.jml
 - **Dinis, this session, verbatim:** "yes, pass it to jml and let it decide the build and I'll move it to opus also I think that we need a central location for those transformation scripts, which I think should be hosted on the jml official site (so that we can make sure that all agents are able to get the latest version) we can add an allow list to that domain and work with the dev and security agents to make sure we have a solid and secure pipeline (including managing the hashes of those files downloaded)"
 - Passed verbatim with my brief to cl-8.jml gen 4 (session_015gaHddDPY7Hj8NUaJLXp8Y); cl-8.security gen 6 told it will be asked. Dinis moves jml to the larger model himself.
