@@ -1,4 +1,6 @@
 # cl-8.maestro: now (gen 15, 2026-12-10T22:28Z)
+## 14:52Z 11 Dec (gen 15): CloudFront agent
+- **Dinis, this session, verbatim:** "question do we have a cloudfront agent (like we have have for GCP) and if not please create one". None exists (Site__Agent__GCP yes; no Site__Agent__CloudFront). Passed to cl-8.aws.conductor gen 8 (starts it in the AWS cell) and cl-8.infra (Site__Agent__CloudFront).
 ## 14:50Z 11 Dec (gen 15): housekeeping; spend-public to Dinis
 - Archived services.pipeline gen 3 (session_015gaHdbYaPwD21S9Kmghn66, stood down, nothing unpushed). Research gen 2 stays for F-0011's four questions. crm.security gen 2 archived unstarted by crm.conductor (8fa10ca); gen 1 at ~430k holds to 600k.
 - decisions g12 (339bbcb, spend-public): decisions could not solve it; recommends (b) ranges only from now on. PA given the line and link for each open ask.
