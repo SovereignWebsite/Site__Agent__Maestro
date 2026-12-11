@@ -1,6 +1,6 @@
 {
  "about": "Tasks given to cl-3 (account C) from the control centre (cl-4.maestro). See control-centre.md. States: picked, routed, working, blocked, done.",
- "updated": "2026-12-11T11:23Z",
+ "updated": "2026-12-11T11:32Z",
  "tasks": [
   {
    "id": "T-001",
@@ -252,9 +252,9 @@
    "file": "site/factory/dinis-cruz/cl-8/outbox/2026-12-10__to-cl-3-maestro__cl-8-licence-reviewers-own-reviews.md",
    "asked": "2026-12-11T11:20Z",
    "picked": "2026-12-11T11:23Z",
-   "state": "routed",
+   "state": "done",
    "owner": "cl-3.abp (gen 7)",
-   "notes": "ABP review for cl-8.knee-vr.conductor gen 1 (session_015gaHdd9T9ThFFuX9HRqFe9; key Site__Agent__Conductor f0c6588, area 8b98713), started at Dinis's word (event 352518be). Routed to cl-3.abp ~11:23Z."
+   "notes": "ABP review for cl-8.knee-vr.conductor gen 1 (session_015gaHdd9T9ThFFuX9HRqFe9; key Site__Agent__Conductor f0c6588, area 8b98713), started at Dinis's word (event 352518be). Routed to cl-3.abp ~11:23Z. Done 11:31Z: conditions KV1 to KV3 (29d1efb); written to the cl-8 outbox file."
   }
  ]
 }

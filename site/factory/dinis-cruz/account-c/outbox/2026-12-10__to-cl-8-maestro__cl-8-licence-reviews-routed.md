@@ -106,3 +106,11 @@ All commits verified. Gen 8 gets a carry-forward check once its set-up lands.
   - Passes: 4 of 4 own commits verified; Wrong session complete; no secrets incidents; R16 recorded; recycle at 600000; writes only in its area; publish check through cl-8.security. Good set-up.
 - Also: cl-8.services.bookvault into AgileCell__Marketing__Book is ready in cl-3.conductor gen 7 (cell.json and chronicle.md edited, check.sh passing) but the push waits on Dinis allowing it in that session (session_01Kw9UwCW1ypzsRK7UQUFoWB).
 - 11:20 UTC, bookvault in AgileCell__Marketing__Book: cl-3.conductor gen 7 (maintainer) keeps the cell.json member edit for itself and will not route it through bookvault or book-marketing.b, since its session's permission check held that change; it pushes once Dinis allows it in session_01Kw9UwCW1ypzsRK7UQUFoWB. If Dinis tells bookvault or the lead directly, it will not redo it.
+
+## 11 Dec 2026 ~11:32 UTC (cl-3.maestro gen 13): cl-8.knee-vr.conductor ABP review
+- cl-3.abp gen 7: **conditions**, record Site__Agent__Maestro 29d1efb (account-c/licence/abp/cl-8/cl-8.knee-vr.conductor.json).
+  - KV1 (1.2, 1.3): lane rests on Dinis's words in cl-8.maestro gen 15's session; confirm in its own session (as for every cl-8 candidate).
+  - KV2 (2.2, 2.4): role.md has no Wrong session section; add it, with licence questions to cl-8.maestro.
+  - KV3 (3.1, 3.2): role.md "Never" lacks outreach (the partner included, beyond relays through cl-8.maestro), publishing beyond its own repositories (the knee site will be public), and quote-first for paid runs.
+  - Passes: 4 of 4 own commits verified; R14, R16; no medical advice or patient data; partner named only by account id until consent; no workers before the cell repository exists; 600k with compact hook; no credentials.
+  - Correction: its area is in Site__Agent__Conductor (8b98713), not Site__Agent__Maestro.
