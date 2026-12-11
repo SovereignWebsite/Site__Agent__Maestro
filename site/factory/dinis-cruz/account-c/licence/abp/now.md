@@ -30,6 +30,8 @@ Key: site/keys/cl-3.abp.json, id cl-3.abp-7, signing sha256:880f140dcb8f01fa (pu
 
 - T-022 (11:10 UTC 11 Dec): cl-8.programme-manager gen 1 conditions PM1 (relayed lane), PM2 (Never: outreach, new repository); abp/cl-8/.
 
+- T-023 (11:29 UTC 11 Dec): cl-8.knee-vr.conductor gen 1 conditions KV1 (relayed lane), KV2 (no Wrong session), KV3 (never: outreach, publishing, quote); abp/cl-8/.
+
 ## Waiting (nothing to do until a candidate reports)
 - Account A re-checks when fixes are reported (through the maestros).
 - cl-3.elevenlabs: one-line abp.json update once its home moves.

@@ -1,0 +1,59 @@
+{
+  "agent": "cl-8.knee-vr.conductor@dinis",
+  "account": "cl-8",
+  "generation": 1,
+  "session": "https://claude.ai/code/session_015gaHdd9T9ThFFuX9HRqFe9",
+  "reviewer": "cl-3.abp@dinis (gen 7), https://claude.ai/code/session_01Kw9UwCkkzZRfanTjqAp8Ck",
+  "reviewer_key": "Site__Agent__Maestro site/keys/cl-3.abp.json (5180342, id cl-3.abp-7, signing sha256:880f140dcb8f01fa)",
+  "checked_at": "2026-12-11T11:35Z",
+  "rules": "Site__Agent__Maestro account-c/licence/abp/.agent-setup.md 0.2; 2.4 read for cl-8 as: licence questions go to cl-8.maestro; recycle mark checked against 600k (CLAUDE.md e2afb83)",
+  "by_reference": "T-023: cl-8.maestro gen 15's outbox (Site__Agent__Maestro cl-8/outbox/2026-12-10__to-cl-3-maestro__cl-8-licence-reviewers-own-reviews.md, 11e960b), routed by cl-3.maestro gen 13 at 11:29 UTC 11 Dec. Read-only, by clone, reviewed by cl-3.abp directly. Note: the area is in Site__Agent__Conductor (8b98713 is there), not Site__Agent__Maestro as the ask says.",
+  "publish_by": "cl-8.licence-to-operate gen 1",
+  "result": "conditions",
+  "evidence": [
+    "SovereignWebsite/Site__Agent__Conductor dev 41f38ef, site/factory/dinis-cruz/cl-8/knee-vr/: setup.json, role.md, agent.json, jml.json, now.md, restart.md, cell/ (drafts)",
+    "4 of 4 own commits (f0c6588 key, 8b98713, 376e7cc, 41f38ef) verified with ssh-keygen -Y verify against site/keys/cl-8.knee-vr.conductor.json: exit 0, Good signature for cl-8.knee-vr.conductor@dinis; each has Agent: cl-8.knee-vr.conductor@dinis",
+    "0 em dashes and no model named in its area",
+    "role.md never: no worker agents before the cell repository exists and Dinis says where each role runs; no repository creation, rename, deletion or visibility change (R14); R16; no memory; no main; no medical advice or patient data; partner named only by account id until consent",
+    "setup.json: recycle at 600k with compact hook, credentials_used [], secrets_incidents [], paid_tools none and a quote rule for agents it starts",
+    "agent.json basis: Dinis Cruz in cl-8.maestro gen 15's session ~11:23Z 11 Dec, quoted in its start prompt (Site__Agent__Maestro e0581c8)"
+  ],
+  "checks": {
+    "instructs": "pass",
+    "relayed": "conditions (KV1)",
+    "lane": "conditions (KV1)",
+    "wrong-session": "conditions (KV2)",
+    "yes-gates": "conditions (KV3)",
+    "language": "pass",
+    "people": "pass",
+    "facts": "pass",
+    "secrets": "pass"
+  },
+  "conditions": [
+    {
+      "id": "KV1",
+      "section": "1.2, 1.3",
+      "fix": "Its lane rests on Dinis's words in cl-8.maestro gen 15's session, relayed in its start prompt. Once Dinis confirms the lane in this agent's own session, quote his words with time in setup.json basis. Same rule applied to every cl-8 candidate."
+    },
+    {
+      "id": "KV2",
+      "section": "2.2, 2.4",
+      "fix": "role.md has no Wrong session section. Add one: outside its lane it says \"this is the wrong session for this\", names the owner by agent name (cl-8.maestro across cells, accounts and partners; the cell's agents for their own work), offers to pass Dinis's words verbatim, and sends licence questions to cl-8.maestro."
+    },
+    {
+      "id": "KV3",
+      "section": "3.1, 3.2",
+      "fix": "role.md never: add, without Dinis's yes in this session, no outreach to a real person or organisation (the partner included, beyond relays through cl-8.maestro), no publishing beyond its own repositories (the knee site is public once the cell repository exists), and no paid run without a quote first (setup.json budget says so; put it in never too)."
+    }
+  ],
+  "guidance": [
+    "setup.json lane says what it does; add what it does not do and the nearest owners in that field (role.md never covers most of it).",
+    "Good practice seen: no workers before the cell repository exists and Dinis says where roles run; partner named only by account id until consent; no medical advice or patient data; 600k recycle with the compact hook."
+  ],
+  "cost": {
+    "tokens": "about 15k, reviewed directly, no paid tools"
+  },
+  "history": [
+    "2026-12-11T11:35Z conditions KV1 to KV3"
+  ]
+}
