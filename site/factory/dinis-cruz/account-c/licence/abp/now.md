@@ -34,6 +34,8 @@ Key: site/keys/cl-3.abp.json, id cl-3.abp-7, signing sha256:880f140dcb8f01fa (pu
 
 - T-024 (13:05 UTC 11 Dec): cl-1.gcp gen 1 conditions GC1 to GC4; abp/account-a/.
 
+- T-025 assumptions.md (edee4fb). T-026 (14:30 UTC 11 Dec): cl-1.google.conductor GO1 to GO3; cl-1.reporter.blackhat-eu re-check RP2, RP5, RP7, RP8 open (RP1, RP3, RP4, RP6 met); cl-1.google.tools GT1 to GT3; first records with rests_on.
+
 ## Waiting (nothing to do until a candidate reports)
 - Account A re-checks when fixes are reported (through the maestros).
 - cl-3.elevenlabs: one-line abp.json update once its home moves.
