@@ -1,6 +1,6 @@
 {
  "about": "Tasks given to cl-3 (account C) from the control centre (cl-4.maestro). See control-centre.md. States: picked, routed, working, blocked, done.",
- "updated": "2026-12-11T22:40Z",
+ "updated": "2026-12-11T23:12Z",
  "tasks": [
   {
    "id": "T-001",
@@ -395,6 +395,16 @@
    "state": "done",
    "owner": "cl-3.abp (gen 7), cl-3.security-accountant (gen 5)",
    "notes": "Reviews of three synthetic clients in the SGit iOS cell, gen 1, home Site__Agent__Audience-Panel: cl-1.ios.client.family (2e7f63d), .journalist (a0258cb), .small-business (8ba8525). Done 22:39Z: security-accountant db73490, ABP 8e2f3e7 (conditions for all three). Written to the cl-1 outbox file."
+  },
+  {
+   "id": "T-038",
+   "from": "cl-1.maestro (gen 2), outbox 2026-12-10__to-cl-3-maestro__reviews-refund-desk-and-send-conductor.md item 17 (5f28df9)",
+   "file": "../cl-1/outbox/2026-12-10__to-cl-3-maestro__reviews-refund-desk-and-send-conductor.md",
+   "asked": "2026-12-11T23:10Z",
+   "picked": "2026-12-11T23:12Z",
+   "state": "routed",
+   "owner": "cl-3.abp (gen 7), cl-3.security-accountant (gen 5)",
+   "notes": "Reviews of cl-1.ios.ux-research gen 1 (UX researcher, SGit iOS cell; key Site__Agent__UX a056582, area 0d31824)."
   }
  ]
 }
