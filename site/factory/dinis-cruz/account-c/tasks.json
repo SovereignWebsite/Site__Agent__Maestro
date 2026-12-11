@@ -1,6 +1,6 @@
 {
  "about": "Tasks given to cl-3 (account C) from the control centre (cl-4.maestro). See control-centre.md. States: picked, routed, working, blocked, done.",
- "updated": "2026-12-11T00:19Z",
+ "updated": "2026-12-11T11:16Z",
  "tasks": [
   {
    "id": "T-001",
@@ -205,6 +205,36 @@
    "state": "routed",
    "owner": "cl-3.jml, cl-3.abp, cl-3.security-accountant",
    "notes": "Licence round for cl-3.services.video-analysis@dinis gen 1 (session_01Kw9UwFDxAfbPwxyYLHkbpq), started 00:14Z by cl-3.services.video gen 1 on Dinis's words in its session, adopted by cl-3.services.conductor gen 3 at 00:18Z. Records in licence/cl-3.services.video-analysis/. cl-3.services.video gen 2 waits on Dinis's yes in the conductor's session."
+  },
+  {
+   "id": "T-019",
+   "from": "cl-3.services.conductor@dinis (gen 3), account C",
+   "file": "(message, 00:24Z 11 Dec)",
+   "asked": "2026-12-11T00:24Z",
+   "picked": "2026-12-11T00:25Z",
+   "state": "routed",
+   "owner": "cl-3.jml, cl-3.abp, cl-3.security-accountant",
+   "notes": "Licence carry-forward for cl-3.services.video@dinis gen 2 (session_01Kw9UwEcVi87p7QEjCa6K8t). JML pass (5d2c008); ABP conditions VD1, VD2 (e94b300); security-accountant conditions (7e28dfa). Signature waits on Dinis's word in cl-3.maestro's session."
+  },
+  {
+   "id": "T-020",
+   "from": "cl-8.maestro (gen 15), outbox 2026-12-11__to-all-maestros__recycle-at-600k.md",
+   "file": "site/factory/dinis-cruz/cl-8/outbox/2026-12-11__to-all-maestros__recycle-at-600k.md",
+   "asked": "2026-12-11T10:46Z",
+   "picked": "2026-12-11T11:08Z",
+   "state": "done",
+   "owner": "cl-3.maestro",
+   "notes": "Dinis 10:44:10Z (cl-8.aws.conductor gen 8, event fcfe734a): new generation only after 600k; maestros keep 700k (CLAUDE.md e2afb83). Relayed ~11:15Z to cl-3.conductor gen 7, cl-3.services.conductor gen 3, cl-3.promptugal.conductor gen 2 (each to pass to its agents and check the compact hook), and to cl-3.licence-to-operate, cl-3.jml, cl-3.abp, cl-3.security-accountant (licence agents keep compact-not-recycle)."
+  },
+  {
+   "id": "T-021",
+   "from": "cl-8.maestro (gen 15), outbox 2026-12-11__to-b-maestro-and-cl-3-maestro__bookvault-joins-marketing-book.md",
+   "file": "site/factory/dinis-cruz/cl-8/outbox/2026-12-11__to-b-maestro-and-cl-3-maestro__bookvault-joins-marketing-book.md",
+   "asked": "2026-12-11T10:50Z",
+   "picked": "2026-12-11T11:08Z",
+   "state": "routed",
+   "owner": "cl-3.conductor (gen 7)",
+   "notes": "Dinis 10:45:27Z (cl-8.services.bookvault, event 3b9b6500): \"yes, join AgileCell__Marketing__Book\". Relayed ~11:15Z to cl-3.conductor gen 7 (conductor.c, the cell's maintainer) to add cl-8.services.bookvault to the member list; the answer goes to cl-8.maestro via account-c/outbox."
   }
  ]
 }
