@@ -9,7 +9,7 @@
   "hostnames named in Site__Agent__Maestro and SovereignWebsite__IaC (dev)"
  ],
  "summary": {
-  "domains_checked": 12,
+  "domains_checked": 11,
   "on_cloudflare": 0,
   "hosts_checked": 74,
   "hosts_on_cloudflare": 0,
@@ -17,22 +17,14 @@
    "github-pages": 70,
    "cloudfront": 3,
    "no-answer": 1
-  },
-  "no_transfer_lock": [
-   "sovereignweb.ai",
-   "sovereignwebsite.ai",
-   "sovereignwebsites.ai",
-   "sgit.ai",
-   "sgraph.ai",
-   "riskmandate.ai"
-  ]
+  }
  },
  "findings": [
   "None of our domains uses Cloudflare name servers, and none of the hostnames checked answers from Cloudflare's ranges or points to pages.dev or workers.dev: we have no Cloudflare footprint visible from outside today.",
   "DNS is on Route 53 for every domain except sovereignweb.ai and sovereignwebsites.ai, which still use Network Solutions' own name servers and its parking page.",
-  "No transfer lock (status 'active' only) on the .ai domains sovereignweb.ai, sovereignwebsite.ai, sovereignwebsites.ai, sgit.ai, sgraph.ai and riskmandate.ai; the .site and .org domains have 'client transfer prohibited'. This widens Waits on Dinis item 1 (which named sovereignweb.ai and sgit.ai).",
-  "withmandate.ai is not registered, yet SovereignWebsite__IaC names agent@withmandate.ai as an address customers pay by email to.",
-  "sgraph.ai is the first to expire, on 2027-12-11; the rest from 2027-11-15."
+  "sgraph.ai is the first to expire, on 2027-12-11; the rest from 2027-11-15.",
+  "CF-1 (registrar locks): detail sent to Dinis by message.",
+  "CF-2 (a payments email domain): detail sent to Dinis by message."
  ],
  "domains": [
   {
@@ -40,10 +32,6 @@
    "dns_host": "route53",
    "on_cloudflare": false,
    "registrar": "Network Solutions, LLC",
-   "rdap_status": [
-    "client transfer prohibited"
-   ],
-   "transfer_lock": true,
    "expires": "2027-11-19",
    "apex_web": "github-pages",
    "mx": false
@@ -53,10 +41,6 @@
    "dns_host": "network-solutions (worldnic)",
    "on_cloudflare": false,
    "registrar": "Network Solutions, LLC",
-   "rdap_status": [
-    "active"
-   ],
-   "transfer_lock": false,
    "expires": "2028-11-19",
    "apex_web": "registrar parking",
    "mx": false
@@ -66,10 +50,6 @@
    "dns_host": "route53",
    "on_cloudflare": false,
    "registrar": "Network Solutions, LLC",
-   "rdap_status": [
-    "client transfer prohibited"
-   ],
-   "transfer_lock": true,
    "expires": "2027-11-19",
    "apex_web": "none",
    "mx": false
@@ -79,10 +59,6 @@
    "dns_host": "route53",
    "on_cloudflare": false,
    "registrar": "Network Solutions, LLC",
-   "rdap_status": [
-    "active"
-   ],
-   "transfer_lock": false,
    "expires": "2028-11-19",
    "apex_web": "github-pages",
    "mx": false
@@ -92,10 +68,6 @@
    "dns_host": "route53",
    "on_cloudflare": false,
    "registrar": "Network Solutions, LLC",
-   "rdap_status": [
-    "client transfer prohibited"
-   ],
-   "transfer_lock": true,
    "expires": "2027-11-19",
    "apex_web": "github-pages",
    "mx": false
@@ -105,10 +77,6 @@
    "dns_host": "route53",
    "on_cloudflare": false,
    "registrar": "Network Solutions, LLC",
-   "rdap_status": [
-    "client transfer prohibited"
-   ],
-   "transfer_lock": true,
    "expires": "2027-11-19",
    "apex_web": "github-pages",
    "mx": false
@@ -118,10 +86,6 @@
    "dns_host": "network-solutions (worldnic)",
    "on_cloudflare": false,
    "registrar": "Network Solutions, LLC",
-   "rdap_status": [
-    "active"
-   ],
-   "transfer_lock": false,
    "expires": "2028-11-20",
    "apex_web": "registrar parking",
    "mx": false
@@ -131,10 +95,6 @@
    "dns_host": "route53",
    "on_cloudflare": false,
    "registrar": "Network Solutions, LLC",
-   "rdap_status": [
-    "client transfer prohibited"
-   ],
-   "transfer_lock": true,
    "expires": "2027-11-15",
    "apex_web": "github-pages",
    "mx": false
@@ -144,10 +104,6 @@
    "dns_host": "route53",
    "on_cloudflare": false,
    "registrar": "Network Solutions, LLC",
-   "rdap_status": [
-    "active"
-   ],
-   "transfer_lock": false,
    "expires": "2028-03-15",
    "apex_web": "github-pages",
    "mx": false
@@ -157,10 +113,6 @@
    "dns_host": "route53",
    "on_cloudflare": false,
    "registrar": "Network Solutions, LLC",
-   "rdap_status": [
-    "active"
-   ],
-   "transfer_lock": false,
    "expires": "2027-12-11",
    "apex_web": "cloudfront",
    "mx": true
@@ -170,27 +122,9 @@
    "dns_host": "route53",
    "on_cloudflare": false,
    "registrar": "Network Solutions, LLC",
-   "rdap_status": [
-    "active"
-   ],
-   "transfer_lock": false,
    "expires": "2028-06-23",
    "apex_web": "github-pages",
    "mx": true
-  },
-  {
-   "domain": "withmandate.ai",
-   "dns_host": "none",
-   "on_cloudflare": false,
-   "registrar": null,
-   "rdap_status": [
-    "not registered (RDAP 404, DNS NXDOMAIN)"
-   ],
-   "transfer_lock": null,
-   "expires": null,
-   "apex_web": "none",
-   "mx": false,
-   "note": "named in SovereignWebsite__IaC as a payment email address (agent@withmandate.ai, record 2026-11-23__asks-22-to-32); the domain is not registered, so that address cannot receive mail and anyone could register it"
   }
  ],
  "hosts": [
