@@ -1,9 +1,9 @@
 # cl-3.security-accountant: restart (top block, kept current)
 
-Current: gen 5 (https://claude.ai/code/session_01Kw9UwBAFZJPXqnTjrxVb46), key 6224950 (signing sha256:a2ee69139a0d68a9). Maestro: cl-3.maestro gen 13 (https://claude.ai/code/session_01Kw9UwEfSoyWnK3co9tP7Sg). Updated 9 Dec 2026 ~15:45 UTC.
+Current: gen 5 (https://claude.ai/code/session_01Kw9UwBAFZJPXqnTjrxVb46), key 6224950 (signing sha256:a2ee69139a0d68a9). Maestro: cl-3.maestro gen 13 (https://claude.ai/code/session_01Kw9UwEfSoyWnK3co9tP7Sg). Updated 11 Dec 2026 ~00:50 UTC (context about 484k, no compaction yet).
 
 - Rule (CLAUDE.md 501e19b, Dinis 9 Dec ~15:27 UTC): licence agents run on the lighter model Dinis named and do not recycle at their mark; they compact and reload. After a compaction: reread CLAUDE.md, this top block, the top of now.md, then carry on; note the compaction in now.md with used_tokens and cost. The next generation, if one is needed, starts on the lighter model Dinis named (started by cl-3.maestro).
-- Done by gen 5: cl-3.conductor gen 7 re-check (9d6f437); T-008 nine account A reviews (b45ff35, ece5830; security-accountant/account-a/); account C licence usage baseline (account-c/usage/baseline-2026-12-09.json).
+- Done by gen 5 (to 11 Dec 00:45 UTC): cl-3.conductor gen 7 re-check (9d6f437); account A T-008 (b45ff35, ece5830), T-009 (e568be2), T-010 (5fd02d3), T-015 (8a7d95b, bd81e50) in account-a/; cl-8's own reviewers T-011 (5a171b5, re-check 8b1850e) in cl-8/; T-018 cl-3.services.video-analysis (492007d); T-019 cl-3.services.video gen 2 (7e28dfa); usage baseline (account-c/usage/baseline-2026-12-09.json). Open items to re-check when candidates report: cl-1.newsroom.crm S1 to S4 and S9; cl-1.maestro vault keys; cl-8.security gen 5 archive; video-analysis and video gen 2 conditions.
 - Open: track licence-group usage after the switch against the baseline; account A conditions to re-check when cl-1 agents report (key items: cl-1.maestro unsealed vault keys, cl-1.infra IaC workflow review before push, cl-1.ios.sgit app commits on a shared signer); cl-3.services.conductor gen 3 A1/A2; cl-3.elevenlabs move; cl-3.licence-to-operate IaC workflow review; instagram.c gen 2; shared environment least access; transcript scanner.
 
 # cl-3.security-accountant: hand-over (gen 3 to gen 4)
