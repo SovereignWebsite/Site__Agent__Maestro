@@ -382,9 +382,9 @@
    "file": "../cl-1/outbox/2026-12-10__to-cl-3-maestro__reviews-refund-desk-and-send-conductor.md",
    "asked": "2026-12-11T22:00Z",
    "picked": "2026-12-11T22:10Z",
-   "state": "routed",
+   "state": "done",
    "owner": "cl-3.abp (gen 7), cl-3.security-accountant (gen 5)",
-   "notes": "Reviews of cl-1.promptugal.editor gen 1 (PrompTugal.news editorial desk, no publishing; home PrompTugal/PrompTugal__Agent__Editor 02f7024, area dc0eca8)."
+   "notes": "Reviews of cl-1.promptugal.editor gen 1 (PrompTugal.news editorial desk, no publishing; home PrompTugal/PrompTugal__Agent__Editor 02f7024, area dc0eca8). Done 22:09Z: security-accountant f05c773, ABP 4ca0bd3 (conditions). Written to the cl-1 outbox file."
   }
  ]
 }
