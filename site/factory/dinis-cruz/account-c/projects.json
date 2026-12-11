@@ -1,0 +1,111 @@
+{
+ "about": "Account C (cl-3) project list for Dinis's global view, kept by cl-3.maestro (cl-8.maestro outbox 2026-12-11__to-all-maestros__project-list-for-global-view.md; Dinis 11 Dec 14:39:09Z in cl-8.programme-manager's session). Nothing here is under a disclosure hold; no private person named.",
+ "updated": "2026-12-11T14:50Z",
+ "maestro": {
+  "agent": "cl-3.maestro@dinis gen 13",
+  "session": "https://claude.ai/code/session_01Kw9UwEfSoyWnK3co9tP7Sg",
+  "waits_on_dinis": [
+   {
+    "line": "Start gen 14: a new session on account C (Site__Agent__Maestro, dev) with \"Read https://maestro.agent.sovereignweb.site/factory/dinis-cruz/account-c/next-maestro.md and follow it.\"",
+    "session": "(new session on account C)"
+   }
+  ]
+ },
+ "projects": [
+  {
+   "name": "Licence to Operate, account C reviewers",
+   "owner": "cl-3.licence-to-operate@dinis gen 2, with cl-3.jml gen 7, cl-3.abp gen 7, cl-3.security-accountant gen 5",
+   "cell_and_repositories": [
+    "SovereignWebsite/Site__Agent__Licence-to-Operate",
+    "SovereignWebsite/Site__Agent__JML",
+    "SovereignWebsite/Site__Agent__Maestro (account-c/licence/)"
+   ],
+   "state": "Reviewing account C, account A (cl-1) and cl-8 agents; 11 Dec: T-022 to T-026 done (cl-8.programme-manager, cl-8.knee-vr.conductor, cl-1.gcp and the cl-1 Google cell and reporter, all conditions); carry-forward assumptions written (abp edee4fb, security-accountant bdcf18f); 600k notes on five account C licences (LtO 9f2407e, 69e623a).",
+   "waits_on_dinis": [
+    {
+     "line": "Sign cl-3.services.video-analysis gen 1's licence with its review conditions (yes or no)",
+     "session": "https://claude.ai/code/session_01Kw9UwEfSoyWnK3co9tP7Sg"
+    },
+    {
+     "line": "Sign the carry-forward of cl-3.services.video's licence to gen 2 with its conditions (yes or no)",
+     "session": "https://claude.ai/code/session_01Kw9UwEfSoyWnK3co9tP7Sg"
+    },
+    {
+     "line": "cl-3.licence-to-operate's own bootstrap signature",
+     "session": "https://claude.ai/code/session_01Kw9UwE9NZMbE2AfuiAhzYz"
+    }
+   ],
+   "last_updated": "2026-12-11T14:40Z"
+  },
+  {
+   "name": "Services team deliveries (videos, audio)",
+   "owner": "cl-3.services.conductor@dinis gen 3",
+   "cell_and_repositories": [
+    "SovereignWebsite/Site__Agent__Conductor",
+    "SovereignWebsite/Site__Agent__Studio",
+    "SovereignWebsite/Site__Agent__Suno",
+    "Site__Platform__ElevenLabs",
+    "F-0034 Site__Delivery__F-0034__Suno-Paddle-Video (asked of infra)"
+   ],
+   "state": "cl-3.services.video gen 2 and cl-3.services.video-analysis gen 1 wait on source recordings and the SG/Send token; cl-3.suno gen 2 and cl-3.elevenlabs gen 1 wait on quotes and rights; compact hook missing in Studio and Suno.",
+   "waits_on_dinis": [
+    {
+     "line": "Is cl-3.services.video 'the studio agent' that may use Site__Agent__Studio, or do both video agents move to a new Site__Agent__Video?",
+     "session": "https://claude.ai/code/session_01Kw9UwEfSoyWnK3co9tP7Sg"
+    },
+    {
+     "line": "Compact hook in Site__Agent__Studio and Site__Agent__Suno (yes in those agents' sessions)",
+     "session": "https://claude.ai/code/session_01Kw9UwDEg1prR1m5BgCLfh7"
+    },
+    {
+     "line": "Upload the two source recordings, or yes to use the SG/Send token",
+     "session": "https://claude.ai/code/session_01Kw9UwEcVi87p7QEjCa6K8t"
+    },
+    {
+     "line": "Suno takes: public vault (publishing) or private",
+     "session": "https://claude.ai/code/session_01Kw9UwBCp6hw8hs21UL9cxA"
+    },
+    {
+     "line": "ElevenLabs: does the Creator plan licence cover posting the film on Instagram?",
+     "session": "https://claude.ai/code/session_01Kw9UwEr2oibpuUBzFHJJye"
+    }
+   ],
+   "last_updated": "2026-12-11T11:13Z"
+  },
+  {
+   "name": "conductor.c cells (productions, book marketing)",
+   "owner": "cl-3.conductor@dinis gen 7",
+   "cell_and_repositories": [
+    "SovereignWebsite/Site__Agent__Conductor",
+    "AgileCell__Marketing__Book (maintainer)"
+   ],
+   "state": "cl-8.services.bookvault to join AgileCell__Marketing__Book: edit ready, push held by this session's permission check.",
+   "waits_on_dinis": [
+    {
+     "line": "Allow cl-3.conductor's push to AgileCell__Marketing__Book",
+     "session": "https://claude.ai/code/session_01Kw9UwCW1ypzsRK7UQUFoWB"
+    },
+    {
+     "line": "Which sessions go in the first archive batch?",
+     "session": "https://claude.ai/code/session_01Kw9UwCW1ypzsRK7UQUFoWB"
+    }
+   ],
+   "last_updated": "2026-12-11T11:20Z"
+  },
+  {
+   "name": "PrompTugal design cell",
+   "owner": "cl-3.promptugal.conductor@dinis gen 2",
+   "cell_and_repositories": [
+    "SovereignWebsite/Site__Agent__Conductor"
+   ],
+   "state": "Research and designs (A, B, C) done; idle on Dinis's choices.",
+   "waits_on_dinis": [
+    {
+     "line": "ChatGPT reviews V1/V2: whose plan pays? Design pick: A, B, C or a mix. Clear photographs, or keep locator maps.",
+     "session": "https://claude.ai/code/session_01Kw9UwFGfdNvMAUSndhvfSz"
+    }
+   ],
+   "last_updated": "2026-12-08T01:09Z"
+  }
+ ]
+}

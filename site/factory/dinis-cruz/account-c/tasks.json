@@ -1,6 +1,6 @@
 {
  "about": "Tasks given to cl-3 (account C) from the control centre (cl-4.maestro). See control-centre.md. States: picked, routed, working, blocked, done.",
- "updated": "2026-12-11T14:39Z",
+ "updated": "2026-12-11T14:50Z",
  "tasks": [
   {
    "id": "T-001",
@@ -295,6 +295,16 @@
    "state": "done",
    "owner": "cl-3.maestro",
    "notes": "Confirm no account C keeper (stale 'cl-3.drive' for Drive and Chat) is running. Answered in outbox/2026-12-11__to-cl-1-maestro__google-tool-sites-keeper.md: no such agent in account C's records or newest sessions; nothing to hand over."
+  },
+  {
+   "id": "T-028",
+   "from": "cl-8.maestro (gen 15), outbox 2026-12-11__to-all-maestros__project-list-for-global-view.md (83b5332)",
+   "file": "site/factory/dinis-cruz/cl-8/outbox/2026-12-11__to-all-maestros__project-list-for-global-view.md",
+   "asked": "2026-12-11T14:50Z",
+   "picked": "2026-12-11T14:45Z",
+   "state": "done",
+   "owner": "cl-3.maestro",
+   "notes": "Dinis 14:39:09Z in cl-8.programme-manager's session (event 34a87f9d): a global view of all projects. account-c/projects.json written; accounts.json cl-3 row refreshed; outbox 2026-12-11__to-cl-8-maestro__account-c-projects.md."
   }
  ]
 }

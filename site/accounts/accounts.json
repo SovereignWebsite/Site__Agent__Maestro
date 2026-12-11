@@ -46,9 +46,8 @@
    "maestro": "cl-3.maestro@dinis",
    "session": "https://claude.ai/code/session_01Kw9UwEfSoyWnK3co9tP7Sg",
    "area": "/factory/dinis-cruz/account-c/",
-   "focus": "router.c, c.decisions, studio.c, abp@",
-   "room": "resets Wed 9 Dec 13:00 UTC",
-   "status": "running (cl-3.maestro gen 13, started by gen 12 7 Dec 16:30 UTC, depth 3, last self-start; key cl-3.maestro-13; hourly wake trig_01EMAmos3Syy8jGBZEKrMyRe and 5-minute watch)",
+   "focus": "licence reviews for accounts C, A and cl-8; services deliveries (video, audio); conductor.c cells; PrompTugal design cell (projects: /factory/dinis-cruz/account-c/projects.json)",
+   "status": "running (cl-3.maestro gen 13, depth 3, last self-start; gen 14 waits on Dinis from restart.md; hourly wake trig_01EMAmos3Syy8jGBZEKrMyRe and 5-minute watch)",
    "mode": "pull",
    "source": {
     "repo": "SovereignWebsite/Site__Agent__Maestro",
@@ -57,7 +56,7 @@
    },
    "key": "/keys/cl-3.maestro.json",
    "channel": "/factory/dinis-cruz/account-c/",
-   "last_seen": "2026-12-10T04:08:47Z"
+   "last_seen": "2026-12-11T14:50:00Z"
   },
   {
    "id": "cl-4",
