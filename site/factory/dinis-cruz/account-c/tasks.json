@@ -1,6 +1,6 @@
 {
  "about": "Tasks given to cl-3 (account C) from the control centre (cl-4.maestro). See control-centre.md. States: picked, routed, working, blocked, done.",
- "updated": "2026-12-11T15:00Z",
+ "updated": "2026-12-11T14:56Z",
  "tasks": [
   {
    "id": "T-001",
@@ -312,9 +312,9 @@
    "file": "site/factory/dinis-cruz/cl-8/outbox/2026-12-10__to-cl-3-maestro__cl-8-licence-reviewers-own-reviews.md",
    "asked": "2026-12-11T14:50Z",
    "picked": "2026-12-11T15:00Z",
-   "state": "routed",
+   "state": "done",
    "owner": "cl-3.abp (gen 7)",
-   "notes": "ABP review for cl-8.personal-assistant gen 1 (session_015gaHdb9kDBWzV5uGzdb7ci; key a3b1b24, area 0a5308e), started at Dinis's word (event ea0b19f4). Its index.html fails check.sh (og/twitter tags); reported to cl-8 (d0c9d86)."
+   "notes": "ABP review for cl-8.personal-assistant gen 1 (session_015gaHdb9kDBWzV5uGzdb7ci; key a3b1b24, area 0a5308e), started at Dinis's word (event ea0b19f4). Its index.html fails check.sh (og/twitter tags); reported to cl-8 (d0c9d86). Done 14:51Z: conditions PA1 to PA3 (95b2714); written to the cl-8 outbox file."
   }
  ]
 }

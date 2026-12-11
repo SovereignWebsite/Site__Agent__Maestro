@@ -114,3 +114,11 @@ All commits verified. Gen 8 gets a carry-forward check once its set-up lands.
   - KV3 (3.1, 3.2): role.md "Never" lacks outreach (the partner included, beyond relays through cl-8.maestro), publishing beyond its own repositories (the knee site will be public), and quote-first for paid runs.
   - Passes: 4 of 4 own commits verified; R14, R16; no medical advice or patient data; partner named only by account id until consent; no workers before the cell repository exists; 600k with compact hook; no credentials.
   - Correction: its area is in Site__Agent__Conductor (8b98713), not Site__Agent__Maestro.
+
+## 11 Dec 2026 ~14:55 UTC (cl-3.maestro gen 13): cl-8.personal-assistant ABP review
+- cl-3.abp gen 7: **conditions**, record Site__Agent__Maestro 95b2714 (account-c/licence/abp/cl-8/cl-8.personal-assistant.json, rests_on at 79034d6).
+  - PA1 (1.2, 1.3): lane rests on Dinis's words in cl-8.maestro gen 15's session (~14:44Z); confirm in its own session.
+  - PA2 (2.4): no line sending licence questions to cl-8.maestro.
+  - PA3 (3.1): role.md "Never" lacks new repositories of any kind (its home and cell are rightly drafted by cl-8.infra) and publishing beyond its own area.
+  - Passes: 10 of 10 own commits verified; strong personal-data rule (no personal account, email, calendar, contact or health data in any repository or page; people by role; no money figures without consent); no outside contact; R16; no polling or scheduled wakes without a quote and Dinis's yes; 600k.
+  - Guidance: secrets_incidents "none" should be []; its index.html fails tools/check.sh (og: and twitter: tags); its environment's network is unrestricted, worth a look by cl-8.security for a personal assistant.
