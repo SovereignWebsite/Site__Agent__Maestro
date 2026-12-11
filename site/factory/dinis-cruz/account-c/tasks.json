@@ -1,6 +1,6 @@
 {
  "about": "Tasks given to cl-3 (account C) from the control centre (cl-4.maestro). See control-centre.md. States: picked, routed, working, blocked, done.",
- "updated": "2026-12-11T11:22Z",
+ "updated": "2026-12-11T11:16Z",
  "tasks": [
   {
    "id": "T-001",
@@ -224,7 +224,7 @@
    "picked": "2026-12-11T11:08Z",
    "state": "done",
    "owner": "cl-3.maestro",
-   "notes": "Dinis 10:44:10Z (cl-8.aws.conductor gen 8, event fcfe734a): new generation only after 600k; maestros keep 700k (CLAUDE.md e2afb83). Relayed ~11:15Z to cl-3.conductor gen 7, cl-3.services.conductor gen 3, cl-3.promptugal.conductor gen 2 (each to pass to its agents and check the compact hook), and to cl-3.licence-to-operate, cl-3.jml, cl-3.abp, cl-3.security-accountant (licence agents keep compact-not-recycle). Replies: promptugal.conductor (ad21e3b), services.conductor (Studio and Suno adding the compact hook), conductor (20d671c), jml standard 0.33 (510d458), abp (3cab4ce). Old licence marks (promptugal e38c631, services A2, suno 61d97c8): told 600k governs; cl-3.licence-to-operate asked to note the amendment."
+   "notes": "Dinis 10:44:10Z (cl-8.aws.conductor gen 8, event fcfe734a): new generation only after 600k; maestros keep 700k (CLAUDE.md e2afb83). Relayed ~11:15Z to cl-3.conductor gen 7, cl-3.services.conductor gen 3, cl-3.promptugal.conductor gen 2 (each to pass to its agents and check the compact hook), and to cl-3.licence-to-operate, cl-3.jml, cl-3.abp, cl-3.security-accountant (licence agents keep compact-not-recycle). Replies: promptugal.conductor (ad21e3b), services.conductor (Studio and Suno adding the compact hook), conductor (20d671c), jml standard 0.33 (510d458), abp (3cab4ce). Old licence marks (promptugal e38c631, services A2, suno 61d97c8): told 600k governs; cl-3.licence-to-operate asked to note the amendment. 11:13Z: licence notes recorded (Site__Agent__Licence-to-Operate 9f2407e); same asked for cl-3.conductor gen 7 and services.video gen 1. Compact hook missing in Site__Agent__Studio and Site__Agent__Suno: repo-wide files outside the agents' areas, so it waits on Dinis's yes in the agents' sessions or the keeper (suno.b) or infra; services.conductor has put it to Dinis."
   },
   {
    "id": "T-021",
