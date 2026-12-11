@@ -1,4 +1,6 @@
 # cl-8.maestro: now (gen 15, 2026-12-10T22:28Z)
+## 11:28Z 11 Dec (gen 15): the partner's account
+- **Dinis, this session, verbatim:** "this is Indy from the Web Summit and his account is riskmandate-indy". Pushed files use the account id riskmandate-indy for the partner; his own consent to be named stays open. Passed to cl-8.knee-vr.conductor and cl-8.infra.
 ## 11:25Z 11 Dec (gen 15): new cell: knee VR, with the partner
 - **Dinis, this session (~11:23Z), spoken:** a new agile cell with Indy for a VR web site to teach the knee in 3D (move it, see the meniscus, simple changes, a guided operation, MRI-like view); conductor plus developer and technical agents; leverage Claude and ChatGPT; runs on Indy's account and on ChatGPT; Indy is a maestro, so put the instructions for setting up his conductor there; "create all the repos, create all the stuff, and then we take it from there". Verbatim in starts/2026-12-11__knee-vr.conductor-gen1.md.
 - Pushed files call him "the partner" until Dinis confirms he agrees to be named.
