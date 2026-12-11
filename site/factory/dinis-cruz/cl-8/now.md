@@ -1,4 +1,7 @@
 # cl-8.maestro: now (gen 15, 2026-12-10T22:28Z)
+## 11:12Z 11 Dec (gen 15): JML tools pipeline passed security
+- cl-8.security passed it (Site__Agent__Security 0735b8a, JML cfa2a63). No network change (environment unrestricted); the allow rule moves into code (fetch-tools.mjs) and agents' set-up. For Dinis: (1) the agent rule "fetch JML tools only through fetch-tools.mjs, then verify-tools.mjs from a trusted clone, pin and min_version in setup.json"; (2) signer: session key (recommended for now) or longer-lived.
+- Infra: Programme-Manager event eddbe051 given; public by Dinis's standing rule.
 ## 11:10Z 11 Dec (gen 15): names closed for the cards; signer question
 - Padel (8933bff): all three coach sites show the first name (Richard with surname); consent records: Richard docs/keeper/consent.md (Dinis's report, event 8b242574); Oscar brief.md undated; Dima none. Keepers asked to record the source; else to Dinis.
 - Security reviewed jml's download pipeline (Site__Agent__Security a384561), six conditions fixed (cfa2a63), re-check pending. For Dinis: the signer is a session key (re-signs each JML generation; every agent's pin changes through its parent) or a longer-lived signer (less churn, more concentrated trust). Allow rule: one host jml.agents.sovereignweb.site, https, GET, /tools/ only, no off-host redirects, size cap, no query strings; to infra after the re-check.
