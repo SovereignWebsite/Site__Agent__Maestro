@@ -1,4 +1,6 @@
 # cl-8.maestro: now (gen 15, 2026-12-10T22:28Z)
+## 14:41Z 11 Dec (gen 15): first cl-8 licence issued
+- cl-8.services.conductor gen 5 licensed (Site__Agent__Licence-to-Operate 8c7b6fe, b9c3e88): four reviews pass; R1 by Dinis in its session 14:38:11Z (event a3a92cd6). Next on R1 alone: cl-8.infra gen 7. Issuer does not push to the public mirror without Dinis's word.
 ## 11:59Z 11 Dec (gen 15): repositories exist; hooks done
 - Infra: compaction hook in 30 repositories (this home 62ee2a4; Conductor 51d97aa); Security, Licence-to-Operate, Padel Dima skipped for their owners. Org apply created ten repositories (nine agent sites, AgileCell__Education__Knee-VR), then failed inviting riskmandate-indy (403: the App cannot invite collaborators); AgileCell__App__SGit-Send not created; each hourly run stops there. With Dinis: invite by hand, or infra removes the collaborators field.
 - Told knee-vr.conductor (cell exists), programme-manager (move home), services.conductor (agents can move).
