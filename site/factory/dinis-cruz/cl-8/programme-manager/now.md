@@ -10,3 +10,7 @@ Session https://claude.ai/code/session_015gaHdcB4N91pkwq48XdaCc. Parent cl-8.mae
 
 ## Cost line
 - read from get_session at each turn start; paid tools: none.
+
+## 11:35Z 11 Dec: first work
+- Licence round asked of cl-8.licence-to-operate (11:27Z); cl-8.maestro told key and area.
+- Licence status answered to Dinis in this session; debrief page debriefs/2026-12-11__licence/ with PDF (7 pages), from the ledger, round tables and cl-3.abp re-checks. Asked the issuer for anything newer than its 10 Dec 22:47Z entry; cl-8.jml to check the page.
