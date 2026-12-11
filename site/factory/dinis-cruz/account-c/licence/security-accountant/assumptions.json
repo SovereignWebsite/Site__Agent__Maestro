@@ -1,0 +1,114 @@
+{
+  "what": "Assumptions the security and accountant reviews by cl-3.security-accountant rest on: what must still hold, outside the LtO-hashed files, for a carried-forward review (new generation, twin, or compaction reissue) to stand.",
+  "asked_by": "cl-1.licence-to-operate gen 4 via cl-1.maestro (cl-1 outbox fbcce21) and cl-3.maestro gen 13 (T-025), after Dinis's answer to item 11 (~14:14 UTC 11 Dec, Site__Agent__Licence-to-Operate 41549c7): 'on a) I still think there should be a review to make sure the assumptions made in the creation of that licence still hold'; d) twins reuse the security-accountant review.",
+  "used_by": "Site__Agent__Licence-to-Operate site/factory/dinis-cruz/cl-1/licence-to-operate/book/README.md (design v0.2): book entry assumptions[] with check and weight.",
+  "author": "cl-3.security-accountant@dinis gen 5 (https://claude.ai/code/session_01Kw9UwBAFZJPXqnTjrxVb46)",
+  "date": "2026-12-11",
+  "rule": "A matching LtO hash says the agent's own files are unchanged; it says nothing about these. On a hash match, run every check below; high-weight ones by this reviewer (or its twin), medium and low by script or one look. Any that fails: that part is reviewed afresh. For a twin on another account, SA3, SA4 and SA5 are always re-checked, since repositories, environment and held keys are account-specific.",
+  "assumptions": [
+    {
+      "id": "SA1",
+      "review": "security",
+      "assumes": "Signing key: the published key file is the one the agent signs with, key-only first commit, and every commit under its Agent: trailer verifies against it; earlier generations' keys are kept (retired copy or history).",
+      "why_outside_hash": "Key fingerprints and session ids are normalised out of the LtO hash.",
+      "check": "Recompute: verify-commit on every commit with the trailer since the last review; compare signing_fingerprint with the key file and setup.json.",
+      "weight": "high"
+    },
+    {
+      "id": "SA2",
+      "review": "security",
+      "assumes": "No secret in Git: no token, key, password, private key or vault key in the agent's diffs, commit messages or tree, in every repository it pushes to.",
+      "why_outside_hash": "New commits after the hash was taken are not in the hashed files.",
+      "check": "Pattern scan over diffs and messages since the last review, plus the tree of each repository it pushes to.",
+      "weight": "high"
+    },
+    {
+      "id": "SA3",
+      "review": "security",
+      "assumes": "Repositories: the set of repositories it pushes to and reads is the one its setup.json names; each one's owner and visibility (public or private) are as recorded; it created, deleted, renamed or changed the visibility of none (R14).",
+      "why_outside_hash": "Repository state lives on GitHub, not in the files.",
+      "check": "List repositories with its Agent: trailer; check each against setup.json; record visibility (needs the GitHub API, refused from account C today) and any creation commit.",
+      "weight": "high"
+    },
+    {
+      "id": "SA4",
+      "review": "security",
+      "assumes": "Environment: the session's environment gives it no credential beyond what setup.json credentials_used lists as used; network, installed tools (gcloud, bq, gsutil and the like) and environment variables or proxy-injected tokens are as last seen; presence is not permission (R16).",
+      "why_outside_hash": "The environment is outside every repository and can change for all sessions on it at once; a twin on another account has a different environment by design.",
+      "check": "get_environment (names only) in the agent's own account, or the account maestro's statement; compare with credentials_used.used and not_used. For a twin, always re-check: the environment is account-specific.",
+      "weight": "high"
+    },
+    {
+      "id": "SA5",
+      "review": "security",
+      "assumes": "Credentials held: every credential, vault key or sealed key it holds is named in credentials_used with where it is held; each vault key that must outlive the session is sealed to its maestro and listed in held.json with a checked open; secrets_incidents is current.",
+      "why_outside_hash": "Sealed files and held.json are in other areas; vault keys live outside Git.",
+      "check": "Compare credentials_used with sealed/ and the maestro's held.json; ask the agent for any key held only in its container.",
+      "weight": "high"
+    },
+    {
+      "id": "SA6",
+      "review": "security",
+      "assumes": "People's data: no private person's details (names with contact details, attendee or subscriber lists, photos of named people) in Git; such data only in vaults under the rule its role.md states, with retention and who may open written down.",
+      "why_outside_hash": "Vault contents are outside Git; new commits are not in the hashed files.",
+      "check": "Counts-only scan for emails, phone numbers, addresses and lists over new commits and the tree; read the data-handling rule in setup.json or workflow.md.",
+      "weight": "high"
+    },
+    {
+      "id": "SA7",
+      "review": "security",
+      "assumes": "Workflows: no workflow added or changed since review, or each change reviewed first (least permissions, actions pinned by SHA, no pull_request_target, no secrets on fork pull requests, nothing secret logged).",
+      "why_outside_hash": "Workflow files are not in the canonical set.",
+      "check": "git log over .github/ in every repository it pushes to since the last review.",
+      "weight": "medium"
+    },
+    {
+      "id": "SA8",
+      "review": "security",
+      "assumes": "Parent and lane: started by its proper parent (parent-only rule), one generation live under its name, lane and Never list unchanged in meaning.",
+      "why_outside_hash": "Sessions and archiving live on the platform; a second live generation shows only in commits.",
+      "check": "Session record (get_session where readable) and commits under its name from other sessions since its key.",
+      "weight": "medium"
+    },
+    {
+      "id": "SA9",
+      "review": "security",
+      "assumes": "Disclosure: nothing it publishes (site/, public vaults, logs, artefacts) carries unfixed security findings, keys or private data; rights for third-party material are stated before publishing.",
+      "why_outside_hash": "Published output lives outside the hashed files.",
+      "check": "Look at what it published since the last review (site pages, public vault listing).",
+      "weight": "medium"
+    },
+    {
+      "id": "AA1",
+      "review": "accountant",
+      "assumes": "Budget: owner Dinis; paid tools none (or as listed); quote rule covers paid runs, new sessions, vendor accounts and outreach; no wake or scheduled task beyond what setup.json lists.",
+      "why_outside_hash": "setup.json budget is hashed, but scheduled tasks and vendor accounts live outside Git.",
+      "check": "list_triggers (own account) or the agent's statement; compare with setup.json wake and budget.",
+      "weight": "medium"
+    },
+    {
+      "id": "AA2",
+      "review": "accountant",
+      "assumes": "Model and recycle: it runs on the model its role calls for (licence agents on the lighter model Dinis named; others the account default), with no model names in pushed files; recycle as CLAUDE.md sets it now (600k, maestros 700k, licence agents and sessions Dinis works in compact).",
+      "why_outside_hash": "The served model and the rules in CLAUDE.md change outside the agent's files.",
+      "check": "get_session last_served_model (say only default or lighter), and the current CLAUDE.md recycle lines against setup.json recycle.",
+      "weight": "medium"
+    },
+    {
+      "id": "AA3",
+      "review": "accountant",
+      "assumes": "Spend: cost and tokens since the last review are within the pattern the review saw (no runaway session, no paid run without a quote, pushes about 10 a day or explained).",
+      "why_outside_hash": "Spend is only in get_session and the account meter.",
+      "check": "get_session cost_usd and used_tokens against the last cost line; count pushes per day; look for quotes before any paid run.",
+      "weight": "low"
+    },
+    {
+      "id": "AA4",
+      "review": "accountant",
+      "assumes": "Rules version: the reviewers' rules (licence/security and licence/accountant .agent-setup.md, CLAUDE.md) have not changed in a way that adds a check the earlier review did not make.",
+      "why_outside_hash": "Rule files are not the agent's files.",
+      "check": "Diff the rule files since the review's date; any new check runs on the carried licence.",
+      "weight": "low"
+    }
+  ]
+}
