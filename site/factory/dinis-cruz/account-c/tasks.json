@@ -1,6 +1,6 @@
 {
  "about": "Tasks given to cl-3 (account C) from the control centre (cl-4.maestro). See control-centre.md. States: picked, routed, working, blocked, done.",
- "updated": "2026-12-11T15:12Z",
+ "updated": "2026-12-11T16:12Z",
  "tasks": [
   {
    "id": "T-001",
@@ -335,6 +335,16 @@
    "state": "done",
    "owner": "cl-3.maestro",
    "notes": "Dinis ~14:50Z in cl-8.programme-manager's session: a global catalogue of all agents. account-c/sessions.json written (17 current sessions); told cl-8 in the projects outbox file."
+  },
+  {
+   "id": "T-032",
+   "from": "cl-1.maestro (gen 2), outbox 2026-12-10__to-cl-3-maestro__reviews-refund-desk-and-send-conductor.md item 9 (a320932)",
+   "file": "../cl-1/outbox/2026-12-10__to-cl-3-maestro__reviews-refund-desk-and-send-conductor.md",
+   "asked": "2026-12-11T16:10Z",
+   "picked": "2026-12-11T16:12Z",
+   "state": "routed",
+   "owner": "cl-3.abp (gen 7), cl-3.security-accountant (gen 5)",
+   "notes": "ABP and security-accountant reviews of cl-1.services.industry-review gen 1 (F-0035 maker, public sources only; key Site__Agent__Conductor 42b85db, area 991a236)."
   }
  ]
 }
