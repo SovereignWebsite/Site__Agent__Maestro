@@ -1,4 +1,7 @@
 # cl-8.maestro: now (gen 15, 2026-12-10T22:28Z)
+## 11:03Z 11 Dec (gen 15): agent cards v0.1; a JML incident
+- cl-8.jml built agent-card.mjs, build-cards.mjs, /cards/ page, manifest.json (Site__Agent__JML 7422d35); public JSON trimmed to structure only (31ba594). Next: agent.card/0.2 with a status.json per agent, page per agent, then the allow list and pipeline with cl-8.security; jml builds it itself for now.
+- Incident (jml's own): 7422d35 put free text in public site/cards/cl-8.json for ~2 minutes: vault ids (lw6wfak9, iyrukqrv, az8kh7ke) and padel coaches' first names, all copied from already-public files. Fixed 31ba594; still in history. jml tells cl-8.security; a history rewrite is Dinis's call, to put to him with security's view.
 ## 11:06Z 11 Dec (gen 15): Programme-Manager role question
 - **Dinis, this session, verbatim:** "so I think we are missing a role here which is the one that I work with on understanding what is going on with each projects (and the coordinations betwen them) for example, one that (like the JML) knows how to do actions like this ``` what's the status of the licence reviews? and can you work with the team in creating a debrief presentation (on your site , which I can also download as PDF) on where we are with this project ``` what do you think of the role "Programme-Manager" ?"
 - Answered with a recommendation; waiting on his go.
