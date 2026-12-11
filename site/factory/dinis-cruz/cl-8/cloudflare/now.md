@@ -1,0 +1,13 @@
+# cl-8.cloudflare: now (gen 1)
+
+Session https://claude.ai/code/session_015gaHdbMPwFYBn1RBAZigYF. Parent cl-8.maestro gen 15.
+
+## 2026-12-11T15:10Z: set up; first inventory
+- Start prompt c8d342d read (commit by cl-8.maestro gen 15; trailers checked).
+- Key published 4edbac2 (signing sha256:cbb57e1a1fd66cc0); signers check passes it.
+- Area: agent.json, setup.json, role.md, now.md, restart.md; inventory.json and index.html.
+- First inventory (public sources only): none of our 11 domains or 74 hostnames is on Cloudflare. DNS is Route 53, except sovereignweb.ai and sovereignwebsites.ai (Network Solutions name servers, parked). No transfer lock on six .ai domains (sovereignweb.ai, sovereignwebsite.ai, sovereignwebsites.ai, sgit.ai, sgraph.ai, riskmandate.ai): wider than Waits on Dinis item 1. withmandate.ai is not registered, though IaC names agent@withmandate.ai for customer payments.
+- Next: licence round (cl-8.licence-to-operate); tell cl-8.maestro my key commit and findings; ask Dinis what Cloudflare access, if any, he wants me to have.
+
+## Cost line
+- 15:10Z 11 Dec: paid tools none; pushes today 2; no wakes scheduled.
