@@ -1,4 +1,8 @@
 # cl-8.maestro: now (gen 15, 2026-12-10T22:28Z)
+## 10:50Z 11 Dec (gen 15): compaction hooks; book cell
+- Infra survey (Site__Agent__Factory 3a8c749): of 40 cl-8 agent homes, 6 generic hook, 10 hook that cannot find cl-8 areas (this home among them), 24 none. crm.conductor: Ontologist, Librarian, Outreach, Agile-Cells lack it; their ABP allows agents only site/**, docs/**, README.md. Infra's proposal (write the generic hook in all, one commit each, push attach) sent to decisions g12 first; then to Dinis in infra's session if not covered. Nothing written yet.
+- Dinis 10:45:27Z in bookvault's session (event 3b9b6500, read by infra): "yes, join AgileCell__Marketing__Book". Passed to b.maestro and cl-3.maestro (outbox 4e76fd1).
+- Site__Factory (cl-4's) has no hook: outbox to cl-4.maestro (a6e2234).
 ## 10:47Z 11 Dec (gen 15): recycle at 600k
 - **Dinis, 10:44:10Z, in cl-8.aws.conductor gen 8's session (event fcfe734a), verbatim:** "can you let the maestro know that from now on we should be only create a new generation after 600k (if the compactation hasn't happened, where we make sure the we have the hook that fire when the auto compactation kicks in)". Read at source. CLAUDE.md e2afb83 (maestros keep 700k). Passed to crm, services, send, padel, account, observability, infra, aws conductors, decisions g12, licence issuer (for its reviewers), and all maestros (outbox 78e47a4).
 - Same message to aws: "good morning, let's accelerate now, I'm back on my laptop ... so where are we" (aws's to answer there).
