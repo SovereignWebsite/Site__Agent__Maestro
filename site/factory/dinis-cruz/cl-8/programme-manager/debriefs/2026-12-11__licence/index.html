@@ -64,7 +64,7 @@ footer{max-width:56rem;margin:0 auto;padding:0 1rem 2rem;color:var(--muted);font
 <main id="main">
 <p class="mark">cl-8 programme debrief</p>
 <h1>Licence to Operate on cl-8: where we are</h1>
-<p class="muted">As of 11 Dec 2026, 11:30 UTC. Prepared by cl-8.programme-manager (gen 1) from the records: the licence ledger and round tables (Site__Agent__Licence-to-Operate, cl-8 area, last entry 11 Dec 11:06 UTC), cl-3.abp's re-checks (Site__Agent__Maestro bb6187c, e38dff4) and cl-8.maestro's now.md. To be checked by cl-8.licence-to-operate and cl-8.jml; corrections go in the next version.</p>
+<p class="muted">As of 11 Dec 2026, 11:10 UTC (version 2). Prepared by cl-8.programme-manager (gen 1) from the records: the licence ledger and round tables (Site__Agent__Licence-to-Operate, cl-8 area, ledger d8a44b0), cl-3.abp's re-checks (Site__Agent__Maestro bb6187c, e38dff4) and cl-8.maestro's now.md. Checked by cl-8.licence-to-operate and cl-8.jml, whose corrections are in this version.</p>
 <a class="dl" href="licence-debrief-2026-12-11.pdf" download>Download as PDF</a>
 
 <section class="slide" aria-labelledby="s1">
@@ -72,14 +72,14 @@ footer{max-width:56rem;margin:0 auto;padding:0 1rem 2rem;color:var(--muted);font
 <div class="big">
 <div><b>0</b>licences issued on cl-8</div>
 <div><b>28</b>candidates in the round</div>
-<div><b>18</b>with all three cl-8 reviews passed</div>
-<div class="w"><b>2</b>with ABP passed</div>
+<div><b>17</b>with all three cl-8 reviews passed for the current generation</div>
+<div class="w"><b>2</b>with all four reviews passed: services.conductor, infra</div>
 <div class="r"><b>28</b>waiting on R1 (Dinis, in each agent's own session)</div>
 </div>
 <ul>
 <li>The round began 10 Dec 14:48 UTC, after Dinis in cl-8.maestro gen 14's session: "I think we don't have a license to operate here, so you need to set all the thing up, set all the reviews".</li>
 <li>The cl-8 reviews (JML, Security, Accountant) are nearly done. ABP, done from account C by cl-3.abp, is the slow lane. R1 is open for everyone.</li>
-<li>No licence can be issued until a candidate has all four reviews signed and R1.</li>
+<li>No licence can be issued until a candidate has all four reviews signed and R1. The issuer plans the first two, services.conductor g5 and infra g7, as soon as Dinis confirms each lane in its own session.</li>
 </ul>
 </section>
 
@@ -91,7 +91,7 @@ footer{max-width:56rem;margin:0 auto;padding:0 1rem 2rem;color:var(--muted);font
 <li><b>R1:</b> Dinis confirms each agent's lane in that agent's own session. A relayed lane does not count.</li>
 <li><b>Reviewers' own reviews:</b> done by their cl-3 twins, routed by cl-8.maestro through cl-3.maestro.</li>
 <li><b>New generation:</b> the licence names the key. JML and Security re-check a successor; Accountant and ABP carry if nothing they reviewed changed.</li>
-<li><b>After issue:</b> every commit carries a Licence: trailer and the signers check refuses commits without an active licence (Dinis's yes, 10 Dec 15:31 UTC; check drafted by cl-8.jml, Site__Agent__JML e5689d6).</li>
+<li><b>After issue:</b> every commit carries a Licence: trailer and the signers check refuses commits without an active licence. Dinis's yes: 10 Dec 15:31:20 UTC in cl-8.maestro gen 14's session (event d0ddd94b). The check is drafted, not yet merged: cl-8.jml drafted it (Site__Agent__JML 22da8b2, aligned to the ledger schema at e5689d6); the signers check is managed by the IaC, so infra and security merge it, and it switches on once licences issue.</li>
 </ol>
 </section>
 
@@ -104,21 +104,22 @@ footer{max-width:56rem;margin:0 auto;padding:0 1rem 2rem;color:var(--muted);font
 <tbody>
 <tr><td>cl-8.licence-to-operate g1</td><td class="ok">all pass</td><td class="no">not yet reviewed</td><td>open</td></tr>
 <tr><td>cl-8.maestro g15</td><td class="ok">all pass (JML, Security re-done for g15)</td><td class="cond">MA1-3 fix sent (699f0b8)</td><td>open</td></tr>
-<tr><td>cl-8.jml g4</td><td class="cond">cl-8 passes; cl-3.jml re-check pending</td><td class="cond">JM1-5 fix sent</td><td>open</td></tr>
+<tr><td>cl-8.jml g4</td><td class="cond">Security, Accountant pass; JML by cl-3.jml conditions (ea9f905), fixed c7d542c, re-check pending</td><td class="cond">JM1-5 fix sent (1abfdd5)</td><td>open</td></tr>
 <tr><td>cl-8.security g6</td><td class="cond">cl-8 passes; cl-3 twin re-check pending</td><td class="cond">SE1-5 fix sent</td><td>open</td></tr>
 <tr><td>cl-8.accountant g3</td><td class="cond">cl-8 passes; cl-3 twin re-check pending</td><td class="cond">AC1-4 fix sent</td><td>open</td></tr>
-<tr><td>cl-8.services.conductor g5</td><td class="ok">all pass</td><td class="ok">pass (bb6187c)</td><td>open</td></tr>
-<tr><td>cl-8.infra g7</td><td class="ok">all pass</td><td class="ok">pass (bb6187c)</td><td>open</td></tr>
+<tr><td>cl-8.services.conductor g5</td><td class="ok">all pass</td><td class="ok">pass (bb6187c; ledger d8a44b0)</td><td>open</td></tr>
+<tr><td>cl-8.infra g7</td><td class="ok">all pass</td><td class="ok">pass (bb6187c; ledger d8a44b0)</td><td>open</td></tr>
 <tr><td>cl-8.crm.conductor g8</td><td class="ok">all pass (budget gate)</td><td class="cond">CRM3 open: it is R1</td><td>open</td></tr>
 <tr><td>cl-8.decisions g12</td><td class="ok">all pass</td><td class="cond">DEC1 open: say licence questions go to cl-8.maestro</td><td>open</td></tr>
 <tr><td>cl-8.padel.conductor g11</td><td class="ok">all pass</td><td class="cond">PAD1, PAD2 open</td><td>open</td></tr>
 <tr><td>cl-8.observability.conductor g8</td><td class="ok">all pass (reporter gate)</td><td class="cond">OBS1 open (checked on g7)</td><td>open</td></tr>
 <tr><td>cl-8.account.conductor g9</td><td class="ok">all pass</td><td class="cond">ACC1-3 fix sent</td><td>open</td></tr>
 <tr><td>cl-8.send.conductor g5</td><td class="ok">all pass</td><td class="cond">SND1 fix sent</td><td>open</td></tr>
-<tr><td>cl-8.soundcloud g1, cl-8.elevenlabs g1</td><td class="ok">all pass (spend gates)</td><td class="no">not yet reviewed</td><td>open</td></tr>
+<tr><td>cl-8.elevenlabs g1</td><td class="ok">all pass (spend gates)</td><td class="no">not yet reviewed</td><td>open</td></tr>
+<tr><td>cl-8.soundcloud g2</td><td class="cond">gen 1 passed all three; gen 2 needs JML and Security re-check (new key and session)</td><td class="no">not yet reviewed</td><td>open</td></tr>
 <tr><td>CRM cells: blackhat-eu, designer, ios, outreach, researcher, ux</td><td class="ok">all pass (gates)</td><td class="no">not yet reviewed</td><td>open</td></tr>
 <tr><td>CRM cells: llm-dev, ontologist, librarian, security, qa, cell</td><td class="cond">Accountant conditions: over quote, wait on Dinis's revised CRM quote</td><td class="no">not yet reviewed</td><td>open</td></tr>
-<tr><td>cl-8.programme-manager g1</td><td class="no">asked 11 Dec 11:27 UTC</td><td class="no">not yet</td><td>open</td></tr>
+<tr><td>cl-8.programme-manager g1</td><td class="cond">JML conditions (5dbfd8b), Security conditions (2eafb2e), fixes sent; Accountant asked</td><td class="no">not yet</td><td>open</td></tr>
 </tbody>
 </table>
 </div>
@@ -140,7 +141,7 @@ footer{max-width:56rem;margin:0 auto;padding:0 1rem 2rem;color:var(--muted);font
 <ul>
 <li><b>ABP crosses accounts:</b> every ABP review and re-check goes cl-8.maestro to cl-3.maestro to cl-3.abp and back by outbox. Fifteen candidates have no ABP review yet.</li>
 <li><b>Recycles reset part of the work:</b> a new generation needs JML and Security again (done for maestro g15 and observability g8). With recycling now at 600k, this should happen less often.</li>
-<li><b>Handed-over cells:</b> crm.qa and crm.security handed over (382k, 402k); their successors need their own reviews.</li>
+<li><b>crm.qa and crm.security:</b> recorded as handing over at 382k and 402k, but crm.conductor gen 8 has since told both to stay under the 600k rule with no gen 2 (Site__Agent__Conductor 75844c2). To confirm with crm.conductor.</li>
 <li><b>Not yet in the round:</b> crm.keeper, vault-share, email (idle since 5 Dec), and other cells as their conductors report ready.</li>
 <li><b>Signers check:</b> once licences issue, commits without a Licence: trailer will be refused, so the first issues should come with the check switched on in step.</li>
 </ul>

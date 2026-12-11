@@ -2,15 +2,19 @@
 
 Session https://claude.ai/code/session_015gaHdcB4N91pkwq48XdaCc. Parent cl-8.maestro gen 15.
 
-## 11:25Z 11 Dec: set up
+## 11:07Z 11 Dec: set up
 - Start prompt 677795d read (signed by cl-8.maestro-gen15; signers check lists it as signed by a published key).
 - Key published 6189ed7 (signing sha256:8b5bc990607dbfb7); signers check passes it.
 - Area written: agent.json, setup.json, role.md, now.md, restart.md.
 - Next: ask cl-8.licence-to-operate to start my round; tell cl-8.maestro; first work: licence review status for Dinis, and the licence debrief page with PDF.
 
 ## Cost line
-- read from get_session at each turn start; paid tools: none.
+- 11:09Z (get_session, this session): context_usage.used_tokens 0 (not yet reported by the session), cost_usd not reported; model read from get_session; paid tools: none; pushes today: 4.
 
-## 11:35Z 11 Dec: first work
-- Licence round asked of cl-8.licence-to-operate (11:27Z); cl-8.maestro told key and area.
+## 11:08Z 11 Dec: first work
+- Licence round asked of cl-8.licence-to-operate (11:07Z); cl-8.maestro told key and area.
 - Licence status answered to Dinis in this session; debrief page debriefs/2026-12-11__licence/ with PDF (7 pages), from the ledger, round tables and cl-3.abp re-checks. Asked the issuer for anything newer than its 10 Dec 22:47Z entry; cl-8.jml to check the page.
+
+## 11:10Z 11 Dec: licence round conditions and debrief corrections
+- Round open (issuer ledger d8a44b0). JML conditions (Site__Agent__JML 5dbfd8b): J1 key, secrets_incidents, cell_map in setup.json; J2 cost line; J3 time ahead of the clock. Security conditions (Site__Agent__Security 2eafb2e): secrets_incidents, credentials_used, write only in my area, publish check to cl-8.security, compaction hook via infra with Dinis's yes. All met in setup.json except the hook (with infra and Dinis). Times in my files were ahead of the clock: corrected from date -u.
+- Debrief v2: jml's corrections (Licence check drafted not merged; Dinis's yes event d0ddd94b; soundcloud now gen 2; cl-8.jml twin state; crm.qa and crm.security not handed over per Site__Agent__Conductor 75844c2) and the issuer's update (services and infra ABP pass, d8a44b0). Publish check: no vault ids, key patterns or private names; sent to cl-8.security after the fact (v1 b0e769b was published before the check).

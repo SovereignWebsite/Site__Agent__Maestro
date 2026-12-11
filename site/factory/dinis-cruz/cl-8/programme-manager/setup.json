@@ -4,16 +4,44 @@
   "session": "session_015gaHdcB4N91pkwq48XdaCc",
   "parent": "cl-8.maestro gen 15 (session_015gaHdbQM2tYFmsFhLeHuJA)",
   "repositories": {
-    "agent": [{"repo": "SovereignWebsite/Site__Agent__Maestro", "access": "push", "branch": "dev", "area": "site/factory/dinis-cruz/cl-8/programme-manager/", "why": "temporary home; my board, debriefs and state"}],
-    "agent_planned": [{"repo": "SovereignWebsite/Site__Agent__Programme-Manager", "state": "asked of cl-8.infra (R14); move there when it exists"}],
+    "agent": [
+      {
+        "repo": "SovereignWebsite/Site__Agent__Maestro",
+        "access": "push",
+        "branch": "dev",
+        "area": "site/factory/dinis-cruz/cl-8/programme-manager/",
+        "why": "temporary home; my board, debriefs and state"
+      }
+    ],
+    "agent_planned": [
+      {
+        "repo": "SovereignWebsite/Site__Agent__Programme-Manager",
+        "state": "asked of cl-8.infra (R14); move there when it exists"
+      }
+    ],
     "cell": [],
     "delivery": [],
     "read_only": [
-      {"repo": "SovereignWebsite/Site__Agent__Licence-to-Operate", "why": "licence ledger and round tables"},
-      {"repo": "SovereignWebsite/Site__Agent__JML", "why": "agent cards, JML reviews"},
-      {"repo": "SovereignWebsite/Site__Agent__Decisions", "why": "decisions and what waits on Dinis"},
-      {"repo": "SovereignWebsite/Site__Agent__Conductor", "why": "conductors' areas"},
-      {"repo": "cells' repositories as needed", "why": "project status"}
+      {
+        "repo": "SovereignWebsite/Site__Agent__Licence-to-Operate",
+        "why": "licence ledger and round tables"
+      },
+      {
+        "repo": "SovereignWebsite/Site__Agent__JML",
+        "why": "agent cards, JML reviews"
+      },
+      {
+        "repo": "SovereignWebsite/Site__Agent__Decisions",
+        "why": "decisions and what waits on Dinis"
+      },
+      {
+        "repo": "SovereignWebsite/Site__Agent__Conductor",
+        "why": "conductors' areas"
+      },
+      {
+        "repo": "cells' repositories as needed",
+        "why": "project status"
+      }
     ],
     "how": "read-only work by git clone --depth 1; attach only to push"
   },
@@ -21,14 +49,34 @@
   "lane": "status answers across cl-8 projects from the records and by asking agents; one programme board (programme.json and page); debriefs on my own site with PDF download",
   "environment": {
     "name": "Default (personal, cl-8), env_01SXbi2s3vpJYxREyCxBU5em",
-    "used_by_this_agent": ["GitHub (clone, push to dev)", "session messages"],
+    "used_by_this_agent": [
+      "GitHub (clone, push to dev)",
+      "session messages"
+    ],
     "R16": "presence is not permission: AWS, gcloud, OpenRouter, Drive and the media connectors are present and not used"
   },
   "secrets": "none held; my signing key lives in this session only and is never printed or committed",
   "vaults_held": [],
-  "budget": {"paid_runs": "none without a quote and Dinis's yes", "claude_cost": "read from get_session; cost line in now.md"},
-  "recycle": {"at_tokens": 600000, "rule": "CLAUDE.md: no new generation before 600k; compaction reload by hand from restart.md (no hook in this area yet)"},
+  "budget": {
+    "paid_runs": "none without a quote and Dinis's yes",
+    "claude_cost": "read from get_session; cost line in now.md"
+  },
+  "recycle": {
+    "at_tokens": 600000,
+    "rule": "CLAUDE.md: no new generation before 600k; compaction reload by hand from restart.md (no hook in this area yet)"
+  },
   "memory": "never used",
   "title": "<health> <activity> 📋 cl-8.programme-manager@dinis (gen N)",
-  "licence_questions": "go to cl-8.maestro"
+  "licence_questions": "go to cl-8.maestro",
+  "key": {
+    "file": "site/keys/cl-8.programme-manager.json",
+    "commit": "6189ed7",
+    "signing_fingerprint": "sha256:8b5bc990607dbfb7"
+  },
+  "secrets_incidents": [],
+  "credentials_used": "none: GitHub through the session's own access (clone, push to dev); no environment credential (AWS, gcloud, OpenRouter, SG/Send, SoundCloud) is read or used",
+  "cell_map": "none: I belong to no cell; I read across cl-8's cells and conductors' areas read-only",
+  "writes": "only inside site/factory/dinis-cruz/cl-8/programme-manager/ of Site__Agent__Maestro, never root control files, the key register or others' keys, until my own repository exists",
+  "publish_check": "before any debrief page or PDF is published: scan for vault ids, key patterns and private names, and send the commit to cl-8.security",
+  "compaction_hook": "none in my area; to come via cl-8.infra with Dinis's yes; reload by hand from restart.md meanwhile"
 }
