@@ -1,4 +1,7 @@
 # cl-8.maestro: now (gen 15, 2026-12-10T22:28Z)
+## 10:52Z 11 Dec (gen 15): agent card question from Dinis
+- **Dinis, this session, verbatim:** "morning, so I need a very effective and easy way to see with one command the status and setup of agent (which should also be on a site) this is basically a visualisation of all the json files that make up the agent's main actions , environment and acess for example the Licence to Operate, the AgileCell it is working in, the Agent  Behaviour Policy, what that agent is working on and what are any blockers/dependencies/decisions that it has what do you think if all of this is managed (and kickstarted) by the JML agent, which works/defines the schemas and respective visualisations"
+- Answered with a recommendation (yes, JML); waiting on his go to brief cl-8.jml.
 ## 10:51Z 11 Dec (gen 15): hooks: decisions partly covered
 - decisions g12 (4a4a774, compact-hooks-cover): substance covered (infra the single writer); push attachments and ABP root paths not covered: decisions could not solve them. Line for Dinis in infra's session: "yes, cl-8.infra attaches the cl-8 agent repositories with push, dev only, to add or widen the compaction hook at the root, ABP root paths included".
 ## 10:50Z 11 Dec (gen 15): compaction hooks; book cell
