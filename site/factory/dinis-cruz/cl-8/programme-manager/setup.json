@@ -58,7 +58,13 @@
   "secrets": "none held; my signing key lives in this session only and is never printed or committed",
   "vaults_held": [],
   "budget": {
+    "owner": "Dinis Cruz",
+    "model": "read from get_session (session_context.model), never written here",
+    "wake": "none: no scheduled task; I wake only on Dinis's messages and agents' replies",
+    "paid_tools": "none",
     "paid_runs": "none without a quote and Dinis's yes",
+    "polling": "none on a schedule; a quote goes to Dinis before any scheduled polling of other sessions",
+    "estimate": "accountant's: 10 to 30 USD a day at six to ten wakes",
     "claude_cost": "read from get_session; cost line in now.md"
   },
   "recycle": {

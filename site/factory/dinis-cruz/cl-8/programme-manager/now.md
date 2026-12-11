@@ -9,7 +9,7 @@ Session https://claude.ai/code/session_015gaHdcB4N91pkwq48XdaCc. Parent cl-8.mae
 - Next: ask cl-8.licence-to-operate to start my round; tell cl-8.maestro; first work: licence review status for Dinis, and the licence debrief page with PDF.
 
 ## Cost line
-- 11:09Z (get_session, this session): context_usage.used_tokens 0 (not yet reported by the session), cost_usd not reported; model read from get_session; paid tools: none; pushes today: 4.
+- 11:10Z (get_session, this session, read 11:09Z): context_usage.used_tokens 0 (not yet reported by the session), cost_usd not reported in get_session; model per get_session; paid tools: none; pushes today: 5.
 
 ## 11:08Z 11 Dec: first work
 - Licence round asked of cl-8.licence-to-operate (11:07Z); cl-8.maestro told key and area.
@@ -18,3 +18,4 @@ Session https://claude.ai/code/session_015gaHdcB4N91pkwq48XdaCc. Parent cl-8.mae
 ## 11:10Z 11 Dec: licence round conditions and debrief corrections
 - Round open (issuer ledger d8a44b0). JML conditions (Site__Agent__JML 5dbfd8b): J1 key, secrets_incidents, cell_map in setup.json; J2 cost line; J3 time ahead of the clock. Security conditions (Site__Agent__Security 2eafb2e): secrets_incidents, credentials_used, write only in my area, publish check to cl-8.security, compaction hook via infra with Dinis's yes. All met in setup.json except the hook (with infra and Dinis). Times in my files were ahead of the clock: corrected from date -u.
 - Debrief v2: jml's corrections (Licence check drafted not merged; Dinis's yes event d0ddd94b; soundcloud now gen 2; cl-8.jml twin state; crm.qa and crm.security not handed over per Site__Agent__Conductor 75844c2) and the issuer's update (services and infra ABP pass, d8a44b0). Publish check: no vault ids, key patterns or private names; sent to cl-8.security after the fact (v1 b0e769b was published before the check).
+- 11:11Z: Accountant conditions (Site__Agent__Accountant db56c1f): budget block now has owner, model, wake, paid_tools, polling; cost line updated. Issuer: soundcloud gen 2 has published publicly on Dinis's word with no licence yet: added to the debrief, attributed.
