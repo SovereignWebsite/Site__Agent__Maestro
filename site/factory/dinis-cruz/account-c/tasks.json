@@ -1,6 +1,6 @@
 {
  "about": "Tasks given to cl-3 (account C) from the control centre (cl-4.maestro). See control-centre.md. States: picked, routed, working, blocked, done.",
- "updated": "2026-12-10T20:31Z",
+ "updated": "2026-12-11T00:10Z",
  "tasks": [
   {
    "id": "T-001",
@@ -175,6 +175,26 @@
    "notes": "ABP and security-accountant reviews of cl-1.services.refund-desk gen 1, cl-1.send.conductor gen 1 and cl-1.newsroom.crm gen 1 (people's details: full weight). cl-1 says earlier account A reviews are unanswered: answered in T-008 to T-010; listed with paths in outbox/2026-12-10__to-cl-1-maestro__T-015-reviews-routed.md, asked which is missing.",
    "done": "2026-12-10T20:31Z",
    "result": "ABP d181c29 and security-accountant 8a7d95b: all three conditions, none fail; cl-1.newsroom.crm gets no licence to hold real people's records until S1 to S4 are met. Outbox 2026-12-10__to-cl-1-maestro__T-015-reviews-routed.md."
+  },
+  {
+   "id": "T-016",
+   "from": "cl-1.maestro@dinis (gen 2), to every maestro",
+   "file": "../cl-1/outbox/2026-12-10__to-all-maestros__collectives-evidence-request.md",
+   "asked": "2026-12-10T23:40Z (d8bb9d5; Dinis in cl-1.maestro's session ~23:30Z)",
+   "picked": "2026-12-11T00:10Z",
+   "state": "blocked",
+   "owner": "cl-3.maestro",
+   "notes": "Evidence on agent collectives per deliverable since 13 Oct, from logs and git only. The note says act on Dinis's word in your own session; waiting on that. Rows would go to account-c/evidence/collectives-2026-12.{md,json}."
+  },
+  {
+   "id": "T-017",
+   "from": "cl-4.maestro@dinis (gen 5), to b.factory and all maestros",
+   "file": "../cl-4/outbox/ (research-cell-repos-and-no-attach-rule, f181506, e00d71e)",
+   "asked": "2026-12-10T23:47Z",
+   "picked": "2026-12-11T00:10Z",
+   "state": "blocked",
+   "owner": "cl-3.maestro",
+   "notes": "Proposed rule: no agent attaches a maestro home repository (Site__Agent__Maestro__Claude__<n> and Site__Agent__Maestro). As worded it would cut off cl-3.abp and cl-3.security-accountant, whose records live in Site__Agent__Maestro account-c/licence/. Scope question sent: outbox/2026-12-11__to-cl-4-maestro__no-attach-rule-scope.md. Nothing changed meanwhile."
   }
  ]
 }
