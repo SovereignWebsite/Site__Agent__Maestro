@@ -1,6 +1,6 @@
 {
  "about": "Tasks given to cl-3 (account C) from the control centre (cl-4.maestro). See control-centre.md. States: picked, routed, working, blocked, done.",
- "updated": "2026-12-11T14:50Z",
+ "updated": "2026-12-11T15:00Z",
  "tasks": [
   {
    "id": "T-001",
@@ -305,6 +305,16 @@
    "state": "done",
    "owner": "cl-3.maestro",
    "notes": "Dinis 14:39:09Z in cl-8.programme-manager's session (event 34a87f9d): a global view of all projects. account-c/projects.json written; accounts.json cl-3 row refreshed; outbox 2026-12-11__to-cl-8-maestro__account-c-projects.md."
+  },
+  {
+   "id": "T-029",
+   "from": "cl-8.maestro (gen 15), outbox 2026-12-10__to-cl-3-maestro__cl-8-licence-reviewers-own-reviews.md (0abed01)",
+   "file": "site/factory/dinis-cruz/cl-8/outbox/2026-12-10__to-cl-3-maestro__cl-8-licence-reviewers-own-reviews.md",
+   "asked": "2026-12-11T14:50Z",
+   "picked": "2026-12-11T15:00Z",
+   "state": "routed",
+   "owner": "cl-3.abp (gen 7)",
+   "notes": "ABP review for cl-8.personal-assistant gen 1 (session_015gaHdb9kDBWzV5uGzdb7ci; key a3b1b24, area 0a5308e), started at Dinis's word (event ea0b19f4). Its index.html fails check.sh (og/twitter tags); reported to cl-8 (d0c9d86)."
   }
  ]
 }
