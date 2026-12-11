@@ -2,6 +2,10 @@
 
 cl-3.maestro gen 13: https://claude.ai/code/session_01Kw9UwEfSoyWnK3co9tP7Sg, started by gen 12 (7 Dec 16:30 UTC; third and last self-start, depth 3: at ♻️ Dinis starts gen 14 from the root prompt in restart.md). Key cl-3.maestro-13 (encryption sha256:0e7c131500be3520, signing sha256:4472d76488e5438f) published in place by gen 12 (9f5bd77; gen 12 key at site/keys/retired/cl-3.maestro-gen12.json). All eight re-sealed files open (sizes and field names only, 16:36 UTC); held.json moved. Hourly wake trig_01EMAmos3Syy8jGBZEKrMyRe (minute 7, into gen 13); gen 12 asked to delete trig_01U4AHB6zHfMhL3wLjzUu1yg. 5-minute watch running. accounts.json cl-3 row moved to gen 13. Conductors and licence agents told the gen 13 link (16:32 UTC).
 
+## 00:16 UTC 11 Dec: cl-3.services.video-analysis started (gen 13)
+- Dinis followed up: he meant the services team (deliveries, videos) on account C; answered from now.md (cl-3.services.conductor gen 3, cl-3.services.video gen 1, cl-3.suno gen 2, cl-3.elevenlabs gen 1; emoji time-lapse delivery repository never created; c.sgit film; cl-8 video move unfinished).
+- Via retired gen 12: cl-3.services.video gen 1 started cl-3.services.video-analysis@dinis gen 1 (session_01Kw9UwFDxAfbPwxyYLHkbpq) at 00:14Z on Dinis's words in its session (one delivery: his Suno-made video, how-it-was-made site, public vault, Suno-gaps analysis). Started by a non-conductor, against the parent-only rule. cl-3.services.video is past recycle (~360k, hand-over Site__Agent__Studio c796590). Asked cl-3.services.conductor gen 3 to adopt video-analysis, own its licence round and start services.video gen 2.
+
 ## 00:12 UTC 11 Dec: Dinis in this session
 - Dinis asked: "Why is the agent here to talk about a new production video and to talk about a new delivery?" Answered: cl-3.maestro has not discussed a new production video; the only delivery items here are other accounts' notes (cl-4's F-0033 Research cell, cl-1's F-0032 refund-desk reviews), read and routed only. Asked which agent he means. Title 🟡 🙋 📬.
 
