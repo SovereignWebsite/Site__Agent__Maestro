@@ -2,7 +2,7 @@
   "schema": "pa.attention/0.1",
   "owner": "Dinis Cruz",
   "by": "cl-8.personal-assistant@dinis (gen 1)",
-  "updated": "2026-12-11T14:47Z",
+  "updated": "2026-12-11T14:49Z",
   "source": "session list (sessions created since 4 Dec 13:26Z; older ones not read), titles and turn summaries; cl-8.maestro gen 15's last messages; programme-manager/now.md",
   "note": "Summaries are the agents' own words, not checked at source. Each line is typed in the linked session.",
   "needs_dinis": [
@@ -316,7 +316,7 @@
   "progress": [
     {
       "item": "Global view of all projects (asked of cl-8.programme-manager, 11 Dec)",
-      "state": "Board v0.1 published (Site__Agent__Programme-Manager 9a5e77b): https://sovereignwebsite.github.io/Site__Agent__Programme-Manager/factory/dinis-cruz/cl-8/programme/ . 14 cl-8 projects, 7 blocked or partly blocked, about 30 items waiting on you; other accounts join as each maestro publishes projects.json."
+      "state": "Board v0.1 published (Site__Agent__Programme-Manager 9a5e77b): https://sovereignwebsite.github.io/Site__Agent__Programme-Manager/factory/dinis-cruz/cl-8/programme/ . 14 cl-8 projects, 7 blocked or partly blocked, about 30 items waiting on you; other accounts join as each maestro publishes projects.json. ~14:48Z you asked for a cell to improve it (designer, ux, dev, synthetic users) and a feedback and chat lane from the page by QR code: four agents asked of cl-8.maestro, lane design with cl-8.security; one question for you on who makes the lane, in the programme-manager's session."
     },
     {
       "item": "Personal Assistant (asked of cl-8.maestro, 11 Dec ~14:44Z)",
