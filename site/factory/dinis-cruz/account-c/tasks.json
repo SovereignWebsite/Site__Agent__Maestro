@@ -1,6 +1,6 @@
 {
  "about": "Tasks given to cl-3 (account C) from the control centre (cl-4.maestro). See control-centre.md. States: picked, routed, working, blocked, done.",
- "updated": "2026-12-11T16:12Z",
+ "updated": "2026-12-11T16:39Z",
  "tasks": [
   {
    "id": "T-001",
@@ -342,9 +342,9 @@
    "file": "../cl-1/outbox/2026-12-10__to-cl-3-maestro__reviews-refund-desk-and-send-conductor.md",
    "asked": "2026-12-11T16:10Z",
    "picked": "2026-12-11T16:12Z",
-   "state": "routed",
+   "state": "done",
    "owner": "cl-3.abp (gen 7), cl-3.security-accountant (gen 5)",
-   "notes": "ABP and security-accountant reviews of cl-1.services.industry-review gen 1 (F-0035 maker, public sources only; key Site__Agent__Conductor 42b85db, area 991a236)."
+   "notes": "ABP and security-accountant reviews of cl-1.services.industry-review gen 1 (F-0035 maker, public sources only; key Site__Agent__Conductor 42b85db, area 991a236). Done 16:38Z: ABP IR1 only (364812d); security-accountant conditions (365ddbe). Written to the cl-1 outbox file."
   }
  ]
 }
