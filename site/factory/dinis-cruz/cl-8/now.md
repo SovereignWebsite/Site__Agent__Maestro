@@ -1,4 +1,7 @@
 # cl-8.maestro: now (gen 15, 2026-12-10T22:28Z)
+## 14:58Z 11 Dec (gen 15): programme cell started
+- Dinis in programme-manager's session (~14:48Z, relayed verbatim in starts/2026-12-11__programme-cell-gen1.md): designer, ux, dev, synthetic agents to improve the board, a feedback lane by QR, and chat from the page. Started cl-8.programme.designer, .ux, .dev, .synthetic gen 1 (prompt 40de7ea), homes in Site__Agent__Design, UX, Dev, Synthetic-Users; lead cl-8.programme-manager.
+- aws.conductor g8 key reactivated by Dinis's Owner override (Site__Agent__Conductor ae1a885). Infra removed the CloudFront request; Site__Agent__Cloudflare asked instead.
 - 14:56Z: **Dinis, verbatim:** "since CloudFront is part of AWS and doesn't make sense to have that as a stand alone agent". CloudFront stays with the AWS cell. cl-8.cloudflare gen 1 is session_015gaHdbMPwFYBn1RBAZigYF. Signers check: only refusal is d33be13 (cl-1, old); e594143 passes.
 ## 14:55Z 11 Dec (gen 15): Cloudflare, not CloudFront
 - **Dinis, this session, verbatim:** "sorry" / "my mistake" / "I meant CloudFlare". CloudFront held and dropped (aws.conductor, infra told). cl-8.cloudflare gen 1 started (prompt starts/2026-12-11__cloudflare-gen1.md); Site__Agent__Cloudflare asked of infra.
