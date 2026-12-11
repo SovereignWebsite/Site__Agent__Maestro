@@ -2,7 +2,7 @@
   "schema": "pa.attention/0.1",
   "owner": "Dinis Cruz",
   "by": "cl-8.personal-assistant@dinis (gen 1)",
-  "updated": "2026-12-11T14:45Z",
+  "updated": "2026-12-11T14:46Z",
   "source": "session list (sessions created since 4 Dec 13:26Z; older ones not read), titles and turn summaries; cl-8.maestro gen 15's last messages; programme-manager/now.md",
   "note": "Summaries are the agents' own words, not checked at source. Each line is typed in the linked session.",
   "needs_dinis": [
@@ -222,13 +222,20 @@
       "session": "https://claude.ai/code/session_015gaHdaqqh1MU4cEtqJ1b7x",
       "ask": "(1) Invite riskmandate-indy to AgileCell__Education__Knee-VR by hand, or tell infra to drop the invite; (2) merge work/cl-8.factory-personal-assistant (or \"open the PR and merge it\"); (3) \"yes, cl-8.infra attaches the ten new repositories with push, dev only, to add the compaction hook\".",
       "note": "the stuck invite blocks every hourly set-up run, the PA's two repositories included; decisions g12 asks a similar hook line"
+    },
+    {
+      "since": "2026-12-11T14:46Z",
+      "agent": "cl-8.personal-assistant (gen 1)",
+      "session": "https://claude.ai/code/session_015gaHdb9kDBWzV5uGzdb7ci",
+      "ask": "Licence R1: confirm the PA's lane in one sentence; yes or no to its three proposals (nudge rhythm, PA cell and kit, cross-account sharing).",
+      "note": "the issuer checks R1 at source"
     }
   ],
   "ready_to_look_at": [
     {
       "agent": "cl-8.programme-manager",
       "session": "https://claude.ai/code/session_015gaHdcB4N91pkwq48XdaCc",
-      "what": "Global view of all projects, board v0.1 (9a5e77b); public once security confirms the hashes. Also the licence debrief with PDF (debriefs/2026-12-11__licence/)."
+      "what": "Global view of all projects, board v0.1, published (9a5e77b). Also the licence debrief with PDF (debriefs/2026-12-11__licence/)."
     },
     {
       "agent": "cl-8.send.security / send.conductor",
@@ -281,7 +288,7 @@
   "progress": [
     {
       "item": "Global view of all projects (asked of cl-8.programme-manager, 11 Dec)",
-      "state": "Board v0.1 committed (9a5e77b), security edits in; goes public after security's hash check; other accounts' projects join as each maestro publishes projects.json."
+      "state": "Board v0.1 published (Site__Agent__Programme-Manager 9a5e77b): https://sovereignwebsite.github.io/Site__Agent__Programme-Manager/factory/dinis-cruz/cl-8/programme/ . 14 cl-8 projects, 7 blocked or partly blocked, about 30 items waiting on you; other accounts join as each maestro publishes projects.json."
     },
     {
       "item": "Personal Assistant (asked of cl-8.maestro, 11 Dec ~14:44Z)",
