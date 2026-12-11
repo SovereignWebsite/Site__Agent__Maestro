@@ -3,7 +3,7 @@
 cl-3.abp@dinis gen 7 (https://claude.ai/code/session_01Kw9UwCkkzZRfanTjqAp8Ck), started 7 Dec 2026 ~16:26 UTC by cl-3.maestro gen 12 (session_01Kw9UwE61uSXwbXASqqy6xJ), my parent. Gen 6 (session_01Kw9UwCNgwdpVts8X2ZWPbt) published my key in place (5180342) and stopped. Recycle: none; from 9 Dec ~15:35 UTC licence agents compact and reload instead (CLAUDE.md 501e19b), restart.md top block kept current.
 
 ## Compactions
-- none yet (184k tokens at 15:35 UTC 9 Dec).
+- none yet (184k tokens at 15:35 UTC 9 Dec; 553k at 23:25 UTC 11 Dec; autocompact threshold 784k).
 
 Maestro now: cl-3.maestro gen 13 (session_01Kw9UwEfSoyWnK3co9tP7Sg), from ~16:31 UTC 7 Dec, started by gen 12 (its parent per get_session); reviews and licence matters go there.
 
@@ -39,6 +39,8 @@ Key: site/keys/cl-3.abp.json, id cl-3.abp-7, signing sha256:880f140dcb8f01fa (pu
 - T-022 to T-030 (11 Dec): programme-manager PM1, PM2 (d5e5c5f); knee-vr.conductor KV1 to KV3 (29d1efb); cl-1.gcp GC1 to GC4 (c8200b4); google.conductor, reporter, google.tools (c52f93d); google.dev GD1, GD2 (6712220); personal-assistant PA1 to PA3 (95b2714); programme cell: designer not ready, ux PX1 to PX3, dev PV1 to PV4, synthetic PS1 to PS6.
 
 - T-032 to T-035 (11 Dec): industry-review IR1 (364812d); critic CR1, CR2 (ba495dd); devrel DR1 to DR3 (0040240), mover re-check holds (c9750d9); appsec.threat-modeling TMA1 to TMA3.
+
+- T-036 promptugal.editor PE1 to PE3 (4ca0bd3); T-037 three iOS synthetic clients, three conditions each (8e2f3e7); T-038 ios.ux-research UR1, UR2 (32b83a1).
 
 ## Waiting (nothing to do until a candidate reports)
 - Account A re-checks when fixes are reported (through the maestros).

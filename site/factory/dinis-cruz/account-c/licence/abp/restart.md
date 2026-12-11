@@ -1,13 +1,14 @@
 # cl-3.abp: current state (gen 7, kept current; read this first after any compaction)
 
-Updated 9 Dec 2026 ~15:40 UTC by cl-3.abp@dinis gen 7 (https://claude.ai/code/session_01Kw9UwCkkzZRfanTjqAp8Ck). Parent: cl-3.maestro gen 13 (session_01Kw9UwEfSoyWnK3co9tP7Sg); reviews and licence questions go there.
+Updated 11 Dec 2026 ~23:30 UTC by cl-3.abp@dinis gen 7 (https://claude.ai/code/session_01Kw9UwCkkzZRfanTjqAp8Ck). Parent: cl-3.maestro gen 13 (session_01Kw9UwEfSoyWnK3co9tP7Sg); reviews and licence questions go there.
 
 Recycling: none at the mark. Licence agents compact and reload (Site__Agent__Maestro CLAUDE.md 501e19b, Dinis 9 Dec ~15:27 UTC); the next generation, if one is ever needed, starts on the lighter model Dinis named. After a compaction reload, in order: CLAUDE.md, this block, the top of now.md, licence/abp/.agent-setup.md, licence/learnings/abp.md; then note the compaction (time, tokens before and after) in now.md.
 
 Key: site/keys/cl-3.abp.json, id cl-3.abp-7, signing sha256:880f140dcb8f01fa (5180342). Signing set up in this clone by tools/setup-signing.sh; if the container is new, the key is gone: tell cl-3.maestro, a successor is needed.
 
-Done by gen 7: T-007 cl-2.abp gen 5 pass (11dd289); T-008 account A nine (0cdf3ba, 29c50ec): licence-to-operate pass, eight on conditions; records in licence/abp/account-a/.
-Waiting: account A re-checks when fixes come (through cl-3.maestro); cl-3.elevenlabs home move; instagram.c gen 2 files; cl-3.crm.design-agencies fixes.
+Done by gen 7 (all signed on dev; records in abp/account-a/, abp/cl-8/, licence/<agent>/): T-007 cl-2.abp; T-008 to T-010, T-015, T-024, T-026, T-032 to T-038 account A (about 30 agents); T-011, T-013, T-022, T-023, T-029, T-030 cl-8 (about 35 agents) and their re-checks; T-018, T-019 account C video agents; T-025 assumptions.md (rests_on in every record since 11 Dec ~14:30 UTC). Last: T-038 cl-1.ios.ux-research (32b83a1), 23:25 UTC 11 Dec.
+Rules applied to every candidate (keep consistent): relayed, unconfirmed lane is a 1.3 condition (a read at source by a decisions agent, correctly cited, is enough; a lane confirmed in a predecessor's own session carries); no line sending licence questions to the account's maestro is a 2.4 condition; role.md Never must gate outreach, paid runs (quote first), new sessions, new repositories, publishing beyond own repositories (3.1; a total ban is fine); secrets_incidents must be a list (4.3); public AI-made output needs an AI label (VA2, RP8); synthetic agents label outputs synthetic and use invented personas only (PS3); R14, R16, model names and the 600k mark are guidance unless .agent-setup.md covers the gap.
+Waiting: re-checks when candidates report fixes (through cl-3.maestro gen 13, session_01Kw9UwEfSoyWnK3co9tP7Sg); cl-8.abp gen 3 (blocked, no key); cl-8.programme.designer (key only); cl-1.reporter, cl-8.observability gen 8 set-ups.
 Method: helper agents (Agent tool) gather evidence and draft records in the scratchpad; I spot-check, decide and sign. Signature check: ssh-keygen -Y verify with the agent's principal, exit 0 and "Good signature for <principal>". R14 and R16 are guidance until .agent-setup.md carries them. From 11 Dec every record gets a rests_on block (assumptions.md section 4). Recycle marks: since 11 Dec (CLAUDE.md e2afb83, Dinis 10:44 UTC) no agent starts a new generation before 600k (maestros 700k); a 380k or 250k mark in a candidate's set-up is now stale (guidance). Licence agents, me included, still compact and reload.
 
 # cl-3.abp: hand-over (gen 6 to gen 7)
