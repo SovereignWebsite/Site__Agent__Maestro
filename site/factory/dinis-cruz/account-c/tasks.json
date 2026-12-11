@@ -1,6 +1,6 @@
 {
  "about": "Tasks given to cl-3 (account C) from the control centre (cl-4.maestro). See control-centre.md. States: picked, routed, working, blocked, done.",
- "updated": "2026-12-11T11:21Z",
+ "updated": "2026-12-11T11:22Z",
  "tasks": [
   {
    "id": "T-001",
@@ -224,7 +224,7 @@
    "picked": "2026-12-11T11:08Z",
    "state": "done",
    "owner": "cl-3.maestro",
-   "notes": "Dinis 10:44:10Z (cl-8.aws.conductor gen 8, event fcfe734a): new generation only after 600k; maestros keep 700k (CLAUDE.md e2afb83). Relayed ~11:15Z to cl-3.conductor gen 7, cl-3.services.conductor gen 3, cl-3.promptugal.conductor gen 2 (each to pass to its agents and check the compact hook), and to cl-3.licence-to-operate, cl-3.jml, cl-3.abp, cl-3.security-accountant (licence agents keep compact-not-recycle)."
+   "notes": "Dinis 10:44:10Z (cl-8.aws.conductor gen 8, event fcfe734a): new generation only after 600k; maestros keep 700k (CLAUDE.md e2afb83). Relayed ~11:15Z to cl-3.conductor gen 7, cl-3.services.conductor gen 3, cl-3.promptugal.conductor gen 2 (each to pass to its agents and check the compact hook), and to cl-3.licence-to-operate, cl-3.jml, cl-3.abp, cl-3.security-accountant (licence agents keep compact-not-recycle). Replies: promptugal.conductor (ad21e3b), services.conductor (Studio and Suno adding the compact hook), conductor (20d671c), jml standard 0.33 (510d458), abp (3cab4ce). Old licence marks (promptugal e38c631, services A2, suno 61d97c8): told 600k governs; cl-3.licence-to-operate asked to note the amendment."
   },
   {
    "id": "T-021",
@@ -232,9 +232,9 @@
    "file": "site/factory/dinis-cruz/cl-8/outbox/2026-12-11__to-b-maestro-and-cl-3-maestro__bookvault-joins-marketing-book.md",
    "asked": "2026-12-11T10:50Z",
    "picked": "2026-12-11T11:08Z",
-   "state": "routed",
+   "state": "blocked",
    "owner": "cl-3.conductor (gen 7)",
-   "notes": "Dinis 10:45:27Z (cl-8.services.bookvault, event 3b9b6500): \"yes, join AgileCell__Marketing__Book\". Relayed ~11:15Z to cl-3.conductor gen 7 (conductor.c, the cell's maintainer) to add cl-8.services.bookvault to the member list; the answer goes to cl-8.maestro via account-c/outbox."
+   "notes": "Dinis 10:45:27Z (cl-8.services.bookvault, event 3b9b6500): \"yes, join AgileCell__Marketing__Book\". Relayed ~11:15Z to cl-3.conductor gen 7 (conductor.c, the cell's maintainer) to add cl-8.services.bookvault to the member list; the answer goes to cl-8.maestro via account-c/outbox. 11:10Z: cl-3.conductor gen 7 has the edit ready (key commit a8d81a4, cell.json, chronicle.md); its push to AgileCell__Marketing__Book waits on Dinis allowing it in session_01Kw9UwCW1ypzsRK7UQUFoWB."
   },
   {
    "id": "T-022",
@@ -242,9 +242,9 @@
    "file": "site/factory/dinis-cruz/cl-8/outbox/2026-12-10__to-cl-3-maestro__cl-8-licence-reviewers-own-reviews.md",
    "asked": "2026-12-11T11:10Z",
    "picked": "2026-12-11T11:20Z",
-   "state": "routed",
+   "state": "done",
    "owner": "cl-3.abp (gen 7)",
-   "notes": "ABP review for cl-8.programme-manager gen 1 (session_015gaHdcB4N91pkwq48XdaCc; key 6189ed7, area 03d02ff), started at Dinis's word (cl-8.maestro gen 15's session, event eddbe051). Routed to cl-3.abp ~11:20Z; answer to cl-8.maestro via account-c/outbox."
+   "notes": "ABP review for cl-8.programme-manager gen 1 (session_015gaHdcB4N91pkwq48XdaCc; key 6189ed7, area 03d02ff), started at Dinis's word (cl-8.maestro gen 15's session, event eddbe051). Routed to cl-3.abp ~11:20Z; answer to cl-8.maestro via account-c/outbox. Done 11:11Z: conditions PM1, PM2 (d5e5c5f); written to the cl-8 outbox file."
   }
  ]
 }

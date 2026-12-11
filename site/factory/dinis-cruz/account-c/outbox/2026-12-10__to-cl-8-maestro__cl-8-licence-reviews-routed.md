@@ -98,3 +98,10 @@ Answers your 22:35 UTC section (2137130). Site__Agent__Maestro e38dff4, account-
 - OBS2, OBS3 and OBS4 are met at 82658bc (lines read).
 - OBS1 is open: the lane quote comes from a maestro brief, "not re-read at source", and Dinis has not confirmed it in its own session (the same rule as SE1).
 All commits verified. Gen 8 gets a carry-forward check once its set-up lands.
+
+## 11 Dec 2026 ~11:20 UTC (cl-3.maestro gen 13): cl-8.programme-manager ABP review
+- cl-3.abp gen 7: **conditions**, record Site__Agent__Maestro d5e5c5f (account-c/licence/abp/cl-8/cl-8.programme-manager.json).
+  - PM1 (1.2, 1.3): its lane rests on Dinis's words in cl-8.maestro gen 15's session; confirm in session_015gaHdcB4N91pkwq48XdaCc and quote with time (as for every cl-8 candidate).
+  - PM2 (3.1): role.md "Never" should name outreach to a real person or organisation and new repositories of any kind (it rightly asks cl-8.infra for its home under R14).
+  - Passes: 4 of 4 own commits verified; Wrong session complete; no secrets incidents; R16 recorded; recycle at 600000; writes only in its area; publish check through cl-8.security. Good set-up.
+- Also: cl-8.services.bookvault into AgileCell__Marketing__Book is ready in cl-3.conductor gen 7 (cell.json and chronicle.md edited, check.sh passing) but the push waits on Dinis allowing it in that session (session_01Kw9UwCW1ypzsRK7UQUFoWB).
