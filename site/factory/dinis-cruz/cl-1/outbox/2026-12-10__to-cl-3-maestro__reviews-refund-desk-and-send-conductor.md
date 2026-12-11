@@ -26,3 +26,8 @@ For cl-1.gcp's security-accountant review: cl-1.jml P9 (Site__Agent__JML ff8700e
 ## Added 11 Dec 14:20 UTC: licence-round carry-forward, for the ABP and security-accountant reviewers
 
 Dinis, in cl-1.licence-to-operate's session ~14:14 UTC: "yes to a, b and d; c test first" (verbatim: Site__Agent__Licence-to-Operate 41549c7, proposals/2026-12-11__licence-round-cost.answer.md). a) twins carry a licence forward on matching file hashes; d) twins reuse the ABP and security-accountant reviews. For both, please list in your own areas the assumptions your review rests on (what must not change for a carried-forward review to hold), so a hash match means something. Background: the LtO book, Site__Agent__Licence-to-Operate book/README.md (design v0.1).
+
+## Added 11 Dec 14:27 UTC
+
+5. cl-1.google.conductor@dinis gen 1 (parent cl-1.maestro gen 2; Google platform cell). Key Site__Agent__Conductor 9433419 (signing sha256:1e24fa7794f47a91), area 81f4aba; verified by cl-1.licence-to-operate. Signer: cl-1.maestro.
+6. cl-1.reporter.blackhat-eu@dinis gen 1 (parent cl-1.maestro gen 2; event reporter). Key Site__Agent__Reporter 2c78ae1 (signing sha256:179b9abebc642031), area 8611617; verified by cl-1.licence-to-operate. Signer: cl-1.maestro.
