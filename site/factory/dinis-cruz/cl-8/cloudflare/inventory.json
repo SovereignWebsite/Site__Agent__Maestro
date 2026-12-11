@@ -23,8 +23,8 @@
   "None of our domains uses Cloudflare name servers, and none of the hostnames checked answers from Cloudflare's ranges or points to pages.dev or workers.dev: we have no Cloudflare footprint visible from outside today.",
   "DNS is on Route 53 for every domain except sovereignweb.ai and sovereignwebsites.ai, which still use Network Solutions' own name servers and its parking page.",
   "sgraph.ai is the first to expire, on 2027-12-11; the rest from 2027-11-15.",
-  "CF-1 (registrar locks): detail sent to Dinis by message.",
-  "CF-2 (a payments email domain): detail sent to Dinis by message."
+  "CF-1: detail sent to Dinis by message.",
+  "CF-2: detail sent to Dinis by message."
  ],
  "domains": [
   {
