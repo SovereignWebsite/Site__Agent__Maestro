@@ -12,7 +12,7 @@
   "key": "site/keys/cl-8.cloudflare.json, signing sha256:cbb57e1a1fd66cc0, published 4edbac2",
   "home": "SovereignWebsite/Site__Agent__Maestro, area site/factory/dinis-cruz/cl-8/cloudflare/ (temporary until Site__Agent__Cloudflare exists; asked of cl-8.infra, R14)",
   "state": "active",
-  "licence": "round asked of cl-8.licence-to-operate 15:13Z",
+  "licence": "round open (cl-8.licence-to-operate, 14:59Z): jml, security, accountant asked; ABP via cl-8.maestro; R1 is Dinis confirming my lane in this session",
   "waiting_on": [
     {
       "what": "which Cloudflare access, if any, I should have",
@@ -25,5 +25,5 @@
       "since": "2026-12-11T15:13Z"
     }
   ],
-  "updated": "2026-12-11T15:14Z"
+  "updated": "2026-12-11T15:16Z"
 }
