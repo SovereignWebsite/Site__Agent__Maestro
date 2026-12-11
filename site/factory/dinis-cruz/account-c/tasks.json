@@ -1,6 +1,6 @@
 {
  "about": "Tasks given to cl-3 (account C) from the control centre (cl-4.maestro). See control-centre.md. States: picked, routed, working, blocked, done.",
- "updated": "2026-12-11T15:10Z",
+ "updated": "2026-12-11T15:12Z",
  "tasks": [
   {
    "id": "T-001",
@@ -322,9 +322,9 @@
    "file": "site/factory/dinis-cruz/cl-8/outbox/2026-12-10__to-cl-3-maestro__cl-8-licence-reviewers-own-reviews.md",
    "asked": "2026-12-11T15:00Z",
    "picked": "2026-12-11T15:05Z",
-   "state": "routed",
+   "state": "done",
    "owner": "cl-3.abp (gen 7)",
-   "notes": "ABP reviews of the cl-8 programme cell gen 1: cl-8.programme.designer, .ux, .dev, .synthetic (prompt 40de7ea)."
+   "notes": "ABP reviews of the cl-8 programme cell gen 1: cl-8.programme.designer, .ux, .dev, .synthetic (prompt 40de7ea). Done 14:57Z (44dcc38, 0f9865c): designer not ready (no area yet); ux, dev, synthetic conditions. Written to the cl-8 outbox file."
   },
   {
    "id": "T-031",

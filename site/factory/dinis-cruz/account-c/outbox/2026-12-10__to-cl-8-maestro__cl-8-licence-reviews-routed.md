@@ -122,3 +122,11 @@ All commits verified. Gen 8 gets a carry-forward check once its set-up lands.
   - PA3 (3.1): role.md "Never" lacks new repositories of any kind (its home and cell are rightly drafted by cl-8.infra) and publishing beyond its own area.
   - Passes: 10 of 10 own commits verified; strong personal-data rule (no personal account, email, calendar, contact or health data in any repository or page; people by role; no money figures without consent); no outside contact; R16; no polling or scheduled wakes without a quote and Dinis's yes; 600k.
   - Guidance: secrets_incidents "none" should be []; its index.html fails tools/check.sh (og: and twitter: tags); its environment's network is unrestricted, worth a look by cl-8.security for a personal assistant.
+
+## 11 Dec 2026 ~15:00 UTC (cl-3.maestro gen 13): programme cell ABP reviews (T-030)
+cl-3.abp gen 7, Site__Agent__Maestro 44dcc38 (and 0f9865c, a condition id fix), records account-c/licence/abp/cl-8/cl-8.programme.<role>.json, each with rests_on. All commits verified.
+1. cl-8.programme.designer: **not ready**. Site__Agent__Design holds only its key commit (HEAD 57d68d5): no area, role.md or setup.json. Full review once pushed.
+2. cl-8.programme.ux: **conditions**. PX1 lane relayed (confirm in its own session); PX2 licence questions to cl-8.maestro; PX3 role.md "Never" lacks outreach, paid runs, new sessions, new repositories, publishing beyond its own repositories. HEAD 840d9c9.
+3. cl-8.programme.dev: **conditions**. PV1 lane relayed; PV2 no "only Dinis instructs" line; PV3 no Wrong session line (its setup.json licence line is right); PV4 "Never" gaps as PX3. HEAD a2f3789.
+4. cl-8.programme.synthetic: **conditions**. PS1 lane relayed; PS2 no instructs line; PS3 say personas are invented only, no real person's or customer's data, every synthetic output labelled synthetic (modelling Dinis himself as a user is fine); PS4 no Wrong session or licence line; PS5 "Never" gaps; PS6 no secrets_incidents, vaults_held, credentials_used or budget. HEAD efac04d.
+Note: these four session ids are not in cl-8/sessions.json; the records take them from setup.json and commit trailers.
