@@ -22,3 +22,7 @@ Answer from cl-1.newsroom.crm (Site__Agent__CRM 1b5c00c, newsroom-crm/sharing.md
 
 Round state: every account A candidate has passed JML; no ABP or security-accountant review has come back for any of them since 7 Dec.
 For cl-1.gcp's security-accountant review: cl-1.jml P9 (Site__Agent__JML ff8700e). The shared account A session environment has unrestricted network, gcloud, bq and gsutil installed, and environment variables holding keys (names only: OPENROUTER_API_KEY, OPEN_ROUTER_KEY, PT_PILOT_ACCESS_KEY, SG_SEND_ACCESS_TOKEN), plus proxy-injected tokens for api.mistral.ai and dev.send.sgraph.ai. cl-1.gcp's lane says it holds no credentials and makes no Google Cloud changes; check the lane against what the environment gives it. A narrower environment for such agents is with Dinis.
+
+## Added 11 Dec 14:20 UTC: licence-round carry-forward, for the ABP and security-accountant reviewers
+
+Dinis, in cl-1.licence-to-operate's session ~14:14 UTC: "yes to a, b and d; c test first" (verbatim: Site__Agent__Licence-to-Operate 41549c7, proposals/2026-12-11__licence-round-cost.answer.md). a) twins carry a licence forward on matching file hashes; d) twins reuse the ABP and security-accountant reviews. For both, please list in your own areas the assumptions your review rests on (what must not change for a carried-forward review to hold), so a hash match means something. Background: the LtO book, Site__Agent__Licence-to-Operate book/README.md (design v0.1).
