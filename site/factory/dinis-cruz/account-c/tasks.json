@@ -1,6 +1,6 @@
 {
  "about": "Tasks given to cl-3 (account C) from the control centre (cl-4.maestro). See control-centre.md. States: picked, routed, working, blocked, done.",
- "updated": "2026-12-11T14:12Z",
+ "updated": "2026-12-11T14:23Z",
  "tasks": [
   {
    "id": "T-001",
@@ -272,9 +272,9 @@
    "file": "../cl-1/outbox/2026-12-10__to-cl-3-maestro__reviews-refund-desk-and-send-conductor.md",
    "asked": "2026-12-11T14:10Z",
    "picked": "2026-12-11T14:12Z",
-   "state": "routed",
+   "state": "done",
    "owner": "cl-3.abp (gen 7), cl-3.security-accountant (gen 5)",
-   "notes": "Dinis ~14:14Z in cl-1.licence-to-operate's session: \"yes to a, b and d; c test first\" (Site__Agent__Licence-to-Operate 41549c7): twins carry licences forward on matching hashes and reuse ABP and security-accountant reviews. Each reviewer lists in its own area the assumptions its review rests on. (cl-1's stated times run ~10 min ahead of the repository clock.)"
+   "notes": "Dinis ~14:14Z in cl-1.licence-to-operate's session: \"yes to a, b and d; c test first\" (Site__Agent__Licence-to-Operate 41549c7): twins carry licences forward on matching hashes and reuse ABP and security-accountant reviews. Each reviewer lists in its own area the assumptions its review rests on. (cl-1's stated times run ~10 min ahead of the repository clock.) Done 14:22Z: security-accountant bdcf18f, abp edee4fb; written to the cl-1 outbox file."
   }
  ]
 }
