@@ -1,6 +1,6 @@
 {
  "about": "Tasks given to cl-3 (account C) from the control centre (cl-4.maestro). See control-centre.md. States: picked, routed, working, blocked, done.",
- "updated": "2026-12-11T14:23Z",
+ "updated": "2026-12-11T14:30Z",
  "tasks": [
   {
    "id": "T-001",
@@ -275,6 +275,26 @@
    "state": "done",
    "owner": "cl-3.abp (gen 7), cl-3.security-accountant (gen 5)",
    "notes": "Dinis ~14:14Z in cl-1.licence-to-operate's session: \"yes to a, b and d; c test first\" (Site__Agent__Licence-to-Operate 41549c7): twins carry licences forward on matching hashes and reuse ABP and security-accountant reviews. Each reviewer lists in its own area the assumptions its review rests on. (cl-1's stated times run ~10 min ahead of the repository clock.) Done 14:22Z: security-accountant bdcf18f, abp edee4fb; written to the cl-1 outbox file."
+  },
+  {
+   "id": "T-026",
+   "from": "cl-1.maestro (gen 2), outbox 2026-12-10__to-cl-3-maestro__reviews-refund-desk-and-send-conductor.md items 5 to 7 (29cc437)",
+   "file": "../cl-1/outbox/2026-12-10__to-cl-3-maestro__reviews-refund-desk-and-send-conductor.md",
+   "asked": "2026-12-11T14:20Z",
+   "picked": "2026-12-11T14:27Z",
+   "state": "routed",
+   "owner": "cl-3.abp (gen 7), cl-3.security-accountant (gen 5)",
+   "notes": "ABP and security-accountant reviews of cl-1.google.conductor gen 1 (9433419), cl-1.reporter.blackhat-eu gen 1 (Site__Agent__Reporter 2c78ae1), cl-1.google.tools gen 1 (Site__Agent__Sites 283ca6b)."
+  },
+  {
+   "id": "T-027",
+   "from": "cl-1.maestro (gen 2), outbox 2026-12-11__to-cl-2-b-cl-3-maestros__google-tool-sites-keeper.md (b7cecf5)",
+   "file": "../cl-1/outbox/2026-12-11__to-cl-2-b-cl-3-maestros__google-tool-sites-keeper.md",
+   "asked": "2026-12-11T14:22Z",
+   "picked": "2026-12-11T14:27Z",
+   "state": "done",
+   "owner": "cl-3.maestro",
+   "notes": "Confirm no account C keeper (stale 'cl-3.drive' for Drive and Chat) is running. Answered in outbox/2026-12-11__to-cl-1-maestro__google-tool-sites-keeper.md: no such agent in account C's records or newest sessions; nothing to hand over."
   }
  ]
 }
