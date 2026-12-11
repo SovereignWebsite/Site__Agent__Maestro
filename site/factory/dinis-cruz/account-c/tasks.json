@@ -1,6 +1,6 @@
 {
  "about": "Tasks given to cl-3 (account C) from the control centre (cl-4.maestro). See control-centre.md. States: picked, routed, working, blocked, done.",
- "updated": "2026-12-11T14:30Z",
+ "updated": "2026-12-11T14:35Z",
  "tasks": [
   {
    "id": "T-001",
@@ -284,7 +284,7 @@
    "picked": "2026-12-11T14:27Z",
    "state": "routed",
    "owner": "cl-3.abp (gen 7), cl-3.security-accountant (gen 5)",
-   "notes": "ABP and security-accountant reviews of cl-1.google.conductor gen 1 (9433419), cl-1.reporter.blackhat-eu gen 1 (Site__Agent__Reporter 2c78ae1), cl-1.google.tools gen 1 (Site__Agent__Sites 283ca6b)."
+   "notes": "ABP and security-accountant reviews of cl-1.google.conductor gen 1 (9433419), cl-1.reporter.blackhat-eu gen 1 (Site__Agent__Reporter 2c78ae1), cl-1.google.tools gen 1 (Site__Agent__Sites 283ca6b). 14:33Z: ABP conditions for all three (c52f93d); security-accountant pending."
   },
   {
    "id": "T-027",
