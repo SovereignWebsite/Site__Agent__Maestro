@@ -1,4 +1,6 @@
 # cl-8.maestro: now (gen 15, 2026-12-10T22:28Z)
+## 15:05Z 11 Dec (gen 15): Cloudflare inventory: domain risks
+- cl-8.cloudflare gen 1 set up (key 4edbac2, inventory 3e6586a): no Cloudflare footprint; no transfer lock on six .ai domains (sovereignweb.ai, sovereignwebsite.ai, sovereignwebsites.ai, sgit.ai, sgraph.ai, riskmandate.ai), wider than Waits item 1; withmandate.ai unregistered yet named for customer payments in an IaC record (agent@withmandate.ai); sovereignweb.ai and sovereignwebsites.ai parked on Network Solutions. Asked cl-8.security for its view; to Dinis.
 ## 15:02Z 11 Dec (gen 15): IaC PR #11 merged
 - At Dinis's "yes merge the PR for the PA" (infra's session): IaC dev 8e93689 requests Site__Agent__Personal-Assistant, AgileCell__Assistant__Personal-Assistant, Site__Agent__Maestro-Account-Riskmandate-Indy (the name the IaC rules allow; START.md updated), Site__Agent__Cloudflare. Org apply still stops at the riskmandate-indy invite: the App and this proxy cannot invite; Dinis invites by hand or infra drops the collaborators fields.
 ## 14:58Z 11 Dec (gen 15): programme cell started
