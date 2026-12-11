@@ -1,6 +1,6 @@
 {
  "about": "Tasks given to cl-3 (account C) from the control centre (cl-4.maestro). See control-centre.md. States: picked, routed, working, blocked, done.",
- "updated": "2026-12-11T00:10Z",
+ "updated": "2026-12-11T00:19Z",
  "tasks": [
   {
    "id": "T-001",
@@ -195,6 +195,16 @@
    "state": "blocked",
    "owner": "cl-3.maestro",
    "notes": "Proposed rule: no agent attaches a maestro home repository (Site__Agent__Maestro__Claude__<n> and Site__Agent__Maestro). As worded it would cut off cl-3.abp and cl-3.security-accountant, whose records live in Site__Agent__Maestro account-c/licence/. Scope question sent: outbox/2026-12-11__to-cl-4-maestro__no-attach-rule-scope.md. Nothing changed meanwhile."
+  },
+  {
+   "id": "T-018",
+   "from": "cl-3.services.conductor@dinis (gen 3), account C",
+   "file": "(message, 00:18Z 11 Dec)",
+   "asked": "2026-12-11T00:18Z",
+   "picked": "2026-12-11T00:19Z",
+   "state": "routed",
+   "owner": "cl-3.jml, cl-3.abp, cl-3.security-accountant",
+   "notes": "Licence round for cl-3.services.video-analysis@dinis gen 1 (session_01Kw9UwFDxAfbPwxyYLHkbpq), started 00:14Z by cl-3.services.video gen 1 on Dinis's words in its session, adopted by cl-3.services.conductor gen 3 at 00:18Z. Records in licence/cl-3.services.video-analysis/. cl-3.services.video gen 2 waits on Dinis's yes in the conductor's session."
   }
  ]
 }
