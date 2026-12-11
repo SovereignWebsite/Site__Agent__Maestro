@@ -1,6 +1,6 @@
 {
  "about": "Tasks given to cl-3 (account C) from the control centre (cl-4.maestro). See control-centre.md. States: picked, routed, working, blocked, done.",
- "updated": "2026-12-11T22:10Z",
+ "updated": "2026-12-11T22:20Z",
  "tasks": [
   {
    "id": "T-001",
@@ -385,6 +385,16 @@
    "state": "done",
    "owner": "cl-3.abp (gen 7), cl-3.security-accountant (gen 5)",
    "notes": "Reviews of cl-1.promptugal.editor gen 1 (PrompTugal.news editorial desk, no publishing; home PrompTugal/PrompTugal__Agent__Editor 02f7024, area dc0eca8). Done 22:09Z: security-accountant f05c773, ABP 4ca0bd3 (conditions). Written to the cl-1 outbox file."
+  },
+  {
+   "id": "T-037",
+   "from": "cl-1.maestro (gen 2), outbox 2026-12-10__to-cl-3-maestro__reviews-refund-desk-and-send-conductor.md items 14 to 16 (e33932e, 30c3487)",
+   "file": "../cl-1/outbox/2026-12-10__to-cl-3-maestro__reviews-refund-desk-and-send-conductor.md",
+   "asked": "2026-12-11T22:15Z",
+   "picked": "2026-12-11T22:20Z",
+   "state": "routed",
+   "owner": "cl-3.abp (gen 7), cl-3.security-accountant (gen 5)",
+   "notes": "Reviews of three synthetic clients in the SGit iOS cell, gen 1, home Site__Agent__Audience-Panel: cl-1.ios.client.family (2e7f63d), .journalist (a0258cb), .small-business (8ba8525)."
   }
  ]
 }
