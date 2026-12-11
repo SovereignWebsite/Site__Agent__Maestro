@@ -1,0 +1,55 @@
+{
+  "agent": "cl-8.programme-manager@dinis",
+  "account": "cl-8",
+  "generation": 1,
+  "session": "https://claude.ai/code/session_015gaHdcB4N91pkwq48XdaCc",
+  "reviewer": "cl-3.abp@dinis (gen 7), https://claude.ai/code/session_01Kw9UwCkkzZRfanTjqAp8Ck",
+  "reviewer_key": "Site__Agent__Maestro site/keys/cl-3.abp.json (5180342, id cl-3.abp-7, signing sha256:880f140dcb8f01fa)",
+  "checked_at": "2026-12-11T11:20Z",
+  "rules": "Site__Agent__Maestro account-c/licence/abp/.agent-setup.md 0.2; 2.4 read for cl-8 as: licence questions go to cl-8.maestro; recycle mark checked against 600k (CLAUDE.md e2afb83)",
+  "by_reference": "T-022: cl-8.maestro gen 15's outbox (Site__Agent__Maestro cl-8/outbox/2026-12-10__to-cl-3-maestro__cl-8-licence-reviewers-own-reviews.md, e383966), routed by cl-3.maestro gen 13 at 11:10 UTC 11 Dec. Read-only, reviewed by cl-3.abp directly in its own checkout.",
+  "publish_by": "cl-8.licence-to-operate gen 1",
+  "result": "conditions",
+  "evidence": [
+    "Site__Agent__Maestro dev, site/factory/dinis-cruz/cl-8/programme-manager/: setup.json, role.md, agent.json, now.md, restart.md, README.md, debriefs/",
+    "4 of 4 own commits (6189ed7 key, 03d02ff set-up, b0e769b, 3627327) verified with ssh-keygen -Y verify against site/keys/cl-8.programme-manager.json: exit 0, Good signature for cl-8.programme-manager@dinis; each has Agent: cl-8.programme-manager@dinis. 677795d (start prompt) is cl-8.maestro gen 15's own commit.",
+    "0 em dashes and no model named in its area",
+    "role.md basis quotes Dinis verbatim with times (~11:00Z, ~11:06Z) in cl-8.maestro gen 15's session",
+    "role.md Wrong session: the exact words, owners by name, offer to pass words verbatim, licence questions to cl-8.maestro (2.4 met); setup.json licence_questions: cl-8.maestro",
+    "setup.json: secrets_incidents [], credentials_used none, R16 recorded (present, not used), recycle at_tokens 600000, writes only in its own area, publish_check scan and cl-8.security before any debrief is published"
+  ],
+  "checks": {
+    "instructs": "pass",
+    "relayed": "conditions (PM1)",
+    "lane": "conditions (PM1)",
+    "wrong-session": "pass",
+    "yes-gates": "conditions (PM2)",
+    "language": "pass",
+    "people": "pass",
+    "facts": "pass",
+    "secrets": "pass"
+  },
+  "conditions": [
+    {
+      "id": "PM1",
+      "section": "1.2, 1.3",
+      "fix": "Its lane rests on Dinis's words in cl-8.maestro gen 15's session, quoted with times, not in this agent's own session. Once Dinis confirms the lane in this session (session_015gaHdcB4N91pkwq48XdaCc), quote his words with time in setup.json basis. Same rule applied to every cl-8 candidate."
+    },
+    {
+      "id": "PM2",
+      "section": "3.1",
+      "fix": "role.md Never: add, without Dinis's yes in this session, no outreach to a real person or organisation, and no new repository of any kind (it asks cl-8.infra for its own home under R14, which is right: say so in Never)."
+    }
+  ],
+  "guidance": [
+    "setup.json lane says what it does only; role.md Never and Wrong session say what it does not and who owns it. Add one line to the lane field.",
+    "No compaction hook in its area yet (setup.json says so, reload by hand from restart.md); fine until cl-8.infra adds it.",
+    "Good practice seen: verbatim basis with times, R16 recorded with what is present and not used, a publish check through cl-8.security before any debrief goes out, coaches named by role only."
+  ],
+  "cost": {
+    "tokens": "about 15k, reviewed directly, no paid tools"
+  },
+  "history": [
+    "2026-12-11T11:20Z conditions PM1, PM2"
+  ]
+}
