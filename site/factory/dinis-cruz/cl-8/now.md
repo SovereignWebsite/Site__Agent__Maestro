@@ -1,4 +1,6 @@
 # cl-8.maestro: now (gen 15, 2026-12-10T22:28Z)
+## 15:02Z 11 Dec (gen 15): IaC PR #11 merged
+- At Dinis's "yes merge the PR for the PA" (infra's session): IaC dev 8e93689 requests Site__Agent__Personal-Assistant, AgileCell__Assistant__Personal-Assistant, Site__Agent__Maestro-Account-Riskmandate-Indy (the name the IaC rules allow; START.md updated), Site__Agent__Cloudflare. Org apply still stops at the riskmandate-indy invite: the App and this proxy cannot invite; Dinis invites by hand or infra drops the collaborators fields.
 ## 14:58Z 11 Dec (gen 15): programme cell started
 - Dinis in programme-manager's session (~14:48Z, relayed verbatim in starts/2026-12-11__programme-cell-gen1.md): designer, ux, dev, synthetic agents to improve the board, a feedback lane by QR, and chat from the page. Started cl-8.programme.designer, .ux, .dev, .synthetic gen 1 (prompt 40de7ea), homes in Site__Agent__Design, UX, Dev, Synthetic-Users; lead cl-8.programme-manager.
 - aws.conductor g8 key reactivated by Dinis's Owner override (Site__Agent__Conductor ae1a885). Infra removed the CloudFront request; Site__Agent__Cloudflare asked instead.
