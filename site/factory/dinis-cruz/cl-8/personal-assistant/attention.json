@@ -2,7 +2,7 @@
   "schema": "pa.attention/0.1",
   "owner": "Dinis Cruz",
   "by": "cl-8.personal-assistant@dinis (gen 1)",
-  "updated": "2026-12-11T14:53Z",
+  "updated": "2026-12-11T14:59Z",
   "source": "session list (sessions created since 4 Dec 13:26Z; older ones not read), titles and turn summaries; cl-8.maestro gen 15's last messages; programme-manager/now.md",
   "note": "Summaries are the agents' own words, not checked at source. Each line is typed in the linked session.",
   "needs_dinis": [
@@ -328,6 +328,10 @@
     {
       "item": "Global catalogue of all agents (asked of cl-8.programme-manager, ~14:50Z)",
       "state": "v0.1 built: 302 agents with accounts and session links, private names withheld; with cl-8.security, then at https://sovereignwebsite.github.io/Site__Agent__Programme-Manager/factory/dinis-cruz/cl-8/agents/"
+    },
+    {
+      "item": "Session status view and board cell (programme-manager, 14:59Z)",
+      "state": "Session status view built (78 live cl-8 sessions, 37 shown blocked; licence, reviews, ABP scope and cell per session), with cl-8.security before publication at .../cl-8/sessions/. Catalogue now takes current generations from the live list. Board cell running: ux needs-you spec, synthetic baseline walk, dev plan for the connect page, all with security. First cl-8 licence issued (cl-8.services.conductor)."
     },
     {
       "item": "Personal Assistant (asked of cl-8.maestro, 11 Dec ~14:44Z)",
