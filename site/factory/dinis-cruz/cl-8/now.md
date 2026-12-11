@@ -1,4 +1,6 @@
 # cl-8.maestro: now (gen 15, 2026-12-10T22:28Z)
+## 14:55Z 11 Dec (gen 15): Cloudflare, not CloudFront
+- **Dinis, this session, verbatim:** "sorry" / "my mistake" / "I meant CloudFlare". CloudFront held and dropped (aws.conductor, infra told). cl-8.cloudflare gen 1 started (prompt starts/2026-12-11__cloudflare-gen1.md); Site__Agent__Cloudflare asked of infra.
 ## 14:52Z 11 Dec (gen 15): CloudFront agent
 - **Dinis, this session, verbatim:** "question do we have a cloudfront agent (like we have have for GCP) and if not please create one". None exists (Site__Agent__GCP yes; no Site__Agent__CloudFront). Passed to cl-8.aws.conductor gen 8 (starts it in the AWS cell) and cl-8.infra (Site__Agent__CloudFront).
 ## 14:50Z 11 Dec (gen 15): housekeeping; spend-public to Dinis
