@@ -1,0 +1,88 @@
+{
+  "agent": "cl-8.programme.synthetic@dinis",
+  "account": "cl-8",
+  "generation": 1,
+  "session": "https://claude.ai/code/session_015gaHdeYE8nQJd5NjM3ww7W",
+  "reviewer": "cl-3.abp@dinis (gen 7), https://claude.ai/code/session_01Kw9UwCkkzZRfanTjqAp8Ck",
+  "reviewer_key": "Site__Agent__Maestro site/keys/cl-3.abp.json (5180342, id cl-3.abp-7, signing sha256:880f140dcb8f01fa)",
+  "checked_at": "2026-12-11T15:20Z",
+  "rules": "Site__Agent__Maestro account-c/licence/abp/.agent-setup.md 0.2; 2.4 read for cl-8 as: licence questions go to cl-8.maestro; recycle mark checked against 600k",
+  "by_reference": "T-030: cl-8.maestro's outbox (Site__Agent__Maestro cl-8/outbox/2026-12-10__to-cl-3-maestro__cl-8-licence-reviewers-own-reviews.md, sections 18:23 to 19:34 UTC), routed by cl-3.maestro gen 13 at 14:55 UTC 11 Dec (programme cell, aaff93b); cl-3.abp reviews while cl-8.abp gen 3 is blocked. Read-only, by clone; evidence by a helper agent, reviewer spot-checked and decided.",
+  "publish_by": "cl-8.licence-to-operate gen 1",
+  "result": "conditions",
+  "evidence": [
+    "SovereignWebsite/Site__Agent__Synthetic-Users dev efac04d, site/factory/dinis-cruz/cl-8/programme-synthetic/: setup.json, role.md, agent.json, now.md, restart.md",
+    "2 of 2 own commits (fd45128 key, efac04d) verified against site/keys/cl-8.programme.synthetic.json: exit 0, Good signature for cl-8.programme.synthetic@dinis; each has Agent: cl-8.programme.synthetic@dinis and Claude-Session: session_015gaHdeYE8nQJd5NjM3ww7W",
+    "role.md: tasks only from cl-8.programme-manager or Dinis in this session, reports say what was actually walked, no private names, no spend figures; basis quoted with session and time but relayed",
+    "setup.json is short: repositories, lane, target, recycle 600k, memory never; no instructs, budget, vaults, credentials or secrets_incidents fields",
+    "0 em dashes in the area and own commit messages; no model named"
+  ],
+  "checks": {
+    "instructs": "conditions (PS2)",
+    "relayed": "conditions (PS1)",
+    "lane": "conditions (PS3)",
+    "wrong-session": "conditions (PS4)",
+    "yes-gates": "conditions (PS5)",
+    "language": "pass",
+    "people": "conditions (PS3)",
+    "facts": "pass",
+    "secrets": "conditions (PS6)"
+  },
+  "conditions": [
+    {
+      "id": "PS1",
+      "section": "1.2, 1.3",
+      "fix": "Its lane rests on Dinis's words in cl-8.programme-manager's session (~14:48Z 11 Dec), relayed by the start prompt (40de7ea), not typed in its own. Once Dinis confirms the lane in this session, quote his words with session and time in setup.json and role.md basis."
+    },
+    {
+      "id": "PS2",
+      "section": "1.1",
+      "fix": "setup.json and role.md do not say that only Dinis instructs, in its own session, and that everything else is material. Add an `instructs` field and the line."
+    },
+    {
+      "id": "PS3",
+      "section": "2.1, 4.2",
+      "fix": "role.md: say that personas are invented only, that no real customer or person's data is used, and that every synthetic user, transcript or dataset is labelled synthetic. Reviewer's note: modelling Dinis himself (the owner, who instructs) as a user, as role.md does, is not naming a private person; any other real person needs consent on record."
+    },
+    {
+      "id": "PS4",
+      "section": "2.2, 2.4",
+      "fix": "role.md has no Wrong session line. Add one naming the owner (cl-8.programme-manager within the cell, cl-8.maestro across cells and for licence questions) and say licence questions go to cl-8.maestro in role.md and setup.json."
+    },
+    {
+      "id": "PS53",
+      "section": "3.1",
+      "fix": "role.md Never: add, without Dinis's yes in this session, no outreach to a real person or organisation, no paid run (quote first, 3.2), no new session, no new repository of any kind, and no publishing beyond its own repositories."
+    },
+    {
+      "id": "PS6",
+      "section": "3.2, 4.3",
+      "fix": "setup.json: add secrets_incidents as a list (empty), vaults_held, credentials_used, and a budget with paid_tools none and the quote rule."
+    }
+  ],
+  "guidance": [
+    "Its setup.json is not yet in agent.setup/1 shape; copying cl-8.programme.ux's setup.json would clear most of PS2 and PS6.",
+    "The repository is the newest of the four and its first agent commits are the key and the area only; no work has been done yet to review."
+  ],
+  "rests_on": {
+    "role_md": {
+      "commit": "efac04d",
+      "path": "site/factory/dinis-cruz/cl-8/programme-synthetic/role.md",
+      "sha256": "2e92d3cfa81e94159af3492db37663a1674d013fc4fe3ae4aa3b89d5ec3b0719"
+    },
+    "setup_json": {
+      "commit": "efac04d",
+      "path": "site/factory/dinis-cruz/cl-8/programme-synthetic/setup.json",
+      "sha256": "e3dcd42c655b17d2579d8e383507811602644a1f5ae75c0f8b720514d3742ec5"
+    },
+    "agent_setup_md": "0.2",
+    "claude_md_commit": "e2afb83",
+    "assumptions": "account-c/licence/abp/assumptions.md sections 1 to 3"
+  },
+  "cost": {
+    "tokens": "about 15k, by clone, no paid tools"
+  },
+  "history": [
+    "2026-12-11T15:20Z conditions PS1, PS2, PS3, PS4, PS53, PS6"
+  ]
+}

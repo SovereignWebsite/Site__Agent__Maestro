@@ -36,6 +36,8 @@ Key: site/keys/cl-3.abp.json, id cl-3.abp-7, signing sha256:880f140dcb8f01fa (pu
 
 - T-025 assumptions.md (edee4fb). T-026 (14:30 UTC 11 Dec): cl-1.google.conductor GO1 to GO3; cl-1.reporter.blackhat-eu re-check RP2, RP5, RP7, RP8 open (RP1, RP3, RP4, RP6 met); cl-1.google.tools GT1 to GT3; first records with rests_on.
 
+- T-022 to T-030 (11 Dec): programme-manager PM1, PM2 (d5e5c5f); knee-vr.conductor KV1 to KV3 (29d1efb); cl-1.gcp GC1 to GC4 (c8200b4); google.conductor, reporter, google.tools (c52f93d); google.dev GD1, GD2 (6712220); personal-assistant PA1 to PA3 (95b2714); programme cell: designer not ready, ux PX1 to PX3, dev PV1 to PV4, synthetic PS1 to PS6.
+
 ## Waiting (nothing to do until a candidate reports)
 - Account A re-checks when fixes are reported (through the maestros).
 - cl-3.elevenlabs: one-line abp.json update once its home moves.

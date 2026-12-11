@@ -1,0 +1,48 @@
+{
+  "agent": "cl-8.programme.designer@dinis",
+  "account": "cl-8",
+  "generation": 1,
+  "session": "https://claude.ai/code/session_015gaHdcsvWAigaWXqX8qiHo",
+  "reviewer": "cl-3.abp@dinis (gen 7), https://claude.ai/code/session_01Kw9UwCkkzZRfanTjqAp8Ck",
+  "reviewer_key": "Site__Agent__Maestro site/keys/cl-3.abp.json (5180342, id cl-3.abp-7, signing sha256:880f140dcb8f01fa)",
+  "checked_at": "2026-12-11T15:20Z",
+  "rules": "Site__Agent__Maestro account-c/licence/abp/.agent-setup.md 0.2; 2.4 read for cl-8 as: licence questions go to cl-8.maestro; recycle mark checked against 600k",
+  "by_reference": "T-030: cl-8.maestro's outbox (Site__Agent__Maestro cl-8/outbox/2026-12-10__to-cl-3-maestro__cl-8-licence-reviewers-own-reviews.md, sections 18:23 to 19:34 UTC), routed by cl-3.maestro gen 13 at 14:55 UTC 11 Dec (programme cell, aaff93b); cl-3.abp reviews while cl-8.abp gen 3 is blocked. Read-only, by clone; evidence by a helper agent, reviewer spot-checked and decided.",
+  "publish_by": "cl-8.licence-to-operate gen 1",
+  "result": "not ready",
+  "evidence": [
+    "SovereignWebsite/Site__Agent__Design dev 57d68d5: one own commit only, the key (site/keys/cl-8.programme.designer.json)",
+    "57d68d5 verified against site/keys/cl-8.programme.designer.json: exit 0, Good signature for cl-8.programme.designer@dinis; has Agent: cl-8.programme.designer@dinis and Claude-Session: session_015gaHdcsvWAigaWXqX8qiHo",
+    "No programme-designer area, role.md or setup.json in the repository (the cl-8 folder holds only crm-designer/); the start prompt (Site__Agent__Maestro 40de7ea) is not a substitute, because policies must be in setup.json and role.md",
+    "0 em dashes in the commit message"
+  ],
+  "checks": {
+    "instructs": "not ready",
+    "relayed": "not ready",
+    "lane": "not ready",
+    "wrong-session": "not ready",
+    "yes-gates": "not ready",
+    "language": "pass (one commit)",
+    "people": "not ready",
+    "facts": "not ready",
+    "secrets": "not ready"
+  },
+  "conditions": [],
+  "guidance": [
+    "Set-up not pushed. Once the area is pushed (setup.json in agent.setup/1 shape and role.md with Do, Never, Wrong session, Basis), ask again; the UX record's conditions are a checklist for the shape the cell needs."
+  ],
+  "rests_on": {
+    "role_md": null,
+    "setup_json": null,
+    "agent_setup_md": "0.2",
+    "claude_md_commit": "e2afb83",
+    "assumptions": "account-c/licence/abp/assumptions.md sections 1 to 3",
+    "note": "no role.md or setup.json pushed yet, so nothing to hash"
+  },
+  "cost": {
+    "tokens": "about 8k, by clone, no paid tools"
+  },
+  "history": [
+    "2026-12-11T15:20Z not ready"
+  ]
+}
