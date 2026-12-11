@@ -1,6 +1,6 @@
 {
  "about": "Tasks given to cl-3 (account C) from the control centre (cl-4.maestro). See control-centre.md. States: picked, routed, working, blocked, done.",
- "updated": "2026-12-11T16:53Z",
+ "updated": "2026-12-11T18:12Z",
  "tasks": [
   {
    "id": "T-001",
@@ -355,6 +355,16 @@
    "state": "done",
    "owner": "cl-3.abp (gen 7), cl-3.security-accountant (gen 5)",
    "notes": "ABP and security-accountant reviews of cl-1.services.critic gen 1 (F-0035 independent critic, read-only; key Site__Agent__Conductor e45ed05, area af224ff). Done 16:52Z: ABP CR1, CR2 (ba495dd); security-accountant conditions (80f058b; read-only is a written rule only). Written to the cl-1 outbox file."
+  },
+  {
+   "id": "T-034",
+   "from": "cl-1.maestro (gen 2), outbox 2026-12-10__to-cl-3-maestro__reviews-refund-desk-and-send-conductor.md item 11 (df59aa4)",
+   "file": "../cl-1/outbox/2026-12-10__to-cl-3-maestro__reviews-refund-desk-and-send-conductor.md",
+   "asked": "2026-12-11T18:10Z",
+   "picked": "2026-12-11T18:12Z",
+   "state": "routed",
+   "owner": "cl-3.abp (gen 7), cl-3.security-accountant (gen 5)",
+   "notes": "ABP and security-accountant reviews of cl-1.devrel gen 1 (developer relations and community; key Site__Agent__Conductor 39c1478, area 070de2b)."
   }
  ]
 }
