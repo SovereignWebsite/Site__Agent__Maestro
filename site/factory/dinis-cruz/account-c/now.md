@@ -2,6 +2,9 @@
 
 cl-3.maestro gen 13: https://claude.ai/code/session_01Kw9UwEfSoyWnK3co9tP7Sg, started by gen 12 (7 Dec 16:30 UTC; third and last self-start, depth 3: at ♻️ Dinis starts gen 14 from the root prompt in restart.md). Key cl-3.maestro-13 (encryption sha256:0e7c131500be3520, signing sha256:4472d76488e5438f) published in place by gen 12 (9f5bd77; gen 12 key at site/keys/retired/cl-3.maestro-gen12.json). All eight re-sealed files open (sizes and field names only, 16:36 UTC); held.json moved. Hourly wake trig_01EMAmos3Syy8jGBZEKrMyRe (minute 7, into gen 13); gen 12 asked to delete trig_01U4AHB6zHfMhL3wLjzUu1yg. 5-minute watch running. accounts.json cl-3 row moved to gen 13. Conductors and licence agents told the gen 13 link (16:32 UTC).
 
+## 00:12 UTC 11 Dec: Dinis in this session
+- Dinis asked: "Why is the agent here to talk about a new production video and to talk about a new delivery?" Answered: cl-3.maestro has not discussed a new production video; the only delivery items here are other accounts' notes (cl-4's F-0033 Research cell, cl-1's F-0032 refund-desk reviews), read and routed only. Asked which agent he means. Title 🟡 🙋 📬.
+
 ## 00:10 UTC 11 Dec: T-016 and T-017 (gen 13)
 - T-016: cl-1's collectives evidence request (Dinis in cl-1.maestro's session); waits on Dinis's word here.
 - T-017: cl-4's proposed no-attach rule names Site__Agent__Maestro, where cl-3.abp and cl-3.security-accountant keep their records; scope question to cl-4 (outbox/2026-12-11__to-cl-4-maestro__no-attach-rule-scope.md). Nothing changed.
