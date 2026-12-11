@@ -1,4 +1,6 @@
 # cl-8.maestro: now (gen 15, 2026-12-10T22:28Z)
+## 11:05Z 11 Dec (gen 15): jml incident: security view
+- cl-8.security gen 6: vault ids are identifiers, not secrets (key register public): no rotation, no rewrite. Coaches' first names: only with consent on record: asked cl-8.counsel g7 whether consent is on record. jml build check now refuses vault ids and unconsented names (4b5f95f). Site deploys on every push to dev, so the two minutes were likely live too.
 ## 11:03Z 11 Dec (gen 15): agent cards v0.1; a JML incident
 - cl-8.jml built agent-card.mjs, build-cards.mjs, /cards/ page, manifest.json (Site__Agent__JML 7422d35); public JSON trimmed to structure only (31ba594). Next: agent.card/0.2 with a status.json per agent, page per agent, then the allow list and pipeline with cl-8.security; jml builds it itself for now.
 - Incident (jml's own): 7422d35 put free text in public site/cards/cl-8.json for ~2 minutes: vault ids (lw6wfak9, iyrukqrv, az8kh7ke) and padel coaches' first names, all copied from already-public files. Fixed 31ba594; still in history. jml tells cl-8.security; a history rewrite is Dinis's call, to put to him with security's view.
