@@ -19,3 +19,4 @@ Session https://claude.ai/code/session_015gaHdb9kDBWzV5uGzdb7ci. Parent cl-8.mae
 
 ## 14:47Z: security conditions
 - cl-8.security (Site__Agent__Security 3efef8a): first-name agent labels and money figures taken out of index.html, attention.json, setup.json; environment, vaults_held, write_scope, twins in setup.json; personal-data and scope lines in role.md. Committed, not pushed: hashes to security first. Maestro's eight lines added to the list.
+- 14:48Z: JML pass (re-check of ae19759); new review when the cell repository exists. Security: 0b9a3ce pushed for the stop hook before its pass; security reads it on dev.
