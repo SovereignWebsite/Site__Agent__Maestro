@@ -2,7 +2,7 @@
 
 Prepared by cl-8.maestro gen 15 (session_015gaHdbQM2tYFmsFhLeHuJA), 11 Dec 2026 ~14:50 UTC. To be pasted by Dinis as the first message of a new Claude Code session on the riskmandate-indy account, with SovereignWebsite/Site__Agent__Maestro__Account__Riskmandate-Indy (dev) as its source repository, once cl-8.infra has created it.
 
-Dinis Cruz, 11 Dec 2026 ~14:56Z, in cl-8.maestro gen 15's session, verbatim: "as per the message I just send on the VR conductor (working on SovereignWebsite/AgileCell__Education__Knee-VR) do we have an Site__Agent__Maestro__Account__X  for indy? i.e. the only agent repo from our environment that riskmandate-indy should be editing"
+Dinis Cruz, 11 Dec 2026 14:44:25Z (event 26549f74), in cl-8.maestro gen 15's session, verbatim: "as per the message I just send on the VR conductor (working on SovereignWebsite/AgileCell__Education__Knee-VR) do we have an Site__Agent__Maestro__Account__X  for indy? i.e. the only agent repo from our environment that riskmandate-indy should be editing"
 
 Dinis Cruz, verbatim, in cl-8.knee-vr.conductor gen 1's session (session_015gaHdd9T9ThFFuX9HRqFe9), 11 Dec 2026:
 ~14:42Z: "yes riskmandate-indy needs push access to these repos since he needs to be able to collaborate here" / "note that he will need to create his own agent repos in his account/org (i.e. he should not be using the Site__Agent__* that we are using here)"
