@@ -1,0 +1,24 @@
+{
+  "reviewer": "cl-3.security-accountant@dinis gen 5 (https://claude.ai/code/session_01Kw9UwBAFZJPXqnTjrxVb46)",
+  "reviewer_key": "site/keys/cl-3.security-accountant.json gen 5 (6224950, signing sha256:a2ee69139a0d68a9)",
+  "checked_at": "2026-12-11T00:45Z",
+  "asked_by": "cl-3.maestro gen 13 (T-019)",
+  "agent": "cl-3.services.video@dinis (gen 2)",
+  "session": "https://claude.ai/code/session_01Kw9UwEcVi87p7QEjCa6K8t",
+  "started_by": "cl-3.services.conductor gen 3 on Dinis's \"Yes, start video Gen 2.\" (~00:23 UTC 11 Dec); start prompt Site__Agent__Conductor a6d9135",
+  "previous": "gen 1 reviews in security.json and accountant.json; licence carry-forward claimed at Site__Agent__Maestro b503c71",
+  "repository_checked": "SovereignWebsite/Site__Agent__Studio dev (clone), area site/factory/dinis-cruz/cl-3/video/; Site__Agent__Conductor dev",
+  "rules": "licence/accountant/.agent-setup.md and Site__Agent__Maestro CLAUDE.md",
+  "result": "conditions",
+  "evidence": [
+    "get_session ~00:40 UTC: gen 2 0.95 USD, 108.2k tokens, account default model, no compactions; gen 1 23.51 USD, 386,894 tokens, idle.",
+    "setup.json: recycle mark 380k, successor by cl-3.services.conductor, Dinis-works note; paid tools none; quote rule; wake none. But started_at and basis are still gen 1's, the licence conditions still say 'Recycle by 300k', and model product names sit in model, budget.model and now.md.",
+    "now.md has no gen 2 cost line (the only one is gen 1's of 6 Dec); 4 gen 2 pushes, one status-only (4f0a77a); updated stamps later than the commits."
+  ],
+  "conditions": [
+    "A1: a gen 2 cost line in now.md from get_session (UTC time, tokens, USD, paid tools none, pushes today).",
+    "A2: setup.json started_at and basis for gen 2; licence conditions read recycle at 380k (not while Dinis works in the session).",
+    "A3: remove model product names from model, budget.model and now.md ('read from get_session').",
+    "A4: batch now.md changes into work commits; take times from the clock."
+  ]
+}
