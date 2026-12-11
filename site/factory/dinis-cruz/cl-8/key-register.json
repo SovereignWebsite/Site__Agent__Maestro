@@ -1,6 +1,6 @@
 {
  "note": "Public register of cl-8 vaults and keys: ids, what, owner, holders, last re-sealed or rotated. NEVER a key. Policy: guidance/2026-12-05__key-policy.md",
- "updated": "2026-12-10T22:30Z",
+ "updated": "2026-12-11T11:13Z",
  "entries": [
   {
    "id": "az8kh7ke",
@@ -130,6 +130,20 @@
    ],
    "last_resealed": "2026-12-10",
    "last_rotated": "never"
+  },
+  {
+   "id": "soundcloud-app-client",
+   "kind": "OAuth app client (SoundCloud)",
+   "what": "the SoundCloud app client used by cl-8.soundcloud to upload to a live public SoundCloud account",
+   "where": "shared Default environment (env_01SXbi2s3vpJYxREyCxBU5em) variables SOUND_CLOUD_CLIENT_ID and SOUND_CLOUD_CLIENT_SECRET: readable by every session on that environment. Values never recorded here.",
+   "owner": "Dinis Cruz (credential owner); user: cl-8.soundcloud@dinis",
+   "holders": [
+    "every session on the shared Default environment (by environment variable)"
+   ],
+   "risk": "highest-impact access in the licence round (cl-8.security review of cl-8.soundcloud gen 2): a live public account",
+   "last_rotated": "never recorded",
+   "rotation": "proposed: rotate when moved off the shared environment (open item with Dinis: SoundCloud credentials off the shared environment, option 1); date for Dinis to set",
+   "added": "2026-12-11T11:13Z by cl-8.maestro gen 15 at cl-8.security's request via cl-8.licence-to-operate"
   }
  ],
  "to_fill": "every cl-8 agent sends the maestro its vaults and service keys (id, what, read or write), per the policy",
