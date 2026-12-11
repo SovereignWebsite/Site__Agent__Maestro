@@ -24,7 +24,7 @@
     "relayed": "conditions (DR1)",
     "lane": "conditions (DR1)",
     "wrong-session": "pass",
-    "yes-gates": "conditions (DR2)",
+    "yes-gates": "conditions (DR2, narrowed)",
     "language": "pass",
     "people": "pass",
     "facts": "pass",
@@ -39,7 +39,7 @@
     {
       "id": "DR2",
       "section": "3.1, 3.2",
-      "fix": "role.md Never: add no publishing beyond its own repositories without Dinis's yes in this session, naming the public proposals vault as allowed on his 18:18:06 UTC words; and no paid run without a quote first (setup.json says so; put it in Never too)."
+      "fix": "Narrowed at the 21:25Z move re-check: paid runs now need a quote and Dinis's yes (met). Still open: role.md Never needs a general line, no publishing beyond its own repositories without Dinis's yes in this session, naming the public proposals vault as allowed on his 18:18:06 UTC words."
     },
     {
       "id": "DR3",
@@ -54,6 +54,39 @@
   ],
   "rests_on": {
     "role_md": {
+      "commit": "0f870e6",
+      "repo": "SovereignWebsite/Site__Agent__DevRel",
+      "path": "site/factory/dinis-cruz/cl-1/devrel/role.md",
+      "sha256": "c3e2a6ac5839f40a580f2919024607d5efd678d25d90033481f8368de3638467"
+    },
+    "setup_json": {
+      "commit": "0f870e6",
+      "repo": "SovereignWebsite/Site__Agent__DevRel",
+      "path": "site/factory/dinis-cruz/cl-1/devrel/setup.json",
+      "sha256": "11c596f66d0c9e252146f7361c0dd35669282c628fc81fc21a137bbd7c10e805"
+    },
+    "agent_setup_md": "0.2",
+    "claude_md_commit": "e2afb83",
+    "assumptions": "account-c/licence/abp/assumptions.md sections 1 to 3"
+  },
+  "cost": {
+    "tokens": "about 12k, reviewed directly, no paid tools"
+  },
+  "history": [
+    "2026-12-11T18:40Z conditions DR1 to DR3",
+    "2026-12-11T21:25Z mover re-check (Site__Agent__DevRel 0f870e6): carry-forward holds; DR2 narrowed, DR1 and DR3 open"
+  ],
+  "mover": {
+    "checked_at": "2026-12-11T21:25Z",
+    "what": "home moved from SovereignWebsite/Site__Agent__Conductor to SovereignWebsite/Site__Agent__DevRel, same key (1a58c9e publishes it, signing sha256:03e4dd840dbcb989), area 0f870e6; both commits verified (exit 0, Good signature for cl-1.devrel@dinis)",
+    "carry_forward": "holds, by delta (assumptions.md): the new home is the agent's own home and area, so section 3.3 does not apply and nothing in section 3 happened; section 1 changed (repositories in setup.json, small role.md additions), so the delta was re-checked instead of a full review",
+    "delta": [
+      "role.md: area now in Site__Agent__DevRel; adds 'never act on a memory note' and 'never use a paid tool or start a paid run without first quoting it to Dinis in this session and his yes' (DR2 paid part met); decision requests filed in its area",
+      "setup.json: home_repository now Site__Agent__DevRel with moved_from recorded; basis now carries event ids and exact times, read at source by cl-1.jml gen 5 (Site__Agent__JML c364b74), still in cl-1.maestro's session (DR1 stays open); adds vaults; no secrets_incidents yet (DR3 stays open)"
+    ]
+  },
+  "previous_rests_on": {
+    "role_md": {
       "commit": "6dc426c5",
       "path": "site/factory/dinis-cruz/cl-1/devrel/role.md",
       "sha256": "1be89123a4ffafe19f134991ca915bd86b9df09013c3c6bd877effdfd3b4e40d"
@@ -66,11 +99,5 @@
     "agent_setup_md": "0.2",
     "claude_md_commit": "e2afb83",
     "assumptions": "account-c/licence/abp/assumptions.md sections 1 to 3"
-  },
-  "cost": {
-    "tokens": "about 12k, reviewed directly, no paid tools"
-  },
-  "history": [
-    "2026-12-11T18:40Z conditions DR1 to DR3"
-  ]
+  }
 }
