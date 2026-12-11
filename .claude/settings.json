@@ -4,7 +4,10 @@
       {
         "matcher": "compact",
         "hooks": [
-          { "type": "command", "command": "bash \"$CLAUDE_PROJECT_DIR/tools/after-compact.sh\"" }
+          {
+            "type": "command",
+            "command": "bash \"$CLAUDE_PROJECT_DIR/tools/after-compact.sh\""
+          }
         ]
       }
     ]
