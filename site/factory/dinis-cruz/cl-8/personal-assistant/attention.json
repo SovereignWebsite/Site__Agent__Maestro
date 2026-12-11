@@ -2,7 +2,7 @@
   "schema": "pa.attention/0.1",
   "owner": "Dinis Cruz",
   "by": "cl-8.personal-assistant@dinis (gen 1)",
-  "updated": "2026-12-11T14:46Z",
+  "updated": "2026-12-11T14:47Z",
   "source": "session list (sessions created since 4 Dec 13:26Z; older ones not read), titles and turn summaries; cl-8.maestro gen 15's last messages; programme-manager/now.md",
   "note": "Summaries are the agents' own words, not checked at source. Each line is typed in the linked session.",
   "needs_dinis": [
@@ -53,7 +53,7 @@
       "agent": "cl-8.abp (gen 3)",
       "session": "https://claude.ai/code/session_015gaHdegAdq9ovmRr1zZcLc",
       "ask": "Take on the reviews as cl-8.abp with a key; which repositories it may read; may it reply to other sessions or do you relay.",
-      "note": "still onboarding since 10 Dec"
+      "note": "blocked by the ABP hook; meanwhile ABP reviews go to cl-3.abp"
     },
     {
       "since": "2026-12-10T19:11Z",
@@ -80,14 +80,14 @@
       "since": "2026-12-10T19:16Z",
       "agent": "cl-8.crm.ux (gen 2)",
       "session": "https://claude.ai/code/session_015gaHdaU41jneuNaMQrTutd",
-      "ask": "Confirm its lane; allow 2 to 4 USD more for the four walks?",
+      "ask": "Confirm its lane; a quote for the four walks awaits your yes.",
       "note": "CRM lane sentence (licence)"
     },
     {
       "since": "2026-12-10T19:16Z",
       "agent": "cl-8.crm.researcher (gen 1)",
       "session": "https://claude.ai/code/session_015gaHdekuPZEmMgxZjCDfUy",
-      "ask": "Confirm its role sentence; research budget against the revised quote (6.14 USD spent); day 3 findings into the vault?",
+      "ask": "Confirm its role sentence; research budget against the revised quote; day 3 findings into the vault?",
       "note": "CRM lane sentence (licence)"
     },
     {
@@ -122,7 +122,7 @@
       "since": "2026-12-11T10:46Z",
       "agent": "cl-8.higgsfield (gen 1)",
       "session": "https://claude.ai/code/session_015gaHdadjRiMbzp1q6aamXB",
-      "ask": "F-0014: yes on the narration quote; F-0013: listen to the music; add the compaction hook anyway?",
+      "ask": "F-0014: a narration quote awaits your yes; F-0013: listen to the music; add the compaction hook anyway?",
       "note": "still titled onboarding"
     },
     {
@@ -150,7 +150,7 @@
       "since": "2026-12-11T10:47Z",
       "agent": "cl-8.crm.outreach (gen 1)",
       "session": "https://claude.ai/code/session_015gaHddvaGg6DX8nB7d4dQS",
-      "ask": "Revised quote: yes to 12 to 17 USD in all, or another figure; its role sentence; its earlier questions (contacts, three links, where the intro goes).",
+      "ask": "A revised quote awaits your yes; its role sentence; its earlier questions (contacts, three links, where the intro goes).",
       "note": "CRM lane sentence (licence)"
     },
     {
@@ -176,7 +176,7 @@
     },
     {
       "since": "2026-12-11T11:08Z",
-      "agent": "cl-8.padel.dima (gen 3)",
+      "agent": "a padel coach site agent (keeper, gen 3)",
       "session": "https://claude.ai/code/session_015gaHdcjJLteJcbn47dqMNV",
       "ask": "Does the agent@riskmandate.ai contact rule apply to this coach's site (if yes, approve 223329b); your words on the coach's consent.",
       "note": ""
@@ -192,8 +192,8 @@
       "since": "2026-12-11T11:16Z",
       "agent": "cl-8.services.bookvault (gen 1)",
       "session": "https://claude.ai/code/session_015gaHdagj1SczNugxyGHbBb",
-      "ask": "Where to save the Bookvault API key; your delivery address (type it there, not here); confirm the £60.73 option.",
-      "note": "services.conductor repeats the £60.73 yes"
+      "ask": "Where to save the Bookvault API key; your delivery address (type it there, not here); a quote for the chosen option awaits your yes.",
+      "note": "services.conductor repeats the quote ask"
     },
     {
       "since": "2026-12-11T11:31Z",
@@ -206,7 +206,7 @@
       "since": "2026-12-11T11:42Z",
       "agent": "cl-8.soundcloud (gen 2)",
       "session": "https://claude.ai/code/session_015gaHdanayo9m1r9R4NCJmW",
-      "ask": "Yes to spend 1 Suno download credit on \"Off the Back Wall (Padel Lesson 3)\", or \"yes to every padel lesson\".",
+      "ask": "Yes to spend a Suno download credit on \"Off the Back Wall (Padel Lesson 3)\", or \"yes to every padel lesson\".",
       "note": ""
     },
     {
@@ -220,7 +220,7 @@
       "since": "2026-12-11T14:43Z",
       "agent": "cl-8.infra (gen 7), via cl-8.maestro gen 15",
       "session": "https://claude.ai/code/session_015gaHdaqqh1MU4cEtqJ1b7x",
-      "ask": "(1) Invite riskmandate-indy to AgileCell__Education__Knee-VR by hand, or tell infra to drop the invite; (2) merge work/cl-8.factory-personal-assistant (or \"open the PR and merge it\"); (3) \"yes, cl-8.infra attaches the ten new repositories with push, dev only, to add the compaction hook\".",
+      "ask": "(1) Invite riskmandate-indy (unblocks the Send cell, the PA repositories and the partner home) to AgileCell__Education__Knee-VR by hand, or tell infra to drop the invite; (2) merge the PA and partner-home requests: \"yes, open the PR and merge it\"; (3) \"yes, cl-8.infra attaches the ten new repositories with push, dev only, to add the compaction hook\".",
       "note": "the stuck invite blocks every hourly set-up run, the PA's two repositories included; decisions g12 asks a similar hook line"
     },
     {
@@ -229,6 +229,34 @@
       "session": "https://claude.ai/code/session_015gaHdb9kDBWzV5uGzdb7ci",
       "ask": "Licence R1: confirm the PA's lane in one sentence; yes or no to its three proposals (nudge rhythm, PA cell and kit, cross-account sharing).",
       "note": "the issuer checks R1 at source"
+    },
+    {
+      "since": "2026-12-11T14:47Z",
+      "agent": "cl-8.maestro (gen 15), for cl-8.security gen 5",
+      "session": "https://claude.ai/code/session_015gaHdbQM2tYFmsFhLeHuJA",
+      "ask": "\"yes, retire cl-8.security gen 5\" (gen 6 runs the licence round; gen 5 is the reporter's old reviewer).",
+      "note": ""
+    },
+    {
+      "since": "2026-12-11T14:47Z",
+      "agent": "cl-8.maestro (gen 15)",
+      "session": "https://claude.ai/code/session_015gaHdbQM2tYFmsFhLeHuJA",
+      "ask": "Spend in public files: \"spend-public: (a)\", \"(b)\" or \"(c)\": (a) leave public, (b) ranges only from now on, (c) private repository via infra.",
+      "note": "decisions recommends (b) (Site__Agent__Decisions 339bbcb)"
+    },
+    {
+      "since": "2026-12-11T14:47Z",
+      "agent": "cl-8.maestro (gen 15)",
+      "session": "https://claude.ai/code/session_015gaHdbQM2tYFmsFhLeHuJA",
+      "ask": "Partner maestro home: \"use Site__Agent__Maestro-Account-Riskmandate-Indy\" or \"wait for Site__Agent__Maestro__Account__Riskmandate-Indy\".",
+      "note": ""
+    },
+    {
+      "since": "2026-12-11T14:47Z",
+      "agent": "cl-8.services.research (gen 2)",
+      "session": "https://claude.ai/code/session_015gaHddGc1aVRRb23PMKzNn",
+      "ask": "F-0011's four questions; also the partner account work split and three collaboration questions (with cl-8.maestro).",
+      "note": "kept open for these"
     }
   ],
   "ready_to_look_at": [
@@ -281,7 +309,7 @@
       "session": "https://claude.ai/code/session_015gaHdbZrnUfohefLZdu79n"
     },
     {
-      "agent": "cl-8.richard.padel (gen 4)",
+      "agent": "a padel coach agent (gen 4)",
       "session": "https://claude.ai/code/session_015gaHdbiNk8NjBJmntbmiVr"
     }
   ],

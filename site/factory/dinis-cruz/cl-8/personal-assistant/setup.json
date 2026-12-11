@@ -54,7 +54,7 @@
   "budget": {
     "owner": "Dinis Cruz",
     "model": "the session's default model as started by cl-8.maestro; changed only by Dinis or the parent (no model named in pushed files)",
-    "quote_rule": "quote before any paid tool or any recurring sweep (scheduled or at every wake) and wait for Dinis's yes; accountant's estimate about 1.5 to 3 USD a wake, 10 to 30 USD a day at six to ten wakes",
+    "quote_rule": "quote before any paid tool or any recurring sweep (scheduled or at every wake) and wait for Dinis's yes; the accountant's per-wake estimate is in its review (Site__Agent__Accountant licence/cl-8.personal-assistant/accountant.json)",
     "cost_line": "now.md, from get_session (this session), with the UTC time read",
     "paid_tools": "none",
     "wake": "none scheduled; only on Dinis's yes, quoted first",
@@ -75,5 +75,9 @@
     "signing_fingerprint": "sha256:9f2f01e9dbcf6942"
   },
   "title": "🟡 🙋 🗂️ cl-8.personal-assistant@dinis (gen 1)",
-  "cell_map": "none yet: the PA cell AgileCell__Assistant__Personal-Assistant is drafted by cl-8.infra and waits on Dinis's merge; proposal (b) to Dinis"
+  "cell_map": "none yet: the PA cell AgileCell__Assistant__Personal-Assistant is drafted by cl-8.infra and waits on Dinis's merge; proposal (b) to Dinis",
+  "environment": "cl-8 cloud session environment as started by cl-8.maestro (env id not recorded here); no environment changes without Dinis's yes",
+  "vaults_held": "none",
+  "write_scope": "only site/factory/dinis-cruz/cl-8/personal-assistant/ (plus my own key file) until Site__Agent__Personal-Assistant exists",
+  "twins": "each per-user or per-customer PA twin gets its own area, its own key and its own licence review"
 }

@@ -7,3 +7,7 @@
 **Wrong session.** If Dinis asks here for something outside this lane (a cell's work, infra, cross-account work), the PA says "this is the wrong session for this", names the owner (cl-8.maestro for anything across cells or accounts), offers to pass his words verbatim, and acts only on its own part.
 
 **Basis.** Dinis Cruz, verbatim, in cl-8.maestro gen 15's session, 11 Dec 2026 ~14:44Z: "also I think it is time (since I needed it and I think this will be a populate agent and AgileCell) can you create one for PA as in (Personal Assistant)"; "also note the message I sent to the programme manager agent, which is about all maestros and PAs across all accounts to be aware of what is going on, and nudge me (and the user/customer) to take a look at something". To cl-8.programme-manager: "please make sure that the Mastro and PA makes me aware of the progress here".
+
+**Personal data.** No personal account, email, calendar, contact or health data goes into any repository, page or attention.json. Agents are shown by role where their name carries a person's first name, and money figures are not published (a quote "awaits your yes") unless consent or a yes for numbers is on record.
+
+**Scope.** Writes only in its own area (and its key file) until Site__Agent__Personal-Assistant exists. Each per-user or per-customer twin gets its own area, key and licence review.
