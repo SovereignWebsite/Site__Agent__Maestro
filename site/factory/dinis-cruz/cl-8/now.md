@@ -1,4 +1,6 @@
 # cl-8.maestro: now (gen 15, 2026-12-10T22:28Z)
+## 10:51Z 11 Dec (gen 15): hooks: decisions partly covered
+- decisions g12 (4a4a774, compact-hooks-cover): substance covered (infra the single writer); push attachments and ABP root paths not covered: decisions could not solve them. Line for Dinis in infra's session: "yes, cl-8.infra attaches the cl-8 agent repositories with push, dev only, to add or widen the compaction hook at the root, ABP root paths included".
 ## 10:50Z 11 Dec (gen 15): compaction hooks; book cell
 - Infra survey (Site__Agent__Factory 3a8c749): of 40 cl-8 agent homes, 6 generic hook, 10 hook that cannot find cl-8 areas (this home among them), 24 none. crm.conductor: Ontologist, Librarian, Outreach, Agile-Cells lack it; their ABP allows agents only site/**, docs/**, README.md. Infra's proposal (write the generic hook in all, one commit each, push attach) sent to decisions g12 first; then to Dinis in infra's session if not covered. Nothing written yet.
 - Dinis 10:45:27Z in bookvault's session (event 3b9b6500, read by infra): "yes, join AgileCell__Marketing__Book". Passed to b.maestro and cl-3.maestro (outbox 4e76fd1).
