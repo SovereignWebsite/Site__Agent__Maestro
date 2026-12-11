@@ -4,15 +4,26 @@
   "account": "cl-8",
   "session": "session_015gaHdbMPwFYBn1RBAZigYF",
   "session_url": "https://claude.ai/code/session_015gaHdbMPwFYBn1RBAZigYF",
-  "title": "🟣 ▶️ ☁️ cl-8.cloudflare@dinis (gen 1)",
+  "title": "🟡 🙋 ☁️ cl-8.cloudflare@dinis (gen 1)",
   "role": "Cloudflare for our estate: inventory of zones, DNS, registrar state, Pages and Workers, certificates and caching; findings and proposed changes as IaC requests for cl-8.infra and Dinis's approval. Read-only first.",
   "reports_to": "Dinis Cruz",
   "parent": "cl-8.maestro gen 15 (session_015gaHdbQM2tYFmsFhLeHuJA)",
   "started": "2026-12-11T14:51Z, start prompt Site__Agent__Maestro c8d342d (site/factory/dinis-cruz/cl-8/starts/2026-12-11__cloudflare-gen1.md)",
   "key": "site/keys/cl-8.cloudflare.json, signing sha256:cbb57e1a1fd66cc0, published 4edbac2",
   "home": "SovereignWebsite/Site__Agent__Maestro, area site/factory/dinis-cruz/cl-8/cloudflare/ (temporary until Site__Agent__Cloudflare exists; asked of cl-8.infra, R14)",
-  "state": "onboarding",
-  "licence": "none held yet; round to be asked of cl-8.licence-to-operate",
-  "waiting_on": [],
-  "updated": "2026-12-11T15:05Z"
+  "state": "active",
+  "licence": "round asked of cl-8.licence-to-operate 15:13Z",
+  "waiting_on": [
+    {
+      "what": "which Cloudflare access, if any, I should have",
+      "who": "Dinis Cruz, in this session",
+      "since": "2026-12-11T15:14Z"
+    },
+    {
+      "what": "Licence to Operate round",
+      "who": "cl-8.licence-to-operate",
+      "since": "2026-12-11T15:13Z"
+    }
+  ],
+  "updated": "2026-12-11T15:14Z"
 }
