@@ -65,7 +65,8 @@
    "SovereignWebsite/Site__Agent__Conductor (read; conductors' homes)",
    "SovereignWebsite/Site__Agent__Licence-to-Operate (read)",
    "other cell repositories by git clone --depth 1, read only"
-  ]
+  ],
+  "cell": "none: the maestro works across cells, in no cell of its own"
  },
  "key": {
   "file": "site/keys/cl-8.maestro-gen15.json",
@@ -125,7 +126,7 @@
    "decrypted_copies": "gen 14's deleted 10 Dec ~15:08Z"
   }
  ],
- "updated": "2026-12-10T22:30Z",
+ "updated": "2026-12-11T11:03Z",
  "identity": "cl-8.maestro@dinis is the role; cl-8.maestro-gen15@dinis is the same agent's generation-15 key name (Agent: trailer). One agent.",
  "vaults_history": "gen 14's holdings (az8kh7ke sealed to sha256:acfd1435b6bc4343, 6ff2297) ended with its archived session"
 }
