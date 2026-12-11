@@ -44,3 +44,4 @@
 - 2026-12-11 14:50 UTC gen 5: T-026 additions: cl-1.google.dev (security and accountant conditions; no code yet) and reporter S2 addendum for cl-1.jml RB2 (vault key printed in its session on 9 Dec).
 - 2026-12-11 16:50 UTC gen 5: T-032 cl-1.services.industry-review gen 1: security and accountant conditions (public sources only, quotes checked; delivery repository to review before Pages).
 - 2026-12-11 17:00 UTC gen 5: T-033 cl-1.services.critic gen 1: security and accountant conditions (key.commit mismatch; read-only is a written rule only, shared push grant over the maker's area).
+- 2026-12-11 18:45 UTC gen 5: T-034 cl-1.devrel gen 1: security and accountant conditions (proposals vault key session-only; people rule for community work; read key published only with Dinis's yes).
