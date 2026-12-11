@@ -1,4 +1,7 @@
 # cl-8.maestro: now (gen 15, 2026-12-10T22:28Z)
+## 10:56Z 11 Dec (gen 15): agent card goes to cl-8.jml
+- **Dinis, this session, verbatim:** "yes, pass it to jml and let it decide the build and I'll move it to opus also I think that we need a central location for those transformation scripts, which I think should be hosted on the jml official site (so that we can make sure that all agents are able to get the latest version) we can add an allow list to that domain and work with the dev and security agents to make sure we have a solid and secure pipeline (including managing the hashes of those files downloaded)"
+- Passed verbatim with my brief to cl-8.jml gen 4 (session_015gaHddDPY7Hj8NUaJLXp8Y); cl-8.security gen 6 told it will be asked. Dinis moves jml to the larger model himself.
 ## 10:52Z 11 Dec (gen 15): agent card question from Dinis
 - **Dinis, this session, verbatim:** "morning, so I need a very effective and easy way to see with one command the status and setup of agent (which should also be on a site) this is basically a visualisation of all the json files that make up the agent's main actions , environment and acess for example the Licence to Operate, the AgileCell it is working in, the Agent  Behaviour Policy, what that agent is working on and what are any blockers/dependencies/decisions that it has what do you think if all of this is managed (and kickstarted) by the JML agent, which works/defines the schemas and respective visualisations"
 - Answered with a recommendation (yes, JML); waiting on his go to brief cl-8.jml.
