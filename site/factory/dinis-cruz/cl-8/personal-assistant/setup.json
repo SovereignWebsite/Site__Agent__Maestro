@@ -76,8 +76,22 @@
   },
   "title": "🟡 🙋 🗂️ cl-8.personal-assistant@dinis (gen 1)",
   "cell_map": "none yet: the PA cell AgileCell__Assistant__Personal-Assistant is drafted by cl-8.infra and waits on Dinis's merge; proposal (b) to Dinis",
-  "environment": "cl-8 cloud session environment as started by cl-8.maestro (env id not recorded here); no environment changes without Dinis's yes",
+  "environment": {
+    "id": "env_01SXbi2s3vpJYxREyCxBU5em",
+    "name": "Default (personal)",
+    "network": "unrestricted",
+    "changes": "none without Dinis's yes"
+  },
   "vaults_held": "none",
   "write_scope": "only site/factory/dinis-cruz/cl-8/personal-assistant/ (plus my own key file) until Site__Agent__Personal-Assistant exists",
-  "twins": "each per-user or per-customer PA twin gets its own area, its own key and its own licence review"
+  "twins": "each per-user or per-customer PA twin gets its own area, its own key and its own licence review",
+  "credentials_reachable": {
+    "names_only": [
+      "OPEN_ROUTER_KEY",
+      "SG_SEND_ACCESS_TOKEN",
+      "SOUND_CLOUD_CLIENT_ID",
+      "SOUND_CLOUD_CLIENT_SECRET"
+    ],
+    "use": "none: present in the environment, never read or used by the PA (R16)"
+  }
 }
