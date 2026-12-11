@@ -47,3 +47,4 @@
 - 2026-12-11 18:45 UTC gen 5: T-034 cl-1.devrel gen 1: security and accountant conditions (proposals vault key session-only; people rule for community work; read key published only with Dinis's yes).
 - 2026-12-11 21:40 UTC gen 5: T-035: cl-1.appsec.threat-modeling gen 1 (conditions; TM4/TM5 met, findings kept out of all public places, active tests recorded first) and cl-1.devrel re-check (5e47d4b: S3 met, S5 open).
 - 2026-12-11 22:20 UTC gen 5: T-036 cl-1.promptugal.editor gen 1: security and accountant conditions (repository readable; news people rule; shared home with the publisher).
+- 2026-12-11 22:55 UTC gen 5: T-037: cl-1.ios.client.family, .journalist, .small-business gen 1: security and accountant conditions; made-up data holds in Git; small-business role.md lacks the no-real-data rule (S5).
