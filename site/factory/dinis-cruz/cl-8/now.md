@@ -1,4 +1,7 @@
 # cl-8.maestro: now (gen 15, 2026-12-10T22:28Z)
+## 14:50Z 11 Dec (gen 15): housekeeping; spend-public to Dinis
+- Archived services.pipeline gen 3 (session_015gaHdbYaPwD21S9Kmghn66, stood down, nothing unpushed). Research gen 2 stays for F-0011's four questions. crm.security gen 2 archived unstarted by crm.conductor (8fa10ca); gen 1 at ~430k holds to 600k.
+- decisions g12 (339bbcb, spend-public): decisions could not solve it; recommends (b) ranges only from now on. PA given the line and link for each open ask.
 ## 14:45Z 11 Dec (gen 15): riskmandate-indy gets its own maestro home (name pending: IaC rules give Site__Agent__Maestro-Account-Riskmandate-Indy)
 - **Dinis, this session, verbatim:** "as per the message I just send on the VR conductor (working on SovereignWebsite/AgileCell__Education__Knee-VR) do we have an Site__Agent__Maestro__Account__X  for indy? i.e. the only agent repo from our environment that riskmandate-indy should be editing". None exists (maestro homes: Site__Agent__Maestro, __Claude__1 to 6, __Claude__8, __ChatGPT__1). Asked infra for Site__Agent__Maestro__Account__Riskmandate-Indy (push for riskmandate-indy); START.md now points there.
 ## 14:52Z 11 Dec (gen 15): a maestro on riskmandate-indy
