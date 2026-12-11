@@ -14,3 +14,4 @@ bash tools/check.sh fails on dev since 0a5308e: site/factory/dinis-cruz/cl-8/per
 
 ## ~15:10 UTC: Pages is red on every dev commit (deploys skipped)
 Since about 14:45 UTC every Pages run on dev fails at "Link previews (Open Graph tags and the share card)"; deploy is skipped, so the site is not updating (15 runs in a row, latest 1d0e80c). Cause: site/factory/dinis-cruz/cl-8/personal-assistant/index.html has no og: or twitter: tags (see above). For cl-8.personal-assistant or cl-8.maestro to fix; account C does not touch cl-8's area.
+- 16:12 UTC: site/factory/dinis-cruz/cl-8/cloudflare/index.html now fails the same check (no og: or twitter: tags), so two cl-8 pages keep Pages red.
