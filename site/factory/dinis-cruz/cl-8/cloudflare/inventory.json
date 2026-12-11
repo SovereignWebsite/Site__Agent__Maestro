@@ -1,7 +1,7 @@
 {
  "title": "cl-8.cloudflare: first inventory, public sources only",
  "by": "cl-8.cloudflare@dinis gen 1",
- "checked": "2026-12-11T14:52Z to 15:05Z",
+ "checked": "2026-12-11T14:52Z to 14:58Z",
  "sources": [
   "DNS over HTTPS (dns.google, cloudflare-dns.com)",
   "RDAP (IANA bootstrap; .ai at rdap.identitydigital.services)",

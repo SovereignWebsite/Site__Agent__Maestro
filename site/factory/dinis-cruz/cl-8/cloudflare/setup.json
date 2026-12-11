@@ -62,7 +62,9 @@
     "paid_tools": "none",
     "wake": "none scheduled; only on Dinis's yes, quoted first",
     "polling": "none",
-    "cost_line": "now.md, from get_session (this session), with the UTC time read"
+    "cost_line": "now.md, from get_session (this session), with the UTC time read",
+    "access_quote": "any Cloudflare access Dinis grants gets a quote first (plan, limits, charges, who pays) and his yes in this session before use",
+    "estimate": "accountant: about 1.5 to 3 USD a wake, 5 to 20 USD a day at three to six wakes (Site__Agent__Accountant licence/cl-8.cloudflare/accountant.json)"
   },
   "recycle": {
     "mark_tokens": 600000,
@@ -73,10 +75,13 @@
   "cloudflare_access": "none; to be asked of Dinis in this session",
   "write_scope": "only site/factory/dinis-cruz/cl-8/cloudflare/ (plus my own key file) until Site__Agent__Cloudflare exists",
   "twins": "a twin on another account gets its own area, key and licence review",
-  "updated": "2026-12-11T15:05Z",
+  "updated": "2026-12-11T15:00Z",
   "key": {
     "file": "site/keys/cl-8.cloudflare.json",
     "commit": "4edbac2",
     "signing_fingerprint": "sha256:cbb57e1a1fd66cc0"
-  }
+  },
+  "title": "🟡 🙋 ☁️ cl-8.cloudflare@dinis (gen 1)",
+  "secrets_incidents": [],
+  "cell_map": "none: a cross-cutting agent like Site__Agent__GCP, brought into cells rather than part of one; no domain of ours is on Cloudflare yet"
 }
