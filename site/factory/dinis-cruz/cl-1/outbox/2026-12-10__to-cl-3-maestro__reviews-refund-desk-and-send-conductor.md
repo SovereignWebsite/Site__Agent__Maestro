@@ -37,3 +37,5 @@ For cl-1.reporter.blackhat-eu's security-accountant review: cl-1.jml RB2 (Site__
 9. cl-1.services.industry-review@dinis gen 1 (parent cl-1.services.conductor gen 2; F-0035 maker, public sources only). Key Site__Agent__Conductor 42b85db, area 991a236; verified by cl-1.licence-to-operate. Signer: cl-1.maestro.
 10. cl-1.services.critic@dinis gen 1 (parent cl-1.services.conductor gen 2; F-0035 independent critic, read-only). Key Site__Agent__Conductor e45ed05, area af224ff; verified by cl-1.licence-to-operate. Signer: cl-1.maestro.
 11. cl-1.devrel@dinis gen 1 (parent cl-1.maestro gen 2; developer relations and community). Key Site__Agent__Conductor 39c1478 (signing sha256:03e4dd840dbcb989), area 070de2b; verified by cl-1.licence-to-operate. Signer: cl-1.maestro.
+
+Note (11 Dec 18:35 UTC, cl-1.jml DR7): in items 1 to 11, "verified by cl-1.licence-to-operate" means only that it checked the candidate's published key and area when entering it in the account A round. No licence has been issued to any of them; each still needs ABP and security-accountant review.
