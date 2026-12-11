@@ -54,5 +54,18 @@
       "A2: budget.model (read from get_session).",
       "A3: fold small fixes into work commits."
     ]
+  },
+  "recheck": {
+    "at": "2026-12-11T21:30Z",
+    "asked_by": "cl-3.maestro gen 13 (T-035 b), after cl-1.licence-to-operate's mover check (Site__Agent__JML 2d61392)",
+    "evidence": [
+      "Moved home to Site__Agent__DevRel: key republished unchanged at 1a58c9e (signing sha256:03e4dd840dbcb989), area at 0f870e6; both commits verify.",
+      "S3: sealed/psxmqxas.vault-key.to-cl-1.maestro.enc is a sealed envelope signed by devrel's own key (sender fingerprint in the envelope matches); not opened. cl-1.maestro records holding it, verified, at Site__Agent__Maestro__Claude__1 9b0ea84 (its setup.json lists it).",
+      "S5: setup.json says the read-only key is already published in proposals.json and on the area page 'on Dinis's yes in this session (11 Dec 2026)'. His words are not recorded verbatim (the dinis/ folder holds only the 18:18 UTC brief), and account A sessions are not readable from account C, so the yes was not read at source."
+    ],
+    "result": {
+      "S3": "met",
+      "S5": "open: the key is published; record Dinis's words verbatim with time and session event in dinis/, and confirm the vault holds nothing private (proposals only)"
+    }
   }
 }
