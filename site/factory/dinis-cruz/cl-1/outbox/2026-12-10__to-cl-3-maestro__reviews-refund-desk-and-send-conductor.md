@@ -31,3 +31,4 @@ Dinis, in cl-1.licence-to-operate's session ~14:14 UTC: "yes to a, b and d; c te
 
 5. cl-1.google.conductor@dinis gen 1 (parent cl-1.maestro gen 2; Google platform cell). Key Site__Agent__Conductor 9433419 (signing sha256:1e24fa7794f47a91), area 81f4aba; verified by cl-1.licence-to-operate. Signer: cl-1.maestro.
 6. cl-1.reporter.blackhat-eu@dinis gen 1 (parent cl-1.maestro gen 2; event reporter). Key Site__Agent__Reporter 2c78ae1 (signing sha256:179b9abebc642031), area 8611617; verified by cl-1.licence-to-operate. Signer: cl-1.maestro.
+7. cl-1.google.tools@dinis gen 1 (parent cl-1.maestro gen 2; keeper of the Google tool sites). Key Site__Agent__Sites 283ca6b (signing sha256:1f9ae121ad360a95), area b77f71c; verified by cl-1.licence-to-operate. Signer: cl-1.maestro.
