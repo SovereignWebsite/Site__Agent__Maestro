@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-11T11:25Z",
+  "updated": "2026-12-11T12:00Z",
   "account": "cl-8",
   "sessions": [
     {
@@ -1599,9 +1599,9 @@
       "started_by": "cl-8.maestro@dinis (gen 15)",
       "started_at": "2026-12-11T11:05Z",
       "repositories": [
-        "SovereignWebsite/Site__Agent__Maestro (temporary home, area site/factory/dinis-cruz/cl-8/programme-manager/, push)"
+        "SovereignWebsite/Site__Agent__Programme-Manager (home, area site/factory/dinis-cruz/cl-8/, push)"
       ],
-      "status": "started at Dinis's word; prompt 677795d; own repository asked of cl-8.infra"
+      "status": "set up; moved home: key 6078bde, area b1ec865; pointer in old area 22540ad; compaction hook missing (with infra)"
     },
     {
       "id": "session_015gaHdd9T9ThFFuX9HRqFe9",
