@@ -38,6 +38,8 @@ Key: site/keys/cl-3.abp.json, id cl-3.abp-7, signing sha256:880f140dcb8f01fa (pu
 
 - T-022 to T-030 (11 Dec): programme-manager PM1, PM2 (d5e5c5f); knee-vr.conductor KV1 to KV3 (29d1efb); cl-1.gcp GC1 to GC4 (c8200b4); google.conductor, reporter, google.tools (c52f93d); google.dev GD1, GD2 (6712220); personal-assistant PA1 to PA3 (95b2714); programme cell: designer not ready, ux PX1 to PX3, dev PV1 to PV4, synthetic PS1 to PS6.
 
+- T-032 to T-035 (11 Dec): industry-review IR1 (364812d); critic CR1, CR2 (ba495dd); devrel DR1 to DR3 (0040240), mover re-check holds (c9750d9); appsec.threat-modeling TMA1 to TMA3.
+
 ## Waiting (nothing to do until a candidate reports)
 - Account A re-checks when fixes are reported (through the maestros).
 - cl-3.elevenlabs: one-line abp.json update once its home moves.
