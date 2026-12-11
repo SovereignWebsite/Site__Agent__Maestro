@@ -1,0 +1,34 @@
+{
+  "agent": "cl-8.programme-manager@dinis",
+  "generation": 1,
+  "session": "session_015gaHdcB4N91pkwq48XdaCc",
+  "parent": "cl-8.maestro gen 15 (session_015gaHdbQM2tYFmsFhLeHuJA)",
+  "repositories": {
+    "agent": [{"repo": "SovereignWebsite/Site__Agent__Maestro", "access": "push", "branch": "dev", "area": "site/factory/dinis-cruz/cl-8/programme-manager/", "why": "temporary home; my board, debriefs and state"}],
+    "agent_planned": [{"repo": "SovereignWebsite/Site__Agent__Programme-Manager", "state": "asked of cl-8.infra (R14); move there when it exists"}],
+    "cell": [],
+    "delivery": [],
+    "read_only": [
+      {"repo": "SovereignWebsite/Site__Agent__Licence-to-Operate", "why": "licence ledger and round tables"},
+      {"repo": "SovereignWebsite/Site__Agent__JML", "why": "agent cards, JML reviews"},
+      {"repo": "SovereignWebsite/Site__Agent__Decisions", "why": "decisions and what waits on Dinis"},
+      {"repo": "SovereignWebsite/Site__Agent__Conductor", "why": "conductors' areas"},
+      {"repo": "cells' repositories as needed", "why": "project status"}
+    ],
+    "how": "read-only work by git clone --depth 1; attach only to push"
+  },
+  "cell": "none",
+  "lane": "status answers across cl-8 projects from the records and by asking agents; one programme board (programme.json and page); debriefs on my own site with PDF download",
+  "environment": {
+    "name": "Default (personal, cl-8), env_01SXbi2s3vpJYxREyCxBU5em",
+    "used_by_this_agent": ["GitHub (clone, push to dev)", "session messages"],
+    "R16": "presence is not permission: AWS, gcloud, OpenRouter, Drive and the media connectors are present and not used"
+  },
+  "secrets": "none held; my signing key lives in this session only and is never printed or committed",
+  "vaults_held": [],
+  "budget": {"paid_runs": "none without a quote and Dinis's yes", "claude_cost": "read from get_session; cost line in now.md"},
+  "recycle": {"at_tokens": 600000, "rule": "CLAUDE.md: no new generation before 600k; compaction reload by hand from restart.md (no hook in this area yet)"},
+  "memory": "never used",
+  "title": "<health> <activity> 📋 cl-8.programme-manager@dinis (gen N)",
+  "licence_questions": "go to cl-8.maestro"
+}
