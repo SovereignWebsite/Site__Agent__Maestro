@@ -26,6 +26,8 @@ Key: site/keys/cl-3.abp.json, id cl-3.abp-7, signing sha256:880f140dcb8f01fa (pu
 
 - T-018 (00:16 UTC 11 Dec): cl-3.services.video-analysis gen 1 conditions VA1 (relayed basis), VA2 (AI label); licence/cl-3.services.video-analysis/abp.json. Re-checks of cl-8 conductors and observability done (bb6187c, e38dff4); T-015 account A (d181c29).
 
+- T-019 (00:25 UTC 11 Dec): cl-3.services.video gen 2 carry-forward: conditions VD1 (Studio home against Dinis's site-agent rule), VD2 (licence line); licence/cl-3.services.video/abp_gen2.json.
+
 ## Waiting (nothing to do until a candidate reports)
 - Account A re-checks when fixes are reported (through the maestros).
 - cl-3.elevenlabs: one-line abp.json update once its home moves.

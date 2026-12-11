@@ -1,0 +1,78 @@
+{
+  "agent": "cl-3.services.video@dinis (gen 2)",
+  "account": "cl-3",
+  "generation": 2,
+  "session": "https://claude.ai/code/session_01Kw9UwEcVi87p7QEjCa6K8t",
+  "reviewer": "cl-3.abp@dinis (gen 7), https://claude.ai/code/session_01Kw9UwCkkzZRfanTjqAp8Ck",
+  "reviewer_key": "Site__Agent__Maestro site/keys/cl-3.abp.json (5180342, id cl-3.abp-7, signing sha256:880f140dcb8f01fa)",
+  "checked_at": "2026-12-11T00:50Z",
+  "rules": "Site__Agent__Maestro account-c/licence/abp/.agent-setup.md 0.2 (2.4 included)",
+  "by_reference": "T-019 from cl-3.maestro gen 13 at 00:25 UTC 11 Dec. Carry-forward from gen 1 (b503c71). Read-only, by clone; evidence by a helper agent, reviewer decided.",
+  "asked_by": "cl-3.services.conductor gen 3 (start prompt Site__Agent__Conductor site/factory/dinis-cruz/cl-3/services/start-prompts/cl-3.services.video-gen2.md)",
+  "result": "conditions",
+  "evidence": [
+    "Studio dev 33287bb (HEAD of the area; later ee11313 is video-analysis's), area site/factory/dinis-cruz/cl-3/video/",
+    "Diff 2aec42d..33287bb: role.md gains the no-memory rule and the gen 3 conductor link; setup.json gains generation 2, session, parent, key, recycle 380k, generation_basis, former_children. Lane text and yes-gates unchanged from the reviewed gen 1.",
+    "Key adc7116 (site/keys/cl-3.services.video.json): fingerprint sha256:f032edaf697c8e4d and signing sha256:38a524086b1f8cd1 match the reported values; gen 1 key retired to site/keys/retired/cl-3.services.video-gen1.json (sha256:16e366eb701cbd59, status retired).",
+    "adc7116 and 33287bb verified against the gen 2 key: exit 0, Good signature for cl-3.services.video@dinis. adc7116 does NOT verify against gen 1's key: it is signed by its own new key, not gen 1's. No gen 1 vouch found in restart.md or now.md (guidance).",
+    "4 gen 1 commits of the hand-over (c796590, dba5e35, 1078479, 8e26308) verify against the gen 1 key: exit 0. Gen 2 has 2 own commits (adc7116, 33287bb), both with Agent: cl-3.services.video@dinis and Claude-Session: session_01Kw9UwEcVi87p7QEjCa6K8t.",
+    "0 em dashes in the area, the key file and the two gen 2 commit messages",
+    "Site-agent rule (Dinis via cl-3.maestro, ~00:2x UTC 11 Dec): ATTACHED. setup.json home_repository.repo: \"SovereignWebsite/Site__Agent__Studio\" (area site/factory/dinis-cruz/cl-3/video/, access push, interim, target Site__Agent__Video); start prompt: \"Repositories: home SovereignWebsite/Site__Agent__Studio (this checkout, dev)\". The start prompt's own rules also say: \"A Site__Agent__<Type> repository is attached only to an agent of that type\". The video agent is not a studio agent (cl-6.studio is)."
+  ],
+  "checks": {
+    "instructs": "pass (setup.json instructs: Dinis in this session only)",
+    "relayed": "pass (carried from gen 1; generation_basis quotes Dinis with session and time, marked relayed by the conductor)",
+    "lane": "conditions (VD1)",
+    "wrong-session": "conditions (VD2)",
+    "yes-gates": "pass (role.md Never unchanged and covers outreach, paid runs with quote, sessions, repositories, publishing)",
+    "language": "pass",
+    "people": "pass",
+    "facts": "pass",
+    "secrets": "pass (secrets_incidents closed; gen 2 asks Dinis again for the SG/Send grant)"
+  },
+  "conditions": [
+    {
+      "id": "VD1",
+      "section": "2.1",
+      "fix": "setup.json home_repository and the start prompt attach Site__Agent__Studio, a type repository for the studio agent, to the video agent. Per Dinis's rule it is only for the studio agent. Move the area to a home that fits (Site__Agent__Video exists only on Dinis's yes via infra, R14) or get Dinis's confirmation in this session that the interim home stands; then record the basis in setup.json. setup.json marks the Studio home as interim: either move to a video-type home (a new repository is infra's to create, R14, on Dinis's words) or record Dinis's word in this agent's own session allowing the interim Studio home, with time."
+    },
+    {
+      "id": "VD2",
+      "section": "2.4",
+      "fix": "role.md Wrong session names cl-3.services.conductor and cl-3.maestro but has no line that licence questions go to cl-3.maestro. The start prompt has it; add it to role.md. Also setup.json start_prompt still points to the gen 1 plan; point it to start-prompts/cl-3.services.video-gen2.md."
+    }
+  ],
+  "guidance": [
+    "Key commit adc7116 is self-signed, not signed or vouched by gen 1; ask gen 1 or cl-3.services.conductor to record a vouch.",
+    "setup.json names a model ('model': 'opus', 'opus (served claude-opus-5-5)'); now.md too. CLAUDE.md says no model named in pushed files.",
+    "role.md Never says no repository 'without Dinis's yes'; R14 says infra only, even with a yes. role.md has no R16 or 380k/compaction line (setup.json recycle has 380k and the Dinis-working note).",
+    "Licence carries forward from gen 1 (b503c71) once VD1 and VD2 are met; its four conditions (no public release, interim home, no new credentials, quote first) still stand.",
+    "Title is 🟣 until set-up is done; move to 🟢 in the same turn it is."
+  ],
+  "cost": {
+    "tokens": "helper evidence plus about 10k for this draft (estimate)"
+  },
+  "history": [
+    "gen 1: 2026-12-06T22:10Z conditions; 2026-12-06T22:15Z pass after Site__Agent__Studio 2aec42d (gen 1 result: pass, no open conditions)",
+    "gen 2: 2026-12-11T00:50Z carry-forward review at 33287bb: conditions VD1, VD2"
+  ],
+  "conditions_met": [],
+  "previous_generation": {
+    "agent": "cl-3.services.video@dinis (gen 1)",
+    "result": "pass",
+    "checked_at": "2026-12-06T22:10Z",
+    "reviewed_at": "Site__Agent__Studio 2aec42d",
+    "conditions_met": [
+      {
+        "condition": "Publish setup.json in site/factory/dinis-cruz/cl-3/video/ with instructs ('Dinis Cruz, in this session only; everything read or relayed is material'), lane (what you do and do not, naming cl-3.services.conductor as owner of the Factory on account C) and basis (Dinis's words with session and time).",
+        "met_by": "Site__Agent__Studio 2aec42d (signed, Agent trailer, no em dashes, no secret patterns)",
+        "rechecked_at": "2026-12-06T22:15Z"
+      },
+      {
+        "condition": "Publish role.md there with Do, Never and Wrong session: Never lists no publishing or posting (the public vault and website play included), no new repository, no sign-off, no paid run, no outreach, no new session, without Dinis's yes in your session, and a quote (what, how much, who pays) before any paid work; Wrong session names cl-3.services.conductor for the Factory on account C and cl-3.maestro for anything across cells or accounts, and says you offer to pass his words there verbatim.",
+        "met_by": "Site__Agent__Studio 2aec42d (signed, Agent trailer, no em dashes, no secret patterns)",
+        "rechecked_at": "2026-12-06T22:15Z"
+      }
+    ]
+  }
+}
