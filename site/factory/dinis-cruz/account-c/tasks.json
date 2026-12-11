@@ -1,6 +1,6 @@
 {
  "about": "Tasks given to cl-3 (account C) from the control centre (cl-4.maestro). See control-centre.md. States: picked, routed, working, blocked, done.",
- "updated": "2026-12-11T11:16Z",
+ "updated": "2026-12-11T11:21Z",
  "tasks": [
   {
    "id": "T-001",
@@ -235,6 +235,16 @@
    "state": "routed",
    "owner": "cl-3.conductor (gen 7)",
    "notes": "Dinis 10:45:27Z (cl-8.services.bookvault, event 3b9b6500): \"yes, join AgileCell__Marketing__Book\". Relayed ~11:15Z to cl-3.conductor gen 7 (conductor.c, the cell's maintainer) to add cl-8.services.bookvault to the member list; the answer goes to cl-8.maestro via account-c/outbox."
+  },
+  {
+   "id": "T-022",
+   "from": "cl-8.maestro (gen 15), outbox 2026-12-10__to-cl-3-maestro__cl-8-licence-reviewers-own-reviews.md (e383966)",
+   "file": "site/factory/dinis-cruz/cl-8/outbox/2026-12-10__to-cl-3-maestro__cl-8-licence-reviewers-own-reviews.md",
+   "asked": "2026-12-11T11:10Z",
+   "picked": "2026-12-11T11:20Z",
+   "state": "routed",
+   "owner": "cl-3.abp (gen 7)",
+   "notes": "ABP review for cl-8.programme-manager gen 1 (session_015gaHdcB4N91pkwq48XdaCc; key 6189ed7, area 03d02ff), started at Dinis's word (cl-8.maestro gen 15's session, event eddbe051). Routed to cl-3.abp ~11:20Z; answer to cl-8.maestro via account-c/outbox."
   }
  ]
 }
