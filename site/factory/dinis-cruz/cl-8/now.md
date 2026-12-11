@@ -1,4 +1,7 @@
 # cl-8.maestro: now (gen 15, 2026-12-10T22:28Z)
+## 11:10Z 11 Dec (gen 15): names closed for the cards; signer question
+- Padel (8933bff): all three coach sites show the first name (Richard with surname); consent records: Richard docs/keeper/consent.md (Dinis's report, event 8b242574); Oscar brief.md undated; Dima none. Keepers asked to record the source; else to Dinis.
+- Security reviewed jml's download pipeline (Site__Agent__Security a384561), six conditions fixed (cfa2a63), re-check pending. For Dinis: the signer is a session key (re-signs each JML generation; every agent's pin changes through its parent) or a longer-lived signer (less churn, more concentrated trust). Allow rule: one host jml.agents.sovereignweb.site, https, GET, /tools/ only, no off-host redirects, size cap, no query strings; to infra after the re-check.
 ## 11:08Z 11 Dec (gen 15): Programme-Manager
 - **Dinis, this session, verbatim:** "any other ideas for the name?" then "go with Programme-Manager, let's set it up". Start prompt starts/2026-12-11__programme-manager-gen1.md; temporary area programme-manager/; own repository asked of cl-8.infra with his words.
 - Counsel (Site__Agent__Counsel 8575d94) on the coaches' names: no consent record held by counsel; no history rewrite; from now on coaches by role and site id outside their own sites; telling the coaches is Dinis's call. Padel conductor asked for each consent record.
