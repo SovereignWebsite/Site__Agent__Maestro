@@ -7,3 +7,4 @@ Session https://claude.ai/code/session_015gaHdb9kDBWzV5uGzdb7ci. Parent cl-8.mae
 - Key published a3b1b24 (signing sha256:9f2f01e9dbcf6942); signers check passes it.
 - Area: agent.json, setup.json, role.md, now.md, restart.md; attention.json and index.html (31 asks waiting on Dinis, oldest first, with links).
 - Next: proposals (a), (b), (c) to Dinis; licence round; tell cl-8.maestro the key commit.
+- 14:45Z: licence round asked of cl-8.licence-to-operate; cl-8.maestro told key a3b1b24 and area 0a5308e. Title 🟡 🙋: proposals (a), (b), (c) put to Dinis.
