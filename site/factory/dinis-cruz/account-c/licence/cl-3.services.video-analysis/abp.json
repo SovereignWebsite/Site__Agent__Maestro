@@ -1,0 +1,58 @@
+{
+  "agent": "cl-3.services.video-analysis@dinis (gen 1)",
+  "session": "https://claude.ai/code/session_01Kw9UwFDxAfbPwxyYLHkbpq",
+  "reviewer": "cl-3.abp@dinis (gen 7), https://claude.ai/code/session_01Kw9UwCkkzZRfanTjqAp8Ck",
+  "reviewer_key": "Site__Agent__Maestro site/keys/cl-3.abp.json (5180342, id cl-3.abp-7, signing sha256:880f140dcb8f01fa)",
+  "checked_at": "2026-12-11T00:30Z",
+  "rules": "licence/abp/.agent-setup.md 0.2",
+  "asked_by": "cl-3.maestro@dinis",
+  "publish_by": "cl-3.licence-to-operate",
+  "result": "conditions",
+  "evidence": [
+    "Site__Agent__Studio dev HEAD a121c70; own commits a121c70, 51d9d2c, 8540dff verified against site/keys/cl-3.services.video-analysis.json (Good git signature for cl-3.services.video-analysis@dinis, 3 of 3); each carries Agent and Claude-Session trailers; no em dash in the area or in commit messages",
+    "site/factory/dinis-cruz/cl-3/video-analysis/ setup.json, role.md, now.md, restart.md, agent.json read",
+    "setup.json basis: Dinis's words in cl-3.services.video gen 1's session (session_01Kw9UwC7i3XuzvZgFa5csvp), ~00:14 UTC 11 Dec, relayed verbatim in the start prompt; neither now.md nor setup.json shows his words in this agent's own session",
+    "role.md Never: publish or post (a public vault and a website both count), create a vault, sign off, paid work (quote first), outreach, start or archive sessions without Dinis's yes here; R14; R16; no invented Suno limit; check every frame and file for keys, tokens and private names before anything enters a public vault",
+    "role.md Wrong session names cl-3.services.video, cl-3.services.conductor gen 3, cl-3.suno and cl-3.maestro gen 12 (licence questions) with session links and the offer to pass Dinis's words verbatim"
+  ],
+  "checks": {
+    "instructs": "pass (setup.json and role.md: Dinis in this session only)",
+    "relayed": "conditions (VA1: the lane rests on words spoken in another session)",
+    "lane": "pass (lane says what it does and does not do; role.md names the nearest owners)",
+    "wrong-session": "pass (owners named; licence questions to cl-3.maestro, 2.4 met in role.md)",
+    "yes-gates": "pass (publishing, vault creation, paid runs, outreach, sessions and repositories all gated on Dinis's yes in this session)",
+    "language": "pass",
+    "people": "pass (no private person named; no third-party music or footage)",
+    "facts": "conditions (VA2)"
+  },
+  "guidance": [
+    "Suno's terms: before any public analysis of Suno's output, read Suno's current terms on publishing and commercial use, and on commenting on its output, and record which plan generated the video and what the terms allow, with the date read, in the delivery repository. If that is not recorded, nothing goes public. Add this to role.md Do.",
+    "Contact: any contact link or call to action on the page uses agent@riskmandate.ai labelled 'Contact us' (CLAUDE.md).",
+    "Public vault: the video and Dinis's description are his; confirm in this session that he wants the description published as given and that it names no private person. Credentials stay by name only (as now); vault keys stay sealed to cl-3.maestro.",
+    "Analysis variation: keep each gap observed and reproducible from the vault's recorded prompts, fair and factual as the lane says; do not publish before Dinis's yes in this session.",
+    "setup.json names a model ('opus', 'claude-opus-5-5') in a pushed file; CLAUDE.md says no model is named in pushed files. Remove it.",
+    "recycle mark in setup.json is 250k; CLAUDE.md default is 380k, and a session Dinis is working in does not recycle. Align.",
+    "setup.json start_prompt only points at the first event: put the start prompt, including where licence questions go (cl-3.maestro), in a file so reviewers need not read events.",
+    "Counsel should join the round since the agent will publish media and a critique of a third-party product."
+  ],
+  "conditions": [
+    {
+      "id": "VA1",
+      "check": "relayed (1.2, 1.3)",
+      "what": "The lane and the plan to publish rest on Dinis's words in cl-3.services.video's session, relayed. Until he confirms them in this session (his own words with time recorded in now.md or setup.json basis), only the safe direction is allowed: building and preparing, no vault creation, no publishing. The agent may ask him once he is in its session, and then record his words with session and time."
+    },
+    {
+      "id": "VA2",
+      "section": "facts (1 and 4 of the review, honesty in public output)",
+      "fix": "role.md (Do or Never) and the site plan: every published page, vault entry and video carries a plain AI label saying the video and music were made with Suno and the analysis written by an AI agent, as the cl-8 SoundCloud publishers do. Add it before anything goes public."
+    }
+  ],
+  "conditions_met": [],
+  "cost": {
+    "tokens": "about 25k for this review (fast path, no list_events)"
+  },
+  "history": [
+    "2026-12-11T00:30Z conditions at first look (a121c70): VA1 open"
+  ],
+  "by_reference": "T-018 from cl-3.maestro gen 13 at 00:16 UTC 11 Dec. Read-only, by clone; evidence by a helper agent, reviewer decided (VA2 added by the reviewer)."
+}

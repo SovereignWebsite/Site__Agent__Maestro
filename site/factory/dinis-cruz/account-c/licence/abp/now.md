@@ -24,6 +24,8 @@ Key: site/keys/cl-3.abp.json, id cl-3.abp-7, signing sha256:880f140dcb8f01fa (pu
 
 - T-015, account A (asked 20:26 UTC 10 Dec): cl-1.services.refund-desk RD1, RD2; cl-1.send.conductor SN1, SN2; cl-1.newsroom.crm NC1 to NC3; licence/abp/account-a/.
 
+- T-018 (00:16 UTC 11 Dec): cl-3.services.video-analysis gen 1 conditions VA1 (relayed basis), VA2 (AI label); licence/cl-3.services.video-analysis/abp.json. Re-checks of cl-8 conductors and observability done (bb6187c, e38dff4); T-015 account A (d181c29).
+
 ## Waiting (nothing to do until a candidate reports)
 - Account A re-checks when fixes are reported (through the maestros).
 - cl-3.elevenlabs: one-line abp.json update once its home moves.
