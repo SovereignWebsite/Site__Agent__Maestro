@@ -10,3 +10,9 @@ Session https://claude.ai/code/session_015gaHdb9kDBWzV5uGzdb7ci. Parent cl-8.mae
 - 14:45Z: licence round asked of cl-8.licence-to-operate; cl-8.maestro told key a3b1b24 and area 0a5308e. Title 🟡 🙋: proposals (a), (b), (c) put to Dinis.
 - 14:46Z: licence round open (issuer: jml, security, accountant asked; ABP via cl-3; R1 Dinis here). Programme board published (Programme-Manager 9a5e77b); list updated.
 - 14:46Z: maestro routed the watch items (crm.security g2 to crm.conductor; services research/pipeline to services.conductor; suno g2 to account.conductor; abp g2 it checks). Per maestro, abp g3 (blocked by the ABP hook) and security g5's retirement wait on Dinis (maestro's items 7 and 6): to add to the list once I have the exact lines.
+
+## Cost line
+- 14:47Z 11 Dec (get_session, this session, read 14:47Z): context_usage.used_tokens 0 (not reported yet by the session); cost_usd not reported in get_session; paid tools: none; pushes today: 6; sweeps: on demand only.
+
+## 14:47Z: licence conditions
+- Accountant (Site__Agent__Accountant licence/cl-8.personal-assistant/accountant.json): budget owner Dinis Cruz, model rule, quote_rule, cost_line in setup.json; cost line above; sweeps on demand only, any schedule quoted first. JML (Site__Agent__JML licence/cl-8.personal-assistant-gen1/jml.json): J1 key, title, cell_map in setup.json; J2 cost line above.
