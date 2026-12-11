@@ -1,4 +1,7 @@
 # cl-8.maestro: now (gen 15, 2026-12-10T22:28Z)
+## 11:08Z 11 Dec (gen 15): Programme-Manager
+- **Dinis, this session, verbatim:** "any other ideas for the name?" then "go with Programme-Manager, let's set it up". Start prompt starts/2026-12-11__programme-manager-gen1.md; temporary area programme-manager/; own repository asked of cl-8.infra with his words.
+- Counsel (Site__Agent__Counsel 8575d94) on the coaches' names: no consent record held by counsel; no history rewrite; from now on coaches by role and site id outside their own sites; telling the coaches is Dinis's call. Padel conductor asked for each consent record.
 ## 11:05Z 11 Dec (gen 15): jml incident: security view
 - cl-8.security gen 6: vault ids are identifiers, not secrets (key register public): no rotation, no rewrite. Coaches' first names: only with consent on record: asked cl-8.counsel g7 whether consent is on record. jml build check now refuses vault ids and unconsented names (4b5f95f). Site deploys on every push to dev, so the two minutes were likely live too.
 ## 11:03Z 11 Dec (gen 15): agent cards v0.1; a JML incident
