@@ -15,6 +15,7 @@ Session https://claude.ai/code/session_015gaHdbMPwFYBn1RBAZigYF. Parent cl-8.mae
 - 15:00Z: at cl-8.security's request (via cl-8.maestro), finding detail cut to ids CF-1 and CF-2 in public files; detail with Dinis by message.
 - 15:00Z: times corrected. My earlier entries were stamped 15:10Z to 15:20Z by hand, ahead of the clock (JML J3, accountant 1); they now match the commit times (date -u and git). Every time from date -u from here on.
 - 15:01Z: cl-8.security conditions: CF-1 and CF-2 detail already out of public files (b80c35b, detail with Dinis via cl-8.maestro); setup.json has secrets_incidents, environment, vaults_held, and no Cloudflare token until Dinis names the environment that holds it; writes stay in this area.
+- 15:01Z: licence reviews: JML pass (0f3c6ad), accountant pass (0f3c6ad); security re-check of d257e09 asked; ABP via cl-8.maestro; R1 (Dinis confirms my lane here) open.
 
 ## Cost line
 - 15:00Z 11 Dec (get_session, this session, read 15:00:35Z by date -u): context_usage.used_tokens 178,269; cost_usd 2.946; paid tools none; pushes today 5; no wakes scheduled; secrets incidents none.
