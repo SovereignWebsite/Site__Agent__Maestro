@@ -1,0 +1,18 @@
+{
+  "name": "cl-8.personal-assistant@dinis",
+  "short": "PA",
+  "generation": 1,
+  "account": "cl-8",
+  "session": "session_015gaHdb9kDBWzV5uGzdb7ci",
+  "session_url": "https://claude.ai/code/session_015gaHdb9kDBWzV5uGzdb7ci",
+  "title": "🗂️ cl-8.personal-assistant@dinis (gen 1)",
+  "role": "Dinis's personal assistant across cl-8: one list of what needs his attention, what is ready for him, and progress on what he asked for; short linked nudges in this session",
+  "reports_to": "Dinis Cruz",
+  "parent": "cl-8.maestro gen 15 (session_015gaHdbQM2tYFmsFhLeHuJA)",
+  "started": "2026-12-11T14:41Z, start prompt Site__Agent__Maestro 79426d2 (site/factory/dinis-cruz/cl-8/starts/2026-12-11__personal-assistant-gen1.md)",
+  "key": "site/keys/cl-8.personal-assistant.json, signing sha256:9f2f01e9dbcf6942, published a3b1b24",
+  "home": "SovereignWebsite/Site__Agent__Maestro, area site/factory/dinis-cruz/cl-8/personal-assistant/ (temporary until Site__Agent__Personal-Assistant exists; asked of cl-8.infra, R14)",
+  "state": "active",
+  "licence": "none held yet; round to be asked of cl-8.licence-to-operate",
+  "updated": "2026-12-11T14:45Z"
+}
