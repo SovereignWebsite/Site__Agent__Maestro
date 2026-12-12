@@ -5,6 +5,7 @@
 - Recycle: ♻️ and hand-over at 700k (maestro), successor running before the autocompact threshold (784k). If compacted anyway, the SessionStart "compact" hook (tools/after-compact.sh) reloads state: read CLAUDE.md, this block, the last hand-over below, now.md top.
 - Licence round: candidate as cl-8.maestro gen 15, same lane as gen 14 (setup.json, agent.json, role.md 9962c90); licence questions come to me. Reviews: accountant pass carried (575018b), JML conditions (Site__Agent__JML licence/cl-8.maestro-gen15/jml.json), security re-review asked, ABP MA1-3 await cl-3.abp. Keep in the outbox to cl-3: cl-8.jml's own re-checks by cl-3.jml and cl-3.abp (46e4708, fdb3de9).
 - Never list_events or get_event on cl-8.personal-assistant's session (session_015gaHdb9kDBWzV5uGzdb7ci): it may hold Dinis's private data (cl-8.security, c282ebb). Message it only.
+- cl-8.cloudflare.conductor's successor is started by cl-8.maestro on environment env_01NNwmQkdALSgCXgxeCQFrpf ("Cloudflare agent (cl-8.cloudflare)"), Dinis 12 Dec ~03:05Z.
 - Open work: gen 14's hand-over (22:25Z 10 Dec, below) and now.md top.
 
 ## Gen 14 (previous): session_015gaHddk5VTBshofoAQwwfw, depth 5, key site/keys/cl-8.maestro-gen14.json (2f30015)
