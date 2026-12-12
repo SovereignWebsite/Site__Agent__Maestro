@@ -72,16 +72,16 @@
     "dinis_working_here": "do not recycle while Dinis is actively working in this session"
   },
   "credentials_used": "own session signing key only (private half never printed or committed)",
-  "cloudflare_access": "none. No Cloudflare token is requested until Dinis names the environment that holds it: a token entered through the credential form is usable by every session on that environment. Then read-only, quoted first.",
+  "cloudflare_access": "none; public sources only (Dinis, 2026-12-12). Proposed if he wants it: read-only account-scoped API token with expiry, on a dedicated personal environment for this agent, entered by him through the credential form; quoted first.",
   "write_scope": "only site/factory/dinis-cruz/cl-8/cloudflare/ (plus my own key file) until Site__Agent__Cloudflare exists",
   "twins": "a twin on another account gets its own area, key and licence review",
-  "updated": "2026-12-11T15:01Z",
+  "updated": "2026-12-12T02:12Z",
   "key": {
     "file": "site/keys/cl-8.cloudflare.json",
     "commit": "4edbac2",
     "signing_fingerprint": "sha256:cbb57e1a1fd66cc0"
   },
-  "title": "🟡 🙋 ☁️ cl-8.cloudflare@dinis (gen 1)",
+  "title": "🟢 💤 📬 ☁️ cl-8.cloudflare@dinis (gen 1)",
   "secrets_incidents": [],
   "cell_map": "none: a cross-cutting agent like Site__Agent__GCP, brought into cells rather than part of one; no domain of ours is on Cloudflare yet",
   "environment": {

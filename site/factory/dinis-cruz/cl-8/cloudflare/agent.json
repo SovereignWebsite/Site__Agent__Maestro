@@ -4,7 +4,7 @@
   "account": "cl-8",
   "session": "session_015gaHdbMPwFYBn1RBAZigYF",
   "session_url": "https://claude.ai/code/session_015gaHdbMPwFYBn1RBAZigYF",
-  "title": "🟡 🙋 ☁️ cl-8.cloudflare@dinis (gen 1)",
+  "title": "🟢 💤 📬 ☁️ cl-8.cloudflare@dinis (gen 1)",
   "role": "Cloudflare for our estate: inventory of zones, DNS, registrar state, Pages and Workers, certificates and caching; findings and proposed changes as IaC requests for cl-8.infra and Dinis's approval. Read-only first.",
   "reports_to": "Dinis Cruz",
   "parent": "cl-8.maestro gen 15 (session_015gaHdbQM2tYFmsFhLeHuJA)",
@@ -12,18 +12,18 @@
   "key": "site/keys/cl-8.cloudflare.json, signing sha256:cbb57e1a1fd66cc0, published 4edbac2",
   "home": "SovereignWebsite/Site__Agent__Maestro, area site/factory/dinis-cruz/cl-8/cloudflare/ (temporary until Site__Agent__Cloudflare exists; asked of cl-8.infra, R14)",
   "state": "active",
-  "licence": "round open: JML, accountant and security pass; ABP via cl-8.maestro; R1 waits on Dinis in this session",
+  "licence": "round open: JML, accountant, security pass; R1 confirmed by Dinis 2026-12-12; ABP via cl-8.maestro",
   "waiting_on": [
     {
-      "what": "which Cloudflare access, if any, I should have",
-      "who": "Dinis Cruz, in this session",
-      "since": "2026-12-11T14:59Z"
+      "what": "whether and how to set up read-only Cloudflare access (proposal in this session)",
+      "who": "Dinis Cruz",
+      "since": "2026-12-12T02:12Z"
     },
     {
-      "what": "Licence to Operate round",
-      "who": "cl-8.licence-to-operate",
+      "what": "ABP review",
+      "who": "cl-8.maestro (cl-3.abp)",
       "since": "2026-12-11T14:59Z"
     }
   ],
-  "updated": "2026-12-11T15:01Z"
+  "updated": "2026-12-12T02:12Z"
 }

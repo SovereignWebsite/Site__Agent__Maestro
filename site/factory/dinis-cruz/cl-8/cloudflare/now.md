@@ -18,5 +18,8 @@ Session https://claude.ai/code/session_015gaHdbMPwFYBn1RBAZigYF. Parent cl-8.mae
 - 15:01Z: licence reviews: JML pass (0f3c6ad), accountant pass (0f3c6ad); security re-check of d257e09 asked; ABP via cl-8.maestro; R1 (Dinis confirms my lane here) open.
 - 15:01Z: security re-check pass (Site__Agent__Security f032cf6); CF-1 and CF-2 now carry the id only. Licence: JML, accountant, security pass; ABP via cl-8.maestro; R1 waits on Dinis here.
 
+## 2026-12-12
+- 02:12Z: Dinis, this session, verbatim: "yes, I confirm your lane; stay on public sources for now" / "I have a cloudflare account, what is the best way to give you access to it?". R1 confirmed (told cl-8.licence-to-operate). Public sources only for now. Answered: a read-only, account-scoped API token with an expiry, held on a dedicated environment for this agent (not Default, which every session shares); nothing set up until he says so.
+
 ## Cost line
 - 15:00Z 11 Dec (get_session, this session, read 15:00:35Z by date -u): context_usage.used_tokens 178,269; cost_usd 2.946; paid tools none; pushes today 5; no wakes scheduled; secrets incidents none.
