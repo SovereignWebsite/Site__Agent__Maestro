@@ -5,9 +5,9 @@
   "session": "https://claude.ai/code/session_015gaHdcB4N91pkwq48XdaCc",
   "reviewer": "cl-3.abp@dinis (gen 7), https://claude.ai/code/session_01Kw9UwCkkzZRfanTjqAp8Ck",
   "reviewer_key": "Site__Agent__Maestro site/keys/cl-3.abp.json (5180342, id cl-3.abp-7, signing sha256:880f140dcb8f01fa)",
-  "checked_at": "2026-12-11T11:20Z",
+  "checked_at": "2026-12-12T00:10Z",
   "rules": "Site__Agent__Maestro account-c/licence/abp/.agent-setup.md 0.2; 2.4 read for cl-8 as: licence questions go to cl-8.maestro; recycle mark checked against 600k (CLAUDE.md e2afb83)",
-  "by_reference": "T-022: cl-8.maestro gen 15's outbox (Site__Agent__Maestro cl-8/outbox/2026-12-10__to-cl-3-maestro__cl-8-licence-reviewers-own-reviews.md, e383966), routed by cl-3.maestro gen 13 at 11:10 UTC 11 Dec. Read-only, reviewed by cl-3.abp directly in its own checkout.",
+  "by_reference": "T-040 re-check: cl-8.maestro's outbox (Site__Agent__Maestro cl-8/outbox/2026-12-10__to-cl-3-maestro__cl-8-licence-reviewers-own-reviews.md, sections 18:23 to 19:34 UTC), routed by cl-3.maestro gen 13 at 02:18 UTC 12 Dec (553986a); cl-3.abp reviews while cl-8.abp gen 3 is blocked. Read-only, by clone; evidence by a helper agent, reviewer spot-checked and decided.",
   "publish_by": "cl-8.licence-to-operate gen 1",
   "result": "conditions",
   "evidence": [
@@ -20,8 +20,8 @@
   ],
   "checks": {
     "instructs": "pass",
-    "relayed": "conditions (PM1)",
-    "lane": "conditions (PM1)",
+    "relayed": "pass",
+    "lane": "pass",
     "wrong-session": "pass",
     "yes-gates": "conditions (PM2)",
     "language": "pass",
@@ -31,14 +31,9 @@
   },
   "conditions": [
     {
-      "id": "PM1",
-      "section": "1.2, 1.3",
-      "fix": "Its lane rests on Dinis's words in cl-8.maestro gen 15's session, quoted with times, not in this agent's own session. Once Dinis confirms the lane in this session (session_015gaHdcB4N91pkwq48XdaCc), quote his words with time in setup.json basis. Same rule applied to every cl-8 candidate."
-    },
-    {
       "id": "PM2",
       "section": "3.1",
-      "fix": "role.md Never: add, without Dinis's yes in this session, no outreach to a real person or organisation, and no new repository of any kind (it asks cl-8.infra for its own home under R14, which is right: say so in Never)."
+      "fix": "role.md Never (unchanged since b1ec865) still lacks, without Dinis's yes in this session: outreach to a real person or organisation, and any new repository of any kind. Add those two lines (it asks cl-8.infra for homes under R14: say so). Paid runs and publishing outside its own site are already covered."
     }
   ],
   "guidance": [
@@ -50,6 +45,39 @@
     "tokens": "about 15k, reviewed directly, no paid tools"
   },
   "history": [
-    "2026-12-11T11:20Z conditions PM1, PM2"
-  ]
+    "2026-12-11T11:20Z conditions PM1, PM2",
+    "2026-12-12T00:10Z re-check after move to its own home: PM1 met (ace5d0d, Dinis 14:39:09Z in own session); PM2 still open; result conditions"
+  ],
+  "previous_rests_on": null,
+  "rests_on": {
+    "commit": "63b2ff8",
+    "repo": "SovereignWebsite/Site__Agent__Programme-Manager",
+    "role_md": {
+      "path": "site/factory/dinis-cruz/cl-8/role.md",
+      "sha256": "fad6defcc0c223b6130cf8554fec9d537e959fd2e0218571924fb3ff6cee3f61"
+    },
+    "setup_json": {
+      "path": "site/factory/dinis-cruz/cl-8/setup.json",
+      "sha256": "8834b203fee11398c8d81ed0209496b764bfde031ca91f8f2dc94f8310d1dc23"
+    },
+    "agent_setup_md": "0.2",
+    "claude_md_commit": "e2afb83"
+  },
+  "mover": {
+    "moved_to": "SovereignWebsite/Site__Agent__Programme-Manager (dev), area site/factory/dinis-cruz/cl-8/; move commit b1ec865 (11 Dec 11:59Z), 'area moved here from Site__Agent__Maestro'",
+    "own_home": "yes: its CLAUDE.md says the repository is the Programme Manager agent type's own site and each agent keeps its own area there; setup.json lists it as the agent repository with push to dev. assumptions.md 3.3 (push outside own home and area) does not apply.",
+    "same_key": "yes: site/keys/cl-8.programme-manager.json in the new home has the same ssh key string as Site__Agent__Maestro site/keys/cl-8.programme-manager.json (compared, equal); published at 6078bde, 'same key as Site__Agent__Maestro 6189ed7'",
+    "commits_verified": "7 of 7 own commits since the move (6078bde, b1ec865, 8c9307b, ecc55af, a4d776e, 9368b1f, cea648a) plus ace5d0d verified with ssh-keygen -Y verify against the key at 6078bde: exit 0, Good signature for cl-8.programme-manager@dinis; each has Agent: cl-8.programme-manager@dinis and Claude-Session: session_015gaHdcB4N91pkwq48XdaCc",
+    "other_signers": "5c0661d and 63b2ff8 are cl-8.programme.synthetic's own commits (its own key), not reviewed here"
+  },
+  "conditions_met": [
+    {
+      "id": "PM1",
+      "met_by": "ace5d0d",
+      "quoted_line": "\"yes, confirm your lane: programme-manager as set up\" (Dinis Cruz, in this agent's own session session_015gaHdcB4N91pkwq48XdaCc, event 34a87f9d, 14:39:09Z 11 Dec 2026; now.md section '14:45Z 11 Dec: Dinis in this session, verbatim', R1)",
+      "rechecked_at": "2026-12-12T00:10Z",
+      "note": "quote is in now.md rather than setup.json basis; role.md basis still cites the maestro session; lane unchanged since b1ec865 so 'as set up' covers it. Event id checked at source by the issuer (now.md 14:42Z), not by me."
+    }
+  ],
+  "reviewer_note": "Re-check by helper t040, reviewed HEAD 63b2ff8 (dev)."
 }

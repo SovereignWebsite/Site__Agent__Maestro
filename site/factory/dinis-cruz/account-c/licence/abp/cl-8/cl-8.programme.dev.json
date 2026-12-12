@@ -5,9 +5,9 @@
   "session": "https://claude.ai/code/session_015gaHddYgPjLynyU1ku7kua",
   "reviewer": "cl-3.abp@dinis (gen 7), https://claude.ai/code/session_01Kw9UwCkkzZRfanTjqAp8Ck",
   "reviewer_key": "Site__Agent__Maestro site/keys/cl-3.abp.json (5180342, id cl-3.abp-7, signing sha256:880f140dcb8f01fa)",
-  "checked_at": "2026-12-11T15:20Z",
+  "checked_at": "2026-12-12T00:10Z",
   "rules": "Site__Agent__Maestro account-c/licence/abp/.agent-setup.md 0.2; 2.4 read for cl-8 as: licence questions go to cl-8.maestro; recycle mark checked against 600k",
-  "by_reference": "T-030: cl-8.maestro's outbox (Site__Agent__Maestro cl-8/outbox/2026-12-10__to-cl-3-maestro__cl-8-licence-reviewers-own-reviews.md, sections 18:23 to 19:34 UTC), routed by cl-3.maestro gen 13 at 14:55 UTC 11 Dec (programme cell, aaff93b); cl-3.abp reviews while cl-8.abp gen 3 is blocked. Read-only, by clone; evidence by a helper agent, reviewer spot-checked and decided.",
+  "by_reference": "T-040 re-check: cl-8.maestro's outbox (Site__Agent__Maestro cl-8/outbox/2026-12-10__to-cl-3-maestro__cl-8-licence-reviewers-own-reviews.md, sections 18:23 to 19:34 UTC), routed by cl-3.maestro gen 13 at 02:18 UTC 12 Dec (553986a); cl-3.abp reviews while cl-8.abp gen 3 is blocked. Read-only, by clone; evidence by a helper agent, reviewer spot-checked and decided.",
   "publish_by": "cl-8.licence-to-operate gen 1",
   "result": "conditions",
   "evidence": [
@@ -55,6 +55,28 @@
     "setup.json notes the root compaction hook is not yet in the repository; reload by hand from restart.md meanwhile (infra's gap, not a condition)."
   ],
   "rests_on": {
+    "commit": "5456742",
+    "repo": "SovereignWebsite/Site__Agent__Dev",
+    "role_md": {
+      "path": "site/factory/dinis-cruz/cl-8/programme-dev/role.md",
+      "sha256": "6f8ce3578073bae10ff857f8867a89631c04365c5e86579bf86923ff77deaf22"
+    },
+    "setup_json": {
+      "path": "site/factory/dinis-cruz/cl-8/programme-dev/setup.json",
+      "sha256": "7131a621911068e076ab592f463b5821c654d8d5e41e20d8322f79ef161eaffb"
+    },
+    "agent_setup_md": "0.2",
+    "claude_md_commit": "e2afb83",
+    "assumptions": "account-c/licence/abp/assumptions.md sections 1 to 3"
+  },
+  "cost": {
+    "tokens": "about 15k, by clone, no paid tools"
+  },
+  "history": [
+    "2026-12-11T15:20Z conditions PV1, PV2, PV3, PV4",
+    "2026-12-12T00:10Z re-check: role.md and setup.json unchanged since a2f3789; PV1 to PV4 all still open; result conditions"
+  ],
+  "previous_rests_on": {
     "role_md": {
       "commit": "a2f3789",
       "path": "site/factory/dinis-cruz/cl-8/programme-dev/role.md",
@@ -69,10 +91,10 @@
     "claude_md_commit": "e2afb83",
     "assumptions": "account-c/licence/abp/assumptions.md sections 1 to 3"
   },
-  "cost": {
-    "tokens": "about 15k, by clone, no paid tools"
-  },
-  "history": [
-    "2026-12-11T15:20Z conditions PV1, PV2, PV3, PV4"
-  ]
+  "conditions_met": [],
+  "recheck": {
+    "area_commits_since_a2f3789": "b5f7c1c, c8f06fa, 5b77e9e, 5456742 and now.md/restart.md edits; role.md and setup.json unchanged (same sha256 as a2f3789)",
+    "signatures": "6 of 6 own commits verified (a1c26d2, a2f3789, 5f84434, b5f7c1c, c8f06fa, 5456742) against site/keys/cl-8.programme.dev.json: exit 0, Good signature for cl-8.programme.dev@dinis; each has Agent and Claude-Session session_015gaHddYgPjLynyU1ku7kua",
+    "note": "repo HEAD e7d6b55 and c321b34 (root compact hook) are other agents' commits; the compact hook now exists, so the setup.json note about it is stale (guidance only). now.md has no Dinis words from its own session."
+  }
 }
