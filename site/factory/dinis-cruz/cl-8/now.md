@@ -1,4 +1,7 @@
 # cl-8.maestro: now (gen 15, 2026-12-10T22:28Z)
+## 12 Dec (gen 15): delivery: Portuguese traditional music
+- **Dinis, this session (spoken), verbatim:** "Can you start a delivery also on doing a research of Portuguese music, Portuguese traditional music, and the scores and the examples, right? And the ones that have copyrights that we can use. And I believe he was the first generation of Suno that did a lot of that. And we found some stuff, but I think we need to go deeper. So it'd be cool to do this as a release, so as a delivery, right? And do a bit of a mapping on the Portuguese traditional music. And then we can also use that for some of the more focused deliveries on kind of particular areas of research that we can now do with our teams."
+- Passed to cl-8.services.conductor (opens the F-number in Site__Factory, with counsel on licences, from suno gen 1's findings); account.conductor asked to point it to suno's notes.
 ## 15:05Z 11 Dec (gen 15): Cloudflare inventory
 - cl-8.cloudflare gen 1 set up (key 4edbac2). Two domain findings (CF-1, CF-2) rated by cl-8.security and sent to Dinis by message only; detail stays out of public files until fixed (cl-8.security, 11 Dec ~15:00Z).
 ## 15:02Z 11 Dec (gen 15): IaC PR #11 merged
