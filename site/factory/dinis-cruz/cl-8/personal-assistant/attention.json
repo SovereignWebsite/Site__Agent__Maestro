@@ -2,7 +2,7 @@
   "schema": "pa.attention/0.2",
   "owner": "Dinis Cruz",
   "by": "cl-8.personal-assistant@dinis (gen 1)",
-  "updated": "2026-12-12T11:34Z",
+  "updated": "2026-12-12T11:37Z",
   "source": "session list (sessions created since 4 Dec 13:26Z; older ones not read), titles and turn summaries; cl-8.maestro gen 15's last messages; programme-manager/now.md",
   "note": "Summaries are the agents' own words, not checked at source. Each line is typed in the linked session.",
   "needs_dinis": [
@@ -475,32 +475,6 @@
       "area": "cloudflare"
     },
     {
-      "since": "2026-12-12T01:36Z",
-      "agent": "cl-8.services.conductor (gen 5)",
-      "session": "https://claude.ai/code/session_015gaHdeYJ6vYjgpyr4AroZh",
-      "ask": "Yes to start the proposed Portuguese traditional music map (F-0037), from your ask at 01:34:37Z; plan and quote in Site__Agent__Conductor be8c1a8 (brief-portuguese-music.md); no paid tools, a quote awaits your yes.",
-      "note": "",
-      "id": "pa-8fa5d591",
-      "line": "Yes to start the proposed Portuguese traditional music map (F-0037), from your ask at 01:34:37Z; plan and quote in Site__Agent__Conductor be8c1a8 (brief-portuguese-music.md); no paid tools, a quote awaits your yes.",
-      "owner": "cl-8.services.conductor (gen 5)",
-      "why": "",
-      "what": "Yes to start the proposed Portuguese traditional music map (F-0037), from your ask at 01:34:37Z; plan and quote in Site__Agent__Conductor be8c1a8 (brief-portuguese-music.md); no paid tools, a quote awaits your yes.",
-      "area": "services"
-    },
-    {
-      "since": "2026-12-12T01:43Z",
-      "agent": "cl-8.services.conductor (gen 5)",
-      "session": "https://claude.ai/code/session_015gaHdeYJ6vYjgpyr4AroZh",
-      "ask": "Yes to start \"Portugal by region\" (proposed F-0038), from your words in cl-8.suno's session at 01:37:36Z: a new agent researches each town's style and story and publishes cl-8.suno's songs on a page. Plan and quote in Site__Agent__Conductor b18f738 (brief-portugal-by-region.md); a quote awaits your yes.",
-      "note": "also needs two repositories from infra",
-      "id": "pa-62c30c2a",
-      "line": "Yes to start \"Portugal by region\" (proposed F-0038), from your words in cl-8.suno's session at 01:37:36Z: a new agent researches each town's style and story and publishes cl-8.suno's songs on a page. Plan and quote in Site__Agent__Conductor b18f738 (brief-portugal-by-region.md); a quote awaits your yes.",
-      "owner": "cl-8.services.conductor (gen 5)",
-      "why": "also needs two repositories from infra",
-      "what": "Yes to start \"Portugal by region\" (proposed F-0038), from your words in cl-8.suno's session at 01:37:36Z: a new agent researches each town's style and story and publishes cl-8.suno's songs on a page. Plan and quote in Site__Agent__Conductor b18f738 (brief-portugal-by-region.md); a quote awaits your yes.",
-      "area": "services"
-    },
-    {
       "since": "2026-12-12T02:25Z",
       "agent": "cl-8.crm.conductor (gen 8)",
       "session": "https://claude.ai/code/session_015gaHdaBBFcy8Wv26Aw3X6m",
@@ -512,19 +486,6 @@
       "why": "from your \"let's create a CRM for me\" (12 Dec); security agreed the PA's design (c282ebb); a quote awaits your yes",
       "what": "\"yes to the PA's private CRM vault item\" with its quote: then it checks which create-and-share steps are live and gets cl-8.crm.security's review of the PA's read path; then you make the vault in your browser.",
       "area": "crm"
-    },
-    {
-      "since": "2026-12-12T11:33Z",
-      "agent": "cl-8.services.conductor (gen 5)",
-      "session": "https://claude.ai/code/session_015gaHdeYJ6vYjgpyr4AroZh",
-      "ask": "Yes to start the Knee VR explainer videos (proposed F-0039), from your ask in cl-8.knee-vr.conductor's session at 11:30Z; scope and quote in Site__Agent__Conductor 2020067 (brief-knee-vr-videos.md); paid tools included; a quote awaits your yes.",
-      "note": "waits with F-0037 and F-0038 in the same session",
-      "id": "pa-9c22fb05",
-      "line": "Yes to start the Knee VR explainer videos (proposed F-0039), from your ask in cl-8.knee-vr.conductor's session at 11:30Z; scope and quote in Site__Agent__Conductor 2020067 (brief-knee-vr-videos.md); paid tools included; a quote awaits your yes.",
-      "owner": "cl-8.services.conductor (gen 5)",
-      "why": "waits with F-0037 and F-0038 in the same session",
-      "what": "Yes to start the Knee VR explainer videos (proposed F-0039), from your ask in cl-8.knee-vr.conductor's session at 11:30Z; scope and quote in Site__Agent__Conductor 2020067 (brief-knee-vr-videos.md); paid tools included; a quote awaits your yes.",
-      "area": "services"
     }
   ],
   "ready_to_look_at": [
@@ -585,6 +546,10 @@
     {
       "item": "Global view of all projects (asked of cl-8.programme-manager, 11 Dec)",
       "state": "Board v0.1 published (Site__Agent__Programme-Manager 9a5e77b): https://sovereignwebsite.github.io/Site__Agent__Programme-Manager/factory/dinis-cruz/cl-8/programme/ . 14 cl-8 projects, 7 blocked or partly blocked, about 30 items waiting on you; other accounts join as each maestro publishes projects.json. ~14:48Z you asked for a cell to improve it (designer, ux, dev, synthetic users) and a feedback and chat lane from the page by QR code: four agents asked of cl-8.maestro, lane design with cl-8.security; one question for you on who makes the lane, in the programme-manager's session."
+    },
+    {
+      "item": "F-0037, F-0038, F-0039 (Portuguese music map, Portugal by region, Knee VR videos)",
+      "state": "Your yes at 11:36:26Z 12 Dec in services.conductor's session (event 1e976654, as reported by it); all three started; F-0038 waits on infra for its two repositories."
     },
     {
       "item": "Global catalogue of all agents (asked of cl-8.programme-manager, ~14:50Z)",
