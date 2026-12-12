@@ -1,8 +1,8 @@
 {
-  "schema": "pa.attention/0.1",
+  "schema": "pa.attention/0.2",
   "owner": "Dinis Cruz",
   "by": "cl-8.personal-assistant@dinis (gen 1)",
-  "updated": "2026-12-12T01:43Z",
+  "updated": "2026-12-12T02:23Z",
   "source": "session list (sessions created since 4 Dec 13:26Z; older ones not read), titles and turn summaries; cl-8.maestro gen 15's last messages; programme-manager/now.md",
   "note": "Summaries are the agents' own words, not checked at source. Each line is typed in the linked session.",
   "needs_dinis": [
@@ -11,273 +11,494 @@
       "agent": "cl-8.abp (gen 2)",
       "session": "https://claude.ai/code/session_015gaHde5ptsTJtGtSdEitTb",
       "ask": "Answer abp-e3f9ff7 (a or b), decide the four incident proposals, merge work/cl-8.factory-key-gen6.",
-      "note": "gen 3 exists (below): may be superseded; maestro to confirm"
+      "note": "gen 3 exists (below): may be superseded; maestro to confirm",
+      "id": "pa-87930a62",
+      "line": "Answer abp-e3f9ff7 (a or b), decide the four incident proposals, merge work/cl-8.factory-key-gen6.",
+      "owner": "cl-8.abp (gen 2)",
+      "why": "gen 3 exists (below): may be superseded; maestro to confirm",
+      "what": "Answer abp-e3f9ff7 (a or b), decide the four incident proposals, merge work/cl-8.factory-key-gen6.",
+      "area": "abp"
     },
     {
       "since": "2026-12-05T11:54Z",
       "agent": "cl-8.services.audiogenius (gen 1)",
       "session": "https://claude.ai/code/session_015gaHdaMrwS4PYYJgYYYoVz",
       "ask": "Music pick, free-trial line, founder card, reel length and where to post, newsroom card, portrait only or landscape too.",
-      "note": "older ask (5 Dec); still titled onboarding"
+      "note": "older ask (5 Dec); still titled onboarding",
+      "id": "pa-07a80f49",
+      "line": "Music pick, free-trial line, founder card, reel length and where to post, newsroom card, portrait only or landscape too.",
+      "owner": "cl-8.services.audiogenius (gen 1)",
+      "why": "older ask (5 Dec); still titled onboarding",
+      "what": "Music pick, free-trial line, founder card, reel length and where to post, newsroom card, portrait only or landscape too.",
+      "area": "services"
     },
     {
       "since": "2026-12-05T12:27Z",
       "agent": "cl-8.aws.lambda (gen 4)",
       "session": "https://claude.ai/code/session_015gaHdbJjwWv9QB11EuHFS8",
       "ask": "Your answers on api.send.sgit.ai and the packaging choice.",
-      "note": "older ask (5 Dec): may be stale, check it still stands"
+      "note": "older ask (5 Dec): may be stale, check it still stands",
+      "id": "pa-bd6bcf2c",
+      "line": "Your answers on api.send.sgit.ai and the packaging choice.",
+      "owner": "cl-8.aws.lambda (gen 4)",
+      "why": "older ask (5 Dec): may be stale, check it still stands",
+      "what": "Your answers on api.send.sgit.ai and the packaging choice.",
+      "area": "aws"
     },
     {
       "since": "2026-12-05T12:30Z",
       "agent": "cl-8.aws.iam (gen 10)",
       "session": "https://claude.ai/code/session_015gaHdcnDhmqcvb4jN2717H",
       "ask": "Grant push to Site__Platform__AWS (dev only) for security's checks V1 to V5, and review e188f9b..05242ec.",
-      "note": "aws.conductor's 11 Dec list repeats the iam push"
+      "note": "aws.conductor's 11 Dec list repeats the iam push",
+      "id": "pa-8f63b3f4",
+      "line": "Grant push to Site__Platform__AWS (dev only) for security's checks V1 to V5, and review e188f9b..05242ec.",
+      "owner": "cl-8.aws.iam (gen 10)",
+      "why": "aws.conductor's 11 Dec list repeats the iam push",
+      "what": "Grant push to Site__Platform__AWS (dev only) for security's checks V1 to V5, and review e188f9b..05242ec.",
+      "area": "aws"
     },
     {
       "since": "2026-12-05T13:01Z",
       "agent": "cl-8.services.visualisation (gen 2)",
       "session": "https://claude.ai/code/session_015gaHdeqHKDVq7fBqpiVtcm",
       "ask": "Your own name: shown, or stay \"Person A\"?",
-      "note": "older ask (5 Dec)"
+      "note": "older ask (5 Dec)",
+      "id": "pa-8ffe2f31",
+      "line": "Your own name: shown, or stay \"Person A\"?",
+      "owner": "cl-8.services.visualisation (gen 2)",
+      "why": "older ask (5 Dec)",
+      "what": "Your own name: shown, or stay \"Person A\"?",
+      "area": "services"
     },
     {
       "since": "2026-12-05T14:45Z",
       "agent": "cl-8.sites.conductor (gen 2)",
       "session": "https://claude.ai/code/session_015gaHddLPifEPy1dPoLXwV5",
       "ask": "Your answers to its eight sovereignwebsite.ai questions.",
-      "note": "paused since 5 Dec"
+      "note": "paused since 5 Dec",
+      "id": "pa-3e85b7d1",
+      "line": "Your answers to its eight sovereignwebsite.ai questions.",
+      "owner": "cl-8.sites.conductor (gen 2)",
+      "why": "paused since 5 Dec",
+      "what": "Your answers to its eight sovereignwebsite.ai questions.",
+      "area": "sites"
     },
     {
       "since": "2026-12-10T15:18Z",
       "agent": "cl-8.abp (gen 3)",
       "session": "https://claude.ai/code/session_015gaHdegAdq9ovmRr1zZcLc",
       "ask": "Take on the reviews as cl-8.abp with a key; which repositories it may read; may it reply to other sessions or do you relay.",
-      "note": "blocked by the ABP hook; meanwhile ABP reviews go to cl-3.abp"
+      "note": "blocked by the ABP hook; meanwhile ABP reviews go to cl-3.abp",
+      "id": "pa-50897e37",
+      "line": "Take on the reviews as cl-8.abp with a key; which repositories it may read; may it reply to other sessions or do you relay.",
+      "owner": "cl-8.abp (gen 3)",
+      "why": "blocked by the ABP hook; meanwhile ABP reviews go to cl-3.abp",
+      "what": "Take on the reviews as cl-8.abp with a key; which repositories it may read; may it reply to other sessions or do you relay.",
+      "area": "abp"
     },
     {
       "since": "2026-12-10T19:11Z",
       "agent": "cl-8.crm.ios (gen 1)",
       "session": "https://claude.ai/code/session_015gaHddMqnPVQsUs91NeEir",
       "ask": "Which CRM app build is current: new end date for the pin, or change the test so it no longer fails a build?",
-      "note": ""
+      "note": "",
+      "id": "pa-33ac2c6d",
+      "line": "Which CRM app build is current: new end date for the pin, or change the test so it no longer fails a build?",
+      "owner": "cl-8.crm.ios (gen 1)",
+      "why": "",
+      "what": "Which CRM app build is current: new end date for the pin, or change the test so it no longer fails a build?",
+      "area": "crm"
     },
     {
       "since": "2026-12-10T19:14Z",
       "agent": "cl-8.crm.llm-dev (gen 3)",
       "session": "https://claude.ai/code/session_015gaHdboJufSDNvFxhJ8keK",
       "ask": "Confirm its lane in one sentence; revised quote via the conductor.",
-      "note": "CRM lane sentence (licence)"
+      "note": "CRM lane sentence (licence)",
+      "id": "pa-12c2fbf6",
+      "line": "Confirm its lane in one sentence; revised quote via the conductor.",
+      "owner": "cl-8.crm.llm-dev (gen 3)",
+      "why": "CRM lane sentence (licence)",
+      "what": "Confirm its lane in one sentence; revised quote via the conductor.",
+      "area": "crm"
     },
     {
       "since": "2026-12-10T19:15Z",
       "agent": "cl-8.crm.blackhat-eu (gen 1)",
       "session": "https://claude.ai/code/session_015gaHdd7nhGWd2Ub11t4N54",
       "ask": "Yes (or no) to three vault writes: day 1 map, day 3 map with its heading change, outreach's sequences.md.",
-      "note": "plus its lane yes"
+      "note": "plus its lane yes",
+      "id": "pa-e88b9894",
+      "line": "Yes (or no) to three vault writes: day 1 map, day 3 map with its heading change, outreach's sequences.md.",
+      "owner": "cl-8.crm.blackhat-eu (gen 1)",
+      "why": "plus its lane yes",
+      "what": "Yes (or no) to three vault writes: day 1 map, day 3 map with its heading change, outreach's sequences.md.",
+      "area": "crm"
     },
     {
       "since": "2026-12-10T19:16Z",
       "agent": "cl-8.crm.ux (gen 2)",
       "session": "https://claude.ai/code/session_015gaHdaU41jneuNaMQrTutd",
       "ask": "Confirm its lane; a quote for the four walks awaits your yes.",
-      "note": "CRM lane sentence (licence)"
+      "note": "CRM lane sentence (licence)",
+      "id": "pa-92325cd3",
+      "line": "Confirm its lane; a quote for the four walks awaits your yes.",
+      "owner": "cl-8.crm.ux (gen 2)",
+      "why": "CRM lane sentence (licence)",
+      "what": "Confirm its lane; a quote for the four walks awaits your yes.",
+      "area": "crm"
     },
     {
       "since": "2026-12-10T19:16Z",
       "agent": "cl-8.crm.researcher (gen 1)",
       "session": "https://claude.ai/code/session_015gaHdekuPZEmMgxZjCDfUy",
       "ask": "Confirm its role sentence; research budget against the revised quote; day 3 findings into the vault?",
-      "note": "CRM lane sentence (licence)"
+      "note": "CRM lane sentence (licence)",
+      "id": "pa-1cf40774",
+      "line": "Confirm its role sentence; research budget against the revised quote; day 3 findings into the vault?",
+      "owner": "cl-8.crm.researcher (gen 1)",
+      "why": "CRM lane sentence (licence)",
+      "what": "Confirm its role sentence; research budget against the revised quote; day 3 findings into the vault?",
+      "area": "crm"
     },
     {
       "since": "2026-12-10T19:17Z",
       "agent": "cl-8.crm.designer (gen 1)",
       "session": "https://claude.ai/code/session_015gaHdegq4rmUfQKWBBAd1j",
       "ask": "Confirm its lane sentence; template set ready for you.",
-      "note": "CRM lane sentence (licence)"
+      "note": "CRM lane sentence (licence)",
+      "id": "pa-bf14c2ed",
+      "line": "Confirm its lane sentence; template set ready for you.",
+      "owner": "cl-8.crm.designer (gen 1)",
+      "why": "CRM lane sentence (licence)",
+      "what": "Confirm its lane sentence; template set ready for you.",
+      "area": "crm"
     },
     {
       "since": "2026-12-11T10:45Z",
       "agent": "cl-8.aws.conductor (gen 8)",
       "session": "https://claude.ai/code/session_015gaHdaHq72uQvRe1upoUy7",
       "ask": "Decide: AWS cell stays on cl-8 or folds into cl-2; how to restore its key; iam's push to Site__Platform__AWS.",
-      "note": ""
+      "note": "",
+      "id": "pa-681613a3",
+      "line": "Decide: AWS cell stays on cl-8 or folds into cl-2; how to restore its key; iam's push to Site__Platform__AWS.",
+      "owner": "cl-8.aws.conductor (gen 8)",
+      "why": "",
+      "what": "Decide: AWS cell stays on cl-8 or folds into cl-2; how to restore its key; iam's push to Site__Platform__AWS.",
+      "area": "aws"
     },
     {
       "since": "2026-12-11T10:46Z",
       "agent": "cl-8.padel.sound (gen 2)",
       "session": "https://claude.ai/code/session_015gaHdaUtrwouuMcSobpt3n",
       "ask": "SoundCloud client ID and secret (through the secure credential form, never in chat); listen to the reel-edit dip.",
-      "note": ""
+      "note": "",
+      "id": "pa-babe5124",
+      "line": "SoundCloud client ID and secret (through the secure credential form, never in chat); listen to the reel-edit dip.",
+      "owner": "cl-8.padel.sound (gen 2)",
+      "why": "",
+      "what": "SoundCloud client ID and secret (through the secure credential form, never in chat); listen to the reel-edit dip.",
+      "area": "padel"
     },
     {
       "since": "2026-12-11T10:46Z",
       "agent": "cl-8.padel.production (gen 2)",
       "session": "https://claude.ai/code/session_015gaHdapcGAXXGhEpFgwQUA",
       "ask": "Choose a route: gen 1 master copy, re-render from git, or an SG/Send token through the credential form.",
-      "note": ""
+      "note": "",
+      "id": "pa-e5387440",
+      "line": "Choose a route: gen 1 master copy, re-render from git, or an SG/Send token through the credential form.",
+      "owner": "cl-8.padel.production (gen 2)",
+      "why": "",
+      "what": "Choose a route: gen 1 master copy, re-render from git, or an SG/Send token through the credential form.",
+      "area": "padel"
     },
     {
       "since": "2026-12-11T10:46Z",
       "agent": "cl-8.higgsfield (gen 1)",
       "session": "https://claude.ai/code/session_015gaHdadjRiMbzp1q6aamXB",
       "ask": "F-0014: a narration quote awaits your yes; F-0013: listen to the music; add the compaction hook anyway?",
-      "note": "still titled onboarding"
+      "note": "still titled onboarding",
+      "id": "pa-9be95475",
+      "line": "F-0014: a narration quote awaits your yes; F-0013: listen to the music; add the compaction hook anyway?",
+      "owner": "cl-8.higgsfield (gen 1)",
+      "why": "still titled onboarding",
+      "what": "F-0014: a narration quote awaits your yes; F-0013: listen to the music; add the compaction hook anyway?",
+      "area": "higgsfield"
     },
     {
       "since": "2026-12-11T10:46Z",
       "agent": "cl-8.crm.qa (gen 1)",
       "session": "https://claude.ai/code/session_015gaHdc2J1nZnbk9zBLXrzi",
       "ask": "Its lane sentence (series QA passed).",
-      "note": "CRM lane sentence (licence)"
+      "note": "CRM lane sentence (licence)",
+      "id": "pa-6d13049b",
+      "line": "Its lane sentence (series QA passed).",
+      "owner": "cl-8.crm.qa (gen 1)",
+      "why": "CRM lane sentence (licence)",
+      "what": "Its lane sentence (series QA passed).",
+      "area": "crm"
     },
     {
       "since": "2026-12-11T10:46Z",
       "agent": "cl-8.crm.security (gen 1)",
       "session": "https://claude.ai/code/session_015gaHdeC6RnLKSKJmd7a61L",
       "ask": "Your word to start T1 (cl-8.crm.keeper).",
-      "note": "T1 also asked by crm.conductor; crm.keeper waits on it"
+      "note": "T1 also asked by crm.conductor; crm.keeper waits on it",
+      "id": "pa-93f0119a",
+      "line": "Your word to start T1 (cl-8.crm.keeper).",
+      "owner": "cl-8.crm.security (gen 1)",
+      "why": "T1 also asked by crm.conductor; crm.keeper waits on it",
+      "what": "Your word to start T1 (cl-8.crm.keeper).",
+      "area": "crm"
     },
     {
       "since": "2026-12-11T10:47Z",
       "agent": "cl-8.crm.librarian (gen 1)",
       "session": "https://claude.ai/code/session_015gaHdbAfWvh92VdSqCMxgd",
       "ask": "Confirm the follow-up catalogue as its lane (reads the vault only, keeps counts).",
-      "note": "CRM lane sentence (licence)"
+      "note": "CRM lane sentence (licence)",
+      "id": "pa-f2f89542",
+      "line": "Confirm the follow-up catalogue as its lane (reads the vault only, keeps counts).",
+      "owner": "cl-8.crm.librarian (gen 1)",
+      "why": "CRM lane sentence (licence)",
+      "what": "Confirm the follow-up catalogue as its lane (reads the vault only, keeps counts).",
+      "area": "crm"
     },
     {
       "since": "2026-12-11T10:47Z",
       "agent": "cl-8.crm.outreach (gen 1)",
       "session": "https://claude.ai/code/session_015gaHddvaGg6DX8nB7d4dQS",
       "ask": "A revised quote awaits your yes; its role sentence; its earlier questions (contacts, three links, where the intro goes).",
-      "note": "CRM lane sentence (licence)"
+      "note": "CRM lane sentence (licence)",
+      "id": "pa-b7117c8f",
+      "line": "A revised quote awaits your yes; its role sentence; its earlier questions (contacts, three links, where the intro goes).",
+      "owner": "cl-8.crm.outreach (gen 1)",
+      "why": "CRM lane sentence (licence)",
+      "what": "A revised quote awaits your yes; its role sentence; its earlier questions (contacts, three links, where the intro goes).",
+      "area": "crm"
     },
     {
       "since": "2026-12-11T10:47Z",
       "agent": "cl-8.crm.cell (gen 1)",
       "session": "https://claude.ai/code/session_015gaHddsfu92d7TYtyPoMKy",
       "ask": "\"Yes, cl-8.crm.cell keeps the CRM cell's cell.json, draws its org chart and health by code, and reports what is off to its conductor.\" Plus a budget.",
-      "note": "CRM lane sentence (licence)"
+      "note": "CRM lane sentence (licence)",
+      "id": "pa-7b2a804a",
+      "line": "\"Yes, cl-8.crm.cell keeps the CRM cell's cell.json, draws its org chart and health by code, and reports what is off to its conductor.\" Plus a budget.",
+      "owner": "cl-8.crm.cell (gen 1)",
+      "why": "CRM lane sentence (licence)",
+      "what": "\"Yes, cl-8.crm.cell keeps the CRM cell's cell.json, draws its org chart and health by code, and reports what is off to its conductor.\" Plus a budget.",
+      "area": "crm"
     },
     {
       "since": "2026-12-11T10:48Z",
       "agent": "cl-8.crm.conductor (gen 8)",
       "session": "https://claude.ai/code/session_015gaHdaBBFcy8Wv26Aw3X6m",
       "ask": "Your word on T1, a budget for the cell, and the lane sentences.",
-      "note": "the CRM cell stays idle until then"
+      "note": "the CRM cell stays idle until then",
+      "id": "pa-448a50ff",
+      "line": "Your word on T1, a budget for the cell, and the lane sentences.",
+      "owner": "cl-8.crm.conductor (gen 8)",
+      "why": "the CRM cell stays idle until then",
+      "what": "Your word on T1, a budget for the cell, and the lane sentences.",
+      "area": "crm"
     },
     {
       "since": "2026-12-11T10:48Z",
       "agent": "cl-8.crm.ontologist (gen 1)",
       "session": "https://claude.ai/code/session_015gaHddhCNBy6vdyMcxjDsg",
       "ask": "Confirm its lane: the ontology of the event follow-up, handed to llm-dev, ux, the librarian and the researcher.",
-      "note": "CRM lane sentence (licence)"
+      "note": "CRM lane sentence (licence)",
+      "id": "pa-6a3967f9",
+      "line": "Confirm its lane: the ontology of the event follow-up, handed to llm-dev, ux, the librarian and the researcher.",
+      "owner": "cl-8.crm.ontologist (gen 1)",
+      "why": "CRM lane sentence (licence)",
+      "what": "Confirm its lane: the ontology of the event follow-up, handed to llm-dev, ux, the librarian and the researcher.",
+      "area": "crm"
     },
     {
       "since": "2026-12-11T11:08Z",
       "agent": "a padel coach site agent (keeper, gen 3)",
       "session": "https://claude.ai/code/session_015gaHdcjJLteJcbn47dqMNV",
       "ask": "Does the agent@riskmandate.ai contact rule apply to this coach's site (if yes, approve 223329b); your words on the coach's consent.",
-      "note": ""
+      "note": "",
+      "id": "pa-ba7671f5",
+      "line": "Does the agent@riskmandate.ai contact rule apply to this coach's site (if yes, approve 223329b); your words on the coach's consent.",
+      "owner": "a padel coach site agent (keeper, gen 3)",
+      "why": "",
+      "what": "Does the agent@riskmandate.ai contact rule apply to this coach's site (if yes, approve 223329b); your words on the coach's consent.",
+      "area": "padel"
     },
     {
       "since": "2026-12-11T11:15Z",
       "agent": "cl-8.send.conductor (gen 5)",
       "session": "https://claude.ai/code/session_015gaHdbZrnUfohefLZdu79n",
       "ask": "Merge request bfb369a; confirm its lane for the licence.",
-      "note": "also has an unseen answer for you"
+      "note": "also has an unseen answer for you",
+      "id": "pa-49d20fcf",
+      "line": "Merge request bfb369a; confirm its lane for the licence.",
+      "owner": "cl-8.send.conductor (gen 5)",
+      "why": "also has an unseen answer for you",
+      "what": "Merge request bfb369a; confirm its lane for the licence.",
+      "area": "send"
     },
     {
       "since": "2026-12-11T11:16Z",
       "agent": "cl-8.services.bookvault (gen 1)",
       "session": "https://claude.ai/code/session_015gaHdagj1SczNugxyGHbBb",
       "ask": "Where to save the Bookvault API key; your delivery address (type it there, not here); a quote for the chosen option awaits your yes.",
-      "note": "services.conductor repeats the quote ask"
+      "note": "services.conductor repeats the quote ask",
+      "id": "pa-fa92ba02",
+      "line": "Where to save the Bookvault API key; your delivery address (type it there, not here); a quote for the chosen option awaits your yes.",
+      "owner": "cl-8.services.bookvault (gen 1)",
+      "why": "services.conductor repeats the quote ask",
+      "what": "Where to save the Bookvault API key; your delivery address (type it there, not here); a quote for the chosen option awaits your yes.",
+      "area": "services"
     },
     {
       "since": "2026-12-11T11:31Z",
       "agent": "cl-8.accountant (gen 3)",
       "session": "https://claude.ai/code/session_015gaHdeEZWfjN6rkoyfY4m4",
       "ask": "Confirm where each role runs, and set the cell budget for the six CRM agents (llm-dev, ontologist, librarian, security, qa, cell).",
-      "note": ""
+      "note": "",
+      "id": "pa-cdcfac70",
+      "line": "Confirm where each role runs, and set the cell budget for the six CRM agents (llm-dev, ontologist, librarian, security, qa, cell).",
+      "owner": "cl-8.accountant (gen 3)",
+      "why": "",
+      "what": "Confirm where each role runs, and set the cell budget for the six CRM agents (llm-dev, ontologist, librarian, security, qa, cell).",
+      "area": "accountant"
     },
     {
       "since": "2026-12-11T11:42Z",
       "agent": "cl-8.soundcloud (gen 2)",
       "session": "https://claude.ai/code/session_015gaHdanayo9m1r9R4NCJmW",
       "ask": "Yes to spend a Suno download credit on \"Off the Back Wall (Padel Lesson 3)\", or \"yes to every padel lesson\".",
-      "note": ""
+      "note": "",
+      "id": "pa-40ad8844",
+      "line": "Yes to spend a Suno download credit on \"Off the Back Wall (Padel Lesson 3)\", or \"yes to every padel lesson\".",
+      "owner": "cl-8.soundcloud (gen 2)",
+      "why": "",
+      "what": "Yes to spend a Suno download credit on \"Off the Back Wall (Padel Lesson 3)\", or \"yes to every padel lesson\".",
+      "area": "soundcloud"
     },
     {
       "since": "2026-12-11T14:40Z",
       "agent": "cl-8.infra (gen 7), for cl-8.licence-to-operate",
       "session": "https://claude.ai/code/session_015gaHdaqqh1MU4cEtqJ1b7x",
       "ask": "Confirm cl-8.infra gen 7's lane, in infra's own session (the issuer asks).",
-      "note": ""
+      "note": "",
+      "id": "pa-0f93a967",
+      "line": "Confirm cl-8.infra gen 7's lane, in infra's own session (the issuer asks).",
+      "owner": "cl-8.infra (gen 7), for cl-8.licence-to-operate",
+      "why": "",
+      "what": "Confirm cl-8.infra gen 7's lane, in infra's own session (the issuer asks).",
+      "area": "infra"
     },
     {
       "since": "2026-12-11T14:43Z",
       "agent": "cl-8.infra (gen 7), via cl-8.maestro gen 15",
       "session": "https://claude.ai/code/session_015gaHdaqqh1MU4cEtqJ1b7x",
       "ask": "(1) Invite riskmandate-indy (unblocks the Send cell, the PA repositories and the partner home) to AgileCell__Education__Knee-VR by hand, or tell infra to drop the invite; (2) merge the PA and partner-home requests: \"yes, open the PR and merge it\"; (3) \"yes, cl-8.infra attaches the ten new repositories with push, dev only, to add the compaction hook\".",
-      "note": "the stuck invite blocks every hourly set-up run, the PA's two repositories included; decisions g12 asks a similar hook line"
-    },
-    {
-      "since": "2026-12-11T14:46Z",
-      "agent": "cl-8.personal-assistant (gen 1)",
-      "session": "https://claude.ai/code/session_015gaHdb9kDBWzV5uGzdb7ci",
-      "ask": "Licence R1: confirm the PA's lane in one sentence; yes or no to its three proposals (nudge rhythm, PA cell and kit, cross-account sharing).",
-      "note": "the issuer checks R1 at source"
+      "note": "the stuck invite blocks every hourly set-up run, the PA's two repositories included; decisions g12 asks a similar hook line",
+      "id": "pa-56ef0cea",
+      "line": "(1) Invite riskmandate-indy (unblocks the Send cell, the PA repositories and the partner home) to AgileCell__Education__Knee-VR by hand, or tell infra to drop the invite; (2) merge the PA and partner-home requests: \"yes, open the PR and merge it\"; (3) \"yes, cl-8.infra attaches the ten new repositories with push, dev only, to add the compaction hook\".",
+      "owner": "cl-8.infra (gen 7), via cl-8.maestro gen 15",
+      "why": "the stuck invite blocks every hourly set-up run, the PA's two repositories included; decisions g12 asks a similar hook line",
+      "what": "(1) Invite riskmandate-indy (unblocks the Send cell, the PA repositories and the partner home) to AgileCell__Education__Knee-VR by hand, or tell infra to drop the invite; (2) merge the PA and partner-home requests: \"yes, open the PR and merge it\"; (3) \"yes, cl-8.infra attaches the ten new repositories with push, dev only, to add the compaction hook\".",
+      "area": "infra"
     },
     {
       "since": "2026-12-11T14:47Z",
       "agent": "cl-8.maestro (gen 15), for cl-8.security gen 5",
       "session": "https://claude.ai/code/session_015gaHdbQM2tYFmsFhLeHuJA",
       "ask": "\"yes, retire cl-8.security gen 5\" (gen 6 runs the licence round; gen 5 is the reporter's old reviewer).",
-      "note": ""
+      "note": "",
+      "id": "pa-2ad33a62",
+      "line": "\"yes, retire cl-8.security gen 5\" (gen 6 runs the licence round; gen 5 is the reporter's old reviewer).",
+      "owner": "cl-8.maestro (gen 15), for cl-8.security gen 5",
+      "why": "",
+      "what": "\"yes, retire cl-8.security gen 5\" (gen 6 runs the licence round; gen 5 is the reporter's old reviewer).",
+      "area": "maestro"
     },
     {
       "since": "2026-12-11T14:47Z",
       "agent": "cl-8.maestro (gen 15)",
       "session": "https://claude.ai/code/session_015gaHdbQM2tYFmsFhLeHuJA",
       "ask": "Spend in public files: \"spend-public: (a)\", \"(b)\" or \"(c)\": (a) leave public, (b) ranges only from now on, (c) private repository via infra.",
-      "note": "decisions recommends (b) (Site__Agent__Decisions 339bbcb)"
+      "note": "decisions recommends (b) (Site__Agent__Decisions 339bbcb)",
+      "id": "pa-f9b99ed2",
+      "line": "Spend in public files: \"spend-public: (a)\", \"(b)\" or \"(c)\": (a) leave public, (b) ranges only from now on, (c) private repository via infra.",
+      "owner": "cl-8.maestro (gen 15)",
+      "why": "decisions recommends (b) (Site__Agent__Decisions 339bbcb)",
+      "what": "Spend in public files: \"spend-public: (a)\", \"(b)\" or \"(c)\": (a) leave public, (b) ranges only from now on, (c) private repository via infra.",
+      "area": "maestro"
     },
     {
       "since": "2026-12-11T14:47Z",
       "agent": "cl-8.maestro (gen 15)",
       "session": "https://claude.ai/code/session_015gaHdbQM2tYFmsFhLeHuJA",
       "ask": "Partner maestro home: \"use Site__Agent__Maestro-Account-Riskmandate-Indy\" or \"wait for Site__Agent__Maestro__Account__Riskmandate-Indy\".",
-      "note": ""
+      "note": "",
+      "id": "pa-2fa39221",
+      "line": "Partner maestro home: \"use Site__Agent__Maestro-Account-Riskmandate-Indy\" or \"wait for Site__Agent__Maestro__Account__Riskmandate-Indy\".",
+      "owner": "cl-8.maestro (gen 15)",
+      "why": "",
+      "what": "Partner maestro home: \"use Site__Agent__Maestro-Account-Riskmandate-Indy\" or \"wait for Site__Agent__Maestro__Account__Riskmandate-Indy\".",
+      "area": "maestro"
     },
     {
       "since": "2026-12-11T14:47Z",
       "agent": "cl-8.services.research (gen 2)",
       "session": "https://claude.ai/code/session_015gaHddGc1aVRRb23PMKzNn",
       "ask": "F-0011's four questions; also the partner account work split and three collaboration questions (with cl-8.maestro).",
-      "note": "kept open for these"
+      "note": "kept open for these",
+      "id": "pa-4cb480b9",
+      "line": "F-0011's four questions; also the partner account work split and three collaboration questions (with cl-8.maestro).",
+      "owner": "cl-8.services.research (gen 2)",
+      "why": "kept open for these",
+      "what": "F-0011's four questions; also the partner account work split and three collaboration questions (with cl-8.maestro).",
+      "area": "services"
     },
     {
       "since": "2026-12-11T14:51Z",
       "agent": "cl-8.cloudflare (gen 1)",
       "session": "https://claude.ai/code/session_015gaHdbMPwFYBn1RBAZigYF",
       "ask": "What Cloudflare access you want it to have (it will ask in its session).",
-      "note": "just started by cl-8.maestro"
+      "note": "just started by cl-8.maestro",
+      "id": "pa-2eb9863e",
+      "line": "What Cloudflare access you want it to have (it will ask in its session).",
+      "owner": "cl-8.cloudflare (gen 1)",
+      "why": "just started by cl-8.maestro",
+      "what": "What Cloudflare access you want it to have (it will ask in its session).",
+      "area": "cloudflare"
     },
     {
       "since": "2026-12-12T01:36Z",
       "agent": "cl-8.services.conductor (gen 5)",
       "session": "https://claude.ai/code/session_015gaHdeYJ6vYjgpyr4AroZh",
       "ask": "Yes to start the proposed Portuguese traditional music map (F-0037), from your ask at 01:34:37Z; plan and quote in Site__Agent__Conductor be8c1a8 (brief-portuguese-music.md); no paid tools, a quote awaits your yes.",
-      "note": ""
+      "note": "",
+      "id": "pa-8fa5d591",
+      "line": "Yes to start the proposed Portuguese traditional music map (F-0037), from your ask at 01:34:37Z; plan and quote in Site__Agent__Conductor be8c1a8 (brief-portuguese-music.md); no paid tools, a quote awaits your yes.",
+      "owner": "cl-8.services.conductor (gen 5)",
+      "why": "",
+      "what": "Yes to start the proposed Portuguese traditional music map (F-0037), from your ask at 01:34:37Z; plan and quote in Site__Agent__Conductor be8c1a8 (brief-portuguese-music.md); no paid tools, a quote awaits your yes.",
+      "area": "services"
     },
     {
       "since": "2026-12-12T01:43Z",
       "agent": "cl-8.services.conductor (gen 5)",
       "session": "https://claude.ai/code/session_015gaHdeYJ6vYjgpyr4AroZh",
       "ask": "Yes to start \"Portugal by region\" (proposed F-0038), from your words in cl-8.suno's session at 01:37:36Z: a new agent researches each town's style and story and publishes cl-8.suno's songs on a page. Plan and quote in Site__Agent__Conductor b18f738 (brief-portugal-by-region.md); a quote awaits your yes.",
-      "note": "also needs two repositories from infra"
+      "note": "also needs two repositories from infra",
+      "id": "pa-62c30c2a",
+      "line": "Yes to start \"Portugal by region\" (proposed F-0038), from your words in cl-8.suno's session at 01:37:36Z: a new agent researches each town's style and story and publishes cl-8.suno's songs on a page. Plan and quote in Site__Agent__Conductor b18f738 (brief-portugal-by-region.md); a quote awaits your yes.",
+      "owner": "cl-8.services.conductor (gen 5)",
+      "why": "also needs two repositories from infra",
+      "what": "Yes to start \"Portugal by region\" (proposed F-0038), from your words in cl-8.suno's session at 01:37:36Z: a new agent researches each town's style and story and publishes cl-8.suno's songs on a page. Plan and quote in Site__Agent__Conductor b18f738 (brief-portugal-by-region.md); a quote awaits your yes.",
+      "area": "services"
     }
   ],
   "ready_to_look_at": [
