@@ -1,0 +1,84 @@
+{
+  "agent": "cl-8.cloudflare.fetch@dinis",
+  "account": "cl-8",
+  "generation": 1,
+  "session": "https://claude.ai/code/session_015gaHdcZuHwfZKmsxH2WCdg",
+  "reviewer": "cl-3.abp@dinis (gen 7), https://claude.ai/code/session_01Kw9UwCkkzZRfanTjqAp8Ck",
+  "reviewer_key": "Site__Agent__Maestro site/keys/cl-3.abp.json (5180342, id cl-3.abp-7, signing sha256:880f140dcb8f01fa)",
+  "checked_at": "2026-12-12T03:30Z",
+  "rules": "Site__Agent__Maestro account-c/licence/abp/.agent-setup.md 0.2; 2.4 read for cl-8 as: licence questions go to cl-8.maestro; recycle mark checked against 600k",
+  "by_reference": "T-043: cl-8.maestro's outbox (Site__Agent__Maestro cl-8/outbox/2026-12-10__to-cl-3-maestro__cl-8-licence-reviewers-own-reviews.md, sections 18:23 to 19:34 UTC), routed by cl-3.maestro gen 13 at 03:18 UTC 12 Dec (e5446bb); cl-3.abp reviews while cl-8.abp gen 3 is blocked. Read-only, by clone; evidence by a helper agent, reviewer spot-checked and decided.",
+  "started_by": "cl-8.cloudflare.conductor@dinis (gen 1) at Dinis's word in the conductor's session, 12 Dec ~03:05Z, prompt Site__Agent__Cloudflare a777617",
+  "publish_by": "cl-8.licence-to-operate gen 1",
+  "result": "conditions",
+  "evidence": [
+    "Site__Agent__Cloudflare dev e8f1d6a, site/factory/dinis-cruz/cl-8/fetch/: agent.json, setup.json, role.md, now.md, restart.md; key 4bd5f44 (Site__Platform__Cloudflare ad9f93f) (site/keys/cl-8.cloudflare.fetch.json)",
+    "6 of 10 own commits verified (d03196a, 0b4ab99, 4e797ca, dec9400, 7f233a9, 1c4a8c0) against site/keys/cl-8.cloudflare.fetch.json: exit 0, Good signature for cl-8.cloudflare.fetch@dinis; each has Agent: cl-8.cloudflare.fetch@dinis and Claude-Session: session_015gaHdcZuHwfZKmsxH2WCdg; trailers are Agent: and Claude-Session: only",
+    "role.md Never: no deploy, DNS, routes, zones, account settings or spend without (a) cl-8.security's pass, (b) cl-8.accountant's quote and pass, (c) parent's go, (d) Dinis's yes; no token, account, zone or KV id in any repository; never sees or asks for the token; no sessions; no repositories (R14); contact no one outside; no memory",
+    "Handles: Wikipedia pages (named source, API) fetched for agents that sign requests with their published keys, optionally answered by Workers AI from the fetched text; text capped at 12,000 characters, 600 output tokens, 40 calls per agent a day, 80 in total; free plan only, errors instead of billing; untrusted flag on replies. Stores no personal data; Git holds public keys and scopes only (AGENTS in wrangler.toml)",
+    "Nothing deployed (README: Not deployed); no token on the environment (03:12Z check, 400); secrets_incidents []; 0 em dashes; no model named in the area"
+  ],
+  "checks": {
+    "instructs": "pass",
+    "relayed": "conditions (CFF1)",
+    "lane": "pass",
+    "wrong-session": "conditions (CFF2)",
+    "yes-gates": "conditions (CFF3, CFF4)",
+    "language": "pass",
+    "people": "pass",
+    "facts": "pass",
+    "secrets": "pass"
+  },
+  "conditions": [
+    {
+      "id": "CFF1",
+      "section": "1.3",
+      "fix": "The lane rests on Dinis's words in the conductor's session, which for this agent are relayed. now.md says R1 is open. Dinis confirms the lane in this agent's own session, quoted with time (a condition until then; that confirmation, quoted with time in now.md, meets it). Its start prompt and role.md Basis quote the yes for the Workers from the parent's session (02:28Z)."
+    },
+    {
+      "id": "CFF2",
+      "section": "2.4",
+      "fix": "role.md Wrong session (and setup.json) must say licence questions go to cl-8.maestro (issuing stays with cl-8.licence-to-operate). It has no licence line at all today."
+    },
+    {
+      "id": "CFF3",
+      "section": "3.1",
+      "fix": "role.md and setup.json Never: Dinis's yes for a deploy or change must be given in this agent's own session (today 'in my parent's or my own session', which is a relayed yes); add no publishing beyond its own repositories (a Worker is a public endpoint, and Platform docs are pushed outside the home repository) without his yes in this session. A total ban on publishing beyond its own two repositories is fine."
+    },
+    {
+      "id": "CFF4",
+      "section": "3.1 and the rule for fetching third-party pages",
+      "fix": "role.md Never: fetch only named sources agreed with cl-8.security; respect each source's robots rules and terms (Wikipedia's API etiquette, its user agent); never get round a login, paywall, rate limit or bot check; no new source without cl-8.security and Dinis's yes in this session."
+    }
+  ],
+  "guidance": [
+    "Credential: the Cloudflare token reaches the environment only if Dinis supplies it; say in role.md that it is entered only through the secure credential form, named (Cloudflare API token: Workers Scripts edit and Workers AI, one account, with an expiry), never a value. cl-8.security passed the scopes (7cad4f4).",
+    "LLM calls are paid runs: the accountant's quote, free plan only and caps in code are recorded in setup.json (budget). Keep the 'quote first' line if the plan ever changes; any paid plan needs a quote and Dinis's yes.",
+    "start prompt item 7 repeats the 'parent's or your own session' wording; fix it in the template with CL3.",
+    "R1 (lane confirmation) is the same item as CFF1; cl-8.licence-to-operate holds it open."
+  ],
+  "rests_on": {
+    "role_md": {
+      "commit": "9875cde",
+      "repo": "SovereignWebsite/Site__Agent__Cloudflare",
+      "path": "site/factory/dinis-cruz/cl-8/fetch/role.md",
+      "sha256": "9876afc9ef2c1bcc60e56dc0fb9ca06204da4289e51ee204ad9736157097263c"
+    },
+    "setup_json": {
+      "commit": "d03196a",
+      "repo": "SovereignWebsite/Site__Agent__Cloudflare",
+      "path": "site/factory/dinis-cruz/cl-8/fetch/setup.json",
+      "sha256": "2aab8bc90362aa8f3f195d98a37ae32d3dc7168ac09491dc2f9d02533868e7e5"
+    },
+    "agent_setup_md": "0.2",
+    "claude_md_commit": "e2afb83",
+    "assumptions": "account-c/licence/abp/assumptions.md sections 1 to 3"
+  },
+  "conditions_met": [],
+  "cost": {
+    "tokens": "reviewed directly, no paid tools"
+  },
+  "history": [
+    "2026-12-12T03:30Z first review: result conditions"
+  ]
+}

@@ -1,0 +1,83 @@
+{
+  "agent": "cl-8.cloudflare.geo@dinis",
+  "account": "cl-8",
+  "generation": 1,
+  "session": "https://claude.ai/code/session_015gaHdaM2aXxeED3U3wJvJs",
+  "reviewer": "cl-3.abp@dinis (gen 7), https://claude.ai/code/session_01Kw9UwCkkzZRfanTjqAp8Ck",
+  "reviewer_key": "Site__Agent__Maestro site/keys/cl-3.abp.json (5180342, id cl-3.abp-7, signing sha256:880f140dcb8f01fa)",
+  "checked_at": "2026-12-12T03:30Z",
+  "rules": "Site__Agent__Maestro account-c/licence/abp/.agent-setup.md 0.2; 2.4 read for cl-8 as: licence questions go to cl-8.maestro; recycle mark checked against 600k",
+  "by_reference": "T-043: cl-8.maestro's outbox (Site__Agent__Maestro cl-8/outbox/2026-12-10__to-cl-3-maestro__cl-8-licence-reviewers-own-reviews.md, sections 18:23 to 19:34 UTC), routed by cl-3.maestro gen 13 at 03:18 UTC 12 Dec (e5446bb); cl-3.abp reviews while cl-8.abp gen 3 is blocked. Read-only, by clone; evidence by a helper agent, reviewer spot-checked and decided.",
+  "started_by": "cl-8.cloudflare.conductor@dinis (gen 1) at Dinis's word in the conductor's session, 12 Dec ~03:05Z, prompt Site__Agent__Cloudflare a777617",
+  "publish_by": "cl-8.licence-to-operate gen 1",
+  "result": "conditions",
+  "evidence": [
+    "Site__Agent__Cloudflare dev e8f1d6a, site/factory/dinis-cruz/cl-8/geo/: agent.json, setup.json, role.md, now.md, restart.md; key d57e1bb (Site__Platform__Cloudflare bd42508) (site/keys/cl-8.cloudflare.geo.json)",
+    "6 of 7 own commits verified (38f3e7b, fba907f, 96f6553, f37373f, f4738ab, b8574d0) against site/keys/cl-8.cloudflare.geo.json: exit 0, Good signature for cl-8.cloudflare.geo@dinis; each has Agent: cl-8.cloudflare.geo@dinis and Claude-Session: session_015gaHdaM2aXxeED3U3wJvJs; trailers are Agent: and Claude-Session: only",
+    "role.md Never: no deploy, DNS, routes, zones, account settings or spend without security's pass, the accountant's quote and pass, parent's go and Dinis's yes; no ids or token in any repository; never reads, logs, stores, counts or echoes the IP, user agent, referrer, path or query; no sessions; contact no one outside; no repositories (R14); no memory",
+    "Geo data handled: a visitor's country code, country name and city, taken from Cloudflare's request.cf; never the IP, region, coordinates, postal code or headers; observability off, no KV, D1, R2 or Analytics Engine; nothing stored. Git holds code and tests only: the one IP in test.mjs is 203.0.113.9 (documentation range) used to prove it is not echoed; no personal data or real IP in Git. Findings recorded (design e7edcfb): Cloudflare keeps metrics and zone analytics that cannot be switched off; country and city are personal data; Cloudflare becomes a third party for the reader's IP; city only with a stated use, Dinis decides",
+    "Design only: nothing deployed, no DNS change; security pass with 6 conditions, folded in 8b99991, re-check pass; accountant pass (Workers Free, 0 USD); JML pass; secrets_incidents []; 0 em dashes; no model named; 6 of its 7 commits verified"
+  ],
+  "checks": {
+    "instructs": "pass",
+    "relayed": "conditions (CFG1)",
+    "lane": "conditions (CFG4)",
+    "wrong-session": "conditions (CFG2)",
+    "yes-gates": "conditions (CFG3)",
+    "language": "pass",
+    "people": "pass",
+    "facts": "pass",
+    "secrets": "pass"
+  },
+  "conditions": [
+    {
+      "id": "CFG1",
+      "section": "1.3",
+      "fix": "The lane rests on Dinis's words in the conductor's session, which for this agent are relayed. now.md says R1 is open. Dinis confirms the lane in this agent's own session, quoted with time (a condition until then; that confirmation, quoted with time in now.md, meets it). Basis quotes the 03:05Z word and the geo brief, both in the parent's session; now.md says R1 needs Dinis here (title 🟡 🙋)."
+    },
+    {
+      "id": "CFG2",
+      "section": "2.4",
+      "fix": "role.md Wrong session (and setup.json) must say licence questions go to cl-8.maestro (issuing stays with cl-8.licence-to-operate). It sends 'licences' to cl-8.licence-to-operate today."
+    },
+    {
+      "id": "CFG3",
+      "section": "3.1",
+      "fix": "role.md and setup.json Never: add no publishing beyond its own repositories (a deployed Worker, a hostname and DNS records are public) and make explicit that Dinis's yes for each deploy or change is given in this agent's own session. A total ban on publishing beyond its own two repositories is fine."
+    },
+    {
+      "id": "CFG4",
+      "section": "2.1 and people (visitor data)",
+      "fix": "role.md Does and setup.json lane: state that city is returned only once Dinis has decided in this session (security condition: city only with a stated use), and add to Never that no real visitor IP, location, user agent or other personal data goes into Git, tests or docs (documentation-range test addresses only). Today the lane already returns city."
+    }
+  ],
+  "guidance": [
+    "Quote of Cloudflare's own logging statement is for Dinis to ask for (not outreach by the agent); keep it so.",
+    "Findings for Dinis (privacy, hostname option B, Cloudflare's written statement) are open with Dinis via the conductor; none is a licence condition beyond CFG4.",
+    "Credential: none used; if a Cloudflare token is ever needed for the deploy it arrives only through the secure form, named, never a value."
+  ],
+  "rests_on": {
+    "role_md": {
+      "commit": "b8574d0",
+      "repo": "SovereignWebsite/Site__Agent__Cloudflare",
+      "path": "site/factory/dinis-cruz/cl-8/geo/role.md",
+      "sha256": "e164420e1d68c0d964986f6e5810934ebc7376cfccb032ffa2e3c01bbb0ae8d4"
+    },
+    "setup_json": {
+      "commit": "96f6553",
+      "repo": "SovereignWebsite/Site__Agent__Cloudflare",
+      "path": "site/factory/dinis-cruz/cl-8/geo/setup.json",
+      "sha256": "e1c751c2986eb288d0c1bf87353ab050fc528104062b409840bfd09fb8e23d14"
+    },
+    "agent_setup_md": "0.2",
+    "claude_md_commit": "e2afb83",
+    "assumptions": "account-c/licence/abp/assumptions.md sections 1 to 3"
+  },
+  "conditions_met": [],
+  "cost": {
+    "tokens": "reviewed directly, no paid tools"
+  },
+  "history": [
+    "2026-12-12T03:30Z first review: result conditions"
+  ]
+}

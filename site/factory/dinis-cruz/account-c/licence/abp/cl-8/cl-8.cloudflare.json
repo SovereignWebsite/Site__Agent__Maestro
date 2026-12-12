@@ -66,5 +66,6 @@
   },
   "history": [
     "2026-12-12T02:25Z conditions CL1, CL2"
-  ]
+  ],
+  "superseded_by": "cl-8.cloudflare.conductor.json (role changed to conductor at Dinis's word 03:05:51Z 12 Dec; T-043)"
 }

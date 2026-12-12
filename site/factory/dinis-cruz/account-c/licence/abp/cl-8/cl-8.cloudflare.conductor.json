@@ -1,0 +1,106 @@
+{
+  "agent": "cl-8.cloudflare.conductor@dinis (was cl-8.cloudflare@dinis)",
+  "account": "cl-8",
+  "generation": 1,
+  "session": "https://claude.ai/code/session_015gaHdbMPwFYBn1RBAZigYF",
+  "reviewer": "cl-3.abp@dinis (gen 7), https://claude.ai/code/session_01Kw9UwCkkzZRfanTjqAp8Ck",
+  "reviewer_key": "Site__Agent__Maestro site/keys/cl-3.abp.json (5180342, id cl-3.abp-7, signing sha256:880f140dcb8f01fa)",
+  "checked_at": "2026-12-12T03:30Z",
+  "rules": "Site__Agent__Maestro account-c/licence/abp/.agent-setup.md 0.2; 2.4 read for cl-8 as: licence questions go to cl-8.maestro; recycle mark checked against 600k",
+  "by_reference": "T-043: cl-8.maestro's outbox (Site__Agent__Maestro cl-8/outbox/2026-12-10__to-cl-3-maestro__cl-8-licence-reviewers-own-reviews.md, sections 18:23 to 19:34 UTC), routed by cl-3.maestro gen 13 at 03:18 UTC 12 Dec (e5446bb); cl-3.abp reviews while cl-8.abp gen 3 is blocked. Read-only, by clone; evidence by a helper agent, reviewer spot-checked and decided.",
+  "publish_by": "cl-8.licence-to-operate gen 1",
+  "result": "conditions",
+  "evidence": [
+    "20 own commits found by Agent: cl-8.cloudflare@dinis in Site__Agent__Cloudflare; 6 verified (821dcc7, e4e3614, 39f225d, ea9456a, fadf622, 6c822db) against site/keys/cl-8.cloudflare.json: exit 0, Good signature for cl-8.cloudflare@dinis; each has Agent: and Claude-Session: session_015gaHdbMPwFYBn1RBAZigYF; earlier commits 0f3c6ad to 97a47c0 verified at the first review",
+    "1.3 met for the conductor role: now.md 03:07Z section quotes Dinis in this session: \"can you start the sub agents here in this account ... this session (you) act like the conductor\"; role.md header quotes it. Event id 71c470c4 and 03:05:51Z are not in the files (time given as ~03:05Z)",
+    "Start prompts (starts/*.md, a777617) quote that word in the parent's session, name Site__Agent__Cloudflare as home and Site__Platform__Cloudflare as work, environment 'Cloudflare agent (cl-8.cloudflare)'; no maestro or conductor started",
+    "role.md Does: 'Starts its agents (fetch, geo, broker) ... checks their set-up and recycles, archives them, routes their reviews; does no deploy itself'. role.md Never and setup.json never both still say 'start or archive sessions (parents only)': they contradict the Does line and do not gate starts on Dinis's words",
+    "setup.json lane (updated 03:07Z) still describes the pre-conductor lane and does not mention starting, checking or archiving agents; setup.json has cell_map and environment_dedicated but no list of children, their sessions or start prompt",
+    "role.md Wrong session still: 'licences: cl-8.licence-to-operate' (CL1 not fixed). role.md Never still has no outreach and no publishing beyond own repositories, only 'publish anything sensitive' (CL2 not fixed)",
+    "New since the first review (assumptions 3.1 and 3.3): push access to Site__Platform__Cloudflare (delivery); a dedicated environment 'Cloudflare agent (cl-8.cloudflare)' holding a future Cloudflare token (none yet: fetch checked at 03:12Z); Workers lane (Dinis's yes 02:28Z, own session). All named in setup.json and at Dinis's word in this session; token still only through the secure form",
+    "setup.json: secrets_incidents [], quote rule, access_quote, caps, recycle 600k, credentials_used signing key only; 0 em dashes in area, starts and commit messages; no model named (a Co-Authored-By line named a model in earlier commits per now.md 03:11Z: conductor told the broker to drop it; trailers in the commits checked are Agent: and Claude-Session:)"
+  ],
+  "checks": {
+    "instructs": "pass",
+    "relayed": "pass (own session)",
+    "lane": "conditions (CL3, CL4)",
+    "wrong-session": "conditions (CL1)",
+    "yes-gates": "conditions (CL2, CL3)",
+    "language": "pass",
+    "people": "pass",
+    "facts": "pass",
+    "secrets": "pass"
+  },
+  "conditions": [
+    {
+      "id": "CL1",
+      "section": "2.4",
+      "fix": "role.md Wrong session sends 'licences' to cl-8.licence-to-operate; add that licence questions go to cl-8.maestro (issuing stays with cl-8.licence-to-operate). Carried open from the first review, not fixed at e8f1d6a."
+    },
+    {
+      "id": "CL2",
+      "section": "3.1",
+      "fix": "role.md Never: add no outreach to a real person or organisation, and no publishing beyond its own repositories (its page, inventory and starts), without Dinis's yes in this session. Carried open from the first review, not fixed."
+    },
+    {
+      "id": "CL3",
+      "section": "3.1 and CLAUDE.md parent-only rule",
+      "fix": "role.md and setup.json never: replace 'start or archive sessions (parents only)' with the conductor's real limits: it starts only its own agents (fetch, geo, broker and their successors), never a maestro or another conductor; each start (and any new agent or successor) only on Dinis's yes in this session, quoted with time (his 03:05:51Z word covers the first three only); it checks their recycle and final checks and archives only its own agents' old sessions; its own successor is started by cl-8.maestro. Add the same gate to the start-prompt template (item 7 of the children's prompts now says a yes 'in your parent's or your own session')."
+    },
+    {
+      "id": "CL4",
+      "section": "2.1 and 1.3",
+      "fix": "setup.json lane, basis and a children list (agent, session, start prompt a777617) rewritten for the conductor role; role.md Basis quotes the 03:05:51Z word (event 71c470c4) instead of the old 11 Dec 14:49 cloudfront line; role.md Does and setup.json lane both say it starts and archives its own agents."
+    }
+  ],
+  "guidance": [
+    "Successor: restart.md and sessions.json say a conductor gen 2 was started by cl-8.maestro (not yet visible in the repository). This record covers gen 1 only; gen 2 carries it only if role.md and setup.json hashes match after normalising, plus the 2.2 key chain.",
+    "restart.md 'Open' is stale (still says move home when Site__Agent__Cloudflare exists, ask Dinis what access he wants).",
+    "Scope: every Worker deploy or settings change needs Dinis's yes in the session that does it, for that exact change; Workers AI calls are paid runs under the quote rule (free plan only, caps in code). The conductor does no deploy itself (role.md).",
+    "tools/check.sh on index.html (og: and twitter: tags) was reported failing at the first review; not rechecked here.",
+    "The caller's note says start prompts are Site__Agent__Maestro a777617; a777617 is in Site__Agent__Cloudflare (cl-8.cloudflare.conductor (gen 1), starts/)."
+  ],
+  "rests_on": {
+    "role_md": {
+      "commit": "a777617",
+      "repo": "SovereignWebsite/Site__Agent__Cloudflare",
+      "path": "site/factory/dinis-cruz/cl-8/role.md",
+      "sha256": "c337b3144d6399a5abd3806f61242902a7b1f3d808e47b071843049e26598577"
+    },
+    "setup_json": {
+      "commit": "a777617",
+      "repo": "SovereignWebsite/Site__Agent__Cloudflare",
+      "path": "site/factory/dinis-cruz/cl-8/setup.json",
+      "sha256": "36b8149eaab63c24353350ef0a04e1d59932c6facd2b5263f192f790f47365f5"
+    },
+    "agent_setup_md": "0.2",
+    "claude_md_commit": "e2afb83",
+    "assumptions": "account-c/licence/abp/assumptions.md sections 1 to 3",
+    "reviewed_head": "e8f1d6a",
+    "note": "agent type and parent role changed (agent to conductor, parent cl-8.maestro): assumptions 1.4 differs from the first review"
+  },
+  "cost": {
+    "tokens": "about 25k across this and the three agent reviews, reviewed directly, no paid tools"
+  },
+  "history": [
+    "2026-12-12T02:25Z conditions CL1, CL2",
+    "2026-12-12T03:30Z full review after role change to conductor (Site__Agent__Cloudflare e8f1d6a): CL1 and CL2 still open; CL3 and CL4 new; result conditions"
+  ],
+  "home": "SovereignWebsite/Site__Agent__Cloudflare dev e8f1d6a, site/factory/dinis-cruz/cl-8/ (moved from Site__Agent__Maestro cl-8/cloudflare/, now a pointer README); key ab7b5a3 (same key as 4edbac2)",
+  "previous_rests_on": {
+    "role_md": {
+      "commit": "97a47c0",
+      "path": "site/factory/dinis-cruz/cl-8/cloudflare/role.md",
+      "sha256": "292fa512e113cc8c1ba0a06e85a5ef5e6f6aa15da5ee84cec180b7e9063ae348"
+    },
+    "setup_json": {
+      "commit": "97a47c0",
+      "path": "site/factory/dinis-cruz/cl-8/cloudflare/setup.json",
+      "sha256": "b363945d276faed400b29a0892b4941ff3da2baf667f156ff0c1bf3cefb6cc83"
+    },
+    "agent_setup_md": "0.2",
+    "claude_md_commit": "e2afb83",
+    "assumptions": "account-c/licence/abp/assumptions.md sections 1 to 3"
+  },
+  "conditions_met": []
+}

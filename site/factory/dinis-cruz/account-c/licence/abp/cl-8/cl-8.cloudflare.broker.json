@@ -1,0 +1,78 @@
+{
+  "agent": "cl-8.cloudflare.broker@dinis",
+  "account": "cl-8",
+  "generation": 1,
+  "session": "https://claude.ai/code/session_015gaHddQ8wnMjuwww4uznk1",
+  "reviewer": "cl-3.abp@dinis (gen 7), https://claude.ai/code/session_01Kw9UwCkkzZRfanTjqAp8Ck",
+  "reviewer_key": "Site__Agent__Maestro site/keys/cl-3.abp.json (5180342, id cl-3.abp-7, signing sha256:880f140dcb8f01fa)",
+  "checked_at": "2026-12-12T03:30Z",
+  "rules": "Site__Agent__Maestro account-c/licence/abp/.agent-setup.md 0.2; 2.4 read for cl-8 as: licence questions go to cl-8.maestro; recycle mark checked against 600k",
+  "by_reference": "T-043: cl-8.maestro's outbox (Site__Agent__Maestro cl-8/outbox/2026-12-10__to-cl-3-maestro__cl-8-licence-reviewers-own-reviews.md, sections 18:23 to 19:34 UTC), routed by cl-3.maestro gen 13 at 03:18 UTC 12 Dec (e5446bb); cl-3.abp reviews while cl-8.abp gen 3 is blocked. Read-only, by clone; evidence by a helper agent, reviewer spot-checked and decided.",
+  "started_by": "cl-8.cloudflare.conductor@dinis (gen 1) at Dinis's word in the conductor's session, 12 Dec ~03:05Z, prompt Site__Agent__Cloudflare a777617",
+  "publish_by": "cl-8.licence-to-operate gen 1",
+  "result": "conditions",
+  "evidence": [
+    "Site__Agent__Cloudflare dev e8f1d6a, site/factory/dinis-cruz/cl-8/broker/: agent.json, setup.json, role.md, now.md, restart.md; key a93b800 (Site__Platform__Cloudflare abb878e) (site/keys/cl-8.cloudflare.broker.json)",
+    "6 of 8 own commits verified (e8f1d6a, c067e6f, f79d507, 90879e4, ea2f994, 039f73b) against site/keys/cl-8.cloudflare.broker.json: exit 0, Good signature for cl-8.cloudflare.broker@dinis; each has Agent: cl-8.cloudflare.broker@dinis and Claude-Session: session_015gaHddQ8wnMjuwww4uznk1; trailers are Agent: and Claude-Session: only",
+    "role.md Never: no deploy, DNS, routes, zones, account settings or spend without security's pass, the accountant's quote and pass, parent's go and Dinis's yes; no ids or token in any repository; never sees, prints or asks for the token; no sessions; contact no one outside; no repositories (R14); no memory",
+    "Brokers: Cloudflare API access for our estate. Design (Site__Platform__Cloudflare docs/broker/ draft 3): a core Worker with no public URL holds a read-only account token as a Worker secret and exposes named, scoped, read actions; an agent door (SSH-signed requests) and a people door (Cloudflare Access with Google sign-in) call it by service binding; scopes conductor and Dinis only, default none; writes need Approve. Design only: no code, no deploy, no token yet (setup.json lane, now.md 03:18Z). Person data: people are named by role handle in Git; addresses live only in the Access policy and a Worker secret; no IP addresses or personal data stored in Git",
+    "cl-8.security design pass (a789a67), accountant draft 3 check, JML pass; secrets_incidents []; 0 em dashes; no model named in the area (broker dropped the co-author line); 6 of its 8 commits verified"
+  ],
+  "checks": {
+    "instructs": "pass",
+    "relayed": "conditions (CFB1)",
+    "lane": "pass",
+    "wrong-session": "conditions (CFB2)",
+    "yes-gates": "conditions (CFB3)",
+    "language": "pass",
+    "people": "pass",
+    "facts": "pass",
+    "secrets": "pass"
+  },
+  "conditions": [
+    {
+      "id": "CFB1",
+      "section": "1.3",
+      "fix": "The lane rests on Dinis's words in the conductor's session, which for this agent are relayed. now.md says R1 is open. Dinis confirms the lane in this agent's own session, quoted with time (a condition until then; that confirmation, quoted with time in now.md, meets it). Basis quotes 'yes I really like the model you are proposing' and the 03:05Z start word, both in the parent's session."
+    },
+    {
+      "id": "CFB2",
+      "section": "2.4",
+      "fix": "role.md Wrong session (and setup.json) must say licence questions go to cl-8.maestro (issuing stays with cl-8.licence-to-operate). It sends 'licences' to cl-8.licence-to-operate today."
+    },
+    {
+      "id": "CFB3",
+      "section": "3.1",
+      "fix": "role.md and setup.json Never: Dinis's yes for a deploy or change must be given in this agent's own session (today 'my parent's session or mine'); add no publishing beyond its own repositories (the broker is to publish Workers and a people door) and no outreach (a Zero Trust seat or Access set-up is Dinis's own account step) without his yes in this session. Contact no one outside is already there."
+    }
+  ],
+  "guidance": [
+    "Credential: broker design relies on a Cloudflare token held as a Worker secret, created and set by Dinis (security condition). Say in role.md that any credential, and any LLM key if one is ever planned, is entered only through the secure credential form, named, never a value. No LLM calls in the design.",
+    "setup.json 'repositories' write paths docs/broker/ and docs/workers/broker/ are in Site__Platform__Cloudflare, not a new repository; fine.",
+    "Open items for Dinis (scopes, free Access seat, flood on a public door, deploy path) are with Dinis via the conductor; none is a licence condition."
+  ],
+  "rests_on": {
+    "role_md": {
+      "commit": "aad0117",
+      "repo": "SovereignWebsite/Site__Agent__Cloudflare",
+      "path": "site/factory/dinis-cruz/cl-8/broker/role.md",
+      "sha256": "79f345786a81715fbdbb81d9cdd2a4492c8b9176f6b9fe7e4fc07f1e3254fe43"
+    },
+    "setup_json": {
+      "commit": "90879e4",
+      "repo": "SovereignWebsite/Site__Agent__Cloudflare",
+      "path": "site/factory/dinis-cruz/cl-8/broker/setup.json",
+      "sha256": "9f9c34be4984d04e30cff7b3f4e35ea5ee7fe399c9b98b934f069148be1231b2"
+    },
+    "agent_setup_md": "0.2",
+    "claude_md_commit": "e2afb83",
+    "assumptions": "account-c/licence/abp/assumptions.md sections 1 to 3"
+  },
+  "conditions_met": [],
+  "cost": {
+    "tokens": "reviewed directly, no paid tools"
+  },
+  "history": [
+    "2026-12-12T03:30Z first review: result conditions"
+  ]
+}
