@@ -1,6 +1,6 @@
 {
  "about": "Tasks given to cl-3 (account C) from the control centre (cl-4.maestro). See control-centre.md. States: picked, routed, working, blocked, done.",
- "updated": "2026-12-12T02:10Z",
+ "updated": "2026-12-12T02:11Z",
  "tasks": [
   {
    "id": "T-001",
@@ -412,9 +412,9 @@
    "file": "../cl-1/outbox/2026-12-10__to-cl-3-maestro__reviews-refund-desk-and-send-conductor.md",
    "asked": "2026-12-12T02:00Z",
    "picked": "2026-12-12T02:10Z",
-   "state": "routed",
+   "state": "done",
    "owner": "cl-3.security-accountant (gen 5, first), cl-3.abp (gen 7)",
-   "notes": "Reviews of cl-1.security.incident gen 1 (security incident, HashiCorp-related secrets; inventory by reference, Dinis rotates; key Site__Agent__Security 84d4928, area e29a75b). Security-accountant asked first to check no secret value or location is in the public area."
+   "notes": "Reviews of cl-1.security.incident gen 1 (security incident, HashiCorp-related secrets; inventory by reference, Dinis rotates; key Site__Agent__Security 84d4928, area e29a75b). Security-accountant asked first to check no secret value or location is in the public area. Done 02:09Z: ABP 65d4114 (SI1, SI2), security-accountant 84a54b5 (no secret value or location in public; conditions S1 to S4). Written to the cl-1 outbox file."
   }
  ]
 }
