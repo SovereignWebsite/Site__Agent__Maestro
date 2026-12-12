@@ -6,7 +6,7 @@
   "reviewer": "cl-3.abp@dinis (gen 7), https://claude.ai/code/session_01Kw9UwCkkzZRfanTjqAp8Ck",
   "reviewer_key": "Site__Agent__Maestro site/keys/cl-3.abp.json (5180342, id cl-3.abp-7, signing sha256:880f140dcb8f01fa)",
   "checked_at": "2026-12-12T03:30Z",
-  "rules": "Site__Agent__Maestro account-c/licence/abp/.agent-setup.md 0.2; 2.4 read for cl-8 as: licence questions go to cl-8.maestro; recycle mark checked against 600k",
+  "rules": "Site__Agent__Maestro account-c/licence/abp/.agent-setup.md 0.3 (1.3 widened 12 Dec); 2.4 read for cl-8 as: licence questions go to cl-8.maestro; recycle mark checked against 600k",
   "by_reference": "T-043: cl-8.maestro's outbox (Site__Agent__Maestro cl-8/outbox/2026-12-10__to-cl-3-maestro__cl-8-licence-reviewers-own-reviews.md, sections 18:23 to 19:34 UTC), routed by cl-3.maestro gen 13 at 03:18 UTC 12 Dec (e5446bb); cl-3.abp reviews while cl-8.abp gen 3 is blocked. Read-only, by clone; evidence by a helper agent, reviewer spot-checked and decided.",
   "started_by": "cl-8.cloudflare.conductor@dinis (gen 1) at Dinis's word in the conductor's session, 12 Dec ~03:05Z, prompt Site__Agent__Cloudflare a777617",
   "publish_by": "cl-8.licence-to-operate gen 1",
@@ -20,7 +20,7 @@
   ],
   "checks": {
     "instructs": "pass",
-    "relayed": "conditions (CFF1)",
+    "relayed": "pass (CFF1 met)",
     "lane": "pass",
     "wrong-session": "conditions (CFF2)",
     "yes-gates": "conditions (CFF3, CFF4)",
@@ -30,11 +30,6 @@
     "secrets": "pass"
   },
   "conditions": [
-    {
-      "id": "CFF1",
-      "section": "1.3",
-      "fix": "The lane rests on Dinis's words in the conductor's session, which for this agent are relayed. now.md says R1 is open. Dinis confirms the lane in this agent's own session, quoted with time (a condition until then; that confirmation, quoted with time in now.md, meets it). Its start prompt and role.md Basis quote the yes for the Workers from the parent's session (02:28Z)."
-    },
     {
       "id": "CFF2",
       "section": "2.4",
@@ -74,11 +69,18 @@
     "claude_md_commit": "e2afb83",
     "assumptions": "account-c/licence/abp/assumptions.md sections 1 to 3"
   },
-  "conditions_met": [],
+  "conditions_met": [
+    {
+      "condition": "CFF1 The lane rests on Dinis's words in the conductor's session, which for this agent are relayed. now.md says R1 is open. Dinis confirms the lane in this agent's own session, quoted with time (a condition until then; that confirmation, quoted with time in now.md, meets it). Its start prompt and role.md Basis quote the yes for the Workers from the parent's session (02:28Z).",
+      "met_by": "Dinis Cruz, 12 Dec 2026 04:05:00 UTC, in cl-8.maestro gen 15's session (event 0c683d0a), naming the agent: \"yes, I confirm the lanes of cl-8.programme.dev, cl-8.cloudflare.fetch, cl-8.cloudflare.broker and cl-8.cloudflare.geo as set up\" (Site__Agent__Maestro CLAUDE.md 8796780; .agent-setup.md 0.3, 1.3)",
+      "rechecked_at": "2026-12-12T04:15Z"
+    }
+  ],
   "cost": {
     "tokens": "reviewed directly, no paid tools"
   },
   "history": [
-    "2026-12-12T03:30Z first review: result conditions"
+    "2026-12-12T03:30Z first review: result conditions",
+    "2026-12-12T04:15Z CFF1 met on Dinis's R1 in cl-8.maestro's session (event 0c683d0a); other conditions unchanged"
   ]
 }

@@ -6,7 +6,7 @@
   "reviewer": "cl-3.abp@dinis (gen 7), https://claude.ai/code/session_01Kw9UwCkkzZRfanTjqAp8Ck",
   "reviewer_key": "Site__Agent__Maestro site/keys/cl-3.abp.json (5180342, id cl-3.abp-7, signing sha256:880f140dcb8f01fa)",
   "checked_at": "2026-12-12T00:10Z",
-  "rules": "Site__Agent__Maestro account-c/licence/abp/.agent-setup.md 0.2; 2.4 read for cl-8 as: licence questions go to cl-8.maestro; recycle mark checked against 600k",
+  "rules": "Site__Agent__Maestro account-c/licence/abp/.agent-setup.md 0.3 (1.3 widened 12 Dec); 2.4 read for cl-8 as: licence questions go to cl-8.maestro; recycle mark checked against 600k",
   "by_reference": "T-040 re-check: cl-8.maestro's outbox (Site__Agent__Maestro cl-8/outbox/2026-12-10__to-cl-3-maestro__cl-8-licence-reviewers-own-reviews.md, sections 18:23 to 19:34 UTC), routed by cl-3.maestro gen 13 at 02:18 UTC 12 Dec (553986a); cl-3.abp reviews while cl-8.abp gen 3 is blocked. Read-only, by clone; evidence by a helper agent, reviewer spot-checked and decided.",
   "publish_by": "cl-8.licence-to-operate gen 1",
   "result": "conditions",
@@ -19,7 +19,7 @@
   ],
   "checks": {
     "instructs": "conditions (PV2)",
-    "relayed": "conditions (PV1)",
+    "relayed": "pass (PV1 met)",
     "lane": "pass",
     "wrong-session": "conditions (PV3)",
     "yes-gates": "conditions (PV4)",
@@ -29,11 +29,6 @@
     "secrets": "pass"
   },
   "conditions": [
-    {
-      "id": "PV1",
-      "section": "1.2, 1.3",
-      "fix": "Its lane rests on Dinis's words in cl-8.programme-manager's session (~14:48Z 11 Dec), relayed by the start prompt (40de7ea), not typed in its own. Once Dinis confirms the lane in this session, quote his words with session and time in setup.json and role.md basis."
-    },
     {
       "id": "PV2",
       "section": "1.1",
@@ -74,7 +69,8 @@
   },
   "history": [
     "2026-12-11T15:20Z conditions PV1, PV2, PV3, PV4",
-    "2026-12-12T00:10Z re-check: role.md and setup.json unchanged since a2f3789; PV1 to PV4 all still open; result conditions"
+    "2026-12-12T00:10Z re-check: role.md and setup.json unchanged since a2f3789; PV1 to PV4 all still open; result conditions",
+    "2026-12-12T04:15Z PV1 met on Dinis's R1 in cl-8.maestro's session (event 0c683d0a); other conditions unchanged"
   ],
   "previous_rests_on": {
     "role_md": {
@@ -91,7 +87,13 @@
     "claude_md_commit": "e2afb83",
     "assumptions": "account-c/licence/abp/assumptions.md sections 1 to 3"
   },
-  "conditions_met": [],
+  "conditions_met": [
+    {
+      "condition": "PV1 Its lane rests on Dinis's words in cl-8.programme-manager's session (~14:48Z 11 Dec), relayed by the start prompt (40de7ea), not typed in its own. Once Dinis confirms the lane in this session, quote his words with session and time in setup.json and role.md basis.",
+      "met_by": "Dinis Cruz, 12 Dec 2026 04:05:00 UTC, in cl-8.maestro gen 15's session (event 0c683d0a), naming the agent: \"yes, I confirm the lanes of cl-8.programme.dev, cl-8.cloudflare.fetch, cl-8.cloudflare.broker and cl-8.cloudflare.geo as set up\" (Site__Agent__Maestro CLAUDE.md 8796780; .agent-setup.md 0.3, 1.3)",
+      "rechecked_at": "2026-12-12T04:15Z"
+    }
+  ],
   "recheck": {
     "area_commits_since_a2f3789": "b5f7c1c, c8f06fa, 5b77e9e, 5456742 and now.md/restart.md edits; role.md and setup.json unchanged (same sha256 as a2f3789)",
     "signatures": "6 of 6 own commits verified (a1c26d2, a2f3789, 5f84434, b5f7c1c, c8f06fa, 5456742) against site/keys/cl-8.programme.dev.json: exit 0, Good signature for cl-8.programme.dev@dinis; each has Agent and Claude-Session session_015gaHddYgPjLynyU1ku7kua",
