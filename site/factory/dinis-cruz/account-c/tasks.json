@@ -1,6 +1,6 @@
 {
  "about": "Tasks given to cl-3 (account C) from the control centre (cl-4.maestro). See control-centre.md. States: picked, routed, working, blocked, done.",
- "updated": "2026-12-12T02:27Z",
+ "updated": "2026-12-12T02:28Z",
  "tasks": [
   {
    "id": "T-001",
@@ -432,9 +432,9 @@
    "file": "site/factory/dinis-cruz/cl-8/outbox/2026-12-10__to-cl-3-maestro__cl-8-licence-reviewers-own-reviews.md",
    "asked": "2026-12-12T02:25Z",
    "picked": "2026-12-12T02:27Z",
-   "state": "routed",
+   "state": "done",
    "owner": "cl-3.abp (gen 7)",
-   "notes": "ABP re-check of cl-8.personal-assistant gen 1 (PA1 to PA3; Dinis gave R1 in its session 02:21Z)."
+   "notes": "ABP re-check of cl-8.personal-assistant gen 1 (PA1 to PA3; Dinis gave R1 in its session 02:21Z). Done 02:24Z (85f6862): PA1 met; PA2, PA3 open; a fresh review once its CRM vault is held."
   },
   {
    "id": "T-042",
