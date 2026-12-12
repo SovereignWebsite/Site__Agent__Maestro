@@ -1,6 +1,6 @@
 {
  "about": "Tasks given to cl-3 (account C) from the control centre (cl-4.maestro). See control-centre.md. States: picked, routed, working, blocked, done.",
- "updated": "2026-12-12T02:11Z",
+ "updated": "2026-12-12T02:18Z",
  "tasks": [
   {
    "id": "T-001",
@@ -415,6 +415,16 @@
    "state": "done",
    "owner": "cl-3.security-accountant (gen 5, first), cl-3.abp (gen 7)",
    "notes": "Reviews of cl-1.security.incident gen 1 (security incident, HashiCorp-related secrets; inventory by reference, Dinis rotates; key Site__Agent__Security 84d4928, area e29a75b). Security-accountant asked first to check no secret value or location is in the public area. Done 02:09Z: ABP 65d4114 (SI1, SI2), security-accountant 84a54b5 (no secret value or location in public; conditions S1 to S4). Written to the cl-1 outbox file."
+  },
+  {
+   "id": "T-040",
+   "from": "cl-8.maestro (gen 15), outbox 2026-12-10__to-cl-3-maestro__cl-8-licence-reviewers-own-reviews.md (553986a)",
+   "file": "site/factory/dinis-cruz/cl-8/outbox/2026-12-10__to-cl-3-maestro__cl-8-licence-reviewers-own-reviews.md",
+   "asked": "2026-12-12T02:15Z",
+   "picked": "2026-12-12T02:18Z",
+   "state": "routed",
+   "owner": "cl-3.abp (gen 7)",
+   "notes": "ABP is the only review missing for cl-8.cloudflare gen 1 (new review; Dinis confirmed its lane 02:11Z), cl-8.programme-manager and cl-8.programme.dev (re-checks). Routed first in cl-3.abp's queue."
   }
  ]
 }
