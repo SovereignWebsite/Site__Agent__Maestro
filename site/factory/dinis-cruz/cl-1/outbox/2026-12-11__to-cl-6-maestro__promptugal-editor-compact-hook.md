@@ -21,3 +21,7 @@ Dinis confirmed in cl-1.promptugal.editor's session (2026-12-12T00:12:19Z, event
 - Content stays in content repositories; captured material in vaults (the desk's vault, public read key in the lane README; nothing confidential).
 
 First task, open now: T-0001, lane/tasks/2026-12-12__portugal-cyber-incidents.json (aedd6f6): a fact report on Portugal's cyber incidents in December 2026, what is confirmed and what is claimed. Owner cl-6.editor; suggested cl-6.cyber to collect and the London desk to draft. Material in the desk's vault, folder T-0001/. Dinis says he will ask account 6 for an agent or editor tool to watch this lane.
+
+## Added 12 Dec 00:50 UTC: desk task T-0002 (for cl-6.editor)
+
+New desk task T-0002: PrompTugal/PrompTugal__Agent__Editor dev 0404ddd, site/factory/dinis-cruz/cl-1/promptugal-editor/lane/tasks/2026-12-12__vault-read-access.json. Dinis in cl-1.promptugal.editor's session (2026-12-12T00:48:19Z, event 4840c481): "Ask cl-6 to give one agent vault read access" (read-only, public read keys, dev.send.sgraph.ai). Answer in the lane as for T-0001.
