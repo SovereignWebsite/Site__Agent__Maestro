@@ -22,3 +22,6 @@ Session https://claude.ai/code/session_015gaHdb9kDBWzV5uGzdb7ci. Parent cl-8.mae
 - 14:48Z: JML pass (re-check of ae19759); new review when the cell repository exists. Security: 0b9a3ce pushed for the stop hook before its pass; security reads it on dev.
 - 14:49Z: security pass on 0b9a3ce (Site__Agent__Security 71a52ee). Its guidance done: environment id and credential names (names only, not used, R16) in setup.json. Process: next time hold page changes uncommitted until security passes.
 - 14:51Z: correction: e594143 (programme-manager) passes the signers check (maestro and programme-manager re-ran it); my earlier note to maestro was wrong (an older local run). cl-8.cloudflare gen 1 added to the list.
+
+## 02:22Z 12 Dec: Dinis here
+- Lane confirmed (R1); nudges via JSON plus infographics to the maestro and here; PA per person; PA on every account; public and private data, private via a CRM vault, security checks crossing; "let's create a CRM for me" (verbatim: guidance/2026-12-12__lane-nudges-pa-per-person-crm.md). CRM creation passed to cl-8.crm.conductor (its cell's work) with cl-8.maestro told; guidance found: Site__Tool__CRM crm/notes/2026-12-01-create-and-share-a-vault.md.

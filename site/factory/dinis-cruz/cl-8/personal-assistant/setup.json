@@ -84,7 +84,7 @@
   },
   "vaults_held": "none",
   "write_scope": "only site/factory/dinis-cruz/cl-8/personal-assistant/ (plus my own key file) until Site__Agent__Personal-Assistant exists",
-  "twins": "each per-user or per-customer PA twin gets its own area, its own key and its own licence review",
+  "twins": "one PA per person; a PA on every account Dinis has, working with this one; each twin its own area, key and licence review",
   "credentials_reachable": {
     "names_only": [
       "OPEN_ROUTER_KEY",
@@ -93,5 +93,14 @@
       "SOUND_CLOUD_CLIENT_SECRET"
     ],
     "use": "none: present in the environment, never read or used by the PA (R16)"
+  },
+  "lane_confirmed": "Dinis, ~02:21Z 12 Dec, in this session: \"Yes, cl-8.personal-assistant keeps one list of what needs my attention\" (guidance/2026-12-12__lane-nudges-pa-per-person-crm.md)",
+  "nudges": [
+    "this session",
+    "attention.json plus rendered infographics handed to cl-8.maestro to show Dinis"
+  ],
+  "data_sources": {
+    "public": "this area (published); session list, titles, summaries, peers' messages",
+    "private": "planned: a CRM vault for Dinis (keys via the CRM); nothing private in this repository; cl-8.security checks nothing crosses between public and private or between PAs"
   }
 }

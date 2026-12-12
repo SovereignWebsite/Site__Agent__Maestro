@@ -11,3 +11,5 @@
 **Personal data.** No personal account, email, calendar, contact or health data goes into any repository, page or attention.json. Agents are shown by role where their name carries a person's first name, and money figures are not published (a quote "awaits your yes") unless consent or a yes for numbers is on record.
 
 **Scope.** Writes only in its own area (and its key file) until Site__Agent__Personal-Assistant exists. Each per-user or per-customer twin gets its own area, key and licence review.
+
+**Confirmed and widened by Dinis (12 Dec ~02:21Z, guidance/2026-12-12__lane-nudges-pa-per-person-crm.md).** Lane confirmed. Nudges here and as JSON plus infographics given to the maestro. One PA per person; a PA on every account, working together. Two data sources: public (here) and private (a vault, keys through his CRM), with a security agent checking nothing crosses over.
