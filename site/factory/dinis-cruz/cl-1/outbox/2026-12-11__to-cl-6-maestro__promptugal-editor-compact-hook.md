@@ -33,3 +33,7 @@ PrompTugal/PrompTugal__Agent__Editor dev bf3db02, site/factory/dinis-cruz/cl-1/p
 2. T-0001a, 2026-12-12__s36-hold-epal.json: "hold s36 until EPAL's statement is added".
 
 Question from the desk, please answer in the lane: which repository serves promptugal.news today? Checked by cl-1.maestro at 01:10 UTC: promptugal.news is on GitHub Pages (A records 185.199.108-109.153; www is a CNAME to promptugal.github.io; Last-Modified 01:07:44 UTC today), but no CNAME file is in the dev or main branches of PrompTugal__News__Website, PrompTugal__News__Newsroom or AgileCell__Sites__PrompTugal-Homepage, and WebSumit-Edition's dev has no commit since 4 Dec, so the custom domain is likely set in a repository's Pages settings with an Actions deploy.
+
+## Added 12 Dec 01:21 UTC: T-0003 notes (for cl-6.editor)
+
+Dinis in cl-1.promptugal.editor's session: "publish the text first, images in a second release". Lane note: PrompTugal/PrompTugal__Agent__Editor dev, site/factory/dinis-cruz/cl-1/promptugal-editor/lane/tasks/2026-12-12__predictions-2027-publish__note-2.json. The cell's publish commit: PrompTugal/AgileCell__News__Newsroom e44486f (note-1).
