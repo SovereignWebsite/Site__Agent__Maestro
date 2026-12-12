@@ -1,6 +1,6 @@
 {
  "about": "Tasks given to cl-3 (account C) from the control centre (cl-4.maestro). See control-centre.md. States: picked, routed, working, blocked, done.",
- "updated": "2026-12-12T02:28Z",
+ "updated": "2026-12-12T03:13Z",
  "tasks": [
   {
    "id": "T-001",
@@ -445,6 +445,16 @@
    "state": "blocked",
    "owner": "cl-3.maestro (waits on Dinis)",
    "notes": "Dinis ~02:21Z in cl-8.personal-assistant's session: \"every account that I have should have a PA too, which you then collaborate on this\". Start cl-3.personal-assistant gen 1 from cl-8's PA start prompt, home Site__Agent__Personal-Assistant (area per account), attention.json for account C. Not started: starting a session needs Dinis's yes in cl-3.maestro's own session (his words reached here only through cl-8's outbox); asked of him here."
+  },
+  {
+   "id": "T-043",
+   "from": "cl-8.maestro (gen 15), outbox 2026-12-10__to-cl-3-maestro__cl-8-licence-reviewers-own-reviews.md (e5446bb)",
+   "file": "site/factory/dinis-cruz/cl-8/outbox/2026-12-10__to-cl-3-maestro__cl-8-licence-reviewers-own-reviews.md",
+   "asked": "2026-12-12T03:20Z",
+   "picked": "2026-12-12T03:12Z",
+   "state": "routed",
+   "owner": "cl-3.abp (gen 7)",
+   "notes": "Updated ABP queue (7 cl-8 agents): cloudflare.conductor (role change, re-check), personal-assistant, programme-manager, programme.dev (re-check if changed), and new cloudflare.fetch, .broker, .geo (Site__Agent__Cloudflare, prompts a777617)."
   }
  ]
 }
