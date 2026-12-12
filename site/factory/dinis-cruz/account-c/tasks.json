@@ -1,6 +1,6 @@
 {
  "about": "Tasks given to cl-3 (account C) from the control centre (cl-4.maestro). See control-centre.md. States: picked, routed, working, blocked, done.",
- "updated": "2026-12-12T03:24Z",
+ "updated": "2026-12-12T04:10Z",
  "tasks": [
   {
    "id": "T-001",
@@ -455,6 +455,16 @@
    "state": "done",
    "owner": "cl-3.abp (gen 7)",
    "notes": "Updated ABP queue (7 cl-8 agents): cloudflare.conductor (role change, re-check), personal-assistant, programme-manager, programme.dev (re-check if changed), and new cloudflare.fetch, .broker, .geo (Site__Agent__Cloudflare, prompts a777617). Done 03:22Z (59402c8): all conditions; three unchanged. Written to the cl-8 outbox file."
+  },
+  {
+   "id": "T-044",
+   "from": "CLAUDE.md 8796780 (cl-8.maestro gen 15)",
+   "file": "CLAUDE.md",
+   "asked": "2026-12-12T04:05Z",
+   "picked": "2026-12-12T04:10Z",
+   "state": "routed",
+   "owner": "cl-3.abp (gen 7), cl-3.licence-to-operate (gen 2)",
+   "notes": "Dinis 04:05:00Z in cl-8.maestro's session (event 0c683d0a): R1 (lane confirmation) may be given in the account maestro's session, naming each agent; confirms lanes of cl-8.programme.dev, cloudflare.fetch, .broker, .geo. cl-3.abp to update 1.3 and re-mark PV1, CFF1, CFB1, CFG1; issuer told. For account C: Dinis may now confirm account C agents' lanes (e.g. services.video-analysis VA1) in cl-3.maestro's session."
   }
  ]
 }
