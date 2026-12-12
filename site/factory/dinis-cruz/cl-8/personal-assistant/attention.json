@@ -2,7 +2,7 @@
   "schema": "pa.attention/0.1",
   "owner": "Dinis Cruz",
   "by": "cl-8.personal-assistant@dinis (gen 1)",
-  "updated": "2026-12-12T01:36Z",
+  "updated": "2026-12-12T01:43Z",
   "source": "session list (sessions created since 4 Dec 13:26Z; older ones not read), titles and turn summaries; cl-8.maestro gen 15's last messages; programme-manager/now.md",
   "note": "Summaries are the agents' own words, not checked at source. Each line is typed in the linked session.",
   "needs_dinis": [
@@ -271,6 +271,13 @@
       "session": "https://claude.ai/code/session_015gaHdeYJ6vYjgpyr4AroZh",
       "ask": "Yes to start the proposed Portuguese traditional music map (F-0037), from your ask at 01:34:37Z; plan and quote in Site__Agent__Conductor be8c1a8 (brief-portuguese-music.md); no paid tools, a quote awaits your yes.",
       "note": ""
+    },
+    {
+      "since": "2026-12-12T01:43Z",
+      "agent": "cl-8.services.conductor (gen 5)",
+      "session": "https://claude.ai/code/session_015gaHdeYJ6vYjgpyr4AroZh",
+      "ask": "Yes to start \"Portugal by region\" (proposed F-0038), from your words in cl-8.suno's session at 01:37:36Z: a new agent researches each town's style and story and publishes cl-8.suno's songs on a page. Plan and quote in Site__Agent__Conductor b18f738 (brief-portugal-by-region.md); a quote awaits your yes.",
+      "note": "also needs two repositories from infra"
     }
   ],
   "ready_to_look_at": [
