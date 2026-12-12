@@ -2764,13 +2764,13 @@
    "gen": 2,
    "parent": "session_01Kw9UwBsdDeXEA9j8XrNntv (cl-2.aws.conductor gen 2)",
    "started_at": "2026-12-07T15:20Z",
-   "status": "running",
-   "bucket": "working",
-   "updated": "2026-12-07T15:26Z",
+   "status": "archived",
+   "bucket": "completed",
+   "updated": "2026-12-12T22:41Z",
    "repositories": [
     "SovereignWebsite/site__agent__aws"
    ],
-   "marks": "🟢"
+   "marks": "⚫"
   },
   {
    "id": "session_01Kw9UwFMqgmTgUJ4fKx3iPA",
@@ -2891,13 +2891,14 @@
    "gen": 3,
    "parent": "session_01Kw9UwDes48qdb4264DkdMb (b.maestro gen 11)",
    "started_at": "2026-12-07T22:21Z",
-   "status": "running",
-   "bucket": "working",
-   "updated": "2026-12-12T22:39Z",
+   "status": "archived",
+   "bucket": "completed",
+   "updated": "2026-12-12T22:42Z",
    "repositories": [
     "SovereignWebsite/site__agent__conductor"
    ],
-   "marks": "♻️"
+   "marks": "⚫",
+   "closing": "~600k tokens, ~42.28 USD"
   },
   {
    "id": "session_01Kw9UwDTQjbXcQFeQvFds7t",
@@ -4168,6 +4169,20 @@
     "SovereignWebsite/agilecell__platform__aws"
    ],
    "marks": "🟣"
+  },
+  {
+   "id": "session_01Kw9UwEibZy8zL89RsK8edx",
+   "agent": "cl-2.aws.iam@dinis",
+   "gen": 3,
+   "parent": "session_01Kw9UwFPi3RGJ1XdweZ34Uw (cl-2.aws.conductor gen 3; now under gen 4)",
+   "started_at": "2026-12-12T22:3xZ",
+   "status": "running",
+   "bucket": "working",
+   "updated": "2026-12-12T22:41Z",
+   "repositories": [
+    "SovereignWebsite/site__agent__aws"
+   ],
+   "marks": "🟢"
   }
  ],
  "scheduled_tasks": [
