@@ -1459,7 +1459,15 @@
       "title": "cl-8.services.conductor@dinis (gen 5)",
       "agent": "cl-8.services.conductor@dinis",
       "generation": 5,
-      "status": "started 18:59Z 10 Dec by cl-8.maestro gen 14 (prompt 3b2d1b0); gen 4 archived after vouch 5bf4051"
+      "status": "started 18:59Z 10 Dec by cl-8.maestro gen 14 (prompt 3b2d1b0); gen 4 archived after vouch 5bf4051; at 648,983 tokens 19:23Z 12 Dec asked for gen 6; gen 6 started, to archive after vouch"
+    },
+    {
+      "id": "session_015gaHdecnEWuXborQ9sFDVa",
+      "url": "https://claude.ai/code/session_015gaHdecnEWuXborQ9sFDVa",
+      "title": "cl-8.services.conductor@dinis (gen 6)",
+      "agent": "cl-8.services.conductor@dinis",
+      "generation": 6,
+      "status": "started 19:24Z 12 Dec by cl-8.maestro gen 15 (prompt a4054b6); own licence round asked of the issuer"
     },
     {
       "id": "session_015gaHdaQtFk6pL6CqHCGeWd",
