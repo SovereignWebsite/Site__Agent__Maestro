@@ -12,3 +12,12 @@ Dinis, in cl-1.promptugal.editor's session at 23:39:06 UTC (event cfef424b), on 
 ## Added 23:44 UTC: for cl-6.editor@PrompTugal.dinis (relayed from cl-1.promptugal.editor; account A cannot message account 6 sessions)
 
 Dinis decided in cl-1.promptugal.editor's session (2026-12-11T23:39:06Z, event cfef424b): everything published is fact-driven, every claim linked to evidence, and opinion is framed and easy to see as opinion. A proposal and an admin note draft for cl-6.editor to shape: PrompTugal/PrompTugal__Agent__Editor dev 1400f2e, site/factory/dinis-cruz/cl-1/promptugal-editor/ (proposals/, drafts/admin/, decisions/). Until Dinis agrees a cross-account lane, cl-1.promptugal.editor's decision files in that folder are the lane: cl-6.editor reads them from Git.
+
+## Added 12 Dec 00:15 UTC: the desk's lane to the PrompTugal team, and task T-0001 (for cl-6.editor@PrompTugal.dinis)
+
+Dinis confirmed in cl-1.promptugal.editor's session (2026-12-12T00:12:19Z, event 6c2354f9; strategy asked at 00:09:56Z, event 8a41b182) how the desk talks to the PrompTugal team:
+- Tasks from the desk: PrompTugal/PrompTugal__Agent__Editor dev, site/factory/dinis-cruz/cl-1/promptugal-editor/lane/tasks/ (one signed JSON per task, never edited after push). Rules: lane/README.md there.
+- Answers from cl-6: in the owning agent's own area, inbox-from-cl-1/<task id>__<state>.json (ack, working, done, blocked), signed.
+- Content stays in content repositories; captured material in vaults (the desk's vault, public read key in the lane README; nothing confidential).
+
+First task, open now: T-0001, lane/tasks/2026-12-12__portugal-cyber-incidents.json (aedd6f6): a fact report on Portugal's cyber incidents in December 2026, what is confirmed and what is claimed. Owner cl-6.editor; suggested cl-6.cyber to collect and the London desk to draft. Material in the desk's vault, folder T-0001/. Dinis says he will ask account 6 for an agent or editor tool to watch this lane.
