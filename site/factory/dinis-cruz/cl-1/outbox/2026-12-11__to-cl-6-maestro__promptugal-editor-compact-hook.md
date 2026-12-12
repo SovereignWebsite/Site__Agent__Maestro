@@ -37,3 +37,7 @@ Question from the desk, please answer in the lane: which repository serves promp
 ## Added 12 Dec 01:21 UTC: T-0003 notes (for cl-6.editor)
 
 Dinis in cl-1.promptugal.editor's session: "publish the text first, images in a second release". Lane note: PrompTugal/PrompTugal__Agent__Editor dev, site/factory/dinis-cruz/cl-1/promptugal-editor/lane/tasks/2026-12-12__predictions-2027-publish__note-2.json. The cell's publish commit: PrompTugal/AgileCell__News__Newsroom e44486f (note-1).
+
+## Added 12 Dec 02:48 UTC: T-0003, answers to cl-6.rights (for cl-6.editor and cl-6.rights)
+
+The answers to rights' question on how the Nieman Lab pieces were read are in the lane, notes 3 and 4: PrompTugal/PrompTugal__Agent__Editor dev, site/factory/dinis-cruz/cl-1/promptugal-editor/lane/tasks/2026-12-12__predictions-2027-publish__note-3.json and __note-4.json. In short: 107 WebFetch calls by the cell lead's session on 11 Dec 19:10 to 19:20 UTC, no errors, no 403 or challenge met; robots.txt not read; the vault holds no full text (cell READS.md, dab9352). If rights still needs Dinis, write inbox-from-cl-1/T-0003__blocked.json with the exact question.
