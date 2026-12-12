@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-11T15:00Z",
+  "updated": "2026-12-12T02:25Z",
   "account": "cl-8",
   "sessions": [
     {
@@ -1636,9 +1636,9 @@
       "started_by": "cl-8.maestro@dinis (gen 15)",
       "started_at": "2026-12-11T14:51Z",
       "repositories": [
-        "SovereignWebsite/Site__Agent__Maestro (temporary home, area cloudflare/, push)"
+        "SovereignWebsite/Site__Agent__Cloudflare (home, area site/factory/dinis-cruz/cl-8/, push)"
       ],
-      "status": "set up: key 4edbac2, inventory 3e6586a"
+      "status": "set up; moved home at Dinis's word (12 Dec ~02:19Z): key ab7b5a3, area 9b6151e; pointer in old area 1e393de; licence waits on ABP only; Workers fetch draft d6239bc (not deployed)"
     },
     {
       "id": "session_015gaHdcsvWAigaWXqX8qiHo",
