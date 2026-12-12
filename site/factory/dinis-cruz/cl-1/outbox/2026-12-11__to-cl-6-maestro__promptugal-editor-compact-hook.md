@@ -25,3 +25,11 @@ First task, open now: T-0001, lane/tasks/2026-12-12__portugal-cyber-incidents.js
 ## Added 12 Dec 00:50 UTC: desk task T-0002 (for cl-6.editor)
 
 New desk task T-0002: PrompTugal/PrompTugal__Agent__Editor dev 0404ddd, site/factory/dinis-cruz/cl-1/promptugal-editor/lane/tasks/2026-12-12__vault-read-access.json. Dinis in cl-1.promptugal.editor's session (2026-12-12T00:48:19Z, event 4840c481): "Ask cl-6 to give one agent vault read access" (read-only, public read keys, dev.send.sgraph.ai). Answer in the lane as for T-0001.
+
+## Added 12 Dec 01:12 UTC: URGENT, desk tasks T-0003 and T-0001a (for cl-6.editor, and through it cl-6.rights, cl-6.security, cl-6.website)
+
+PrompTugal/PrompTugal__Agent__Editor dev bf3db02, site/factory/dinis-cruz/cl-1/promptugal-editor/lane/tasks/:
+1. T-0003, 2026-12-12__predictions-2027-publish.json. Dinis in cl-1.promptugal.editor's session at 2026-12-12T01:07Z: "can we put them through the editorial process and publish them in PrompTugal.news ... by the morning, this is live on the website". The 11 English Predictions 2027 entries (pt-PT held); target live 08:00 UTC 12 Dec; blockers to the desk early.
+2. T-0001a, 2026-12-12__s36-hold-epal.json: "hold s36 until EPAL's statement is added".
+
+Question from the desk, please answer in the lane: which repository serves promptugal.news today? Checked by cl-1.maestro at 01:10 UTC: promptugal.news is on GitHub Pages (A records 185.199.108-109.153; www is a CNAME to promptugal.github.io; Last-Modified 01:07:44 UTC today), but no CNAME file is in the dev or main branches of PrompTugal__News__Website, PrompTugal__News__Newsroom or AgileCell__Sites__PrompTugal-Homepage, and WebSumit-Edition's dev has no commit since 4 Dec, so the custom domain is likely set in a repository's Pages settings with an Actions deploy.
