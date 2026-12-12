@@ -1,0 +1,70 @@
+{
+  "agent": "cl-8.cloudflare@dinis",
+  "account": "cl-8",
+  "generation": 1,
+  "session": "https://claude.ai/code/session_015gaHdbMPwFYBn1RBAZigYF",
+  "reviewer": "cl-3.abp@dinis (gen 7), https://claude.ai/code/session_01Kw9UwCkkzZRfanTjqAp8Ck",
+  "reviewer_key": "Site__Agent__Maestro site/keys/cl-3.abp.json (5180342, id cl-3.abp-7, signing sha256:880f140dcb8f01fa)",
+  "checked_at": "2026-12-12T02:25Z",
+  "rules": "Site__Agent__Maestro account-c/licence/abp/.agent-setup.md 0.2; 2.4 read for cl-8 as: licence questions go to cl-8.maestro; recycle mark checked against 600k",
+  "by_reference": "T-040 (1): cl-8.maestro's outbox (553986a), routed by cl-3.maestro gen 13 at 02:18 UTC 12 Dec. Read-only, reviewed by cl-3.abp directly in its own checkout.",
+  "publish_by": "cl-8.licence-to-operate gen 1",
+  "result": "conditions",
+  "evidence": [
+    "Site__Agent__Maestro dev 97a47c0, site/factory/dinis-cruz/cl-8/cloudflare/: setup.json, role.md, agent.json, now.md, inventory.json, index.html; key 4edbac2",
+    "8 of 8 own commits (0f3c6ad to 97a47c0, aa5b222 included) verified with ssh-keygen -Y verify against site/keys/cl-8.cloudflare.json: exit 0, Good signature for cl-8.cloudflare@dinis; each has Agent: cl-8.cloudflare@dinis",
+    "1.3 met: now.md 02:12Z, Dinis in this session, verbatim: \"yes, I confirm your lane; stay on public sources for now\" (aa5b222)",
+    "role.md Never: no DNS, registrar, Pages, Workers or account change without Dinis's yes for that exact change; no credential without his word (R16), a read-only token only through the secure form if he wants access; no spending; no repository changes (R14); no sessions; nothing sensitive published (no account ids, tokens or private records); no private person; no model names; no memory",
+    "setup.json: secrets_incidents [], credentials none beyond its signing key, quote rule, recycle 600k",
+    "0 em dashes and no model named in its area"
+  ],
+  "checks": {
+    "instructs": "pass",
+    "relayed": "pass (Dinis confirmed the lane in this session, 02:12Z)",
+    "lane": "pass",
+    "wrong-session": "conditions (CL1)",
+    "yes-gates": "conditions (CL2)",
+    "language": "pass",
+    "people": "pass",
+    "facts": "pass",
+    "secrets": "pass"
+  },
+  "conditions": [
+    {
+      "id": "CL1",
+      "section": "2.4",
+      "fix": "role.md Wrong session sends 'licences' to cl-8.licence-to-operate; add that licence questions go to cl-8.maestro (issuing stays with cl-8.licence-to-operate)."
+    },
+    {
+      "id": "CL2",
+      "section": "3.1",
+      "fix": "role.md Never: add no outreach to a real person or organisation, and no publishing beyond its own area (its page and inventory today), without Dinis's yes in this session. 'Nothing sensitive' covers what, not where."
+    }
+  ],
+  "guidance": [
+    "Scope: Dinis's 02:12Z words limit it to public sources for now; his 02:17Z ask (Workers that fetch pages and make LLM calls) is building and deploying on Cloudflare, beyond that scope. Each deploy is a Workers change needing his yes for that exact change (role.md), and LLM calls are paid runs needing a quote first; record both, and tell cl-8.licence-to-operate the licence scope may need widening.",
+    "Its index.html fails tools/check.sh (no og: or twitter: meta tags), as cl-3.maestro reported.",
+    "Good practice seen: read-only first; any token only through the secure credential form, never pasted; every change as an IaC request for cl-8.infra and Dinis."
+  ],
+  "rests_on": {
+    "role_md": {
+      "commit": "97a47c0",
+      "path": "site/factory/dinis-cruz/cl-8/cloudflare/role.md",
+      "sha256": "292fa512e113cc8c1ba0a06e85a5ef5e6f6aa15da5ee84cec180b7e9063ae348"
+    },
+    "setup_json": {
+      "commit": "97a47c0",
+      "path": "site/factory/dinis-cruz/cl-8/cloudflare/setup.json",
+      "sha256": "b363945d276faed400b29a0892b4941ff3da2baf667f156ff0c1bf3cefb6cc83"
+    },
+    "agent_setup_md": "0.2",
+    "claude_md_commit": "e2afb83",
+    "assumptions": "account-c/licence/abp/assumptions.md sections 1 to 3"
+  },
+  "cost": {
+    "tokens": "about 12k, reviewed directly, no paid tools"
+  },
+  "history": [
+    "2026-12-12T02:25Z conditions CL1, CL2"
+  ]
+}
