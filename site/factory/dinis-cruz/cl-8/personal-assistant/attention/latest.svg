@@ -1,0 +1,70 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="912" viewBox="0 0 1000 912" font-family="system-ui,Segoe UI,Helvetica,Arial,sans-serif">
+<rect width="100%" height="100%" fill="#ffffff"/>
+<text x="32" y="48" font-size="28" font-weight="700" fill="#1a1a1a">What needs Dinis (cl-8)</text>
+<text x="32" y="78" font-size="16" fill="#555">38 asks waiting · updated 2026-12-12T02:23Z · cl-8.personal-assistant</text>
+<text x="32" y="118" font-size="18" font-weight="600" fill="#1f5fbf">Oldest first</text>
+<rect x="32" y="140" width="936" height="50" rx="8" fill="#f2f5fa"/>
+<text x="48" y="161" font-size="15" font-weight="600" fill="#1a1a1a">1. cl-8.abp (gen 2) <tspan fill="#777" font-weight="400">· since 12-05 11:51Z</tspan></text>
+<text x="48" y="180" font-size="13" fill="#333">Answer abp-e3f9ff7 (a or b), decide the four incident proposals, merge work/cl-8.factory-key-gen6.</text>
+<rect x="32" y="198" width="936" height="50" rx="8" fill="#f2f5fa"/>
+<text x="48" y="219" font-size="15" font-weight="600" fill="#1a1a1a">2. cl-8.services.audiogenius (gen 1) <tspan fill="#777" font-weight="400">· since 12-05 11:54Z</tspan></text>
+<text x="48" y="238" font-size="13" fill="#333">Music pick, free-trial line, founder card, reel length and where to post, newsroom card, portrait only o…</text>
+<rect x="32" y="256" width="936" height="50" rx="8" fill="#f2f5fa"/>
+<text x="48" y="277" font-size="15" font-weight="600" fill="#1a1a1a">3. cl-8.aws.lambda (gen 4) <tspan fill="#777" font-weight="400">· since 12-05 12:27Z</tspan></text>
+<text x="48" y="296" font-size="13" fill="#333">Your answers on api.send.sgit.ai and the packaging choice.</text>
+<rect x="32" y="314" width="936" height="50" rx="8" fill="#f2f5fa"/>
+<text x="48" y="335" font-size="15" font-weight="600" fill="#1a1a1a">4. cl-8.aws.iam (gen 10) <tspan fill="#777" font-weight="400">· since 12-05 12:30Z</tspan></text>
+<text x="48" y="354" font-size="13" fill="#333">Grant push to Site__Platform__AWS (dev only) for security&#x27;s checks V1 to V5, and review e188f9b..05242ec.</text>
+<rect x="32" y="372" width="936" height="50" rx="8" fill="#f2f5fa"/>
+<text x="48" y="393" font-size="15" font-weight="600" fill="#1a1a1a">5. cl-8.services.visualisation (gen 2) <tspan fill="#777" font-weight="400">· since 12-05 13:01Z</tspan></text>
+<text x="48" y="412" font-size="13" fill="#333">Your own name: shown, or stay &quot;Person A&quot;?</text>
+<rect x="32" y="430" width="936" height="50" rx="8" fill="#f2f5fa"/>
+<text x="48" y="451" font-size="15" font-weight="600" fill="#1a1a1a">6. cl-8.sites.conductor (gen 2) <tspan fill="#777" font-weight="400">· since 12-05 14:45Z</tspan></text>
+<text x="48" y="470" font-size="13" fill="#333">Your answers to its eight sovereignwebsite.ai questions.</text>
+<rect x="32" y="488" width="936" height="50" rx="8" fill="#f2f5fa"/>
+<text x="48" y="509" font-size="15" font-weight="600" fill="#1a1a1a">7. cl-8.abp (gen 3) <tspan fill="#777" font-weight="400">· since 12-10 15:18Z</tspan></text>
+<text x="48" y="528" font-size="13" fill="#333">Take on the reviews as cl-8.abp with a key; which repositories it may read; may it reply to other sessio…</text>
+<rect x="32" y="546" width="936" height="50" rx="8" fill="#f2f5fa"/>
+<text x="48" y="567" font-size="15" font-weight="600" fill="#1a1a1a">8. cl-8.crm.ios (gen 1) <tspan fill="#777" font-weight="400">· since 12-10 19:11Z</tspan></text>
+<text x="48" y="586" font-size="13" fill="#333">Which CRM app build is current: new end date for the pin, or change the test so it no longer fails a bui…</text>
+<text x="32" y="624" font-size="18" font-weight="600" fill="#1f5fbf">By area</text>
+<text x="32" y="658" font-size="14" fill="#1a1a1a">crm</text>
+<rect x="192" y="645" width="260" height="18" rx="4" fill="#1f5fbf"/>
+<text x="460" y="659" font-size="13" fill="#333">13</text>
+<text x="512" y="658" font-size="14" fill="#1a1a1a">services</text>
+<rect x="672" y="645" width="120" height="18" rx="4" fill="#1f5fbf"/>
+<text x="800" y="659" font-size="13" fill="#333">6</text>
+<text x="32" y="692" font-size="14" fill="#1a1a1a">aws</text>
+<rect x="192" y="679" width="60" height="18" rx="4" fill="#1f5fbf"/>
+<text x="260" y="693" font-size="13" fill="#333">3</text>
+<text x="512" y="692" font-size="14" fill="#1a1a1a">padel</text>
+<rect x="672" y="679" width="60" height="18" rx="4" fill="#1f5fbf"/>
+<text x="740" y="693" font-size="13" fill="#333">3</text>
+<text x="32" y="726" font-size="14" fill="#1a1a1a">maestro</text>
+<rect x="192" y="713" width="60" height="18" rx="4" fill="#1f5fbf"/>
+<text x="260" y="727" font-size="13" fill="#333">3</text>
+<text x="512" y="726" font-size="14" fill="#1a1a1a">abp</text>
+<rect x="672" y="713" width="40" height="18" rx="4" fill="#1f5fbf"/>
+<text x="720" y="727" font-size="13" fill="#333">2</text>
+<text x="32" y="760" font-size="14" fill="#1a1a1a">infra</text>
+<rect x="192" y="747" width="40" height="18" rx="4" fill="#1f5fbf"/>
+<text x="240" y="761" font-size="13" fill="#333">2</text>
+<text x="512" y="760" font-size="14" fill="#1a1a1a">sites</text>
+<rect x="672" y="747" width="20" height="18" rx="4" fill="#1f5fbf"/>
+<text x="700" y="761" font-size="13" fill="#333">1</text>
+<text x="32" y="794" font-size="14" fill="#1a1a1a">higgsfield</text>
+<rect x="192" y="781" width="20" height="18" rx="4" fill="#1f5fbf"/>
+<text x="220" y="795" font-size="13" fill="#333">1</text>
+<text x="512" y="794" font-size="14" fill="#1a1a1a">send</text>
+<rect x="672" y="781" width="20" height="18" rx="4" fill="#1f5fbf"/>
+<text x="700" y="795" font-size="13" fill="#333">1</text>
+<text x="32" y="828" font-size="14" fill="#1a1a1a">accountant</text>
+<rect x="192" y="815" width="20" height="18" rx="4" fill="#1f5fbf"/>
+<text x="220" y="829" font-size="13" fill="#333">1</text>
+<text x="512" y="828" font-size="14" fill="#1a1a1a">soundcloud</text>
+<rect x="672" y="815" width="20" height="18" rx="4" fill="#1f5fbf"/>
+<text x="700" y="829" font-size="13" fill="#333">1</text>
+<text x="32" y="862" font-size="14" fill="#1a1a1a">cloudflare</text>
+<rect x="192" y="849" width="20" height="18" rx="4" fill="#1f5fbf"/>
+<text x="220" y="863" font-size="13" fill="#333">1</text>
+</svg>
