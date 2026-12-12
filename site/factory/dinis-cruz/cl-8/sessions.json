@@ -1459,7 +1459,7 @@
       "title": "cl-8.services.conductor@dinis (gen 5)",
       "agent": "cl-8.services.conductor@dinis",
       "generation": 5,
-      "status": "started 18:59Z 10 Dec by cl-8.maestro gen 14 (prompt 3b2d1b0); gen 4 archived after vouch 5bf4051; at 648,983 tokens 19:23Z 12 Dec asked for gen 6; gen 6 started, to archive after vouch"
+      "status": "started 18:59Z 10 Dec by cl-8.maestro gen 14 (prompt 3b2d1b0); gen 4 archived after vouch 5bf4051; at 648,983 tokens 19:23Z 12 Dec asked for gen 6; gen 6 started; archived 19:26Z after vouch 1dac639"
     },
     {
       "id": "session_015gaHdecnEWuXborQ9sFDVa",
