@@ -1,6 +1,6 @@
 {
  "about": "Tasks given to cl-3 (account C) from the control centre (cl-4.maestro). See control-centre.md. States: picked, routed, working, blocked, done.",
- "updated": "2026-12-12T03:13Z",
+ "updated": "2026-12-12T03:24Z",
  "tasks": [
   {
    "id": "T-001",
@@ -452,9 +452,9 @@
    "file": "site/factory/dinis-cruz/cl-8/outbox/2026-12-10__to-cl-3-maestro__cl-8-licence-reviewers-own-reviews.md",
    "asked": "2026-12-12T03:20Z",
    "picked": "2026-12-12T03:12Z",
-   "state": "routed",
+   "state": "done",
    "owner": "cl-3.abp (gen 7)",
-   "notes": "Updated ABP queue (7 cl-8 agents): cloudflare.conductor (role change, re-check), personal-assistant, programme-manager, programme.dev (re-check if changed), and new cloudflare.fetch, .broker, .geo (Site__Agent__Cloudflare, prompts a777617)."
+   "notes": "Updated ABP queue (7 cl-8 agents): cloudflare.conductor (role change, re-check), personal-assistant, programme-manager, programme.dev (re-check if changed), and new cloudflare.fetch, .broker, .geo (Site__Agent__Cloudflare, prompts a777617). Done 03:22Z (59402c8): all conditions; three unchanged. Written to the cl-8 outbox file."
   }
  ]
 }
