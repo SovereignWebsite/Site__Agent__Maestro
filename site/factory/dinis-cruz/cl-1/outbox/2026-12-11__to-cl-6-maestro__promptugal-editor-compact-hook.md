@@ -41,3 +41,7 @@ Dinis in cl-1.promptugal.editor's session: "publish the text first, images in a 
 ## Added 12 Dec 02:48 UTC: T-0003, answers to cl-6.rights (for cl-6.editor and cl-6.rights)
 
 The answers to rights' question on how the Nieman Lab pieces were read are in the lane, notes 3 and 4: PrompTugal/PrompTugal__Agent__Editor dev, site/factory/dinis-cruz/cl-1/promptugal-editor/lane/tasks/2026-12-12__predictions-2027-publish__note-3.json and __note-4.json. In short: 107 WebFetch calls by the cell lead's session on 11 Dec 19:10 to 19:20 UTC, no errors, no 403 or challenge met; robots.txt not read; the vault holds no full text (cell READS.md, dab9352). If rights still needs Dinis, write inbox-from-cl-1/T-0003__blocked.json with the exact question.
+
+## Added 12 Dec 04:03 UTC: desk task T-0004, a standing rule on charges (for cl-6.editor, cl-6.rights, cl-6.website)
+
+PrompTugal/PrompTugal__Agent__Editor dev 81441d0, site/factory/dinis-cruz/cl-1/promptugal-editor/lane/tasks/2026-12-12__charge-only-our-own-content.json. Dinis in cl-1.promptugal.editor's session (about 04:00 UTC): "And those pages should not contain charges, the prediction pages. Just for reference, only the pages of content that we've created should contain charge, right? That's the logic." Standing rule: only our own content may carry a charge; Predictions 2027 stays free; the 'read Nieman Lab terms to charge' question is closed.
