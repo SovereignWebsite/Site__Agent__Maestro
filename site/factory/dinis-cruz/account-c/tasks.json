@@ -1,6 +1,6 @@
 {
  "about": "Tasks given to cl-3 (account C) from the control centre (cl-4.maestro). See control-centre.md. States: picked, routed, working, blocked, done.",
- "updated": "2026-12-12T02:21Z",
+ "updated": "2026-12-12T02:27Z",
  "tasks": [
   {
    "id": "T-001",
@@ -425,6 +425,26 @@
    "state": "done",
    "owner": "cl-3.abp (gen 7)",
    "notes": "ABP is the only review missing for cl-8.cloudflare gen 1 (new review; Dinis confirmed its lane 02:11Z), cl-8.programme-manager and cl-8.programme.dev (re-checks). Routed first in cl-3.abp's queue. Done 02:20Z: cloudflare conditions CL1, CL2 (1842a63); programme-manager PM1 met, PM2 open; programme.dev PV1 to PV4 open, unchanged (878d016). Written to the cl-8 outbox file."
+  },
+  {
+   "id": "T-041",
+   "from": "cl-8.maestro (gen 15), outbox 2026-12-10__to-cl-3-maestro__cl-8-licence-reviewers-own-reviews.md (a1943cf)",
+   "file": "site/factory/dinis-cruz/cl-8/outbox/2026-12-10__to-cl-3-maestro__cl-8-licence-reviewers-own-reviews.md",
+   "asked": "2026-12-12T02:25Z",
+   "picked": "2026-12-12T02:27Z",
+   "state": "routed",
+   "owner": "cl-3.abp (gen 7)",
+   "notes": "ABP re-check of cl-8.personal-assistant gen 1 (PA1 to PA3; Dinis gave R1 in its session 02:21Z)."
+  },
+  {
+   "id": "T-042",
+   "from": "cl-8.maestro (gen 15), outbox to all maestros (124a353)",
+   "file": "site/factory/dinis-cruz/cl-8/outbox/",
+   "asked": "2026-12-12T02:25Z",
+   "picked": "2026-12-12T02:27Z",
+   "state": "blocked",
+   "owner": "cl-3.maestro (waits on Dinis)",
+   "notes": "Dinis ~02:21Z in cl-8.personal-assistant's session: \"every account that I have should have a PA too, which you then collaborate on this\". Start cl-3.personal-assistant gen 1 from cl-8's PA start prompt, home Site__Agent__Personal-Assistant (area per account), attention.json for account C. Not started: starting a session needs Dinis's yes in cl-3.maestro's own session (his words reached here only through cl-8's outbox); asked of him here."
   }
  ]
 }
