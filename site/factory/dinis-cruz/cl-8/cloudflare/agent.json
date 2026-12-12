@@ -12,7 +12,7 @@
   "key": "site/keys/cl-8.cloudflare.json, signing sha256:cbb57e1a1fd66cc0, published 4edbac2",
   "home": "SovereignWebsite/Site__Agent__Maestro, area site/factory/dinis-cruz/cl-8/cloudflare/ (temporary until Site__Agent__Cloudflare exists; asked of cl-8.infra, R14)",
   "state": "active",
-  "licence": "round open: JML, accountant, security pass; R1 confirmed by Dinis 2026-12-12; ABP via cl-8.maestro",
+  "licence": "round open: JML, security, accountant pass; R1 confirmed by Dinis (issuer c8ab79a); only ABP via cl-8.maestro left; scope public sources only",
   "waiting_on": [
     {
       "what": "whether and how to set up read-only Cloudflare access (proposal in this session)",
@@ -25,5 +25,5 @@
       "since": "2026-12-11T14:59Z"
     }
   ],
-  "updated": "2026-12-12T02:12Z"
+  "updated": "2026-12-12T02:13Z"
 }
