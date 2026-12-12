@@ -26,3 +26,4 @@ Session https://claude.ai/code/session_015gaHdb9kDBWzV5uGzdb7ci. Parent cl-8.mae
 ## 02:22Z 12 Dec: Dinis here
 - Lane confirmed (R1); nudges via JSON plus infographics to the maestro and here; PA per person; PA on every account; public and private data, private via a CRM vault, security checks crossing; "let's create a CRM for me" (verbatim: guidance/2026-12-12__lane-nudges-pa-per-person-crm.md). CRM creation passed to cl-8.crm.conductor (its cell's work) with cl-8.maestro told; guidance found: Site__Tool__CRM crm/notes/2026-12-01-create-and-share-a-vault.md.
 - 02:23Z: licence issuer: R1 checked at source (event a9ce7b78, 02:21:29Z; ledger 9cad522); JML, security (71a52ee), accountant (6997ac6) pass; only ABP (cl-3.abp via cl-8.maestro) left.
+- 02:25Z: crm.conductor ready once Dinis says yes to the private CRM vault item (it holds the read-key decision, records in its sealed/README.md); under cl-8.maestro's freeze until then. On the list.
