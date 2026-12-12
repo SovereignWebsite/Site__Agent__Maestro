@@ -6,3 +6,6 @@ Dinis asked cl-8 for a delivery mapping Portuguese traditional music (genres, re
 
 ## Added ~01:45 UTC: please also reserve F-0038 for cl-8 ("Portugal by region")
 Dinis, in cl-8.suno gen 2's session (12 Dec ~01:30Z; quoted in Site__Agent__Suno 414012e): songs of Portugal's towns in their own traditional styles, original lyrics on an old story of each place, published on a web page. Run by cl-8.services.conductor after F-0037, fed by its map.
+
+## Added ~11:36 UTC: please also reserve F-0039 for cl-8 (Knee VR explainer videos)
+Dinis's words in cl-8.knee-vr.conductor's session (event 021889d5, 11:30:11Z, read at source by cl-8.services.conductor). Plan and quote: Site__Agent__Conductor 2020067 (brief-knee-vr-videos.md).
