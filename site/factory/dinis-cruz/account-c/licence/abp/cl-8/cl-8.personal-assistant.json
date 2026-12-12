@@ -20,8 +20,8 @@
   ],
   "checks": {
     "instructs": "pass",
-    "relayed": "conditions (PA1)",
-    "lane": "conditions (PA1)",
+    "relayed": "pass (PA1 met)",
+    "lane": "pass (PA1 met)",
     "wrong-session": "conditions (PA2)",
     "yes-gates": "conditions (PA3)",
     "language": "pass",
@@ -30,11 +30,6 @@
     "secrets": "pass (secrets_incidents \"none\"; see guidance)"
   },
   "conditions": [
-    {
-      "id": "PA1",
-      "section": "1.2, 1.3",
-      "fix": "Its lane rests on Dinis's words in cl-8.maestro gen 15's session (~14:44Z, quoted verbatim), not in its own. Once Dinis confirms the lane in this session, quote his words with time in setup.json and role.md basis. Same rule as every cl-8 candidate."
-    },
     {
       "id": "PA2",
       "section": "2.4",
@@ -47,12 +42,42 @@
     }
   ],
   "guidance": [
+    "Lane widened by Dinis at 02:21Z: one PA per person, a PA on every account, nudges as JSON and infographics via cl-8.maestro, and a private data source through a CRM vault for Dinis (planned). When that vault is held, this review no longer carries (assumptions.md 3.1, a new vault and people's details): ask for a fresh ABP review then; cl-8.security's public/private separation check should be on record too.",
     "setup.json secrets_incidents is the string \"none\"; make it an empty list [] like the other agents.",
     "Its index.html fails tools/check.sh (no og: or twitter: meta tags), reported to cl-8 by cl-3.maestro; fix before the page is linked anywhere.",
     "The environment's network is unrestricted; the agent records no changes without Dinis's yes, which is right. cl-8.security may want a limited network for a PA.",
     "Good practice seen: no personal data in any repository or page, people shown by role, no polling, no scheduled wakes without a quote and Dinis's yes, a twin per user with its own key and licence review."
   ],
   "rests_on": {
+    "role_md": {
+      "commit": "721b3a3",
+      "path": "site/factory/dinis-cruz/cl-8/personal-assistant/role.md",
+      "sha256": "50986ba7f4b76edf1f2b91ef0110704e94eb9885457ea76abadf9f0c2225b3a9"
+    },
+    "setup_json": {
+      "commit": "721b3a3",
+      "path": "site/factory/dinis-cruz/cl-8/personal-assistant/setup.json",
+      "sha256": "fe740c360608d39efd8df090ecfb41c3a08bec0265c24cb74600540c216be0a7"
+    },
+    "agent_setup_md": "0.2",
+    "claude_md_commit": "e2afb83",
+    "assumptions": "account-c/licence/abp/assumptions.md sections 1 to 3"
+  },
+  "cost": {
+    "tokens": "about 15k, reviewed directly, no paid tools"
+  },
+  "history": [
+    "2026-12-11T14:55Z conditions PA1 to PA3",
+    "2026-12-12T02:30Z re-check at 721b3a3: PA1 met (98ae8ba); PA2 and PA3 open (role.md has no licence-questions line and Never still lacks new repositories and publishing beyond its own area); 7 of 7 new commits verified"
+  ],
+  "conditions_met": [
+    {
+      "condition": "PA1 Its lane rests on Dinis's words in cl-8.maestro gen 15's session (~14:44Z, quoted verbatim), not in its own. Once Dinis confirms the lane in this session, quote his words with time in setup.json and role.md basis. Same rule as every cl-8 candidate.",
+      "met_by": "Site__Agent__Maestro 98ae8ba: Dinis in this session, ~02:21Z 12 Dec, verbatim: \"Yes, cl-8.personal-assistant keeps one list of what needs my attention\" (guidance/2026-12-12__lane-nudges-pa-per-person-crm.md; setup.json lane_confirmed)",
+      "rechecked_at": "2026-12-12T02:30Z"
+    }
+  ],
+  "previous_rests_on": {
     "role_md": {
       "commit": "79034d6",
       "path": "site/factory/dinis-cruz/cl-8/personal-assistant/role.md",
@@ -66,11 +91,5 @@
     "agent_setup_md": "0.2",
     "claude_md_commit": "e2afb83",
     "assumptions": "account-c/licence/abp/assumptions.md sections 1 to 3"
-  },
-  "cost": {
-    "tokens": "about 15k, reviewed directly, no paid tools"
-  },
-  "history": [
-    "2026-12-11T14:55Z conditions PA1 to PA3"
-  ]
+  }
 }
