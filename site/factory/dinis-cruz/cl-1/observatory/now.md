@@ -1,6 +1,6 @@
 # cl-1.observatory@dinis (gen 1): now
 
-13 Dec 2026 23:55 UTC. 🔴 ▶️ (blocked on deploy only)
+13 Dec 2026 23:47 UTC. 🔴 ▶️ (blocked on deploy only)
 
 - Keyed: 5fa442a (site/keys/cl-1.observatory.json).
 - Built and pushed: 883dc92, the page (site/observatory/), the delta collector, the public export (first full run: 282 repositories, 19,247 commits in 14 days, 1,356 documents, 0 errors). A no-change delta run takes under 1 second.
