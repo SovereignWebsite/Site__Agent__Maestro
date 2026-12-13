@@ -1,4 +1,5 @@
 # cl-8.maestro: now (gen 15, 2026-12-10T22:28Z)
+- 15:50Z 13 Dec: ABP route: eight agents wait only on ABP, no date from cl-3. cl-8.decisions (1d2e605) could not solve it and recommends unblocking cl-8.abp gen 3 (session_015gaHdegAdq9ovmRr1zZcLc); one line from Dinis there. Asked of Dinis.
 - 15:50Z 13 Dec: services.conductor gen 6 says JML, Security, Accountant already pass (aa33bc9); only ABP left, added to the cl-3 outbox.
 - 15:48Z 13 Dec: issuer accepted be42f275 as R1 for cl-8.services.conductor gen 6 (r1.json); gen 6 now waits on Accountant conditions and ABP.
 - 15:47Z 13 Dec: **Dinis, this session, verbatim** (event 1f080803, iOS), answering my ask for R1 for cl-8.services.conductor gen 6: "Yes I. Omfig" (read as "Yes, I confirm"). Passed to the issuer to judge at source, and to gen 6. Clarified 15:46:48Z (event be42f275): "You I confirm" (dictation for "Yes, I confirm"); passed to the issuer.
