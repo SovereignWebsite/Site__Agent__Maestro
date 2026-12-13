@@ -1,0 +1,51 @@
+.mc { position:absolute; inset:0; container-type:inline-size; overflow:auto; display:flex; flex-direction:column; padding:clamp(10px,2vw,26px); gap:16px; color:var(--ink); background:var(--bg); }
+.mc button,.mc select { font:inherit; color:inherit; border:0; background:none; padding:0; cursor:pointer; text-align:left; }
+.mc button:disabled { opacity:.4; cursor:default; }
+.mc button:focus-visible,.mc select:focus-visible { outline:2px solid var(--accent); outline-offset:-2px; }
+.mc-totals { display:grid; grid-template-columns:repeat(4,minmax(0,1fr)); gap:12px; }
+.mc-totals button { display:flex; flex-direction:column; position:relative; gap:4px; overflow:hidden; border:1px solid var(--line); background:var(--panel); border-radius:13px; padding:13px 15px 0; }
+.mc-totals button[aria-pressed=true] { border-color:var(--tone); }
+.mc-totals span { color:var(--muted); font-size:13px; }
+.mc-totals b { font-size:clamp(22px,3.5cqw,36px); letter-spacing:-.04em; font-weight:550; font-variant-numeric:tabular-nums; }
+.mc-totals svg { width:calc(100% + 30px); height:34px; margin:1px -15px 0; color:var(--tone); }
+.mc-grid { display:grid; grid-template-columns:minmax(0,2.1fr) minmax(220px,1fr); gap:18px; min-height:300px; flex:1; grid-template-rows:minmax(0,1fr); }
+.mc-grid section { min-width:0; display:flex; flex-direction:column; }
+.mc-head,.mc-nav { display:flex; align-items:center; gap:10px; min-height:52px; font-size:15px; border-bottom:1px solid var(--line); }
+.mc-head span,.mc-nav,.mc-rows time,.mc-type,.mc-bars b { color:var(--muted); font:12px var(--mono); }
+.mc select { margin-left:auto; color:var(--ink); font-size:13px; background:var(--panel); border:1px solid var(--line); padding:8px; border-radius:8px; }
+.mc button.mc-clear { text-overflow:ellipsis; white-space:nowrap; overflow:hidden; color:var(--accent); min-height:40px; font-size:13px; }
+.mc-rows,.mc-bars { overflow:auto; scrollbar-color:var(--line) transparent; flex:1; }
+.mc-rows button { display:grid; align-items:center; gap:12px; grid-template-columns:67px minmax(0,1fr) auto; padding:12px 6px; width:100%; border-bottom:1px solid var(--line); }
+.mc-rows time { line-height:1.6; }
+.mc-body span,.mc-body small,.mc-bars span { display:block; white-space:nowrap; text-overflow:ellipsis; overflow:hidden; }
+.mc-body span { font-size:14px; }
+.mc-body small { color:var(--muted); font-size:12px; margin-top:5px; }
+.mc-body i { display:inline-block; border-radius:50%; width:7px; height:7px; margin-right:6px; }
+.mc-type { color:var(--accent); text-transform:uppercase; font-size:10px; letter-spacing:.05em; }
+.mc-nav { border:0; border-top:1px solid var(--line); min-height:44px; }
+.mc-nav span:first-child { margin-right:auto; }
+.mc-nav button { color:var(--ink); min-height:44px; font:13px system-ui; padding:0 5px; }
+.mc-bars button { display:grid; width:100%; grid-template-columns:minmax(0,1fr) auto; gap:9px; padding:12px 5px; align-items:center; font-size:13px; }
+.mc-bars i { height:4px; border-radius:3px; grid-column:1/-1; background:linear-gradient(90deg,var(--accent) var(--p),var(--line) var(--p)); }
+.mc-bars button[aria-pressed=true],.mc-rows button.mc-chosen { color:var(--accent); background:var(--panel); }
+.mc p { font-size:13px; color:var(--muted); }
+@media(hover:hover){ .mc button:not(:disabled):hover { background:color-mix(in srgb,var(--accent) 10%,var(--panel)); } }
+@container (max-width:700px){
+  .mc-grid { display:flex; flex-direction:column; min-height:530px; }
+  .mc-feed { min-height:310px; flex:1; }
+  .mc-rank { height:202px; flex-shrink:0; }
+  .mc-totals { gap:6px; }
+  .mc-totals button { padding:10px 8px 0; }
+  .mc-totals svg { height:23px; }
+  .mc-totals span { font-size:12px; }
+}
+@container (max-width:480px){
+  .mc-totals { grid-template-columns:repeat(2,minmax(0,1fr)); }
+  .mc-totals button { padding:7px 10px; }
+  .mc-totals svg { position:absolute; bottom:9px; right:8px; margin:0; width:42%; }
+  .mc-rows button { grid-template-columns:58px minmax(0,1fr); gap:7px; padding:10px 0; }
+  .mc-type { display:none; }
+  .mc-rows time,.mc-body small,.mc-nav { font-size:11px; }
+  .mc-body span { font-size:13px; }
+  .mc-nav,.mc-head { gap:6px; }
+}

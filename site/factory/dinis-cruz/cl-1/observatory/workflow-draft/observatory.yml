@@ -1,0 +1,46 @@
+name: Observatory
+# The Agent Observatory's daily delta run (maestro.agents.sovereignweb.site/observatory/): list the organisations'
+# public repositories, read the heads of those that were pushed, fetch only the changed ones (blobless), append their
+# new commits to the log, re-read only the identity documents that changed, rebuild the page data, then commit the
+# public export to dev through the GitHub API and start Pages. Every 7 days the run is full (the drift check).
+# Script and rules: site/factory/dinis-cruz/cl-1/observatory/collector/observatory.mjs. Kept by cl-1.observatory@dinis.
+# Basis: Dinis Cruz, 13 Dec 2026, in cl-1.maestro's session: "go by a delta and then capture the delta ... I really
+# would like to get almost like a daily view of this"; "Yes to 3 observability questions".
+on:
+  schedule:
+    - cron: '23 4 * * *'
+  workflow_dispatch:
+    inputs:
+      full:
+        description: 'Full rescan (every repository and document) instead of the delta'
+        type: boolean
+        default: false
+permissions:
+  contents: write
+  actions: write
+concurrency:
+  group: observatory
+  cancel-in-progress: false
+jobs:
+  observe:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: dev
+          fetch-depth: 1
+          persist-credentials: false
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+      - name: Collect the delta
+        env:
+          GH_TOKEN: ${{ github.token }}
+          FULL: ${{ inputs.full && '--full' || '' }}
+        run: node site/factory/dinis-cruz/cl-1/observatory/collector/observatory.mjs run $FULL
+      - name: Publish the export to dev
+        env:
+          GH_TOKEN: ${{ github.token }}
+          REPO: ${{ github.repository }}
+        run: node site/factory/dinis-cruz/cl-1/observatory/collector/observatory.mjs publish

@@ -1,0 +1,403 @@
+#!/usr/bin/env node
+// Agent Observatory: the delta collector and the page data builder. Node 22, no dependencies; needs git.
+// Kept by cl-1.observatory@dinis. Basis: Dinis Cruz, 13 Dec 2026, in cl-1.maestro's session: "go by a delta and then
+// capture the delta ... I really would like to get almost like a daily view of this", and "Yes to 3 observability
+// questions" (home at maestro.agents.sovereignweb.site/observatory/, daily delta run, public export without session hashes).
+//
+//   node observatory.mjs run [--full] [--repos-file f] [--backfill-days n] [--only owner/name,...]
+//   node observatory.mjs build
+//
+// run: list each organisation's public repositories; a repository whose pushed_at moved (or every one, with --full)
+//   has its default branch head read with git ls-remote; only those whose head changed are fetched (blobless, shallow
+//   since the last head), their new commits are appended to the event log, and only the identity documents
+//   (agent.json, site/keys/*.json, cell.json, decision records) that changed are re-read. --full re-reads every
+//   repository's tree and documents and reports drift against the stored sources (the weekly check). Then it builds.
+// build: data/snapshot.json for the page, from the stored state, sources and the recent event log.
+//
+// Everything written here is public: it lives in site/observatory/data/ and is served. So nothing is stored that is
+// not on the allowlist below: labels, roles, cells, repositories, public links and commit headlines. Never a session
+// id or hash, a key or fingerprint, an email address, a trigger or environment id, or a free-text message body.
+import { execFileSync, spawnSync } from 'node:child_process';
+import { readFileSync, writeFileSync, appendFileSync, existsSync, mkdirSync, mkdtempSync, rmSync, readdirSync } from 'node:fs';
+import { join, dirname, resolve } from 'node:path';
+import { tmpdir } from 'node:os';
+import { createHash } from 'node:crypto';
+import { fileURLToPath } from 'node:url';
+
+const HERE = dirname(fileURLToPath(import.meta.url));
+const ROOT = resolve(HERE, '../../../../../..');
+const CONFIG = JSON.parse(readFileSync(join(HERE, 'config.json'), 'utf8'));
+const DATA = resolve(ROOT, process.env.OBSERVATORY_DATA || CONFIG.data_dir);
+const P = { state: join(DATA, 'state.json'), sources: join(DATA, 'sources.json'), runs: join(DATA, 'runs.jsonl'), events: join(DATA, 'events'), snapshot: join(DATA, 'snapshot.json') };
+const GH = 'https://github.com/';
+
+// ---------- allowlist and redaction ----------
+// Words whose sha256 (lower case) is listed in redact.json are replaced by "[name]": a private person's name is never
+// written in plain text here, not even in the list that hides it.
+const REDACT = new Set((() => { try { return JSON.parse(readFileSync(join(HERE, 'redact.json'), 'utf8')).sha256 || []; } catch { return []; } })());
+const h = (s) => createHash('sha256').update(s).digest('hex');
+const pseudo = (w) => (REDACT.has(h(w.toLowerCase())) ? `name-${h(w.toLowerCase()).slice(0, 4)}` : w);
+// A repository name or path with a listed name in it: shown with the pseudonym, and its link is dropped.
+// A pseudonymised name means the real path is not public here: no link.
+const linkable = (s) => !/name-[0-9a-f]{4}/.test(s) && redactPath(s) === s;
+export const redactPath = (s) => (REDACT.size ? String(s).replace(/[A-Za-z]+/g, pseudo) : String(s));
+export const LABEL = /^[a-z0-9][a-z0-9_-]*(?:\.[a-z0-9_-]+)+(?:@[a-z0-9][a-z0-9.-]*)?$|^[a-z0-9][a-z0-9_.-]*@[a-z0-9][a-z0-9.-]*$/i;
+export const label = (v) => {
+  if (typeof v === 'object' && v) v = v.agent || v.name || v.who || v.id;
+  if (typeof v !== 'string') return null;
+  const s = v.trim().split(/[\s(,;]/)[0];
+  // An email address is a person's, never an agent label: a domain part ending in a real top-level domain is refused.
+  if (!(s && s.length <= 80 && LABEL.test(s) && !/session_|^https?:/i.test(s) && !/@.*\.(?:com|org|net|ai|io|pt|uk|dev|co|site|app|me|eu|info|biz)$/i.test(s))) return null;
+  // A private person's name inside a label becomes a stable pseudonym (name-<4 hex>), so two labels never merge.
+  return redactPath(s);
+};
+export function clean(text, max = 140) {
+  let s = String(text ?? '').split('\n')[0];
+  s = s.replace(/https?:\/\/\S+/g, '[link]')
+    .replace(/\b[\w.+-]+@[\w-]+(?:\.[\w-]+)*\.[a-z]{2,}\b/gi, '[address]')
+    .replace(/\b(?:session|trig|env|cse|msg|toolu)_[A-Za-z0-9]+/g, '[id]')
+    .replace(/\bsha256:[0-9a-f]{6,}/gi, '[fingerprint]')
+    .replace(/\b(?:gh[pousr]_|github_pat_|sk-|xox[abp]-|AKIA)[A-Za-z0-9_-]{8,}/g, '[secret]')
+    .replace(/\b[A-Za-z0-9_+/=-]{32,}\b/g, '[…]')
+    .replace(/—/g, ',');
+  if (REDACT.size) s = s.replace(/\p{L}+/gu, (w) => (REDACT.has(h(w.toLowerCase())) ? '[name]' : w));
+  return s.length > max ? s.slice(0, max - 1) + '…' : s;
+}
+const ROLE_BAD = /password|token|secret|credential|vault.?key|private|mailbox|session|https?:|@|\d{5}/i;
+const role = (v) => {
+  if (typeof v !== 'string') return null;
+  const r = v.split(/[;:.]\s|\s\(|\n|https?:/)[0].trim();
+  return r && r.length <= 100 && !ROLE_BAD.test(r) ? clean(r, 100) : null;
+};
+const STATUS = new Set(['active', 'running', 'idle', 'archived', 'archiving', 'paused', 'retired', 'superseded', 'onboarding', 'blocked', 'in-force', 'expired', 'revoked', 'proposed', 'recorded', 'done', 'open', 'closed']);
+const status = (v) => { const s = String(v ?? '').toLowerCase().split(/[\s(,;]/)[0]; return STATUS.has(s) ? s : null; };
+const day = (v) => { const m = String(v ?? '').match(/^\d{4}-\d{2}-\d{2}(?:T\d{2}:\d{2}(?::\d{2})?Z)?/); return m ? m[0] : null; };
+
+// The kind of identity document a path is, or null. Only these are ever read.
+export function kindOf(repo, path) {
+  if (/(^|\/)retired\//.test(path) || /\/(?:import|archive)[^/]*\//i.test(path)) return null;
+  if (/(^|\/)agent\.json$/.test(path)) return 'agent';
+  if (/^site\/keys\/[^/]+\.json$/.test(path)) return 'key';
+  if (path === 'cell.json') return 'cell';
+  if (CONFIG.decisions.repos.includes(repo) && /(^|\/)records\/\d{4}-\d{2}-\d{2}__[^/]+\.json$/.test(path)) return 'decision';
+  return null;
+}
+// Allowlisted fields of one document. Returns null when the document names nobody usable.
+export function extract(kind, doc) {
+  if (!doc || typeof doc !== 'object') return null;
+  if (kind === 'agent') {
+    if (doc.moved_to) return null;
+    const id = label(doc.agent) || label(doc.name) || label(doc.who) || label(doc.id);
+    if (!id) return null;
+    const cell = typeof doc.cell === 'string' ? (doc.cell.match(/AgileCell__[A-Za-z0-9_-]+/) || [])[0] || null : null;
+    const parent = label(doc.parent) || label(doc.reports_to) || label(doc.started_by);
+    const gen = Number.parseInt(doc.generation ?? doc.gen, 10);
+    return { kind, id, role: role(doc.role), cell, parent: parent && parent !== id ? parent : null, generation: Number.isFinite(gen) && gen > 0 && gen < 1000 ? gen : null, updated: day(doc.updated), status: status(doc.status) };
+  }
+  if (kind === 'key') { const id = label(doc.agent); return id ? { kind, id, status: status(doc.status) || 'active' } : null; }
+  if (kind === 'cell') {
+    const members = [doc.lead, ...(Array.isArray(doc.members) ? doc.members : [])].map(label).filter(Boolean);
+    const title = typeof (doc.title || doc.name) === 'string' ? clean(doc.title || doc.name, 80) : null;
+    return { kind, title, lead: label(doc.lead), members: [...new Set(members)] };
+  }
+  if (kind === 'decision') {
+    const id = typeof doc.id === 'string' && /^\d{4}-\d{2}-\d{2}__[a-z0-9-]+$/i.test(doc.id) ? doc.id : null;
+    return id ? { kind, id, at: day(doc.at), status: status(doc.status), type: /^[a-z-]{2,20}$/.test(doc.kind || '') ? doc.kind : null, by: label(doc.recorded_by) } : null;
+  }
+  return null;
+}
+
+// ---------- io ----------
+const readJson = (f, d) => { try { return JSON.parse(readFileSync(f, 'utf8')); } catch { return d; } };
+const writeJson = (f, v, pretty = true) => { mkdirSync(dirname(f), { recursive: true }); writeFileSync(f, JSON.stringify(v, null, pretty ? 1 : 0) + '\n'); };
+const git = (args, cwd, opts = {}) => execFileSync('git', args, { cwd, encoding: 'utf8', maxBuffer: 256 << 20, stdio: ['ignore', 'pipe', 'pipe'], env: { ...process.env, GIT_TERMINAL_PROMPT: '0' }, ...opts });
+const tryGit = (args, cwd) => { try { return git(args, cwd); } catch { return null; } };
+const sleep = (ms) => new Promise((r) => setTimeout(r, ms));
+async function pool(items, n, fn) { const out = []; let i = 0; await Promise.all(Array.from({ length: Math.min(n, items.length) }, async () => { while (i < items.length) { const k = i++; out[k] = await fn(items[k], k); } })); return out; }
+const gitAsync = (args, cwd) => new Promise((ok) => { const p = spawnSync('git', args, { cwd, encoding: 'utf8', maxBuffer: 256 << 20, env: { ...process.env, GIT_TERMINAL_PROMPT: '0' } }); ok(p); });
+
+async function api(path) {
+  const headers = { accept: 'application/vnd.github+json', 'user-agent': 'agent-observatory' };
+  if (process.env.GH_TOKEN) headers.authorization = `Bearer ${process.env.GH_TOKEN}`;
+  for (let a = 0; a < 4; a++) {
+    const r = await fetch(`https://api.github.com/${path}`, { headers });
+    if (r.ok) return r.json();
+    if (r.status === 403 || r.status === 429 || r.status >= 500) { await sleep(2000 * 2 ** a); continue; }
+    throw new Error(`GitHub ${path}: HTTP ${r.status}`);
+  }
+  throw new Error(`GitHub ${path}: gave up`);
+}
+// Each organisation's public, unarchived repositories: name, default branch, pushed_at.
+async function listRepos(org) {
+  const out = [];
+  const keep = (x) => !x.private && !x.archived && x.size !== 0 && out.push({ repo: x.full_name, branch: x.default_branch, pushed_at: x.pushed_at });
+  try {
+    for (let page = 1; page < 50; page++) { const rows = await api(`orgs/${org}/repos?type=public&per_page=100&page=${page}`); rows.forEach(keep); if (rows.length < 100) break; }
+  } catch (e) {
+    // Fallback where the organisation listing is not served (a session token bound to one repository): search.
+    out.length = 0;
+    for (let page = 1; page <= 10; page++) { const r = await api(`search/repositories?q=${encodeURIComponent(`org:${org}`)}&per_page=100&page=${page}`); r.items.forEach(keep); if (r.items.length < 100) break; }
+  }
+  return out;
+}
+
+// ---------- event log ----------
+const monthFile = (t) => join(P.events, `${t.slice(0, 7)}.jsonl`);
+function loadEvents(sinceIso) {
+  if (!existsSync(P.events)) return [];
+  const from = sinceIso ? sinceIso.slice(0, 7) : '';
+  return readdirSync(P.events).filter((f) => /^\d{4}-\d{2}\.jsonl$/.test(f) && f.slice(0, 7) >= from).sort()
+    .flatMap((f) => readFileSync(join(P.events, f), 'utf8').split('\n').filter(Boolean).map((l) => JSON.parse(l)))
+    .filter((e) => !sinceIso || e.t >= sinceIso);
+}
+
+// ---------- one repository ----------
+const SEP = '\x1f', REC = '\x1e';
+async function scanRepo(r, prev, opts, work) {
+  const dir = join(work, r.repo.replace('/', '__'));
+  const url = `${GH}${r.repo}.git`;
+  const since = prev?.head_time ? new Date(Date.parse(prev.head_time) - 2 * 864e5) : new Date(Date.now() - opts.backfillDays * 864e5);
+  const base = ['clone', '--quiet', '--bare', '--filter=blob:none', '--single-branch', '--branch', r.branch, '--no-tags'];
+  let c = await gitAsync([...base, `--shallow-since=${since.toISOString()}`, url, dir]);
+  if (c.status !== 0) { rmSync(dir, { recursive: true, force: true }); c = await gitAsync([...base, '--depth', '1', url, dir]); }
+  if (c.status !== 0) return { repo: r.key, error: (c.stderr || '').split('\n')[0].slice(0, 160) };
+  const head = tryGit(['rev-parse', 'HEAD'], dir)?.trim();
+  const headTime = tryGit(['log', '-1', '--format=%cI', 'HEAD'], dir)?.trim();
+  const known = prev?.head && tryGit(['cat-file', '-e', `${prev.head}^{commit}`], dir) !== null;
+  const range = known ? [`${prev.head}..HEAD`] : ['HEAD', `--since=${(prev?.head_time ? since : new Date(Date.now() - opts.backfillDays * 864e5)).toISOString()}`];
+  const log = tryGit(['log', '--no-merges', `--format=%H${SEP}%cI${SEP}%s${SEP}%(trailers:key=Agent,valueonly,separator=%x2C)${REC}`, ...range], dir) || '';
+  const commits = log.split(REC).map((x) => x.trim()).filter(Boolean).map((x) => {
+    const [sha, t, s, agents] = x.split(SEP);
+    return { t: new Date(t).toISOString().replace('.000Z', 'Z'), repo: r.key, sha: sha.slice(0, 10), agent: label((agents || '').split(',')[0]) || null, title: clean(s) };
+  });
+  // Which identity documents to read: a full rescan or a repository we hold no head for reads its whole tree;
+  // otherwise only the paths that changed since the last head (deleted ones drop their source).
+  let paths, deleted = [];
+  if (opts.full || !known) {
+    paths = (tryGit(['ls-tree', '-r', '--name-only', 'HEAD'], dir) || '').split('\n').filter((p) => p && kindOf(r.repo, p));
+  } else {
+    const diff = (tryGit(['diff', '--no-renames', '--name-status', prev.head, 'HEAD'], dir) || '').split('\n').filter(Boolean).map((l) => l.split('\t'));
+    paths = diff.filter(([s, p]) => s !== 'D' && kindOf(r.repo, p)).map(([, p]) => p);
+    deleted = diff.filter(([s, p]) => s === 'D' && kindOf(r.repo, p)).map(([, p]) => redactPath(p));
+  }
+  const docs = {};
+  if (paths.length) {
+    // One batched blob fetch (diff against the empty tree prefetches every blob it needs), then read them all.
+    tryGit(['diff', '--numstat', '4b825dc642cb6eb9a060e54bf8d69288fbee4904', 'HEAD', '--', ...paths], dir);
+    const input = paths.map((p) => `HEAD:${p}`).join('\n') + '\n';
+    const out = spawnSync('git', ['cat-file', '--batch'], { cwd: dir, input, maxBuffer: 256 << 20 }).stdout;
+    let at = 0;
+    for (const p of paths) {
+      const nl = out.indexOf(10, at); const header = out.subarray(at, nl).toString(); at = nl + 1;
+      const m = header.match(/^\S+ blob (\d+)$/); if (!m) continue;
+      const body = out.subarray(at, at + Number(m[1])).toString('utf8'); at += Number(m[1]) + 1;
+      let doc; try { doc = JSON.parse(body); } catch { continue; }
+      const k = kindOf(r.repo, p), x = extract(k, doc);
+      docs[redactPath(p)] = x; // null: read, but names nobody usable (kept so a full rescan can tell drift from absence)
+    }
+  }
+  return { repo: r.key, head, headTime, commits, docs, deleted, treeRead: opts.full || !known };
+}
+
+// ---------- run ----------
+export async function run(opts) {
+  const startedAt = new Date().toISOString().replace(/\.\d+Z$/, 'Z');
+  const state = readJson(P.state, { schema: 1, repos: {} });
+  const sources = readJson(P.sources, {});
+  let listed = [];
+  if (opts.reposFile) listed = JSON.parse(readFileSync(opts.reposFile, 'utf8'));
+  else for (const org of CONFIG.orgs) listed.push(...await listRepos(org));
+  listed = listed.filter((r) => !CONFIG.exclude_repos.includes(r.repo));
+  if (opts.only?.length) listed = listed.filter((r) => opts.only.includes(r.repo));
+  // Stored under its public key: the repository name with any listed private name pseudonymised (redact.json).
+  listed = listed.map((r) => ({ ...r, key: redactPath(r.repo) }));
+  const names = new Set(listed.map((r) => r.key));
+  const full = opts.full || !state.last_full || Date.now() - Date.parse(state.last_full) > CONFIG.full_every_days * 864e5;
+  // Heads: ls-remote only where pushed_at moved (or for every repository on a full run).
+  const candidates = listed.filter((r) => full || !state.repos[r.key] || state.repos[r.key].pushed_at !== r.pushed_at || state.repos[r.key].branch !== r.branch);
+  const heads = await pool(candidates, 12, async (r) => {
+    const p = await gitAsync(['ls-remote', `${GH}${r.repo}.git`, `refs/heads/${r.branch}`]);
+    return { ...r, head: p.status === 0 ? (p.stdout.split('\t')[0] || null) : null };
+  });
+  const changed = heads.filter((r) => r.head && (full || r.head !== state.repos[r.key]?.head));
+  for (const r of heads) if (r.head && !changed.includes(r)) state.repos[r.key] = { ...state.repos[r.key], pushed_at: r.pushed_at };
+  const work = mkdtempSync(join(tmpdir(), 'observatory-'));
+  const results = await pool(changed, 6, (r) => scanRepo(r, state.repos[r.key], { full, backfillDays: opts.backfillDays }, work).catch((e) => ({ repo: r.key, error: e.message.slice(0, 160) })));
+  rmSync(work, { recursive: true, force: true });
+
+  // Append new commits (dedupe against what the log already holds for those months).
+  const added = [], errors = [], drift = [];
+  const recent = new Set(loadEvents(new Date(Date.now() - (opts.backfillDays + 40) * 864e5).toISOString()).map((e) => `${e.repo}@${e.sha}`));
+  const byRepo = new Map(changed.map((r) => [r.key, r]));
+  for (const x of results) {
+    if (x.error) { errors.push({ repo: x.repo, error: clean(x.error, 160) }); continue; }
+    for (const c of x.commits.sort((a, b) => a.t.localeCompare(b.t))) { const k = `${c.repo}@${c.sha}`; if (recent.has(k)) continue; recent.add(k); added.push(c); }
+    const prefix = `${x.repo}:`, same = state.repos[x.repo]?.head === x.head;
+    if (x.treeRead) {
+      // The repository's whole tree was read: any stored source not seen now is gone; any that differs is drift.
+      for (const k of Object.keys(sources)) if (k.startsWith(prefix) && !(k.slice(prefix.length) in x.docs)) { if (same) drift.push({ path: k, now: 'absent' }); delete sources[k]; }
+    }
+    for (const [p, d] of Object.entries(x.docs)) {
+      const k = prefix + p, was = sources[k];
+      if (x.treeRead && was && JSON.stringify({ ...was, at: undefined }) !== JSON.stringify({ ...(d || { kind: null }), at: undefined }) && same) drift.push({ path: k, now: 'different' });
+      if (d) sources[k] = { ...d, at: x.headTime }; else delete sources[k];
+    }
+    for (const p of x.deleted) delete sources[prefix + p];
+    const r = byRepo.get(x.repo);
+    state.repos[x.repo] = { branch: r.branch, head: x.head, head_time: x.headTime, pushed_at: r.pushed_at };
+  }
+  // Repositories no longer listed (deleted, made private or archived): forget their head and sources.
+  const gone = Object.keys(state.repos).filter((k) => !names.has(k) && !opts.only?.length && !opts.reposFile);
+  for (const k of gone) { delete state.repos[k]; for (const s of Object.keys(sources)) if (s.startsWith(`${k}:`)) delete sources[s]; }
+  for (const c of added) appendFileSync((mkdirSync(P.events, { recursive: true }), monthFile(c.t)), JSON.stringify(c) + '\n');
+  state.schema = 1; state.last_run = startedAt; if (full) state.last_full = startedAt;
+  state.orgs = CONFIG.orgs;
+  writeJson(P.state, sortKeys(state));
+  writeJson(P.sources, sortKeys(sources));
+  const summary = { at: startedAt, mode: full ? 'full' : 'delta', listed: listed.length, heads_checked: candidates.length, changed: changed.length, commits_added: added.length, documents_read: results.reduce((n, x) => n + Object.keys(x.docs || {}).length, 0), drift: drift.length, gone: gone.length, errors: errors.length };
+  appendFileSync(P.runs, JSON.stringify(summary) + '\n');
+  build();
+  return { summary, drift, errors };
+}
+const sortKeys = (o) => Object.fromEntries(Object.entries(o).sort(([a], [b]) => a.localeCompare(b)).map(([k, v]) => [k, v && typeof v === 'object' && !Array.isArray(v) && k === 'repos' ? sortKeys(v) : v]));
+
+// ---------- build ----------
+export function build() {
+  const state = readJson(P.state, { repos: {} });
+  const sources = readJson(P.sources, {});
+  const accounts = readJson(join(ROOT, 'site/accounts/accounts.json'), { accounts: [] }).accounts;
+  const platform = Object.fromEntries(accounts.map((a) => [a.id, a.platform]));
+  for (const [k, v] of Object.entries(CONFIG.extra_accounts || {})) platform[k] = v;
+  const legacy = Object.fromEntries(accounts.filter((a) => a.was).map((a) => [a.was.toLowerCase(), a.id]));
+  const now = state.last_run || new Date().toISOString();
+  const from = new Date(Date.parse(now) - CONFIG.page_days * 864e5).toISOString();
+  const A = new Map();
+  // Labels and headlines pass the redaction again, so a name added to redact.json later is hidden at the next build.
+  const L = (x) => (x ? label(x) || x : x);
+  const agent = (id) => {
+    id = L(id);
+    if (!A.has(id)) {
+      const t = id.toLowerCase().split('@')[0].split('.');
+      const pre = (id.match(/^([a-z]+-\d+)\./i) || [])[1]?.toLowerCase();
+      const acct = pre && platform[pre] ? pre : legacy[t[0]] || legacy[t[t.length - 1]] || pre || '';
+      A.set(id, { id, account: acct, provider: platform[acct] || '', basis: pre && platform[pre] ? 'prefix' : acct ? 'legacy name' : 'unknown', role: '', cells: [], repo: '', sources: [], key: false, generation: null, status: '' });
+    }
+    return A.get(id);
+  };
+  const cells = {}, links = new Map();
+  const decisions = [];
+  for (const [k, d] of Object.entries(sources).sort(([a], [b]) => a.localeCompare(b))) {
+    const i = k.indexOf(':'), repo = redactPath(k.slice(0, i)), path = k.slice(i + 1);
+    const url = linkable(k) ? `${GH}${repo}/blob/${state.repos[repo]?.branch || 'dev'}/${path}` : '';
+    if (d.kind === 'agent') {
+      const a = agent(d.id);
+      if (!a.role && d.role) a.role = clean(d.role, 100);
+      if (!a.repo || /agent\.json$/.test(path)) a.repo = a.repo || repo;
+      if (d.cell && !a.cells.includes(d.cell)) a.cells.push(d.cell);
+      if ((d.generation || 0) > (a.generation || 0)) a.generation = d.generation;
+      if (d.status) a.status = d.status;
+      if (url && a.sources.length < 5) a.sources.push(url);
+      if (d.parent) { agent(d.parent); links.set(`${L(d.parent)}>${L(d.id)}`, [L(d.parent), L(d.id), 'parent']); }
+    } else if (d.kind === 'key') {
+      const a = agent(d.id); if (d.status === 'active') a.key = true; if (url && a.sources.length < 5) a.sources.push(url); if (!a.repo) a.repo = repo;
+    } else if (d.kind === 'cell') {
+      const name = repo.split('/')[1];
+      cells[name] = d.title || name.replace(/^AgileCell__/, '').replace(/__/g, ' · ');
+      for (const m of d.members) { const a = agent(m); if (!a.cells.includes(name)) a.cells.push(name); }
+      if (d.lead) for (const m of d.members) if (m !== d.lead) links.set(`${L(d.lead)}>${L(m)}`, [L(d.lead), L(m), 'cell lead']);
+    } else if (d.kind === 'decision' && d.at && d.at >= from.slice(0, 10)) {
+      decisions.push({ time: d.at.length === 10 ? `${d.at}T12:00:00Z` : d.at.length === 16 ? `${d.at}:00Z` : d.at, kind: 'decision', agent: L(d.by) || '', title: clean(`${d.id.split('__')[1].replace(/-/g, ' ')} · ${d.status || 'recorded'}`), source: url, repo, origin: 'Decisions' });
+      if (d.by) agent(d.by);
+    }
+  }
+  const log = loadEvents(from);
+  const events = [...log.map((e) => ({ time: e.t, kind: 'commit', agent: L(e.agent) || '', title: clean(e.title), source: linkable(e.repo) ? `${GH}${e.repo}/commit/${e.sha}` : '', repo: redactPath(e.repo), origin: 'GitHub' })), ...decisions]
+    .filter((e) => e.time <= now).sort((a, b) => b.time.localeCompare(a.time)).map((e, i) => ({ id: String(i), session: '', to: '', ...e }));
+  for (const e of events) if (e.agent) agent(e.agent);
+  const per = new Map(); for (const e of events) if (e.agent) { if (!per.has(e.agent)) per.set(e.agent, []); per.get(e.agent).push(e); }
+  for (const a of A.values()) { const l = per.get(a.id) || []; Object.assign(a, { last: l[0]?.time || '', records: l.length, work: l.find((e) => e.kind === 'commit')?.title || '', cell: a.cells[0] || '' }); }
+  const commitsBy = new Map(); for (const e of log) commitsBy.set(e.repo, (commitsBy.get(e.repo) || 0) + 1);
+  const coverage = Object.entries(state.repos).map(([r, x]) => [redactPath(r), (x.head || '').slice(0, 7), commitsBy.get(r) || 0]).sort((a, b) => b[2] - a[2] || a[0].localeCompare(b[0]));
+  // Compact for the page: events as [time, kind (0 commit, 1 decision), agent index or -1, repository index, ref, title];
+  // ref is the commit or the decision's path, empty where there is no public link. The page expands it (page/loader.js).
+  const agents = [...A.values()].sort((a, b) => b.records - a.records || a.id.localeCompare(b.id)).map(({ sessions, ...a }) => a);
+  const ai = new Map(agents.map((a, i) => [a.id, i])), repos = coverage.map((c) => c[0]), ri = new Map(repos.map((r, i) => [r, i]));
+  const ev = events.map((e) => { const k = e.kind === 'decision' ? 1 : 0, ref = !e.source ? '' : k ? e.source.split('/blob/')[1].split('/').slice(1).join('/') : e.source.split('/commit/')[1]; return [e.time, k, e.agent ? ai.get(e.agent) ?? -1 : -1, ri.get(e.repo) ?? -1, ref, e.title]; });
+  const snapshot = { schema: 1, now, from, last_full: state.last_full || '', agents, repos, events: ev, links: [...links.values()], coverage, cells };
+  const text = JSON.stringify(snapshot);
+  // The leak guard: the page data must carry none of these, whatever a source held.
+  const bad = text.match(/session_[A-Za-z0-9]{6,}|claude\.ai\/code|trig_[A-Za-z0-9]{6,}|env_[A-Za-z0-9]{10,}|sha256:[0-9a-f]{8,}|BEGIN [A-Z ]*KEY|[\w.+-]+@[\w-]+\.(?:com|org|net|ai|io|pt|uk)\b/);
+  if (bad) throw new Error(`leak guard: the snapshot would carry "${bad[0].slice(0, 12)}…"; nothing written`);
+  writeJson(P.snapshot, snapshot, false);
+  return { agents: A.size, events: events.length, links: links.size, cells: Object.keys(cells).length, repos: coverage.length };
+}
+
+// ---------- page ----------
+// site/observatory/index.html from page/: the shell, every stylesheet inline, the views' code run once the data is in.
+export function page() {
+  const src = join(HERE, '..', 'page'), out = join(ROOT, CONFIG.page_dir, 'index.html');
+  const css = readdirSync(src).filter((f) => f.endsWith('.css')).sort().map((f) => readFileSync(join(src, f), 'utf8')).join('\n');
+  const code = ['app', 'galaxy', 'network', 'timeline', 'control', 'routes'].map((f) => readFileSync(join(src, `${f}.js`), 'utf8')).join('\n;\n') + ';init()';
+  const loader = readFileSync(join(src, 'loader.js'), 'utf8').replace('/*CODE_HERE*/', () => code);
+  const html = readFileSync(join(src, 'page.html'), 'utf8').replace('STYLE_HERE', () => css).replace('LOADER_HERE', () => loader.replace(/<\/script/gi, '<\\/script'));
+  if (/claude\.ai\/code|session_[A-Za-z0-9]{6,}/.test(html)) throw new Error('leak guard: the page would carry a session reference');
+  mkdirSync(dirname(out), { recursive: true }); writeFileSync(out, html);
+  return `${out.slice(ROOT.length + 1)}: ${html.length} bytes`;
+}
+
+// ---------- publish ----------
+// In the daily Action: the changed files under the data and page folders go to dev as one commit through the GitHub
+// API (GitHub verifies it as the workflow's own, as .github/ci/collector.mjs does), after the site's own build and
+// quality checks pass with them; then the Pages workflow is started. The commit carries "Owner override:" with
+// Dinis's words that allowed the workflow (config.json commit_override); without them nothing is committed.
+export async function publish() {
+  const { GH_TOKEN, REPO } = process.env;
+  const files = git(['status', '--porcelain', '--untracked-files=all', '--', CONFIG.data_dir, CONFIG.page_dir], ROOT).split('\n').filter(Boolean).map((l) => l.slice(3));
+  if (!files.length) return 'nothing changed';
+  if (!CONFIG.commit_override) return `not committed: config.json has no commit_override (Dinis's words allowing the daily run); ${files.length} file(s) left in the working tree`;
+  if (!GH_TOKEN || !REPO) return `not committed: no GH_TOKEN or REPO; ${files.length} file(s) left in the working tree`;
+  for (const [what, args] of [['build', ['.github/ci/build.mjs']], ['quality', ['.github/ci/quality.mjs', '_site']]]) {
+    const r = spawnSync('node', args, { cwd: ROOT, encoding: 'utf8', env: { ...process.env, SITE_VERSION: 'observatory-check' } });
+    if (r.status !== 0) throw new Error(`not committed: the site's ${what} check fails:\n${(r.stdout + r.stderr).trim().split('\n').slice(-12).join('\n')}`);
+  }
+  rmSync(join(ROOT, '_site'), { recursive: true, force: true });
+  const call = async (method, path, body) => {
+    const r = await fetch(`https://api.github.com/repos/${REPO}${path}`, { method, headers: { authorization: `Bearer ${GH_TOKEN}`, accept: 'application/vnd.github+json', 'user-agent': 'agent-observatory', 'content-type': 'application/json' }, body: body ? JSON.stringify(body) : undefined });
+    if (!r.ok) throw new Error(`${method} ${path}: HTTP ${r.status} ${(await r.text()).slice(0, 200)}`);
+    return r.status === 204 ? null : r.json();
+  };
+  const head = git(['rev-parse', 'HEAD'], ROOT).trim();
+  const base = await call('GET', `/git/commits/${head}`);
+  const entries = [];
+  for (const f of files) {
+    if (!existsSync(join(ROOT, f))) { entries.push({ path: f, mode: '100644', type: 'blob', sha: null }); continue; }
+    const b = await call('POST', '/git/blobs', { content: readFileSync(join(ROOT, f)).toString('base64'), encoding: 'base64' });
+    entries.push({ path: f, mode: '100644', type: 'blob', sha: b.sha });
+  }
+  const tree = await call('POST', '/git/trees', { base_tree: base.tree.sha, tree: entries });
+  const last = readFileSync(P.runs, 'utf8').trim().split('\n').pop();
+  const message = `observatory: daily ${JSON.parse(last).mode} run, ${files.length} file(s)\n\n${last}\n\nOwner override: ${CONFIG.commit_override}`;
+  const c = await call('POST', '/git/commits', { message, tree: tree.sha, parents: [head] });
+  await call('PATCH', '/git/refs/heads/dev', { sha: c.sha, force: false });
+  let pages = 'Pages started';
+  try { await call('POST', '/actions/workflows/pages.yml/dispatches', { ref: 'dev' }); } catch (e) { pages = `Pages not started: ${e.message}`; }
+  return `committed ${c.sha.slice(0, 7)} on dev (${files.length} file(s)); ${pages}`;
+}
+
+// ---------- cli ----------
+if (process.argv[1] && fileURLToPath(import.meta.url) === resolve(process.argv[1])) {
+  const a = process.argv.slice(2), cmd = a[0], opt = (f) => { const i = a.indexOf(f); return i >= 0 ? a[i + 1] : undefined; };
+  const say = (s) => { console.log(s); if (process.env.GITHUB_STEP_SUMMARY) appendFileSync(process.env.GITHUB_STEP_SUMMARY, s + '\n'); };
+  try {
+    if (cmd === 'build') { say(`### Observatory build\n${JSON.stringify(build())}`); }
+    else if (cmd === 'page') { say(`### Observatory page\n${page()}`); }
+    else if (cmd === 'publish') { say(`### Observatory publish\n${await publish()}`); }
+    else if (cmd === 'run') {
+      const r = await run({ full: a.includes('--full'), reposFile: opt('--repos-file'), backfillDays: Number(opt('--backfill-days') || CONFIG.backfill_days), only: opt('--only')?.split(',') });
+      say(`### Observatory ${r.summary.mode} run, ${r.summary.at}\n\n| listed | heads checked | changed | commits added | documents read | drift | gone | errors |\n|---|---|---|---|---|---|---|---|\n| ${[r.summary.listed, r.summary.heads_checked, r.summary.changed, r.summary.commits_added, r.summary.documents_read, r.summary.drift, r.summary.gone, r.summary.errors].join(' | ')} |`);
+      for (const d of r.drift.slice(0, 40)) say(`- drift: ${d.path} (${d.now})`);
+      for (const e of r.errors.slice(0, 40)) say(`- could not read ${e.repo}: ${e.error}`);
+      say(`build: ${JSON.stringify(build())}`);
+    } else { console.error('usage: observatory.mjs run [--full] [--repos-file f] [--backfill-days n] [--only a/b,...] | build | page | publish'); process.exit(2); }
+  } catch (e) { say(`### Observatory\n- **failed:** ${clean(e.message, 300)}`); process.exit(1); }
+}

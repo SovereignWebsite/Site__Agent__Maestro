@@ -1,0 +1,22 @@
+{
+ "about": "Agent Observatory collector settings. Kept by cl-1.observatory@dinis. orgs: whose public repositories are listed; data_dir: where the public export lives (served); backfill_days: how far back a repository seen for the first time is read; full_every_days: the drift check (every repository's tree and documents re-read); page_dir: where the page is written; page_days: how many days of events the page carries (the whole log stays in data/events/). commit_override: Dinis's words (quoted, with where and when) that allowed the daily run; the Action's commit carries them as its Owner override line, and commits nothing while it is empty.",
+ "orgs": [
+  "SovereignWebsite",
+  "SovereignWeb-Site"
+ ],
+ "exclude_repos": [],
+ "data_dir": "site/observatory/data",
+ "backfill_days": 14,
+ "full_every_days": 7,
+ "page_days": 14,
+ "decisions": {
+  "repos": [
+   "SovereignWebsite/Site__Agent__Decisions"
+  ]
+ },
+ "extra_accounts": {
+  "cg-1": "ChatGPT"
+ },
+ "page_dir": "site/observatory",
+ "commit_override": ""
+}

@@ -1,0 +1,14 @@
+.xr{position:absolute;inset:0;display:grid;grid-template-rows:auto minmax(180px,1fr) auto;padding:12px 3%;overflow:auto;color:var(--ink);background:var(--bg)}
+.xr header,.xr footer>div{display:flex;align-items:center;gap:14px;justify-content:space-between}
+.xr small,.xr output{font:12px var(--mono);color:var(--muted)}
+.xr .tag{min-height:44px}
+.xr-map{position:relative;display:grid;place-items:center}
+.xr-map canvas{position:absolute;inset:0;width:100%;height:100%;touch-action:none;cursor:grab}
+.xr-map small{position:absolute;left:0;bottom:6px;pointer-events:none;font-size:11px}
+.xr footer{border-top:1px solid var(--line);padding-top:8px;max-width:900px;margin:auto;width:100%}
+.xr input{flex:1;min-width:0;height:44px;accent-color:var(--accent)}
+.xr output{white-space:nowrap}
+.xr button.xr-evidence{background:transparent;color:inherit;display:block;text-align:center;cursor:pointer;border:0;width:100%;min-height:48px;font:inherit}
+.xr-evidence strong{display:block;font-size:15px;margin-top:5px;overflow-wrap:anywhere}
+.xr-evidence:hover strong{color:var(--accent)}
+@media(max-width:600px){.xr-evidence strong{font-size:13px}.xr small{font-size:10px}.xr header{gap:4px}}
