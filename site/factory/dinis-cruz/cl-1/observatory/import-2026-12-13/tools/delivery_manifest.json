@@ -1,0 +1,174 @@
+{
+ "org": "SovereignWeb-Site",
+ "ref": "dev",
+ "trees": {
+  "Site__Delivery__F-0024__Delivery-Sites": "d830bc229f4d0bd170d4988ac7dcf6bc0568cbfd",
+  "Site__Factory": "4df31d03aa0ffa34f224f4828000439f252da8fe",
+  "Site__Delivery__F-0012__Bookvault": "4039e9c7dc1857e833e23820cd6936c9b2a94e4e",
+  "Site__Delivery__F-0032__Refund-Desk": "756d4b30d497ca50bceb48a5f2761273396c6cfe",
+  "Site__Delivery__F-0028__Marcelo-Capitani": "11f70516be92b56c9cf70c93b3cc8a8b45e9dff9",
+  "Site__Delivery__F-0014__Team-Visualisation": "4966f721c53c20f59df3f2c0d625b5a51eed2ffe",
+  "Site__Delivery__F-0015__SG-Send": "f86be6d1e0bdc9e8f1be0be348dd386597bd7ecc",
+  "Site__Delivery__F-0033__Controlled-Language": "c60a42e2b2fb24c2e13f38b2d62ff65e03e18749",
+  "Site__Delivery__F-0002__First-Deliveries": "4271681ffaa208cd3db664fe5baf21ac04e337fe",
+  "Site__Delivery__F-0013__Audio-Genius": "fa4bec534ad95e2c8dfed5a3893f147ab058c9c5",
+  "Site__Delivery__F-0036__Predictions-2027": "8ab96923202adf238162e696b4927bcbd8a790f5",
+  "Site__Delivery__F-0034__Suno-Video-Analysis": "47ecdd90b450df7edfcfe0f4a8f18d8388a1d6fc",
+  "Site__Delivery__F-0030__Yours-To-Keep": "358c15d042fb5dd5f32810b5f426f9aa65336510",
+  "Site__Delivery__F-0021__Black-Hat-Presentation": "5508665e50bc975c3fdc1f07c48550ba4a275abc",
+  "Site__Delivery__F-0016__Streaming-Comedy-Movies": "c4d331d664f21f06e89a6d014eb3e1df42864da5",
+  "Site__Delivery__F-0035__Secure-File-Transfer": "782b6e4655778a11a825824f4ed01484bf73bff0"
+ },
+ "files": [
+  [
+   "Site__Factory",
+   "team/padel-director/agent.json",
+   "0a1644e2d764167f1909445310c05689644e0561"
+  ],
+  [
+   "Site__Factory",
+   "team/padel-production/agent.json",
+   "bc30991026f9796d8252a0ca6ef1b25c631eb9e4"
+  ],
+  [
+   "Site__Factory",
+   "team/padel/agent.json",
+   "5bf9ff9c10eb8f213ab9269b03613349eb9d3198"
+  ],
+  [
+   "Site__Delivery__F-0012__Bookvault",
+   "site/keys/cl-1.services.conductor.json",
+   "16b442b4837d86ebb019e3f313b612c65cfb3ce4"
+  ],
+  [
+   "Site__Delivery__F-0012__Bookvault",
+   "site/keys/cl-4.services.pipeline.json",
+   "dbc62eb40cf0b3a9d9697c1d4d05a48e4502c372"
+  ],
+  [
+   "Site__Delivery__F-0012__Bookvault",
+   "site/keys/cl-4.workshop.editor.json",
+   "b077594f9cbfeff33da32887c5ffdd0d3e1cbdc7"
+  ],
+  [
+   "Site__Delivery__F-0012__Bookvault",
+   "site/keys/cl-8.services.bookvault.json",
+   "1a990bc362a2621063fac5124b2c0479fa34adbb"
+  ],
+  [
+   "Site__Delivery__F-0032__Refund-Desk",
+   "site/keys/cl-1.services.refund-desk.json",
+   "d5f7af33b2671268d05d71c77570bf4dfaf82b9b"
+  ],
+  [
+   "Site__Delivery__F-0028__Marcelo-Capitani",
+   "site/keys/cl-2.services.padel-2.json",
+   "8b876c7de41a5f347bd073378fa83d4906f421ed"
+  ],
+  [
+   "Site__Delivery__F-0028__Marcelo-Capitani",
+   "site/keys/cl-2.services.padel-director.json",
+   "cc62406803818bf3401cab040b8786470a5c32bd"
+  ],
+  [
+   "Site__Delivery__F-0028__Marcelo-Capitani",
+   "site/keys/cl-2.services.padel-production.json",
+   "7e0a79888a5d1d015daaca1c48d8e31723b1ead4"
+  ],
+  [
+   "Site__Delivery__F-0014__Team-Visualisation",
+   "page-team.json",
+   "fca325a4d3906a4f255f8623498cadd4cc424c21"
+  ],
+  [
+   "Site__Delivery__F-0014__Team-Visualisation",
+   "site/keys/cl-1.services.conductor.json",
+   "16b442b4837d86ebb019e3f313b612c65cfb3ce4"
+  ],
+  [
+   "Site__Delivery__F-0014__Team-Visualisation",
+   "site/keys/cl-4.services.pipeline.json",
+   "dbc62eb40cf0b3a9d9697c1d4d05a48e4502c372"
+  ],
+  [
+   "Site__Delivery__F-0014__Team-Visualisation",
+   "site/keys/cl-4.workshop.editor.json",
+   "b077594f9cbfeff33da32887c5ffdd0d3e1cbdc7"
+  ],
+  [
+   "Site__Delivery__F-0015__SG-Send",
+   "site/keys/cl-1.services.conductor.json",
+   "16b442b4837d86ebb019e3f313b612c65cfb3ce4"
+  ],
+  [
+   "Site__Delivery__F-0015__SG-Send",
+   "site/keys/cl-4.services.pipeline.json",
+   "dbc62eb40cf0b3a9d9697c1d4d05a48e4502c372"
+  ],
+  [
+   "Site__Delivery__F-0015__SG-Send",
+   "site/keys/cl-4.workshop.editor.json",
+   "b077594f9cbfeff33da32887c5ffdd0d3e1cbdc7"
+  ],
+  [
+   "Site__Delivery__F-0002__First-Deliveries",
+   "site/keys/cl-1.services.conductor.json",
+   "16b442b4837d86ebb019e3f313b612c65cfb3ce4"
+  ],
+  [
+   "Site__Delivery__F-0013__Audio-Genius",
+   "site/keys/cl-1.services.conductor.json",
+   "16b442b4837d86ebb019e3f313b612c65cfb3ce4"
+  ],
+  [
+   "Site__Delivery__F-0013__Audio-Genius",
+   "site/keys/cl-4.services.pipeline.json",
+   "dbc62eb40cf0b3a9d9697c1d4d05a48e4502c372"
+  ],
+  [
+   "Site__Delivery__F-0013__Audio-Genius",
+   "site/keys/cl-4.workshop.editor.json",
+   "b077594f9cbfeff33da32887c5ffdd0d3e1cbdc7"
+  ],
+  [
+   "Site__Delivery__F-0036__Predictions-2027",
+   "page-team.json",
+   "dc4270b192cc20b6693062b1d2c89bf3f1740b16"
+  ],
+  [
+   "Site__Delivery__F-0036__Predictions-2027",
+   "site/keys/cl-1.newsroom.predictions-2027.json",
+   "3e6ac4d3d14c32a42b904262cac94f512913d40f"
+  ],
+  [
+   "Site__Delivery__F-0030__Yours-To-Keep",
+   "site/keys/cl-1.productions.sovereign-creation.json",
+   "ba14e32968f1c623dbf1a60dd036483332648d03"
+  ],
+  [
+   "Site__Delivery__F-0021__Black-Hat-Presentation",
+   "delivery/team.json",
+   "e23b7b6a978e37b2af651d16522be61ccc169723"
+  ],
+  [
+   "Site__Delivery__F-0021__Black-Hat-Presentation",
+   "site/keys/cl-1.services.conductor.json",
+   "16b442b4837d86ebb019e3f313b612c65cfb3ce4"
+  ],
+  [
+   "Site__Delivery__F-0021__Black-Hat-Presentation",
+   "site/keys/cl-4.workshop.editor.json",
+   "b077594f9cbfeff33da32887c5ffdd0d3e1cbdc7"
+  ],
+  [
+   "Site__Delivery__F-0035__Secure-File-Transfer",
+   "site/keys/cl-1.services.critic.json",
+   "9d9cd6382ef630916b9f6f43215b3586ddfa8799"
+  ],
+  [
+   "Site__Delivery__F-0035__Secure-File-Transfer",
+   "site/keys/cl-1.services.industry-review.json",
+   "935a6e1795b2e7bc2948e0964c015dcb36114841"
+  ]
+ ]
+}

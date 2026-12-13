@@ -1,0 +1,95 @@
+.net {
+  position:absolute;inset:0;container-type:inline-size;overflow:auto;
+  background-image:radial-gradient(color-mix(in srgb,var(--muted) 22%, transparent) .65px, transparent .9px);
+  background-size:18px 18px;color:var(--ink);font-size:14px;text-align:left;-webkit-tap-highlight-color:transparent
+}
+.net button {background:transparent;font:inherit;color:inherit;border:0;margin:0;padding:0;min-height:44px;cursor:pointer;text-align:left;touch-action:manipulation}
+.net button:focus-visible {outline:2px solid var(--accent);outline-offset:3px}
+.net button:disabled {opacity:.25;cursor:default}
+.net-bar,.net-foot {display:flex;align-items:center;gap:10px;justify-content:space-between;padding:0 2%;height:56px;font-size:13px;color:var(--muted)}
+.net-modes {display:flex;align-items:center}
+.net-modes button,.net-guide button,.net-foot button {position:relative;padding:0 14px;color:var(--muted);font-weight:550;white-space:nowrap}
+.net-modes button[aria-pressed=true],.net-guide button,.net-foot button {color:var(--accent)}
+.net-modes button[aria-pressed=true]:before,.net-guide button:before,.net-foot button:before {content:'';position:absolute;inset:5px 0;background:currentColor;opacity:.1;border-radius:8px}
+.net-foot {font-size:12px;line-height:1.4}
+.net-foot span {overflow-wrap:anywhere}
+.net-plot {position:relative;isolation:isolate}
+.net-plot svg {display:block;position:absolute;inset:0;overflow:visible;pointer-events:none}
+.net-plot g,.net button.net-venue,.net button.net-peer {transition:opacity .2s}
+.net .net-dim {opacity:.3}
+.net-flow {stroke-linecap:round;stroke-dasharray:3 100;animation:net-move 7s linear infinite}
+.net .net-reverse {animation-direction:reverse}
+@keyframes net-move {to{stroke-dashoffset:-103}}
+@media(prefers-reduced-motion:reduce){.net-flow{display:none}}
+.net-rail {
+  position:absolute;top:-40px;transform:translateX(-50%);
+  display:flex;align-items:center;justify-content:space-between;white-space:nowrap;
+  height:40px;border-bottom:1px solid var(--line);
+  text-transform:uppercase;letter-spacing:.09em;color:var(--muted);font:600 10px var(--mono)
+}
+.net-vhead {left:var(--middle);width:var(--mw)}
+.net-phead {left:var(--end);width:var(--ew)}
+.net-steps {display:flex;align-items:center;letter-spacing:0}
+.net-steps button {width:44px;text-align:center;font:22px/1 sans-serif;color:var(--ink)}
+.net button.net-venue,.net button.net-peer,.net .net-empty,.net .net-focus {position:absolute;transform:translate(-50%,-50%)}
+.net button.net-venue {
+  left:var(--middle);width:var(--mw);border:1px solid color-mix(in srgb,var(--tone) 46%,var(--panel));
+  border-radius:9px;background:color-mix(in srgb,var(--tone) 7%,var(--panel));padding:9px 12px
+}
+.net button.net-venue:before,.net button.net-venue:after,.net button.net-peer:before {
+  content:'';position:absolute;top:50%;transform:translate(-50%,-50%);width:7px;height:7px;border-radius:2px;
+  background:var(--tone);left:0;box-shadow:0 0 8px color-mix(in srgb,var(--tone) 44%,transparent)
+}
+.net button.net-venue:after {left:100%}
+.net button.net-peer:before {border-radius:50%;height:9px;width:9px;outline:1px solid var(--tone);outline-offset:3px}
+.net button.net-peer {left:var(--end);width:var(--ew);padding-left:18px;line-height:1.1}
+.net strong,.net small {display:block;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+.net strong {font-size:clamp(13px,1.43cqw,16px);font-weight:560;letter-spacing:-.02em;line-height:1.3}
+.net small {margin-top:3px;font:11px/1.2 var(--mono);color:var(--muted)}
+.net button.net-venue[aria-pressed=true],.net button.net-venue:hover {border-color:var(--tone);background:color-mix(in srgb,var(--tone) 15%,var(--panel))}
+.net button.net-peer:hover strong,.net button.net-focus:hover strong {color:var(--accent)}
+.net .net-focus {top:50%;left:var(--source);width:20%;display:grid;place-items:center;text-align:center}
+.net-core {
+  display:grid;place-items:center;width:clamp(60px,8cqw,104px);aspect-ratio:1;border-radius:50%;position:relative;
+  border:1px solid color-mix(in srgb,var(--tone) 64%,transparent);
+  background:radial-gradient(circle,color-mix(in srgb,var(--tone) 30%,var(--bg)),var(--bg) 71%);
+  box-shadow:0 0 60px color-mix(in srgb,var(--tone) 16%,transparent)
+}
+.net-core:before,.net-core:after {content:'';position:absolute;inset:9%;border:1px dashed var(--tone);border-radius:50%;opacity:.6}
+.net-core:after {inset:23%;border-style:solid;opacity:1}
+.net-core span {height:34%;aspect-ratio:1;border-radius:100%;background:var(--tone);box-shadow:0 0 17px var(--tone)}
+.net-name {position:absolute;top:calc(100% + 13px);width:100%}
+.net-name small {text-transform:uppercase;font-size:10px;letter-spacing:.07em;margin:0 0 5px}
+.net-name strong {white-space:normal;overflow-wrap:anywhere}
+.net .net-empty {left:55%;top:50%;color:var(--muted);line-height:1.5}
+.net .net-lone {left:var(--end);width:var(--ew);font-size:13px}
+.net .net-empty button {display:block;color:var(--accent);font-weight:600;overflow-wrap:anywhere}
+@container (max-width:1080px) {
+  .net-rail {letter-spacing:0}
+  .net-steps button {width:clamp(29px,6cqw,44px)}
+  .net-vhead {width:31%}
+  .net-phead {width:27%}
+  .net-guide,.net-bar,.net-foot {font-size:12px}
+  .net small {font-size:10px}
+  .net button.net-venue {padding:8px}
+  .net button.net-peer {padding-left:13px}
+}
+@container (max-width:559px) {
+  .net .net-focus {top:-76px;left:50%;width:92%;display:flex;align-items:center;gap:14px;text-align:left}
+  .net-core {width:46px;flex:none}
+  .net-name {position:static;min-width:0}
+  .net-name strong {white-space:nowrap}
+  .net .net-empty:not(.net-lone) {left:50%;width:86%;text-align:center}
+  .net-rail {width:44%}
+  .net-vhead {left:24%}
+  .net-phead {left:76%}
+  .net button.net-venue:before {display:none}
+  .net-modes button,.net-foot button,.net-guide button {padding:0 8px}
+  .net-guide {font-size:0}
+  .net-guide button {font-size:12px}
+  .net-foot {padding:0 4%;height:65px}
+  .net button.net-venue small {font:11px/1.4 sans-serif}
+}
+@container(max-width:360px) {
+ .net-guide {display:none}
+}
