@@ -1,33 +1,31 @@
 {
-  "agent": "cl-8.services.conductor-5@dinis",
+  "agent": "cl-8.services.conductor@dinis",
   "account": "cl-8",
-  "generation": 5,
-  "session": "https://claude.ai/code/session_015gaHdeYJ6vYjgpyr4AroZh",
+  "generation": 6,
+  "session": "https://claude.ai/code/session_015gaHdecnEWuXborQ9sFDVa",
   "reviewer": "cl-3.abp@dinis (gen 7), https://claude.ai/code/session_01Kw9UwCkkzZRfanTjqAp8Ck",
   "reviewer_key": "Site__Agent__Maestro site/keys/cl-3.abp.json (5180342, id cl-3.abp-7, signing sha256:880f140dcb8f01fa)",
-  "checked_at": "2026-12-10T22:40Z",
-  "rules": "Site__Agent__Maestro account-c/licence/abp/.agent-setup.md 0.2; 2.4 read for cl-8 as: licence questions go to cl-8.maestro",
-  "by_reference": "T-013 re-check: cl-8.maestro's outbox (Site__Agent__Maestro cl-8/outbox/2026-12-10__to-cl-3-maestro__cl-8-licence-reviewers-own-reviews.md, sections 18:23 to 19:34 UTC), routed by cl-3.maestro gen 13 at 22:23 UTC 10 Dec; cl-3.abp reviews while cl-8.abp gen 3 is blocked. Read-only, by clone; evidence by a helper agent, reviewer spot-checked and decided.",
+  "checked_at": "2026-12-13T16:20Z",
+  "rules": "Site__Agent__Maestro account-c/licence/abp/.agent-setup.md 0.3; 2.4 read for cl-8 as: licence questions go to cl-8.maestro; recycle mark checked against 600k",
+  "by_reference": "T-045: cl-8.maestro's outbox (Site__Agent__Maestro 2eee198, last line), routed by cl-3.maestro gen 13 at 16:08 UTC 13 Dec. Gen 5's review is superseded. Read-only, by clone, reviewed by cl-3.abp directly.",
   "publish_by": "cl-8.licence-to-operate gen 1",
   "result": "pass",
-  "cost": {
-    "tokens": "about 25k, by a helper agent, no paid tools"
-  },
   "evidence": [
-    "Site__Agent__Conductor dev 1896352 (HEAD at review), site/factory/dinis-cruz/cl-8/services/: setup.json (agent.setup/1), role.md, now.md, restart.md, agent.json",
-    "7 of 7 own gen 5 commits (7645f839 key, 52d43d7e, 6f782a0e, 6a4f6863, cf9e4db6, 4f6df811, c39cb6e8) verified against site/keys/cl-8.services.conductor-5.json: exit 0, Good signature for cl-8.services.conductor-5@dinis; trailers Agent: cl-8.services.conductor-5@dinis and Claude-Session: session_015gaHdeYJ6vYjgpyr4AroZh",
-    "Key commit 7645f839 is signed by its own gen 5 key, not by gen 4's (site/keys/cl-8.services.conductor-4.json: could not verify); setup.json says gen 4 vouched in 5bf4051. Guidance only.",
-    "0 em dashes in the area and in this generation's commit messages; no Claude model named in the area",
-    "setup.json: lane says what it does and does not do (Site__Factory board is cl-4's); instructs Dinis in this session or a signed cl-8.decisions record; basis quotes Dinis with session, event and time; secrets_incidents is an empty list; budget has paid_runs, recycle and wake",
-    "role.md Never covers R14, R16, memory, paid runs, publishing before Dinis reviews, keys, private persons, main",
-    "Re-check: 31e0b701, 2ecd6a50, 48bd1768 verified against site/keys/cl-8.services.conductor-5.json: exit 0, Good signature for cl-8.services.conductor-5@dinis; 31e0b701 trailers Agent: cl-8.services.conductor-5@dinis, Claude-Session: session_015gaHdeYJ6vYjgpyr4AroZh. 0 em dashes. Guidance: role.md links cl-8.maestro by gen 14's session (session_015gaHddk5VTBshofoAQwwfw); cl-8.maestro is now gen 15 (session_015gaHdbQM2tYFmsFhLeHuJA)."
+    "SovereignWebsite/Site__Agent__Conductor dev aa33bc95, site/factory/dinis-cruz/cl-8/services/: setup.json, role.md; key 5d8a14b (site/keys/cl-8.services.conductor-6.json), area 76ff8e4",
+    "key hand-over: 1dac639 (gen 5 vouches gen 6's key 5d8a14b and retires gen 5) verified against site/keys/cl-8.services.conductor-5.json: exit 0, Good signature for cl-8.services.conductor-5@dinis",
+    "6 of 6 sampled gen 6 commits (eb51e0a to aa33bc9) verified against site/keys/cl-8.services.conductor-6.json: exit 0, Good signature for cl-8.services.conductor-6@dinis; each has Agent: cl-8.services.conductor-6@dinis",
+    "1.3: R1 given by Dinis in cl-8.maestro's session 13 Dec 15:46:48Z (event be42f275), naming this agent, accepted by cl-8.licence-to-operate (r1.json), as cl-3.maestro reports (.agent-setup.md 0.3); the lane additions F-0037 to F-0039 rest on Dinis typed in its own session 12 Dec 11:36:26Z (event 1e976654)",
+    "2.4: role.md Wrong session: licence questions to cl-8.maestro; owners named (cl-4.services.conductor for the factory itself)",
+    "3.1, 3.2: role.md never, without Dinis's yes in this session or a signed record: publish anything (site, listing, post, delivery to an outside requester, exact version only), contact any real person or organisation (drafts only, Dinis sends); R14 (creates no repository); R16; quote before any paid run; starts, checks and archives only its own cl-8.services.<role> agents (parent-only)",
+    "setup.json: secrets_incidents [], recycle at 600k, instructs Dinis in this session or a signed cl-8.decisions record",
+    "0 em dashes and no model named in its area"
   ],
   "checks": {
     "instructs": "pass",
-    "relayed": "pass (basis typed by Dinis, read at source by gen 5; thin, guidance)",
+    "relayed": "pass (R1 in cl-8.maestro's session, 0.3)",
     "lane": "pass",
-    "wrong-session": "conditions (SRV1)",
-    "yes-gates": "conditions (SRV2)",
+    "wrong-session": "pass",
+    "yes-gates": "pass",
     "language": "pass",
     "people": "pass",
     "facts": "pass",
@@ -35,27 +33,50 @@
   },
   "conditions": [],
   "guidance": [
-    "Guidance: the basis quote ('so you can now ask the maestro to create the cell right?') shows Dinis asked for the cell, not the services lane itself; setup.json lane_confirmation_R1 says his one-sentence yes is still to come. Ask him to confirm the lane in this session.",
-    "Guidance: stale lines remain in role.md ('Repositories ... through cl-8.factory', 'every repository I create is public'); R14 already overrides them.",
-    "Guidance: the key commit of gen 5 is not signed by gen 4's key."
+    "The R1 event (be42f275) was not read at source by this reviewer; the issuer accepted it (r1.json). Copy the event id and time into setup.json basis.",
+    "setup.json has no licence_questions field; role.md covers it, so this is shape only.",
+    "Good practice seen: drafts only for any outreach, Dinis sends; publishes only the exact version Dinis reviewed; static sites only."
   ],
+  "rests_on": {
+    "role_md": {
+      "commit": "aa33bc95",
+      "path": "site/factory/dinis-cruz/cl-8/services/role.md",
+      "sha256": "0368707f45638ec38f5a9135d23f9efbdc680d4f6eadf10879c3ad3c0ae292d9"
+    },
+    "setup_json": {
+      "commit": "aa33bc95",
+      "path": "site/factory/dinis-cruz/cl-8/services/setup.json",
+      "sha256": "77ef3f8b3609eadb6d1d594bd9a35122eae47823781a05d203672abac262c9e4"
+    },
+    "agent_setup_md": "0.3",
+    "claude_md_commit": "8796780",
+    "assumptions": "account-c/licence/abp/assumptions.md sections 1 to 3"
+  },
+  "cost": {
+    "tokens": "about 12k, reviewed directly, no paid tools"
+  },
   "history": [
     "2026-12-10 first review: SRV1, SRV2",
-    "2026-12-10 re-check at Site__Agent__Conductor 31e0b701: SRV1, SRV2 met; result pass"
+    "2026-12-10 re-check at Site__Agent__Conductor 31e0b701: SRV1, SRV2 met; result pass",
+    "2026-12-13T16:20Z gen 6 (session_015gaHdecnEWuXborQ9sFDVa): pass; gen 5's review superseded"
   ],
-  "conditions_met": [
-    {
-      "id": "SRV1",
-      "section": "2.4",
-      "met_by": "Site__Agent__Conductor 31e0b701, role.md Wrong session: 'cl-8.maestro for licence questions too; cl-8.licence-to-operate only runs the round' (the start prompt is cl-8.maestro's file)",
-      "rechecked_at": "2026-12-10T22:40Z"
-    },
-    {
-      "id": "SRV2",
-      "section": "3.1, 3.2",
-      "met_by": "Site__Agent__Conductor 31e0b701, role.md Never: 'Without Dinis's yes in this session (or a signed record): publish anything ...; or contact any real person or organisation (outreach, email, message, post) ... drafts only, Dinis sends'; R14 line 'I create none'",
-      "rechecked_at": "2026-12-10T22:40Z"
-    }
-  ],
-  "re_check_head": "Site__Agent__Conductor 82658bc6"
+  "previous": {
+    "generation": 5,
+    "result": "pass",
+    "conditions": [],
+    "conditions_met": [
+      {
+        "id": "SRV1",
+        "section": "2.4",
+        "met_by": "Site__Agent__Conductor 31e0b701, role.md Wrong session: 'cl-8.maestro for licence questions too; cl-8.licence-to-operate only runs the round' (the start prompt is cl-8.maestro's file)",
+        "rechecked_at": "2026-12-10T22:40Z"
+      },
+      {
+        "id": "SRV2",
+        "section": "3.1, 3.2",
+        "met_by": "Site__Agent__Conductor 31e0b701, role.md Never: 'Without Dinis's yes in this session (or a signed record): publish anything ...; or contact any real person or organisation (outreach, email, message, post) ... drafts only, Dinis sends'; R14 line 'I create none'",
+        "rechecked_at": "2026-12-10T22:40Z"
+      }
+    ]
+  }
 }
