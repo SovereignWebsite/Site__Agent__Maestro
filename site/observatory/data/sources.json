@@ -95,19 +95,19 @@
   "status": "active",
   "at": "2026-12-12T22:05:51+00:00"
  },
- "SovereignWeb-Site/Site__Delivery__F-0028__name-81a8-name-da7f:site/keys/cl-2.services.padel-2.json": {
+ "SovereignWeb-Site/Site__Delivery__F-0028__name-2996ad-name-b0ab87:site/keys/cl-2.services.padel-2.json": {
   "kind": "key",
   "id": "cl-2.services.padel-2@dinis",
   "status": "active",
   "at": "2026-12-12T22:05:56+00:00"
  },
- "SovereignWeb-Site/Site__Delivery__F-0028__name-81a8-name-da7f:site/keys/cl-2.services.padel-director.json": {
+ "SovereignWeb-Site/Site__Delivery__F-0028__name-2996ad-name-b0ab87:site/keys/cl-2.services.padel-director.json": {
   "kind": "key",
   "id": "cl-2.services.padel-director@dinis",
   "status": "active",
   "at": "2026-12-12T22:05:56+00:00"
  },
- "SovereignWeb-Site/Site__Delivery__F-0028__name-81a8-name-da7f:site/keys/cl-2.services.padel-production.json": {
+ "SovereignWeb-Site/Site__Delivery__F-0028__name-2996ad-name-b0ab87:site/keys/cl-2.services.padel-production.json": {
   "kind": "key",
   "id": "cl-2.services.padel-production@dinis",
   "status": "active",
@@ -1198,14 +1198,14 @@
    "design.c",
    "journalist@newsroom",
    "conductor.c",
-   "ssc.conductor@SSC-May27.name-b75a",
+   "ssc.conductor@SSC-May27.name-4bc14a",
    "maestro.b@account-b.dinis"
   ],
   "at": "2026-12-13T13:48:39+00:00"
  },
  "SovereignWebsite/AgileCell__Video__SSC-Folk-Heritage:site/keys/audience-panel.json": {
   "kind": "key",
-  "id": "audience-panel@SSC-May27.name-b75a",
+  "id": "audience-panel@SSC-May27.name-4bc14a",
   "status": "active",
   "at": "2026-12-13T13:48:39+00:00"
  },
@@ -1235,49 +1235,49 @@
  },
  "SovereignWebsite/AgileCell__Video__SSC-Folk-Heritage:site/keys/productions.bagurumba.json": {
   "kind": "key",
-  "id": "productions.bagurumba@SSC-May27.name-b75a",
+  "id": "productions.bagurumba@SSC-May27.name-4bc14a",
   "status": "active",
   "at": "2026-12-13T13:48:39+00:00"
  },
  "SovereignWebsite/AgileCell__Video__SSC-Folk-Heritage:site/keys/productions.brahmaputra.json": {
   "kind": "key",
-  "id": "productions.brahmaputra@SSC-May27.name-b75a",
+  "id": "productions.brahmaputra@SSC-May27.name-4bc14a",
   "status": "active",
   "at": "2026-12-13T13:48:39+00:00"
  },
  "SovereignWebsite/AgileCell__Video__SSC-Folk-Heritage:site/keys/productions.river.json": {
   "kind": "key",
-  "id": "productions.river@SSC-May27.name-b75a",
+  "id": "productions.river@SSC-May27.name-4bc14a",
   "status": "active",
   "at": "2026-12-13T13:48:39+00:00"
  },
  "SovereignWebsite/AgileCell__Video__SSC-Folk-Heritage:site/keys/productions.two-teams.json": {
   "kind": "key",
-  "id": "productions.two-teams@SSC-May27.name-b75a",
+  "id": "productions.two-teams@SSC-May27.name-4bc14a",
   "status": "active",
   "at": "2026-12-13T13:48:39+00:00"
  },
  "SovereignWebsite/AgileCell__Video__SSC-Folk-Heritage:site/keys/ssc.conductor.json": {
   "kind": "key",
-  "id": "ssc.conductor@SSC-May27.name-b75a",
+  "id": "ssc.conductor@SSC-May27.name-4bc14a",
   "status": "active",
   "at": "2026-12-13T13:48:39+00:00"
  },
  "SovereignWebsite/AgileCell__Video__SSC-Folk-Heritage:site/keys/ssc.liaison.json": {
   "kind": "key",
-  "id": "ssc.liaison@SSC-May27.name-b75a",
+  "id": "ssc.liaison@SSC-May27.name-4bc14a",
   "status": "active",
   "at": "2026-12-13T13:48:39+00:00"
  },
  "SovereignWebsite/AgileCell__Video__SSC-Folk-Heritage:site/keys/story-editor.json": {
   "kind": "key",
-  "id": "story-editor@SSC-May27.name-b75a",
+  "id": "story-editor@SSC-May27.name-4bc14a",
   "status": "active",
   "at": "2026-12-13T13:48:39+00:00"
  },
  "SovereignWebsite/AgileCell__Video__SSC-Folk-Heritage:site/keys/voice.json": {
   "kind": "key",
-  "id": "voice@SSC-May27.name-b75a",
+  "id": "voice@SSC-May27.name-4bc14a",
   "status": "active",
   "at": "2026-12-13T13:48:39+00:00"
  },
@@ -1967,7 +1967,7 @@
   "generation": null,
   "updated": "2026-11-26T23:30Z",
   "status": null,
-  "at": "2026-12-13T23:38:38+00:00"
+  "at": "2026-12-13T23:48:51+00:00"
  },
  "SovereignWebsite/Site__Agent__Conductor:site/factory/dinis-cruz/account-f/cbr/agent.json": {
   "kind": "agent",
@@ -1978,7 +1978,7 @@
   "generation": null,
   "updated": "2026-11-26T16:40Z",
   "status": null,
-  "at": "2026-12-13T23:38:38+00:00"
+  "at": "2026-12-13T23:48:51+00:00"
  },
  "SovereignWebsite/Site__Agent__Conductor:site/factory/dinis-cruz/account-f/sgit/agent.json": {
   "kind": "agent",
@@ -1989,7 +1989,7 @@
   "generation": null,
   "updated": "2026-11-27T01:42Z",
   "status": null,
-  "at": "2026-12-13T23:38:38+00:00"
+  "at": "2026-12-13T23:48:51+00:00"
  },
  "SovereignWebsite/Site__Agent__Conductor:site/factory/dinis-cruz/account-f/sovereignwebsite/agent.json": {
   "kind": "agent",
@@ -2000,7 +2000,7 @@
   "generation": null,
   "updated": "2026-11-29T10:19Z",
   "status": null,
-  "at": "2026-12-13T23:38:38+00:00"
+  "at": "2026-12-13T23:48:51+00:00"
  },
  "SovereignWebsite/Site__Agent__Conductor:site/factory/dinis-cruz/cl-1/conductor.crm/agent.json": {
   "kind": "agent",
@@ -2011,7 +2011,7 @@
   "generation": null,
   "updated": "2026-12-01T20:55Z",
   "status": null,
-  "at": "2026-12-13T23:38:38+00:00"
+  "at": "2026-12-13T23:48:51+00:00"
  },
  "SovereignWebsite/Site__Agent__Conductor:site/factory/dinis-cruz/cl-1/conductor.studio/agent.json": {
   "kind": "agent",
@@ -2022,7 +2022,7 @@
   "generation": null,
   "updated": "2026-12-07T13:07Z",
   "status": null,
-  "at": "2026-12-13T23:38:38+00:00"
+  "at": "2026-12-13T23:48:51+00:00"
  },
  "SovereignWebsite/Site__Agent__Conductor:site/factory/dinis-cruz/cl-1/google/agent.json": {
   "kind": "agent",
@@ -2033,7 +2033,7 @@
   "generation": 5,
   "updated": "2026-12-13T21:11Z",
   "status": null,
-  "at": "2026-12-13T23:38:38+00:00"
+  "at": "2026-12-13T23:48:51+00:00"
  },
  "SovereignWebsite/Site__Agent__Conductor:site/factory/dinis-cruz/cl-1/health.metrics/agent.json": {
   "kind": "agent",
@@ -2044,7 +2044,7 @@
   "generation": 1,
   "updated": "2026-12-13T22:34Z",
   "status": null,
-  "at": "2026-12-13T23:38:38+00:00"
+  "at": "2026-12-13T23:48:51+00:00"
  },
  "SovereignWebsite/Site__Agent__Conductor:site/factory/dinis-cruz/cl-1/health.mykneescore/agent.json": {
   "kind": "agent",
@@ -2055,7 +2055,7 @@
   "generation": 1,
   "updated": "2026-12-13T22:41Z",
   "status": null,
-  "at": "2026-12-13T23:38:38+00:00"
+  "at": "2026-12-13T23:48:51+00:00"
  },
  "SovereignWebsite/Site__Agent__Conductor:site/factory/dinis-cruz/cl-1/health.site/agent.json": {
   "kind": "agent",
@@ -2066,7 +2066,7 @@
   "generation": 1,
   "updated": "2026-12-13T22:32Z",
   "status": null,
-  "at": "2026-12-13T23:38:38+00:00"
+  "at": "2026-12-13T23:48:51+00:00"
  },
  "SovereignWebsite/Site__Agent__Conductor:site/factory/dinis-cruz/cl-1/health.supplements/agent.json": {
   "kind": "agent",
@@ -2075,9 +2075,9 @@
   "cell": null,
   "parent": "cl-1.health.conductor@dinis",
   "generation": 1,
-  "updated": "2026-12-13T23:40Z",
+  "updated": "2026-12-13T23:48Z",
   "status": null,
-  "at": "2026-12-13T23:38:38+00:00"
+  "at": "2026-12-13T23:48:51+00:00"
  },
  "SovereignWebsite/Site__Agent__Conductor:site/factory/dinis-cruz/cl-1/health/agent.json": {
   "kind": "agent",
@@ -2086,9 +2086,9 @@
   "cell": null,
   "parent": "cl-1.maestro@dinis",
   "generation": 1,
-  "updated": "2026-12-13T19:03Z",
+  "updated": "2026-12-13T23:48Z",
   "status": null,
-  "at": "2026-12-13T23:38:38+00:00"
+  "at": "2026-12-13T23:48:51+00:00"
  },
  "SovereignWebsite/Site__Agent__Conductor:site/factory/dinis-cruz/cl-1/send/agent.json": {
   "kind": "agent",
@@ -2099,7 +2099,7 @@
   "generation": 1,
   "updated": "2026-12-10T20:31Z",
   "status": null,
-  "at": "2026-12-13T23:38:38+00:00"
+  "at": "2026-12-13T23:48:51+00:00"
  },
  "SovereignWebsite/Site__Agent__Conductor:site/factory/dinis-cruz/cl-1/services.critic/agent.json": {
   "kind": "agent",
@@ -2110,7 +2110,7 @@
   "generation": 1,
   "updated": "2026-12-12T04:03:15Z",
   "status": null,
-  "at": "2026-12-13T23:38:38+00:00"
+  "at": "2026-12-13T23:48:51+00:00"
  },
  "SovereignWebsite/Site__Agent__Conductor:site/factory/dinis-cruz/cl-1/services.industry-review/agent.json": {
   "kind": "agent",
@@ -2121,7 +2121,7 @@
   "generation": 1,
   "updated": "2026-12-12T04:03:22Z",
   "status": null,
-  "at": "2026-12-13T23:38:38+00:00"
+  "at": "2026-12-13T23:48:51+00:00"
  },
  "SovereignWebsite/Site__Agent__Conductor:site/factory/dinis-cruz/cl-1/services.refund-desk/agent.json": {
   "kind": "agent",
@@ -2132,7 +2132,7 @@
   "generation": 1,
   "updated": "2026-12-12T04:03:12Z",
   "status": null,
-  "at": "2026-12-13T23:38:38+00:00"
+  "at": "2026-12-13T23:48:51+00:00"
  },
  "SovereignWebsite/Site__Agent__Conductor:site/factory/dinis-cruz/cl-1/services/agent.json": {
   "kind": "agent",
@@ -2143,7 +2143,7 @@
   "generation": 3,
   "updated": "2026-12-12T04:03Z",
   "status": null,
-  "at": "2026-12-13T23:38:38+00:00"
+  "at": "2026-12-13T23:48:51+00:00"
  },
  "SovereignWebsite/Site__Agent__Conductor:site/factory/dinis-cruz/cl-2/aws/agent.json": {
   "kind": "agent",
@@ -2154,7 +2154,7 @@
   "generation": 4,
   "updated": "2026-12-12T22:42Z",
   "status": null,
-  "at": "2026-12-13T23:38:38+00:00"
+  "at": "2026-12-13T23:48:51+00:00"
  },
  "SovereignWebsite/Site__Agent__Conductor:site/factory/dinis-cruz/cl-2/catalog/agent.json": {
   "kind": "agent",
@@ -2165,7 +2165,7 @@
   "generation": null,
   "updated": null,
   "status": null,
-  "at": "2026-12-13T23:38:38+00:00"
+  "at": "2026-12-13T23:48:51+00:00"
  },
  "SovereignWebsite/Site__Agent__Conductor:site/factory/dinis-cruz/cl-2/crm/agent.json": {
   "kind": "agent",
@@ -2176,7 +2176,7 @@
   "generation": 12,
   "updated": "2026-12-09T16:32:00Z",
   "status": null,
-  "at": "2026-12-13T23:38:38+00:00"
+  "at": "2026-12-13T23:48:51+00:00"
  },
  "SovereignWebsite/Site__Agent__Conductor:site/factory/dinis-cruz/cl-2/crm/gmail/agent.json": {
   "kind": "agent",
@@ -2187,7 +2187,7 @@
   "generation": 2,
   "updated": "2026-12-09T09:13:58Z",
   "status": null,
-  "at": "2026-12-13T23:38:38+00:00"
+  "at": "2026-12-13T23:48:51+00:00"
  },
  "SovereignWebsite/Site__Agent__Conductor:site/factory/dinis-cruz/cl-2/gcp/agent.json": {
   "kind": "agent",
@@ -2198,7 +2198,7 @@
   "generation": null,
   "updated": "2026-12-08T00:28Z",
   "status": null,
-  "at": "2026-12-13T23:38:38+00:00"
+  "at": "2026-12-13T23:48:51+00:00"
  },
  "SovereignWebsite/Site__Agent__Conductor:site/factory/dinis-cruz/cl-2/services/agent.json": {
   "kind": "agent",
@@ -2209,7 +2209,7 @@
   "generation": 4,
   "updated": "2026-12-09T16:21Z",
   "status": null,
-  "at": "2026-12-13T23:38:38+00:00"
+  "at": "2026-12-13T23:48:51+00:00"
  },
  "SovereignWebsite/Site__Agent__Conductor:site/factory/dinis-cruz/cl-3/conductor/agent.json": {
   "kind": "agent",
@@ -2220,7 +2220,7 @@
   "generation": 7,
   "updated": "2026-12-11T11:20Z",
   "status": null,
-  "at": "2026-12-13T23:38:38+00:00"
+  "at": "2026-12-13T23:48:51+00:00"
  },
  "SovereignWebsite/Site__Agent__Conductor:site/factory/dinis-cruz/cl-3/promptugal/agent.json": {
   "kind": "agent",
@@ -2231,7 +2231,7 @@
   "generation": 2,
   "updated": "2026-12-06T19:32Z",
   "status": null,
-  "at": "2026-12-13T23:38:38+00:00"
+  "at": "2026-12-13T23:48:51+00:00"
  },
  "SovereignWebsite/Site__Agent__Conductor:site/factory/dinis-cruz/cl-3/promptugal/research/agent.json": {
   "kind": "agent",
@@ -2242,7 +2242,7 @@
   "generation": 1,
   "updated": "2026-12-06T13:01Z",
   "status": null,
-  "at": "2026-12-13T23:38:38+00:00"
+  "at": "2026-12-13T23:48:51+00:00"
  },
  "SovereignWebsite/Site__Agent__Conductor:site/factory/dinis-cruz/cl-3/services/agent.json": {
   "kind": "agent",
@@ -2253,7 +2253,7 @@
   "generation": 3,
   "updated": "2026-12-07T16:33Z",
   "status": null,
-  "at": "2026-12-13T23:38:38+00:00"
+  "at": "2026-12-13T23:48:51+00:00"
  },
  "SovereignWebsite/Site__Agent__Conductor:site/factory/dinis-cruz/cl-4/conductor.crm/agent.json": {
   "kind": "agent",
@@ -2264,7 +2264,7 @@
   "generation": null,
   "updated": "2026-12-06T04:25Z",
   "status": null,
-  "at": "2026-12-13T23:38:38+00:00"
+  "at": "2026-12-13T23:48:51+00:00"
  },
  "SovereignWebsite/Site__Agent__Conductor:site/factory/dinis-cruz/cl-4/services/agent.json": {
   "kind": "agent",
@@ -2275,7 +2275,7 @@
   "generation": 3,
   "updated": "2026-12-07T12:36Z",
   "status": null,
-  "at": "2026-12-13T23:38:38+00:00"
+  "at": "2026-12-13T23:48:51+00:00"
  },
  "SovereignWebsite/Site__Agent__Conductor:site/factory/dinis-cruz/cl-8/account/agent.json": {
   "kind": "agent",
@@ -2286,7 +2286,7 @@
   "generation": 9,
   "updated": "2026-12-10T19:12Z",
   "status": null,
-  "at": "2026-12-13T23:38:38+00:00"
+  "at": "2026-12-13T23:48:51+00:00"
  },
  "SovereignWebsite/Site__Agent__Conductor:site/factory/dinis-cruz/cl-8/aws/agent.json": {
   "kind": "agent",
@@ -2297,7 +2297,7 @@
   "generation": 8,
   "updated": "2026-12-11T10:50Z",
   "status": null,
-  "at": "2026-12-13T23:38:38+00:00"
+  "at": "2026-12-13T23:48:51+00:00"
  },
  "SovereignWebsite/Site__Agent__Conductor:site/factory/dinis-cruz/cl-8/crm/agent.json": {
   "kind": "agent",
@@ -2308,7 +2308,7 @@
   "generation": 8,
   "updated": "2026-12-10T22:25Z",
   "status": null,
-  "at": "2026-12-13T23:38:38+00:00"
+  "at": "2026-12-13T23:48:51+00:00"
  },
  "SovereignWebsite/Site__Agent__Conductor:site/factory/dinis-cruz/cl-8/gmail/agent.json": {
   "kind": "agent",
@@ -2319,7 +2319,7 @@
   "generation": 3,
   "updated": "2026-12-05T12:24Z",
   "status": null,
-  "at": "2026-12-13T23:38:38+00:00"
+  "at": "2026-12-13T23:48:51+00:00"
  },
  "SovereignWebsite/Site__Agent__Conductor:site/factory/dinis-cruz/cl-8/knee-vr/agent.json": {
   "kind": "agent",
@@ -2330,7 +2330,7 @@
   "generation": 1,
   "updated": "2026-12-12T11:57Z",
   "status": null,
-  "at": "2026-12-13T23:38:38+00:00"
+  "at": "2026-12-13T23:48:51+00:00"
  },
  "SovereignWebsite/Site__Agent__Conductor:site/factory/dinis-cruz/cl-8/observability/agent.json": {
   "kind": "agent",
@@ -2341,7 +2341,7 @@
   "generation": 8,
   "updated": "2026-12-11T10:45:54Z",
   "status": null,
-  "at": "2026-12-13T23:38:38+00:00"
+  "at": "2026-12-13T23:48:51+00:00"
  },
  "SovereignWebsite/Site__Agent__Conductor:site/factory/dinis-cruz/cl-8/padel-movie/agent.json": {
   "kind": "agent",
@@ -2352,7 +2352,7 @@
   "generation": 2,
   "updated": "2026-12-05T12:24Z",
   "status": null,
-  "at": "2026-12-13T23:38:38+00:00"
+  "at": "2026-12-13T23:48:51+00:00"
  },
  "SovereignWebsite/Site__Agent__Conductor:site/factory/dinis-cruz/cl-8/padel/agent.json": {
   "kind": "agent",
@@ -2363,7 +2363,7 @@
   "generation": 11,
   "updated": "2026-12-10T22:25Z",
   "status": null,
-  "at": "2026-12-13T23:38:38+00:00"
+  "at": "2026-12-13T23:48:51+00:00"
  },
  "SovereignWebsite/Site__Agent__Conductor:site/factory/dinis-cruz/cl-8/send/agent.json": {
   "kind": "agent",
@@ -2374,7 +2374,7 @@
   "generation": 5,
   "updated": "2026-12-11T10:47Z",
   "status": null,
-  "at": "2026-12-13T23:38:38+00:00"
+  "at": "2026-12-13T23:48:51+00:00"
  },
  "SovereignWebsite/Site__Agent__Conductor:site/factory/dinis-cruz/cl-8/send/architect/agent.json": {
   "kind": "agent",
@@ -2385,7 +2385,7 @@
   "generation": 1,
   "updated": "2026-12-11T10:46Z",
   "status": null,
-  "at": "2026-12-13T23:38:38+00:00"
+  "at": "2026-12-13T23:48:51+00:00"
  },
  "SovereignWebsite/Site__Agent__Conductor:site/factory/dinis-cruz/cl-8/send/designer/agent.json": {
   "kind": "agent",
@@ -2396,7 +2396,7 @@
   "generation": 1,
   "updated": "2026-12-11T10:46Z",
   "status": null,
-  "at": "2026-12-13T23:38:38+00:00"
+  "at": "2026-12-13T23:48:51+00:00"
  },
  "SovereignWebsite/Site__Agent__Conductor:site/factory/dinis-cruz/cl-8/send/dev/agent.json": {
   "kind": "agent",
@@ -2407,7 +2407,7 @@
   "generation": 2,
   "updated": "2026-12-11T11:05Z",
   "status": null,
-  "at": "2026-12-13T23:38:38+00:00"
+  "at": "2026-12-13T23:48:51+00:00"
  },
  "SovereignWebsite/Site__Agent__Conductor:site/factory/dinis-cruz/cl-8/send/qa/agent.json": {
   "kind": "agent",
@@ -2418,7 +2418,7 @@
   "generation": 2,
   "updated": "2026-12-10T19:08Z",
   "status": null,
-  "at": "2026-12-13T23:38:38+00:00"
+  "at": "2026-12-13T23:48:51+00:00"
  },
  "SovereignWebsite/Site__Agent__Conductor:site/factory/dinis-cruz/cl-8/send/security/agent.json": {
   "kind": "agent",
@@ -2429,7 +2429,7 @@
   "generation": 1,
   "updated": "2026-12-10T19:08Z",
   "status": null,
-  "at": "2026-12-13T23:38:38+00:00"
+  "at": "2026-12-13T23:48:51+00:00"
  },
  "SovereignWebsite/Site__Agent__Conductor:site/factory/dinis-cruz/cl-8/send/synthetic/agent.json": {
   "kind": "agent",
@@ -2440,7 +2440,7 @@
   "generation": 1,
   "updated": "2026-12-11T11:03Z",
   "status": null,
-  "at": "2026-12-13T23:38:38+00:00"
+  "at": "2026-12-13T23:48:51+00:00"
  },
  "SovereignWebsite/Site__Agent__Conductor:site/factory/dinis-cruz/cl-8/services/agent.json": {
   "kind": "agent",
@@ -2451,7 +2451,7 @@
   "generation": 6,
   "updated": "2026-12-12T19:27Z",
   "status": null,
-  "at": "2026-12-13T23:38:38+00:00"
+  "at": "2026-12-13T23:48:51+00:00"
  },
  "SovereignWebsite/Site__Agent__Conductor:site/factory/dinis-cruz/cl-8/sites/agent.json": {
   "kind": "agent",
@@ -2462,7 +2462,7 @@
   "generation": 2,
   "updated": "2026-12-05T12:25Z",
   "status": null,
-  "at": "2026-12-13T23:38:38+00:00"
+  "at": "2026-12-13T23:48:51+00:00"
  },
  "SovereignWebsite/Site__Agent__Conductor:site/factory/dinis-cruz/cl-8/tools/agent.json": {
   "kind": "agent",
@@ -2473,541 +2473,541 @@
   "generation": 2,
   "updated": "2026-12-05T12:23Z",
   "status": null,
-  "at": "2026-12-13T23:38:38+00:00"
+  "at": "2026-12-13T23:48:51+00:00"
  },
  "SovereignWebsite/Site__Agent__Conductor:site/keys/cl-1.conductor.crm.json": {
   "kind": "key",
   "id": "cl-1.conductor.crm@SovereignWebsite.dinis",
   "status": "active",
-  "at": "2026-12-13T23:38:38+00:00"
+  "at": "2026-12-13T23:48:51+00:00"
  },
  "SovereignWebsite/Site__Agent__Conductor:site/keys/cl-1.conductor.studio.json": {
   "kind": "key",
   "id": "cl-1.conductor.studio@SovereignWebsite.dinis",
   "status": "active",
-  "at": "2026-12-13T23:38:38+00:00"
+  "at": "2026-12-13T23:48:51+00:00"
  },
  "SovereignWebsite/Site__Agent__Conductor:site/keys/cl-1.devrel.json": {
   "kind": "key",
   "id": "cl-1.devrel@dinis",
   "status": "active",
-  "at": "2026-12-13T23:38:38+00:00"
+  "at": "2026-12-13T23:48:51+00:00"
  },
  "SovereignWebsite/Site__Agent__Conductor:site/keys/cl-1.google.conductor.json": {
   "kind": "key",
   "id": "cl-1.google.conductor@dinis",
   "status": "active",
-  "at": "2026-12-13T23:38:38+00:00"
+  "at": "2026-12-13T23:48:51+00:00"
  },
  "SovereignWebsite/Site__Agent__Conductor:site/keys/cl-1.health.conductor.json": {
   "kind": "key",
   "id": "cl-1.health.conductor@dinis",
   "status": "active",
-  "at": "2026-12-13T23:38:38+00:00"
+  "at": "2026-12-13T23:48:51+00:00"
  },
  "SovereignWebsite/Site__Agent__Conductor:site/keys/cl-1.health.metrics.json": {
   "kind": "key",
   "id": "cl-1.health.metrics@dinis",
   "status": "active",
-  "at": "2026-12-13T23:38:38+00:00"
+  "at": "2026-12-13T23:48:51+00:00"
  },
  "SovereignWebsite/Site__Agent__Conductor:site/keys/cl-1.health.mykneescore.json": {
   "kind": "key",
   "id": "cl-1.health.mykneescore@dinis",
   "status": "active",
-  "at": "2026-12-13T23:38:38+00:00"
+  "at": "2026-12-13T23:48:51+00:00"
  },
  "SovereignWebsite/Site__Agent__Conductor:site/keys/cl-1.health.site.json": {
   "kind": "key",
   "id": "cl-1.health.site@dinis",
   "status": "active",
-  "at": "2026-12-13T23:38:38+00:00"
+  "at": "2026-12-13T23:48:51+00:00"
  },
  "SovereignWebsite/Site__Agent__Conductor:site/keys/cl-1.health.supplements.json": {
   "kind": "key",
   "id": "cl-1.health.supplements@dinis",
   "status": "active",
-  "at": "2026-12-13T23:38:38+00:00"
+  "at": "2026-12-13T23:48:51+00:00"
  },
  "SovereignWebsite/Site__Agent__Conductor:site/keys/cl-1.send.conductor.json": {
   "kind": "key",
   "id": "cl-1.send.conductor@dinis",
   "status": "active",
-  "at": "2026-12-13T23:38:38+00:00"
+  "at": "2026-12-13T23:48:51+00:00"
  },
  "SovereignWebsite/Site__Agent__Conductor:site/keys/cl-1.services.conductor.json": {
   "kind": "key",
   "id": "cl-1.services.conductor@dinis",
   "status": "active",
-  "at": "2026-12-13T23:38:38+00:00"
+  "at": "2026-12-13T23:48:51+00:00"
  },
  "SovereignWebsite/Site__Agent__Conductor:site/keys/cl-1.services.critic.json": {
   "kind": "key",
   "id": "cl-1.services.critic@dinis",
   "status": "active",
-  "at": "2026-12-13T23:38:38+00:00"
+  "at": "2026-12-13T23:48:51+00:00"
  },
  "SovereignWebsite/Site__Agent__Conductor:site/keys/cl-1.services.industry-review.json": {
   "kind": "key",
   "id": "cl-1.services.industry-review@dinis",
   "status": "active",
-  "at": "2026-12-13T23:38:38+00:00"
+  "at": "2026-12-13T23:48:51+00:00"
  },
  "SovereignWebsite/Site__Agent__Conductor:site/keys/cl-1.services.refund-desk.json": {
   "kind": "key",
   "id": "cl-1.services.refund-desk@dinis",
   "status": "active",
-  "at": "2026-12-13T23:38:38+00:00"
+  "at": "2026-12-13T23:48:51+00:00"
  },
  "SovereignWebsite/Site__Agent__Conductor:site/keys/cl-2.aws.conductor.json": {
   "kind": "key",
   "id": "cl-2.aws.conductor@dinis",
   "status": "active",
-  "at": "2026-12-13T23:38:38+00:00"
+  "at": "2026-12-13T23:48:51+00:00"
  },
  "SovereignWebsite/Site__Agent__Conductor:site/keys/cl-2.crm.conductor.json": {
   "kind": "key",
   "id": "cl-2.crm.conductor@dinis",
   "status": "active",
-  "at": "2026-12-13T23:38:38+00:00"
+  "at": "2026-12-13T23:48:51+00:00"
  },
  "SovereignWebsite/Site__Agent__Conductor:site/keys/cl-2.crm.gmail.json": {
   "kind": "key",
   "id": "cl-2.crm.gmail@dinis",
   "status": "active",
-  "at": "2026-12-13T23:38:38+00:00"
+  "at": "2026-12-13T23:48:51+00:00"
  },
  "SovereignWebsite/Site__Agent__Conductor:site/keys/cl-2.crm.ux.json": {
   "kind": "key",
   "id": "cl-2.crm.ux@dinis",
   "status": "active",
-  "at": "2026-12-13T23:38:38+00:00"
+  "at": "2026-12-13T23:48:51+00:00"
  },
  "SovereignWebsite/Site__Agent__Conductor:site/keys/cl-2.gcp.json": {
   "kind": "key",
   "id": "cl-2.gcp@dinis",
   "status": "active",
-  "at": "2026-12-13T23:38:38+00:00"
+  "at": "2026-12-13T23:48:51+00:00"
  },
  "SovereignWebsite/Site__Agent__Conductor:site/keys/cl-2.services.catalog.json": {
   "kind": "key",
   "id": "cl-2.services.catalog@dinis",
   "status": "active",
-  "at": "2026-12-13T23:38:38+00:00"
+  "at": "2026-12-13T23:48:51+00:00"
  },
  "SovereignWebsite/Site__Agent__Conductor:site/keys/cl-2.services.conductor.json": {
   "kind": "key",
   "id": "cl-2.services.conductor@dinis",
   "status": "active",
-  "at": "2026-12-13T23:38:38+00:00"
+  "at": "2026-12-13T23:48:51+00:00"
  },
  "SovereignWebsite/Site__Agent__Conductor:site/keys/cl-3.conductor.json": {
   "kind": "key",
   "id": "cl-3.conductor@dinis",
   "status": "active",
-  "at": "2026-12-13T23:38:38+00:00"
+  "at": "2026-12-13T23:48:51+00:00"
  },
  "SovereignWebsite/Site__Agent__Conductor:site/keys/cl-3.promptugal.conductor.json": {
   "kind": "key",
   "id": "cl-3.promptugal.conductor@dinis",
   "status": "active",
-  "at": "2026-12-13T23:38:38+00:00"
+  "at": "2026-12-13T23:48:51+00:00"
  },
  "SovereignWebsite/Site__Agent__Conductor:site/keys/cl-3.promptugal.conductor.twin.json": {
   "kind": "key",
   "id": "cl-3.promptugal.conductor.twin@dinis",
   "status": "superseded",
-  "at": "2026-12-13T23:38:38+00:00"
+  "at": "2026-12-13T23:48:51+00:00"
  },
  "SovereignWebsite/Site__Agent__Conductor:site/keys/cl-3.promptugal.design.json": {
   "kind": "key",
   "id": "cl-3.promptugal.design@dinis",
   "status": "active",
-  "at": "2026-12-13T23:38:38+00:00"
+  "at": "2026-12-13T23:48:51+00:00"
  },
  "SovereignWebsite/Site__Agent__Conductor:site/keys/cl-3.promptugal.research.json": {
   "kind": "key",
   "id": "cl-3.promptugal.research@dinis",
   "status": "active",
-  "at": "2026-12-13T23:38:38+00:00"
+  "at": "2026-12-13T23:48:51+00:00"
  },
  "SovereignWebsite/Site__Agent__Conductor:site/keys/cl-3.services.conductor.json": {
   "kind": "key",
   "id": "cl-3.services.conductor@dinis",
   "status": "active",
-  "at": "2026-12-13T23:38:38+00:00"
+  "at": "2026-12-13T23:48:51+00:00"
  },
  "SovereignWebsite/Site__Agent__Conductor:site/keys/cl-4.agile-cells.conductor.json": {
   "kind": "key",
   "id": "cl-4.agile-cells.conductor@dinis",
   "status": "active",
-  "at": "2026-12-13T23:38:38+00:00"
+  "at": "2026-12-13T23:48:51+00:00"
  },
  "SovereignWebsite/Site__Agent__Conductor:site/keys/cl-4.conductor.crm.json": {
   "kind": "key",
   "id": "cl-4.conductor.crm@dinis",
   "status": "active",
-  "at": "2026-12-13T23:38:38+00:00"
+  "at": "2026-12-13T23:48:51+00:00"
  },
  "SovereignWebsite/Site__Agent__Conductor:site/keys/cl-4.services.conductor.json": {
   "kind": "key",
   "id": "cl-4.services.conductor@dinis",
   "status": "active",
-  "at": "2026-12-13T23:38:38+00:00"
+  "at": "2026-12-13T23:48:51+00:00"
  },
  "SovereignWebsite/Site__Agent__Conductor:site/keys/cl-6.conductor-cbr.json": {
   "kind": "key",
   "id": "cl-6.conductor-cbr@CBR.dinis",
   "status": "active",
-  "at": "2026-12-13T23:38:38+00:00"
+  "at": "2026-12-13T23:48:51+00:00"
  },
  "SovereignWebsite/Site__Agent__Conductor:site/keys/cl-6.conductor-sw.json": {
   "kind": "key",
   "id": "cl-6.conductor-sw@SovereignWebsite.dinis",
   "status": "superseded",
-  "at": "2026-12-13T23:38:38+00:00"
+  "at": "2026-12-13T23:48:51+00:00"
  },
  "SovereignWebsite/Site__Agent__Conductor:site/keys/cl-6.conductor.json": {
   "kind": "key",
   "id": "cl-6.conductor@sgit.dinis",
   "status": "active",
-  "at": "2026-12-13T23:38:38+00:00"
+  "at": "2026-12-13T23:48:51+00:00"
  },
  "SovereignWebsite/Site__Agent__Conductor:site/keys/cl-6.conductor@SovereignWebsite.dinis.json": {
   "kind": "key",
   "id": "cl-6.conductor@SovereignWebsite.dinis",
   "status": "active",
-  "at": "2026-12-13T23:38:38+00:00"
+  "at": "2026-12-13T23:48:51+00:00"
  },
  "SovereignWebsite/Site__Agent__Conductor:site/keys/cl-8.conductor.account.json": {
   "kind": "key",
   "id": "cl-8.conductor.account@dinis",
   "status": "superseded",
-  "at": "2026-12-13T23:38:38+00:00"
+  "at": "2026-12-13T23:48:51+00:00"
  },
  "SovereignWebsite/Site__Agent__Conductor:site/keys/cl-8.conductor.account@dinis.json": {
   "kind": "key",
   "id": "cl-8.conductor.account@dinis",
   "status": "active",
-  "at": "2026-12-13T23:38:38+00:00"
+  "at": "2026-12-13T23:48:51+00:00"
  },
  "SovereignWebsite/Site__Agent__Conductor:site/keys/cl-8.conductor.aws.json": {
   "kind": "key",
   "id": "cl-8.conductor.aws@dinis",
   "status": "active",
-  "at": "2026-12-13T23:38:38+00:00"
+  "at": "2026-12-13T23:48:51+00:00"
  },
  "SovereignWebsite/Site__Agent__Conductor:site/keys/cl-8.conductor.aws@dinis.json": {
   "kind": "key",
   "id": "cl-8.conductor.aws@dinis",
   "status": "superseded",
-  "at": "2026-12-13T23:38:38+00:00"
+  "at": "2026-12-13T23:48:51+00:00"
  },
  "SovereignWebsite/Site__Agent__Conductor:site/keys/cl-8.conductor.crm-2.json": {
   "kind": "key",
   "id": "cl-8.conductor.crm-2@dinis",
   "status": "active",
-  "at": "2026-12-13T23:38:38+00:00"
+  "at": "2026-12-13T23:48:51+00:00"
  },
  "SovereignWebsite/Site__Agent__Conductor:site/keys/cl-8.conductor.crm-3.json": {
   "kind": "key",
   "id": "cl-8.conductor.crm-3@dinis",
   "status": "active",
-  "at": "2026-12-13T23:38:38+00:00"
+  "at": "2026-12-13T23:48:51+00:00"
  },
  "SovereignWebsite/Site__Agent__Conductor:site/keys/cl-8.conductor.crm-4.json": {
   "kind": "key",
   "id": "cl-8.conductor.crm-4@dinis",
   "status": "active",
-  "at": "2026-12-13T23:38:38+00:00"
+  "at": "2026-12-13T23:48:51+00:00"
  },
  "SovereignWebsite/Site__Agent__Conductor:site/keys/cl-8.conductor.crm-5.json": {
   "kind": "key",
   "id": "cl-8.conductor.crm-5@dinis",
   "status": "active",
-  "at": "2026-12-13T23:38:38+00:00"
+  "at": "2026-12-13T23:48:51+00:00"
  },
  "SovereignWebsite/Site__Agent__Conductor:site/keys/cl-8.conductor.crm-6.json": {
   "kind": "key",
   "id": "cl-8.conductor.crm-6@dinis",
   "status": "active",
-  "at": "2026-12-13T23:38:38+00:00"
+  "at": "2026-12-13T23:48:51+00:00"
  },
  "SovereignWebsite/Site__Agent__Conductor:site/keys/cl-8.conductor.crm-7.json": {
   "kind": "key",
   "id": "cl-8.conductor.crm-7@dinis",
   "status": "retired",
-  "at": "2026-12-13T23:38:38+00:00"
+  "at": "2026-12-13T23:48:51+00:00"
  },
  "SovereignWebsite/Site__Agent__Conductor:site/keys/cl-8.conductor.crm-8.json": {
   "kind": "key",
   "id": "cl-8.conductor.crm-8@dinis",
   "status": "active",
-  "at": "2026-12-13T23:38:38+00:00"
+  "at": "2026-12-13T23:48:51+00:00"
  },
  "SovereignWebsite/Site__Agent__Conductor:site/keys/cl-8.conductor.crm.json": {
   "kind": "key",
   "id": "cl-8.conductor.crm@dinis",
   "status": "active",
-  "at": "2026-12-13T23:38:38+00:00"
+  "at": "2026-12-13T23:48:51+00:00"
  },
  "SovereignWebsite/Site__Agent__Conductor:site/keys/cl-8.conductor.gmail-2.json": {
   "kind": "key",
   "id": "cl-8.conductor.gmail-2@dinis",
   "status": "retired",
-  "at": "2026-12-13T23:38:38+00:00"
+  "at": "2026-12-13T23:48:51+00:00"
  },
  "SovereignWebsite/Site__Agent__Conductor:site/keys/cl-8.conductor.gmail-3.json": {
   "kind": "key",
   "id": "cl-8.conductor.gmail-3@dinis",
   "status": "active",
-  "at": "2026-12-13T23:38:38+00:00"
+  "at": "2026-12-13T23:48:51+00:00"
  },
  "SovereignWebsite/Site__Agent__Conductor:site/keys/cl-8.conductor.gmail.json": {
   "kind": "key",
   "id": "cl-8.conductor.gmail@dinis",
   "status": "retired",
-  "at": "2026-12-13T23:38:38+00:00"
+  "at": "2026-12-13T23:48:51+00:00"
  },
  "SovereignWebsite/Site__Agent__Conductor:site/keys/cl-8.conductor.observability.json": {
   "kind": "key",
   "id": "cl-8.conductor.observability@dinis",
   "status": "superseded",
-  "at": "2026-12-13T23:38:38+00:00"
+  "at": "2026-12-13T23:48:51+00:00"
  },
  "SovereignWebsite/Site__Agent__Conductor:site/keys/cl-8.conductor.observability@dinis.json": {
   "kind": "key",
   "id": "cl-8.conductor.observability@dinis",
   "status": "active",
-  "at": "2026-12-13T23:38:38+00:00"
+  "at": "2026-12-13T23:48:51+00:00"
  },
  "SovereignWebsite/Site__Agent__Conductor:site/keys/cl-8.conductor.tools-2.json": {
   "kind": "key",
   "id": "cl-8.conductor.tools-2@dinis",
   "status": "active",
-  "at": "2026-12-13T23:38:38+00:00"
+  "at": "2026-12-13T23:48:51+00:00"
  },
  "SovereignWebsite/Site__Agent__Conductor:site/keys/cl-8.conductor.tools.json": {
   "kind": "key",
   "id": "cl-8.conductor.tools@dinis",
   "status": "active",
-  "at": "2026-12-13T23:38:38+00:00"
+  "at": "2026-12-13T23:48:51+00:00"
  },
  "SovereignWebsite/Site__Agent__Conductor:site/keys/cl-8.factory.json": {
   "kind": "key",
   "id": "cl-8.factory@dinis",
   "status": "active",
-  "at": "2026-12-13T23:38:38+00:00"
+  "at": "2026-12-13T23:48:51+00:00"
  },
  "SovereignWebsite/Site__Agent__Conductor:site/keys/cl-8.knee-vr.conductor.json": {
   "kind": "key",
   "id": "cl-8.knee-vr.conductor@dinis",
   "status": "active",
-  "at": "2026-12-13T23:38:38+00:00"
+  "at": "2026-12-13T23:48:51+00:00"
  },
  "SovereignWebsite/Site__Agent__Conductor:site/keys/cl-8.maestro.json": {
   "kind": "key",
   "id": "cl-8.maestro@dinis",
   "status": "active",
-  "at": "2026-12-13T23:38:38+00:00"
+  "at": "2026-12-13T23:48:51+00:00"
  },
  "SovereignWebsite/Site__Agent__Conductor:site/keys/cl-8.padel-movie.conductor.json": {
   "kind": "key",
   "id": "cl-8.padel-movie.conductor@dinis",
   "status": "active",
-  "at": "2026-12-13T23:38:38+00:00"
+  "at": "2026-12-13T23:48:51+00:00"
  },
  "SovereignWebsite/Site__Agent__Conductor:site/keys/cl-8.padel.conductor-10.json": {
   "kind": "key",
   "id": "cl-8.padel.conductor-10@dinis",
   "status": "retired",
-  "at": "2026-12-13T23:38:38+00:00"
+  "at": "2026-12-13T23:48:51+00:00"
  },
  "SovereignWebsite/Site__Agent__Conductor:site/keys/cl-8.padel.conductor-11.json": {
   "kind": "key",
   "id": "cl-8.padel.conductor-11@dinis",
   "status": "active",
-  "at": "2026-12-13T23:38:38+00:00"
+  "at": "2026-12-13T23:48:51+00:00"
  },
  "SovereignWebsite/Site__Agent__Conductor:site/keys/cl-8.padel.conductor-2.json": {
   "kind": "key",
   "id": "cl-8.padel.conductor-2@dinis",
   "status": "active",
-  "at": "2026-12-13T23:38:38+00:00"
+  "at": "2026-12-13T23:48:51+00:00"
  },
  "SovereignWebsite/Site__Agent__Conductor:site/keys/cl-8.padel.conductor-3.json": {
   "kind": "key",
   "id": "cl-8.padel.conductor-3@dinis",
   "status": "active",
-  "at": "2026-12-13T23:38:38+00:00"
+  "at": "2026-12-13T23:48:51+00:00"
  },
  "SovereignWebsite/Site__Agent__Conductor:site/keys/cl-8.padel.conductor-4.json": {
   "kind": "key",
   "id": "cl-8.padel.conductor-4@dinis",
   "status": "retired",
-  "at": "2026-12-13T23:38:38+00:00"
+  "at": "2026-12-13T23:48:51+00:00"
  },
  "SovereignWebsite/Site__Agent__Conductor:site/keys/cl-8.padel.conductor-5.json": {
   "kind": "key",
   "id": "cl-8.padel.conductor-5@dinis",
   "status": "retired",
-  "at": "2026-12-13T23:38:38+00:00"
+  "at": "2026-12-13T23:48:51+00:00"
  },
  "SovereignWebsite/Site__Agent__Conductor:site/keys/cl-8.padel.conductor-6.json": {
   "kind": "key",
   "id": "cl-8.padel.conductor-6@dinis",
   "status": "retired",
-  "at": "2026-12-13T23:38:38+00:00"
+  "at": "2026-12-13T23:48:51+00:00"
  },
  "SovereignWebsite/Site__Agent__Conductor:site/keys/cl-8.padel.conductor-7.json": {
   "kind": "key",
   "id": "cl-8.padel.conductor-7@dinis",
   "status": "active",
-  "at": "2026-12-13T23:38:38+00:00"
+  "at": "2026-12-13T23:48:51+00:00"
  },
  "SovereignWebsite/Site__Agent__Conductor:site/keys/cl-8.padel.conductor-8.json": {
   "kind": "key",
   "id": "cl-8.padel.conductor-8@dinis",
   "status": "retired",
-  "at": "2026-12-13T23:38:38+00:00"
+  "at": "2026-12-13T23:48:51+00:00"
  },
  "SovereignWebsite/Site__Agent__Conductor:site/keys/cl-8.padel.conductor-9.json": {
   "kind": "key",
   "id": "cl-8.padel.conductor-9@dinis",
   "status": "retired",
-  "at": "2026-12-13T23:38:38+00:00"
+  "at": "2026-12-13T23:48:51+00:00"
  },
  "SovereignWebsite/Site__Agent__Conductor:site/keys/cl-8.padel.conductor.json": {
   "kind": "key",
   "id": "cl-8.padel.conductor@dinis",
   "status": "active",
-  "at": "2026-12-13T23:38:38+00:00"
+  "at": "2026-12-13T23:48:51+00:00"
  },
  "SovereignWebsite/Site__Agent__Conductor:site/keys/cl-8.send.architect.json": {
   "kind": "key",
   "id": "cl-8.send.architect@dinis",
   "status": "active",
-  "at": "2026-12-13T23:38:38+00:00"
+  "at": "2026-12-13T23:48:51+00:00"
  },
  "SovereignWebsite/Site__Agent__Conductor:site/keys/cl-8.send.conductor-2.json": {
   "kind": "key",
   "id": "cl-8.send.conductor-2@dinis",
   "status": "active",
-  "at": "2026-12-13T23:38:38+00:00"
+  "at": "2026-12-13T23:48:51+00:00"
  },
  "SovereignWebsite/Site__Agent__Conductor:site/keys/cl-8.send.conductor-3.json": {
   "kind": "key",
   "id": "cl-8.send.conductor-3@dinis",
   "status": "active",
-  "at": "2026-12-13T23:38:38+00:00"
+  "at": "2026-12-13T23:48:51+00:00"
  },
  "SovereignWebsite/Site__Agent__Conductor:site/keys/cl-8.send.conductor-4.json": {
   "kind": "key",
   "id": "cl-8.send.conductor-4@dinis",
   "status": "retired",
-  "at": "2026-12-13T23:38:38+00:00"
+  "at": "2026-12-13T23:48:51+00:00"
  },
  "SovereignWebsite/Site__Agent__Conductor:site/keys/cl-8.send.conductor-5.json": {
   "kind": "key",
   "id": "cl-8.send.conductor-5@dinis",
   "status": "active",
-  "at": "2026-12-13T23:38:38+00:00"
+  "at": "2026-12-13T23:48:51+00:00"
  },
  "SovereignWebsite/Site__Agent__Conductor:site/keys/cl-8.send.conductor.json": {
   "kind": "key",
   "id": "cl-8.send.conductor@dinis",
   "status": "active",
-  "at": "2026-12-13T23:38:38+00:00"
+  "at": "2026-12-13T23:48:51+00:00"
  },
  "SovereignWebsite/Site__Agent__Conductor:site/keys/cl-8.send.designer.json": {
   "kind": "key",
   "id": "cl-8.send.designer@dinis",
   "status": "active",
-  "at": "2026-12-13T23:38:38+00:00"
+  "at": "2026-12-13T23:48:51+00:00"
  },
  "SovereignWebsite/Site__Agent__Conductor:site/keys/cl-8.send.dev-2.json": {
   "kind": "key",
   "id": "cl-8.send.dev-2@dinis",
   "status": "active",
-  "at": "2026-12-13T23:38:38+00:00"
+  "at": "2026-12-13T23:48:51+00:00"
  },
  "SovereignWebsite/Site__Agent__Conductor:site/keys/cl-8.send.dev.json": {
   "kind": "key",
   "id": "cl-8.send.dev@dinis",
   "status": "active",
-  "at": "2026-12-13T23:38:38+00:00"
+  "at": "2026-12-13T23:48:51+00:00"
  },
  "SovereignWebsite/Site__Agent__Conductor:site/keys/cl-8.send.qa-2.json": {
   "kind": "key",
   "id": "cl-8.send.qa-2@dinis",
   "status": "active",
-  "at": "2026-12-13T23:38:38+00:00"
+  "at": "2026-12-13T23:48:51+00:00"
  },
  "SovereignWebsite/Site__Agent__Conductor:site/keys/cl-8.send.qa.json": {
   "kind": "key",
   "id": "cl-8.send.qa@dinis",
   "status": "active",
-  "at": "2026-12-13T23:38:38+00:00"
+  "at": "2026-12-13T23:48:51+00:00"
  },
  "SovereignWebsite/Site__Agent__Conductor:site/keys/cl-8.send.security.json": {
   "kind": "key",
   "id": "cl-8.send.security@dinis",
   "status": "active",
-  "at": "2026-12-13T23:38:38+00:00"
+  "at": "2026-12-13T23:48:51+00:00"
  },
  "SovereignWebsite/Site__Agent__Conductor:site/keys/cl-8.send.synthetic.json": {
   "kind": "key",
   "id": "cl-8.send.synthetic@dinis",
   "status": "active",
-  "at": "2026-12-13T23:38:38+00:00"
+  "at": "2026-12-13T23:48:51+00:00"
  },
  "SovereignWebsite/Site__Agent__Conductor:site/keys/cl-8.services.conductor-2.json": {
   "kind": "key",
   "id": "cl-8.services.conductor-2@dinis",
   "status": "retired",
-  "at": "2026-12-13T23:38:38+00:00"
+  "at": "2026-12-13T23:48:51+00:00"
  },
  "SovereignWebsite/Site__Agent__Conductor:site/keys/cl-8.services.conductor-3.json": {
   "kind": "key",
   "id": "cl-8.services.conductor-3@dinis",
   "status": "retired",
-  "at": "2026-12-13T23:38:38+00:00"
+  "at": "2026-12-13T23:48:51+00:00"
  },
  "SovereignWebsite/Site__Agent__Conductor:site/keys/cl-8.services.conductor-4.json": {
   "kind": "key",
   "id": "cl-8.services.conductor-4@dinis",
   "status": "retired",
-  "at": "2026-12-13T23:38:38+00:00"
+  "at": "2026-12-13T23:48:51+00:00"
  },
  "SovereignWebsite/Site__Agent__Conductor:site/keys/cl-8.services.conductor-5.json": {
   "kind": "key",
   "id": "cl-8.services.conductor-5@dinis",
   "status": "retired",
-  "at": "2026-12-13T23:38:38+00:00"
+  "at": "2026-12-13T23:48:51+00:00"
  },
  "SovereignWebsite/Site__Agent__Conductor:site/keys/cl-8.services.conductor-6.json": {
   "kind": "key",
   "id": "cl-8.services.conductor-6@dinis",
   "status": "active",
-  "at": "2026-12-13T23:38:38+00:00"
+  "at": "2026-12-13T23:48:51+00:00"
  },
  "SovereignWebsite/Site__Agent__Conductor:site/keys/cl-8.services.conductor.json": {
   "kind": "key",
   "id": "cl-8.services.conductor@dinis",
   "status": "retired",
-  "at": "2026-12-13T23:38:38+00:00"
+  "at": "2026-12-13T23:48:51+00:00"
  },
  "SovereignWebsite/Site__Agent__Conductor:site/keys/cl-8.sites.conductor-2.json": {
   "kind": "key",
   "id": "cl-8.sites.conductor-2@dinis",
   "status": "active",
-  "at": "2026-12-13T23:38:38+00:00"
+  "at": "2026-12-13T23:48:51+00:00"
  },
  "SovereignWebsite/Site__Agent__Conductor:site/keys/cl-8.sites.conductor.json": {
   "kind": "key",
   "id": "cl-8.sites.conductor@dinis",
   "status": "active",
-  "at": "2026-12-13T23:38:38+00:00"
+  "at": "2026-12-13T23:48:51+00:00"
  },
  "SovereignWebsite/Site__Agent__Counsel:site/factory/dinis-cruz/cl-8/agent.json": {
   "kind": "agent",
@@ -5106,7 +5106,7 @@
   "type": "rule",
   "by": "cl-8.decisions@dinis"
  },
- "SovereignWebsite/Site__Agent__Decisions:site/factory/dinis-cruz/cl-8/records/2026-12-04__name-61bf-padel-asks.json": {
+ "SovereignWebsite/Site__Agent__Decisions:site/factory/dinis-cruz/cl-8/records/2026-12-04__name-141609-padel-asks.json": {
   "kind": "decision",
   "id": "2026-12-04__richard-padel-asks",
   "at": "2026-12-13T23:31:35+00:00",
@@ -5958,7 +5958,7 @@
   "type": "choice",
   "by": "decisions.b@SovereignWebsite.dinis"
  },
- "SovereignWebsite/Site__Agent__Decisions:site/records/2026-11-24__name-2c24-hub-listing.json": {
+ "SovereignWebsite/Site__Agent__Decisions:site/records/2026-11-24__name-c08716-hub-listing.json": {
   "kind": "decision",
   "id": "2026-11-24__kate-hub-listing",
   "at": "2026-12-13T23:31:35+00:00",
@@ -6393,7 +6393,7 @@
   "generation": 4,
   "updated": "2026-12-13T23:30Z",
   "status": null,
-  "at": "2026-12-13T23:41:58+00:00"
+  "at": "2026-12-13T23:48:31+00:00"
  },
  "SovereignWebsite/Site__Agent__Dev:site/factory/dinis-cruz/cl-8/programme-dev/agent.json": {
   "kind": "agent",
@@ -6404,25 +6404,25 @@
   "generation": 1,
   "updated": "2026-12-11T15:12Z",
   "status": null,
-  "at": "2026-12-13T23:41:58+00:00"
+  "at": "2026-12-13T23:48:31+00:00"
  },
  "SovereignWebsite/Site__Agent__Dev:site/keys/cl-1.google.dev.json": {
   "kind": "key",
   "id": "cl-1.google.dev@dinis",
   "status": "active",
-  "at": "2026-12-13T23:41:58+00:00"
+  "at": "2026-12-13T23:48:31+00:00"
  },
  "SovereignWebsite/Site__Agent__Dev:site/keys/cl-8.programme.dev.json": {
   "kind": "key",
   "id": "cl-8.programme.dev@dinis",
   "status": "active",
-  "at": "2026-12-13T23:41:58+00:00"
+  "at": "2026-12-13T23:48:31+00:00"
  },
  "SovereignWebsite/Site__Agent__Dev:site/keys/cl-8.send.dev-2.json": {
   "kind": "key",
   "id": "cl-8.send.dev-2@dinis",
   "status": "active",
-  "at": "2026-12-13T23:41:58+00:00"
+  "at": "2026-12-13T23:48:31+00:00"
  },
  "SovereignWebsite/Site__Agent__DevOps:site/factory/dinis-cruz/account-a/a.devops/agent.json": {
   "kind": "agent",
@@ -7001,7 +7001,7 @@
   "generation": 2,
   "updated": "2026-12-10T20:17Z",
   "status": null,
-  "at": "2026-12-13T23:41:55+00:00"
+  "at": "2026-12-13T23:44:56+00:00"
  },
  "SovereignWebsite/Site__Agent__Maestro__Claude__1:site/factory/dinis-cruz/cl-1/observability/agent.json": {
   "kind": "agent",
@@ -7010,21 +7010,21 @@
   "cell": null,
   "parent": "cl-1.maestro@dinis",
   "generation": 1,
-  "updated": "2026-12-13T23:41Z",
+  "updated": "2026-12-13T23:42Z",
   "status": null,
-  "at": "2026-12-13T23:41:55+00:00"
+  "at": "2026-12-13T23:44:56+00:00"
  },
  "SovereignWebsite/Site__Agent__Maestro__Claude__1:site/keys/cl-1.maestro.json": {
   "kind": "key",
   "id": "cl-1.maestro@dinis",
   "status": "active",
-  "at": "2026-12-13T23:41:55+00:00"
+  "at": "2026-12-13T23:44:56+00:00"
  },
  "SovereignWebsite/Site__Agent__Maestro__Claude__1:site/keys/cl-1.observability.json": {
   "kind": "key",
   "id": "cl-1.observability@dinis",
   "status": "active",
-  "at": "2026-12-13T23:41:55+00:00"
+  "at": "2026-12-13T23:44:56+00:00"
  },
  "SovereignWebsite/Site__Agent__Maestro__Claude__4:site/factory/dinis-cruz/account-d/agent.json": {
   "kind": "agent",
@@ -7092,7 +7092,7 @@
   "generation": 14,
   "updated": "2026-12-08T23:04Z",
   "status": null,
-  "at": "2026-12-13T23:27:55+00:00"
+  "at": "2026-12-13T23:48:06+00:00"
  },
  "SovereignWebsite/Site__Agent__Maestro:site/factory/dinis-cruz/account-f/agent.json": {
   "kind": "agent",
@@ -7103,7 +7103,7 @@
   "generation": null,
   "updated": "2026-11-25T22:50Z",
   "status": null,
-  "at": "2026-12-13T23:27:55+00:00"
+  "at": "2026-12-13T23:48:06+00:00"
  },
  "SovereignWebsite/Site__Agent__Maestro:site/factory/dinis-cruz/cl-1/agent.json": {
   "kind": "agent",
@@ -7114,7 +7114,18 @@
   "generation": null,
   "updated": "2026-12-07T13:46Z",
   "status": null,
-  "at": "2026-12-13T23:27:55+00:00"
+  "at": "2026-12-13T23:48:06+00:00"
+ },
+ "SovereignWebsite/Site__Agent__Maestro:site/factory/dinis-cruz/cl-1/observatory/agent.json": {
+  "kind": "agent",
+  "id": "cl-1.observatory@dinis",
+  "role": null,
+  "cell": null,
+  "parent": "cl-1.maestro@dinis",
+  "generation": 1,
+  "updated": "2026-12-13T23:47Z",
+  "status": "active",
+  "at": "2026-12-13T23:48:06+00:00"
  },
  "SovereignWebsite/Site__Agent__Maestro:site/factory/dinis-cruz/cl-8/agent.json": {
   "kind": "agent",
@@ -7125,7 +7136,7 @@
   "generation": 15,
   "updated": "2026-12-10T22:28Z",
   "status": null,
-  "at": "2026-12-13T23:27:55+00:00"
+  "at": "2026-12-13T23:48:06+00:00"
  },
  "SovereignWebsite/Site__Agent__Maestro:site/factory/dinis-cruz/cl-8/personal-assistant/agent.json": {
   "kind": "agent",
@@ -7136,7 +7147,7 @@
   "generation": 1,
   "updated": "2026-12-11T14:45Z",
   "status": null,
-  "at": "2026-12-13T23:27:55+00:00"
+  "at": "2026-12-13T23:48:06+00:00"
  },
  "SovereignWebsite/Site__Agent__Maestro:site/factory/dinis-cruz/cl-8/programme-manager/agent.json": {
   "kind": "agent",
@@ -7147,7 +7158,7 @@
   "generation": 1,
   "updated": "2026-12-11T11:10Z",
   "status": null,
-  "at": "2026-12-13T23:27:55+00:00"
+  "at": "2026-12-13T23:48:06+00:00"
  },
  "SovereignWebsite/Site__Agent__Maestro:site/factory/dinis-cruz/cl-8/vault/agent.json": {
   "kind": "agent",
@@ -7158,9 +7169,9 @@
   "generation": 1,
   "updated": null,
   "status": null,
-  "at": "2026-12-13T23:27:55+00:00"
+  "at": "2026-12-13T23:48:06+00:00"
  },
- "SovereignWebsite/Site__Agent__Maestro:site/factory/name-b6f2/account-b/agent.json": {
+ "SovereignWebsite/Site__Agent__Maestro:site/factory/name-95690b/account-b/agent.json": {
   "kind": "agent",
   "id": "g.maestro",
   "role": "[name]'s maestro on account B",
@@ -7169,229 +7180,229 @@
   "generation": 1,
   "updated": "2026-12-04T06:00Z",
   "status": null,
-  "at": "2026-12-13T23:27:55+00:00"
+  "at": "2026-12-13T23:48:06+00:00"
  },
  "SovereignWebsite/Site__Agent__Maestro:site/keys/a.maestro.json": {
   "kind": "key",
   "id": "a.maestro",
   "status": "active",
-  "at": "2026-12-13T23:27:55+00:00"
+  "at": "2026-12-13T23:48:06+00:00"
  },
  "SovereignWebsite/Site__Agent__Maestro:site/keys/b.maestro.json": {
   "kind": "key",
   "id": "b.maestro",
   "status": "retired",
-  "at": "2026-12-13T23:27:55+00:00"
+  "at": "2026-12-13T23:48:06+00:00"
  },
  "SovereignWebsite/Site__Agent__Maestro:site/keys/c.maestro-3.json": {
   "kind": "key",
   "id": "c.maestro@account-c.dinis",
   "status": "superseded",
-  "at": "2026-12-13T23:27:55+00:00"
+  "at": "2026-12-13T23:48:06+00:00"
  },
  "SovereignWebsite/Site__Agent__Maestro:site/keys/c.maestro-4.json": {
   "kind": "key",
   "id": "c.maestro@account-c.dinis",
   "status": "superseded",
-  "at": "2026-12-13T23:27:55+00:00"
+  "at": "2026-12-13T23:48:06+00:00"
  },
  "SovereignWebsite/Site__Agent__Maestro:site/keys/c.maestro-5.json": {
   "kind": "key",
   "id": "c.maestro@account-c.dinis",
   "status": "superseded",
-  "at": "2026-12-13T23:27:55+00:00"
+  "at": "2026-12-13T23:48:06+00:00"
  },
  "SovereignWebsite/Site__Agent__Maestro:site/keys/c.maestro.json": {
   "kind": "key",
   "id": "c.maestro@account-c.dinis",
   "status": "superseded",
-  "at": "2026-12-13T23:27:55+00:00"
+  "at": "2026-12-13T23:48:06+00:00"
  },
  "SovereignWebsite/Site__Agent__Maestro:site/keys/cl-1.maestro.json": {
   "kind": "key",
   "id": "cl-1.maestro@dinis",
   "status": "active",
-  "at": "2026-12-13T23:27:55+00:00"
+  "at": "2026-12-13T23:48:06+00:00"
  },
  "SovereignWebsite/Site__Agent__Maestro:site/keys/cl-1.observatory.json": {
   "kind": "key",
   "id": "cl-1.observatory@dinis",
   "status": "active",
-  "at": "2026-12-13T23:27:55+00:00"
+  "at": "2026-12-13T23:48:06+00:00"
  },
  "SovereignWebsite/Site__Agent__Maestro:site/keys/cl-3.abp.json": {
   "kind": "key",
   "id": "cl-3.abp@dinis",
   "status": "active",
-  "at": "2026-12-13T23:27:55+00:00"
+  "at": "2026-12-13T23:48:06+00:00"
  },
  "SovereignWebsite/Site__Agent__Maestro:site/keys/cl-3.jml.json": {
   "kind": "key",
   "id": "cl-3.jml@dinis",
   "status": "active",
-  "at": "2026-12-13T23:27:55+00:00"
+  "at": "2026-12-13T23:48:06+00:00"
  },
  "SovereignWebsite/Site__Agent__Maestro:site/keys/cl-3.maestro.json": {
   "kind": "key",
   "id": "cl-3.maestro@dinis",
   "status": "active",
-  "at": "2026-12-13T23:27:55+00:00"
+  "at": "2026-12-13T23:48:06+00:00"
  },
  "SovereignWebsite/Site__Agent__Maestro:site/keys/cl-3.security-accountant.json": {
   "kind": "key",
   "id": "cl-3.security-accountant@dinis",
   "status": "active",
-  "at": "2026-12-13T23:27:55+00:00"
+  "at": "2026-12-13T23:48:06+00:00"
  },
  "SovereignWebsite/Site__Agent__Maestro:site/keys/cl-4.maestro.json": {
   "kind": "key",
   "id": "cl-4.maestro@dinis",
   "status": "active",
-  "at": "2026-12-13T23:27:55+00:00"
+  "at": "2026-12-13T23:48:06+00:00"
  },
  "SovereignWebsite/Site__Agent__Maestro:site/keys/cl-8.cloudflare.json": {
   "kind": "key",
   "id": "cl-8.cloudflare@dinis",
   "status": "active",
-  "at": "2026-12-13T23:27:55+00:00"
+  "at": "2026-12-13T23:48:06+00:00"
  },
  "SovereignWebsite/Site__Agent__Maestro:site/keys/cl-8.factory.json": {
   "kind": "key",
   "id": "cl-8.factory@dinis",
   "status": "active",
-  "at": "2026-12-13T23:27:55+00:00"
+  "at": "2026-12-13T23:48:06+00:00"
  },
  "SovereignWebsite/Site__Agent__Maestro:site/keys/cl-8.maestro-2.json": {
   "kind": "key",
   "id": "cl-8.maestro@dinis",
   "status": "active",
-  "at": "2026-12-13T23:27:55+00:00"
+  "at": "2026-12-13T23:48:06+00:00"
  },
  "SovereignWebsite/Site__Agent__Maestro:site/keys/cl-8.maestro-3.json": {
   "kind": "key",
   "id": "cl-8.maestro@dinis",
   "status": "active",
-  "at": "2026-12-13T23:27:55+00:00"
+  "at": "2026-12-13T23:48:06+00:00"
  },
  "SovereignWebsite/Site__Agent__Maestro:site/keys/cl-8.maestro-4.json": {
   "kind": "key",
   "id": "cl-8.maestro@dinis",
   "status": "active",
-  "at": "2026-12-13T23:27:55+00:00"
+  "at": "2026-12-13T23:48:06+00:00"
  },
  "SovereignWebsite/Site__Agent__Maestro:site/keys/cl-8.maestro-5.json": {
   "kind": "key",
   "id": "cl-8.maestro@dinis",
   "status": "active",
-  "at": "2026-12-13T23:27:55+00:00"
+  "at": "2026-12-13T23:48:06+00:00"
  },
  "SovereignWebsite/Site__Agent__Maestro:site/keys/cl-8.maestro-6.json": {
   "kind": "key",
   "id": "cl-8.maestro@dinis",
   "status": "active",
-  "at": "2026-12-13T23:27:55+00:00"
+  "at": "2026-12-13T23:48:06+00:00"
  },
  "SovereignWebsite/Site__Agent__Maestro:site/keys/cl-8.maestro-7.json": {
   "kind": "key",
   "id": "cl-8.maestro@dinis",
   "status": "active",
-  "at": "2026-12-13T23:27:55+00:00"
+  "at": "2026-12-13T23:48:06+00:00"
  },
  "SovereignWebsite/Site__Agent__Maestro:site/keys/cl-8.maestro-gen10.json": {
   "kind": "key",
   "id": "cl-8.maestro-gen10@dinis",
   "status": "active",
-  "at": "2026-12-13T23:27:55+00:00"
+  "at": "2026-12-13T23:48:06+00:00"
  },
  "SovereignWebsite/Site__Agent__Maestro:site/keys/cl-8.maestro-gen11.json": {
   "kind": "key",
   "id": "cl-8.maestro-gen11@dinis",
   "status": "active",
-  "at": "2026-12-13T23:27:55+00:00"
+  "at": "2026-12-13T23:48:06+00:00"
  },
  "SovereignWebsite/Site__Agent__Maestro:site/keys/cl-8.maestro-gen12.json": {
   "kind": "key",
   "id": "cl-8.maestro-gen12@dinis",
   "status": "active",
-  "at": "2026-12-13T23:27:55+00:00"
+  "at": "2026-12-13T23:48:06+00:00"
  },
  "SovereignWebsite/Site__Agent__Maestro:site/keys/cl-8.maestro-gen13.json": {
   "kind": "key",
   "id": "cl-8.maestro-gen13@dinis",
   "status": "retired",
-  "at": "2026-12-13T23:27:55+00:00"
+  "at": "2026-12-13T23:48:06+00:00"
  },
  "SovereignWebsite/Site__Agent__Maestro:site/keys/cl-8.maestro-gen14.json": {
   "kind": "key",
   "id": "cl-8.maestro-gen14@dinis",
   "status": "retired",
-  "at": "2026-12-13T23:27:55+00:00"
+  "at": "2026-12-13T23:48:06+00:00"
  },
  "SovereignWebsite/Site__Agent__Maestro:site/keys/cl-8.maestro-gen15.json": {
   "kind": "key",
   "id": "cl-8.maestro-gen15@dinis",
   "status": "active",
-  "at": "2026-12-13T23:27:55+00:00"
+  "at": "2026-12-13T23:48:06+00:00"
  },
  "SovereignWebsite/Site__Agent__Maestro:site/keys/cl-8.maestro-gen7.json": {
   "kind": "key",
   "id": "cl-8.maestro-gen7@dinis",
   "status": "active",
-  "at": "2026-12-13T23:27:55+00:00"
+  "at": "2026-12-13T23:48:06+00:00"
  },
  "SovereignWebsite/Site__Agent__Maestro:site/keys/cl-8.maestro-gen8.json": {
   "kind": "key",
   "id": "cl-8.maestro-gen8@dinis",
   "status": "active",
-  "at": "2026-12-13T23:27:55+00:00"
+  "at": "2026-12-13T23:48:06+00:00"
  },
  "SovereignWebsite/Site__Agent__Maestro:site/keys/cl-8.maestro-gen9.json": {
   "kind": "key",
   "id": "cl-8.maestro-gen9@dinis",
   "status": "active",
-  "at": "2026-12-13T23:27:55+00:00"
+  "at": "2026-12-13T23:48:06+00:00"
  },
  "SovereignWebsite/Site__Agent__Maestro:site/keys/cl-8.maestro.json": {
   "kind": "key",
   "id": "cl-8.maestro@dinis",
   "status": "active",
-  "at": "2026-12-13T23:27:55+00:00"
+  "at": "2026-12-13T23:48:06+00:00"
  },
  "SovereignWebsite/Site__Agent__Maestro:site/keys/cl-8.personal-assistant.json": {
   "kind": "key",
   "id": "cl-8.personal-assistant@dinis",
   "status": "active",
-  "at": "2026-12-13T23:27:55+00:00"
+  "at": "2026-12-13T23:48:06+00:00"
  },
  "SovereignWebsite/Site__Agent__Maestro:site/keys/cl-8.programme-manager.json": {
   "kind": "key",
   "id": "cl-8.programme-manager@dinis",
   "status": "active",
-  "at": "2026-12-13T23:27:55+00:00"
+  "at": "2026-12-13T23:48:06+00:00"
  },
  "SovereignWebsite/Site__Agent__Maestro:site/keys/cl-8.vault.json": {
   "kind": "key",
   "id": "cl-8.vault@dinis",
   "status": "active",
-  "at": "2026-12-13T23:27:55+00:00"
+  "at": "2026-12-13T23:48:06+00:00"
  },
  "SovereignWebsite/Site__Agent__Maestro:site/keys/f.maestro.json": {
   "kind": "key",
   "id": "f.maestro@account-f.dinis",
   "status": "active",
-  "at": "2026-12-13T23:27:55+00:00"
+  "at": "2026-12-13T23:48:06+00:00"
  },
  "SovereignWebsite/Site__Agent__Maestro:site/keys/g.maestro.json": {
   "kind": "key",
-  "id": "g.maestro@account-b.name-b6f2",
+  "id": "g.maestro@account-b.name-95690b",
   "status": "active",
-  "at": "2026-12-13T23:27:55+00:00"
+  "at": "2026-12-13T23:48:06+00:00"
  },
  "SovereignWebsite/Site__Agent__Maestro:site/keys/maestro.b.json": {
   "kind": "key",
   "id": "maestro.b@account-b.dinis",
   "status": "active",
-  "at": "2026-12-13T23:27:55+00:00"
+  "at": "2026-12-13T23:48:06+00:00"
  },
  "SovereignWebsite/Site__Agent__Mail:site/factory/dinis-cruz/cl-8/gmail/agent.json": {
   "kind": "agent",
@@ -8247,9 +8258,9 @@
   "status": null,
   "at": "2026-12-13T23:30:04+00:00"
  },
- "SovereignWebsite/Site__Agent__Sites:site/factory/dinis-cruz/cl-1/padel-name-61bf/agent.json": {
+ "SovereignWebsite/Site__Agent__Sites:site/factory/dinis-cruz/cl-1/padel-name-141609/agent.json": {
   "kind": "agent",
-  "id": "cl-1.site.padel-name-61bf@dinis",
+  "id": "cl-1.site.padel-name-141609@dinis",
   "role": "Makes updates to [name]'s website",
   "cell": null,
   "parent": "cl-1.productions.padel-plays@dinis",
@@ -8264,9 +8275,9 @@
   "status": "active",
   "at": "2026-12-13T23:30:04+00:00"
  },
- "SovereignWebsite/Site__Agent__Sites:site/keys/cl-1.site.padel-name-61bf.json": {
+ "SovereignWebsite/Site__Agent__Sites:site/keys/cl-1.site.padel-name-141609.json": {
   "kind": "key",
-  "id": "cl-1.site.padel-name-61bf@dinis",
+  "id": "cl-1.site.padel-name-141609@dinis",
   "status": "active",
   "at": "2026-12-13T23:30:04+00:00"
  },
@@ -8938,9 +8949,9 @@
   "status": "active",
   "at": "2026-12-12T22:25:06+00:00"
  },
- "SovereignWebsite/Site__Artist__name-1508-name-18ae-name-f527:site/factory/dinis-cruz/account-b/agent.json": {
+ "SovereignWebsite/Site__Artist__name-1dffa2-name-09e8ff-name-1ec19b:site/factory/dinis-cruz/account-b/agent.json": {
   "kind": "agent",
-  "id": "b.site.name-1508-name-18ae-name-f527@SWS",
+  "id": "b.site.name-1dffa2-name-09e8ff-name-1ec19b@SWS",
   "role": "Keeper of [name]-[name]-[name].artist.sovereignweb.site",
   "cell": null,
   "parent": "sites.b@SovereignWebsite.dinis",
@@ -8949,32 +8960,15 @@
   "status": null,
   "at": "2026-12-13T13:46:22+00:00"
  },
- "SovereignWebsite/Site__Artist__name-1508-name-18ae-name-f527:site/keys/b.site.name-1508-name-18ae-name-f527.json": {
+ "SovereignWebsite/Site__Artist__name-1dffa2-name-09e8ff-name-1ec19b:site/keys/b.site.name-1dffa2-name-09e8ff-name-1ec19b.json": {
   "kind": "key",
-  "id": "b.site.name-1508-name-18ae-name-f527@SWS",
+  "id": "b.site.name-1dffa2-name-09e8ff-name-1ec19b@SWS",
   "status": "active",
   "at": "2026-12-13T13:46:22+00:00"
  },
- "SovereignWebsite/Site__Artist__name-e010-name-bfad:site/factory/dinis-cruz/account-b/agent.json": {
+ "SovereignWebsite/Site__Artist__name-6cefff-Cruz:site/factory/dinis-cruz/account-b/agent.json": {
   "kind": "agent",
-  "id": "b.site.name-e010-name-bfad",
-  "role": "Keeper of [name] [name]'s artist site",
-  "cell": null,
-  "parent": null,
-  "generation": null,
-  "updated": "2026-12-01T04:09Z",
-  "status": null,
-  "at": "2026-12-13T13:42:51+00:00"
- },
- "SovereignWebsite/Site__Artist__name-e010-name-bfad:site/keys/b.site.name-e010-name-bfad.json": {
-  "kind": "key",
-  "id": "b.site.name-e010-name-bfad@SWS",
-  "status": "active",
-  "at": "2026-12-13T13:42:51+00:00"
- },
- "SovereignWebsite/Site__Artist__name-e8e9-Cruz:site/factory/dinis-cruz/account-b/agent.json": {
-  "kind": "agent",
-  "id": "name-e8e9.b@SovereignWebsite.dinis",
+  "id": "name-6cefff.b@SovereignWebsite.dinis",
   "role": "Keeper of [name] Cruz's portfolio site until it is handed to her",
   "cell": null,
   "parent": null,
@@ -8983,11 +8977,28 @@
   "status": null,
   "at": "2026-12-13T13:42:42+00:00"
  },
- "SovereignWebsite/Site__Artist__name-e8e9-Cruz:site/keys/name-e8e9.b.json": {
+ "SovereignWebsite/Site__Artist__name-6cefff-Cruz:site/keys/name-6cefff.b.json": {
   "kind": "key",
-  "id": "name-e8e9.b@SovereignWebsite.dinis",
+  "id": "name-6cefff.b@SovereignWebsite.dinis",
   "status": "active",
   "at": "2026-12-13T13:42:42+00:00"
+ },
+ "SovereignWebsite/Site__Artist__name-9721ff-name-feb8be:site/factory/dinis-cruz/account-b/agent.json": {
+  "kind": "agent",
+  "id": "b.site.name-9721ff-name-feb8be",
+  "role": "Keeper of [name] [name]'s artist site",
+  "cell": null,
+  "parent": null,
+  "generation": null,
+  "updated": "2026-12-01T04:09Z",
+  "status": null,
+  "at": "2026-12-13T13:42:51+00:00"
+ },
+ "SovereignWebsite/Site__Artist__name-9721ff-name-feb8be:site/keys/b.site.name-9721ff-name-feb8be.json": {
+  "kind": "key",
+  "id": "b.site.name-9721ff-name-feb8be@SWS",
+  "status": "active",
+  "at": "2026-12-13T13:42:51+00:00"
  },
  "SovereignWebsite/Site__Author__Dinis__One-Human-Nine-Agents:docs/keeper/agent.json": {
   "kind": "agent",
@@ -9006,9 +9017,9 @@
   "status": "active",
   "at": "2026-12-13T13:46:36+00:00"
  },
- "SovereignWebsite/Site__Author__name-ed62-name-55bd:docs/agents/cl-1.name-ed62-name-55bd/agent.json": {
+ "SovereignWebsite/Site__Author__name-efb161-name-f995a6:docs/agents/cl-1.name-efb161-name-f995a6/agent.json": {
   "kind": "agent",
-  "id": "cl-1.name-ed62-name-55bd@SovereignWebsite.dinis",
+  "id": "cl-1.name-efb161-name-f995a6@SovereignWebsite.dinis",
   "role": null,
   "cell": null,
   "parent": "cl-1.maestro",
@@ -9017,21 +9028,21 @@
   "status": null,
   "at": "2026-12-13T13:43:54+00:00"
  },
- "SovereignWebsite/Site__Author__name-ed62-name-55bd:site/keys/c.name-ed62-name-55bd.design.json": {
+ "SovereignWebsite/Site__Author__name-efb161-name-f995a6:site/keys/c.name-efb161-name-f995a6.design.json": {
   "kind": "key",
-  "id": "c.name-ed62-name-55bd.design@SovereignWebsite.dinis",
+  "id": "c.name-efb161-name-f995a6.design@SovereignWebsite.dinis",
   "status": "active",
   "at": "2026-12-13T13:43:54+00:00"
  },
- "SovereignWebsite/Site__Author__name-ed62-name-55bd:site/keys/cl-1.name-ed62-name-55bd.json": {
+ "SovereignWebsite/Site__Author__name-efb161-name-f995a6:site/keys/cl-1.name-efb161-name-f995a6.json": {
   "kind": "key",
-  "id": "cl-1.name-ed62-name-55bd@SovereignWebsite.dinis",
+  "id": "cl-1.name-efb161-name-f995a6@SovereignWebsite.dinis",
   "status": "active",
   "at": "2026-12-13T13:43:54+00:00"
  },
- "SovereignWebsite/Site__Author__name-ed62-name-55bd:site/keys/cl-2.name-ed62-name-55bd.design.json": {
+ "SovereignWebsite/Site__Author__name-efb161-name-f995a6:site/keys/cl-2.name-efb161-name-f995a6.design.json": {
   "kind": "key",
-  "id": "cl-2.name-ed62-name-55bd.design@SovereignWebsite.dinis",
+  "id": "cl-2.name-efb161-name-f995a6.design@SovereignWebsite.dinis",
   "status": "active",
   "at": "2026-12-13T13:43:54+00:00"
  },
@@ -9093,9 +9104,9 @@
   "status": "active",
   "at": "2026-12-13T13:45:55+00:00"
  },
- "SovereignWebsite/Site__Designer__name-d233-Cruz:site/factory/dinis-cruz/account-b/agent.json": {
+ "SovereignWebsite/Site__Designer__name-06e2a1-Cruz:site/factory/dinis-cruz/account-b/agent.json": {
   "kind": "agent",
-  "id": "name-d233-cruz.b@SovereignWebsite.dinis",
+  "id": "name-06e2a1-cruz.b@SovereignWebsite.dinis",
   "role": "Keeps [name] Cruz's public design portfolio",
   "cell": null,
   "parent": null,
@@ -9104,15 +9115,15 @@
   "status": null,
   "at": "2026-12-13T13:43:16+00:00"
  },
- "SovereignWebsite/Site__Designer__name-d233-Cruz:site/keys/name-d233-cruz.b.json": {
+ "SovereignWebsite/Site__Designer__name-06e2a1-Cruz:site/keys/name-06e2a1-cruz.b.json": {
   "kind": "key",
-  "id": "name-d233-cruz.b@SovereignWebsite.dinis",
+  "id": "name-06e2a1-cruz.b@SovereignWebsite.dinis",
   "status": "active",
   "at": "2026-12-13T13:43:16+00:00"
  },
- "SovereignWebsite/Site__Founder__name-2c24-name-f275-name-3dac:site/factory/dinis-cruz/account-b/agent.json": {
+ "SovereignWebsite/Site__Founder__name-c08716-name-729713-name-c49b1f:site/factory/dinis-cruz/account-b/agent.json": {
   "kind": "agent",
-  "id": "name-2c24-name-f275-name-3dac.b",
+  "id": "name-c08716-name-729713-name-c49b1f.b",
   "role": "Keeps [name] [name]-[name]'s founder site, made at Dinis Cruz's request",
   "cell": null,
   "parent": null,
@@ -9121,9 +9132,9 @@
   "status": null,
   "at": "2026-12-13T13:42:56+00:00"
  },
- "SovereignWebsite/Site__Founder__name-2c24-name-f275-name-3dac:site/keys/name-2c24-name-f275-name-3dac.b.json": {
+ "SovereignWebsite/Site__Founder__name-c08716-name-729713-name-c49b1f:site/keys/name-c08716-name-729713-name-c49b1f.b.json": {
   "kind": "key",
-  "id": "name-2c24-name-f275-name-3dac.b@SovereignWebsite.dinis",
+  "id": "name-c08716-name-729713-name-c49b1f.b@SovereignWebsite.dinis",
   "status": "active",
   "at": "2026-12-13T13:42:56+00:00"
  },
@@ -9180,9 +9191,9 @@
   "status": "active",
   "at": "2026-12-13T17:25:27+00:00"
  },
- "SovereignWebsite/Site__Manager__name-6700-name-5c0f:docs/agent/agent.json": {
+ "SovereignWebsite/Site__Manager__name-ffe326-name-67f93a:docs/agent/agent.json": {
   "kind": "agent",
-  "id": "a.name-6700-name-5c0f@SovereignWebsite.dinis",
+  "id": "a.name-ffe326-name-67f93a@SovereignWebsite.dinis",
   "role": "keeper of [name] [name]'s site",
   "cell": null,
   "parent": null,
@@ -9191,21 +9202,21 @@
   "status": null,
   "at": "2026-12-13T13:44:52+00:00"
  },
- "SovereignWebsite/Site__Manager__name-6700-name-5c0f:site/keys/a.name-6700-name-5c0f.json": {
+ "SovereignWebsite/Site__Manager__name-ffe326-name-67f93a:site/keys/a.name-ffe326-name-67f93a.json": {
   "kind": "key",
-  "id": "a.name-6700-name-5c0f@SovereignWebsite.dinis",
+  "id": "a.name-ffe326-name-67f93a@SovereignWebsite.dinis",
   "status": "active",
   "at": "2026-12-13T13:44:52+00:00"
  },
- "SovereignWebsite/Site__Manager__name-6700-name-5c0f:site/keys/keeper.name-6700.json": {
+ "SovereignWebsite/Site__Manager__name-ffe326-name-67f93a:site/keys/keeper.name-ffe326.json": {
   "kind": "key",
-  "id": "keeper.name-6700@SovereignWebsite.name-6700",
+  "id": "keeper.name-ffe326@SovereignWebsite.name-ffe326",
   "status": "active",
   "at": "2026-12-13T13:44:52+00:00"
  },
- "SovereignWebsite/Site__Manager__name-6700-name-5c0f:site/keys/name-6700-name-5c0f.a.json": {
+ "SovereignWebsite/Site__Manager__name-ffe326-name-67f93a:site/keys/name-ffe326-name-67f93a.a.json": {
   "kind": "key",
-  "id": "name-6700-name-5c0f.a@SovereignWebsite.dinis",
+  "id": "name-ffe326-name-67f93a.a@SovereignWebsite.dinis",
   "status": "retired",
   "at": "2026-12-13T13:44:52+00:00"
  },
@@ -9566,9 +9577,9 @@
   "status": "active",
   "at": "2026-12-13T13:46:14+00:00"
  },
- "SovereignWebsite/Site__Sport__Padel__name-61bf:docs/agents/cl-8.name-61bf.padel/agent.json": {
+ "SovereignWebsite/Site__Sport__Padel__name-141609:docs/agents/cl-8.name-141609.padel/agent.json": {
   "kind": "agent",
-  "id": "cl-8.name-61bf.padel@dinis",
+  "id": "cl-8.name-141609.padel@dinis",
   "role": null,
   "cell": null,
   "parent": "cl-8.padel.conductor@dinis",
@@ -9577,9 +9588,9 @@
   "status": null,
   "at": "2026-12-13T23:29:40+00:00"
  },
- "SovereignWebsite/Site__Sport__Padel__name-61bf:docs/keeper/agent.json": {
+ "SovereignWebsite/Site__Sport__Padel__name-141609:docs/keeper/agent.json": {
   "kind": "agent",
-  "id": "cl-1.site.padel-name-61bf@dinis",
+  "id": "cl-1.site.padel-name-141609@dinis",
   "role": "keeper of [name].padel.sport.sovereignweb.site",
   "cell": null,
   "parent": "cl-1.productions.padel-plays@dinis",
@@ -9588,81 +9599,81 @@
   "status": null,
   "at": "2026-12-13T23:29:40+00:00"
  },
- "SovereignWebsite/Site__Sport__Padel__name-61bf:site/keys/cl-1.site.padel-name-61bf.json": {
+ "SovereignWebsite/Site__Sport__Padel__name-141609:site/keys/cl-1.site.padel-name-141609.json": {
   "kind": "key",
-  "id": "cl-1.site.padel-name-61bf@dinis",
+  "id": "cl-1.site.padel-name-141609@dinis",
   "status": "active",
   "at": "2026-12-13T23:29:40+00:00"
  },
- "SovereignWebsite/Site__Sport__Padel__name-61bf:site/keys/cl-8.factory.json": {
+ "SovereignWebsite/Site__Sport__Padel__name-141609:site/keys/cl-8.factory.json": {
   "kind": "key",
   "id": "cl-8.factory@dinis",
   "status": "active",
   "at": "2026-12-13T23:29:40+00:00"
  },
- "SovereignWebsite/Site__Sport__Padel__name-61bf:site/keys/cl-8.name-61bf.padel-2.json": {
+ "SovereignWebsite/Site__Sport__Padel__name-141609:site/keys/cl-8.name-141609.padel-2.json": {
   "kind": "key",
-  "id": "cl-8.name-61bf.padel-2@dinis",
+  "id": "cl-8.name-141609.padel-2@dinis",
   "status": "retired",
   "at": "2026-12-13T23:29:40+00:00"
  },
- "SovereignWebsite/Site__Sport__Padel__name-61bf:site/keys/cl-8.name-61bf.padel-3.json": {
+ "SovereignWebsite/Site__Sport__Padel__name-141609:site/keys/cl-8.name-141609.padel-3.json": {
   "kind": "key",
-  "id": "cl-8.name-61bf.padel-3@dinis",
+  "id": "cl-8.name-141609.padel-3@dinis",
   "status": "retired",
   "at": "2026-12-13T23:29:40+00:00"
  },
- "SovereignWebsite/Site__Sport__Padel__name-61bf:site/keys/cl-8.name-61bf.padel-4.json": {
+ "SovereignWebsite/Site__Sport__Padel__name-141609:site/keys/cl-8.name-141609.padel-4.json": {
   "kind": "key",
-  "id": "cl-8.name-61bf.padel-4@dinis",
+  "id": "cl-8.name-141609.padel-4@dinis",
   "status": "active",
   "at": "2026-12-13T23:29:40+00:00"
  },
- "SovereignWebsite/Site__Sport__Padel__name-61bf:site/keys/cl-8.padel.name-61bf-keeper-2.json": {
+ "SovereignWebsite/Site__Sport__Padel__name-141609:site/keys/cl-8.padel.name-141609-keeper-2.json": {
   "kind": "key",
-  "id": "cl-8.padel.name-61bf-keeper-2@dinis",
+  "id": "cl-8.padel.name-141609-keeper-2@dinis",
   "status": "active",
   "at": "2026-12-13T23:29:40+00:00"
  },
- "SovereignWebsite/Site__Sport__Padel__name-61bf:site/keys/cl-8.padel.name-61bf-keeper-3.json": {
+ "SovereignWebsite/Site__Sport__Padel__name-141609:site/keys/cl-8.padel.name-141609-keeper-3.json": {
   "kind": "key",
-  "id": "cl-8.padel.name-61bf-keeper-3@dinis",
+  "id": "cl-8.padel.name-141609-keeper-3@dinis",
   "status": "retired",
   "at": "2026-12-13T23:29:40+00:00"
  },
- "SovereignWebsite/Site__Sport__Padel__name-61bf:site/keys/cl-8.padel.name-61bf-keeper-4.json": {
+ "SovereignWebsite/Site__Sport__Padel__name-141609:site/keys/cl-8.padel.name-141609-keeper-4.json": {
   "kind": "key",
-  "id": "cl-8.padel.name-61bf-keeper-4@dinis",
+  "id": "cl-8.padel.name-141609-keeper-4@dinis",
   "status": "retired",
   "at": "2026-12-13T23:29:40+00:00"
  },
- "SovereignWebsite/Site__Sport__Padel__name-61bf:site/keys/cl-8.padel.name-61bf-keeper-5.json": {
+ "SovereignWebsite/Site__Sport__Padel__name-141609:site/keys/cl-8.padel.name-141609-keeper-5.json": {
   "kind": "key",
-  "id": "cl-8.padel.name-61bf-keeper-5@dinis",
+  "id": "cl-8.padel.name-141609-keeper-5@dinis",
   "status": "retired",
   "at": "2026-12-13T23:29:40+00:00"
  },
- "SovereignWebsite/Site__Sport__Padel__name-61bf:site/keys/cl-8.padel.name-61bf-keeper-6.json": {
+ "SovereignWebsite/Site__Sport__Padel__name-141609:site/keys/cl-8.padel.name-141609-keeper-6.json": {
   "kind": "key",
-  "id": "cl-8.padel.name-61bf-keeper-6@dinis",
+  "id": "cl-8.padel.name-141609-keeper-6@dinis",
   "status": "active",
   "at": "2026-12-13T23:29:40+00:00"
  },
- "SovereignWebsite/Site__Sport__Padel__name-61bf:site/keys/cl-8.padel.name-61bf-keeper.json": {
+ "SovereignWebsite/Site__Sport__Padel__name-141609:site/keys/cl-8.padel.name-141609-keeper.json": {
   "kind": "key",
-  "id": "cl-8.padel.name-61bf-keeper@dinis",
+  "id": "cl-8.padel.name-141609-keeper@dinis",
   "status": "retired",
   "at": "2026-12-13T23:29:40+00:00"
  },
- "SovereignWebsite/Site__Sport__Padel__name-61bf:site/keys/name-61bf.b.json": {
+ "SovereignWebsite/Site__Sport__Padel__name-141609:site/keys/name-141609.b.json": {
   "kind": "key",
-  "id": "name-61bf.b@SovereignWebsite.dinis",
+  "id": "name-141609.b@SovereignWebsite.dinis",
   "status": "active",
   "at": "2026-12-13T23:29:40+00:00"
  },
- "SovereignWebsite/Site__Sport__Padel__name-db02:agent.json": {
+ "SovereignWebsite/Site__Sport__Padel__name-32a7e7:agent.json": {
   "kind": "agent",
-  "id": "cl-8.padel.name-db02@dinis",
+  "id": "cl-8.padel.name-32a7e7@dinis",
   "role": null,
   "cell": null,
   "parent": "cl-8.padel.conductor@dinis",
@@ -9671,33 +9682,33 @@
   "status": null,
   "at": "2026-12-13T13:50:10+00:00"
  },
- "SovereignWebsite/Site__Sport__Padel__name-db02:site/keys/cl-8.padel.name-db02-2.json": {
+ "SovereignWebsite/Site__Sport__Padel__name-32a7e7:site/keys/cl-8.padel.name-32a7e7-2.json": {
   "kind": "key",
-  "id": "cl-8.padel.name-db02-2@dinis",
+  "id": "cl-8.padel.name-32a7e7-2@dinis",
   "status": "retired",
   "at": "2026-12-13T13:50:10+00:00"
  },
- "SovereignWebsite/Site__Sport__Padel__name-db02:site/keys/cl-8.padel.name-db02-3.json": {
+ "SovereignWebsite/Site__Sport__Padel__name-32a7e7:site/keys/cl-8.padel.name-32a7e7-3.json": {
   "kind": "key",
-  "id": "cl-8.padel.name-db02-3@dinis",
+  "id": "cl-8.padel.name-32a7e7-3@dinis",
   "status": "active",
   "at": "2026-12-13T13:50:10+00:00"
  },
- "SovereignWebsite/Site__Sport__Padel__name-db02:site/keys/cl-8.padel.name-db02.json": {
+ "SovereignWebsite/Site__Sport__Padel__name-32a7e7:site/keys/cl-8.padel.name-32a7e7.json": {
   "kind": "key",
-  "id": "cl-8.padel.name-db02@dinis",
+  "id": "cl-8.padel.name-32a7e7@dinis",
   "status": "retired",
   "at": "2026-12-13T13:50:10+00:00"
  },
- "SovereignWebsite/Site__Sport__Padel__name-db02:site/keys/name-db02.b.json": {
+ "SovereignWebsite/Site__Sport__Padel__name-32a7e7:site/keys/name-32a7e7.b.json": {
   "kind": "key",
-  "id": "name-db02.b@SovereignWebsite.dinis",
+  "id": "name-32a7e7.b@SovereignWebsite.dinis",
   "status": "active",
   "at": "2026-12-13T13:50:10+00:00"
  },
- "SovereignWebsite/Site__Sport__Padel__name-f5a1:docs/keeper/agent.json": {
+ "SovereignWebsite/Site__Sport__Padel__name-78956b:docs/keeper/agent.json": {
   "kind": "agent",
-  "id": "cl-8.padel.name-f5a1@dinis",
+  "id": "cl-8.padel.name-78956b@dinis",
   "role": null,
   "cell": null,
   "parent": "cl-8.padel.conductor@dinis",
@@ -9706,33 +9717,33 @@
   "status": null,
   "at": "2026-12-13T13:46:39+00:00"
  },
- "SovereignWebsite/Site__Sport__Padel__name-f5a1:site/keys/b.site.name-f5a1.json": {
+ "SovereignWebsite/Site__Sport__Padel__name-78956b:site/keys/b.site.name-78956b.json": {
   "kind": "key",
-  "id": "b.site.name-f5a1@SovereignWebsite.dinis",
+  "id": "b.site.name-78956b@SovereignWebsite.dinis",
   "status": "active",
   "at": "2026-12-13T13:46:39+00:00"
  },
- "SovereignWebsite/Site__Sport__Padel__name-f5a1:site/keys/cl-8.factory.json": {
+ "SovereignWebsite/Site__Sport__Padel__name-78956b:site/keys/cl-8.factory.json": {
   "kind": "key",
   "id": "cl-8.factory@dinis",
   "status": "active",
   "at": "2026-12-13T13:46:39+00:00"
  },
- "SovereignWebsite/Site__Sport__Padel__name-f5a1:site/keys/cl-8.padel.name-f5a1-2.json": {
+ "SovereignWebsite/Site__Sport__Padel__name-78956b:site/keys/cl-8.padel.name-78956b-2.json": {
   "kind": "key",
-  "id": "cl-8.padel.name-f5a1-2@dinis",
+  "id": "cl-8.padel.name-78956b-2@dinis",
   "status": "active",
   "at": "2026-12-13T13:46:39+00:00"
  },
- "SovereignWebsite/Site__Sport__Padel__name-f5a1:site/keys/cl-8.padel.name-f5a1.json": {
+ "SovereignWebsite/Site__Sport__Padel__name-78956b:site/keys/cl-8.padel.name-78956b.json": {
   "kind": "key",
-  "id": "cl-8.padel.name-f5a1@dinis",
+  "id": "cl-8.padel.name-78956b@dinis",
   "status": "retired",
   "at": "2026-12-13T13:46:39+00:00"
  },
- "SovereignWebsite/Site__Sport__Padel__name-f5a1:site/keys/name-f5a1.a.json": {
+ "SovereignWebsite/Site__Sport__Padel__name-78956b:site/keys/name-78956b.a.json": {
   "kind": "key",
-  "id": "name-f5a1.a@SovereignWebsite.dinis",
+  "id": "name-78956b.a@SovereignWebsite.dinis",
   "status": "active",
   "at": "2026-12-13T13:46:39+00:00"
  },
@@ -9863,25 +9874,25 @@
   "generation": 1,
   "updated": null,
   "status": null,
-  "at": "2026-12-13T23:40:37+00:00"
+  "at": "2026-12-13T23:44:28+00:00"
  },
  "SovereignWebsite/Site__Template__Health-Check:site/keys/cl-1.google.conductor.json": {
   "kind": "key",
   "id": "cl-1.google.conductor@dinis",
   "status": "active",
-  "at": "2026-12-13T23:40:37+00:00"
+  "at": "2026-12-13T23:44:28+00:00"
  },
  "SovereignWebsite/Site__Template__Health-Check:site/keys/cl-1.google.dev.json": {
   "kind": "key",
   "id": "cl-1.google.dev@dinis",
   "status": "active",
-  "at": "2026-12-13T23:40:37+00:00"
+  "at": "2026-12-13T23:44:28+00:00"
  },
  "SovereignWebsite/Site__Template__Health-Check:site/keys/cl-1.health.template.json": {
   "kind": "key",
   "id": "cl-1.health.template@dinis",
   "status": "active",
-  "at": "2026-12-13T23:40:37+00:00"
+  "at": "2026-12-13T23:44:28+00:00"
  },
  "SovereignWebsite/Site__Template__Sport__Padel-Coach:site/factory/dinis-cruz/account-c/agent.json": {
   "kind": "agent",

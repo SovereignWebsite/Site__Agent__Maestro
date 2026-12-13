@@ -9,7 +9,7 @@
  "session": "https://claude.ai/code/session_018yvwtPUhCvPshWMF2rHopF",
  "key": "/keys/cl-1.observatory.json",
  "status": "active",
- "updated": "2026-12-13T23:47Z",
+ "updated": "2026-12-13T23:48Z",
  "repositories": {
   "home": "SovereignWebsite/Site__Agent__Maestro (agent type: maestro family site; area site/factory/dinis-cruz/cl-1/observatory/)",
   "works_on": [
@@ -23,13 +23,12 @@
  "code": [
   "collector/observatory.mjs",
   "collector/config.json",
-  "collector/redact.json",
   "page/",
   "workflow-draft/observatory.yml"
  ],
  "waiting_on": [
   "cl-8.personal-assistant (via cl-1.maestro and cl-8.maestro): site/factory/dinis-cruz/cl-8/personal-assistant/index.html has no Open Graph or Twitter tags, so the share check fails every Pages run since 11 Dec 14:39 UTC (last deploy 3f9839b) and the Observatory page cannot go live; another account's area, not mine to change",
   "Dinis: yes or no to pushing the daily workflow (workflow-draft/observatory.yml to .github/workflows/observatory.yml), asked in this session",
-  "cl-1.maestro: which private names in labels, repository names and headlines are cleared to show (22 hashed in collector/redact.json are pseudonymised until then)"
+  "Dinis: a repository secret OBSERVATORY_REDACT (the private-name list and salt) before the daily workflow can run; it refuses to run without it"
  ]
 }

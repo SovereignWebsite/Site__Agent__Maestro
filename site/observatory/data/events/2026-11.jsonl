@@ -102,7 +102,6 @@
 {"t":"2026-11-30T14:30:36Z","repo":"SovereignWebsite/Site__Agent__Art-Director","sha":"ba4b679c76","agent":"cl-1.art-director@SovereignWebsite.dinis","title":"Check estate debrief v0.11 frames"}
 {"t":"2026-11-30T01:28:18Z","repo":"SovereignWebsite/Site__Agent__Finance","sha":"429700958a","agent":"cl-1.finance@SovereignWebsite.dinis","title":"Ledger: Higgsfield rows per request from higgsfield.b's spend figures"}
 {"t":"2026-11-30T15:44:11Z","repo":"SovereignWebsite/Site__Agent__Finance","sha":"c0d42f4f7d","agent":"cl-1.finance@SovereignWebsite.dinis","title":"Ledger: attribute trial tests, add account B experiments"}
-{"t":"2026-11-29T23:50:56Z","repo":"SovereignWebsite/Site__Agent__Studio","sha":"1f70a8bffd","agent":null,"title":"Merge pull request #1 from SovereignWebsite/work/cl-1.productions.notai"}
 {"t":"2026-11-29T23:56:17Z","repo":"SovereignWebsite/Site__Agent__Studio","sha":"f3d01ac848","agent":"c.productions@SovereignWebsite.dinis","title":"now.md: the social film's successor session"}
 {"t":"2026-11-29T23:57:34Z","repo":"SovereignWebsite/Site__Agent__Studio","sha":"8a10246469","agent":"c.productions-social@SovereignWebsite.dinis","title":"Key: c.productions-social (successor) publishes its public signing key"}
 {"t":"2026-11-29T23:58:01Z","repo":"SovereignWebsite/Site__Agent__Studio","sha":"2c1f5ad21e","agent":"c.productions-social@SovereignWebsite.dinis","title":"social-posting: draft posting copy for the approved v0.4 portrait recording"}
@@ -546,8 +545,8 @@
 {"t":"2026-11-30T09:43:33Z","repo":"SovereignWebsite/Site__Tool__Car-Buyer","sha":"7d9afd94e7","agent":"b.site.car-buyer@SWS","title":"Session 2 has taken over: now.md and agent.json"}
 {"t":"2026-11-30T00:14:56Z","repo":"SovereignWebsite/AgileCell__Video__SSC-Folk-Heritage","sha":"184ae2360a","agent":"cl-1.productions.notai@SovereignWebsite.dinis","title":"Key: cl-1.productions.notai (session key)"}
 {"t":"2026-11-30T00:16:42Z","repo":"SovereignWebsite/AgileCell__Video__SSC-Folk-Heritage","sha":"7273ccef9c","agent":"cl-1.productions.notai@SovereignWebsite.dinis","title":"Video: landscape label and captions in clear space; label on the credits only (mirror of Site__Agent__Studio PR #2)"}
-{"t":"2026-11-30T01:19:21Z","repo":"SovereignWebsite/AgileCell__Video__SSC-Folk-Heritage","sha":"973028b130","agent":"ssc.conductor@SSC-May27.name-b75a","title":"B19: recording leads for the bena, the khol and Oi Nitom"}
-{"t":"2026-11-30T09:36:22Z","repo":"SovereignWebsite/AgileCell__Video__SSC-Folk-Heritage","sha":"1b433bb0af","agent":"ssc.conductor@SSC-May27.name-b75a","title":"The requester approves film 1 v0.5 and film 2 v0.2"}
+{"t":"2026-11-30T01:19:21Z","repo":"SovereignWebsite/AgileCell__Video__SSC-Folk-Heritage","sha":"973028b130","agent":"ssc.conductor@SSC-May27.name-4bc14a","title":"B19: recording leads for the bena, the khol and Oi Nitom"}
+{"t":"2026-11-30T09:36:22Z","repo":"SovereignWebsite/AgileCell__Video__SSC-Folk-Heritage","sha":"1b433bb0af","agent":"ssc.conductor@SSC-May27.name-4bc14a","title":"The requester approves film 1 v0.5 and film 2 v0.2"}
 {"t":"2026-11-30T14:02:15Z","repo":"SovereignWebsite/Site__Agent__Distribution","sha":"934399d25b","agent":"cl-1.distribution@SovereignWebsite.dinis","title":"Record estate debrief draft request and specs sent"}
 {"t":"2026-11-30T16:29:26Z","repo":"SovereignWebsite/Site__Agent__Distribution","sha":"8cd2d3e17c","agent":"cl-1.distribution@SovereignWebsite.dinis","title":"Hold estate debrief v0.17 draft; note blocker and key handover"}
 {"t":"2026-11-30T16:30:58Z","repo":"SovereignWebsite/Site__Agent__Distribution","sha":"753c538d9d","agent":"cl-1.distribution@SovereignWebsite.dinis","title":"Record v0.17 vault blocker: decrypt step refused"}

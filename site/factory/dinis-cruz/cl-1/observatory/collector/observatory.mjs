@@ -21,7 +21,7 @@ import { execFileSync, spawnSync } from 'node:child_process';
 import { readFileSync, writeFileSync, appendFileSync, existsSync, mkdirSync, mkdtempSync, rmSync, readdirSync } from 'node:fs';
 import { join, dirname, resolve } from 'node:path';
 import { tmpdir } from 'node:os';
-import { createHash } from 'node:crypto';
+import { createHash, createHmac } from 'node:crypto';
 import { fileURLToPath } from 'node:url';
 
 const HERE = dirname(fileURLToPath(import.meta.url));
@@ -32,14 +32,24 @@ const P = { state: join(DATA, 'state.json'), sources: join(DATA, 'sources.json')
 const GH = 'https://github.com/';
 
 // ---------- allowlist and redaction ----------
-// Words whose sha256 (lower case) is listed in redact.json are replaced by "[name]": a private person's name is never
-// written in plain text here, not even in the list that hides it.
-const REDACT = new Set((() => { try { return JSON.parse(readFileSync(join(HERE, 'redact.json'), 'utf8')).sha256 || []; } catch { return []; } })());
+// The private names to hide, and a salt, come from outside the repository only: the OBSERVATORY_REDACT environment
+// variable (a GitHub secret in the Action) or the file ~/.sw-secret/observatory-redact (in a session), as JSON
+// {"salt": "<long random>", "names": ["<word>", ...]}. Nothing that would let anyone test a guessed name is ever
+// written here: a listed word becomes "[name]" in text and "name-<HMAC(salt, word) prefix>" in labels and paths.
+// Without the list nothing runs (fail closed), so a missing secret can never publish a name.
+const RED = (() => {
+  let raw = process.env.OBSERVATORY_REDACT;
+  if (!raw) { try { raw = readFileSync(join(process.env.HOME || '', '.sw-secret', 'observatory-redact'), 'utf8'); } catch { raw = ''; } }
+  try { const j = JSON.parse(raw); if (typeof j.salt === 'string' && j.salt.length >= 24 && Array.isArray(j.names)) return { salt: j.salt, names: new Set(j.names.map((w) => String(w).toLowerCase())) }; } catch { /* fall through */ }
+  return null;
+})();
+export const redactionLoaded = () => !!RED;
+const REDACT = { size: RED ? RED.names.size : 0, has: (w) => !!RED && RED.names.has(w) };
 const h = (s) => createHash('sha256').update(s).digest('hex');
-const pseudo = (w) => (REDACT.has(h(w.toLowerCase())) ? `name-${h(w.toLowerCase()).slice(0, 4)}` : w);
+const pseudo = (w) => (REDACT.has(w.toLowerCase()) ? `name-${createHmac('sha256', RED.salt).update(w.toLowerCase()).digest('hex').slice(0, 6)}` : w);
 // A repository name or path with a listed name in it: shown with the pseudonym, and its link is dropped.
 // A pseudonymised name means the real path is not public here: no link.
-const linkable = (s) => !/name-[0-9a-f]{4}/.test(s) && redactPath(s) === s;
+const linkable = (s) => !/name-[0-9a-f]{4,6}/.test(s) && redactPath(s) === s;
 export const redactPath = (s) => (REDACT.size ? String(s).replace(/[A-Za-z]+/g, pseudo) : String(s));
 export const LABEL = /^[a-z0-9][a-z0-9_-]*(?:\.[a-z0-9_-]+)+(?:@[a-z0-9][a-z0-9.-]*)?$|^[a-z0-9][a-z0-9_.-]*@[a-z0-9][a-z0-9.-]*$/i;
 export const label = (v) => {
@@ -48,7 +58,7 @@ export const label = (v) => {
   const s = v.trim().split(/[\s(,;]/)[0];
   // An email address is a person's, never an agent label: a domain part ending in a real top-level domain is refused.
   if (!(s && s.length <= 80 && LABEL.test(s) && !/session_|^https?:/i.test(s) && !/@.*\.(?:com|org|net|ai|io|pt|uk|dev|co|site|app|me|eu|info|biz)$/i.test(s))) return null;
-  // A private person's name inside a label becomes a stable pseudonym (name-<4 hex>), so two labels never merge.
+  // A private person's name inside a label becomes a stable pseudonym (name-<6 hex of an HMAC>), so two labels never merge.
   return redactPath(s);
 };
 export function clean(text, max = 140) {
@@ -60,7 +70,7 @@ export function clean(text, max = 140) {
     .replace(/\b(?:gh[pousr]_|github_pat_|sk-|xox[abp]-|AKIA)[A-Za-z0-9_-]{8,}/g, '[secret]')
     .replace(/\b[A-Za-z0-9_+/=-]{32,}\b/g, '[…]')
     .replace(/—/g, ',');
-  if (REDACT.size) s = s.replace(/\p{L}+/gu, (w) => (REDACT.has(h(w.toLowerCase())) ? '[name]' : w));
+  if (REDACT.size) s = s.replace(/\p{L}+/gu, (w) => (REDACT.has(w.toLowerCase()) ? '[name]' : w));
   return s.length > max ? s.slice(0, max - 1) + '…' : s;
 }
 const ROLE_BAD = /password|token|secret|credential|vault.?key|private|mailbox|session|https?:|@|\d{5}/i;
@@ -201,6 +211,7 @@ async function scanRepo(r, prev, opts, work) {
 
 // ---------- run ----------
 export async function run(opts) {
+  if (!RED) throw new Error('no redaction list (OBSERVATORY_REDACT or ~/.sw-secret/observatory-redact): nothing collected');
   const startedAt = new Date().toISOString().replace(/\.\d+Z$/, 'Z');
   const state = readJson(P.state, { schema: 1, repos: {} });
   const sources = readJson(P.sources, {});
@@ -209,7 +220,7 @@ export async function run(opts) {
   else for (const org of CONFIG.orgs) listed.push(...await listRepos(org));
   listed = listed.filter((r) => !CONFIG.exclude_repos.includes(r.repo));
   if (opts.only?.length) listed = listed.filter((r) => opts.only.includes(r.repo));
-  // Stored under its public key: the repository name with any listed private name pseudonymised (redact.json).
+  // Stored under its public key: the repository name with any listed private name pseudonymised (the redaction list).
   listed = listed.map((r) => ({ ...r, key: redactPath(r.repo) }));
   const names = new Set(listed.map((r) => r.key));
   const full = opts.full || !state.last_full || Date.now() - Date.parse(state.last_full) > CONFIG.full_every_days * 864e5;
@@ -263,6 +274,7 @@ const sortKeys = (o) => Object.fromEntries(Object.entries(o).sort(([a], [b]) => 
 
 // ---------- build ----------
 export function build() {
+  if (!RED) throw new Error('no redaction list (OBSERVATORY_REDACT or ~/.sw-secret/observatory-redact): nothing built');
   const state = readJson(P.state, { repos: {} });
   const sources = readJson(P.sources, {});
   const accounts = readJson(join(ROOT, 'site/accounts/accounts.json'), { accounts: [] }).accounts;
@@ -272,7 +284,7 @@ export function build() {
   const now = state.last_run || new Date().toISOString();
   const from = new Date(Date.parse(now) - CONFIG.page_days * 864e5).toISOString();
   const A = new Map();
-  // Labels and headlines pass the redaction again, so a name added to redact.json later is hidden at the next build.
+  // Labels and headlines pass the redaction again, so a name added to the redaction list later is hidden at the next build.
   const L = (x) => (x ? label(x) || x : x);
   const agent = (id) => {
     id = L(id);
