@@ -339,7 +339,7 @@ export function page() {
   const css = readdirSync(src).filter((f) => f.endsWith('.css')).sort().map((f) => readFileSync(join(src, f), 'utf8')).join('\n');
   const code = ['app', 'galaxy', 'network', 'timeline', 'control', 'routes'].map((f) => readFileSync(join(src, `${f}.js`), 'utf8')).join('\n;\n') + ';init()';
   const loader = readFileSync(join(src, 'loader.js'), 'utf8').replace('/*CODE_HERE*/', () => code);
-  const html = readFileSync(join(src, 'page.html'), 'utf8').replace('STYLE_HERE', () => css).replace('LOADER_HERE', () => loader.replace(/<\/script/gi, '<\\/script'));
+  const html = readFileSync(join(src, 'page.html.tpl'), 'utf8').replace('STYLE_HERE', () => css).replace('LOADER_HERE', () => loader.replace(/<\/script/gi, '<\\/script'));
   if (/claude\.ai\/code|session_[A-Za-z0-9]{6,}/.test(html)) throw new Error('leak guard: the page would carry a session reference');
   mkdirSync(dirname(out), { recursive: true }); writeFileSync(out, html);
   return `${out.slice(ROOT.length + 1)}: ${html.length} bytes`;

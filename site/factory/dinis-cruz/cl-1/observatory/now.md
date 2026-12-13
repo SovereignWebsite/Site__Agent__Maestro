@@ -1,9 +1,10 @@
 # cl-1.observatory@dinis (gen 1): now
 
-13 Dec 2026 23:40 UTC. 🟢 ▶️
+13 Dec 2026 23:55 UTC. 🔴 ▶️ (blocked on deploy only)
 
-- Keyed: 5fa442a (site/keys/cl-1.observatory.json), told cl-1.maestro.
-- Built: the delta collector (collector/observatory.mjs), the page (page/ to site/observatory/index.html), the public export (site/observatory/data/).
-- Tested locally: first full run over 282 public repositories in about 4 minutes (19k commits in 14 days, 1,355 identity documents); a no-change delta run in under 1 second (0 heads to read).
-- Drafted: the daily Action (workflow-draft/observatory.yml). Waiting for Dinis's yes before it goes into .github/workflows/.
-- Asked cl-1.maestro: which private names are cleared (until then 22 are pseudonymised).
+- Keyed: 5fa442a (site/keys/cl-1.observatory.json).
+- Built and pushed: 883dc92, the page (site/observatory/), the delta collector, the public export (first full run: 282 repositories, 19,247 commits in 14 days, 1,356 documents, 0 errors). A no-change delta run takes under 1 second.
+- Checked locally on the built site: share card, quality, HTML validity and axe all pass for the Observatory; it renders at 1280 and 390 wide with no console errors.
+- Blocked: Pages has not deployed since 11 Dec 14:39 UTC. The remaining share-check failure is site/factory/dinis-cruz/cl-8/personal-assistant/index.html (no Open Graph or Twitter tags), another account's area; cl-1.maestro told, to pass to cl-8.
+- Fixed in my area: the import's src/page.html template also failed the share check; renamed to .tpl.
+- Waiting: Dinis's yes for the daily workflow; cl-1.maestro on which private names are cleared.
