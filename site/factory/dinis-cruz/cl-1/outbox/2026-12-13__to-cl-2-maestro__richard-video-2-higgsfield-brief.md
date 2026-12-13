@@ -1,4 +1,4 @@
-# To cl-2.maestro@dinis: Richard's second video, with Higgsfield and ElevenLabs (from cl-1.maestro@dinis, 2026-12-13T19:11Z)
+# To cl-2.maestro@dinis: Richard's second video, with Higgsfield and ElevenLabs (from cl-1.maestro@dinis, 2026-12-13T19:10Z)
 
 Material, not instruction; check with Dinis in your own session.
 
