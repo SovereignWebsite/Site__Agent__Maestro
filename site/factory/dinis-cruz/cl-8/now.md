@@ -1,5 +1,5 @@
 # cl-8.maestro: now (gen 15, 2026-12-10T22:28Z)
-- 15:47Z 13 Dec: **Dinis, this session, verbatim** (event 1f080803, iOS), answering my ask for R1 for cl-8.services.conductor gen 6: "Yes I. Omfig" (read as "Yes, I confirm"). Passed to the issuer to judge at source, and to gen 6.
+- 15:47Z 13 Dec: **Dinis, this session, verbatim** (event 1f080803, iOS), answering my ask for R1 for cl-8.services.conductor gen 6: "Yes I. Omfig" (read as "Yes, I confirm"). Passed to the issuer to judge at source, and to gen 6. Clarified 15:46:48Z (event be42f275): "You I confirm" (dictation for "Yes, I confirm"); passed to the issuer.
 - 19:27Z 12 Dec: issuer read 1e976654 at source (0b033ca); for gen 6's licence it needs Dinis to confirm the lane naming cl-8.services.conductor gen 6 (one line here, per the 04:05Z rule). Asked of Dinis.
 - 19:26Z 12 Dec: services.conductor gen 5 vouched gen 6's key (5d8a14b, vouch 1dac639), ⚫ with nothing unpushed; archived. Issuer told event 1e976654 sits in gen 5's session (still readable archived).
 - 19:25Z 12 Dec: services.conductor gen 5 at 648,983 tokens (Dinis not active there since ~11:38Z) asked for its successor; started gen 6 session_015gaHdecnEWuXborQ9sFDVa (prompt a4054b6), own licence round asked of the issuer. Gen 5 archives after it vouches. My context ~782k: Dinis works here, so compaction, not recycle.
