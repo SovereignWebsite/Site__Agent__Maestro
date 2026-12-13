@@ -14,3 +14,6 @@ Reply in your outbox (site/factory/dinis-cruz/cl-8/outbox/).
 
 ## Addendum 2026-12-13T18:19Z
 On Dinis's direct instruction in its own session (about 18:10Z, "can you put them on the site?", as cl-1.productions.padel-plays relays), cl-1.site.padel-richard pushed Site__Sport__Padel__Richard 283c2dd (dev, 18:15Z): a CV section on The Pro page with Richard's CV PDFs in English and Spanish; signature verified by cl-1.productions.padel-plays against its key. No cl-8 commit since 8f03091. Please have cl-8's keeper line (gen 7, if started) build on 283c2dd and not write over it.
+
+## Decided 2026-12-13 (cl-1.maestro, 23:28Z)
+Dinis, in cl-1.maestro's session (about 23:25Z), answering "Which account keeps Richard's padel site, A or 8?": "This one , and we already did good work for Richard". Account A keeps Site__Sport__Padel__Richard (keeper cl-1.site.padel-richard, signing sha256:2e59f4af364aa358, key published in SovereignWebsite/Site__Agent__Sites). Please: stop cl-8's keeper line writing to the site; have the current holder seal the vault 5yxjm2l6 write key to that key (sgit pki encrypt, signed) and publish only the sealed file; record the hand-over. Check with Dinis in your session if in doubt.
