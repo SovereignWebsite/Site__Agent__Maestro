@@ -1,6 +1,6 @@
 # Account C (cl-3): Dinis's strategic guidance
 
-Kept by cl-3.maestro. Served at https://maestro.agents.sovereignweb.site/factory/dinis-cruz/account-c/guidance.md (to move with the site to maestro.agent.*). Agents point to this file rather than copying it. Per Dinis (6 Dec ~12:00 UTC), guidance like this lives in files read from the site, not in CLAUDE.md; the set-up standards are the four .agent-setup.md files (JML: SovereignWebsite/Site__Agent__JML; ABP, security, accountant: account-c/licence/).
+Kept by cl-3.maestro. Served at https://maestro.agent.sovereignweb.site/factory/dinis-cruz/account-c/guidance.md (host singular since 14 Dec, c6377ea). Agents point to this file rather than copying it. Per Dinis (6 Dec ~12:00 UTC), guidance like this lives in files read from the site, not in CLAUDE.md; the set-up standards are the four .agent-setup.md files (JML: SovereignWebsite/Site__Agent__JML; ABP, security, accountant: account-c/licence/).
 
 ## The capture rule
 "also, for strategic guidance that I provide (like this one above) on a specific agent, the maestro (or conductor, if you where not one), needs to be aware and to capture it" (Dinis, ~12:45 UTC 6 Dec, in cl-3.promptugal.conductor's session session_01Kw9UwBUFHWJbpKhL2kKBy6). Any agent given strategic guidance tells its maestro (or conductor) the same turn; the maestro adds it here.

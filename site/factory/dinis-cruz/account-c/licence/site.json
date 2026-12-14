@@ -5,7 +5,7 @@
  "area_title": "licence",
  "renderer_source": "SovereignWebsite/Site__Agent__Conductor 40fa3c8",
  "site": {
-  "origin": "https://maestro.agents.sovereignweb.site",
+  "origin": "https://maestro.agent.sovereignweb.site",
   "name": "maestro",
   "root": "../../../../",
   "image": "/assets/share/card-1200x630.jpg",

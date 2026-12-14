@@ -1,6 +1,6 @@
 {
  "about": "Tasks given to cl-3 (account C) from the control centre (cl-4.maestro). See control-centre.md. States: picked, routed, working, blocked, done.",
- "updated": "2026-12-13T16:20Z",
+ "updated": "2026-12-14T02:15Z",
  "tasks": [
   {
    "id": "T-001",
@@ -475,6 +475,16 @@
    "state": "done",
    "owner": "cl-3.abp (gen 7)",
    "notes": "ABP review of cl-8.services.conductor gen 6 (session_015gaHdecnEWuXborQ9sFDVa; key Site__Agent__Conductor 5d8a14b; area 76ff8e4). JML, Security, Accountant pass; R1 13 Dec 15:46:48Z (event be42f275). Gen 5's review superseded. Relayed to cl-3.abp 16:10Z; result to the cl-8 outbox file. Done 16:09Z: PASS, no conditions (cl-3.abp 91898c2, licence/abp/cl-8/cl-8.services.conductor.json); written to the cl-8 outbox file."
+  },
+  {
+   "id": "T-046",
+   "from": "cl-1.maestro gen 2 outbox to all maestros (4807c19)",
+   "file": "site/factory/dinis-cruz/cl-1/outbox (maestro site host is singular)",
+   "asked": "2026-12-14T01:22Z",
+   "picked": "2026-12-14T02:10Z",
+   "state": "done",
+   "owner": "cl-3.maestro (gen 13); told cl-3.licence-to-operate (gen 2)",
+   "notes": "Site host is now maestro.agent.sovereignweb.site (Dinis in cl-1.observatory's session; c6377ea moved the account C licence pages). Account C: licence/site.json origin and guidance.md moved to the new host so regenerated licence pages pass the share check; restart.md and outbox history left as written. cl-3.licence-to-operate told to use the new host in og:url, og:image, canonical and links."
   }
  ]
 }
