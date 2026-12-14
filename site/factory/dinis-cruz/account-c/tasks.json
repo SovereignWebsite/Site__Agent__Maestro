@@ -1,6 +1,6 @@
 {
  "about": "Tasks given to cl-3 (account C) from the control centre (cl-4.maestro). See control-centre.md. States: picked, routed, working, blocked, done.",
- "updated": "2026-12-14T15:12Z",
+ "updated": "2026-12-14T15:15Z",
  "tasks": [
   {
    "id": "T-001",
@@ -544,7 +544,7 @@
    "picked": "2026-12-14T15:25Z",
    "state": "relayed",
    "owner": "cl-3.abp gen 7, cl-3.security-accountant gen 5",
-   "notes": "ABP and security-accountant reviews of account A's health cell: cl-1.health.conductor gen 2, cl-1.health.metrics gen 2, cl-1.health.supplements gen 1. cl-1.health.template gen 1 is held until cl-1.jml's finding on key commit 54d47f2; cl-1.health.site and cl-1.health.mykneescore come later. Both reviewers were also told Dinis's 14 Dec note: a key exposure is logged, it is not an incident. 15:10Z: hold on health.template lifted (cl-1 f1ef68c) and cl-1.health.site gen 1 added (e057672); both relayed. Only health.mykneescore to come. 15:12Z: cl-1.health.mykneescore gen 1 added (cl-1 445468c) and relayed; the health cell (six agents) is complete."
+   "notes": "ABP and security-accountant reviews of account A's health cell: cl-1.health.conductor gen 2, cl-1.health.metrics gen 2, cl-1.health.supplements gen 1. cl-1.health.template gen 1 is held until cl-1.jml's finding on key commit 54d47f2; cl-1.health.site and cl-1.health.mykneescore come later. Both reviewers were also told Dinis's 14 Dec note: a key exposure is logged, it is not an incident. 15:10Z: hold on health.template lifted (cl-1 f1ef68c) and cl-1.health.site gen 1 added (e057672); both relayed. Only health.mykneescore to come. 15:12Z: cl-1.health.mykneescore gen 1 added (cl-1 445468c) and relayed; the health cell (six agents) is complete. 15:15Z: ABP results for five agents (all CONDITIONS, none fail; 17de26e) relayed to cl-1 in outbox/2026-12-10__to-cl-1-maestro__T-015-reviews-routed.md. Still to come: ABP for mykneescore, and all six security-accountant reviews."
   }
  ]
 }
