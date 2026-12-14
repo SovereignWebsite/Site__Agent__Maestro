@@ -4240,6 +4240,21 @@
     "SovereignWebsite/site__agent__studio"
    ],
    "marks": "🟢"
+  },
+  {
+   "id": "session_01Kw9UwAxgHcs8mBcncxoLiQ",
+   "agent": "cl-2.services.video-editor-1@dinis",
+   "gen": 1,
+   "parent": "session_01Kw9UwBEqdtEvxnQVDNDzxT (cl-2.services.conductor gen 4)",
+   "started_at": "2026-12-14T15:19Z",
+   "status": "running",
+   "bucket": "working",
+   "updated": "2026-12-14T15:19Z",
+   "repositories": [
+    "SovereignWebsite/site__agent__studio"
+   ],
+   "marks": "🟣",
+   "work": "rec-03 for F-0041 (redaction)"
   }
  ],
  "scheduled_tasks": [
