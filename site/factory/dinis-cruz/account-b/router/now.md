@@ -2,3 +2,4 @@
 
 - 2026-12-14T13:03Z set-up done: key 2e29a3d, area written. First routing wake is the first hourly schedule b.maestro adds.
 - 13:04Z b.maestro confirmed key and schedule trig_016aetwjEjN4Z7Zvmm8fdA51 (minute 7, first wake ~13:08Z); feedback.b and aws.conductor own schedules paused, so I am their only wake.
+- 13:14Z wake 1: saw account C T-047 (reply to b.maestro's own outbox), 0 new attention items, AWS repos unchanged since 12 Dec (commits only; PR comments not visible); woke feedback.b (inbox round) and pinged b.maestro (digest). Next ping by 17:09Z.

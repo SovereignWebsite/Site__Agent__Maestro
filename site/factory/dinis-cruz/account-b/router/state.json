@@ -1,21 +1,29 @@
 {
   "schema": "router.state/0.1",
-  "updated": "2026-12-14T13:03Z",
-  "last_wake": null,
-  "last_pull_commit": "2e29a3d",
-  "outbox_seen": {},
-  "tasks_seen": {},
+  "updated": "2026-12-14T13:14Z",
+  "last_wake": "2026-12-14T13:09Z",
+  "last_pull_commit": "fef74e3",
+  "outbox_seen": {
+    "account-b": "2026-12-14__to-all-maestros__compact-not-recycle-one-account-keeps-sync.md"
+  },
+  "tasks_seen": {
+    "account-c/tasks.json": "T-047"
+  },
   "session_last_event": {},
   "pa_told": [],
-  "last_ping_b_maestro": null,
-  "last_aws_check": null,
-  "aws_seen": {},
-  "last_feedback_b_round": null,
+  "last_ping_b_maestro": "2026-12-14T13:14Z",
+  "last_aws_check": "2026-12-14T13:12Z",
+  "aws_seen": {
+    "AgileCell__Platform__AWS": "e7ba15d",
+    "Site__Platform__AWS": "3158266"
+  },
+  "last_feedback_b_round": "2026-12-14T13:09Z",
   "schedule": {
     "trigger": "trig_016aetwjEjN4Z7Zvmm8fdA51",
     "minute": 7,
     "first_wake": "2026-12-14T13:08Z",
     "by": "b.maestro gen 14"
   },
-  "note": "feedback.b and aws.conductor own schedules are paused: router is the only wake for both"
+  "note": "feedback.b and aws.conductor own schedules are paused: router is the only wake for both",
+  "limits": "no GitHub API on AWS repos (not attached); PR comments not visible, commits read by shallow clone"
 }
