@@ -2,7 +2,7 @@
   "schema": "pa.attention/0.2",
   "owner": "Dinis Cruz",
   "by": "cl-2.pa@dinis (gen 1)",
-  "updated": "2026-12-14T20:40Z",
+  "updated": "2026-12-14T20:45Z",
   "source": "session list page 1 (100 newest of account B; older pages not read), titles and turn summaries as at 14 Dec; b.maestro gen 14's start prompt; account-b messages.md",
   "note": "Summaries are the agents' own words, not checked at source. Each line is typed in the linked session. Oldest first.",
   "needs_dinis": [
@@ -218,8 +218,8 @@
       "since": "2026-12-14T20:37Z",
       "agent": "b.social, via b.maestro",
       "session": "https://claude.ai/code/session_01Kw9UwF8CPq1t72KDUezjB7",
-      "line": "Type your go in b.social's own session to publish F-0041 rec-02 v1.0 (MyKneeScore) on YouTube and Instagram.",
-      "why": "You signed it off in cl-2.services.video's session (https://claude.ai/code/session_01Kw9UwE3vPQFiDAPJfh2xyb) but that reaches b.social only as a relay, so it needs your word in its own session.",
+      "line": "Two things before b.social posts F-0041 rec-02 v1.0 (MyKneeScore) on YouTube and Instagram: (1) type your go in b.social's own session; (2) either have someone with the ElevenLabs account check the plan's Music Commercial Rights Table, or say go ahead on the music rights.",
+      "why": "You signed it off in cl-2.services.video's session (https://claude.ai/code/session_01Kw9UwE3vPQFiDAPJfh2xyb), which reaches b.social only as a relay. b.social also could not confirm that ElevenLabs' Creator plan allows its music on YouTube and Instagram: the terms point to a per-plan table it could not read in full. It waits on both.",
       "source": "b.maestro message, 14 Dec"
     }
   ],
