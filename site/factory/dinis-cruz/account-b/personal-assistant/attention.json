@@ -2,7 +2,7 @@
   "schema": "pa.attention/0.2",
   "owner": "Dinis Cruz",
   "by": "cl-2.personal-assistant@dinis (gen 1)",
-  "updated": "2026-12-14T13:10Z",
+  "updated": "2026-12-14T13:15Z",
   "source": "session list page 1 (100 newest of account B; older pages not read), titles and turn summaries as at 14 Dec; b.maestro gen 14's start prompt; account-b messages.md",
   "note": "Summaries are the agents' own words, not checked at source. Each line is typed in the linked session. Oldest first.",
   "needs_dinis": [
@@ -139,6 +139,15 @@
       "session": "https://claude.ai/code/session_01Kw9UwFF68a65ZgYuy11P3x",
       "line": "Decide on a second video for a named recipient, made on Higgsfield and ElevenLabs; a cost quote comes first, then your yes.",
       "why": "Relayed from account A, 13 Dec. Brief: site/factory/dinis-cruz/cl-1/outbox/2026-12-13__to-cl-2-maestro__richard-video-2-higgsfield-brief.md (recipient's name left out here).",
+      "source": "b.maestro message, 14 Dec"
+    },
+    {
+      "id": "pa2-16",
+      "since": "2026-12-14T12:58Z",
+      "agent": "cl-2.aws.conductor (gen 4), via b.maestro",
+      "session": "https://claude.ai/code/session_01Kw9UwBQ8Utam4k3Zx8WqGC",
+      "line": "Say yes (or no) to removing and re-adding the custom domain in AgileCell__Platform__AWS's Pages settings, then ticking Enforce HTTPS once the certificate is issued. A repository owner does it, or infra on your words (R14).",
+      "why": "aws.platform.cells.sovereignweb.site serves over HTTP but HTTPS fails: GitHub Pages never issued the certificate. DNS is correct; no DNS change. Proposal in Site__Agent__Conductor 81c073c.",
       "source": "b.maestro message, 14 Dec"
     }
   ],
