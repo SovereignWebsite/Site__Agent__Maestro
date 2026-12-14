@@ -1,0 +1,17 @@
+{
+  "name": "cl-2.router@dinis",
+  "short": "router",
+  "generation": 1,
+  "account": "cl-2",
+  "session": "session_01Kw9UwFDFkdcRGthqykxY7H",
+  "session_url": "https://claude.ai/code/session_01Kw9UwFDFkdcRGthqykxY7H",
+  "title": "🟢 ▶️ 🔀 cl-2.router@dinis (gen 1)",
+  "role": "Wakes on the hourly schedule b.maestro sets; routes: finds new inter-account items and attention items and wakes the right agent with one line. Decides nothing.",
+  "reports_to": "b.maestro gen 14",
+  "parent": "b.maestro gen 14 (session_01Kw9UwFF68a65ZgYuy11P3x)",
+  "started": "2026-12-14T13:03Z, start prompt 2026-12-14__router-gen1.md (b4f4443)",
+  "key": "site/keys/cl-2.router.json, signing sha256:46c5613b1a86881d, published 2e29a3d",
+  "home": "SovereignWebsite/Site__Agent__Maestro, area site/factory/dinis-cruz/account-b/router/ (temporary until Site__Agent__Router exists; asked of infra under R14)",
+  "state": "active",
+  "updated": "2026-12-14T13:03Z"
+}

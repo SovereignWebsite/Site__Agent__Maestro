@@ -1,0 +1,14 @@
+{
+  "schema": "router.state/0.1",
+  "updated": "2026-12-14T13:03Z",
+  "last_wake": null,
+  "last_pull_commit": "2e29a3d",
+  "outbox_seen": {},
+  "tasks_seen": {},
+  "session_last_event": {},
+  "pa_told": [],
+  "last_ping_b_maestro": null,
+  "last_aws_check": null,
+  "aws_seen": {},
+  "last_feedback_b_round": null
+}
