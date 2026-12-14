@@ -1,7 +1,7 @@
 {
   "agent": "cl-2.personal-assistant@dinis",
   "session": "https://claude.ai/code/session_01Kw9UwCsNbyVtoENeqw376S",
-  "status": "active",
+  "status": "retired",
   "fingerprint": "sha256:a1a2f2ed52c7ba16",
   "signing_fingerprint": "sha256:8af7651a5c5a7608",
   "ssh": "ecdsa-sha2-nistp256 AAAAE2VjZHNhLXNoYTItbmlzdHAyNTYAAAAIbmlzdHAyNTYAAABBBGYPC354VxNm/99QFABZiNPHJM9Hqk3rMPg5ib3/R72s8QV01La/R8Q2V7s48cP/BMY4DVtcbcwyJ5fI4s9Sj0g=",
@@ -13,5 +13,6 @@
     "fingerprint": "sha256:a1a2f2ed52c7ba16",
     "signing_fingerprint": "sha256:8af7651a5c5a7608"
   },
-  "how": "Made by the agent in its own session with sgit pki keygen (tools/setup-signing.sh). Only the public half is here. A session key: it ends with its session."
+  "how": "Made by the agent in its own session with sgit pki keygen (tools/setup-signing.sh). Only the public half is here. A session key: it ends with its session.",
+  "retired_for": "cl-2.pa.json (rename, same key)"
 }

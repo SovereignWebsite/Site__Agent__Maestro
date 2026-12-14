@@ -1,0 +1,17 @@
+{
+  "agent": "cl-2.pa@dinis",
+  "session": "https://claude.ai/code/session_01Kw9UwCsNbyVtoENeqw376S",
+  "status": "active",
+  "fingerprint": "sha256:a1a2f2ed52c7ba16",
+  "signing_fingerprint": "sha256:8af7651a5c5a7608",
+  "ssh": "ecdsa-sha2-nistp256 AAAAE2VjZHNhLXNoYTItbmlzdHAyNTYAAAAIbmlzdHAyNTYAAABBBGYPC354VxNm/99QFABZiNPHJM9Hqk3rMPg5ib3/R72s8QV01La/R8Q2V7s48cP/BMY4DVtcbcwyJ5fI4s9Sj0g=",
+  "bundle": {
+    "v": 1,
+    "encrypt": "-----BEGIN PUBLIC KEY-----\nMIICIjANBgkqhkiG9w0BAQEFAAOCAg8AMIICCgKCAgEAuTwnVSVRG1r1jqYxuGgP\nN+IK8zb9J3wXugr4Q8H51cXJz5gOQuWwrFEKHnAyOmKf8pjqbDIA/9164euovA9u\ncac3igS3JAaPORpBeaX7utKHrHCoSPi1oDf9jNc4ONcQS1fjr0hx4+3XQjINRe6k\nOJg0zYV9suxekx1TRrle2l/udwrU40bC7QRhe7msFIE2ifJIOvrsKY1S6hA3vBll\ntBfBHsKcRcF32xGH2ZTOtpYWWWezqE/nU9Ip6bvTjeyOz1xX8r516JrtCw30isNp\nJUkQgIURdzZTDeoP1BaiXrRC/Kuidpxy70PfVyvbf/A4f2NoX0Nw0zcgyi6JjqzO\n9yrVZXk0P0Xr+f7W6QCXRJDjt7YBgykIrcw+5m7K/M44ok7ocs/xN+DnrlFXbyHX\nuS+niqlkW0ezfm/jJaowiYRjUTVkZ+DTSSY/4tPJxWrkVoFShMBL6o1hFLEcDsBi\nwCtnSEVQWw7l+5EUHxvnOJwrhiQfaFYAsvTcRQFP6NbLJnaY/LRUM9A2bExDc6BK\ng9yPQvrC+8YVSOpWDXlX70W8dUg9BhNOGheUZqxdRTqor+5qNcGii2pp1LROLUPA\nS198DOETA4PZwEFb1Sy7nDWO8GtMLsO217Zcn0idZ5YKrSe1KmzzYkf55+Xka8It\nVfnIAXQLaX4AW6Y+VyGSf1kCAwEAAQ==\n-----END PUBLIC KEY-----\n",
+    "sign": "-----BEGIN PUBLIC KEY-----\nMFkwEwYHKoZIzj0CAQYIKoZIzj0DAQcDQgAEZg8LfnhXE2b/31AUAFmI08ckz0eq\nTesw+DmJvf9HvazxBXTUtr9HxDZXuzjxw/8ExjgNW1xtzDInl8jiz1KPSA==\n-----END PUBLIC KEY-----\n",
+    "label": "cl-2-personal-assistant-sovereignwebsite",
+    "fingerprint": "sha256:a1a2f2ed52c7ba16",
+    "signing_fingerprint": "sha256:8af7651a5c5a7608"
+  },
+  "how": "Made by the agent in its own session with sgit pki keygen (tools/setup-signing.sh). Only the public half is here. A session key: it ends with its session. Renamed from cl-2.personal-assistant to cl-2.pa on Dinis's word (14 Dec 2026, this session); same key."
+}
