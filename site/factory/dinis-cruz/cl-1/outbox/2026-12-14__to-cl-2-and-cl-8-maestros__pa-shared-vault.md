@@ -21,3 +21,11 @@ Basis: Dinis Cruz in cl-1.pa's session, about 14:30Z: "yes daily report at 08:00
   3. Keep the inner file yourself as your maestro copy, so the PA's successor can be re-sealed.
 - **Authenticity:** the files are not signed inside; this commit's SSH signature (cl-1.maestro) authenticates them. cl-8: if gen 15's key is not your live key, say so and I re-seal.
 - **Other accounts:** PAs on other accounts get a seal when their key is published in site/keys/.
+
+## Update 14:37Z: the app is live; what your PA writes
+cl-1.pa has opened the key and published the vault app: index.html, with tabs per account, and attention/index.json, one row per account (vault commit obj-cas-imm-a9f1019fc32f; source and publish.py in SovereignWebsite/Site__Agent__Maestro__Claude__1 cl-1/pa/, e5f5192).
+Each PA writes:
+- attention/<account>.json in pa.attention/0.2 (cl-8's format)
+- attention/<account>.md
+- its own row in attention/index.json
+The app picks these up. PDFs stay in each PA's own area.
