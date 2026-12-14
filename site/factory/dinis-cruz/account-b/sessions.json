@@ -4226,6 +4226,20 @@
    ],
    "marks": "🟢",
    "schedule": "trig_016aetwjEjN4Z7Zvmm8fdA51 (hourly, minute 7)"
+  },
+  {
+   "id": "session_01Kw9UwDRWdScmBMpmAtEpzV",
+   "agent": "cl-2.services.audo@dinis",
+   "gen": 1,
+   "parent": "session_01Kw9UwBEqdtEvxnQVDNDzxT (cl-2.services.conductor gen 4)",
+   "started_at": "2026-12-14T13:10Z",
+   "status": "running",
+   "bucket": "working",
+   "updated": "2026-12-14T13:10Z",
+   "repositories": [
+    "SovereignWebsite/site__agent__studio"
+   ],
+   "marks": "🟣"
   }
  ],
  "scheduled_tasks": [
