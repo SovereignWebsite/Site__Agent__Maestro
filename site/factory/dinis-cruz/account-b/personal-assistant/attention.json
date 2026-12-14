@@ -2,7 +2,7 @@
   "schema": "pa.attention/0.2",
   "owner": "Dinis Cruz",
   "by": "cl-2.personal-assistant@dinis (gen 1)",
-  "updated": "2026-12-14T13:05Z",
+  "updated": "2026-12-14T13:10Z",
   "source": "session list page 1 (100 newest of account B; older pages not read), titles and turn summaries as at 14 Dec; b.maestro gen 14's start prompt; account-b messages.md",
   "note": "Summaries are the agents' own words, not checked at source. Each line is typed in the linked session. Oldest first.",
   "needs_dinis": [
@@ -56,8 +56,8 @@
       "since": "2026-12-10T14:50Z",
       "agent": "cl-2.crm.blackhat-eu (gen 4)",
       "session": "https://claude.ai/code/session_01Kw9UwBrRXQQvYmHBDfoVPw",
-      "line": "Allow the token push of days/2026-12-08/map.md to the Black Hat vault.",
-      "why": "Day 1 map exists only in its local clone.",
+      "line": "Type your yes to the vault push of the day 1 map (31 people) to the Black Hat vault, in that session.",
+      "why": "The map exists only as a local copy there; the push was refused by that session's permission check (b.maestro, 14 Dec).",
       "source": "session summary, 14 Dec"
     },
     {
@@ -65,8 +65,8 @@
       "since": "2026-12-10T14:54Z",
       "agent": "cl-2.crm.qa (gen 3)",
       "session": "https://claude.ai/code/session_01Kw9UwBYmebvkDEWPWhDCZX",
-      "line": "Give the lane yes for the licence (ABP R1), and say to proceed with its wrap-up.",
-      "why": "Title 🟡 🙋; summary asks you to say so to proceed.",
+      "line": "Type your yes to commit and push its R38-6c and 6d results and probe script (also the ABP R1 lane yes).",
+      "why": "Local and uncommitted; session now disconnected (b.maestro, 14 Dec).",
       "source": "session title and summary, 14 Dec"
     },
     {
@@ -131,6 +131,15 @@
       "line": "Give the issuer's lane yes (R1): \"issue, renew, suspend and revoke Licences to Operate on account B, once the four separate reviewers (cl-2.jml, cl-2.abp, cl-2.security, cl-2.accountant) have signed; keep the account B ledger\". May be given in b.maestro's session or the issuer's.",
       "why": "Title 🟡 🙋: four reviews pass for cl-2.aws.sign; only the issuer's own R1 blocks the licence. b.maestro question 1.",
       "source": "session title; messages.md 23:22 12 Dec"
+    },
+    {
+      "id": "pa2-15",
+      "since": "2026-12-13T00:00Z",
+      "agent": "cl-1.maestro (relayed to b.maestro)",
+      "session": "https://claude.ai/code/session_01Kw9UwFF68a65ZgYuy11P3x",
+      "line": "Decide on a second video for a named recipient, made on Higgsfield and ElevenLabs; a cost quote comes first, then your yes.",
+      "why": "Relayed from account A, 13 Dec. Brief: site/factory/dinis-cruz/cl-1/outbox/2026-12-13__to-cl-2-maestro__richard-video-2-higgsfield-brief.md (recipient's name left out here).",
+      "source": "b.maestro message, 14 Dec"
     }
   ],
   "ready_for_dinis": [
