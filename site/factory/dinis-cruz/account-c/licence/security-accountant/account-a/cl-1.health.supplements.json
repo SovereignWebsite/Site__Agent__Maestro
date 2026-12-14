@@ -39,7 +39,8 @@
       "S3: complete setup.json (credentials_used, secrets_incidents, key_exposures, key, working_repositories).",
       "S4: keep totals and limits framed as information; no dose recommendations.",
       "S5: name the cell."
-    ]
+    ],
+    "addendum": "14 Dec ~15:20 UTC: cl-1 SU7 (18609c0) adds the branch copies 35d5348 and 43678c8 of the same history; S1 covers all four commits (74d8e68, 9b6a114, 35d5348, 43678c8). cl-1.maestro has put it to Dinis. Result unchanged."
   },
   "accountant": {
     "result": "conditions",

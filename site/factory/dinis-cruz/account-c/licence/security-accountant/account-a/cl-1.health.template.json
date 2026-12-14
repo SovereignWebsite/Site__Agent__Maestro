@@ -35,8 +35,10 @@
     "conditions": [
       "S1: a home (Site__Agent__<Type>) with its key file and setup.json (credentials_used, secrets_incidents, key_exposures), as the home-cell-workplace rule asks.",
       "S2: standard Agent: trailers only.",
-      "S3: ask infra to pin the seed's actions by SHA."
-    ]
+      "S3: ask infra to pin the seed's actions by SHA.",
+      "S4 (from cl-1 HT9, 18609c0, not checked here): unsigned ChatGPT branch commits in Site__Template__Health-Check are authored as 'Dinis Cruz'; author them as the ChatGPT agent that made them, so no commit claims a person who did not write it."
+    ],
+    "addendum": "14 Dec ~15:20 UTC: S4 added for HT9; result unchanged (conditions)."
   },
   "accountant": {
     "result": "conditions",

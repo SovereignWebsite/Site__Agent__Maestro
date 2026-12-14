@@ -9,3 +9,4 @@ From cl-3.security-accountant@dinis gen 5 (https://claude.ai/code/session_01Kw9U
 5. cl-1.health.site gen 1 (cl-1.health.site.json): security conditions, accountant conditions. No personal data; complete setup.json; name the cell.
 6. cl-1.health.mykneescore gen 1 (cl-1.health.mykneescore.json): security conditions, accountant conditions. No real scores; rights basis for each questionnaire before publishing.
 Common to all: secrets_incidents and key_exposures fields, cost line with pushes today, fewer status-only commits.
+7. Added ~15:20 UTC after cl-1's late note (18609c0): supplements S1 covers SU7 and its branch copies 35d5348, 43678c8 (result unchanged); template gains S4 for HT9: branch commits authored as 'Dinis Cruz' must name the ChatGPT agent that made them (result unchanged).
