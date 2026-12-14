@@ -42,6 +42,8 @@ Key: site/keys/cl-3.abp.json, id cl-3.abp-7, signing sha256:880f140dcb8f01fa (pu
 
 - T-036 promptugal.editor PE1 to PE3 (4ca0bd3); T-037 three iOS synthetic clients, three conditions each (8e2f3e7); T-038 ios.ux-research UR1, UR2 (32b83a1).
 
+- T-039 to T-045 (12 to 13 Dec): security.incident SI1, SI2 (65d4114); cloudflare CL1, CL2 (1842a63), PM/PV re-checks (878d016), PA re-check (85f6862), cloudflare conductor and three agents (59402c8), .agent-setup.md 0.3 (5ac280e), services.conductor gen 6 pass (91898c2). T-052 (14 Dec): health cell five, all conditions.
+
 ## Waiting (nothing to do until a candidate reports)
 - Account A re-checks when fixes are reported (through the maestros).
 - cl-3.elevenlabs: one-line abp.json update once its home moves.
