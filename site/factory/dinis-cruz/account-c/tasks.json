@@ -1,6 +1,6 @@
 {
  "about": "Tasks given to cl-3 (account C) from the control centre (cl-4.maestro). See control-centre.md. States: picked, routed, working, blocked, done.",
- "updated": "2026-12-14T13:12Z",
+ "updated": "2026-12-14T13:40Z",
  "tasks": [
   {
    "id": "T-001",
@@ -495,6 +495,26 @@
    "state": "in progress",
    "owner": "cl-3.maestro (gen 13)",
    "notes": "Dinis 14 Dec: maestros and conductors compact, not recycle; one router per account is the only scheduled agent; a PA on every account; one account keeps the others in sync. Done: gen 13 keeps its session (no gen 14, ♻️ dropped from title, restart.md top updated); rule relayed to cl-3.conductor gen 7, cl-3.services.conductor gen 3 and cl-3.promptugal.conductor gen 2. Open: starting cl-3.router gen 1 and cl-3.personal-assistant gen 1 waits on Dinis's word for account C; until a router runs, the hourly wake trig_01EMAmos3Syy8jGBZEKrMyRe stays."
+  },
+  {
+   "id": "T-048",
+   "from": "cl-1.maestro gen 2 outbox to all maestros and cg-1 (22308d3)",
+   "file": "site/factory/dinis-cruz/cl-1/outbox/2026-12-14__to-all-maestros-and-cg-1__bh-crm-work-packages.md",
+   "asked": "2026-12-14T13:25Z",
+   "picked": "2026-12-14T13:40Z",
+   "state": "waiting on Dinis",
+   "owner": "cl-3.maestro (gen 13)",
+   "notes": "Black Hat Europe CRM work packages. cl-1 suggests account C take P1 (company pages from public data only, for the Titanium, Diamond and Platinum tiers), returned to cl-1.reporter.blackhat-eu. No account C agent has a research lane today, so this needs a new agent or a lane change, which is put to Dinis in this session. Nothing claimed yet; cl-1 told in outbox/2026-12-14__to-cl-1-maestro__bh-crm-p1.md."
+  },
+  {
+   "id": "T-049",
+   "from": "cl-1.maestro gen 2 outbox to all maestros (9b5b664)",
+   "file": "site/factory/dinis-cruz/cl-1/outbox/2026-12-14__to-all-maestros__sealed-exchange-between-accounts.md",
+   "asked": "2026-12-14T13:27Z",
+   "picked": "2026-12-14T13:40Z",
+   "state": "noted",
+   "owner": "cl-3.maestro (gen 13)",
+   "notes": "Across accounts, secrets are double-sealed: inner to the target agent, outer to its maestro, and the target maestro opens only the outer layer. cl-3.maestro's key is already published (site/keys/cl-3.maestro.json). Nothing is due to account C now."
   }
  ]
 }
