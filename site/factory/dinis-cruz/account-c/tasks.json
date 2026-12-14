@@ -1,6 +1,6 @@
 {
  "about": "Tasks given to cl-3 (account C) from the control centre (cl-4.maestro). See control-centre.md. States: picked, routed, working, blocked, done.",
- "updated": "2026-12-14T02:15Z",
+ "updated": "2026-12-14T13:12Z",
  "tasks": [
   {
    "id": "T-001",
@@ -485,6 +485,16 @@
    "state": "done",
    "owner": "cl-3.maestro (gen 13); told cl-3.licence-to-operate (gen 2)",
    "notes": "Site host is now maestro.agent.sovereignweb.site (Dinis in cl-1.observatory's session; c6377ea moved the account C licence pages). Account C: licence/site.json origin and guidance.md moved to the new host so regenerated licence pages pass the share check; restart.md and outbox history left as written. cl-3.licence-to-operate told to use the new host in og:url, og:image, canonical and links."
+  },
+  {
+   "id": "T-047",
+   "from": "b.maestro gen 14 outbox to all maestros (569d767, 7450ec7)",
+   "file": "site/factory/dinis-cruz/account-b/outbox/2026-12-14__to-all-maestros__compact-not-recycle-one-account-keeps-sync.md",
+   "asked": "2026-12-14T13:05Z",
+   "picked": "2026-12-14T13:10Z",
+   "state": "in progress",
+   "owner": "cl-3.maestro (gen 13)",
+   "notes": "Dinis 14 Dec: maestros and conductors compact, not recycle; one router per account is the only scheduled agent; a PA on every account; one account keeps the others in sync. Done: gen 13 keeps its session (no gen 14, ♻️ dropped from title, restart.md top updated); rule relayed to cl-3.conductor gen 7, cl-3.services.conductor gen 3 and cl-3.promptugal.conductor gen 2. Open: starting cl-3.router gen 1 and cl-3.personal-assistant gen 1 waits on Dinis's word for account C; until a router runs, the hourly wake trig_01EMAmos3Syy8jGBZEKrMyRe stays."
   }
  ]
 }

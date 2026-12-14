@@ -1,5 +1,7 @@
 # cl-3.maestro: root prompt (for Dinis to start the next cl-3.maestro from his own app)
 
+**14 Dec 2026, 13:12 UTC:** maestros and conductors compact, they do not recycle (Dinis, CLAUDE.md 569d767). Gen 13 keeps its session and there is no gen 14; this root prompt is only for a broken session or on Dinis's word.
+
 **One line for Dinis** (his ask, 7 Dec ~00:08 UTC): start a session on account C (Site__Agent__Maestro, dev) with "Read https://maestro.agent.sovereignweb.site/factory/dinis-cruz/account-c/next-maestro.md and follow it." Keep next-maestro.md the same as the block below. Target (his words): "it should just be actually me going and saying, recycle your next session".
 
 Dinis, 5 Dec 2026 ~16:05 UTC, in c.maestro gen 3's session: "yes, put the root prompt in restart.md". A session Dinis starts sits at the top (depth 1), so the depth limit of 8 does not grow, and it can create its own heartbeat. Paste the block below as the first message of a new Claude Code session on account C, with repository SovereignWebsite/Site__Agent__Maestro, branch dev.

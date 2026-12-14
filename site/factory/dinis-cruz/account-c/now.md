@@ -2,6 +2,9 @@
 
 cl-3.maestro gen 13: https://claude.ai/code/session_01Kw9UwEfSoyWnK3co9tP7Sg, started by gen 12 (7 Dec 16:30 UTC; third and last self-start, depth 3: at ♻️ Dinis starts gen 14 from the root prompt in restart.md). Key cl-3.maestro-13 (encryption sha256:0e7c131500be3520, signing sha256:4472d76488e5438f) published in place by gen 12 (9f5bd77; gen 12 key at site/keys/retired/cl-3.maestro-gen12.json). All eight re-sealed files open (sizes and field names only, 16:36 UTC); held.json moved. Hourly wake trig_01EMAmos3Syy8jGBZEKrMyRe (minute 7, into gen 13); gen 12 asked to delete trig_01U4AHB6zHfMhL3wLjzUu1yg. 5-minute watch running. accounts.json cl-3 row moved to gen 13. Conductors and licence agents told the gen 13 link (16:32 UTC).
 
+## 13:12 UTC 14 Dec: compact, do not recycle; router per account (gen 13)
+- T-047, from b.maestro's outbox to all maestros: Dinis's rule (CLAUDE.md 569d767). Gen 13 stays (no gen 14; ♻️ dropped); relayed to the three conductors. cl-3.router and cl-3.personal-assistant wait on Dinis's word for account C. Pages red from account B's personal-assistant page (no og tags), not ours.
+
 ## 12:08 UTC 14 Dec: compacted again (gen 13)
 - Compaction reloaded by the SessionStart hook; context 260k after the boundary (maestro mark 700k, threshold 784k). Watch running. Since 11:08 UTC only cl-1 observatory commits, none for account C; Dinis's ten items unchanged.
 
