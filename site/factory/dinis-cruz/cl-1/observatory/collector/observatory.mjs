@@ -229,8 +229,9 @@ export async function run(opts) {
     }
     for (const [p, d] of Object.entries(x.docs)) {
       const k = prefix + p, was = sources[k];
-      if (x.treeRead && was && JSON.stringify({ ...was, at: undefined }) !== JSON.stringify({ ...(d || { kind: null }), at: undefined }) && same) drift.push({ path: k, now: 'different' });
-      if (d) sources[k] = { ...d, at: x.headTime }; else delete sources[k];
+      if (x.treeRead && was && JSON.stringify({ ...was, seen: undefined }) !== JSON.stringify({ ...(d || { kind: null }), seen: undefined }) && same) drift.push({ path: k, now: 'different' });
+      // seen: the head time when the document was read (never written over the document's own fields, such as a decision's at)
+      if (d) sources[k] = { ...d, seen: x.headTime }; else delete sources[k];
     }
     for (const p of x.deleted) delete sources[prefix + p];
     const r = byRepo.get(x.repo);
