@@ -1,8 +1,8 @@
 {
   "schema": "pa.attention/0.2",
   "owner": "Dinis Cruz",
-  "by": "cl-2.personal-assistant@dinis (gen 1)",
-  "updated": "2026-12-14T13:20Z",
+  "by": "cl-2.pa@dinis (gen 1)",
+  "updated": "2026-12-14T13:40Z",
   "source": "session list page 1 (100 newest of account B; older pages not read), titles and turn summaries as at 14 Dec; b.maestro gen 14's start prompt; account-b messages.md",
   "note": "Summaries are the agents' own words, not checked at source. Each line is typed in the linked session. Oldest first.",
   "needs_dinis": [
@@ -158,6 +158,15 @@
       "line": "Type one line in infra's session before it pushes, for example: yes, create Site__Agent__Audo",
       "why": "Infra has drafted the Site__Agent__Audo repository and read your words at source; its own rule needs this line first (R14).",
       "source": "b.maestro message, 14 Dec"
+    },
+    {
+      "id": "pa2-18",
+      "since": "2026-12-14T13:35Z",
+      "agent": "cl-2.infra (gen 2), via cl-2.pa",
+      "session": "https://claude.ai/code/session_01Kw9UwDombdEfrXbwuCjcJY",
+      "line": "Type one line in infra's session, for example: yes, create Site__Agent__PA (the home for both PAs).",
+      "why": "You noticed cl-2 and cl-1 PAs have no repository for their agent role. R14: only infra creates repositories, on your words.",
+      "source": "Dinis in this session, 14 Dec"
     }
   ],
   "ready_for_dinis": [
@@ -168,5 +177,30 @@
   ],
   "progress": [
     "Set up: key published (f540ac6 then rebased 6da54ec), area written. First list built from the session list."
+  ],
+  "briefing_areas": [
+    {
+      "id": "brief-01",
+      "asked": "2026-12-14T13:38Z",
+      "topic": "Costs of all accounts and where they are held",
+      "covers": [
+        "claude (individual and teams)",
+        "chatgpt",
+        "mistral",
+        "higgsfield",
+        "suno",
+        "elevenlabs",
+        "audo (pay on demand)",
+        "other (to be found)",
+        "otter.ai (believed annual, renewal already cancelled: to double check)"
+      ],
+      "aims": [
+        "a good understanding of each subscription",
+        "max out all usage every month, or change the subscription level before the next billing period"
+      ],
+      "when": "briefing within the next couple of days",
+      "data": "a private SGit vault shared by the pa agents and the accountant agents; no figures or account details in this repository",
+      "state": "not started: vault and read access need b.maestro and the accountant; no connector used (R16)"
+    }
   ]
 }

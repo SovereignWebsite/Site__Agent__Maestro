@@ -1,5 +1,5 @@
 {
-  "agent": "cl-2.personal-assistant@dinis",
+  "agent": "cl-2.pa@dinis",
   "generation": 1,
   "session": "session_01Kw9UwCsNbyVtoENeqw376S",
   "parent": "b.maestro gen 14",
@@ -53,7 +53,7 @@
     "rule": "compacts rather than recycles; keeps restart.md's top block current; the compaction hook or restart.md reloads state"
   },
   "key": {
-    "file": "site/keys/cl-2.personal-assistant.json",
+    "file": "site/keys/cl-2.pa.json",
     "commit": "f540ac6",
     "signing_fingerprint": "sha256:8af7651a5c5a7608"
   },

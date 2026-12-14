@@ -1,4 +1,4 @@
-# cl-2.personal-assistant: now (gen 1)
+# cl-2.pa: now (gen 1)
 
 Session https://claude.ai/code/session_01Kw9UwCsNbyVtoENeqw376S. Parent b.maestro gen 14.
 
@@ -11,3 +11,7 @@ Session https://claude.ai/code/session_01Kw9UwCsNbyVtoENeqw376S. Parent b.maestr
 
 ## Cost line
 - Paid tools: none. Sweeps: on demand only.
+
+## 2026-12-14T13:40Z: renamed to cl-2.pa; briefing
+- Dinis: name is .pa@ (like cl-1.pa). Title and key file renamed (same key). Missing agent repository Site__Agent__PA: infra to create on his line (R14).
+- New briefing area (costs of all accounts, SGit vault shared with pa and accountant agents): listed in attention.json, not started.
