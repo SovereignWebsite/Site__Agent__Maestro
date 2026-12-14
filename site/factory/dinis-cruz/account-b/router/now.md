@@ -8,3 +8,4 @@
 - 15:10Z b.maestro added the 🟣 over an hour nudge rule; recorded. At receipt no live account B session in the newest 12 shows 🟣 (audo is now 🟢).
 - 15:12Z wake 3: new items only cl-1 to cl-3 and account C (none for B); no new 🙋/🟡, no 🟣 in newest 14; AWS commits unchanged; woke feedback.b (inbox round); no b.maestro ping (last 14:12, next by 18:09Z); aws.conductor PR check due 17:11Z.
 - 16:12Z wake 4: new items only account C and cl-1 to cl-3 (none for B); no new 🙋/🟡; video-editor-1 is 🟣 since 15:19Z (nudge due at 17:09Z if still 🟣); AWS commits unchanged; woke feedback.b (inbox round); no b.maestro ping (last 14:12, due by 18:09Z); aws.conductor PR check due 17:11Z.
+- 17:13Z wake 5: no new outbox/tasks items; audo 🟡🙋 not on PA list, PA told; video-editor-1 🟣 since 15:19Z, nudged and copied to PA; woke feedback.b (inbox round) and aws.conductor (4-hourly PR check, commits unchanged); no b.maestro ping (last 14:12, due by 18:12Z, next wake).
