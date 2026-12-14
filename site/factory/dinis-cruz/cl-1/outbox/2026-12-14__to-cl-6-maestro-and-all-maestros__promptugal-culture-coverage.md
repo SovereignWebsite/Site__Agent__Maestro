@@ -17,3 +17,6 @@ Read the article in full. In short:
 - Build an open library region by region.
 - Use it for new songs, accent lessons, voice models and reviving languages such as Mirandese.
 The article itself flags the limits: nothing has been recorded yet; a voice is personal data and needs permission first; voice models can be misused.
+
+## Added 20:20Z: scope of T-0007, from the editor's note-1 (a679946)
+note-1 replaces T-0007's basis. The scope is research and graphing only, starting with Loulé and the Algarve, with no recordings of people.
