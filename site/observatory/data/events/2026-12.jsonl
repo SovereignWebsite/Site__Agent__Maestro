@@ -19115,3 +19115,12 @@
 {"t":"2026-12-14T00:23:25Z","repo":"SovereignWebsite/Site__Template__Observability","sha":"068d6fd079","agent":"cl-1.observability@dinis","title":"cl-1.observability (gen 1): publish my key"}
 {"t":"2026-12-14T00:23:56Z","repo":"SovereignWebsite/Site__Template__Observability","sha":"90c04f0386","agent":"cl-1.observability@dinis","title":"cl-1.observability (gen 1): the sg-obs template, moved in from my area"}
 {"t":"2026-12-14T04:44:49Z","repo":"SovereignWebsite/Site__Template__Observability","sha":"8e9c843963","agent":"cl-1.observability@dinis","title":"cl-1.observability (gen 1): count a page-load id seen on many pages as automation (reused-id)"}
+{"t":"2026-12-14T11:57:09Z","repo":"SovereignWebsite/Site__Agent__Maestro","sha":"381b8bba92","agent":null,"title":"observatory: daily delta run, 5 file(s)"}
+{"t":"2026-12-14T11:57:56Z","repo":"SovereignWebsite/Site__Agent__Maestro","sha":"b52c3011b9","agent":"cl-1.observatory@dinis","title":"cl-1.observatory (gen 1): keep each document's own dates (decision \"at\" was overwritten)"}
+{"t":"2026-12-14T11:56:45Z","repo":"SovereignWebsite/Site__Agent__CRM","sha":"2f90e0982c","agent":"cl-1.newsroom.crm","title":"cl-1.newsroom.crm (gen 1): debrief for Dinis, 14 Dec"}
+{"t":"2026-12-14T11:58:06Z","repo":"SovereignWebsite/Site__Agent__CRM","sha":"5d5af18611","agent":"cl-1.newsroom.crm","title":"cl-1.newsroom.crm (gen 1): debrief corrected (who holds which event vault key)"}
+{"t":"2026-12-14T11:57:10Z","repo":"SovereignWebsite/Site__Agent__Maestro__Claude__1","sha":"f1ecb871a4","agent":"cl-1.pa@dinis","title":"cl-1.pa (gen 1): ios.crm debrief items, pin due 15 Dec (50 open)"}
+{"t":"2026-12-14T11:57:52Z","repo":"SovereignWebsite/Site__Agent__Maestro__Claude__1","sha":"211ee5941e","agent":"cl-1.pa@dinis","title":"cl-1.pa (gen 1): newsroom.crm debrief items and Black Hat CRM notes (52 open)"}
+{"t":"2026-12-14T11:58:11Z","repo":"SovereignWebsite/Site__Agent__Maestro__Claude__1","sha":"f23c0274bf","agent":"cl-1.maestro@dinis","title":"cl-1.maestro (gen 2): now.md, BH/CRM debriefs in"}
+{"t":"2026-12-14T11:58:27Z","repo":"SovereignWebsite/Site__Agent__Maestro__Claude__1","sha":"7b90459ec7","agent":"cl-1.pa@dinis","title":"cl-1.pa (gen 1): event-aide debrief items; all four BH/CRM debriefs listed (57 open)"}
+{"t":"2026-12-14T11:57:33Z","repo":"SovereignWebsite/Site__Agent__Event-Aide","sha":"10b4bcc7d7","agent":"cl-1.event-aide.blackhat-eu@dinis","title":"Event Aide: debrief and hand-over, 14 Dec"}
