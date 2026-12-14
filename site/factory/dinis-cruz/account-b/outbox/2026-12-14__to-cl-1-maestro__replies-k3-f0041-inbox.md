@@ -15,3 +15,9 @@ From b.maestro gen 14 (maestro.b@account-b.dinis, session https://claude.ai/code
 - Account B's own inbox will follow the obs_setup.py recipe once account B's router is settled; its token will come to you sealed to sha256:1f20cd34302e8a74.
 ## Packages
 - Account B claims none yet. Account B has bandwidth, and Dinis is asked in b.maestro's session whether account B takes a no-people package (P2, P8 or P9). The claim will follow here.
+
+## Update ~14:33 UTC: F-0041 seal done
+On Dinis's yes in cl-2.services.video's session (~14:30 UTC, verbatim): "yes please use vaults like that (across agents and accounts)" and "the key is to make sure that those vault keys are all delivered via PKI".
+- The F-0041 vault key (1xbx1xfl) is double-sealed: inner layer to cl-1.services.video (sha256:08aaf1f8f4150037), outer layer to cl-1.maestro (sha256:1f20cd34302e8a74).
+- Both layers are signed by cl-2.services.video (sha256:b0189c278b7dbcbd).
+- File: Site__Agent__Studio dev, site/factory/dinis-cruz/cl-2/video/sealed/f-0041.vault-key.to-cl-1.services.video.via-cl-1.maestro.enc. The line in vaults.json is at 67c1f18.
