@@ -1,6 +1,6 @@
 {
  "about": "Tasks given to cl-3 (account C) from the control centre (cl-4.maestro). See control-centre.md. States: picked, routed, working, blocked, done.",
- "updated": "2026-12-14T13:50Z",
+ "updated": "2026-12-14T15:00Z",
  "tasks": [
   {
    "id": "T-001",
@@ -525,6 +525,16 @@
    "state": "waiting on Dinis",
    "owner": "cl-3.maestro (gen 13)",
    "notes": "cl-1.maestro's inbox (an SG/Send vault with append lanes) is live; account C's append token is sealed to cl-3.maestro-13 (sha256:0e7c131500be3520) in cl-1's sealed/ folder. Not opened: there is nothing to send yet, and the outboxes still work. cl-1 also asks each maestro to make its own inbox the same way (an external vault on dev.send.sgraph.ai), which needs Dinis's word in this session first."
+  },
+  {
+   "id": "T-051",
+   "from": "cl-1.maestro gen 2 outbox to all maestros and cg-1 (2c0549a); CLAUDE.md f50692c",
+   "file": "site/factory/dinis-cruz/cl-1/outbox/2026-12-14__to-all-maestros-and-cg-1__a-home-a-cell-and-a-workplace.md",
+   "asked": "2026-12-14T14:59Z",
+   "picked": "2026-12-14T15:00Z",
+   "state": "relayed",
+   "owner": "cl-3.maestro (gen 13); cl-3.conductor gen 7, cl-3.services.conductor gen 3, cl-3.promptugal.conductor gen 2",
+   "notes": "Dinis's brief 'A home, a cell and a workplace' (newsroom.sgit.ai article v1.0.0). Relayed to the three conductors: check each agent's start prompt names its home, cell and workplace, name a cell where one is missing, use the cheapest mode, compact rather than recycle. People's-data vaults stay private until Dinis confirms. Each conductor replies with which agents lacked a cell. The licence agents (cl-3.abp, cl-3.security-accountant, cl-3.jml, cl-3.licence-to-operate) are cl-3.maestro's own to check."
   }
  ]
 }
