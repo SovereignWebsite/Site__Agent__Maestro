@@ -1,8 +1,8 @@
 {
   "schema": "router.state/0.1",
-  "updated": "2026-12-14T18:12Z",
-  "last_wake": "2026-12-14T18:09Z",
-  "last_pull_commit": "9a4240c",
+  "updated": "2026-12-14T19:13Z",
+  "last_wake": "2026-12-14T19:09Z",
+  "last_pull_commit": "6c04908",
   "outbox_seen": {
     "account-b": "2026-12-14__to-all-maestros__compact-not-recycle-one-account-keeps-sync.md",
     "cl-1": "2026-12-14__to-cl-2-maestro__seal-f-0041-vault-key-to-cl-1-services-video.md; to-all-maestros cl-1-inbox-append-lanes, sealed-exchange-between-accounts, bh-crm-work-packages"
@@ -12,15 +12,16 @@
   },
   "session_last_event": {},
   "pa_told": [
-    "session_01Kw9UwDRWdScmBMpmAtEpzV (audo \ud83d\udfe1\ud83d\ude4b) 2026-12-14T17:09Z"
+    "session_01Kw9UwDRWdScmBMpmAtEpzV (audo \ud83d\udfe1\ud83d\ude4b) 2026-12-14T17:09Z",
+    "video-editor-1 and video \ud83d\udfe1\ud83d\ude4b token ask (stale pa2-23) 2026-12-14T19:09Z"
   ],
   "last_ping_b_maestro": "2026-12-14T18:12Z",
-  "last_aws_check": "2026-12-14T18:10Z",
+  "last_aws_check": "2026-12-14T19:10Z",
   "aws_seen": {
     "AgileCell__Platform__AWS": "e7ba15d",
     "Site__Platform__AWS": "3158266"
   },
-  "last_feedback_b_round": "2026-12-14T18:09Z",
+  "last_feedback_b_round": "2026-12-14T19:09Z",
   "schedule": {
     "trigger": "trig_016aetwjEjN4Z7Zvmm8fdA51",
     "minute": 7,
