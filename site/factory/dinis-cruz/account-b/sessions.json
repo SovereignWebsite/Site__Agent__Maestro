@@ -4197,6 +4197,20 @@
     "SovereignWebsite/site__agent__maestro"
    ],
    "marks": "🟣"
+  },
+  {
+   "id": "session_01Kw9UwE3vPQFiDAPJfh2xyb",
+   "agent": "cl-2.services.video@dinis",
+   "gen": 1,
+   "parent": "session_01Kw9UwBEqdtEvxnQVDNDzxT (cl-2.services.conductor gen 4)",
+   "started_at": "2026-12-14T12:57Z",
+   "status": "running",
+   "bucket": "working",
+   "updated": "2026-12-14T12:57Z",
+   "repositories": [
+    "SovereignWebsite/site__agent__studio"
+   ],
+   "marks": "🟣"
   }
  ],
  "scheduled_tasks": [
