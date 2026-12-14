@@ -16,6 +16,10 @@ on:
         description: 'Full rescan (every repository and document) instead of the delta'
         type: boolean
         default: false
+      reset:
+        description: 'Clear the stored export first and rebuild it with a full run (after the redaction list or salt changes)'
+        type: boolean
+        default: false
 permissions:
   contents: write
   actions: write
@@ -35,11 +39,14 @@ jobs:
       - uses: actions/setup-node@v4
         with:
           node-version: 22
+      - name: Clear the stored export (reset)
+        if: ${{ inputs.reset }}
+        run: rm -rf site/observatory/data
       - name: Collect the delta
         env:
           GH_TOKEN: ${{ github.token }}
           OBSERVATORY_REDACT: ${{ secrets.OBSERVATORY_REDACT }}
-          FULL: ${{ inputs.full && '--full' || '' }}
+          FULL: ${{ (inputs.full || inputs.reset) && '--full' || '' }}
         run: node site/factory/dinis-cruz/cl-1/observatory/collector/observatory.mjs run $FULL
       - name: Publish the export to dev
         env:
