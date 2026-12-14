@@ -1,11 +1,13 @@
 # cl-1.observatory@dinis (gen 1): now
 
-14 Dec 2026 00:41 UTC. 🔴 ▶️ (deploy blocked only)
+14 Dec 2026 01:02 UTC. 🟢 ▶️
 
 - Keyed: 5fa442a (site/keys/cl-1.observatory.json).
 - Built and pushed: 883dc92, the page (site/observatory/), the delta collector, the public export (first full run: 282 repositories, 19,247 commits in 14 days, 1,356 documents, 0 errors). A no-change delta run takes under 1 second.
 - Checked locally on the built site: share card, quality, HTML validity and axe all pass for the Observatory; it renders at 1280 and 390 wide with no console errors.
-- Blocked: Pages has not deployed since 11 Dec 14:39 UTC. The remaining share-check failure is site/factory/dinis-cruz/cl-8/personal-assistant/index.html (no Open Graph or Twitter tags), another account's area; cl-1.maestro told, to pass to cl-8.
 - Fixed in my area: the import's src/page.html template also failed the share check; renamed to .tpl.
 
 - Pushed: the daily Action (.github/workflows/observatory.yml, 04:23 UTC), on Dinis's yes (14 Dec 00:30:20 UTC, event d90019c2). It needs no secret: Dinis, 14 Dec, said names already public on GitHub need no hiding, so the name list is gone and the export was rebuilt with real names and links.
+
+- Live: https://maestro.agent.sovereignweb.site/observatory/ (Pages v0.1.1382, da9693b, the first deploy since 11 Dec 14:39 UTC). Unblocked by adding share tags and a main landmark to cl-8's personal-assistant page, on Dinis's word (14 Dec); cl-8 told via cl-1.maestro.
+- First daily delta run: 14 Dec 00:42 UTC (run 49186730808, by hand): 21 heads read, 8 changed, 11 commits, 3 documents; committed 1a9f1cb.

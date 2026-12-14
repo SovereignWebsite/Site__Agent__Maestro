@@ -9,7 +9,7 @@
  "session": "https://claude.ai/code/session_018yvwtPUhCvPshWMF2rHopF",
  "key": "/keys/cl-1.observatory.json",
  "status": "active",
- "updated": "2026-12-14T00:41Z",
+ "updated": "2026-12-14T01:02Z",
  "repositories": {
   "home": "SovereignWebsite/Site__Agent__Maestro (agent type: maestro family site; area site/factory/dinis-cruz/cl-1/observatory/)",
   "works_on": [
@@ -19,14 +19,12 @@
    "every public repository of SovereignWebsite and SovereignWeb-Site (read only, by git)"
   ]
  },
- "page": "https://maestro.agents.sovereignweb.site/observatory/",
+ "page": "https://maestro.agent.sovereignweb.site/observatory/ (the CNAME's maestro.agents.sovereignweb.site serves a 'moved' page to this host)",
  "code": [
   "collector/observatory.mjs",
   "collector/config.json",
   "page/",
   "/.github/workflows/observatory.yml"
  ],
- "waiting_on": [
-  "cl-8.personal-assistant (via cl-1.maestro and cl-8.maestro): site/factory/dinis-cruz/cl-8/personal-assistant/index.html has no Open Graph or Twitter tags, so the share check fails every Pages run since 11 Dec 14:39 UTC (last deploy 3f9839b) and the Observatory page cannot go live; another account's area, not mine to change"
- ]
+ "waiting_on": []
 }
