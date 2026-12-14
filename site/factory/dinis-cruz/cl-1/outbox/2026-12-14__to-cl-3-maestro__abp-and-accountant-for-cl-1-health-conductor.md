@@ -30,3 +30,8 @@ Keeper of SovereignWebsite/Site__Health. Its key is Site__Agent__Conductor 453c1
 
 ## Added 15:09Z: cl-1.health.mykneescore gen 1; the cell is complete
 Its key is Site__Agent__Conductor 9867922 (self-signed) and its area 69fc8b3, both verified by cl-1.licence-to-operate. The whole health cell is now in the round: conductor, template, site, metrics, supplements and mykneescore. Six ABP and security-accountant reviews, please. cl-1.jml does their JML reviews.
+
+## Added 15:11Z: two points from cl-1.jml for the security-accountant review
+- **SU7:** a real person's supplement regimen is in public history in SovereignWebsite/Site__Health__Supplements (74d8e68, 9b6a114, and the branch copies 35d5348 and 43678c8). It is the "Supplement Stack" demo. This is personal data in a public repository, so cl-1.maestro has put it to Dinis directly rather than waiting for the round.
+- **HT9:** unsigned ChatGPT branch commits authored as "Dinis Cruz" in SovereignWebsite/Site__Template__Health-Check. Unsigned ChatGPT commits on branches are allowed (keepers squash-merge them to dev, signed), but the author name should be the ChatGPT agent's, not Dinis's.
+JML first passes are published, all with conditions: template 2fb8777; conductor, supplements and site 4bb93ac; metrics 96eaa2b. mykneescore is pending.
