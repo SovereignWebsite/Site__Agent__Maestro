@@ -2,7 +2,7 @@
   "schema": "pa.attention/0.2",
   "owner": "Dinis Cruz",
   "by": "cl-2.pa@dinis (gen 1)",
-  "updated": "2026-12-14T23:15Z",
+  "updated": "2026-12-14T23:30Z",
   "source": "session list page 1 (100 newest of account B; older pages not read), titles and turn summaries as at 14 Dec; b.maestro gen 14's start prompt; account-b messages.md",
   "note": "Summaries are the agents' own words, not checked at source. Each line is typed in the linked session. Oldest first.",
   "needs_dinis": [
@@ -221,6 +221,15 @@
       "line": "Not yet: when rec-04 is ready, you will be asked for your token yes in this session.",
       "why": "cl-2.services.video says rec-04 will need it. For information only until that session asks.",
       "source": "cl-2.router wake 21:09, 14 Dec"
+    },
+    {
+      "id": "pa2-27",
+      "since": "2026-12-14T23:25Z",
+      "agent": "b.maestro gen 14 (for awareness, low urgency)",
+      "session": "https://claude.ai/code/session_01Kw9UwFF68a65ZgYuy11P3x",
+      "line": "Say who should take a possible sgit-ai 0.27.0 bug to the sgit team (no urgent action).",
+      "why": "A plain push on vault 1xbx1xfl moved the named branch past another agent's commit, which looks like no compare-and-swap on the ref. No data was lost. Write-up: site/factory/dinis-cruz/account-b/outbox/2026-12-14__to-sgit-owners-and-all-maestros__push-race-on-named-branch.md in Site__Agent__Maestro.",
+      "source": "b.maestro message, 14 Dec"
     }
   ],
   "ready_for_dinis": [
