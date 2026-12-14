@@ -2,7 +2,7 @@
   "schema": "pa.attention/0.2",
   "owner": "Dinis Cruz",
   "by": "cl-2.pa@dinis (gen 1)",
-  "updated": "2026-12-14T19:15Z",
+  "updated": "2026-12-14T20:40Z",
   "source": "session list page 1 (100 newest of account B; older pages not read), titles and turn summaries as at 14 Dec; b.maestro gen 14's start prompt; account-b messages.md",
   "note": "Summaries are the agents' own words, not checked at source. Each line is typed in the linked session. Oldest first.",
   "needs_dinis": [
@@ -212,6 +212,15 @@
       "line": "Type your yes in that session to use the SG/Send token to push rec-03 to the private intake vault, then to the public F-0041 vault once redaction is checked.",
       "why": "Its title is now 🟡 🙋 (replaces its earlier question about attaching Site__Agent__Conductor). cl-2.services.video (https://claude.ai/code/session_01Kw9UwE3vPQFiDAPJfh2xyb) is 🟡 🙋 pointing to the same yes. Per cl-2.router, 19:09 UTC.",
       "source": "cl-2.router wake 17:09, 14 Dec"
+    },
+    {
+      "id": "pa2-24",
+      "since": "2026-12-14T20:37Z",
+      "agent": "b.social, via b.maestro",
+      "session": "https://claude.ai/code/session_01Kw9UwF8CPq1t72KDUezjB7",
+      "line": "Type your go in b.social's own session to publish F-0041 rec-02 v1.0 (MyKneeScore) on YouTube and Instagram.",
+      "why": "You signed it off in cl-2.services.video's session (https://claude.ai/code/session_01Kw9UwE3vPQFiDAPJfh2xyb) but that reaches b.social only as a relay, so it needs your word in its own session.",
+      "source": "b.maestro message, 14 Dec"
     }
   ],
   "ready_for_dinis": [
