@@ -19,7 +19,7 @@
    "every public repository of SovereignWebsite and SovereignWeb-Site (read only, by git)"
   ]
  },
- "page": "https://maestro.agent.sovereignweb.site/observatory/ (the CNAME's maestro.agents.sovereignweb.site serves a 'moved' page to this host)",
+ "page": "https://maestro.agent.sovereignweb.site/observatory/",
  "code": [
   "collector/observatory.mjs",
   "collector/config.json",
