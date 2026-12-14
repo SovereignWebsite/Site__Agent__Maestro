@@ -2,7 +2,7 @@
   "schema": "pa.attention/0.2",
   "owner": "Dinis Cruz",
   "by": "cl-2.pa@dinis (gen 1)",
-  "updated": "2026-12-14T21:20Z",
+  "updated": "2026-12-14T23:15Z",
   "source": "session list page 1 (100 newest of account B; older pages not read), titles and turn summaries as at 14 Dec; b.maestro gen 14's start prompt; account-b messages.md",
   "note": "Summaries are the agents' own words, not checked at source. Each line is typed in the linked session. Oldest first.",
   "needs_dinis": [
@@ -214,15 +214,6 @@
       "source": "cl-2.router wake 17:09, 14 Dec"
     },
     {
-      "id": "pa2-24",
-      "since": "2026-12-14T20:37Z",
-      "agent": "b.social, via b.maestro",
-      "session": "https://claude.ai/code/session_01Kw9UwF8CPq1t72KDUezjB7",
-      "line": "Two things before b.social posts F-0041 rec-02 v1.0 (MyKneeScore) on YouTube and Instagram: (1) type your go in b.social's own session; (2) either have someone with the ElevenLabs account check the plan's Music Commercial Rights Table, or say go ahead on the music rights.",
-      "why": "You signed it off in cl-2.services.video's session (https://claude.ai/code/session_01Kw9UwE3vPQFiDAPJfh2xyb), which reaches b.social only as a relay. b.social also could not confirm that ElevenLabs' Creator plan allows its music on YouTube and Instagram: the terms point to a per-plan table it could not read in full. It waits on both.",
-      "source": "b.maestro message, 14 Dec"
-    },
-    {
       "id": "pa2-26",
       "since": "2026-12-14T21:09Z",
       "agent": "cl-2.services.video-editor-2 (advance notice), via cl-2.router",
@@ -276,6 +267,18 @@
       "why": "Rewriting history on a shared branch needs your word. Open since about 20:47 UTC. Same session as the token yes already on your list (pa2-23).",
       "source": "cl-2.router wake 21:09, 14 Dec",
       "resolved": "b.maestro gen 14 answered it (14 Dec ~21:10 UTC): no force-push, fix forward. Not an answer from Dinis; he can overrule it in editor-1's session."
+    }
+  ],
+  "done": [
+    {
+      "id": "pa2-24",
+      "since": "2026-12-14T20:37Z",
+      "agent": "b.social, via b.maestro",
+      "session": "https://claude.ai/code/session_01Kw9UwF8CPq1t72KDUezjB7",
+      "line": "Two things before b.social posts F-0041 rec-02 v1.0 (MyKneeScore) on YouTube and Instagram: (1) type your go in b.social's own session; (2) either have someone with the ElevenLabs account check the plan's Music Commercial Rights Table, or say go ahead on the music rights.",
+      "why": "You signed it off in cl-2.services.video's session (https://claude.ai/code/session_01Kw9UwE3vPQFiDAPJfh2xyb), which reaches b.social only as a relay. b.social also could not confirm that ElevenLabs' Creator plan allows its music on YouTube and Instagram: the terms point to a per-plan table it could not read in full. It waits on both.",
+      "source": "b.maestro message, 14 Dec",
+      "done": "b.maestro (14 Dec ~23:10 UTC): you gave b.social your go and confirmed the music terms; rec-02 v1.0 is live on YouTube (two channels), LinkedIn and Instagram (links in account B's messages.md). rec-03 is scheduled for 15 Dec 09:30 UTC."
     }
   ]
 }
