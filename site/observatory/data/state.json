@@ -1,6 +1,6 @@
 {
- "last_full": "2026-12-13T23:48:46Z",
- "last_run": "2026-12-13T23:48:46Z",
+ "last_full": "2026-12-14T00:37:32Z",
+ "last_run": "2026-12-14T00:37:32Z",
  "orgs": [
   "SovereignWebsite",
   "SovereignWeb-Site"
@@ -54,7 +54,7 @@
    "head_time": "2026-12-12T22:06:00+00:00",
    "pushed_at": "2026-12-12T22:06:01Z"
   },
-  "SovereignWeb-Site/Site__Delivery__F-0028__name-2996ad-name-b0ab87": {
+  "SovereignWeb-Site/Site__Delivery__F-0028__Marcelo-Capitani": {
    "branch": "dev",
    "head": "11f70516be92b56c9cf70c93b3cc8a8b45e9dff9",
    "head_time": "2026-12-12T22:05:56+00:00",
@@ -194,8 +194,8 @@
   },
   "SovereignWebsite/AgileCell__Platform__Google": {
    "branch": "dev",
-   "head": "71c0fc883485d98f706caaa83163cc0fda1aef4c",
-   "head_time": "2026-12-13T20:04:23+00:00",
+   "head": "9410361915ac086ad53cc43c66f58d02a6d03427",
+   "head_time": "2026-12-13T23:58:18+00:00",
    "pushed_at": "2026-12-13T20:20:48Z"
   },
   "SovereignWebsite/AgileCell__Product__Industry-Review": {
@@ -248,8 +248,8 @@
   },
   "SovereignWebsite/AgileCell__Template__Health-Check": {
    "branch": "dev",
-   "head": "0738a342e997023298e9b4a7976e3a3cfaef9eef",
-   "head_time": "2026-12-13T23:40:39+00:00",
+   "head": "d6ed6d3552296511a767c08adf33d18c376fc441",
+   "head_time": "2026-12-13T23:53:45+00:00",
    "pushed_at": "2026-12-13T22:47:53Z"
   },
   "SovereignWebsite/AgileCell__Tool__Browser-Bridge": {
@@ -396,7 +396,7 @@
    "head_time": "2026-12-07T03:38:17+00:00",
    "pushed_at": "2026-12-07T03:38:17Z"
   },
-  "SovereignWebsite/Redirect__Artist__name-6cefff-Cruz": {
+  "SovereignWebsite/Redirect__Artist__Emily-Cruz": {
    "branch": "dev",
    "head": "ae48304a517bafa4892d00bc353bf1e770d8e50b",
    "head_time": "2026-11-25T02:37:06+00:00",
@@ -518,8 +518,8 @@
   },
   "SovereignWebsite/Site__Agent__Conductor": {
    "branch": "dev",
-   "head": "0ce60798202514b7bf46d89da43010801e45f1d4",
-   "head_time": "2026-12-13T23:48:51+00:00",
+   "head": "272a910e059931c589d10eb28a2dd67968af2d57",
+   "head_time": "2026-12-14T00:39:11+00:00",
    "pushed_at": "2026-12-13T23:28:28Z"
   },
   "SovereignWebsite/Site__Agent__Copywriter": {
@@ -572,8 +572,8 @@
   },
   "SovereignWebsite/Site__Agent__Decisions": {
    "branch": "dev",
-   "head": "519a1efe5dd747f84677499586b834ed91e9aa94",
-   "head_time": "2026-12-13T23:31:35+00:00",
+   "head": "55d8af35cd5f8cc1cb4343d8f431ecda51042745",
+   "head_time": "2026-12-14T00:37:10+00:00",
    "pushed_at": "2026-12-13T23:31:37Z"
   },
   "SovereignWebsite/Site__Agent__Decisions-CRM": {
@@ -596,8 +596,8 @@
   },
   "SovereignWebsite/Site__Agent__Dev": {
    "branch": "dev",
-   "head": "da20a10f606c30bb144566eb185d6fd5507d7956",
-   "head_time": "2026-12-13T23:48:31+00:00",
+   "head": "0e3752f9465d50598b890af90780a66891aa3080",
+   "head_time": "2026-12-14T00:38:55+00:00",
    "pushed_at": "2026-12-13T23:31:09Z"
   },
   "SovereignWebsite/Site__Agent__Dev-iOS": {
@@ -668,8 +668,8 @@
   },
   "SovereignWebsite/Site__Agent__GCP": {
    "branch": "dev",
-   "head": "48ca6957b21384647153ccce034b17d0ffc2b518",
-   "head_time": "2026-12-13T19:33:14+00:00",
+   "head": "7b1dda8b57b0c03759376190e7fbe8619d276373",
+   "head_time": "2026-12-14T00:29:48+00:00",
    "pushed_at": "2026-12-13T19:33:16Z"
   },
   "SovereignWebsite/Site__Agent__Head-of-Production": {
@@ -722,8 +722,8 @@
   },
   "SovereignWebsite/Site__Agent__Infra": {
    "branch": "dev",
-   "head": "2f0cca8d1cd0daec581b1002f63fca7175808444",
-   "head_time": "2026-12-13T23:28:44+00:00",
+   "head": "2c24727b0076c4a81eb199b4fd701ffdba71af0b",
+   "head_time": "2026-12-14T00:37:09+00:00",
    "pushed_at": "2026-12-13T23:29:42Z"
   },
   "SovereignWebsite/Site__Agent__Instagram": {
@@ -776,8 +776,8 @@
   },
   "SovereignWebsite/Site__Agent__Maestro": {
    "branch": "dev",
-   "head": "66331df14707157e4689f204d83553a2822dd5a4",
-   "head_time": "2026-12-13T23:48:06+00:00",
+   "head": "41c897b571efc136c590cf562f699501912f635c",
+   "head_time": "2026-12-14T00:35:42+00:00",
    "pushed_at": "2026-12-13T23:27:57Z"
   },
   "SovereignWebsite/Site__Agent__Maestro__ChatGPT__1": {
@@ -788,8 +788,8 @@
   },
   "SovereignWebsite/Site__Agent__Maestro__Claude__1": {
    "branch": "dev",
-   "head": "e9e8e719e9e1e3d8aa09f2b05035d7e0c921b148",
-   "head_time": "2026-12-13T23:44:56+00:00",
+   "head": "4db28b9db8d62454111c22b9b7356b2ad8d5c2ce",
+   "head_time": "2026-12-14T00:39:06+00:00",
    "pushed_at": "2026-12-13T23:31:12Z"
   },
   "SovereignWebsite/Site__Agent__Maestro__Claude__2": {
@@ -848,8 +848,8 @@
   },
   "SovereignWebsite/Site__Agent__Observability": {
    "branch": "dev",
-   "head": "171a887df0d4e92688edb713f4b47475f14cf3e5",
-   "head_time": "2026-12-13T13:45:38+00:00",
+   "head": "3cd895b119dc4ac9dc52071c5f33ed231063fa7d",
+   "head_time": "2026-12-14T00:22:09+00:00",
    "pushed_at": "2026-12-13T13:52:31Z"
   },
   "SovereignWebsite/Site__Agent__Onboarding": {
@@ -974,8 +974,8 @@
   },
   "SovereignWebsite/Site__Agent__Security": {
    "branch": "dev",
-   "head": "92e5abb2a72933e7fbd25efb280ea6ebfd1fa41e",
-   "head_time": "2026-12-13T23:40:36+00:00",
+   "head": "42f84caf3823d9dc22ed16124590a026acd055c1",
+   "head_time": "2026-12-14T00:29:30+00:00",
    "pushed_at": "2026-12-13T23:31:34Z"
   },
   "SovereignWebsite/Site__Agent__Sherpa": {
@@ -986,8 +986,8 @@
   },
   "SovereignWebsite/Site__Agent__Sites": {
    "branch": "dev",
-   "head": "5f6b3ca52babd889241a93d0b4f5752e152e7562",
-   "head_time": "2026-12-13T23:30:04+00:00",
+   "head": "e67edab4bd57d1ceebb85f0cc8002180680e0fa0",
+   "head_time": "2026-12-13T23:52:53+00:00",
    "pushed_at": "2026-12-13T23:30:06Z"
   },
   "SovereignWebsite/Site__Agent__Slides": {
@@ -1092,29 +1092,29 @@
    "head_time": "2026-12-13T13:42:26+00:00",
    "pushed_at": "2026-12-13T13:42:26Z"
   },
-  "SovereignWebsite/Site__Artist__Marc-Noah": {
-   "branch": "dev",
-   "head": "25bb7377f670fc00f747db6b45bbe1bea67879e0",
-   "head_time": "2026-11-18T00:20:15+00:00",
-   "pushed_at": "2026-11-18T00:21:01Z"
-  },
-  "SovereignWebsite/Site__Artist__name-1dffa2-name-09e8ff-name-1ec19b": {
-   "branch": "dev",
-   "head": "7cd57b2ae0e08eb67e56d30e3ca3c834ce06b023",
-   "head_time": "2026-12-13T13:46:22+00:00",
-   "pushed_at": "2026-12-13T13:54:48Z"
-  },
-  "SovereignWebsite/Site__Artist__name-6cefff-Cruz": {
+  "SovereignWebsite/Site__Artist__Emily-Cruz": {
    "branch": "dev",
    "head": "8d290b527bfba95a61f9e86f616a0d85f43f8683",
    "head_time": "2026-12-13T13:42:42+00:00",
    "pushed_at": "2026-12-13T13:44:03Z"
   },
-  "SovereignWebsite/Site__Artist__name-9721ff-name-feb8be": {
+  "SovereignWebsite/Site__Artist__Grace-Farrell": {
    "branch": "dev",
    "head": "f6fa275ac1c21139a09daef64d71fceac427d427",
    "head_time": "2026-12-13T13:42:51+00:00",
    "pushed_at": "2026-12-13T13:45:11Z"
+  },
+  "SovereignWebsite/Site__Artist__Lee-Elle-Horowitz": {
+   "branch": "dev",
+   "head": "7cd57b2ae0e08eb67e56d30e3ca3c834ce06b023",
+   "head_time": "2026-12-13T13:46:22+00:00",
+   "pushed_at": "2026-12-13T13:54:48Z"
+  },
+  "SovereignWebsite/Site__Artist__Marc-Noah": {
+   "branch": "dev",
+   "head": "25bb7377f670fc00f747db6b45bbe1bea67879e0",
+   "head_time": "2026-11-18T00:20:15+00:00",
+   "pushed_at": "2026-11-18T00:21:01Z"
   },
   "SovereignWebsite/Site__Author__Dinis__One-Human-Nine-Agents": {
    "branch": "dev",
@@ -1122,7 +1122,7 @@
    "head_time": "2026-12-13T13:46:36+00:00",
    "pushed_at": "2026-12-13T13:53:10Z"
   },
-  "SovereignWebsite/Site__Author__name-efb161-name-f995a6": {
+  "SovereignWebsite/Site__Author__Donna-Freed": {
    "branch": "dev",
    "head": "e846a56452d3089b0a3a98be54c75c3e77b841a3",
    "head_time": "2026-12-13T13:43:54+00:00",
@@ -1170,13 +1170,13 @@
    "head_time": "2026-12-13T13:45:16+00:00",
    "pushed_at": "2026-12-13T13:48:11Z"
   },
-  "SovereignWebsite/Site__Designer__name-06e2a1-Cruz": {
+  "SovereignWebsite/Site__Designer__Sarah-Cruz": {
    "branch": "dev",
    "head": "c71749965e12bd9d0936d5897615f0fced843ace",
    "head_time": "2026-12-13T13:43:16+00:00",
    "pushed_at": "2026-12-13T13:44:54Z"
   },
-  "SovereignWebsite/Site__Founder__name-c08716-name-729713-name-c49b1f": {
+  "SovereignWebsite/Site__Founder__Kate-Curtis-Evans": {
    "branch": "dev",
    "head": "491f89c6c6886b203b4cf5f72b9c2eac5260dce9",
    "head_time": "2026-12-13T13:42:56+00:00",
@@ -1196,8 +1196,8 @@
   },
   "SovereignWebsite/Site__Health": {
    "branch": "dev",
-   "head": "71b72348bb98122fe8c0abf0c24f4e63c2535604",
-   "head_time": "2026-12-13T18:49:03+00:00",
+   "head": "29543060e9fd63f7aa7f22282c84500f1382d31e",
+   "head_time": "2026-12-14T00:33:11+00:00",
    "pushed_at": "2026-12-13T22:12:27Z"
   },
   "SovereignWebsite/Site__Health__Metrics": {
@@ -1208,14 +1208,14 @@
   },
   "SovereignWebsite/Site__Health__MyKneeScore": {
    "branch": "dev",
-   "head": "07fe0bb5c949ea0d478768bceed678cd3e47b963",
-   "head_time": "2026-12-13T22:38:48+00:00",
+   "head": "b14aabc1efd84a6cbb8d6891a2ab5c48e3f94b7d",
+   "head_time": "2026-12-13T23:42:20+00:00",
    "pushed_at": "2026-12-13T22:40:18Z"
   },
   "SovereignWebsite/Site__Health__Supplements": {
    "branch": "dev",
-   "head": "2f1a13d48460519cfff65374d053bad2618466ba",
-   "head_time": "2026-12-13T23:36:48+00:00",
+   "head": "bf3d82aad778f261c8228fbe6c1f6fc336b4da58",
+   "head_time": "2026-12-14T00:05:53+00:00",
    "pushed_at": "2026-12-13T18:47:05Z"
   },
   "SovereignWebsite/Site__History__Agile": {
@@ -1248,7 +1248,7 @@
    "head_time": "2026-12-13T17:25:27+00:00",
    "pushed_at": "2026-12-13T17:26:26Z"
   },
-  "SovereignWebsite/Site__Manager__name-ffe326-name-67f93a": {
+  "SovereignWebsite/Site__Manager__Ben-Fung": {
    "branch": "dev",
    "head": "de3adf581c22dfe1c86e793b285e6ba4a514a237",
    "head_time": "2026-12-13T13:44:52+00:00",
@@ -1370,8 +1370,8 @@
   },
   "SovereignWebsite/Site__Platform__Semgrep": {
    "branch": "dev",
-   "head": "e97c353e5b6ec001e8114b816a8d1d8c3456ba44",
-   "head_time": "2026-12-13T23:40:26+00:00",
+   "head": "10bf90f3eb78479680156c66c968bbc2fb1de4a7",
+   "head_time": "2026-12-14T00:29:17+00:00",
    "pushed_at": "2026-12-13T23:31:31Z"
   },
   "SovereignWebsite/Site__Platform__SGit": {
@@ -1470,23 +1470,23 @@
    "head_time": "2026-12-13T13:46:54+00:00",
    "pushed_at": "2026-12-13T13:46:55Z"
   },
-  "SovereignWebsite/Site__Sport__Padel__name-141609": {
-   "branch": "dev",
-   "head": "cd5e70e28c28eb4e46e6553e37dbc2a6f1bb044a",
-   "head_time": "2026-12-13T23:29:40+00:00",
-   "pushed_at": "2026-12-13T23:29:42Z"
-  },
-  "SovereignWebsite/Site__Sport__Padel__name-32a7e7": {
+  "SovereignWebsite/Site__Sport__Padel__Dima": {
    "branch": "dev",
    "head": "6502fd4c79784309aa745a146e210b0a2bd86efa",
    "head_time": "2026-12-13T13:50:10+00:00",
    "pushed_at": "2026-12-13T13:54:27Z"
   },
-  "SovereignWebsite/Site__Sport__Padel__name-78956b": {
+  "SovereignWebsite/Site__Sport__Padel__Oscar": {
    "branch": "dev",
    "head": "0db85fb4c89e0ad6355331fb7fd9dac1e808fd55",
    "head_time": "2026-12-13T13:46:39+00:00",
    "pushed_at": "2026-12-13T13:50:02Z"
+  },
+  "SovereignWebsite/Site__Sport__Padel__Richard": {
+   "branch": "dev",
+   "head": "cd5e70e28c28eb4e46e6553e37dbc2a6f1bb044a",
+   "head_time": "2026-12-13T23:29:40+00:00",
+   "pushed_at": "2026-12-13T23:29:42Z"
   },
   "SovereignWebsite/Site__Standards__Cyber-Essentials": {
    "branch": "dev",
@@ -1538,8 +1538,8 @@
   },
   "SovereignWebsite/Site__Template__Health-Check": {
    "branch": "dev",
-   "head": "39a11fed1b16e8f7317e973ccde689a3dae253b0",
-   "head_time": "2026-12-13T23:44:28+00:00",
+   "head": "48b87d3048e415029e0f70106e10bc9e6dc8f61d",
+   "head_time": "2026-12-14T00:38:28+00:00",
    "pushed_at": "2026-12-13T23:31:43Z"
   },
   "SovereignWebsite/Site__Template__Industry-Review": {
@@ -1586,8 +1586,8 @@
   },
   "SovereignWebsite/Site__Tool__Google__Appdata": {
    "branch": "dev",
-   "head": "7986d445e4b5f117b6c441f85232febc357292b4",
-   "head_time": "2026-12-13T19:49:37+00:00",
+   "head": "2113e245bc0e09f351b48a34ee277ced3ce01265",
+   "head_time": "2026-12-13T23:34:08+00:00",
    "pushed_at": "2026-12-13T20:15:34Z"
   },
   "SovereignWebsite/Site__Tool__Google__Calendar": {
@@ -1670,8 +1670,8 @@
   },
   "SovereignWebsite/SovereignWebsite__IaC": {
    "branch": "dev",
-   "head": "dbdbe9d432a7922330af71c7583734ffebab9935",
-   "head_time": "2026-12-13T18:51:08+00:00",
+   "head": "50803c074847b94fa9ca534adc510a4d7aa232a5",
+   "head_time": "2026-12-14T00:21:32+00:00",
    "pushed_at": "2026-12-13T19:20:35Z"
   },
   "SovereignWebsite/SovereignWebsite__Org": {
