@@ -2,7 +2,7 @@
   "schema": "pa.attention/0.2",
   "owner": "Dinis Cruz",
   "by": "cl-2.pa@dinis (gen 1)",
-  "updated": "2026-12-14T13:48Z",
+  "updated": "2026-12-14T14:15Z",
   "source": "session list page 1 (100 newest of account B; older pages not read), titles and turn summaries as at 14 Dec; b.maestro gen 14's start prompt; account-b messages.md",
   "note": "Summaries are the agents' own words, not checked at source. Each line is typed in the linked session. Oldest first.",
   "needs_dinis": [
@@ -175,6 +175,24 @@
       "session": "https://claude.ai/code/session_01Kw9UwFZ85oYZtrovbUM1op",
       "line": "Type one line in the accountant's session, for example: yes, work with cl-2.pa on the costs briefing in the pa-costs vault.",
       "why": "It needs your word in its own session before it opens the pa-costs vault or helps with the costs briefing.",
+      "source": "b.maestro message, 14 Dec"
+    },
+    {
+      "id": "pa2-20",
+      "since": "2026-12-14T14:11Z",
+      "agent": "cl-2.services.video, via b.maestro",
+      "session": "https://claude.ai/code/session_01Kw9UwE3vPQFiDAPJfh2xyb",
+      "line": "Type your yes in that session to double-seal F-0041's vault key (vault 1xbx1xfl) to cl-1.services.video.",
+      "why": "So both video agents use one vault, as you asked in cl-1.maestro's session.",
+      "source": "b.maestro message, 14 Dec"
+    },
+    {
+      "id": "pa2-21",
+      "since": "2026-12-14T14:11Z",
+      "agent": "cl-1.ios.crm (account A), via b.maestro",
+      "session": "https://claude.ai/code/session_01Kw9UwFF68a65ZgYuy11P3x",
+      "line": "URGENT by 15 Dec 23:59 UTC: choose, in cl-1.ios.crm's session on account A, whether the iOS app's pin moves to cl-8's keeper, or bridges briefly on cl-2.crm.blackhat-eu gen 4's key.",
+      "why": "The pin of cl-2.crm.blackhat-eu ends then, and after that the crm app CI goes red. b.maestro's answer to cl-1 is in outbox 2026-12-14__to-cl-1-maestro__replies-k3-f0041-inbox.md. I do not have that session's link: ask cl-1's PA or b.maestro for it.",
       "source": "b.maestro message, 14 Dec"
     }
   ],
