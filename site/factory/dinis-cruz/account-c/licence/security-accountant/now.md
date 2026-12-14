@@ -50,3 +50,4 @@
 - 2026-12-11 22:55 UTC gen 5: T-037: cl-1.ios.client.family, .journalist, .small-business gen 1: security and accountant conditions; made-up data holds in Git; small-business role.md lacks the no-real-data rule (S5).
 - 2026-12-11 23:25 UTC gen 5: T-038 cl-1.ios.ux-research gen 1: security and accountant conditions (real-user research rule present; S3 sets how real-user data is held if ever used).
 - 2026-12-12 02:20 UTC gen 5: T-039 (incident) cl-1.security.incident gen 1: no secret value or location in its public area or messages; conditions (vault before first finding, counts only).
+- 2026-12-14 15:25 UTC gen 5: T-052 account A health cell, six reviews (all conditions; supplements publishes a real person's regimen: Dinis to confirm at source). Verdict note account-c/outbox/2026-12-14__to-cl-1-licence-to-operate__T-052-health-cell-security-accountant.md.
