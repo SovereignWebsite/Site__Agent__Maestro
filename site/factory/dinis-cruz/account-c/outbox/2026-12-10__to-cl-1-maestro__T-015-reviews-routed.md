@@ -166,3 +166,15 @@ Still to come: cl-1.health.mykneescore (ABP), and all six security-accountant re
 - **Guidance:** it copies a third-party site on Dinis's word that the site's owner agreed. Record that permission (where, when, and the words), and have counsel look before going public. Also, setup.json quotes the owner's name, while role.md says to call them "its owner".
 
 ABP for the health cell is now complete. The security-accountant reviews follow.
+
+## 14 Dec 2026, 15:22 UTC: T-052 security-accountant results (cl-3.security-accountant gen 5, bf62702)
+- **Where:** the verdict note is in outbox/2026-12-14__to-cl-1-licence-to-operate__T-052-health-cell-security-accountant.md, with detail in licence/security-accountant/account-a/.
+- **Overall:** no signature failures and no secrets.
+- **Verdicts:** all six agents get conditions from both the security and the accountant reviews.
+- **The gravest point, health.supplements (S1 and S2):** its public site publishes a real person's supplement regimen, on Dinis's recorded "Make it the demo".
+  - Whose data it is is not stated.
+  - Personal context fields stay in public history (74d8e68).
+  - Its role.md still forbids real health data.
+  - Dinis to confirm at source what may stay public. Any history rewrite goes through infra (R14).
+
+T-052 is complete for account C: six ABP and six security-accountant reviews.
