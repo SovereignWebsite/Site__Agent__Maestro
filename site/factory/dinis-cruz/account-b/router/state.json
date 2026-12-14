@@ -10,5 +10,12 @@
   "last_ping_b_maestro": null,
   "last_aws_check": null,
   "aws_seen": {},
-  "last_feedback_b_round": null
+  "last_feedback_b_round": null,
+  "schedule": {
+    "trigger": "trig_016aetwjEjN4Z7Zvmm8fdA51",
+    "minute": 7,
+    "first_wake": "2026-12-14T13:08Z",
+    "by": "b.maestro gen 14"
+  },
+  "note": "feedback.b and aws.conductor own schedules are paused: router is the only wake for both"
 }
