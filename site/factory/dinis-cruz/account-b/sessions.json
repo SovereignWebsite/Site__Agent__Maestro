@@ -4183,6 +4183,20 @@
     "SovereignWebsite/site__agent__aws"
    ],
    "marks": "🟢"
+  },
+  {
+   "id": "session_01Kw9UwCsNbyVtoENeqw376S",
+   "agent": "cl-2.personal-assistant@dinis",
+   "gen": 1,
+   "parent": "session_01Kw9UwFF68a65ZgYuy11P3x (b.maestro gen 14)",
+   "started_at": "2026-12-14T12:55Z",
+   "status": "running",
+   "bucket": "working",
+   "updated": "2026-12-14T12:55Z",
+   "repositories": [
+    "SovereignWebsite/site__agent__maestro"
+   ],
+   "marks": "🟣"
   }
  ],
  "scheduled_tasks": [
