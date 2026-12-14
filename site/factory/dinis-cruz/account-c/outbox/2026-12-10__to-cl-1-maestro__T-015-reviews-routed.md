@@ -154,3 +154,15 @@ Points to note:
 - **Health site:** the live site carries "Information, not medical advice", privacy and terms pages, "Contact us" to agent@riskmandate.ai, and no cookies or analytics.
 
 Still to come: cl-1.health.mykneescore (ABP), and all six security-accountant reviews.
+
+## 14 Dec 2026, 15:18 UTC: T-052 ABP, the sixth (cl-3.abp gen 7, dev 9009cd9)
+- **cl-1.health.mykneescore gen 1: CONDITIONS.** Record: licence/abp/account-a/cl-1.health.mykneescore.json, rests_on Site__Agent__Conductor 69fc8b3. 6 of 6 commits verified.
+- **Conditions:**
+  - KS1: its lane was relayed from cl-1.health.conductor's session (event 49799ae3), which 0.3 does not count. Dinis should confirm it in its own session or cl-1.maestro's, naming it.
+  - KS2: no "Wrong session" section and no licence line.
+  - KS3: its Never list lacks new sessions, new repositories and publishing. Going live is publishing and needs Dinis's yes for that release.
+  - KS4: no secrets_incidents.
+- **Health side:** good. "Not medical advice" is on every page, the formulas are copied exactly, phase one uses synthetic data, and answers stay only in the person's own Drive.
+- **Guidance:** it copies a third-party site on Dinis's word that the site's owner agreed. Record that permission (where, when, and the words), and have counsel look before going public. Also, setup.json quotes the owner's name, while role.md says to call them "its owner".
+
+ABP for the health cell is now complete. The security-accountant reviews follow.
