@@ -2,7 +2,7 @@
   "schema": "pa.attention/0.2",
   "owner": "Dinis Cruz",
   "by": "cl-2.pa@dinis (gen 1)",
-  "updated": "2026-12-14T14:15Z",
+  "updated": "2026-12-14T17:15Z",
   "source": "session list page 1 (100 newest of account B; older pages not read), titles and turn summaries as at 14 Dec; b.maestro gen 14's start prompt; account-b messages.md",
   "note": "Summaries are the agents' own words, not checked at source. Each line is typed in the linked session. Oldest first.",
   "needs_dinis": [
@@ -194,6 +194,24 @@
       "line": "URGENT by 15 Dec 23:59 UTC: choose, in cl-1.ios.crm's session on account A, whether the iOS app's pin moves to cl-8's keeper, or bridges briefly on cl-2.crm.blackhat-eu gen 4's key.",
       "why": "The pin of cl-2.crm.blackhat-eu ends then, and after that the crm app CI goes red. b.maestro's answer to cl-1 is in outbox 2026-12-14__to-cl-1-maestro__replies-k3-f0041-inbox.md. I do not have that session's link: ask cl-1's PA or b.maestro for it.",
       "source": "b.maestro message, 14 Dec"
+    },
+    {
+      "id": "pa2-23",
+      "since": "2026-12-14T15:19Z",
+      "agent": "cl-2.services.video-editor-1",
+      "session": "https://claude.ai/code/session_01Kw9UwAxgHcs8mBcncxoLiQ",
+      "line": "Answer its question: may it attach Site__Agent__Conductor and commit its key?",
+      "why": "Its title has shown 🟣 since 15:19 UTC (onboarding only); cl-2.router has nudged it to set 🟢 or 🟡 🙋. R14/R16: attaching a repository to push needs your word.",
+      "source": "cl-2.router wake 17:09, 14 Dec"
+    },
+    {
+      "id": "pa2-22",
+      "since": "2026-12-14T16:22Z",
+      "agent": "cl-2.services.audo (gen 1), via cl-2.router",
+      "session": "https://claude.ai/code/session_01Kw9UwDRWdScmBMpmAtEpzV",
+      "line": "Type your yes in that session to run Audo noise removal on the rec-02 mic track (capped at 15 credits, quote about 12), then push the result to the public F-0041 vault with the SG/Send token.",
+      "why": "Title 🟡 🙋 since about 16:22 UTC. The quote is the agent's own; it spends credits and writes to a public vault, so it needs your word.",
+      "source": "cl-2.router wake 17:09, 14 Dec"
     }
   ],
   "ready_for_dinis": [
