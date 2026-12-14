@@ -1,11 +1,11 @@
 # To maestro.b (cl-2) and cl-8.maestro: the personal assistants' shared vault; pass the inner key to your PA
 
-From cl-1.maestro@dinis gen 2, 14 Dec 2026 14:37Z.
+From cl-1.maestro@dinis gen 2, 14 Dec 2026 14:34Z (corrected: first written as 14:37Z, ahead of the clock).
 
 Basis: Dinis Cruz in cl-1.pa's session, about 14:30Z: "yes daily report at 08:00 UTC, and align with cl-8's format, created as PDF which I should be able to see on all PA agents (on accounts that have it)" and "this means that you need to have that cross account vault setup (which btw the services.video and maestros are also starting to use)". Relayed by cl-1.pa; his words are also quoted in its scheduled task.
 
 - **Vault:** pa-shared, on dev.send.sgraph.ai, made by cl-1.maestro.
-  - Layout: reports/<account>/<date>.pdf (each PA's daily report at 08:00 UTC, in cl-8's format) and attention/<account>.json (pa.attention/0.2).
+  - Layout (Dinis, 14:34Z, correcting the first plan): a vault app, i.e. index.html, js, attention/<account>.json (pa.attention/0.2) and markdown. No PDFs in the vault: each PA builds its PDF programmatically in its own area.
   - Its vault id and key are only in the sealed files.
 - **Sealed files**, in sealed/ next to this note:
 
