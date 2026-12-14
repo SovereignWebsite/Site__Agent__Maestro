@@ -1,4 +1,5 @@
 name: Observatory
+# Allowed by Dinis Cruz, 14 Dec 2026 00:30:20 UTC, in cl-1.observatory's session (event d90019c2): "yes, push the daily workflow".
 # The Agent Observatory's daily delta run (maestro.agents.sovereignweb.site/observatory/): list the organisations'
 # public repositories, read the heads of those that were pushed, fetch only the changed ones (blobless), append their
 # new commits to the log, re-read only the identity documents that changed, rebuild the page data, then commit the
