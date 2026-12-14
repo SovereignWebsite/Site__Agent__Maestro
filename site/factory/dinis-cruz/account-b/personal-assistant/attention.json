@@ -2,7 +2,7 @@
   "schema": "pa.attention/0.2",
   "owner": "Dinis Cruz",
   "by": "cl-2.pa@dinis (gen 1)",
-  "updated": "2026-12-14T21:15Z",
+  "updated": "2026-12-14T21:20Z",
   "source": "session list page 1 (100 newest of account B; older pages not read), titles and turn summaries as at 14 Dec; b.maestro gen 14's start prompt; account-b messages.md",
   "note": "Summaries are the agents' own words, not checked at source. Each line is typed in the linked session. Oldest first.",
   "needs_dinis": [
@@ -223,15 +223,6 @@
       "source": "b.maestro message, 14 Dec"
     },
     {
-      "id": "pa2-25",
-      "since": "2026-12-14T20:47Z",
-      "agent": "cl-2.services.video-editor-1, via cl-2.router",
-      "session": "https://claude.ai/code/session_01Kw9UwAxgHcs8mBcncxoLiQ",
-      "line": "Answer its second question in that session: should it force-push dev to remove the model name from the co-author line of its key commit bbda665, or leave it?",
-      "why": "Rewriting history on a shared branch needs your word. Open since about 20:47 UTC. Same session as the token yes already on your list (pa2-23).",
-      "source": "cl-2.router wake 21:09, 14 Dec"
-    },
-    {
       "id": "pa2-26",
       "since": "2026-12-14T21:09Z",
       "agent": "cl-2.services.video-editor-2 (advance notice), via cl-2.router",
@@ -273,6 +264,18 @@
       "when": "briefing within the next couple of days",
       "data": "a private SGit vault shared by the pa agents and the accountant agents; no figures or account details in this repository",
       "state": "not started: vault and read access need b.maestro and the accountant; no connector used (R16)"
+    }
+  ],
+  "resolved_without_dinis": [
+    {
+      "id": "pa2-25",
+      "since": "2026-12-14T20:47Z",
+      "agent": "cl-2.services.video-editor-1, via cl-2.router",
+      "session": "https://claude.ai/code/session_01Kw9UwAxgHcs8mBcncxoLiQ",
+      "line": "Answer its second question in that session: should it force-push dev to remove the model name from the co-author line of its key commit bbda665, or leave it?",
+      "why": "Rewriting history on a shared branch needs your word. Open since about 20:47 UTC. Same session as the token yes already on your list (pa2-23).",
+      "source": "cl-2.router wake 21:09, 14 Dec",
+      "resolved": "b.maestro gen 14 answered it (14 Dec ~21:10 UTC): no force-push, fix forward. Not an answer from Dinis; he can overrule it in editor-1's session."
     }
   ]
 }
