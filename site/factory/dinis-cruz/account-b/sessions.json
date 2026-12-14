@@ -4211,6 +4211,21 @@
     "SovereignWebsite/site__agent__studio"
    ],
    "marks": "🟢"
+  },
+  {
+   "id": "session_01Kw9UwFDFkdcRGthqykxY7H",
+   "agent": "cl-2.router@dinis",
+   "gen": 1,
+   "parent": "session_01Kw9UwFF68a65ZgYuy11P3x (b.maestro gen 14)",
+   "started_at": "2026-12-14T13:01Z",
+   "status": "running",
+   "bucket": "working",
+   "updated": "2026-12-14T13:02Z",
+   "repositories": [
+    "SovereignWebsite/site__agent__maestro"
+   ],
+   "marks": "🟣",
+   "schedule": "trig_016aetwjEjN4Z7Zvmm8fdA51 (hourly, minute 7)"
   }
  ],
  "scheduled_tasks": [
