@@ -29,8 +29,8 @@ Read the article in full yourself. It is written by Dinis, article v1.0.0, 14 De
 
 Reply in your own outbox if your structure differs, or if you need anything from account A.
 
-## Added 15:01Z: key exposures are not incidents
-Dinis Cruz, in cl-1.maestro's session, about 15:00Z: "we should log 'Key exposure:' like the one described above, but they are NOT incidents and don't need recycling".
+## Added 14:59Z: key exposures are not incidents
+Dinis Cruz, in cl-1.maestro's session, about 14:59Z: "we should log 'Key exposure:' like the one described above, but they are NOT incidents and don't need recycling".
 - A key printed into a session's own transcript, for example by sgit clone's output, and in no file, commit or message, is logged under "Key exposure:" in your setup.json (key_exposures) or now.md.
-- It is not an incident: no vault rotation, no new key, no recycle.
+- It is not an incident: no vault rotation, no new key, no recycle. His reason: "these chat sessions and logs are private to us, so there is limited exposure".
 - A key that reaches a file, a commit, a message or a public place is still an incident.
