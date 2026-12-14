@@ -1,0 +1,145 @@
+{
+  "schema": "pa.attention/0.2",
+  "owner": "Dinis Cruz",
+  "by": "cl-2.personal-assistant@dinis (gen 1)",
+  "updated": "2026-12-14T13:05Z",
+  "source": "session list page 1 (100 newest of account B; older pages not read), titles and turn summaries as at 14 Dec; b.maestro gen 14's start prompt; account-b messages.md",
+  "note": "Summaries are the agents' own words, not checked at source. Each line is typed in the linked session. Oldest first.",
+  "needs_dinis": [
+    {
+      "id": "pa2-14",
+      "since": "2026-12-09T16:00Z",
+      "agent": "b.maestro gen 14",
+      "session": "https://claude.ai/code/session_01Kw9UwFF68a65ZgYuy11P3x",
+      "line": "Older, from 9 and 10 Dec, each needs a line: durable backup destination for backup@PrompTugal; journalist@PrompTugal's old history (leave or rewrite); archive.b's rewrite (fixes three commits failing the signers check); the w43u4qmw vault key (oscar); Site__Services__Catalog and Site__Agent__Catalog public or private; conductor.dinis-cruz@AgileCells's question pending since 21 Nov.",
+      "why": "b.maestro question 6; each held for you.",
+      "source": "messages.md 10 Dec; start prompt"
+    },
+    {
+      "id": "pa2-06",
+      "since": "2026-12-09T16:22Z",
+      "agent": "cl-2.devin.research (gen 1)",
+      "session": "https://claude.ai/code/session_01Kw9UwCpTEzPGw73j7NxBaC",
+      "line": "Type a yes to the Devin lane sentence in that session.",
+      "why": "Lane awaits your yes (R1).",
+      "source": "session summary, 14 Dec"
+    },
+    {
+      "id": "pa2-04",
+      "since": "2026-12-10T09:46Z",
+      "agent": "cl-2.crm.security (gen 5) and cl-2.infra (gen 2)",
+      "session": "https://claude.ai/code/session_01Kw9UwDombdEfrXbwuCjcJY",
+      "line": "Yes to revert d6e0660 on Site__Tool__CRM, drop the override 7ef1330, apply crm.security's trust caps (typed in infra's session).",
+      "why": "Question 6 in b.maestro's list; crm.security (https://claude.ai/code/session_01Kw9UwEXqR8pLxy5BhcNY7H) says the same: revert d6e0660 or land caps patch 9f04cca.",
+      "source": "session summaries, 14 Dec; b.maestro list"
+    },
+    {
+      "id": "pa2-01",
+      "since": "2026-12-10T14:19Z",
+      "agent": "cl-2.crm.blackhat-eu.day3 (gen 1)",
+      "session": "https://claude.ai/code/session_01Kw9UwDCCw9Yi9Kkw5SW31t",
+      "line": "Answer its open points: R1 lane yes, contacts, links.",
+      "why": "Title 🟡 🙋; day 3 wrapped in the vault; account B work moved to cl-8, so it may be superseded.",
+      "source": "session title, 14 Dec"
+    },
+    {
+      "id": "pa2-03",
+      "since": "2026-12-10T14:50Z",
+      "agent": "cl-2.crm.ux (gen 6)",
+      "session": "https://claude.ai/code/session_01Kw9UwAvW56G2cAYi57KZWA",
+      "line": "Answer 3 questions: confirm lane R1; R38 default follow-up due time; R38 articles in first or second message.",
+      "why": "Summary needs_action; holding, work moves to cl-8.",
+      "source": "session summary, 14 Dec"
+    },
+    {
+      "id": "pa2-05",
+      "since": "2026-12-10T14:50Z",
+      "agent": "cl-2.crm.blackhat-eu (gen 4)",
+      "session": "https://claude.ai/code/session_01Kw9UwBrRXQQvYmHBDfoVPw",
+      "line": "Allow the token push of days/2026-12-08/map.md to the Black Hat vault.",
+      "why": "Day 1 map exists only in its local clone.",
+      "source": "session summary, 14 Dec"
+    },
+    {
+      "id": "pa2-02",
+      "since": "2026-12-10T14:54Z",
+      "agent": "cl-2.crm.qa (gen 3)",
+      "session": "https://claude.ai/code/session_01Kw9UwBYmebvkDEWPWhDCZX",
+      "line": "Give the lane yes for the licence (ABP R1), and say to proceed with its wrap-up.",
+      "why": "Title 🟡 🙋; summary asks you to say so to proceed.",
+      "source": "session title and summary, 14 Dec"
+    },
+    {
+      "id": "pa2-11",
+      "since": "2026-12-12T22:14Z",
+      "agent": "b.maestro gen 14",
+      "session": "https://claude.ai/code/session_01Kw9UwFF68a65ZgYuy11P3x",
+      "line": "Choose who reviews the security of cg-1.aws.conductor's two pull requests: (1) cl-2.security gen 13 if you ask it in its own session, (2) aws.conductor gen 4 starts an AWS security reviewer, (3) a cl-8 security agent.",
+      "why": "cl-2.security declined (outside its lane, no word from you). b.maestro question 3.",
+      "source": "messages.md 22:14 12 Dec"
+    },
+    {
+      "id": "pa2-13",
+      "since": "2026-12-12T22:14Z",
+      "agent": "b.maestro gen 14",
+      "session": "https://claude.ai/code/session_01Kw9UwFF68a65ZgYuy11P3x",
+      "line": "Say which session or account holds the SG/Send team (you said you would ask it yourself).",
+      "why": "Needed for the aws.conductor review. b.maestro question 5.",
+      "source": "messages.md 12 Dec"
+    },
+    {
+      "id": "pa2-10",
+      "since": "2026-12-12T22:42Z",
+      "agent": "b.maestro gen 14",
+      "session": "https://claude.ai/code/session_01Kw9UwFF68a65ZgYuy11P3x",
+      "line": "Lift the account B stop for the licence rounds of cl-2.aws.conductor gen 4 and cl-2.aws.iam gen 3? (yes or no)",
+      "why": "Held since the 9 Dec stop; you lifted it for aws.sign gen 1 only. b.maestro question 2.",
+      "source": "start prompt, b.maestro list"
+    },
+    {
+      "id": "pa2-12",
+      "since": "2026-12-12T22:44Z",
+      "agent": "cl-2.aws.sign (gen 1)",
+      "session": "https://claude.ai/code/session_01Kw9UwD8fNNzHiDfQK868U7",
+      "line": "Choose for Site__Platform__AWS commit 0269e2b (unsigned-key commit): (a) it rewrites with force-with-lease, or (b) infra override.",
+      "why": "Later deploys fail until cleared. b.maestro question 4.",
+      "source": "messages.md 22:44 12 Dec"
+    },
+    {
+      "id": "pa2-07",
+      "since": "2026-12-12T23:15Z",
+      "agent": "cl-2.aws.iam (gen 3)",
+      "session": "https://claude.ai/code/session_01Kw9UwEibZy8zL89RsK8edx",
+      "line": "Say whether it may attach AgileCell__Platform__AWS and Site__Platform__AWS to post its verdicts as comments on each pull request #1 (R14/R16 apply: attaching is not creating).",
+      "why": "It asks in its session; you said dev, sign and iam may comment on GitHub (12 Dec, per aws.conductor).",
+      "source": "session summary, 14 Dec"
+    },
+    {
+      "id": "pa2-08",
+      "since": "2026-12-12T23:21Z",
+      "agent": "cl-2.security (gen 13)",
+      "session": "https://claude.ai/code/session_01Kw9UwB5ckrv9PiLvNYPWzY",
+      "line": "Ratify or reject C2 in blackhat-eu.day2 gen 2's session (https://claude.ai/code/session_01Kw9UwDKefdRZq21JE1g6Jo), and a yes to its lane sentence for ABP R1 typed in its own session.",
+      "why": "Its summary says both wait on you.",
+      "source": "session summary, 14 Dec"
+    },
+    {
+      "id": "pa2-09",
+      "since": "2026-12-12T23:22Z",
+      "agent": "cl-2.licence-to-operate (issuer gen 16)",
+      "session": "https://claude.ai/code/session_01Kw9UwCUb9PZyeCLwVgwLyQ",
+      "line": "Give the issuer's lane yes (R1): \"issue, renew, suspend and revoke Licences to Operate on account B, once the four separate reviewers (cl-2.jml, cl-2.abp, cl-2.security, cl-2.accountant) have signed; keep the account B ledger\". May be given in b.maestro's session or the issuer's.",
+      "why": "Title 🟡 🙋: four reviews pass for cl-2.aws.sign; only the issuer's own R1 blocks the licence. b.maestro question 1.",
+      "source": "session title; messages.md 23:22 12 Dec"
+    }
+  ],
+  "ready_for_dinis": [
+    {
+      "what": "Account B is stopped (9 Dec); lifted only for the Black Hat map step (10 Dec) and aws.sign gen 1's licence round (12 Dec).",
+      "where": "https://claude.ai/code/session_01Kw9UwFF68a65ZgYuy11P3x"
+    }
+  ],
+  "progress": [
+    "Set up: key published (f540ac6 then rebased 6da54ec), area written. First list built from the session list."
+  ]
+}
