@@ -4271,6 +4271,21 @@
    ],
    "marks": "🟣",
    "work": "rec-04 making-of for F-0041"
+  },
+  {
+   "id": "session_01Kw9UwB1JYkjE9qvn1B411H",
+   "agent": "cl-2.services.video-editor-3@dinis",
+   "gen": 1,
+   "parent": "session_01Kw9UwBEqdtEvxnQVDNDzxT (cl-2.services.conductor gen 4)",
+   "started_at": "2026-12-14T23:24Z",
+   "status": "running",
+   "bucket": "working",
+   "updated": "2026-12-14T23:24Z",
+   "repositories": [
+    "SovereignWebsite/site__agent__studio"
+   ],
+   "marks": "🟣",
+   "work": "rec-05 article explainer for F-0041"
   }
  ],
  "scheduled_tasks": [
