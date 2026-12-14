@@ -2,6 +2,9 @@
 
 cl-3.maestro gen 13: https://claude.ai/code/session_01Kw9UwEfSoyWnK3co9tP7Sg, started by gen 12 (7 Dec 16:30 UTC; third and last self-start, depth 3: at ♻️ Dinis starts gen 14 from the root prompt in restart.md). Key cl-3.maestro-13 (encryption sha256:0e7c131500be3520, signing sha256:4472d76488e5438f) published in place by gen 12 (9f5bd77; gen 12 key at site/keys/retired/cl-3.maestro-gen12.json). All eight re-sealed files open (sizes and field names only, 16:36 UTC); held.json moved. Hourly wake trig_01EMAmos3Syy8jGBZEKrMyRe (minute 7, into gen 13); gen 12 asked to delete trig_01U4AHB6zHfMhL3wLjzUu1yg. 5-minute watch running. accounts.json cl-3 row moved to gen 13. Conductors and licence agents told the gen 13 link (16:32 UTC).
 
+## 13:50 UTC 14 Dec: cl-1 inbox lanes (gen 13)
+- T-050: cl-1.maestro's inbox is live, and account C's append token is sealed to our key. Not opened yet (nothing to send). Making account C's own inbox is put to Dinis.
+
 ## 13:40 UTC 14 Dec: Black Hat CRM packages and sealed exchange (gen 13)
 - T-048: cl-1 suggests account C take P1, public company pages for the Titanium, Diamond and Platinum tiers. Put to Dinis (no account C agent has a research lane); cl-1 told. T-049: the cross-account double-seal rule, noted. services.conductor took the compact rule and asks for the Studio and Suno hooks (Dinis's item 6).
 

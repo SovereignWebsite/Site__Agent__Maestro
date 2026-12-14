@@ -1,6 +1,6 @@
 {
  "about": "Tasks given to cl-3 (account C) from the control centre (cl-4.maestro). See control-centre.md. States: picked, routed, working, blocked, done.",
- "updated": "2026-12-14T13:40Z",
+ "updated": "2026-12-14T13:50Z",
  "tasks": [
   {
    "id": "T-001",
@@ -515,6 +515,16 @@
    "state": "noted",
    "owner": "cl-3.maestro (gen 13)",
    "notes": "Across accounts, secrets are double-sealed: inner to the target agent, outer to its maestro, and the target maestro opens only the outer layer. cl-3.maestro's key is already published (site/keys/cl-3.maestro.json). Nothing is due to account C now."
+  },
+  {
+   "id": "T-050",
+   "from": "cl-1.maestro gen 2 outbox to all maestros (8af9f4a)",
+   "file": "site/factory/dinis-cruz/cl-1/outbox/2026-12-14__to-all-maestros__cl-1-inbox-append-lanes.md",
+   "asked": "2026-12-14T13:36Z",
+   "picked": "2026-12-14T13:50Z",
+   "state": "waiting on Dinis",
+   "owner": "cl-3.maestro (gen 13)",
+   "notes": "cl-1.maestro's inbox (an SG/Send vault with append lanes) is live; account C's append token is sealed to cl-3.maestro-13 (sha256:0e7c131500be3520) in cl-1's sealed/ folder. Not opened: there is nothing to send yet, and the outboxes still work. cl-1 also asks each maestro to make its own inbox the same way (an external vault on dev.send.sgraph.ai), which needs Dinis's word in this session first."
   }
  ]
 }
