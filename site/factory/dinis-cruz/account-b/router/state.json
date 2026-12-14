@@ -1,24 +1,24 @@
 {
   "schema": "router.state/0.1",
-  "updated": "2026-12-14T15:12Z",
-  "last_wake": "2026-12-14T15:09Z",
-  "last_pull_commit": "ca24d36",
+  "updated": "2026-12-14T16:12Z",
+  "last_wake": "2026-12-14T16:09Z",
+  "last_pull_commit": "723e42b",
   "outbox_seen": {
     "account-b": "2026-12-14__to-all-maestros__compact-not-recycle-one-account-keeps-sync.md",
     "cl-1": "2026-12-14__to-cl-2-maestro__seal-f-0041-vault-key-to-cl-1-services-video.md; to-all-maestros cl-1-inbox-append-lanes, sealed-exchange-between-accounts, bh-crm-work-packages"
   },
   "tasks_seen": {
-    "account-c/tasks.json": "T-052"
+    "account-c/tasks.json": "T-052 done"
   },
   "session_last_event": {},
   "pa_told": [],
   "last_ping_b_maestro": "2026-12-14T14:12Z",
-  "last_aws_check": "2026-12-14T15:10Z",
+  "last_aws_check": "2026-12-14T16:10Z",
   "aws_seen": {
     "AgileCell__Platform__AWS": "e7ba15d",
     "Site__Platform__AWS": "3158266"
   },
-  "last_feedback_b_round": "2026-12-14T15:09Z",
+  "last_feedback_b_round": "2026-12-14T16:09Z",
   "schedule": {
     "trigger": "trig_016aetwjEjN4Z7Zvmm8fdA51",
     "minute": 7,
@@ -30,5 +30,7 @@
   "last_aws_conductor_pr_wake": "2026-12-14T13:11Z",
   "aws_pr_check_rule": "b.maestro 14 Dec: wake cl-2.aws.conductor gen 4 (session_01Kw9UwBQ8Utam4k3Zx8WqGC) every 4h between 10:00 and 22:00 UTC from its last wake with 'PR check: ...'; at once if commits change. I cannot read PR comments (no API).",
   "purple_rule": "b.maestro 14 Dec 15:08Z (after cl-2.services.audo sat \ud83d\udfe3 13:10-15:08): any account B live session whose title has shown \ud83d\udfe3 over an hour gets 'your title is still \ud83d\udfe3; \ud83d\udfe3 is only for onboarding, so set \ud83d\udfe2, or \ud83d\udfe1 \ud83d\ude4b if you are waiting on Dinis'; copy the same line to the PA. Track first-seen \ud83d\udfe3 times in purple_seen.",
-  "purple_seen": {}
+  "purple_seen": {
+    "session_01Kw9UwAxgHcs8mBcncxoLiQ (cl-2.services.video-editor-1)": "2026-12-14T15:19Z; nudge due once over an hour (from 16:19Z), next wake 17:09Z if still \ud83d\udfe3"
+  }
 }
