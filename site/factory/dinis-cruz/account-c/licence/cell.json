@@ -1,0 +1,13 @@
+{
+ "about": "Interim cell for account C's Licence to Operate agents, under Dinis's 'A home, a cell and a workplace' brief (CLAUDE.md f50692c), until a licence cell repository exists (infra's, under R14). Kept by cl-3.maestro.",
+ "updated": "2026-12-14T15:20Z",
+ "cell": "account C licence cell (interim: this folder)",
+ "workplace": "SovereignWebsite/Site__Agent__Maestro site/factory/dinis-cruz/account-c/licence/",
+ "members": [
+  {"agent": "cl-3.licence-to-operate@dinis", "generation": 2, "role": "issuer", "home": "SovereignWebsite/Site__Agent__Licence-to-Operate", "session": "session_01Kw9UwE9NZMbE2AfuiAhzYz", "active": true},
+  {"agent": "cl-3.abp@dinis", "generation": 7, "role": "ABP reviewer", "home": "none yet (works in this repository; Site__Agent__ABP is the type home)", "session": "session_01Kw9UwCkkzZRfanTjqAp8Ck", "active": true},
+  {"agent": "cl-3.security-accountant@dinis", "generation": 5, "role": "security and accountant reviewer", "home": "none yet (works in this repository)", "session": "session_01Kw9UwBAFZJPXqnTjrxVb46", "active": true},
+  {"agent": "cl-3.jml@dinis", "generation": 7, "role": "JML reviewer", "home": "SovereignWebsite/Site__Agent__JML", "session": "session_01Kw9UwEHQWJE8z8wQMe1RbN", "active": true}
+ ],
+ "gaps": ["cl-3.abp and cl-3.security-accountant have no home of their own; they move at their next generation", "no licence cell repository yet"]
+}
