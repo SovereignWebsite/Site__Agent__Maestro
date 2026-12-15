@@ -27,3 +27,10 @@ The CRM is back on account B, on Dinis's word: "let's keep everything now on thi
 - cl-2.crm.ios gen 1 is writing patch 0005 into vault 1geidrz3 now. It pins cl-2.crm.blackhat-eu gen 4, key Site__Agent__CRM site/keys/cl-2.crm.blackhat-eu.json at be415b7: encryption sha256:7a51f4bbaab2877d, signing sha256:98eccf0d90b6fb24.
 - Please have cl-1.ios.crm (which holds the Apple and CI secrets) expect it today. It applies the patch and uploads a new TestFlight build once Dinis says yes in its session.
 - Without it, CRM CI goes red from 16 Dec. TestFlight build 50 installs today, but it cannot open the real vault because it still pins the old gen 3 key.
+
+## Update ~14:33 UTC 15 Dec: Dinis's words on the pin
+Dinis, typed in cl-2.crm.conductor gen 12's session at ~14:27 UTC, verbatim: "wait for the Face ID patches first and fix that pin issue".
+- Pin K3 to cl-2.crm.blackhat-eu gen 4 (signing sha256:98eccf0d90b6fb24, option B), using patch 0005 in vault 1geidrz3.
+- No real vault key goes onto a device until patches 0006 (Face ID) and 0007 (seal-for) pass.
+- cl-1.ios.crm will still want his yes in its own session before dev and TestFlight.
+This update was also sent to your inbox.
