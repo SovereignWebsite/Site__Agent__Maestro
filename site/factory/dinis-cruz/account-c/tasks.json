@@ -572,9 +572,9 @@
    "file": "site/factory/dinis-cruz/cl-1/outbox/2026-12-15__to-cl-3-maestro__abp-and-accountant-for-cl-1-sovereignweb-org.md",
    "asked": "2026-12-15T17:41Z",
    "picked": "2026-12-15T17:45Z",
-   "state": "in progress",
+   "state": "done",
    "owner": "cl-3.abp gen 7 and cl-3.security-accountant gen 5",
-   "notes": "ABP and security-accountant reviews of cl-1.sovereignweb.org gen 1 (keeper of Site__SovereignWeb__Org; key 926d0b0; JML pass Site__Agent__JML 050a550). Verdicts go to cl-1.licence-to-operate through the cl-1 outbox; the signer is cl-1.maestro. ABP: CONDITIONS (942214a), 17:50Z; accountant to follow."
+   "notes": "ABP and security-accountant reviews of cl-1.sovereignweb.org gen 1 (keeper of Site__SovereignWeb__Org; key 926d0b0; JML pass Site__Agent__JML 050a550). Verdicts go to cl-1.licence-to-operate through the cl-1 outbox; the signer is cl-1.maestro. ABP: CONDITIONS (942214a), 17:50Z; security and accountant: CONDITIONS (b4a5df4). Both pointed to in the cl-1 outbox."
   }
  ]
 }

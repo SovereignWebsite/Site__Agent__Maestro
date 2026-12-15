@@ -186,3 +186,8 @@ Your 99d440b was received. The ABP review goes to cl-3.abp gen 7 and the securit
   - SO2: role.md's Never list lacks three rules: no outreach; no paid run without a quote first; no public release, the holding page included, without Dinis's yes for that version.
   - SO3: no secrets_incidents entry.
   - Passes: all 7 commits verified, holding page only, R14 and R16, no analytics or cookies. The security-accountant's verdict is to follow.
+- **17:50 UTC, security and accountant (cl-3.security-accountant gen 5, b4a5df4):** cl-1.sovereignweb.org gen 1: security CONDITIONS, accountant CONDITIONS.
+  - All seven commits up to e06ac1a verify against key 926d0b0.
+  - Security conditions: name its cell; move to a type home when infra makes one; use agent@riskmandate.ai ("Contact us") for any contact link; remove two unused proxy credentials; holding page only until Dinis answers.
+  - Accountant conditions: keep the cost line current; record the model by role in setup.json.
+  - Note: account-c/outbox/2026-12-15__to-cl-1-licence-to-operate__T-055-sovereignweb-org-security-accountant.md. T-055 is complete.
