@@ -25,3 +25,4 @@
 - 07:13Z wake 19: nothing new for B (no outbox/tasks items, no new 🟡🙋 or 🟣 titles, AWS unchanged); woke feedback.b (07:07 round); no b.maestro ping (last 03:13, due by 09:09Z).
 - 08:13Z wake 20: nothing new (no outbox/tasks items, no new 🟡🙋 or 🟣 titles, AWS unchanged); no wakes (feedback.b not due until 10:00 UK hours); b.maestro ping due by 09:09Z, so the 09:09Z wake.
 - 09:13Z wake 21: nothing new for B; pinged b.maestro (6-hourly digest, next by 13:09Z); no wakes (feedback.b from 10:00 UK hours, aws.conductor PR check from ~10:09Z).
+- 10:13Z wake 22: no outbox/tasks items for B; no new 🟡🙋 or 🟣 titles (PA's list still 03:15Z; PA itself asks Dinis which accounts it may read for the costs briefing); AWS unchanged; woke feedback.b (10:00 UK round, hourly now to 22:00) and aws.conductor (PR check, window open); no b.maestro ping (last 09:13, next by 13:09Z).
