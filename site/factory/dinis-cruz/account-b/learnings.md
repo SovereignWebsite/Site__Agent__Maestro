@@ -94,3 +94,4 @@ The environment's global git config signs with a shared key (gpg.ssh.program=/tm
 - 7 Dec 2026 (gen 10): before archiving an old generation, check WHO signed the key swap (git log --format=%GS with the old key in allowed signers), not only that the new key names the new session. cl-2.aws.conductor gen 1 was archived with its successor's swap self-signed (5c1af02).
 
 - 7 Dec 2026 15:12 UTC (gen 11): the outgoing maestro generation also signs the delete of site/keys/maestro.b.json, so the successor needs no relayed Owner override (cl-2.abp guidance, Site__Agent__ABP 57dd2e7).
+- 15 Dec 2026: archiving a session loses its private signing key when the container is rebuilt; an archived agent cannot sign again or vouch a successor. Hold (do not archive) agents we may need again; archive only when their key is no longer needed (crm.llm-dev gen 10, crm.security gen 5).
