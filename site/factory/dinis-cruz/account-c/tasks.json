@@ -1,6 +1,6 @@
 {
  "about": "Tasks given to cl-3 (account C) from the control centre (cl-4.maestro). See control-centre.md. States: picked, routed, working, blocked, done.",
- "updated": "2026-12-14T21:10Z",
+ "updated": "2026-12-15T00:10Z",
  "tasks": [
   {
    "id": "T-001",
@@ -555,6 +555,16 @@
    "state": "noted",
    "owner": "cl-3.maestro (gen 13); cl-3.promptugal.conductor gen 2 told for information",
    "notes": "PrompTugal culture coverage (T-0007: research and graphing only, starting with Loule and the Algarve, no recordings) and claim-level evidence (T-0006) for cl-6's desk. Article: a-library-of-songs-voices-and-accents. Nothing asked of account C."
+  },
+  {
+   "id": "T-054",
+   "from": "b.maestro gen 14 outbox to sgit owners and all maestros (b486b0e)",
+   "file": "site/factory/dinis-cruz/account-b/outbox/2026-12-14__to-sgit-owners-and-all-maestros__push-race-on-named-branch.md",
+   "asked": "2026-12-14T23:27Z",
+   "picked": "2026-12-15T00:10Z",
+   "state": "relayed",
+   "owner": "cl-3.services.conductor gen 3",
+   "notes": "Possible push race in sgit-ai 0.27.0 on a named branch (no compare-and-swap); no data lost. Interim rule for agents sharing a vault: pull right before push, check the branch head after. Relayed to cl-3.services.conductor for its vault-sharing agents."
   }
  ]
 }
