@@ -73,13 +73,13 @@
    "gen": 2,
    "parent": "session_01Kw9UwF5ZdrLLGP8LbvgGTY (cl-2.crm.conductor gen 2)",
    "started_at": "2026-12-07T23:15Z",
-   "status": "running",
-   "bucket": "working",
-   "updated": "2026-12-07T23:17Z",
+   "status": "archived",
+   "bucket": "completed",
+   "updated": "2026-12-15T15:48Z",
    "repositories": [
     "SovereignWebsite/site__agent__crm"
    ],
-   "marks": "🟣"
+   "marks": "⚫"
   },
   {
    "id": "session_01Kw9UwDtTsCcARGybQyS4sD",
@@ -3135,10 +3135,10 @@
    "gen": 2,
    "parent": "session_01Kw9UwEKr6iCbSeUVJB2ouN (cl-2.crm.conductor gen 5)",
    "started_at": "2026-12-08T21:09Z",
-   "status": "running",
-   "bucket": "working",
-   "updated": "2026-12-08T21:10Z",
-   "marks": "🟣",
+   "status": "archived",
+   "bucket": "completed",
+   "updated": "2026-12-15T15:48Z",
+   "marks": "⚫",
    "notes": "Black Hat cell"
   },
   {
@@ -3188,14 +3188,14 @@
    "gen": 1,
    "parent": "session_01Kw9UwEKr6iCbSeUVJB2ouN (cl-2.crm.conductor gen 5)",
    "started_at": "2026-12-08T21:17Z",
-   "status": "running",
-   "bucket": "working",
-   "updated": "2026-12-08T21:17Z",
+   "status": "archived",
+   "bucket": "completed",
+   "updated": "2026-12-15T15:48Z",
    "repositories": [
     "SovereignWebsite/site__agent__sherpa",
     "SovereignWebsite/agilecell__event__blackhat-eu-2026"
    ],
-   "marks": "🟣",
+   "marks": "⚫",
    "notes": "Black Hat cell"
   },
   {
@@ -3357,13 +3357,13 @@
    "gen": 2,
    "parent": "session_01Kw9UwDMtbyRcio35ZHDN35 (cl-2.crm.conductor gen 6)",
    "started_at": "2026-12-08T21:42Z",
-   "status": "running",
-   "bucket": "working",
-   "updated": "2026-12-08T21:56Z",
+   "status": "archived",
+   "bucket": "completed",
+   "updated": "2026-12-15T15:48Z",
    "repositories": [
     "SovereignWebsite/site__agent__outreach"
    ],
-   "marks": "🟡 🙋"
+   "marks": "⚫"
   },
   {
    "id": "session_01Kw9UwFixvCJciTjbjwGry3",
@@ -3505,13 +3505,13 @@
    "gen": 2,
    "parent": "session_01Kw9UwFYzeLGiifmbmoK7kV (cl-2.crm.conductor gen 7)",
    "started_at": "2026-12-08T23:54Z",
-   "status": "running",
-   "bucket": "working",
-   "updated": "2026-12-09T00:04Z",
+   "status": "archived",
+   "bucket": "completed",
+   "updated": "2026-12-15T15:48Z",
    "repositories": [
     "SovereignWebsite/Site__Agent__Conductor"
    ],
-   "marks": "🟢"
+   "marks": "⚫"
   },
   {
    "id": "session_01Kw9UwBsmeerBViYWycS3aT",
@@ -3609,15 +3609,15 @@
    "gen": 1,
    "parent": "session_01Kw9UwBsmeerBViYWycS3aT (cl-2.crm.conductor gen 8)",
    "started_at": "2026-12-09T09:10Z",
-   "status": "running",
-   "bucket": "working",
-   "updated": "2026-12-09T09:10Z",
+   "status": "archived",
+   "bucket": "completed",
+   "updated": "2026-12-15T15:48Z",
    "repositories": [
     "SovereignWebsite/site__agent__dev-ios",
     "SovereignWebsite/agilecell__event__blackhat-eu-2026",
     "SovereignWebsite/site__tool__crm"
    ],
-   "marks": "🟣",
+   "marks": "⚫",
    "notes": "Black Hat cell; at Dinis's word 09:08 9 Dec in b.maestro's session; prompt Conductor 4547a69; quote 10 to 30 USD onboarding and first plan"
   },
   {
