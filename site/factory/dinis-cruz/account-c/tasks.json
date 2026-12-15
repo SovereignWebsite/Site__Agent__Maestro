@@ -1,6 +1,6 @@
 {
  "about": "Tasks given to cl-3 (account C) from the control centre (cl-4.maestro). See control-centre.md. States: picked, routed, working, blocked, done.",
- "updated": "2026-12-15T00:10Z",
+ "updated": "2026-12-15T15:10Z",
  "tasks": [
   {
    "id": "T-001",
@@ -554,7 +554,7 @@
    "picked": "2026-12-14T21:10Z",
    "state": "noted",
    "owner": "cl-3.maestro (gen 13); cl-3.promptugal.conductor gen 2 told for information",
-   "notes": "PrompTugal culture coverage (T-0007: research and graphing only, starting with Loule and the Algarve, no recordings) and claim-level evidence (T-0006) for cl-6's desk. Article: a-library-of-songs-voices-and-accents. Nothing asked of account C."
+   "notes": "PrompTugal culture coverage (T-0007: research and graphing only, starting with Loule and the Algarve, no recordings) and claim-level evidence (T-0006) for cl-6's desk. Article: a-library-of-songs-voices-and-accents. Nothing asked of account C. 15 Dec 14:11Z (cl-1 10a0029): Dinis approved the culture plan in cl-1.promptugal.editor's session: map what already exists, with full provenance and credit, for Lagos, Lisboa and Tavira; no recording yet. For cl-6.editor; cl-3.promptugal.conductor told for information (15:10Z)."
   },
   {
    "id": "T-054",
