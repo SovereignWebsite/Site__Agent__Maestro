@@ -9,7 +9,7 @@
  "session": "https://claude.ai/code/session_018yvwtPUhCvPshWMF2rHopF",
  "key": "/keys/cl-1.observatory.json",
  "status": "active",
- "updated": "2026-12-15T05:05Z",
+ "updated": "2026-12-15T12:08Z",
  "repositories": {
   "home": "SovereignWebsite/Site__Agent__Maestro (agent type: maestro family site; area site/factory/dinis-cruz/cl-1/observatory/)",
   "works_on": [
@@ -27,6 +27,6 @@
   "/.github/workflows/observatory.yml"
  ],
  "waiting_on": [
-  "cl-1.maestro (or Dinis): yes or no to a second daily schedule slot (04:23 and 16:23 UTC) as a fallback for GitHub's late or skipped schedules"
+  "cl-1.maestro: a second daily schedule slot (16:23 UTC) or a router nudge for a manual run when a day passes with none; GitHub ran 14 Dec's slot 17 hours late and had not run 15 Dec's by 12:05 UTC"
  ]
 }
