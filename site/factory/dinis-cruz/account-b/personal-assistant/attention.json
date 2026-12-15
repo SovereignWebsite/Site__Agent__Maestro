@@ -2,7 +2,7 @@
   "schema": "pa.attention/0.2",
   "owner": "Dinis Cruz",
   "by": "cl-2.pa@dinis (gen 1)",
-  "updated": "2026-12-15T01:15Z",
+  "updated": "2026-12-15T01:55Z",
   "source": "session list page 1 (100 newest of account B; older pages not read), titles and turn summaries as at 14 Dec; b.maestro gen 14's start prompt; account-b messages.md",
   "note": "Summaries are the agents' own words, not checked at source. Each line is typed in the linked session. Oldest first.",
   "needs_dinis": [
@@ -248,6 +248,15 @@
       "line": "In that session, share where the ChatGPT Blender work lives (share link, .blend files, renders, prompts or upload), say what can be shown, and say whether anyone named in it has agreed.",
       "why": "New at 01:04 UTC, title 🟡 🙋. It cannot start without the material and the consent answer (no private person named without consent).",
       "source": "cl-2.router wake 01:09, 15 Dec"
+    },
+    {
+      "id": "pa2-30",
+      "since": "2026-12-15T01:49Z",
+      "agent": "b.social, via b.maestro",
+      "session": "https://claude.ai/code/session_01Kw9UwF8CPq1t72KDUezjB7",
+      "line": "Morning of 15 Dec: type one go in b.social's session to cover all four scheduled posts (UTC): 09:30 rec-03, 11:00 F-0042 SAGRES, 12:00 rec-04, 13:00 rec-05.",
+      "why": "Each post needs your go in b.social's own session, plus the video agent's check. One message from you can cover all four. Your earlier go covered rec-02 only.",
+      "source": "b.maestro message, 15 Dec"
     }
   ],
   "ready_for_dinis": [
