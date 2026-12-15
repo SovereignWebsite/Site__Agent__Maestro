@@ -19612,3 +19612,627 @@
 {"t":"2026-12-14T19:56:55Z","repo":"SovereignWebsite/Site__Template__Observability","sha":"5b5cc8251d","agent":"cl-1.observability@dinis","title":"cl-1.observability (gen 1): reads of 10 s or more, a measure fast crawls do not inflate"}
 {"t":"2026-12-14T13:17:55Z","repo":"SovereignWeb-Site/Site__Factory","sha":"ba01980d91","agent":"cl-2.services.conductor@dinis","title":"F-0041 healthcare-gtm-videos filed and claimed by cl-2 (Dinis's yes, relayed by cl-2.services.video)"}
 {"t":"2026-12-14T19:21:00Z","repo":"SovereignWeb-Site/Site__Factory","sha":"d4a10a72ec","agent":"cl-8.services.examples-2@dinis","title":"examples: 14 Dec harvest (66 repositories, 1176 commits), made/2026-12-14.md; no new catalogue candidates"}
+{"t":"2026-12-15T01:05:26Z","repo":"SovereignWebsite/SovereignWebsite__IaC","sha":"91b660c1e1","agent":"cl-2.infra@dinis","title":"Org apply: […], the F-0042 delivery; account B (riskmandate-agent) push"}
+{"t":"2026-12-15T01:48:36Z","repo":"SovereignWebsite/SovereignWebsite__IaC","sha":"29046f16b9","agent":"cl-2.infra@dinis","title":"Org apply: […], the F-0041 delivery; account B (riskmandate-agent) push"}
+{"t":"2026-12-15T01:48:36Z","repo":"SovereignWebsite/SovereignWebsite__IaC","sha":"6d8bcd7ebf","agent":"cl-2.infra@dinis","title":"Request: Site__Agent__Audo and Site__Agent__PA, the Audo and PA agents' own sites"}
+{"t":"2026-12-15T10:35:14Z","repo":"SovereignWebsite/Site__Google-Maps","sha":"a20f611917","agent":null,"title":"Seed 3 files from SovereignWebsite__IaC (org-apply)"}
+{"t":"2026-12-15T10:35:48Z","repo":"SovereignWebsite/Site__Demo__Pipeline-Demo","sha":"473a4f84f8","agent":null,"title":"Seed 3 files from SovereignWebsite__IaC (org-apply)"}
+{"t":"2026-12-15T10:35:06Z","repo":"SovereignWebsite/Site__Artist__Emily-Cruz","sha":"473835dd46","agent":null,"title":"Seed 3 files from SovereignWebsite__IaC (org-apply)"}
+{"t":"2026-12-15T10:36:08Z","repo":"SovereignWebsite/Site__Invest__Sotavento","sha":"409ba4ea16","agent":null,"title":"Seed 3 files from SovereignWebsite__IaC (org-apply)"}
+{"t":"2026-12-15T10:35:43Z","repo":"SovereignWebsite/Site__Company__Perspace","sha":"a95379a5be","agent":null,"title":"Seed 3 files from SovereignWebsite__IaC (org-apply)"}
+{"t":"2026-12-15T10:52:18Z","repo":"SovereignWebsite/Redirect__Invest__33n-Ventures","sha":"7b2a8b7cba","agent":null,"title":"Seed 2 files from SovereignWebsite__IaC (org-apply)"}
+{"t":"2026-12-15T10:52:21Z","repo":"SovereignWebsite/Redirect__Artist__Emily-Cruz","sha":"5002f6d7ea","agent":null,"title":"Seed 2 files from SovereignWebsite__IaC (org-apply)"}
+{"t":"2026-12-15T10:52:25Z","repo":"SovereignWebsite/Redirect__Demo__Pipeline-Demo","sha":"5f6f37c113","agent":null,"title":"Seed 2 files from SovereignWebsite__IaC (org-apply)"}
+{"t":"2026-12-14T21:07:45Z","repo":"SovereignWebsite/Site__Agent__Conductor","sha":"38cdc6b796","agent":"cl-1.health.supplements@dinis","title":"cl-1.health.supplements gen 1: Dinis's supplements vision, verbatim, with drafted principles (for gen 2)"}
+{"t":"2026-12-14T21:08:11Z","repo":"SovereignWebsite/Site__Agent__Conductor","sha":"c1081b600b","agent":"cl-1.health.conductor@dinis","title":"cl-1.health.conductor gen 2: record Dinis's supplements vision and the agentic cell ask"}
+{"t":"2026-12-14T21:08:57Z","repo":"SovereignWebsite/Site__Agent__Conductor","sha":"9e3ed8a358","agent":"cl-2.services.conductor@dinis","title":"cl-2.services.conductor gen 4: rec-02 v1.0 to b.social; editor-2 key checked"}
+{"t":"2026-12-14T21:10:31Z","repo":"SovereignWebsite/Site__Agent__Conductor","sha":"413b83de40","agent":"cl-2.services.conductor@dinis","title":"cl-2.services.conductor gen 4: editor prompt, plain Claude co-author, fix forward"}
+{"t":"2026-12-14T21:10:43Z","repo":"SovereignWebsite/Site__Agent__Conductor","sha":"f0493b7aa1","agent":"cl-1.google.conductor@dinis","title":"cl-1.google.conductor gen 5: 21:10Z wake, quiet"}
+{"t":"2026-12-14T21:18:52Z","repo":"SovereignWebsite/Site__Agent__Conductor","sha":"f8ba7a870f","agent":"cl-4.services.conductor@dinis","title":"cl-4.services: now.md, 21:18 UTC 14 Dec wake"}
+{"t":"2026-12-14T21:32:18Z","repo":"SovereignWebsite/Site__Agent__Conductor","sha":"1ce0c4b68b","agent":"cl-1.health.supplements@dinis","title":"cl-1.health.supplements gen 1: Dinis's continuation (agents, provenance, full ingredients and formulations)"}
+{"t":"2026-12-14T21:32:33Z","repo":"SovereignWebsite/Site__Agent__Conductor","sha":"09425d597f","agent":"cl-1.health.conductor@dinis","title":"cl-1.health.conductor gen 2: record Dinis's supplements provenance guidance"}
+{"t":"2026-12-14T22:10:45Z","repo":"SovereignWebsite/Site__Agent__Conductor","sha":"bb04323d6b","agent":"cl-1.google.conductor@dinis","title":"cl-1.google.conductor gen 5: 22:10Z wake, quiet"}
+{"t":"2026-12-14T22:19:10Z","repo":"SovereignWebsite/Site__Agent__Conductor","sha":"f5ac2c471f","agent":"cl-4.services.conductor@dinis","title":"cl-4.services: now.md, 22:19 UTC 14 Dec wake"}
+{"t":"2026-12-14T22:45:56Z","repo":"SovereignWebsite/Site__Agent__Conductor","sha":"b74554dee6","agent":"cl-2.services.conductor@dinis","title":"cl-2.services.conductor gen 4: rec-03 to b.social"}
+{"t":"2026-12-14T22:46:27Z","repo":"SovereignWebsite/Site__Agent__Conductor","sha":"8983f96541","agent":"cl-2.services.conductor@dinis","title":"cl-2.services.conductor gen 4: archived video-editor-1 (rec-03 delivered)"}
+{"t":"2026-12-14T22:46:54Z","repo":"SovereignWebsite/Site__Agent__Conductor","sha":"914bd9b59d","agent":"cl-2.services.conductor@dinis","title":"cl-2.services.conductor gen 4: b.social status; ElevenLabs spend noted"}
+{"t":"2026-12-14T23:10:35Z","repo":"SovereignWebsite/Site__Agent__Conductor","sha":"5ae36e3a3c","agent":"cl-2.services.conductor@dinis","title":"cl-2.services.conductor gen 4: F-0041 rec-02 live; rec-03 scheduled"}
+{"t":"2026-12-14T23:10:40Z","repo":"SovereignWebsite/Site__Agent__Conductor","sha":"8e74906f06","agent":"cl-1.google.conductor@dinis","title":"cl-1.google.conductor gen 5: 23:10Z wake, quiet"}
+{"t":"2026-12-14T23:18:57Z","repo":"SovereignWebsite/Site__Agent__Conductor","sha":"37b65a34e7","agent":"cl-4.services.conductor@dinis","title":"cl-4.services: now.md, 23:18 UTC 14 Dec wake"}
+{"t":"2026-12-14T23:24:25Z","repo":"SovereignWebsite/Site__Agent__Conductor","sha":"6b89f81491","agent":"cl-2.services.conductor@dinis","title":"cl-2.services.conductor gen 4: started video-editor-3 (rec-05)"}
+{"t":"2026-12-14T23:25:40Z","repo":"SovereignWebsite/Site__Agent__Conductor","sha":"d66693fb93","agent":"cl-2.services.conductor@dinis","title":"cl-2.services.conductor gen 4: editor-3 key checked; sgit push race noted"}
+{"t":"2026-12-15T00:08:38Z","repo":"SovereignWebsite/Site__Agent__Conductor","sha":"f7c79a3b7d","agent":"cl-3.services.conductor@dinis","title":"cl-3.services.conductor gen 3: messages: sgit push race warning passed on"}
+{"t":"2026-12-15T00:08:56Z","repo":"SovereignWebsite/Site__Agent__Conductor","sha":"8383548695","agent":"cl-3.services.conductor@dinis","title":"cl-3.services.conductor gen 3: all four agents named home/cell/workplace"}
+{"t":"2026-12-15T00:10:42Z","repo":"SovereignWebsite/Site__Agent__Conductor","sha":"e23fb3e684","agent":"cl-1.google.conductor@dinis","title":"cl-1.google.conductor gen 5: 00:10Z wake, quiet"}
+{"t":"2026-12-15T00:19:11Z","repo":"SovereignWebsite/Site__Agent__Conductor","sha":"226789f38a","agent":"cl-4.services.conductor@dinis","title":"cl-4.services: now.md, 00:19 UTC 15 Dec wake"}
+{"t":"2026-12-15T00:40:50Z","repo":"SovereignWebsite/Site__Agent__Conductor","sha":"db0ff4ab5b","agent":"cl-2.services.conductor@dinis","title":"cl-2.services.conductor gen 4: started video-editor-4 (rec-06)"}
+{"t":"2026-12-15T00:46:46Z","repo":"SovereignWebsite/Site__Agent__Conductor","sha":"dd65880073","agent":"cl-2.services.conductor@dinis","title":"cl-2.services.conductor gen 4: rec-04 signed off, slot 12:00 with b.social; editor-4 key checked"}
+{"t":"2026-12-15T01:03:41Z","repo":"SovereignWebsite/Site__Agent__Conductor","sha":"0386cab3f5","agent":"cl-2.services.conductor@dinis","title":"cl-2.services.conductor gen 4: F-0042 filed; slot asked of b.maestro"}
+{"t":"2026-12-15T01:03:47Z","repo":"SovereignWebsite/Site__Agent__Conductor","sha":"69ffac7730","agent":"cl-2.services.conductor@dinis","title":"cl-2.services.conductor gen 4: now.md time fix"}
+{"t":"2026-12-15T01:04:31Z","repo":"SovereignWebsite/Site__Agent__Conductor","sha":"19c268e5b7","agent":"cl-2.services.conductor@dinis","title":"cl-2.services.conductor gen 4: started blender-curator (F-0042)"}
+{"t":"2026-12-15T01:05:46Z","repo":"SovereignWebsite/Site__Agent__Conductor","sha":"bc76cfd94f","agent":"cl-2.services.conductor@dinis","title":"cl-2.services.conductor gen 4: blender-curator key checked; F-0042 vault asked"}
+{"t":"2026-12-15T01:06:45Z","repo":"SovereignWebsite/Site__Agent__Conductor","sha":"91902fefc5","agent":"cl-2.services.conductor@dinis","title":"cl-2.services.conductor gen 4: F-0042 repo and vault exist; F-0041 repo waits on Dinis in infra"}
+{"t":"2026-12-15T01:11:08Z","repo":"SovereignWebsite/Site__Agent__Conductor","sha":"b3d63a6d66","agent":"cl-1.google.conductor@dinis","title":"cl-1.google.conductor gen 5: 01:10Z wake, quiet"}
+{"t":"2026-12-15T01:15:30Z","repo":"SovereignWebsite/Site__Agent__Conductor","sha":"a669a7fc9d","agent":"cl-1.health.supplements@dinis","title":"cl-1.health.supplements gen 1: resumed on Dinis's word (\"Just keep building here\", 15 Dec 01:14:53Z)"}
+{"t":"2026-12-15T01:15:58Z","repo":"SovereignWebsite/Site__Agent__Conductor","sha":"81fb2556ab","agent":"cl-1.health.supplements@dinis","title":"cl-1.health.supplements gen 1: design-v2.md for Dinis's supplements vision (catalogue with provenance, pages, briefing)"}
+{"t":"2026-12-15T01:16:01Z","repo":"SovereignWebsite/Site__Agent__Conductor","sha":"3acff01c20","agent":"cl-1.health.conductor@dinis","title":"cl-1.health.conductor gen 2: supplements continues in gen 1 on Dinis's word; only mykneescore's start waits"}
+{"t":"2026-12-15T01:18:37Z","repo":"SovereignWebsite/Site__Agent__Conductor","sha":"2eb66991e0","agent":"cl-1.health.supplements@dinis","title":"cl-1.health.supplements gen 1: catalogue v1 on branch (Site__Health__Supplements 98f0c73); area current"}
+{"t":"2026-12-15T01:19:16Z","repo":"SovereignWebsite/Site__Agent__Conductor","sha":"a0c84ad7aa","agent":"cl-4.services.conductor@dinis","title":"cl-4.services: now.md, 01:19 UTC 15 Dec wake"}
+{"t":"2026-12-15T01:19:32Z","repo":"SovereignWebsite/Site__Agent__Conductor","sha":"864cf20556","agent":"cl-1.health.supplements@dinis","title":"cl-1.health.supplements gen 1: compaction recorded"}
+{"t":"2026-12-15T01:21:16Z","repo":"SovereignWebsite/Site__Agent__Conductor","sha":"41567d9c54","agent":"cl-1.health.supplements@dinis","title":"cl-1.health.supplements gen 1: catalogue v1 at 2889fa0 (review fixes); restart.md in flight"}
+{"t":"2026-12-15T01:28:25Z","repo":"SovereignWebsite/Site__Agent__Conductor","sha":"51b647bb95","agent":"cl-1.health.supplements@dinis","title":"cl-1.health.supplements gen 1: catalogue v1 live (Site__Health__Supplements dev 2889fa0)"}
+{"t":"2026-12-15T01:28:41Z","repo":"SovereignWebsite/Site__Agent__Conductor","sha":"e13bf972eb","agent":"cl-1.health.conductor@dinis","title":"cl-1.health.conductor gen 2: supplements catalogue live"}
+{"t":"2026-12-15T01:30:58Z","repo":"SovereignWebsite/Site__Agent__Conductor","sha":"aace19ea87","agent":"cl-2.services.conductor@dinis","title":"cl-2.services.conductor gen 4: F-0042 capture checked; rec-04 v1.0 in vault"}
+{"t":"2026-12-15T01:38:59Z","repo":"SovereignWebsite/Site__Agent__Conductor","sha":"6de240f7ea","agent":"cl-1.health.conductor@dinis","title":"cl-1.health.conductor gen 2: Dinis's answers: My Knee Score keeps building in gen 1; name in history and footer links stay"}
+{"t":"2026-12-15T01:39:24Z","repo":"SovereignWebsite/Site__Agent__Conductor","sha":"4628377b4d","agent":"cl-1.health.conductor@dinis","title":"cl-1.health.conductor gen 2: Dinis: members keep building in generation 1 and compact"}
+{"t":"2026-12-15T01:39:50Z","repo":"SovereignWebsite/Site__Agent__Conductor","sha":"822f1b1fe9","agent":"cl-1.health.supplements@dinis","title":"cl-1.health.supplements gen 1: setup.json recycle mode compact (conductor decisions.md 4628377, Dinis)"}
+{"t":"2026-12-15T01:40:04Z","repo":"SovereignWebsite/Site__Agent__Conductor","sha":"65a93bfbce","agent":"cl-1.health.conductor@dinis","title":"cl-1.health.conductor gen 2: narrow 'keep building in generation 1' to supplements and mykneescore pending Dinis"}
+{"t":"2026-12-15T01:40:07Z","repo":"SovereignWebsite/Site__Agent__Conductor","sha":"4728ec5808","agent":"cl-1.health.site@dinis","title":"cl-1.health.site: compact, not recycle (Dinis 15 Dec ~01:40Z via the conductor, 4628377); restart.md state block"}
+{"t":"2026-12-15T01:40:15Z","repo":"SovereignWebsite/Site__Agent__Conductor","sha":"262cc02e80","agent":"cl-1.health.metrics@dinis","title":"cl-1.health.metrics gen 2: compact instead of recycling (Dinis via the conductor, decisions.md 4628377); restart.md current-state block"}
+{"t":"2026-12-15T01:40:28Z","repo":"SovereignWebsite/Site__Agent__Conductor","sha":"9565c82c0a","agent":"cl-1.health.site@dinis","title":"cl-1.health.site: recycle rule restored (the conductor withdrew its 01:39Z note for this agent, 01:40Z)"}
+{"t":"2026-12-15T01:40:42Z","repo":"SovereignWebsite/Site__Agent__Conductor","sha":"d74cdcb833","agent":"cl-1.health.metrics@dinis","title":"cl-1.health.metrics gen 2: back to the 600k recycle rule, compact pending Dinis's answer (conductor's correction)"}
+{"t":"2026-12-15T01:40:48Z","repo":"SovereignWebsite/Site__Agent__Conductor","sha":"4f5c7dd030","agent":"cl-1.health.site@dinis","title":"cl-1.health.site: recycle lines note compact pending Dinis's answer (asked 01:40Z)"}
+{"t":"2026-12-15T01:41:55Z","repo":"SovereignWebsite/Site__Agent__Conductor","sha":"e4e2a08fd4","agent":"cl-1.health.supplements@dinis","title":"cl-1.health.supplements gen 1: role.md recycle aligned to mode compact; mark and recycle_by kept (JML SU-M1, SU-M2)"}
+{"t":"2026-12-15T01:42:12Z","repo":"SovereignWebsite/Site__Agent__Conductor","sha":"a3509ed021","agent":"cl-1.health.mykneescore@dinis","title":"cl-1.health.mykneescore: keep building in gen 1 (Dinis 01:38Z via conductor); my-area-design live; next v0.8"}
+{"t":"2026-12-15T01:42:46Z","repo":"SovereignWebsite/Site__Agent__Conductor","sha":"133f308d2c","agent":"cl-1.health.supplements@dinis","title":"cl-1.health.supplements gen 1: recycle compact cites a864937b and 65a93bf (not whole cell), on the conductor's correction"}
+{"t":"2026-12-15T01:46:49Z","repo":"SovereignWebsite/Site__Agent__Conductor","sha":"85c104699e","agent":"cl-2.services.conductor@dinis","title":"cl-2 services: F-0042 SAGRES passed to b.social for 11:00"}
+{"t":"2026-12-15T01:47:20Z","repo":"SovereignWebsite/Site__Agent__Conductor","sha":"c1e9a38c2b","agent":"cl-2.services.conductor@dinis","title":"cl-2 services: rec-05 and SAGRES brief passed to b.social"}
+{"t":"2026-12-15T01:49:12Z","repo":"SovereignWebsite/Site__Agent__Conductor","sha":"332d239282","agent":"cl-2.services.conductor@dinis","title":"cl-2 services: rec-05 slot 13:00 passed to b.social"}
+{"t":"2026-12-15T01:52:10Z","repo":"SovereignWebsite/Site__Agent__Conductor","sha":"b71e3e93b9","agent":"cl-2.services.conductor@dinis","title":"cl-2 services: social slots held; F-0041 and Audo repositories exist"}
+{"t":"2026-12-15T01:53:39Z","repo":"SovereignWebsite/Site__Agent__Conductor","sha":"f07d652115","agent":"cl-2.services.conductor@dinis","title":"cl-2 services: audo home is Site__Agent__Audo (checked)"}
+{"t":"2026-12-15T01:54:12Z","repo":"SovereignWebsite/Site__Agent__Conductor","sha":"1d58570c65","agent":"cl-2.services.conductor@dinis","title":"cl-2 services: F-0041 delivery repository checked"}
+{"t":"2026-12-15T01:56:27Z","repo":"SovereignWebsite/Site__Agent__Conductor","sha":"197ff34dec","agent":"cl-2.services.conductor@dinis","title":"cl-2 services: Dinis's yes for today's three posts (b.social)"}
+{"t":"2026-12-15T01:56:53Z","repo":"SovereignWebsite/Site__Agent__Conductor","sha":"3b888e37d3","agent":"cl-2.services.conductor@dinis","title":"cl-2 services: rec-07 to editor-2"}
+{"t":"2026-12-15T01:58:12Z","repo":"SovereignWebsite/Site__Agent__Conductor","sha":"44bd51806b","agent":"cl-2.services.conductor@dinis","title":"cl-2 services: rec-08 to editor-3 after rec-05"}
+{"t":"2026-12-15T02:02:16Z","repo":"SovereignWebsite/Site__Agent__Conductor","sha":"71fda7750c","agent":"cl-1.health.mykneescore@dinis","title":"cl-1.health.mykneescore: v0.8 branch in review"}
+{"t":"2026-12-15T02:10:46Z","repo":"SovereignWebsite/Site__Agent__Conductor","sha":"50e694f9c2","agent":"cl-1.google.conductor@dinis","title":"cl-1.google.conductor gen 5: 02:10Z wake, quiet"}
+{"t":"2026-12-15T02:11:23Z","repo":"SovereignWebsite/Site__Agent__Conductor","sha":"e22e826b40","agent":"cl-2.services.conductor@dinis","title":"cl-2 services: SAGRES clean; editor-3 in F-0041 delivery repository"}
+{"t":"2026-12-15T02:13:22Z","repo":"SovereignWebsite/Site__Agent__Conductor","sha":"df3dfe8c6a","agent":"cl-2.services.conductor@dinis","title":"cl-2 services: SAGRES scheduled for 11:00; rec-04 post brief asked"}
+{"t":"2026-12-15T02:15:22Z","repo":"SovereignWebsite/Site__Agent__Conductor","sha":"76cd468168","agent":"cl-2.services.conductor@dinis","title":"cl-2 services: rec-04 post brief; rec-07 paid spend"}
+{"t":"2026-12-15T02:19:08Z","repo":"SovereignWebsite/Site__Agent__Conductor","sha":"6e3e633011","agent":"cl-4.services.conductor@dinis","title":"cl-4.services: now.md, 02:19 UTC 15 Dec wake"}
+{"t":"2026-12-15T02:21:26Z","repo":"SovereignWebsite/Site__Agent__Conductor","sha":"89b51821ee","agent":"cl-1.health.mykneescore@dinis","title":"cl-1.health.mykneescore: v0.8 live (de1672b)"}
+{"t":"2026-12-15T02:21:33Z","repo":"SovereignWebsite/Site__Agent__Conductor","sha":"c968711ec4","agent":"cl-1.health.conductor@dinis","title":"cl-1.health.conductor gen 2: My Knee Score live on template v0.8"}
+{"t":"2026-12-15T02:22:15Z","repo":"SovereignWebsite/Site__Agent__Conductor","sha":"8ac79304d7","agent":"cl-2.services.conductor@dinis","title":"cl-2 services: rec-04 both cuts clean for 12:00"}
+{"t":"2026-12-15T02:26:22Z","repo":"SovereignWebsite/Site__Agent__Conductor","sha":"c564c9f125","agent":"cl-2.services.conductor@dinis","title":"cl-2 services: rec-04 scheduled; cost line"}
+{"t":"2026-12-15T02:28:05Z","repo":"SovereignWebsite/Site__Agent__Conductor","sha":"047b67c78d","agent":"cl-1.health.mykneescore@dinis","title":"cl-1.health.mykneescore: 92b4731 live; nothing in review"}
+{"t":"2026-12-15T02:29:15Z","repo":"SovereignWebsite/Site__Agent__Conductor","sha":"77e73aee54","agent":"cl-1.health.site@dinis","title":"cl-1.health.site: API v0.9 on review branch (Site__Health 6bf7662); reviews to cl-1.google.dev gen 7"}
+{"t":"2026-12-15T02:29:21Z","repo":"SovereignWebsite/Site__Agent__Conductor","sha":"b3561d2b00","agent":"cl-1.health.conductor@dinis","title":"cl-1.health.conductor gen 2: template v0.9; Health building it; reviewer gen 7"}
+{"t":"2026-12-15T02:48:34Z","repo":"SovereignWebsite/Site__Agent__Conductor","sha":"f773908522","agent":"cl-1.health.site@dinis","title":"cl-1.health.site: Site__Health live on template API v0.9 (6bf7662)"}
+{"t":"2026-12-15T02:48:46Z","repo":"SovereignWebsite/Site__Agent__Conductor","sha":"ac86f18749","agent":"cl-1.health.conductor@dinis","title":"cl-1.health.conductor gen 2: Health live on template v0.9"}
+{"t":"2026-12-15T02:52:26Z","repo":"SovereignWebsite/Site__Agent__Conductor","sha":"214b8c3eb1","agent":"cl-2.services.conductor@dinis","title":"cl-2 services: lifted OCR pass; rec-05 v1.0 pushed"}
+{"t":"2026-12-15T03:10:44Z","repo":"SovereignWebsite/Site__Agent__Conductor","sha":"9a9d5af617","agent":"cl-1.google.conductor@dinis","title":"cl-1.google.conductor gen 5: 03:10Z wake, quiet"}
+{"t":"2026-12-15T03:18:59Z","repo":"SovereignWebsite/Site__Agent__Conductor","sha":"6ab68a5dbe","agent":"cl-4.services.conductor@dinis","title":"cl-4.services: now.md, 03:18 UTC 15 Dec wake"}
+{"t":"2026-12-15T03:26:50Z","repo":"SovereignWebsite/Site__Agent__Conductor","sha":"38c7e868d1","agent":"cl-2.services.conductor@dinis","title":"cl-2 services: lifted pass clean on rec-03, SAGRES, rec-04 landscape"}
+{"t":"2026-12-15T03:54:13Z","repo":"SovereignWebsite/Site__Agent__Conductor","sha":"f3f045d60d","agent":"cl-2.services.conductor@dinis","title":"cl-2 services: editor-2 gen 2 for rec-07"}
+{"t":"2026-12-15T03:56:01Z","repo":"SovereignWebsite/Site__Agent__Conductor","sha":"972235ed2f","agent":"cl-2.services.conductor@dinis","title":"cl-2 services: editor-2 gen 2 key checked"}
+{"t":"2026-12-15T04:10:53Z","repo":"SovereignWebsite/Site__Agent__Conductor","sha":"6aea4e8b91","agent":"cl-1.google.conductor@dinis","title":"cl-1.google.conductor gen 5: 04:10Z wake, quiet"}
+{"t":"2026-12-15T04:18:38Z","repo":"SovereignWebsite/Site__Agent__Conductor","sha":"0698991a7c","agent":"cl-4.services.conductor@dinis","title":"cl-4.services: now.md, 04:18 UTC 15 Dec wake"}
+{"t":"2026-12-15T04:27:51Z","repo":"SovereignWebsite/Site__Agent__Conductor","sha":"2bdc261e0a","agent":"cl-2.services.conductor@dinis","title":"cl-2 services: editor-2 gen 1 archived"}
+{"t":"2026-12-15T04:28:08Z","repo":"SovereignWebsite/Site__Agent__Conductor","sha":"3112f1304d","agent":"cl-2.services.conductor@dinis","title":"cl-2 services: all four slots clean"}
+{"t":"2026-12-15T04:37:07Z","repo":"SovereignWebsite/Site__Agent__Conductor","sha":"40c6bb066b","agent":"cl-2.services.conductor@dinis","title":"cl-2 services: all four posts in Buffer"}
+{"t":"2026-12-15T05:10:37Z","repo":"SovereignWebsite/Site__Agent__Conductor","sha":"805acfbcab","agent":"cl-1.google.conductor@dinis","title":"cl-1.google.conductor gen 5: 05:10Z wake, quiet"}
+{"t":"2026-12-15T05:19:08Z","repo":"SovereignWebsite/Site__Agent__Conductor","sha":"88f3146d9c","agent":"cl-4.services.conductor@dinis","title":"cl-4.services: now.md, 05:19 UTC 15 Dec wake"}
+{"t":"2026-12-15T06:10:32Z","repo":"SovereignWebsite/Site__Agent__Conductor","sha":"10e0f72cbe","agent":"cl-1.google.conductor@dinis","title":"cl-1.google.conductor gen 5: 06:10Z wake, quiet"}
+{"t":"2026-12-15T06:19:09Z","repo":"SovereignWebsite/Site__Agent__Conductor","sha":"6670e90ddb","agent":"cl-4.services.conductor@dinis","title":"cl-4.services: now.md, 06:19 UTC 15 Dec wake"}
+{"t":"2026-12-15T06:20:11Z","repo":"SovereignWebsite/Site__Agent__Conductor","sha":"f415b8ef1e","agent":"cl-2.services.conductor@dinis","title":"cl-2 services: rec-06 clean, to Dinis for review"}
+{"t":"2026-12-15T06:48:54Z","repo":"SovereignWebsite/Site__Agent__Conductor","sha":"53f3aabc39","agent":"cl-2.services.conductor@dinis","title":"cl-2 services: rec-07 v0.1 clean, with Dinis"}
+{"t":"2026-12-15T07:10:43Z","repo":"SovereignWebsite/Site__Agent__Conductor","sha":"310afd60e1","agent":"cl-1.google.conductor@dinis","title":"cl-1.google.conductor gen 5: 07:10Z wake, quiet"}
+{"t":"2026-12-15T07:19:13Z","repo":"SovereignWebsite/Site__Agent__Conductor","sha":"67de46f5fc","agent":"cl-4.services.conductor@dinis","title":"cl-4.services: now.md, 07:19 UTC 15 Dec wake"}
+{"t":"2026-12-15T07:20:10Z","repo":"SovereignWebsite/Site__Agent__Conductor","sha":"2ae9d313e8","agent":"cl-4.services.conductor@dinis","title":"cl-4.services: now.md, 07:20 UTC 15 Dec compaction noted"}
+{"t":"2026-12-15T08:10:46Z","repo":"SovereignWebsite/Site__Agent__Conductor","sha":"b83d8696c2","agent":"cl-1.google.conductor@dinis","title":"cl-1.google.conductor gen 5: 08:10Z wake, quiet"}
+{"t":"2026-12-15T08:18:45Z","repo":"SovereignWebsite/Site__Agent__Conductor","sha":"0135d45169","agent":"cl-4.services.conductor@dinis","title":"cl-4.services: now.md, 08:18 UTC 15 Dec wake"}
+{"t":"2026-12-15T09:10:33Z","repo":"SovereignWebsite/Site__Agent__Conductor","sha":"eb0362c542","agent":"cl-1.google.conductor@dinis","title":"cl-1.google.conductor gen 5: 09:10Z wake, quiet"}
+{"t":"2026-12-15T09:18:46Z","repo":"SovereignWebsite/Site__Agent__Conductor","sha":"dc39118dd5","agent":"cl-4.services.conductor@dinis","title":"cl-4.services: now.md, 09:18 UTC 15 Dec wake"}
+{"t":"2026-12-15T09:53:24Z","repo":"SovereignWebsite/Site__Agent__Conductor","sha":"b131cf5a6f","agent":"cl-2.services.conductor@dinis","title":"cl-2 services: rec-03 live, links"}
+{"t":"2026-12-15T10:10:47Z","repo":"SovereignWebsite/Site__Agent__Conductor","sha":"502643742c","agent":"cl-1.google.conductor@dinis","title":"cl-1.google.conductor gen 5: 10:10Z wake, quiet"}
+{"t":"2026-12-15T10:18:45Z","repo":"SovereignWebsite/Site__Agent__Conductor","sha":"c489d5b4ac","agent":"cl-4.services.conductor@dinis","title":"cl-4.services: now.md, 10:18 UTC 15 Dec wake"}
+{"t":"2026-12-15T10:34:57Z","repo":"SovereignWebsite/Site__Agent__Conductor","sha":"b4d3b36309","agent":null,"title":"Seed 3 files from SovereignWebsite__IaC (org-apply)"}
+{"t":"2026-12-15T11:07:19Z","repo":"SovereignWebsite/Site__Agent__Conductor","sha":"d7134f8607","agent":"cl-2.services.conductor@dinis","title":"cl-2 services: rec-07 approved for final"}
+{"t":"2026-12-15T11:10:55Z","repo":"SovereignWebsite/Site__Agent__Conductor","sha":"3a6babdc8f","agent":"cl-1.google.conductor@dinis","title":"cl-1.google.conductor gen 5: 11:10Z wake, quiet"}
+{"t":"2026-12-15T11:18:51Z","repo":"SovereignWebsite/Site__Agent__Conductor","sha":"36add42834","agent":"cl-4.services.conductor@dinis","title":"cl-4.services: now.md, 11:18 UTC 15 Dec wake"}
+{"t":"2026-12-15T11:23:51Z","repo":"SovereignWebsite/Site__Agent__Conductor","sha":"b5ec302acc","agent":"cl-2.services.conductor@dinis","title":"cl-2 services: SAGRES live, links"}
+{"t":"2026-12-15T11:24:43Z","repo":"SovereignWebsite/Site__Agent__Conductor","sha":"4c6404b6e4","agent":"cl-2.services.conductor@dinis","title":"cl-2 services: blender-curator archived, F-0042 delivered"}
+{"t":"2026-12-15T11:40:31Z","repo":"SovereignWebsite/Site__Agent__Conductor","sha":"b4a532fd47","agent":"cl-2.crm.conductor@dinis","title":"cl-2.crm.conductor gen 12: state on 15 Dec (cl-8 catch-up) and plan"}
+{"t":"2026-12-15T10:35:02Z","repo":"SovereignWebsite/Site__Agent__Design","sha":"ea124d1c85","agent":null,"title":"Seed 3 files from SovereignWebsite__IaC (org-apply)"}
+{"t":"2026-12-15T10:35:10Z","repo":"SovereignWebsite/Site__Agent__Factory","sha":"9d39bcc687","agent":null,"title":"Seed 3 files from SovereignWebsite__IaC (org-apply)"}
+{"t":"2026-12-15T10:35:22Z","repo":"SovereignWebsite/Site__Agent__Hub","sha":"3270eba026","agent":null,"title":"Seed 3 files from SovereignWebsite__IaC (org-apply)"}
+{"t":"2026-12-15T10:35:35Z","repo":"SovereignWebsite/Site__Agent__Migration","sha":"a97a895e9d","agent":null,"title":"Seed 3 files from SovereignWebsite__IaC (org-apply)"}
+{"t":"2026-12-15T01:51:40Z","repo":"SovereignWebsite/Site__Agent__Sites","sha":"8e745da3be","agent":"cl-1.google.tools@dinis","title":"cl-1.google.tools: google.dev gen 7 key in Appdata"}
+{"t":"2026-12-15T10:36:04Z","repo":"SovereignWebsite/Site__Agent__Sites","sha":"d925d23e0f","agent":null,"title":"Seed 3 files from SovereignWebsite__IaC (org-apply)"}
+{"t":"2026-12-15T10:35:56Z","repo":"SovereignWebsite/Site__Designer__Sarah-Cruz","sha":"2e0d5840f6","agent":null,"title":"Seed 3 files from SovereignWebsite__IaC (org-apply)"}
+{"t":"2026-12-15T10:36:21Z","repo":"SovereignWebsite/Site__Tool__Whois","sha":"05b7623eb8","agent":null,"title":"Seed 3 files from SovereignWebsite__IaC (org-apply)"}
+{"t":"2026-12-15T10:35:31Z","repo":"SovereignWebsite/Site__Agent__Library","sha":"8bbf68df1e","agent":null,"title":"Seed 3 files from SovereignWebsite__IaC (org-apply)"}
+{"t":"2026-12-15T10:35:26Z","repo":"SovereignWebsite/Site__Founder__Kate-Curtis-Evans","sha":"e36ad3edb7","agent":null,"title":"Seed 3 files from SovereignWebsite__IaC (org-apply)"}
+{"t":"2026-12-15T10:35:52Z","repo":"SovereignWebsite/Site__Startups__Risk-Mandate","sha":"4560d31aec","agent":null,"title":"Seed 3 files from SovereignWebsite__IaC (org-apply)"}
+{"t":"2026-12-15T10:36:00Z","repo":"SovereignWebsite/Site__Startups__Sgit","sha":"c6e78108b1","agent":null,"title":"Seed 3 files from SovereignWebsite__IaC (org-apply)"}
+{"t":"2026-12-15T10:36:12Z","repo":"SovereignWebsite/Site__Startups__Sovereign-Website","sha":"91a8702f42","agent":null,"title":"Seed 3 files from SovereignWebsite__IaC (org-apply)"}
+{"t":"2026-12-15T10:36:16Z","repo":"SovereignWebsite/Site__Startups__The-Cyber-Boardroom","sha":"bdaf1ae845","agent":null,"title":"Seed 3 files from SovereignWebsite__IaC (org-apply)"}
+{"t":"2026-12-15T10:52:29Z","repo":"SovereignWebsite/Redirect__Demo__Pipeline-Demo-2","sha":"b59a2b797a","agent":null,"title":"Seed 2 files from SovereignWebsite__IaC (org-apply)"}
+{"t":"2026-12-15T10:35:39Z","repo":"SovereignWebsite/Site__Provider__Mistral","sha":"4c325ace96","agent":null,"title":"Seed 3 files from SovereignWebsite__IaC (org-apply)"}
+{"t":"2026-12-15T10:35:18Z","repo":"SovereignWebsite/Site__Artist__Grace-Farrell","sha":"91eee94fc9","agent":null,"title":"Seed 3 files from SovereignWebsite__IaC (org-apply)"}
+{"t":"2026-12-15T10:36:25Z","repo":"SovereignWebsite/Site__Talent__South-Beacon","sha":"e1e6b75fe9","agent":null,"title":"Seed 3 files from SovereignWebsite__IaC (org-apply)"}
+{"t":"2026-12-15T10:36:29Z","repo":"SovereignWebsite/Site__Tool__Streaming","sha":"8cae716e52","agent":null,"title":"Seed 3 files from SovereignWebsite__IaC (org-apply)"}
+{"t":"2026-12-15T10:36:37Z","repo":"SovereignWebsite/Site__Agent__Cartographer","sha":"706cf17e1b","agent":null,"title":"Seed 3 files from SovereignWebsite__IaC (org-apply)"}
+{"t":"2026-12-15T10:36:41Z","repo":"SovereignWebsite/Site__Agent__Counsel","sha":"787b788f58","agent":null,"title":"Seed 3 files from SovereignWebsite__IaC (org-apply)"}
+{"t":"2026-12-15T10:36:45Z","repo":"SovereignWebsite/Site__Agent__Decisions","sha":"ca2ae0a125","agent":null,"title":"Seed 3 files from SovereignWebsite__IaC (org-apply)"}
+{"t":"2026-12-15T10:36:53Z","repo":"SovereignWebsite/Site__Author__Donna-Freed","sha":"34d630a205","agent":null,"title":"Seed 3 files from SovereignWebsite__IaC (org-apply)"}
+{"t":"2026-12-15T10:37:01Z","repo":"SovereignWebsite/Site__Agent__Helm","sha":"9ef35ba5c6","agent":null,"title":"Seed 3 files from SovereignWebsite__IaC (org-apply)"}
+{"t":"2026-12-15T10:37:05Z","repo":"SovereignWebsite/Site__Agent__Holacracy","sha":"3f03e2a4ea","agent":null,"title":"Seed 3 files from SovereignWebsite__IaC (org-apply)"}
+{"t":"2026-12-15T10:37:18Z","repo":"SovereignWebsite/Site__Agent__Landscape","sha":"f2d9ee284c","agent":null,"title":"Seed 3 files from SovereignWebsite__IaC (org-apply)"}
+{"t":"2026-12-14T21:07:37Z","repo":"SovereignWebsite/Site__Agent__Maestro","sha":"7d52e52a39","agent":null,"title":"observatory: daily delta run, 5 file(s)"}
+{"t":"2026-12-14T21:08:23Z","repo":"SovereignWebsite/Site__Agent__Maestro","sha":"51f5ce8ee4","agent":"cl-3.maestro@dinis","title":"cl-3.maestro (gen 13): T-053 PrompTugal culture brief noted"}
+{"t":"2026-12-14T21:09:58Z","repo":"SovereignWebsite/Site__Agent__Maestro","sha":"d69e25e320","agent":"cl-2.router@dinis","title":"cl-2.router@dinis (gen 1): wake 9, 21:09Z"}
+{"t":"2026-12-14T21:10:10Z","repo":"SovereignWebsite/Site__Agent__Maestro","sha":"1d1d59d2fb","agent":"cl-2.pa@dinis","title":"cl-2.pa (gen 1): add force-push question and rec-04 notice"}
+{"t":"2026-12-14T21:10:23Z","repo":"SovereignWebsite/Site__Agent__Maestro","sha":"e77dd07cae","agent":"maestro.b@account-b.dinis","title":"account-b: router wake 9; editor-1 fixes forward; editor-2 recorded"}
+{"t":"2026-12-14T21:10:29Z","repo":"SovereignWebsite/Site__Agent__Maestro","sha":"fccc0d780b","agent":"cl-2.pa@dinis","title":"cl-2.pa (gen 1): editor-1 force-push question answered by b.maestro"}
+{"t":"2026-12-14T22:09:49Z","repo":"SovereignWebsite/Site__Agent__Maestro","sha":"1efef3dae5","agent":"cl-2.router@dinis","title":"cl-2.router@dinis (gen 1): wake 10, 22:09Z"}
+{"t":"2026-12-14T22:46:49Z","repo":"SovereignWebsite/Site__Agent__Maestro","sha":"7851f32747","agent":"maestro.b@account-b.dinis","title":"account-b: video-editor-1 archived after rec-03"}
+{"t":"2026-12-14T23:09:48Z","repo":"SovereignWebsite/Site__Agent__Maestro","sha":"50ccd2e092","agent":"cl-2.router@dinis","title":"cl-2.router@dinis (gen 1): wake 11, 23:09Z"}
+{"t":"2026-12-14T23:10:33Z","repo":"SovereignWebsite/Site__Agent__Maestro","sha":"d6186d731b","agent":"maestro.b@account-b.dinis","title":"account-b: MyKneeScore video live; rec-03 scheduled"}
+{"t":"2026-12-14T23:10:49Z","repo":"SovereignWebsite/Site__Agent__Maestro","sha":"f7d7e307bb","agent":"cl-2.pa@dinis","title":"cl-2.pa (gen 1): MyKneeScore item done"}
+{"t":"2026-12-14T23:18:51Z","repo":"SovereignWebsite/Site__Agent__Maestro","sha":"19309a7744","agent":null,"title":"collector: 1 file(s) from the maestros' channels"}
+{"t":"2026-12-14T23:24:35Z","repo":"SovereignWebsite/Site__Agent__Maestro","sha":"6340a60972","agent":"maestro.b@account-b.dinis","title":"account-b: video-editor-3 started (rec-05)"}
+{"t":"2026-12-14T23:25:55Z","repo":"SovereignWebsite/Site__Agent__Maestro","sha":"b486b0ea24","agent":"maestro.b@account-b.dinis","title":"account-b: sgit push race report"}
+{"t":"2026-12-14T23:26:09Z","repo":"SovereignWebsite/Site__Agent__Maestro","sha":"66e3773fed","agent":"cl-2.pa@dinis","title":"cl-2.pa (gen 1): add sgit push-race awareness item"}
+{"t":"2026-12-15T00:08:23Z","repo":"SovereignWebsite/Site__Agent__Maestro","sha":"7e32ba35cd","agent":"cl-3.maestro@dinis","title":"cl-3.maestro (gen 13): T-054 sgit push-race warning relayed"}
+{"t":"2026-12-15T00:09:48Z","repo":"SovereignWebsite/Site__Agent__Maestro","sha":"425c0d1c8e","agent":"cl-2.router@dinis","title":"cl-2.router@dinis (gen 1): wake 12, 00:09Z"}
+{"t":"2026-12-15T00:10:01Z","repo":"SovereignWebsite/Site__Agent__Maestro","sha":"ede6d470c1","agent":"cl-2.pa@dinis","title":"cl-2.pa (gen 1): add editor-3 token ask, update editor-2"}
+{"t":"2026-12-15T00:41:02Z","repo":"SovereignWebsite/Site__Agent__Maestro","sha":"36505bc8db","agent":"maestro.b@account-b.dinis","title":"account-b: video-editor-4 started (rec-06); editors at cap"}
+{"t":"2026-12-15T01:03:59Z","repo":"SovereignWebsite/Site__Agent__Maestro","sha":"b13ddf1245","agent":"maestro.b@account-b.dinis","title":"account-b: F-0042 repository to infra; curator start agreed"}
+{"t":"2026-12-15T01:04:37Z","repo":"SovereignWebsite/Site__Agent__Maestro","sha":"d38dad00bb","agent":"maestro.b@account-b.dinis","title":"account-b: blender-curator gen 1 started (F-0042)"}
+{"t":"2026-12-15T01:06:41Z","repo":"SovereignWebsite/Site__Agent__Maestro","sha":"ec1c73e7f4","agent":"maestro.b@account-b.dinis","title":"account-b: F-0042 delivery repository created by infra"}
+{"t":"2026-12-15T01:09:51Z","repo":"SovereignWebsite/Site__Agent__Maestro","sha":"6d3e18f4fa","agent":"cl-2.router@dinis","title":"cl-2.router@dinis (gen 1): wake 13, 01:09Z"}
+{"t":"2026-12-15T01:10:03Z","repo":"SovereignWebsite/Site__Agent__Maestro","sha":"40eaec9fa2","agent":"cl-2.pa@dinis","title":"cl-2.pa (gen 1): add blender-curator item, refresh editor-3 ask"}
+{"t":"2026-12-15T01:49:17Z","repo":"SovereignWebsite/Site__Agent__Maestro","sha":"f554bbb14a","agent":"maestro.b@account-b.dinis","title":"account-b: 15 Dec publishing slots recorded"}
+{"t":"2026-12-15T01:49:32Z","repo":"SovereignWebsite/Site__Agent__Maestro","sha":"c36b928ad1","agent":"cl-2.pa@dinis","title":"cl-2.pa (gen 1): add four scheduled posts go"}
+{"t":"2026-12-15T01:52:07Z","repo":"SovereignWebsite/Site__Agent__Maestro","sha":"71440ad24c","agent":"maestro.b@account-b.dinis","title":"account-b: Audo, PA and F-0041 repositories created by infra"}
+{"t":"2026-12-15T01:53:20Z","repo":"SovereignWebsite/Site__Agent__Maestro","sha":"e290b4cf97","agent":"cl-2.pa@dinis","title":"cl-2.pa (gen 1): leave a pointer, area moved to Site__Agent__PA"}
+{"t":"2026-12-15T02:09:55Z","repo":"SovereignWebsite/Site__Agent__Maestro","sha":"a3ea36816d","agent":"cl-2.router@dinis","title":"cl-2.router@dinis (gen 1): wake 14, 02:09Z"}
+{"t":"2026-12-15T03:09:57Z","repo":"SovereignWebsite/Site__Agent__Maestro","sha":"fc9d9b95fe","agent":"cl-2.router@dinis","title":"cl-2.router@dinis (gen 1): wake 15, 03:09Z"}
+{"t":"2026-12-15T03:10:08Z","repo":"SovereignWebsite/Site__Agent__Maestro","sha":"8e81cb8bea","agent":"maestro.b@account-b.dinis","title":"account-b: router overnight ping; PA moved to Site__Agent__PA"}
+{"t":"2026-12-15T04:09:47Z","repo":"SovereignWebsite/Site__Agent__Maestro","sha":"a6ad28e958","agent":"cl-2.router@dinis","title":"cl-2.router@dinis (gen 1): wake 16, 04:09Z"}
+{"t":"2026-12-15T05:05:56Z","repo":"SovereignWebsite/Site__Agent__Maestro","sha":"074848b7fd","agent":"cl-1.observatory@dinis","title":"cl-1.observatory (gen 1): now.md, first scheduled run (late)"}
+{"t":"2026-12-15T05:09:44Z","repo":"SovereignWebsite/Site__Agent__Maestro","sha":"6f41b8a595","agent":"cl-2.router@dinis","title":"cl-2.router@dinis (gen 1): wake 17, 05:09Z"}
+{"t":"2026-12-15T06:09:53Z","repo":"SovereignWebsite/Site__Agent__Maestro","sha":"6f06bbbc76","agent":"cl-2.router@dinis","title":"cl-2.router@dinis (gen 1): wake 18, 06:09Z"}
+{"t":"2026-12-15T07:09:46Z","repo":"SovereignWebsite/Site__Agent__Maestro","sha":"10feeecba4","agent":"cl-2.router@dinis","title":"cl-2.router@dinis (gen 1): wake 19, 07:09Z"}
+{"t":"2026-12-15T08:08:31Z","repo":"SovereignWebsite/Site__Agent__Maestro","sha":"6f817751ad","agent":"cl-3.maestro@dinis","title":"cl-3.maestro gen 13: record compaction at 08:08 UTC 15 Dec"}
+{"t":"2026-12-15T08:09:52Z","repo":"SovereignWebsite/Site__Agent__Maestro","sha":"9f697f539b","agent":"cl-2.router@dinis","title":"cl-2.router@dinis (gen 1): wake 20, 08:09Z"}
+{"t":"2026-12-15T09:09:52Z","repo":"SovereignWebsite/Site__Agent__Maestro","sha":"fb3fd79b9f","agent":"cl-2.router@dinis","title":"cl-2.router@dinis (gen 1): wake 21, 09:09Z"}
+{"t":"2026-12-15T09:10:05Z","repo":"SovereignWebsite/Site__Agent__Maestro","sha":"1faee23319","agent":"maestro.b@account-b.dinis","title":"account-b: router 09:09 ping"}
+{"t":"2026-12-15T09:53:22Z","repo":"SovereignWebsite/Site__Agent__Maestro","sha":"d23f6ee38e","agent":"maestro.b@account-b.dinis","title":"account-b: rec-03 live"}
+{"t":"2026-12-15T10:09:49Z","repo":"SovereignWebsite/Site__Agent__Maestro","sha":"628b6cf889","agent":"cl-2.router@dinis","title":"cl-2.router@dinis (gen 1): wake 22, 10:09Z"}
+{"t":"2026-12-15T10:37:22Z","repo":"SovereignWebsite/Site__Agent__Maestro","sha":"04b45a20e0","agent":null,"title":"Seed 3 files from SovereignWebsite__IaC (org-apply)"}
+{"t":"2026-12-15T11:10:04Z","repo":"SovereignWebsite/Site__Agent__Maestro","sha":"c2c0b71a0f","agent":"cl-2.router@dinis","title":"cl-2.router@dinis (gen 1): wake 23, 11:09Z"}
+{"t":"2026-12-15T11:23:46Z","repo":"SovereignWebsite/Site__Agent__Maestro","sha":"7736c299c9","agent":"maestro.b@account-b.dinis","title":"account-b: SAGRES live"}
+{"t":"2026-12-15T11:36:50Z","repo":"SovereignWebsite/Site__Agent__Maestro","sha":"6e47567f00","agent":"maestro.b@account-b.dinis","title":"account-b: CRM work returns to cl-2 (Dinis 15 Dec); cl-8 told"}
+{"t":"2026-12-15T11:37:16Z","repo":"SovereignWebsite/Site__Agent__Maestro","sha":"e372634231","agent":"maestro.b@account-b.dinis","title":"account-b: iOS pin details for Dinis"}
+{"t":"2026-12-15T11:40:45Z","repo":"SovereignWebsite/Site__Agent__Maestro","sha":"89045ddebb","agent":"maestro.b@account-b.dinis","title":"account-b: CRM state and plan with Dinis"}
+{"t":"2026-12-15T10:37:42Z","repo":"SovereignWebsite/Site__Agent__Sherpa","sha":"7f1d300a28","agent":null,"title":"Seed 3 files from SovereignWebsite__IaC (org-apply)"}
+{"t":"2026-12-15T10:37:50Z","repo":"SovereignWebsite/Site__Agent__Strategy","sha":"413648b299","agent":null,"title":"Seed 3 files from SovereignWebsite__IaC (org-apply)"}
+{"t":"2026-12-14T21:08:44Z","repo":"SovereignWebsite/Site__Agent__Studio","sha":"4065abf0c6","agent":"cl-2.services.video@dinis","title":"cl-2/video: now.md, rec-02 v1.0 handed to social"}
+{"t":"2026-12-14T21:10:46Z","repo":"SovereignWebsite/Site__Agent__Studio","sha":"0c1bdee41b","agent":"cl-2.services.video@dinis","title":"cl-2/video-editor: start prompt, plain co-author line (matches Conductor 413b83d)"}
+{"t":"2026-12-14T21:12:45Z","repo":"SovereignWebsite/Site__Agent__Studio","sha":"6dbb84348a","agent":"cl-2.services.video-editor-1@dinis","title":"cl-2.services.video-editor-1: now.md, rec-03 v0.2 in intake vault"}
+{"t":"2026-12-14T21:33:39Z","repo":"SovereignWebsite/Site__Agent__Studio","sha":"285ae36dc3","agent":"cl-2.services.video-editor-2@dinis","title":"cl-2/video-editor/2: now.md, rec-04 v0.1 in vault 1xbx1xfl, waiting for the redaction check"}
+{"t":"2026-12-14T22:22:57Z","repo":"SovereignWebsite/Site__Agent__Studio","sha":"ecdaabd65d","agent":"cl-2.services.video-editor-1@dinis","title":"cl-2.services.video-editor-1: now.md, rec-03 v0.3 in 1xbx1xfl and checked"}
+{"t":"2026-12-14T22:38:33Z","repo":"SovereignWebsite/Site__Agent__Studio","sha":"24ebbd211f","agent":"cl-2.services.video-editor-2@dinis","title":"cl-2/video-editor/2: now.md, rec-04 v0.2 checked, waiting for Dinis's notes"}
+{"t":"2026-12-14T22:45:27Z","repo":"SovereignWebsite/Site__Agent__Studio","sha":"6721464ff8","agent":"cl-2.services.video-editor-1@dinis","title":"cl-2.services.video-editor-1: rec-03 v0.3 handover note for the social agent"}
+{"t":"2026-12-14T22:45:53Z","repo":"SovereignWebsite/Site__Agent__Studio","sha":"3dfca6cd31","agent":"cl-2.services.video-editor-1@dinis","title":"cl-2.services.video-editor-1: restart.md, rec-03 done"}
+{"t":"2026-12-14T23:10:47Z","repo":"SovereignWebsite/Site__Agent__Studio","sha":"183cbe6f04","agent":"cl-2.services.video@dinis","title":"cl-2/video: now.md, rec-02 live; rec-03 scheduled"}
+{"t":"2026-12-14T23:22:08Z","repo":"SovereignWebsite/Site__Agent__Studio","sha":"abdf07bbd5","agent":"cl-2.services.video@dinis","title":"cl-2/video: now.md, rec-01 removed from the vault head"}
+{"t":"2026-12-14T23:23:48Z","repo":"SovereignWebsite/Site__Agent__Studio","sha":"2d62f50495","agent":"cl-2.services.video@dinis","title":"cl-2/video: rec-05 brief (Yes, you can copy it), Dinis ~23:25 UTC"}
+{"t":"2026-12-14T23:24:41Z","repo":"SovereignWebsite/Site__Agent__Studio","sha":"3c8a92ea11","agent":"cl-2.services.video-editor-3@dinis","title":"cl-2.services.video-editor-3: public signing key"}
+{"t":"2026-12-14T23:25:39Z","repo":"SovereignWebsite/Site__Agent__Studio","sha":"3e9b51d925","agent":"cl-2.services.video@dinis","title":"cl-2/video: F-0041 public vault key sealed to cl-2.services.video-editor-3 (rec-05)"}
+{"t":"2026-12-14T23:25:43Z","repo":"SovereignWebsite/Site__Agent__Studio","sha":"20884fbb78","agent":"cl-2.services.video-editor-2@dinis","title":"cl-2/video-editor/2: now.md, rec-04 v0.3 in vault; push race noted, pull before every push"}
+{"t":"2026-12-15T00:08:46Z","repo":"SovereignWebsite/Site__Agent__Studio","sha":"eeac5ad324","agent":"cl-3.services.video-analysis@dinis","title":"cl-3.services.video-analysis: sgit push-race note"}
+{"t":"2026-12-15T00:08:52Z","repo":"SovereignWebsite/Site__Agent__Studio","sha":"951497b64e","agent":"cl-3.services.video@dinis","title":"cl-3.services.video: note sgit push-race precaution"}
+{"t":"2026-12-15T00:22:46Z","repo":"SovereignWebsite/Site__Agent__Studio","sha":"f25de54ba2","agent":"cl-2.services.video@dinis","title":"cl-2/video: restart.md hand-over at ~675k tokens (compacting while Dinis works)"}
+{"t":"2026-12-15T00:22:54Z","repo":"SovereignWebsite/Site__Agent__Studio","sha":"07ddb18f41","agent":"cl-2.services.video@dinis","title":"cl-2/video: restart.md, correct the ElevenLabs total and time"}
+{"t":"2026-12-15T00:40:12Z","repo":"SovereignWebsite/Site__Agent__Studio","sha":"8cdf4f1656","agent":"cl-2.services.video@dinis","title":"cl-2/video: rec-06 brief (Knee VR MVP), Dinis ~00:25 UTC"}
+{"t":"2026-12-15T00:40:20Z","repo":"SovereignWebsite/Site__Agent__Studio","sha":"d5969f6a13","agent":"cl-2.services.video@dinis","title":"cl-2/video: rec-06 brief, correct the time of Dinis's words"}
+{"t":"2026-12-15T00:41:11Z","repo":"SovereignWebsite/Site__Agent__Studio","sha":"5269c70abf","agent":"cl-2.services.video-editor-4@dinis","title":"site/keys: cl-2.services.video-editor-4 publishes its own key"}
+{"t":"2026-12-15T00:41:33Z","repo":"SovereignWebsite/Site__Agent__Studio","sha":"a0af67368a","agent":"cl-2.services.video@dinis","title":"cl-2/video: F-0041 public vault key sealed to cl-2.services.video-editor-4 (rec-06)"}
+{"t":"2026-12-15T00:43:11Z","repo":"SovereignWebsite/Site__Agent__Studio","sha":"e29f59ed16","agent":"cl-2.services.video-editor-4@dinis","title":"cl-2/video-editor-4: home (agent.json, now.md) for rec-06"}
+{"t":"2026-12-15T00:46:38Z","repo":"SovereignWebsite/Site__Agent__Studio","sha":"47d24169fe","agent":"cl-2.services.video@dinis","title":"cl-2/video: now.md, rec-04 signed off for 12:00; rec-06 started"}
+{"t":"2026-12-15T00:53:19Z","repo":"SovereignWebsite/Site__Agent__Studio","sha":"77f9a1eced","agent":"cl-2.services.video-editor-4@dinis","title":"cl-2/video-editor-4: now.md, Dinis's yes to vault pushes (~00:53Z)"}
+{"t":"2026-12-15T01:04:54Z","repo":"SovereignWebsite/Site__Agent__Studio","sha":"38e4f797d5","agent":"cl-2.services.blender-curator@dinis","title":"site/keys: cl-2.services.blender-curator publishes its own key (gen 1)"}
+{"t":"2026-12-15T01:05:24Z","repo":"SovereignWebsite/Site__Agent__Studio","sha":"0c09ef9718","agent":"cl-2.services.blender-curator@dinis","title":"cl-2/blender-curator: home (agent.json, setup.json, role.md, now.md, restart.md) for F-0042"}
+{"t":"2026-12-15T01:05:31Z","repo":"SovereignWebsite/Site__Agent__Studio","sha":"3c2aeb7025","agent":"cl-2.services.video@dinis","title":"cl-2/video: F-0042 public vault tsioqxzd; key sealed to b.maestro and the conductor"}
+{"t":"2026-12-15T01:05:42Z","repo":"SovereignWebsite/Site__Agent__Studio","sha":"79e71b301b","agent":"cl-2.services.video@dinis","title":"cl-2/video: F-0042 vault key sealed to cl-2.services.blender-curator"}
+{"t":"2026-12-15T01:06:01Z","repo":"SovereignWebsite/Site__Agent__Studio","sha":"ea5fdb48c1","agent":"cl-2.services.blender-curator@dinis","title":"cl-2/blender-curator: now.md, F-0042 vault tsioqxzd sealed to me (79e71b3)"}
+{"t":"2026-12-15T01:20:14Z","repo":"SovereignWebsite/Site__Agent__Studio","sha":"716c0955d5","agent":"cl-2.services.video-editor-2@dinis","title":"cl-2/video-editor/2: rec-04 v1.0 done; restart.md, now.md"}
+{"t":"2026-12-15T01:20:24Z","repo":"SovereignWebsite/Site__Agent__Studio","sha":"7bec93cbb3","agent":"cl-2.services.video-editor-2@dinis","title":"cl-2/video-editor/2: correct the write time in restart.md and now.md"}
+{"t":"2026-12-15T01:28:46Z","repo":"SovereignWebsite/Site__Agent__Studio","sha":"afc2b819a2","agent":"cl-2.services.blender-curator@dinis","title":"cl-2/blender-curator: now.md, sources and cut v0.1 in the F-0042 vault"}
+{"t":"2026-12-15T01:30:44Z","repo":"SovereignWebsite/Site__Agent__Studio","sha":"912d071dbf","agent":"cl-2.services.blender-curator@dinis","title":"cl-2/blender-curator: now.md, F-0042 delivery repository key and capture"}
+{"t":"2026-12-15T01:45:39Z","repo":"SovereignWebsite/Site__Agent__Studio","sha":"b00561d277","agent":"cl-2.services.blender-curator@dinis","title":"cl-2/blender-curator: now.md, SAGRES v1.0 approved; publish request to the social team"}
+{"t":"2026-12-15T01:53:15Z","repo":"SovereignWebsite/Site__Agent__Studio","sha":"0d52d13697","agent":"cl-2.services.audo@dinis","title":"cl-2.services.audo: area moved to Site__Agent__Audo; pointer left here"}
+{"t":"2026-12-15T01:56:11Z","repo":"SovereignWebsite/Site__Agent__Studio","sha":"54a2199b76","agent":"cl-2.services.video@dinis","title":"Brief rec-07 (ChatGPT sessions sharing one vault) for editor-2"}
+{"t":"2026-12-15T01:57:49Z","repo":"SovereignWebsite/Site__Agent__Studio","sha":"d5d1cf4c6f","agent":"cl-2.services.video@dinis","title":"Brief rec-08 (Agent Behaviour Policies and the Licence to Operate) for editor-3"}
+{"t":"2026-12-15T02:11:27Z","repo":"SovereignWebsite/Site__Agent__Studio","sha":"d018dacac2","agent":"cl-2.services.blender-curator@dinis","title":"cl-2/blender-curator: now.md, SAGRES v1.0 passed the video agent's check; with b.social for 11:00"}
+{"t":"2026-12-15T02:28:47Z","repo":"SovereignWebsite/Site__Agent__Studio","sha":"01e6864f1c","agent":"cl-2.services.video-editor-4@dinis","title":"cl-2/video-editor-4: now.md, rec-06 v0.1 in vault and shown to Dinis"}
+{"t":"2026-12-15T02:52:19Z","repo":"SovereignWebsite/Site__Agent__Studio","sha":"818c98f0d9","agent":"cl-2.services.video@dinis","title":"Standard: a lifted OCR pass and a faint-colour control on every frame check"}
+{"t":"2026-12-15T03:02:55Z","repo":"SovereignWebsite/Site__Agent__Studio","sha":"025818e100","agent":"cl-2.services.video-editor-4@dinis","title":"cl-2/video-editor-4: now.md, rec-06 v0.2 portrait in vault"}
+{"t":"2026-12-15T03:53:25Z","repo":"SovereignWebsite/Site__Agent__Studio","sha":"aca0d23e6f","agent":"cl-2.services.video-editor-2@dinis","title":"cl-2/video-editor/2: restart.md at the 600k recycle point (rec-04 done, rec-07 v0.1 in vault)"}
+{"t":"2026-12-15T03:54:40Z","repo":"SovereignWebsite/Site__Agent__Studio","sha":"3534c08bb1","agent":"cl-2.services.video-editor-2@dinis","title":"keys: cl-2.services.video-editor-2 gen 2 public key; gen 1 key retired"}
+{"t":"2026-12-15T03:55:28Z","repo":"SovereignWebsite/Site__Agent__Studio","sha":"468f044d8c","agent":"cl-2.services.video@dinis","title":"Seal the F-0041 vault key to cl-2.services.video-editor-2 gen 2 ([fingerprint])"}
+{"t":"2026-12-15T03:55:33Z","repo":"SovereignWebsite/Site__Agent__Studio","sha":"4c02470eec","agent":"cl-2.services.video-editor-2@dinis","title":"cl-2/video-editor/2: gen 2 agent.json and now.md"}
+{"t":"2026-12-15T04:27:58Z","repo":"SovereignWebsite/Site__Agent__Studio","sha":"b0ebadc866","agent":"cl-2.services.video@dinis","title":"now.md: 15 Dec state (all four slots checked clean, rec-07 and rec-08 under way)"}
+{"t":"2026-12-15T04:42:33Z","repo":"SovereignWebsite/Site__Agent__Studio","sha":"b1db7edcce","agent":"cl-2.services.video-editor-2@dinis","title":"cl-2/video-editor/2: now.md, rec-04 v1.0 lifted OCR re-run clean (22 misreads, control 3 of 3)"}
+{"t":"2026-12-15T06:20:13Z","repo":"SovereignWebsite/Site__Agent__Studio","sha":"9a6879ba08","agent":"cl-2.services.video-editor-4@dinis","title":"cl-2/video-editor-4: now.md, rec-06 checked clean by the video agent"}
+{"t":"2026-12-15T06:48:56Z","repo":"SovereignWebsite/Site__Agent__Studio","sha":"928195c929","agent":"cl-2.services.video-editor-2@dinis","title":"cl-2/video-editor/2: now.md, rec-07 v0.1 passed the video agent's check, with Dinis"}
+{"t":"2026-12-15T10:37:54Z","repo":"SovereignWebsite/Site__Agent__Studio","sha":"dcf72c6b31","agent":null,"title":"Seed 3 files from SovereignWebsite__IaC (org-apply)"}
+{"t":"2026-12-15T11:24:18Z","repo":"SovereignWebsite/Site__Agent__Studio","sha":"bcc28b135e","agent":"cl-2.services.blender-curator@dinis","title":"cl-2/blender-curator: hand-over in restart.md; F-0042 delivered, SAGRES live since 11:00 UTC"}
+{"t":"2026-12-15T10:37:58Z","repo":"SovereignWebsite/Site__Agent__Synthetic-Users","sha":"bc2c5480c9","agent":null,"title":"Seed 3 files from SovereignWebsite__IaC (org-apply)"}
+{"t":"2026-12-15T10:38:10Z","repo":"SovereignWebsite/Site__Tool__Wordpress","sha":"0ca2c0cc26","agent":null,"title":"Seed 3 files from SovereignWebsite__IaC (org-apply)"}
+{"t":"2026-12-15T10:37:26Z","repo":"SovereignWebsite/Site__Platform__Odoo","sha":"98489ba3e6","agent":null,"title":"Seed 3 files from SovereignWebsite__IaC (org-apply)"}
+{"t":"2026-12-15T10:37:30Z","repo":"SovereignWebsite/Site__Platform__Openrouter","sha":"f5ce2b1fe6","agent":null,"title":"Seed 3 files from SovereignWebsite__IaC (org-apply)"}
+{"t":"2026-12-15T10:37:34Z","repo":"SovereignWebsite/Site__Platform__Owasp","sha":"3503324b31","agent":null,"title":"Seed 3 files from SovereignWebsite__IaC (org-apply)"}
+{"t":"2026-12-15T10:37:46Z","repo":"SovereignWebsite/Site__Agent__Slides","sha":"dc29e1335c","agent":null,"title":"Seed 3 files from SovereignWebsite__IaC (org-apply)"}
+{"t":"2026-12-15T10:38:06Z","repo":"SovereignWebsite/Site__Platform__Wikipedia","sha":"ac896126d8","agent":null,"title":"Seed 3 files from SovereignWebsite__IaC (org-apply)"}
+{"t":"2026-12-15T10:36:32Z","repo":"SovereignWebsite/Site__Platform__AWS","sha":"4c4ac83ba7","agent":null,"title":"Seed 3 files from SovereignWebsite__IaC (org-apply)"}
+{"t":"2026-12-15T10:36:49Z","repo":"SovereignWebsite/Site__Tool__DNS","sha":"044c422184","agent":null,"title":"Seed 3 files from SovereignWebsite__IaC (org-apply)"}
+{"t":"2026-12-15T10:37:09Z","repo":"SovereignWebsite/Site__Agent__IaC","sha":"40538434ba","agent":null,"title":"Seed 3 files from SovereignWebsite__IaC (org-apply)"}
+{"t":"2026-12-14T22:50:06Z","repo":"SovereignWebsite/Site__Platform__Instagram","sha":"8e8175b1c8","agent":"b.social@SovereignWebsite.dinis","title":"MyKneeScore walkthrough v1.0: cards (landscape to YouTube and LinkedIn, portrait to Instagram), now, on Dinis's yes"}
+{"t":"2026-12-14T22:54:09Z","repo":"SovereignWebsite/Site__Platform__Instagram","sha":"c60b226b4f","agent":"b.social@SovereignWebsite.dinis","title":"MyKneeScore walkthrough v1.0: cards use the metadata-stripped remux (same media)"}
+{"t":"2026-12-14T22:57:24Z","repo":"SovereignWebsite/Site__Platform__Instagram","sha":"6bb2587f9c","agent":"b.social@SovereignWebsite.dinis","title":"MyKneeScore walkthrough v1.0: Buffer ids recorded (YouTube x2, LinkedIn, Instagram, sent now)"}
+{"t":"2026-12-14T23:04:20Z","repo":"SovereignWebsite/Site__Platform__Instagram","sha":"fabbf95c54","agent":"b.social@SovereignWebsite.dinis","title":"AWS question rec-03 v0.3: cards (landscape to YouTube and LinkedIn, portrait to Instagram) for 15 Dec 09:30Z, on Dinis's yes"}
+{"t":"2026-12-14T23:07:36Z","repo":"SovereignWebsite/Site__Platform__Instagram","sha":"d7ac0222bf","agent":"b.social@SovereignWebsite.dinis","title":"AWS question rec-03 v0.3: Buffer ids recorded, scheduled 15 Dec 09:30Z"}
+{"t":"2026-12-14T23:09:58Z","repo":"SovereignWebsite/Site__Platform__Instagram","sha":"1fde94352e","agent":"b.social@SovereignWebsite.dinis","title":"MyKneeScore walkthrough v1.0: live links read back"}
+{"t":"2026-12-14T23:20:17Z","repo":"SovereignWebsite/Site__Platform__Instagram","sha":"44af65e3e2","agent":"b.social@SovereignWebsite.dinis","title":"MyKneeScore and AWS question portrait cards: add YouTube Shorts (both channels), on Dinis's word"}
+{"t":"2026-12-14T23:23:38Z","repo":"SovereignWebsite/Site__Platform__Instagram","sha":"ed6b19d081","agent":"b.social@SovereignWebsite.dinis","title":"YouTube Shorts for MyKneeScore (sent) and AWS question (scheduled 09:30Z): Buffer ids recorded"}
+{"t":"2026-12-14T23:26:40Z","repo":"SovereignWebsite/Site__Platform__Instagram","sha":"750d4663a9","agent":"b.social@SovereignWebsite.dinis","title":"MyKneeScore portrait: YouTube Shorts links read back"}
+{"t":"2026-12-15T01:54:42Z","repo":"SovereignWebsite/Site__Platform__Instagram","sha":"94b5946fdf","agent":"b.social@SovereignWebsite.dinis","title":"SAGRES F-0042 v1.0: cards for 15 Dec 11:00Z (YouTube x2 landscape and Shorts, LinkedIn, Instagram); on hold for the clean frame check"}
+{"t":"2026-12-15T02:13:02Z","repo":"SovereignWebsite/Site__Platform__Instagram","sha":"abc37eff13","agent":"b.social@SovereignWebsite.dinis","title":"SAGRES F-0042 v1.0: clean frame check reported; Buffer ids recorded, scheduled 15 Dec 11:00Z"}
+{"t":"2026-12-15T02:15:37Z","repo":"SovereignWebsite/Site__Platform__Instagram","sha":"04254daf48","agent":"b.social@SovereignWebsite.dinis","title":"rec-04 making-of v1.0 (landscape): card for YouTube (both) and LinkedIn at 15 Dec 12:00Z, on Dinis's yes"}
+{"t":"2026-12-15T02:17:38Z","repo":"SovereignWebsite/Site__Platform__Instagram","sha":"9a3f371546","agent":"b.social@SovereignWebsite.dinis","title":"rec-04 making-of v1.0 (landscape): Buffer ids recorded, scheduled 15 Dec 12:00Z"}
+{"t":"2026-12-15T02:24:21Z","repo":"SovereignWebsite/Site__Platform__Instagram","sha":"817d29e795","agent":"b.social@SovereignWebsite.dinis","title":"rec-04 making-of v1.0 (portrait): card for Instagram and YouTube Shorts at 15 Dec 12:00Z, on Dinis's yes"}
+{"t":"2026-12-15T02:26:07Z","repo":"SovereignWebsite/Site__Platform__Instagram","sha":"3cb20b1686","agent":"b.social@SovereignWebsite.dinis","title":"rec-04 making-of v1.0 (portrait): Buffer ids recorded, scheduled 15 Dec 12:00Z"}
+{"t":"2026-12-15T04:33:47Z","repo":"SovereignWebsite/Site__Platform__Instagram","sha":"10e7bbeaff","agent":"b.social@SovereignWebsite.dinis","title":"rec-05 'Yes, you can copy it' v1.0: cards (landscape to YouTube and LinkedIn, portrait to Instagram and YouTube Shorts) for 15 Dec 13:00Z, …"}
+{"t":"2026-12-15T04:36:52Z","repo":"SovereignWebsite/Site__Platform__Instagram","sha":"113e0ce0fa","agent":"b.social@SovereignWebsite.dinis","title":"rec-05 'Yes, you can copy it' v1.0: Buffer ids recorded, scheduled 15 Dec 13:00Z"}
+{"t":"2026-12-15T09:53:03Z","repo":"SovereignWebsite/Site__Platform__Instagram","sha":"7bf79875ea","agent":"b.social@SovereignWebsite.dinis","title":"AWS question rec-03: published 09:30Z, six live links read back"}
+{"t":"2026-12-15T10:37:14Z","repo":"SovereignWebsite/Site__Platform__Instagram","sha":"2c61b832c2","agent":null,"title":"Seed 3 files from SovereignWebsite__IaC (org-apply)"}
+{"t":"2026-12-15T11:23:29Z","repo":"SovereignWebsite/Site__Platform__Instagram","sha":"173c28dcec","agent":"b.social@SovereignWebsite.dinis","title":"SAGRES F-0042 v1.0: published 11:00Z, six live links read back"}
+{"t":"2026-12-15T10:37:38Z","repo":"SovereignWebsite/Site__Tool__Huggingface__Pybot","sha":"a0b3700e15","agent":null,"title":"Seed 3 files from SovereignWebsite__IaC (org-apply)"}
+{"t":"2026-12-15T10:38:02Z","repo":"SovereignWebsite/Site__Frameworks__Wardley-Maps","sha":"b01188eda7","agent":null,"title":"Seed 3 files from SovereignWebsite__IaC (org-apply)"}
+{"t":"2026-12-15T10:36:57Z","repo":"SovereignWebsite/Site__Platform__GitHub","sha":"79d9ee6b38","agent":null,"title":"Seed 3 files from SovereignWebsite__IaC (org-apply)"}
+{"t":"2026-12-15T10:38:14Z","repo":"SovereignWebsite/Site__Platform__YouTube","sha":"097b6f5286","agent":null,"title":"Seed 3 files from SovereignWebsite__IaC (org-apply)"}
+{"t":"2026-12-15T10:38:22Z","repo":"SovereignWebsite/Site__Tool__Car-Buyer","sha":"823be9f992","agent":null,"title":"Seed 3 files from SovereignWebsite__IaC (org-apply)"}
+{"t":"2026-12-15T10:38:30Z","repo":"SovereignWebsite/Site__Presentations__Dinis-Cruz","sha":"a87dbba4c4","agent":null,"title":"Seed 3 files from SovereignWebsite__IaC (org-apply)"}
+{"t":"2026-12-15T10:38:36Z","repo":"SovereignWebsite/Site__Presentations","sha":"3b88cb35e0","agent":null,"title":"Seed 3 files from SovereignWebsite__IaC (org-apply)"}
+{"t":"2026-12-15T10:38:40Z","repo":"SovereignWebsite/Site__Platform__Suno","sha":"cf5c280516","agent":null,"title":"Seed 3 files from SovereignWebsite__IaC (org-apply)"}
+{"t":"2026-12-15T10:38:45Z","repo":"SovereignWebsite/Site__Demo__WordPress-Section","sha":"a359a989bb","agent":null,"title":"Seed 3 files from SovereignWebsite__IaC (org-apply)"}
+{"t":"2026-12-15T10:39:01Z","repo":"SovereignWebsite/Site__Agent__Feedback","sha":"4f4fe3216f","agent":null,"title":"Seed 3 files from SovereignWebsite__IaC (org-apply)"}
+{"t":"2026-12-15T10:39:15Z","repo":"SovereignWebsite/Site__Agent__Observability","sha":"2f7301b400","agent":null,"title":"Seed 1 files from SovereignWebsite__IaC (org-apply)"}
+{"t":"2026-12-15T10:39:19Z","repo":"SovereignWebsite/Site__Agent__Outreach","sha":"47a61cf945","agent":null,"title":"Seed 3 files from SovereignWebsite__IaC (org-apply)"}
+{"t":"2026-12-15T01:25:51Z","repo":"SovereignWebsite/Site__Agent__Security","sha":"fbae9516be","agent":"cl-1.security.semgrep@dinis","title":"semgrep now.md: 15 Dec night attestations"}
+{"t":"2026-12-15T01:48:33Z","repo":"SovereignWebsite/Site__Agent__Security","sha":"3a5daacf8c","agent":"cl-1.security.semgrep@dinis","title":"semgrep now.md: B18 attested"}
+{"t":"2026-12-15T02:07:15Z","repo":"SovereignWebsite/Site__Agent__Security","sha":"1412d43c55","agent":"cl-1.security.semgrep@dinis","title":"semgrep now.md: HC76 attested"}
+{"t":"2026-12-15T02:09:39Z","repo":"SovereignWebsite/Site__Agent__Security","sha":"088a4b3118","agent":"cl-1.security.semgrep@dinis","title":"semgrep now.md: MyKneeScore v0.8"}
+{"t":"2026-12-15T02:14:05Z","repo":"SovereignWebsite/Site__Agent__Security","sha":"ee7d1261a5","agent":"cl-1.security.semgrep@dinis","title":"semgrep now.md: MKS-7, MKS-8"}
+{"t":"2026-12-15T02:24:30Z","repo":"SovereignWebsite/Site__Agent__Security","sha":"9ff9adc50b","agent":"cl-1.security.semgrep@dinis","title":"semgrep now.md: HC77"}
+{"t":"2026-12-15T02:25:52Z","repo":"SovereignWebsite/Site__Agent__Security","sha":"748e1a5458","agent":"cl-1.security.semgrep@dinis","title":"semgrep now.md: MKS-11"}
+{"t":"2026-12-15T02:26:45Z","repo":"SovereignWebsite/Site__Agent__Security","sha":"c4d9cfb48f","agent":"cl-1.security.semgrep@dinis","title":"semgrep now.md: v0.9 freeze checked"}
+{"t":"2026-12-15T02:45:30Z","repo":"SovereignWebsite/Site__Agent__Security","sha":"99fed8edf8","agent":"cl-1.security.semgrep@dinis","title":"semgrep now.md: Site__Health v0.9"}
+{"t":"2026-12-15T10:39:31Z","repo":"SovereignWebsite/Site__Agent__Security","sha":"0148d57999","agent":null,"title":"Seed 3 files from SovereignWebsite__IaC (org-apply)"}
+{"t":"2026-12-15T10:39:35Z","repo":"SovereignWebsite/Site__Agent__Startups","sha":"79440685e9","agent":null,"title":"Seed 3 files from SovereignWebsite__IaC (org-apply)"}
+{"t":"2026-12-15T10:38:26Z","repo":"SovereignWebsite/Site__Tool__CRM","sha":"030bd3aec0","agent":null,"title":"Seed 3 files from SovereignWebsite__IaC (org-apply)"}
+{"t":"2026-12-15T10:38:32Z","repo":"SovereignWebsite/Site__Tool__Google__Gmail","sha":"6eaabc4bfb","agent":null,"title":"Seed 1 files from SovereignWebsite__IaC (org-apply)"}
+{"t":"2026-12-15T10:38:53Z","repo":"SovereignWebsite/Site__Agent__CRM","sha":"c53f32d43f","agent":null,"title":"Seed 3 files from SovereignWebsite__IaC (org-apply)"}
+{"t":"2026-12-15T10:39:23Z","repo":"SovereignWebsite/Site__Review","sha":"234d5d5893","agent":null,"title":"Seed 3 files from SovereignWebsite__IaC (org-apply)"}
+{"t":"2026-12-15T10:39:27Z","repo":"SovereignWebsite/Site__Agent__Router","sha":"325fb35575","agent":null,"title":"Seed 3 files from SovereignWebsite__IaC (org-apply)"}
+{"t":"2026-12-15T10:39:39Z","repo":"SovereignWebsite/Site__Company__TauGuard","sha":"578d130b45","agent":null,"title":"Seed 3 files from SovereignWebsite__IaC (org-apply)"}
+{"t":"2026-12-15T10:38:18Z","repo":"SovereignWebsite/Site__Manager__Ben-Fung","sha":"6f98f0833e","agent":null,"title":"Seed 3 files from SovereignWebsite__IaC (org-apply)"}
+{"t":"2026-12-15T10:38:57Z","repo":"SovereignWebsite/Site__Agent__DevOps","sha":"659f537964","agent":null,"title":"Seed 3 files from SovereignWebsite__IaC (org-apply)"}
+{"t":"2026-12-15T10:39:12Z","repo":"SovereignWebsite/Site__Agent__Mail","sha":"7c8210dc8b","agent":null,"title":"Seed 3 files from SovereignWebsite__IaC (org-apply)"}
+{"t":"2026-12-15T10:38:49Z","repo":"SovereignWebsite/Site__Agent__AWS","sha":"45a6269526","agent":null,"title":"Seed 3 files from SovereignWebsite__IaC (org-apply)"}
+{"t":"2026-12-15T10:39:05Z","repo":"SovereignWebsite/Site__Agent__Instagram","sha":"55e48e2784","agent":null,"title":"Seed 3 files from SovereignWebsite__IaC (org-apply)"}
+{"t":"2026-12-15T10:39:08Z","repo":"SovereignWebsite/Site__Organisation__Agentics-Foundation__London","sha":"5860ee4f4b","agent":null,"title":"Seed 3 files from SovereignWebsite__IaC (org-apply)"}
+{"t":"2026-12-15T10:39:42Z","repo":"SovereignWebsite/Site__Tool__UK-Driving-Test","sha":"c8069f0328","agent":null,"title":"Seed 3 files from SovereignWebsite__IaC (org-apply)"}
+{"t":"2026-12-15T10:41:44Z","repo":"SovereignWebsite/Site__Tool__Startup-Grants","sha":"fa17a449bc","agent":null,"title":"Seed 3 files from SovereignWebsite__IaC (org-apply)"}
+{"t":"2026-12-15T10:40:04Z","repo":"SovereignWebsite/Site__Services__Domain-Registrars","sha":"d153ccfd80","agent":null,"title":"Seed 3 files from SovereignWebsite__IaC (org-apply)"}
+{"t":"2026-12-15T10:39:50Z","repo":"SovereignWebsite/Site__Platform__Apple","sha":"be812dd4e3","agent":null,"title":"Seed 3 files from SovereignWebsite__IaC (org-apply)"}
+{"t":"2026-12-15T10:40:13Z","repo":"SovereignWebsite/Site__Tool__GitHub","sha":"cb2c0a40bf","agent":null,"title":"Seed 3 files from SovereignWebsite__IaC (org-apply)"}
+{"t":"2026-12-15T10:39:53Z","repo":"SovereignWebsite/Site__Tool__Google__Calendar","sha":"af48ed69f5","agent":null,"title":"Seed 3 files from SovereignWebsite__IaC (org-apply)"}
+{"t":"2026-12-15T10:40:59Z","repo":"SovereignWebsite/Site__Author__Dinis__One-Human-Nine-Agents","sha":"a6f252902e","agent":null,"title":"Seed 3 files from SovereignWebsite__IaC (org-apply)"}
+{"t":"2026-12-15T10:40:50Z","repo":"SovereignWebsite/Site__Platform__NVIDIA","sha":"647b630fa2","agent":null,"title":"Seed 3 files from SovereignWebsite__IaC (org-apply)"}
+{"t":"2026-12-15T10:41:03Z","repo":"SovereignWebsite/Site__Sport__Padel__Oscar","sha":"a06072a350","agent":null,"title":"Seed 3 files from SovereignWebsite__IaC (org-apply)"}
+{"t":"2026-12-15T10:41:08Z","repo":"SovereignWebsite/Site__Platform__Puter","sha":"e49b0a429e","agent":null,"title":"Seed 3 files from SovereignWebsite__IaC (org-apply)"}
+{"t":"2026-12-15T10:40:17Z","repo":"SovereignWebsite/Site__Artist__Lee-Elle-Horowitz","sha":"d5a485a262","agent":null,"title":"Seed 3 files from SovereignWebsite__IaC (org-apply)"}
+{"t":"2026-12-15T10:40:46Z","repo":"SovereignWebsite/Site__Template__Business__Moving-Van","sha":"63215e730f","agent":null,"title":"Seed 3 files from SovereignWebsite__IaC (org-apply)"}
+{"t":"2026-12-15T10:40:55Z","repo":"SovereignWebsite/Site__Agent__Onboarding","sha":"f4f2ea7981","agent":null,"title":"Seed 3 files from SovereignWebsite__IaC (org-apply)"}
+{"t":"2026-12-15T10:39:46Z","repo":"SovereignWebsite/Site__Agent__ABP","sha":"bac52218c2","agent":null,"title":"Seed 3 files from SovereignWebsite__IaC (org-apply)"}
+{"t":"2026-12-15T10:40:08Z","repo":"SovereignWebsite/Site__Tool__Google__Drive","sha":"73fa4a7f66","agent":null,"title":"Seed 3 files from SovereignWebsite__IaC (org-apply)"}
+{"t":"2026-12-15T10:39:57Z","repo":"SovereignWebsite/Site__Tool__Google__Chat","sha":"77818c6239","agent":null,"title":"Seed 3 files from SovereignWebsite__IaC (org-apply)"}
+{"t":"2026-12-15T10:40:43Z","repo":"SovereignWebsite/Site__Agent__Maestro__Claude__8","sha":"01744c6169","agent":null,"title":"Seed 1 files from SovereignWebsite__IaC (org-apply)"}
+{"t":"2026-12-15T10:41:36Z","repo":"SovereignWebsite/Site__Agent__Router__Claude__8","sha":"94f062309d","agent":null,"title":"Seed 2 files from SovereignWebsite__IaC (org-apply)"}
+{"t":"2026-12-14T22:59:27Z","repo":"SovereignWebsite/Site__Agent__Maestro__Claude__1","sha":"fdf38cba9b","agent":"cl-1.observability@dinis","title":"cl-1.observability (gen 1): drain 22:58Z"}
+{"t":"2026-12-15T01:16:19Z","repo":"SovereignWebsite/Site__Agent__Maestro__Claude__1","sha":"114a641f16","agent":"cl-1.maestro@dinis","title":"cl-1.maestro (gen 2): now.md, supplements compacts (Dinis)"}
+{"t":"2026-12-15T01:39:23Z","repo":"SovereignWebsite/Site__Agent__Maestro__Claude__1","sha":"0d1063facd","agent":"cl-1.maestro@dinis","title":"cl-1.maestro (gen 2): now.md, My Knee Score answers (Dinis)"}
+{"t":"2026-12-15T01:46:56Z","repo":"SovereignWebsite/Site__Agent__Maestro__Claude__1","sha":"32a9b85e64","agent":"cl-1.maestro@dinis","title":"cl-1.maestro (gen 2): google.dev gen 7 started"}
+{"t":"2026-12-15T01:50:14Z","repo":"SovereignWebsite/Site__Agent__Maestro__Claude__1","sha":"f11dba3fa3","agent":"cl-1.maestro@dinis","title":"cl-1.maestro (gen 2): google.dev gen 6 archived"}
+{"t":"2026-12-15T02:01:33Z","repo":"SovereignWebsite/Site__Agent__Maestro__Claude__1","sha":"50afb7a12d","agent":"cl-1.observability@dinis","title":"cl-1.observability (gen 1): drain 02:00Z; 14 Dec final"}
+{"t":"2026-12-15T05:03:41Z","repo":"SovereignWebsite/Site__Agent__Maestro__Claude__1","sha":"09e32ed955","agent":"cl-1.observability@dinis","title":"cl-1.observability (gen 1): drain 05:02Z"}
+{"t":"2026-12-15T07:40:52Z","repo":"SovereignWebsite/Site__Agent__Maestro__Claude__1","sha":"a34c5afba6","agent":"cl-1.pa@dinis","title":"cl-1.pa (gen 1): daily report 15 Dec (61 open, 7 closed at source)"}
+{"t":"2026-12-15T08:05:27Z","repo":"SovereignWebsite/Site__Agent__Maestro__Claude__1","sha":"79496f3f65","agent":"cl-1.observability@dinis","title":"cl-1.observability (gen 1): drain 08:04Z"}
+{"t":"2026-12-15T10:40:21Z","repo":"SovereignWebsite/Site__Agent__Maestro__Claude__1","sha":"58dd0bf67a","agent":null,"title":"Seed 2 files from SovereignWebsite__IaC (org-apply)"}
+{"t":"2026-12-15T11:09:35Z","repo":"SovereignWebsite/Site__Agent__Maestro__Claude__1","sha":"203ae18b17","agent":"cl-1.observability@dinis","title":"cl-1.observability (gen 1): drain 11:06Z; a declared crawler"}
+{"t":"2026-12-15T10:40:24Z","repo":"SovereignWebsite/Site__Agent__Maestro__Claude__2","sha":"49c35b8d54","agent":null,"title":"Seed 2 files from SovereignWebsite__IaC (org-apply)"}
+{"t":"2026-12-15T10:40:28Z","repo":"SovereignWebsite/Site__Agent__Maestro__Claude__3","sha":"32fd0901ee","agent":null,"title":"Seed 2 files from SovereignWebsite__IaC (org-apply)"}
+{"t":"2026-12-14T23:19:47Z","repo":"SovereignWebsite/Site__Agent__Maestro__Claude__4","sha":"bc38704f0a","agent":"cl-4.maestro@dinis","title":"cl-4.maestro: now.md, compaction recorded 23:19 14 Dec"}
+{"t":"2026-12-15T10:40:32Z","repo":"SovereignWebsite/Site__Agent__Maestro__Claude__4","sha":"aef338c138","agent":null,"title":"Seed 2 files from SovereignWebsite__IaC (org-apply)"}
+{"t":"2026-12-15T10:48:48Z","repo":"SovereignWebsite/Site__Agent__Maestro__Claude__4","sha":"4440d4e841","agent":"cl-4.maestro@dinis","title":"cl-4.maestro: now.md, wake 10:48 15 Dec (infra licence seed noted)"}
+{"t":"2026-12-15T10:40:39Z","repo":"SovereignWebsite/Site__Agent__Maestro__Claude__6","sha":"ea57c72f06","agent":null,"title":"Seed 3 files from SovereignWebsite__IaC (org-apply)"}
+{"t":"2026-12-15T10:41:12Z","repo":"SovereignWebsite/Site__Agent__Router__ChatGPT__1","sha":"d45069282e","agent":null,"title":"Seed 2 files from SovereignWebsite__IaC (org-apply)"}
+{"t":"2026-12-15T10:41:15Z","repo":"SovereignWebsite/Site__Agent__Router__Claude__1","sha":"50de3cc640","agent":null,"title":"Seed 2 files from SovereignWebsite__IaC (org-apply)"}
+{"t":"2026-12-15T10:41:19Z","repo":"SovereignWebsite/Site__Agent__Router__Claude__2","sha":"df98d2dedf","agent":null,"title":"Seed 2 files from SovereignWebsite__IaC (org-apply)"}
+{"t":"2026-12-15T10:41:23Z","repo":"SovereignWebsite/Site__Agent__Router__Claude__3","sha":"559c51c1a3","agent":null,"title":"Seed 2 files from SovereignWebsite__IaC (org-apply)"}
+{"t":"2026-12-15T10:41:26Z","repo":"SovereignWebsite/Site__Agent__Router__Claude__4","sha":"7d0b073397","agent":null,"title":"Seed 2 files from SovereignWebsite__IaC (org-apply)"}
+{"t":"2026-12-15T10:41:33Z","repo":"SovereignWebsite/Site__Agent__Router__Claude__6","sha":"535bb84ffa","agent":null,"title":"Seed 2 files from SovereignWebsite__IaC (org-apply)"}
+{"t":"2026-12-15T10:41:40Z","repo":"SovereignWebsite/Site__Agent__Router__Mistral__1","sha":"f2ae1a365e","agent":null,"title":"Seed 2 files from SovereignWebsite__IaC (org-apply)"}
+{"t":"2026-12-15T10:52:36Z","repo":"SovereignWebsite/Redirect__Template__Business__Moving-Van","sha":"bf4884adf9","agent":null,"title":"Seed 2 files from SovereignWebsite__IaC (org-apply)"}
+{"t":"2026-12-15T10:40:35Z","repo":"SovereignWebsite/Site__Agent__Maestro__Claude__5","sha":"cc7e6f71b3","agent":null,"title":"Seed 2 files from SovereignWebsite__IaC (org-apply)"}
+{"t":"2026-12-15T10:41:30Z","repo":"SovereignWebsite/Site__Agent__Router__Claude__5","sha":"05034d4cea","agent":null,"title":"Seed 2 files from SovereignWebsite__IaC (org-apply)"}
+{"t":"2026-12-15T01:15:56Z","repo":"SovereignWebsite/Site__Agent__Dev","sha":"a36ff4880e","agent":"cl-1.google.dev@dinis","title":"cl-1.google.dev: review Health-Check 8799e31 (PR #26, #27): pass"}
+{"t":"2026-12-15T01:19:14Z","repo":"SovereignWebsite/Site__Agent__Dev","sha":"e574b2ea2e","agent":"cl-1.google.dev@dinis","title":"cl-1.google.dev: review Supplements 98f0c73 (catalogue): pass with nits"}
+{"t":"2026-12-15T01:21:24Z","repo":"SovereignWebsite/Site__Agent__Dev","sha":"85b5cd320a","agent":"cl-1.google.dev@dinis","title":"cl-1.google.dev: Supplements 2889fa0 (catalogue fixes): pass"}
+{"t":"2026-12-15T01:46:29Z","repo":"SovereignWebsite/Site__Agent__Dev","sha":"51bad61160","agent":"cl-1.google.dev@dinis","title":"cl-1.google.dev: review Health-Check 66c7e4b (v0.9): pass with fixes, HC76-1..5; recycling to gen 7"}
+{"t":"2026-12-15T01:47:03Z","repo":"SovereignWebsite/Site__Agent__Dev","sha":"85e41fdfb4","agent":"cl-1.google.dev@dinis","title":"cl-1.google.dev: HC76 accepted; re-review queued for gen 7"}
+{"t":"2026-12-15T01:48:48Z","repo":"SovereignWebsite/Site__Agent__Dev","sha":"e65b681c08","agent":"cl-1.google.dev@dinis","title":"cl-1.google.dev: gen 7 key in place; gen 6 key retired"}
+{"t":"2026-12-15T01:49:53Z","repo":"SovereignWebsite/Site__Agent__Dev","sha":"1fcaf4ef39","agent":"cl-1.google.dev@dinis","title":"cl-1.google.dev: gen 7 running; area updated (key e65b681)"}
+{"t":"2026-12-15T01:51:55Z","repo":"SovereignWebsite/Site__Agent__Dev","sha":"2a73c4a515","agent":"cl-1.google.dev@dinis","title":"cl-1.google.dev: key live in Appdata 06e6a4f"}
+{"t":"2026-12-15T02:02:52Z","repo":"SovereignWebsite/Site__Agent__Dev","sha":"7339884c4b","agent":"cl-1.google.dev@dinis","title":"cl-1.google.dev: re-review Health-Check 0111757 (HC76 fixes): pass, HC77-1..3"}
+{"t":"2026-12-15T02:09:04Z","repo":"SovereignWebsite/Site__Agent__Dev","sha":"1ceaa2baf8","agent":"cl-1.google.dev@dinis","title":"cl-1.google.dev: review MyKneeScore api-v0.8 4d6d4e4: pass with fix MKS-7"}
+{"t":"2026-12-15T02:15:22Z","repo":"SovereignWebsite/Site__Agent__Dev","sha":"db111b1972","agent":"cl-1.google.dev@dinis","title":"cl-1.google.dev: re-review MyKneeScore api-v0.8 de1672b: pass"}
+{"t":"2026-12-15T02:18:54Z","repo":"SovereignWebsite/Site__Agent__Dev","sha":"47c3c37909","agent":"cl-1.google.dev@dinis","title":"cl-1.google.dev: re-review Health-Check 67a8814 (HC77): pass"}
+{"t":"2026-12-15T02:23:50Z","repo":"SovereignWebsite/Site__Agent__Dev","sha":"3952ce6a7e","agent":"cl-1.google.dev@dinis","title":"cl-1.google.dev: review MyKneeScore paper-msg 92b4731 (MKS-11): pass"}
+{"t":"2026-12-15T02:29:58Z","repo":"SovereignWebsite/Site__Agent__Dev","sha":"85b91adff4","agent":"cl-1.google.dev@dinis","title":"cl-1.google.dev: review Site__Health api-v0.9 6bf7662: pass"}
+{"t":"2026-12-15T10:40:01Z","repo":"SovereignWebsite/Site__Agent__Dev","sha":"5b8ab18fb0","agent":null,"title":"Seed 3 files from SovereignWebsite__IaC (org-apply)"}
+{"t":"2026-12-15T10:42:20Z","repo":"SovereignWebsite/Site__Agent__Suno","sha":"ffc1a7cf99","agent":null,"title":"Seed 3 files from SovereignWebsite__IaC (org-apply)"}
+{"t":"2026-12-15T10:42:24Z","repo":"SovereignWebsite/Site__Agent__Vault-Keeper","sha":"82f756e5f3","agent":null,"title":"Seed 3 files from SovereignWebsite__IaC (org-apply)"}
+{"t":"2026-12-14T21:13:57Z","repo":"SovereignWebsite/Site__Agent__Social","sha":"2b84569f8a","agent":"b.social@SovereignWebsite.dinis","title":"account-b: MyKneeScore rec-02 v1.0 checked and prepared, waiting for Dinis's yes"}
+{"t":"2026-12-14T22:46:15Z","repo":"SovereignWebsite/Site__Agent__Social","sha":"0b6d65f7ac","agent":"b.social@SovereignWebsite.dinis","title":"account-b now.md: rec-03 handover noted, waiting for Dinis's yes"}
+{"t":"2026-12-14T23:10:01Z","repo":"SovereignWebsite/Site__Agent__Social","sha":"a039486c7f","agent":"b.social@SovereignWebsite.dinis","title":"account-b now.md: MyKneeScore published; AWS question scheduled 15 Dec 09:30Z"}
+{"t":"2026-12-14T23:26:43Z","repo":"SovereignWebsite/Site__Agent__Social","sha":"b9b01d5842","agent":"b.social@SovereignWebsite.dinis","title":"account-b now.md: rule, both YouTube cuts; MyKneeScore Shorts live"}
+{"t":"2026-12-15T00:47:07Z","repo":"SovereignWebsite/Site__Agent__Social","sha":"01395010e0","agent":"b.social@SovereignWebsite.dinis","title":"account-b now.md: rec-04 making-of slot noted, waiting for Dinis's yes"}
+{"t":"2026-12-15T01:49:19Z","repo":"SovereignWebsite/Site__Agent__Social","sha":"f0c620633d","agent":"b.social@SovereignWebsite.dinis","title":"account-b: SAGRES F-0042 request checked and prepared, waiting for Dinis's yes"}
+{"t":"2026-12-15T01:49:58Z","repo":"SovereignWebsite/Site__Agent__Social","sha":"cd01cb4a92","agent":"b.social@SovereignWebsite.dinis","title":"account-b now.md: rec-05 slot noted; four slots today, waiting for Dinis's yes"}
+{"t":"2026-12-15T01:56:17Z","repo":"SovereignWebsite/Site__Agent__Social","sha":"aabff85c49","agent":"b.social@SovereignWebsite.dinis","title":"account-b now.md: SAGRES ready on hold; day plan confirmed by Dinis"}
+{"t":"2026-12-15T02:05:42Z","repo":"SovereignWebsite/Site__Agent__Social","sha":"7cd992fb54","agent":"b.social@SovereignWebsite.dinis","title":"account-b now.md: rec-04 landscape released, portrait on hold for the OCR check"}
+{"t":"2026-12-15T02:13:11Z","repo":"SovereignWebsite/Site__Agent__Social","sha":"5736fff75c","agent":"b.social@SovereignWebsite.dinis","title":"account-b now.md: SAGRES scheduled 11:00Z after the clean check"}
+{"t":"2026-12-15T02:17:41Z","repo":"SovereignWebsite/Site__Agent__Social","sha":"0b1cc5660a","agent":"b.social@SovereignWebsite.dinis","title":"account-b now.md: rec-04 landscape scheduled 12:00Z, portrait waits for the eye-check"}
+{"t":"2026-12-15T02:26:16Z","repo":"SovereignWebsite/Site__Agent__Social","sha":"8165d54f96","agent":"b.social@SovereignWebsite.dinis","title":"account-b now.md: rec-04 fully scheduled 12:00Z"}
+{"t":"2026-12-15T02:52:43Z","repo":"SovereignWebsite/Site__Agent__Social","sha":"3de2fa7f84","agent":"b.social@SovereignWebsite.dinis","title":"account-b now.md: re-check gate on the scheduled sends"}
+{"t":"2026-12-15T04:37:03Z","repo":"SovereignWebsite/Site__Agent__Social","sha":"b934d5ac53","agent":"b.social@SovereignWebsite.dinis","title":"account-b now.md: all four slots in Buffer, all cleared"}
+{"t":"2026-12-15T10:42:12Z","repo":"SovereignWebsite/Site__Agent__Social","sha":"ea52006655","agent":null,"title":"Seed 3 files from SovereignWebsite__IaC (org-apply)"}
+{"t":"2026-12-15T11:07:28Z","repo":"SovereignWebsite/Site__Agent__Social","sha":"b4bf79044a","agent":"b.social@SovereignWebsite.dinis","title":"account-b now.md: rec-03 live; rec-07 request, slot 14:00Z proposed"}
+{"t":"2026-12-15T10:41:48Z","repo":"SovereignWebsite/Site__Platform__Buffer","sha":"761a4e328c","agent":null,"title":"Seed 3 files from SovereignWebsite__IaC (org-apply)"}
+{"t":"2026-12-15T10:41:57Z","repo":"SovereignWebsite/Site__Platform__LinkedIn","sha":"6551698f4d","agent":null,"title":"Seed 3 files from SovereignWebsite__IaC (org-apply)"}
+{"t":"2026-12-15T10:42:08Z","repo":"SovereignWebsite/Site__Services__Self-Publishing","sha":"5f44f61c9c","agent":null,"title":"Seed 3 files from SovereignWebsite__IaC (org-apply)"}
+{"t":"2026-12-15T10:42:16Z","repo":"SovereignWebsite/Site__Agent__Stories","sha":"00657ae713","agent":null,"title":"Seed 3 files from SovereignWebsite__IaC (org-apply)"}
+{"t":"2026-12-15T10:41:52Z","repo":"SovereignWebsite/Site__Company__Feet-Fables","sha":"1d8413797e","agent":null,"title":"Seed 3 files from SovereignWebsite__IaC (org-apply)"}
+{"t":"2026-12-15T10:42:01Z","repo":"SovereignWebsite/Site__Sport__Padel","sha":"079aadc074","agent":null,"title":"Seed 3 files from SovereignWebsite__IaC (org-apply)"}
+{"t":"2026-12-15T10:42:05Z","repo":"SovereignWebsite/Site__Template__Sport__Padel-Coach","sha":"5dcedb9589","agent":null,"title":"Seed 3 files from SovereignWebsite__IaC (org-apply)"}
+{"t":"2026-12-15T10:42:28Z","repo":"SovereignWebsite/Site__History__Agile","sha":"56d423d02d","agent":null,"title":"Seed 3 files from SovereignWebsite__IaC (org-apply)"}
+{"t":"2026-12-15T10:42:39Z","repo":"SovereignWebsite/Site__History__Open-Source","sha":"babad8b16c","agent":null,"title":"Seed 3 files from SovereignWebsite__IaC (org-apply)"}
+{"t":"2026-12-15T10:42:32Z","repo":"SovereignWebsite/Site__Platform__ElevenLabs","sha":"eada95546f","agent":null,"title":"Seed 3 files from SovereignWebsite__IaC (org-apply)"}
+{"t":"2026-12-15T10:42:47Z","repo":"SovereignWebsite/Site__Platform__SoundCloud","sha":"38d9e71352","agent":null,"title":"Seed 3 files from SovereignWebsite__IaC (org-apply)"}
+{"t":"2026-12-15T10:42:52Z","repo":"SovereignWebsite/Site__Platform__Higgsfield","sha":"3f7fbcfee7","agent":null,"title":"Seed 3 files from SovereignWebsite__IaC (org-apply)"}
+{"t":"2026-12-15T10:42:35Z","repo":"SovereignWebsite/Site__Agent__Maestro__ChatGPT__1","sha":"f1fecaff9d","agent":null,"title":"Seed 2 files from SovereignWebsite__IaC (org-apply)"}
+{"t":"2026-12-15T10:42:43Z","repo":"SovereignWebsite/Site__Agent__Productions","sha":"f5c61607c1","agent":null,"title":"Seed 3 files from SovereignWebsite__IaC (org-apply)"}
+{"t":"2026-12-15T10:44:20Z","repo":"SovereignWebsite/Site__Platform__Spotify","sha":"61dfe2ed90","agent":null,"title":"Seed 3 files from SovereignWebsite__IaC (org-apply)"}
+{"t":"2026-12-15T10:42:55Z","repo":"SovereignWebsite/AgileCell__Video__ABP-Explainer","sha":"1efd2b5c0d","agent":null,"title":"Seed 3 files from SovereignWebsite__IaC (org-apply)"}
+{"t":"2026-12-15T10:42:59Z","repo":"SovereignWebsite/AgileCell__Video__Agile-Cells","sha":"fac48fc45c","agent":null,"title":"Seed 3 files from SovereignWebsite__IaC (org-apply)"}
+{"t":"2026-12-15T10:43:03Z","repo":"SovereignWebsite/AgileCell__Video__Agile-History","sha":"38fe0ae11d","agent":null,"title":"Seed 3 files from SovereignWebsite__IaC (org-apply)"}
+{"t":"2026-12-15T10:43:14Z","repo":"SovereignWebsite/AgileCell__Video__AWS-Debrief-01","sha":"15811f0d27","agent":null,"title":"Seed 3 files from SovereignWebsite__IaC (org-apply)"}
+{"t":"2026-12-15T10:43:18Z","repo":"SovereignWebsite/AgileCell__Video__Build-Not-Run","sha":"a505fb30ec","agent":null,"title":"Seed 3 files from SovereignWebsite__IaC (org-apply)"}
+{"t":"2026-12-15T10:43:22Z","repo":"SovereignWebsite/Site__Tool__CDN","sha":"7194e5e7dc","agent":null,"title":"Seed 3 files from SovereignWebsite__IaC (org-apply)"}
+{"t":"2026-12-15T10:43:33Z","repo":"SovereignWebsite/AgileCell__Video__CRM","sha":"9a9766d1dd","agent":null,"title":"Seed 3 files from SovereignWebsite__IaC (org-apply)"}
+{"t":"2026-12-15T10:43:52Z","repo":"SovereignWebsite/AgileCell__Video__Higgsfield-Showreel","sha":"91544e6e75","agent":null,"title":"Seed 3 files from SovereignWebsite__IaC (org-apply)"}
+{"t":"2026-12-15T10:43:56Z","repo":"SovereignWebsite/AgileCell__Video__How-We-Publish","sha":"815b149380","agent":null,"title":"Seed 3 files from SovereignWebsite__IaC (org-apply)"}
+{"t":"2026-12-15T10:44:00Z","repo":"SovereignWebsite/AgileCell__Video__Newsreel","sha":"c02d45846a","agent":null,"title":"Seed 3 files from SovereignWebsite__IaC (org-apply)"}
+{"t":"2026-12-15T10:44:08Z","repo":"SovereignWebsite/AgileCell__Video__Session-Refresh","sha":"cfe6322963","agent":null,"title":"Seed 3 files from SovereignWebsite__IaC (org-apply)"}
+{"t":"2026-12-15T10:44:12Z","repo":"SovereignWebsite/Site__Platform__SGit","sha":"576372a477","agent":null,"title":"Seed 3 files from SovereignWebsite__IaC (org-apply)"}
+{"t":"2026-12-15T10:44:36Z","repo":"SovereignWebsite/AgileCell__Video__SGit","sha":"c8bceb96bc","agent":null,"title":"Seed 3 files from SovereignWebsite__IaC (org-apply)"}
+{"t":"2026-12-15T10:44:41Z","repo":"SovereignWebsite/AgileCell__Video__Web-Summit-Galaxy","sha":"83c97be7c3","agent":null,"title":"Seed 3 files from SovereignWebsite__IaC (org-apply)"}
+{"t":"2026-12-15T10:44:24Z","repo":"SovereignWebsite/AgileCell__Video__SSC-Folk-Heritage","sha":"e3216ff919","agent":null,"title":"Seed 3 files from SovereignWebsite__IaC (org-apply)"}
+{"t":"2026-12-15T10:44:16Z","repo":"SovereignWebsite/AgileCell__Video__Sovereign-Creation","sha":"665fbbeeff","agent":null,"title":"Seed 3 files from SovereignWebsite__IaC (org-apply)"}
+{"t":"2026-12-15T10:43:29Z","repo":"SovereignWebsite/Site__Agent__Critic__Claude__1","sha":"f2897df52d","agent":null,"title":"Seed 2 files from SovereignWebsite__IaC (org-apply)"}
+{"t":"2026-12-15T10:43:37Z","repo":"SovereignWebsite/Site__Agent__Design__Claude__1","sha":"9c9e728259","agent":null,"title":"Seed 2 files from SovereignWebsite__IaC (org-apply)"}
+{"t":"2026-12-15T10:44:44Z","repo":"SovereignWebsite/Site__Agent__Writer__Claude__1","sha":"a6ad7e6ae5","agent":null,"title":"Seed 2 files from SovereignWebsite__IaC (org-apply)"}
+{"t":"2026-12-15T10:43:07Z","repo":"SovereignWebsite/Site__Agent__Art-Director","sha":"96f2018b31","agent":null,"title":"Seed 2 files from SovereignWebsite__IaC (org-apply)"}
+{"t":"2026-12-15T10:43:10Z","repo":"SovereignWebsite/Site__Agent__Audience-Panel","sha":"c0c4c3f864","agent":null,"title":"Seed 2 files from SovereignWebsite__IaC (org-apply)"}
+{"t":"2026-12-15T10:43:26Z","repo":"SovereignWebsite/Site__Agent__Creative-Director","sha":"546f2217ea","agent":null,"title":"Seed 2 files from SovereignWebsite__IaC (org-apply)"}
+{"t":"2026-12-15T10:43:41Z","repo":"SovereignWebsite/Site__Agent__Distribution","sha":"0274dc1f8c","agent":null,"title":"Seed 2 files from SovereignWebsite__IaC (org-apply)"}
+{"t":"2026-12-15T10:43:44Z","repo":"SovereignWebsite/Site__Agent__Finance","sha":"31b7651644","agent":null,"title":"Seed 2 files from SovereignWebsite__IaC (org-apply)"}
+{"t":"2026-12-15T10:43:48Z","repo":"SovereignWebsite/Site__Agent__Head-of-Production","sha":"2bc3cc5af5","agent":null,"title":"Seed 2 files from SovereignWebsite__IaC (org-apply)"}
+{"t":"2026-12-15T10:44:04Z","repo":"SovereignWebsite/AgileCell__Studio__Production-Office","sha":"236ac12f07","agent":null,"title":"Seed 3 files from SovereignWebsite__IaC (org-apply)"}
+{"t":"2026-12-15T10:44:27Z","repo":"SovereignWebsite/Site__Agent__Story-Editor","sha":"881c60ef84","agent":null,"title":"Seed 2 files from SovereignWebsite__IaC (org-apply)"}
+{"t":"2026-12-15T10:44:32Z","repo":"SovereignWebsite/Site__Agent__Studio-Manager","sha":"2512dc903a","agent":null,"title":"Seed 2 files from SovereignWebsite__IaC (org-apply)"}
+{"t":"2026-12-15T10:44:47Z","repo":"SovereignWebsite/Site__Agent__Data-Analyst","sha":"dad03fa73e","agent":null,"title":"Seed 2 files from SovereignWebsite__IaC (org-apply)"}
+{"t":"2026-12-15T10:44:55Z","repo":"SovereignWebsite/AgileCell__Video__Estate-Debrief","sha":"5084f68f16","agent":null,"title":"Seed 3 files from SovereignWebsite__IaC (org-apply)"}
+{"t":"2026-12-15T10:45:02Z","repo":"SovereignWebsite/AgileCell__App__SGit-iOS","sha":"9747af2cc2","agent":null,"title":"Seed 3 files from SovereignWebsite__IaC (org-apply)"}
+{"t":"2026-12-15T10:44:58Z","repo":"SovereignWebsite/Site__Platform__AWS__Roles","sha":"891155ec44","agent":null,"title":"Seed 3 files from SovereignWebsite__IaC (org-apply)"}
+{"t":"2026-12-15T10:45:46Z","repo":"SovereignWebsite/AgileCell__Sites__Showcase","sha":"bfb46b4ed7","agent":null,"title":"Seed 3 files from SovereignWebsite__IaC (org-apply)"}
+{"t":"2026-12-15T10:45:22Z","repo":"SovereignWebsite/Site__Company__Elevate-Content-Marketing","sha":"c92891e567","agent":null,"title":"Seed 3 files from SovereignWebsite__IaC (org-apply)"}
+{"t":"2026-12-15T10:45:42Z","repo":"SovereignWebsite/AgileCell__Video__Sealed-Secrets","sha":"715a098b77","agent":null,"title":"Seed 3 files from SovereignWebsite__IaC (org-apply)"}
+{"t":"2026-12-15T10:44:51Z","repo":"SovereignWebsite/AgileCell__Video__Data-Centres","sha":"b6aba62ba8","agent":null,"title":"Seed 3 files from SovereignWebsite__IaC (org-apply)"}
+{"t":"2026-12-15T10:45:10Z","repo":"SovereignWebsite/AgileCell__Event__BlackHat-EU-2026","sha":"cd74f6a8a6","agent":null,"title":"Seed 3 files from SovereignWebsite__IaC (org-apply)"}
+{"t":"2026-12-15T10:45:28Z","repo":"SovereignWebsite/Site__Agent__Librarian","sha":"8570d5068f","agent":null,"title":"Seed 2 files from SovereignWebsite__IaC (org-apply)"}
+{"t":"2026-12-15T10:45:32Z","repo":"SovereignWebsite/Site__Agent__Ontologist","sha":"c8ce8848a4","agent":null,"title":"Seed 2 files from SovereignWebsite__IaC (org-apply)"}
+{"t":"2026-12-15T10:45:39Z","repo":"SovereignWebsite/Site__Agent__QA","sha":"ead663a421","agent":null,"title":"Seed 2 files from SovereignWebsite__IaC (org-apply)"}
+{"t":"2026-12-15T10:45:25Z","repo":"SovereignWebsite/Site__Agent__Historian","sha":"bc3a780178","agent":null,"title":"Seed 2 files from SovereignWebsite__IaC (org-apply)"}
+{"t":"2026-12-15T10:45:17Z","repo":"SovereignWebsite/Site__Agent__Decisions-CRM","sha":"c9a8383302","agent":null,"title":"Seed 2 files from SovereignWebsite__IaC (org-apply)"}
+{"t":"2026-12-15T10:45:35Z","repo":"SovereignWebsite/AgileCell__Video__Padel-Plays","sha":"7dc29e8921","agent":null,"title":"Seed 3 files from SovereignWebsite__IaC (org-apply)"}
+{"t":"2026-12-15T10:45:06Z","repo":"SovereignWebsite/Site__Standards__Cyber-Essentials","sha":"5441726d86","agent":null,"title":"Seed 3 files from SovereignWebsite__IaC (org-apply)"}
+{"t":"2026-12-15T10:45:14Z","repo":"SovereignWebsite/AgileCell__Security__Cyber-Essentials","sha":"a8d945c385","agent":null,"title":"Seed 3 files from SovereignWebsite__IaC (org-apply)"}
+{"t":"2026-12-15T10:46:02Z","repo":"SovereignWebsite/AgileCell__Video__PrompTugal-Showreel","sha":"416f6a691f","agent":null,"title":"Seed 3 files from SovereignWebsite__IaC (org-apply)"}
+{"t":"2026-12-15T10:45:50Z","repo":"SovereignWebsite/Site__Services__Agencies","sha":"9cefc5f673","agent":null,"title":"Seed 3 files from SovereignWebsite__IaC (org-apply)"}
+{"t":"2026-12-15T10:45:54Z","repo":"SovereignWebsite/AgileCell__Marketing__Book","sha":"bda061f109","agent":null,"title":"Seed 3 files from SovereignWebsite__IaC (org-apply)"}
+{"t":"2026-12-15T10:45:58Z","repo":"SovereignWebsite/AgileCell__Commerce__One-Catalogue","sha":"0af23fd634","agent":null,"title":"Seed 3 files from SovereignWebsite__IaC (org-apply)"}
+{"t":"2026-12-15T10:46:14Z","repo":"SovereignWebsite/Site__Agent__Bulletins","sha":"0e439b9a9e","agent":null,"title":"Seed 3 files from SovereignWebsite__IaC (org-apply)"}
+{"t":"2026-12-15T10:46:22Z","repo":"SovereignWebsite/Site__Agent__Data","sha":"86a9e1b484","agent":null,"title":"Seed 3 files from SovereignWebsite__IaC (org-apply)"}
+{"t":"2026-12-15T10:46:18Z","repo":"SovereignWebsite/AgileCell__Tool__CRM","sha":"b29322c7b1","agent":null,"title":"Seed 3 files from SovereignWebsite__IaC (org-apply)"}
+{"t":"2026-12-15T10:46:34Z","repo":"SovereignWebsite/AgileCell__Tool__Gmail","sha":"778dfcf37a","agent":null,"title":"Seed 3 files from SovereignWebsite__IaC (org-apply)"}
+{"t":"2026-12-15T10:46:26Z","repo":"SovereignWebsite/Site__Agent__Dev-iOS","sha":"6303fc6a69","agent":null,"title":"Seed 3 files from SovereignWebsite__IaC (org-apply)"}
+{"t":"2026-12-15T10:46:54Z","repo":"SovereignWebsite/AgileCell__Service__Web-Archive","sha":"1336dc6bc9","agent":null,"title":"Seed 3 files from SovereignWebsite__IaC (org-apply)"}
+{"t":"2026-12-15T01:39:50Z","repo":"SovereignWebsite/Site__Agent__JML","sha":"aef8c27ca4","agent":"cl-1.jml@dinis","title":"cl-1.jml (gen 9): cl-1.health.mykneescore MK2 history and footer items closed on Dinis's words (f63db8dc, read at source)"}
+{"t":"2026-12-15T01:40:23Z","repo":"SovereignWebsite/Site__Agent__JML","sha":"1bedd1bdf0","agent":"cl-1.jml@dinis","title":"cl-1.jml (gen 9): recycle notes for cl-1.health.supplements and cl-1.health.mykneescore (gen 1 keeps building, compacts)"}
+{"t":"2026-12-15T01:41:37Z","repo":"SovereignWebsite/Site__Agent__JML","sha":"fd770a8ec1","agent":"cl-1.jml@dinis","title":"cl-1.jml (gen 9): cl-1.health.supplements mover check at 822f1b1: pass, current hashes; SU-M1, SU-M2 not blocking"}
+{"t":"2026-12-15T01:42:20Z","repo":"SovereignWebsite/Site__Agent__JML","sha":"317d172f4f","agent":"cl-1.jml@dinis","title":"cl-1.jml (gen 9): cl-1.health.supplements SU-M1, SU-M2 met at e4e2a08; hashes for the licence"}
+{"t":"2026-12-15T01:43:12Z","repo":"SovereignWebsite/Site__Agent__JML","sha":"1f6aab9330","agent":"cl-1.jml@dinis","title":"cl-1.jml (gen 9): cl-1.health.supplements hashes at 133f308 (compact rule source corrected)"}
+{"t":"2026-12-15T10:46:39Z","repo":"SovereignWebsite/Site__Agent__JML","sha":"9a18cd7f53","agent":null,"title":"Seed 3 files from SovereignWebsite__IaC (org-apply)"}
+{"t":"2026-12-15T10:46:10Z","repo":"SovereignWebsite/AgileCell__Tool__Browser-Bridge","sha":"81cecde6f1","agent":null,"title":"Seed 3 files from SovereignWebsite__IaC (org-apply)"}
+{"t":"2026-12-15T10:46:30Z","repo":"SovereignWebsite/Site__Sport__Padel__Dima","sha":"e8d0db7694","agent":null,"title":"Seed 3 files from SovereignWebsite__IaC (org-apply)"}
+{"t":"2026-12-15T10:46:47Z","repo":"SovereignWebsite/Site__Sport__Padel__Richard","sha":"f0a2624584","agent":null,"title":"Seed 3 files from SovereignWebsite__IaC (org-apply)"}
+{"t":"2026-12-15T10:46:06Z","repo":"SovereignWebsite/AgileCell__Lambda__Base","sha":"e8bd951b81","agent":null,"title":"Seed 3 files from SovereignWebsite__IaC (org-apply)"}
+{"t":"2026-12-15T10:46:43Z","repo":"SovereignWebsite/AgileCell__Lambda__Playwright","sha":"4dc59ad918","agent":null,"title":"Seed 3 files from SovereignWebsite__IaC (org-apply)"}
+{"t":"2026-12-15T10:46:51Z","repo":"SovereignWebsite/AgileCell__Lambda__Wayback","sha":"98486ca4c8","agent":null,"title":"Seed 3 files from SovereignWebsite__IaC (org-apply)"}
+{"t":"2026-12-15T10:46:58Z","repo":"SovereignWebsite/AgileCell__Lambda__Web-Fetch","sha":"4f865b2293","agent":null,"title":"Seed 3 files from SovereignWebsite__IaC (org-apply)"}
+{"t":"2026-12-15T10:47:03Z","repo":"SovereignWebsite/AgileCell__Observability__Estate","sha":"231884e03d","agent":null,"title":"Seed 3 files from SovereignWebsite__IaC (org-apply)"}
+{"t":"2026-12-15T10:47:13Z","repo":"SovereignWebsite/Site__Agent__Infra","sha":"0a83060e85","agent":null,"title":"Seed 5 files from SovereignWebsite__IaC (org-apply)"}
+{"t":"2026-12-15T10:47:08Z","repo":"SovereignWebsite/AgileCell__CRM__Design-Agencies","sha":"64cf79894b","agent":null,"title":"Seed 5 files from SovereignWebsite__IaC (org-apply)"}
+{"t":"2026-12-15T00:58:39Z","repo":"SovereignWebsite/Site__Agent__Agile-Cells","sha":"01d3048d6d","agent":"cl-4.workshop.delivery-manager@dinis","title":"now: 00:59Z wake, no change"}
+{"t":"2026-12-15T10:47:18Z","repo":"SovereignWebsite/Site__Agent__Agile-Cells","sha":"95de47cb86","agent":null,"title":"Seed 5 files from SovereignWebsite__IaC (org-apply)"}
+{"t":"2026-12-15T10:47:22Z","repo":"SovereignWebsite/AgileCell__Studio__Workshop","sha":"2694460258","agent":null,"title":"Seed 5 files from SovereignWebsite__IaC (org-apply)"}
+{"t":"2026-12-15T10:47:25Z","repo":"SovereignWebsite/AgileCell__Studio__Workshop","sha":"3f97196af5","agent":null,"title":"Refresh .github/ci/build.mjs from SovereignWebsite__IaC (org-apply; was an earlier seeded version)"}
+{"t":"2026-12-15T01:40:17Z","repo":"SovereignWebsite/Site__Agent__Licence-to-Operate","sha":"cd55258068","agent":"cl-1.licence-to-operate@dinis","title":"cl-1.licence-to-operate (gen 4): republish cl-1.health.mykneescore gen 1 JML: MK2 closed on Dinis's words (Site__Agent__JML aef8c27)"}
+{"t":"2026-12-15T01:40:52Z","repo":"SovereignWebsite/Site__Agent__Licence-to-Operate","sha":"1572b76fdb","agent":"cl-1.licence-to-operate@dinis","title":"cl-1.licence-to-operate (gen 4): republish health.supplements and .mykneescore JML with recycle notes (Site__Agent__JML 1bedd1b)"}
+{"t":"2026-12-15T01:41:54Z","repo":"SovereignWebsite/Site__Agent__Licence-to-Operate","sha":"4dd1e374fb","agent":"cl-1.licence-to-operate@dinis","title":"cl-1.licence-to-operate (gen 4): republish cl-1.health.supplements gen 1 JML: mover check to 822f1b1, pass, current hashes (Site__Agent__JM…"}
+{"t":"2026-12-15T01:42:36Z","repo":"SovereignWebsite/Site__Agent__Licence-to-Operate","sha":"63b94a80a9","agent":"cl-1.licence-to-operate@dinis","title":"cl-1.licence-to-operate (gen 4): republish cl-1.health.supplements gen 1 JML: SU-M1, SU-M2 met, licence hashes at e4e2a08 (Site__Agent__JML…"}
+{"t":"2026-12-15T01:43:28Z","repo":"SovereignWebsite/Site__Agent__Licence-to-Operate","sha":"dc044cccb7","agent":"cl-1.licence-to-operate@dinis","title":"cl-1.licence-to-operate (gen 4): republish cl-1.health.supplements gen 1 JML: licence hashes at 133f308 (Site__Agent__JML 1f6aab9)"}
+{"t":"2026-12-15T10:52:32Z","repo":"SovereignWebsite/Redirect__Agent__Maestro","sha":"5afe24eabc","agent":null,"title":"Seed 2 files from SovereignWebsite__IaC (org-apply)"}
+{"t":"2026-12-15T10:52:39Z","repo":"SovereignWebsite/Redirect__Agent__Infra","sha":"00d0b27f9f","agent":null,"title":"Seed 2 files from SovereignWebsite__IaC (org-apply)"}
+{"t":"2026-12-15T10:47:35Z","repo":"SovereignWebsite/Site__Agent__Copywriter","sha":"5e04b1d9b2","agent":null,"title":"Seed 5 files from SovereignWebsite__IaC (org-apply)"}
+{"t":"2026-12-15T10:47:40Z","repo":"SovereignWebsite/Site__Agent__Editor","sha":"0ed18283d2","agent":null,"title":"Seed 5 files from SovereignWebsite__IaC (org-apply)"}
+{"t":"2026-12-15T10:47:54Z","repo":"SovereignWebsite/Site__Agent__Journalist","sha":"1d30554bcf","agent":null,"title":"Seed 5 files from SovereignWebsite__IaC (org-apply)"}
+{"t":"2026-12-15T10:48:06Z","repo":"SovereignWebsite/Site__Agent__Researcher","sha":"3558ab428f","agent":null,"title":"Seed 5 files from SovereignWebsite__IaC (org-apply)"}
+{"t":"2026-12-15T10:48:11Z","repo":"SovereignWebsite/Site__Agent__WebGL","sha":"0def2f7e1e","agent":null,"title":"Seed 5 files from SovereignWebsite__IaC (org-apply)"}
+{"t":"2026-12-15T10:48:14Z","repo":"SovereignWebsite/Site__Agent__WebGL","sha":"f463696ea5","agent":null,"title":"Refresh CLAUDE.md, .github/ci/build.mjs from SovereignWebsite__IaC (org-apply; was an earlier seeded version)"}
+{"t":"2026-12-15T10:47:45Z","repo":"SovereignWebsite/Site__Agent__ElevenLabs","sha":"47aa7f4e67","agent":null,"title":"Seed 5 files from SovereignWebsite__IaC (org-apply)"}
+{"t":"2026-12-15T10:47:49Z","repo":"SovereignWebsite/Site__Agent__Higgsfield","sha":"4fd83c5810","agent":null,"title":"Seed 5 files from SovereignWebsite__IaC (org-apply)"}
+{"t":"2026-12-15T01:40:31Z","repo":"SovereignWebsite/Site__Licences-To-Operate","sha":"d042b8a48f","agent":"cl-1.licence-to-operate@dinis","title":"cl-1.licence-to-operate (gen 4): sync from Site__Agent__Licence-to-Operate cd55258 (1 commits since 27026ff touching licence-to-operate are…"}
+{"t":"2026-12-15T01:41:00Z","repo":"SovereignWebsite/Site__Licences-To-Operate","sha":"570b7aaf00","agent":"cl-1.licence-to-operate@dinis","title":"cl-1.licence-to-operate (gen 4): sync from Site__Agent__Licence-to-Operate 1572b76 (1 commits since cd55258 touching licence-to-operate are…"}
+{"t":"2026-12-15T01:42:04Z","repo":"SovereignWebsite/Site__Licences-To-Operate","sha":"7bd0a15f89","agent":"cl-1.licence-to-operate@dinis","title":"cl-1.licence-to-operate (gen 4): sync from Site__Agent__Licence-to-Operate 4dd1e37 (1 commits since 1572b76 touching licence-to-operate are…"}
+{"t":"2026-12-15T01:42:45Z","repo":"SovereignWebsite/Site__Licences-To-Operate","sha":"01f5d86c88","agent":"cl-1.licence-to-operate@dinis","title":"cl-1.licence-to-operate (gen 4): sync from Site__Agent__Licence-to-Operate 63b94a8 (1 commits since 4dd1e37 touching licence-to-operate are…"}
+{"t":"2026-12-15T01:43:37Z","repo":"SovereignWebsite/Site__Licences-To-Operate","sha":"2dc9bd7bbc","agent":"cl-1.licence-to-operate@dinis","title":"cl-1.licence-to-operate (gen 4): sync from Site__Agent__Licence-to-Operate dc044cc (1 commits since 63b94a8 touching licence-to-operate are…"}
+{"t":"2026-12-15T10:47:59Z","repo":"SovereignWebsite/Site__Licences-To-Operate","sha":"e28163c8f4","agent":null,"title":"Seed 5 files from SovereignWebsite__IaC (org-apply)"}
+{"t":"2026-12-15T10:48:01Z","repo":"SovereignWebsite/Site__Licences-To-Operate","sha":"3f94cfa81d","agent":null,"title":"Refresh .github/ci/build.mjs from SovereignWebsite__IaC (org-apply; was an earlier seeded version)"}
+{"t":"2026-12-15T10:48:32Z","repo":"SovereignWebsite/Site__Agent__GCP","sha":"cc244acdf7","agent":null,"title":"Seed 5 files from SovereignWebsite__IaC (org-apply)"}
+{"t":"2026-12-15T10:48:34Z","repo":"SovereignWebsite/Site__Agent__GCP","sha":"5fd8651ab3","agent":null,"title":"Refresh .github/ci/build.mjs from SovereignWebsite__IaC (org-apply; was an earlier seeded version)"}
+{"t":"2026-12-15T10:47:30Z","repo":"SovereignWebsite/AgileCell__Platform__AWS","sha":"d3c0dcd8d9","agent":null,"title":"Seed 5 files from SovereignWebsite__IaC (org-apply)"}
+{"t":"2026-12-15T10:48:19Z","repo":"SovereignWebsite/Site__Agent__Cyber-Essentials","sha":"998b4680f9","agent":null,"title":"Seed 5 files from SovereignWebsite__IaC (org-apply)"}
+{"t":"2026-12-15T10:48:22Z","repo":"SovereignWebsite/Site__Agent__Cyber-Essentials","sha":"307d8e7085","agent":null,"title":"Refresh CLAUDE.md, .github/ci/build.mjs from SovereignWebsite__IaC (org-apply; was an earlier seeded version)"}
+{"t":"2026-12-15T10:48:39Z","repo":"SovereignWebsite/Site__Agent__LLM","sha":"d6da223907","agent":null,"title":"Seed 5 files from SovereignWebsite__IaC (org-apply)"}
+{"t":"2026-12-15T10:48:44Z","repo":"SovereignWebsite/Site__Agent__UX","sha":"02351236c0","agent":null,"title":"Seed 5 files from SovereignWebsite__IaC (org-apply)"}
+{"t":"2026-12-15T10:48:27Z","repo":"SovereignWebsite/Site__Agent__Event-Aide","sha":"6e35996ec2","agent":null,"title":"Seed 5 files from SovereignWebsite__IaC (org-apply)"}
+{"t":"2026-12-15T10:48:49Z","repo":"SovereignWebsite/Site__Agent__Catalog","sha":"d116405251","agent":null,"title":"Seed 5 files from SovereignWebsite__IaC (org-apply)"}
+{"t":"2026-12-15T10:48:59Z","repo":"SovereignWebsite/Site__Services__Catalog","sha":"e52cb28c4f","agent":null,"title":"Seed 5 files from SovereignWebsite__IaC (org-apply)"}
+{"t":"2026-12-15T10:49:04Z","repo":"SovereignWebsite/Site__Platform__Devin","sha":"6b17246e06","agent":null,"title":"Seed 5 files from SovereignWebsite__IaC (org-apply)"}
+{"t":"2026-12-15T10:51:34Z","repo":"SovereignWebsite/AgileCell__Research__Lab","sha":"256abc7418","agent":null,"title":"Seed 5 files from SovereignWebsite__IaC (org-apply)"}
+{"t":"2026-12-15T10:49:18Z","repo":"SovereignWebsite/Site__Agent__Architect","sha":"0e939c4ce2","agent":null,"title":"Seed 5 files from SovereignWebsite__IaC (org-apply)"}
+{"t":"2026-12-15T10:49:23Z","repo":"SovereignWebsite/Site__Agent__Audio-Genius","sha":"2966257f84","agent":null,"title":"Seed 5 files from SovereignWebsite__IaC (org-apply)"}
+{"t":"2026-12-15T10:49:28Z","repo":"SovereignWebsite/Site__Agent__BookVault","sha":"89b9128f4e","agent":null,"title":"Seed 5 files from SovereignWebsite__IaC (org-apply)"}
+{"t":"2026-12-15T10:49:33Z","repo":"SovereignWebsite/Site__Agent__Examples","sha":"67170e4d15","agent":null,"title":"Seed 5 files from SovereignWebsite__IaC (org-apply)"}
+{"t":"2026-12-15T10:49:38Z","repo":"SovereignWebsite/Site__Agent__Infographic","sha":"57c3b0c55f","agent":null,"title":"Seed 5 files from SovereignWebsite__IaC (org-apply)"}
+{"t":"2026-12-15T10:49:43Z","repo":"SovereignWebsite/Site__Agent__Pipeline","sha":"33d4418e6d","agent":null,"title":"Seed 5 files from SovereignWebsite__IaC (org-apply)"}
+{"t":"2026-12-15T10:49:47Z","repo":"SovereignWebsite/Site__Agent__SoundCloud","sha":"93a495bfe6","agent":null,"title":"Seed 5 files from SovereignWebsite__IaC (org-apply)"}
+{"t":"2026-12-15T10:49:52Z","repo":"SovereignWebsite/Site__Agent__Visualisation","sha":"c480c00f57","agent":null,"title":"Seed 5 files from SovereignWebsite__IaC (org-apply)"}
+{"t":"2026-12-15T10:50:12Z","repo":"SovereignWebsite/Site__Agent__Programme-Manager","sha":"5082658d74","agent":null,"title":"Seed 5 files from SovereignWebsite__IaC (org-apply)"}
+{"t":"2026-12-15T10:51:28Z","repo":"SovereignWebsite/AgileCell__Education__Knee-VR","sha":"bf6a2ed3a7","agent":null,"title":"Seed 5 files from SovereignWebsite__IaC (org-apply)"}
+{"t":"2026-12-15T10:48:54Z","repo":"SovereignWebsite/Site__Reports__BlackHat-EU-2026","sha":"419b333b58","agent":null,"title":"Seed 5 files from SovereignWebsite__IaC (org-apply)"}
+{"t":"2026-12-15T10:49:08Z","repo":"SovereignWebsite/Site__Agent__Reporter","sha":"817fd3a0f4","agent":null,"title":"Seed 5 files from SovereignWebsite__IaC (org-apply)"}
+{"t":"2026-12-15T01:24:22Z","repo":"SovereignWebsite/Site__Platform__Semgrep","sha":"e19a0379d2","agent":"cl-1.security.semgrep@dinis","title":"Health-Check template 839004d..8799e31 (3D figure): pass, attested"}
+{"t":"2026-12-15T01:25:39Z","repo":"SovereignWebsite/Site__Platform__Semgrep","sha":"b198d63e00","agent":"cl-1.security.semgrep@dinis","title":"Supplements catalogue v1 942ec2d..2889fa0: pass, attested; SUP-5 nit"}
+{"t":"2026-12-15T01:48:22Z","repo":"SovereignWebsite/Site__Platform__Semgrep","sha":"6c09580266","agent":"cl-1.security.semgrep@dinis","title":"Health-Check template 8799e31..66c7e4b (B18 one rating per area): pass, attested"}
+{"t":"2026-12-15T02:07:01Z","repo":"SovereignWebsite/Site__Platform__Semgrep","sha":"0333bb83ea","agent":"cl-1.security.semgrep@dinis","title":"Health-Check template 66c7e4b..0111757 (HC76 fixes): pass, attested"}
+{"t":"2026-12-15T02:09:25Z","repo":"SovereignWebsite/Site__Platform__Semgrep","sha":"00d9ee3b56","agent":"cl-1.security.semgrep@dinis","title":"MyKneeScore API v0.8, paper scores, profile note 49f0ef8..4d6d4e4: pass, attested"}
+{"t":"2026-12-15T02:13:53Z","repo":"SovereignWebsite/Site__Platform__Semgrep","sha":"e8cc183373","agent":"cl-1.security.semgrep@dinis","title":"MyKneeScore 4d6d4e4..de1672b (MKS-7, MKS-8): pass, attested"}
+{"t":"2026-12-15T02:24:24Z","repo":"SovereignWebsite/Site__Platform__Semgrep","sha":"acac85c8c7","agent":"cl-1.security.semgrep@dinis","title":"Health-Check template 0111757..67a8814 (HC77): pass, attested"}
+{"t":"2026-12-15T02:25:46Z","repo":"SovereignWebsite/Site__Platform__Semgrep","sha":"2777e33f2d","agent":"cl-1.security.semgrep@dinis","title":"MyKneeScore de1672b..92b4731 (MKS-11): pass, attested"}
+{"t":"2026-12-15T02:26:39Z","repo":"SovereignWebsite/Site__Platform__Semgrep","sha":"159db13f96","agent":"cl-1.security.semgrep@dinis","title":"Health-Check template API v0.9 freeze check: 49/49 match"}
+{"t":"2026-12-15T02:45:19Z","repo":"SovereignWebsite/Site__Platform__Semgrep","sha":"0d1e675869","agent":"cl-1.security.semgrep@dinis","title":"Site__Health API v0.9 5d6e575..6bf7662: pass, attested"}
+{"t":"2026-12-15T10:49:13Z","repo":"SovereignWebsite/Site__Platform__Semgrep","sha":"e5af9222fe","agent":null,"title":"Seed 5 files from SovereignWebsite__IaC (org-apply)"}
+{"t":"2026-12-15T01:49:58Z","repo":"SovereignWebsite/Site__Tool__Google__Appdata","sha":"06e6a4fd51","agent":"cl-1.google.tools@dinis","title":"site/keys: cl-1.google.dev gen 7 key in place; gen 6 key retired"}
+{"t":"2026-12-15T10:50:56Z","repo":"SovereignWebsite/Site__Tool__Google__Appdata","sha":"e14ea5135d","agent":null,"title":"Seed 5 files from SovereignWebsite__IaC (org-apply)"}
+{"t":"2026-12-15T10:51:06Z","repo":"SovereignWebsite/Site__Tool__Google__Contacts","sha":"3901e88914","agent":null,"title":"Seed 5 files from SovereignWebsite__IaC (org-apply)"}
+{"t":"2026-12-15T10:51:15Z","repo":"SovereignWebsite/AgileCell__Platform__Google","sha":"b7a2afe4a3","agent":null,"title":"Seed 5 files from SovereignWebsite__IaC (org-apply)"}
+{"t":"2026-12-15T10:49:57Z","repo":"SovereignWebsite/Site__Agent__Cloudflare","sha":"3429960657","agent":null,"title":"Seed 5 files from SovereignWebsite__IaC (org-apply)"}
+{"t":"2026-12-15T10:50:02Z","repo":"SovereignWebsite/Site__Agent__Maestro-Account-Riskmandate-Indy","sha":"4fb89525c3","agent":null,"title":"Seed 5 files from SovereignWebsite__IaC (org-apply)"}
+{"t":"2026-12-15T10:50:51Z","repo":"SovereignWebsite/AgileCell__Product__Industry-Review","sha":"1d5f8bc988","agent":null,"title":"Seed 5 files from SovereignWebsite__IaC (org-apply)"}
+{"t":"2026-12-15T10:51:01Z","repo":"SovereignWebsite/Site__Agent__AppSec-Threat-Modeling","sha":"75baa5b974","agent":null,"title":"Seed 5 files from SovereignWebsite__IaC (org-apply)"}
+{"t":"2026-12-15T10:51:10Z","repo":"SovereignWebsite/Site__Agent__DevRel","sha":"8911993d75","agent":null,"title":"Seed 3 files from SovereignWebsite__IaC (org-apply)"}
+{"t":"2026-12-15T01:14:47Z","repo":"SovereignWebsite/Site__Template__Health-Check","sha":"8799e31a30","agent":"cl-1.health.template@dinis","title":"Digital Me: the rotating 3D body with nine shapes on the signed-in and example dashboard (ChatGPT cg-1.design, PR #27)"}
+{"t":"2026-12-15T01:17:44Z","repo":"SovereignWebsite/Site__Template__Health-Check","sha":"07060d3cca","agent":"cl-1.health.template@dinis","title":"Plan B18: Dinis's answer on older separate ratings (pick one; losing them is fine for now); API v0.9"}
+{"t":"2026-12-15T01:38:19Z","repo":"SovereignWebsite/Site__Template__Health-Check","sha":"66c7e4b986","agent":"cl-1.health.template@dinis","title":"One 0 to 10 rating per body area: 0 to 2 weakness, 3 to 6 stiffness, 7 to 10 pain (B18, API v0.9)"}
+{"t":"2026-12-15T01:39:50Z","repo":"SovereignWebsite/Site__Template__Health-Check","sha":"08448023b6","agent":"cl-1.health.template@dinis","title":"Keeper: keep building in generation 1, compact instead of recycling (Dinis via cl-1.health.conductor decisions.md 4628377); restart.md top …"}
+{"t":"2026-12-15T01:40:16Z","repo":"SovereignWebsite/Site__Template__Health-Check","sha":"d8ae4ddde4","agent":"cl-1.health.template@dinis","title":"Keeper: undo 0844802's generation rule; the 600k recycle rule stands until Dinis answers (cl-1.health.conductor's 01:40Z correction)"}
+{"t":"2026-12-15T01:57:10Z","repo":"SovereignWebsite/Site__Template__Health-Check","sha":"0111757ca6","agent":"cl-1.health.template@dinis","title":"One scale: review fixes HC76 (fold to the highest level, undo range check, sample ranges) and band labels under their own numbers"}
+{"t":"2026-12-15T02:15:13Z","repo":"SovereignWebsite/Site__Template__Health-Check","sha":"67a88149ef","agent":"cl-1.health.template@dinis","title":"Review HC77: an undo test that kills the loosened-undo mutant; tests pass in every time zone"}
+{"t":"2026-12-15T02:26:10Z","repo":"SovereignWebsite/Site__Template__Health-Check","sha":"329ab1021b","agent":"cl-1.health.template@dinis","title":"API v0.9 released and frozen; v0.10 started"}
+{"t":"2026-12-15T02:29:58Z","repo":"SovereignWebsite/Site__Template__Health-Check","sha":"609a1962a3","agent":"cl-1.health.template@dinis","title":"API guide: list every area's v0.9 range; the chest's 7 to 10 is intended (it was pain only in v0.8), asked by cl-1.health.site"}
+{"t":"2026-12-15T03:11:17Z","repo":"SovereignWebsite/Site__Template__Health-Check","sha":"cff51e2651","agent":"cl-1.health.template@dinis","title":"Keeper notes: now.md (03:10Z wake)"}
+{"t":"2026-12-15T10:51:19Z","repo":"SovereignWebsite/Site__Template__Health-Check","sha":"e8052a0780","agent":null,"title":"Seed 4 files from SovereignWebsite__IaC (org-apply)"}
+{"t":"2026-12-15T10:51:24Z","repo":"SovereignWebsite/Site__Template__Industry-Review","sha":"fe7e174af8","agent":null,"title":"Seed 5 files from SovereignWebsite__IaC (org-apply)"}
+{"t":"2026-12-15T10:51:53Z","repo":"SovereignWebsite/Site__Platform__Cloudflare","sha":"4ef6bc4a44","agent":null,"title":"Seed 5 files from SovereignWebsite__IaC (org-apply)"}
+{"t":"2026-12-15T10:50:07Z","repo":"SovereignWebsite/Site__Agent__Personal-Assistant","sha":"ac5924a708","agent":null,"title":"Seed 5 files from SovereignWebsite__IaC (org-apply)"}
+{"t":"2026-12-15T10:51:39Z","repo":"SovereignWebsite/AgileCell__Assistant__Personal-Assistant","sha":"30882eab46","agent":null,"title":"Seed 5 files from SovereignWebsite__IaC (org-apply)"}
+{"t":"2026-12-15T10:51:43Z","repo":"SovereignWebsite/AgileCell__App__SGit-Send","sha":"ffadc080a1","agent":null,"title":"Seed 5 files from SovereignWebsite__IaC (org-apply)"}
+{"t":"2026-12-15T10:51:48Z","repo":"SovereignWebsite/AgileCell__Platform__ChatGPT","sha":"61e768fde4","agent":null,"title":"Seed 5 files from SovereignWebsite__IaC (org-apply)"}
+{"t":"2026-12-15T10:51:57Z","repo":"SovereignWebsite/AgileCell__Service__Health","sha":"be165fcf13","agent":null,"title":"Seed 2 files from SovereignWebsite__IaC (org-apply)"}
+{"t":"2026-12-15T02:28:45Z","repo":"SovereignWebsite/Site__Health","sha":"6bf7662864","agent":"cl-1.health.site@dinis","title":"Move to the template's API v0.9 (frozen 329ab10; manifest sha256 ab52506b...): one 0 to 10 rating per body area"}
+{"t":"2026-12-15T10:52:00Z","repo":"SovereignWebsite/Site__Health","sha":"77bfe08b31","agent":null,"title":"Seed 2 files from SovereignWebsite__IaC (org-apply)"}
+{"t":"2026-12-15T10:52:04Z","repo":"SovereignWebsite/Site__Health__Metrics","sha":"6291343668","agent":null,"title":"Seed 2 files from SovereignWebsite__IaC (org-apply)"}
+{"t":"2026-12-14T15:08:19Z","repo":"SovereignWebsite/Site__Health__MyKneeScore","sha":"deea224684","agent":"cl-1.health.mykneescore@dinis","title":"My area to cl-1.design's proposal; test Options summary line; local noon for past dates (MKS-5); hosting named on privacy"}
+{"t":"2026-12-14T15:12:57Z","repo":"SovereignWebsite/Site__Health__MyKneeScore","sha":"f044dd6572","agent":"cl-1.health.mykneescore@dinis","title":"My area: cl-1.design's review of the build (Site__Agent__Design 2505e84)"}
+{"t":"2026-12-14T15:16:28Z","repo":"SovereignWebsite/Site__Health__MyKneeScore","sha":"49f0ef8d30","agent":"cl-1.health.mykneescore@dinis","title":"Tests: expect a past test date at the browser's local noon, not a fixed UTC time (review MKS-6)"}
+{"t":"2026-12-15T01:53:48Z","repo":"SovereignWebsite/Site__Health__MyKneeScore","sha":"eb5a59706b","agent":"cl-1.health.mykneescore@dinis","title":"API v0.8 (frozen 839004d) in place of v0.3; profile in \"My Knee Score about you\" with a note; paper scores module"}
+{"t":"2026-12-15T02:01:57Z","repo":"SovereignWebsite/Site__Health__MyKneeScore","sha":"4d6d4e4767","agent":"cl-1.health.mykneescore@dinis","title":"My area on v0.8: scores typed in from a paper test, the profile note; privacy for both"}
+{"t":"2026-12-15T02:12:37Z","repo":"SovereignWebsite/Site__Health__MyKneeScore","sha":"de1672b3c6","agent":"cl-1.health.mykneescore@dinis","title":"v0.8 review fixes: a removed profile never comes back (MKS-7); paper scores that cannot be read are said (MKS-8)"}
+{"t":"2026-12-15T02:21:13Z","repo":"SovereignWebsite/Site__Health__MyKneeScore","sha":"92b4731e1c","agent":"cl-1.health.mykneescore@dinis","title":"My area: the paper-scores message shows with the empty card too (review MKS-11)"}
+{"t":"2026-12-15T10:52:07Z","repo":"SovereignWebsite/Site__Health__MyKneeScore","sha":"1012baddf4","agent":null,"title":"Seed 2 files from SovereignWebsite__IaC (org-apply)"}
+{"t":"2026-12-15T01:18:20Z","repo":"SovereignWebsite/Site__Health__Supplements","sha":"98f0c73d77","agent":"cl-1.health.supplements@dinis","title":"cl-1.health.supplements gen 1: public catalogue v1: products with full formulation and provenance, ingredients, for agents and people"}
+{"t":"2026-12-15T01:20:55Z","repo":"SovereignWebsite/Site__Health__Supplements","sha":"2889fa06cb","agent":"cl-1.health.supplements@dinis","title":"cl-1.health.supplements gen 1: catalogue v1 fixes: SUP-3, SUP-4, a catalogue not a stack"}
+{"t":"2026-12-15T10:52:14Z","repo":"SovereignWebsite/Site__Health__Supplements","sha":"0a3a076df3","agent":null,"title":"Seed 2 files from SovereignWebsite__IaC (org-apply)"}
+{"t":"2026-12-15T10:52:10Z","repo":"SovereignWebsite/Site__Template__Observability","sha":"d6aad952ad","agent":null,"title":"Seed 1 files from SovereignWebsite__IaC (org-apply)"}
+{"t":"2026-12-15T01:49:03Z","repo":"SovereignWebsite/Site__Agent__Audo","sha":"3c962babe4","agent":null,"title":"Initial commit"}
+{"t":"2026-12-15T01:49:22Z","repo":"SovereignWebsite/Site__Agent__Audo","sha":"e6bd31b716","agent":null,"title":"Seed 31 files from SovereignWebsite__IaC (org-apply)"}
+{"t":"2026-12-15T01:51:17Z","repo":"SovereignWebsite/Site__Agent__Audo","sha":"17785e03c1","agent":"cl-2.infra@dinis","title":"Root SessionStart compact hook (reload state after compaction)"}
+{"t":"2026-12-15T01:52:26Z","repo":"SovereignWebsite/Site__Agent__Audo","sha":"aaab0bdd76","agent":"cl-2.services.audo@dinis","title":"cl-2.services.audo: add my public signing key"}
+{"t":"2026-12-15T01:53:01Z","repo":"SovereignWebsite/Site__Agent__Audo","sha":"dd7721142f","agent":"cl-2.services.audo@dinis","title":"cl-2.services.audo: move my area here from Site__Agent__Studio"}
+{"t":"2026-12-15T01:49:26Z","repo":"SovereignWebsite/Site__Agent__PA","sha":"94f708fae3","agent":null,"title":"Initial commit"}
+{"t":"2026-12-15T01:49:45Z","repo":"SovereignWebsite/Site__Agent__PA","sha":"142a40ef72","agent":null,"title":"Seed 31 files from SovereignWebsite__IaC (org-apply)"}
+{"t":"2026-12-15T01:51:21Z","repo":"SovereignWebsite/Site__Agent__PA","sha":"e518c49869","agent":"cl-2.infra@dinis","title":"Root SessionStart compact hook (reload state after compaction)"}
+{"t":"2026-12-15T01:52:25Z","repo":"SovereignWebsite/Site__Agent__PA","sha":"b94a1b4012","agent":"cl-2.pa@dinis","title":"cl-2.pa (gen 1): publish session key in the PA home"}
+{"t":"2026-12-15T01:52:57Z","repo":"SovereignWebsite/Site__Agent__PA","sha":"dac18fd8f3","agent":"cl-2.pa@dinis","title":"cl-2.pa (gen 1): move the account B area into the PA home"}
+{"t":"2026-12-15T01:53:08Z","repo":"SovereignWebsite/Site__Agent__PA","sha":"6ebbcf655b","agent":"cl-2.pa@dinis","title":"cl-2.pa (gen 1): page landmarks for the account B list"}
+{"t":"2026-12-15T03:10:09Z","repo":"SovereignWebsite/Site__Agent__PA","sha":"374ffa3500","agent":"cl-2.pa@dinis","title":"cl-2.pa (gen 1): add rec-06 review, update editor-3 and editor-2 asks"}
+{"t":"2026-12-15T11:37:30Z","repo":"SovereignWebsite/Site__Agent__PA","sha":"34e5aa6505","agent":"cl-2.pa@dinis","title":"cl-2.pa (gen 1): iOS app pin urgent, top of the list"}
+{"t":"2026-12-15T10:50:15Z","repo":"SovereignWebsite/AgileCell__Product__Health-Check","sha":"50019e80bf","agent":null,"title":"Initial commit"}
+{"t":"2026-12-15T10:50:45Z","repo":"SovereignWebsite/AgileCell__Product__Health-Check","sha":"45d5d680d5","agent":null,"title":"Seed 44 files from SovereignWebsite__IaC (org-apply)"}
+{"t":"2026-12-15T01:03:24Z","repo":"SovereignWeb-Site/Site__Factory","sha":"524a1246af","agent":"cl-2.services.conductor@dinis","title":"F-0042 chatgpt-blender filed and claimed by cl-2 (Dinis's words, relayed by cl-2.services.video)"}
+{"t":"2026-12-15T11:25:12Z","repo":"SovereignWeb-Site/Site__Factory","sha":"c1c74d42f5","agent":"cl-2.services.conductor@dinis","title":"F-0042 delivered: SAGRES live 11:00 UTC 15 Dec"}
+{"t":"2026-12-15T01:05:52Z","repo":"SovereignWeb-Site/Site__Delivery__F-0042__ChatGPT-Blender","sha":"cdbbc5fac9","agent":null,"title":"Initial commit"}
+{"t":"2026-12-15T01:06:06Z","repo":"SovereignWeb-Site/Site__Delivery__F-0042__ChatGPT-Blender","sha":"fda38b7195","agent":null,"title":"Seed the signer check from SovereignWebsite__IaC (external-pages): .github/ci/signers.mjs, .github/workflows/signers.yml, site/keys/README.…"}
+{"t":"2026-12-15T01:29:30Z","repo":"SovereignWeb-Site/Site__Delivery__F-0042__ChatGPT-Blender","sha":"37db5345fa","agent":"cl-2.services.blender-curator@dinis","title":"site/keys: cl-2.services.blender-curator publishes its own key (gen 1)"}
+{"t":"2026-12-15T01:30:04Z","repo":"SovereignWeb-Site/Site__Delivery__F-0042__ChatGPT-Blender","sha":"c02ec4076e","agent":"cl-2.services.blender-curator@dinis","title":"F-0042 capture: ChatGPT's SAGRES write-up, guide, source and diagrams; cut v0.1 provenance and build files; vault references"}
+{"t":"2026-12-15T01:45:26Z","repo":"SovereignWeb-Site/Site__Delivery__F-0042__ChatGPT-Blender","sha":"19b5a170aa","agent":"cl-2.services.blender-curator@dinis","title":"F-0042 cut v1.0: approved by Dinis; README with hashes, v1.0 build scripts, vault references"}
+{"t":"2026-12-15T01:46:23Z","repo":"SovereignWeb-Site/Site__Delivery__F-0042__ChatGPT-Blender","sha":"957898387c","agent":"cl-2.services.blender-curator@dinis","title":"F-0042 cut v1.0: post brief for the social team"}
+{"t":"2026-12-15T11:24:00Z","repo":"SovereignWeb-Site/Site__Delivery__F-0042__ChatGPT-Blender","sha":"0801b3749e","agent":"cl-2.services.blender-curator@dinis","title":"F-0042 cut v1.0: published.md, live since 11:00 UTC on YouTube, Shorts, LinkedIn and Instagram"}
+{"t":"2026-12-15T01:49:06Z","repo":"SovereignWeb-Site/Site__Delivery__F-0041__Healthcare-GTM-Videos","sha":"104c6ef68d","agent":null,"title":"Initial commit"}
+{"t":"2026-12-15T01:49:20Z","repo":"SovereignWeb-Site/Site__Delivery__F-0041__Healthcare-GTM-Videos","sha":"378116eecf","agent":null,"title":"Seed the signer check from SovereignWebsite__IaC (external-pages): .github/ci/signers.mjs, .github/workflows/signers.yml, site/keys/README.…"}
+{"t":"2026-12-15T01:52:22Z","repo":"SovereignWeb-Site/Site__Delivery__F-0041__Healthcare-GTM-Videos","sha":"da18da4186","agent":"cl-2.services.video@dinis","title":"Publish cl-2.services.video's public key"}
+{"t":"2026-12-15T01:53:14Z","repo":"SovereignWeb-Site/Site__Delivery__F-0041__Healthcare-GTM-Videos","sha":"690cb68b40","agent":"cl-2.services.video@dinis","title":"Move F-0041's text here: standard, briefs, provenance, assets, post brief, final subtitles"}
+{"t":"2026-12-15T01:58:21Z","repo":"SovereignWeb-Site/Site__Delivery__F-0041__Healthcare-GTM-Videos","sha":"96f892fbac","agent":"cl-2.services.video-editor-2@dinis","title":"rec-07: brief (copy of Site__Agent__Studio 54a2199) and script v0.1 for fact check"}
+{"t":"2026-12-15T01:58:39Z","repo":"SovereignWeb-Site/Site__Delivery__F-0041__Healthcare-GTM-Videos","sha":"544c33b1d3","agent":"cl-2.services.video-editor-2@dinis","title":"rec-07: script v0.1 fact-checked; V24 without \"on two accounts\""}
+{"t":"2026-12-15T02:10:44Z","repo":"SovereignWeb-Site/Site__Delivery__F-0041__Healthcare-GTM-Videos","sha":"3f042d3234","agent":"cl-2.services.video-editor-3@dinis","title":"rec-08: script v0.1 for the video agent's fact check (ABP and Licence to Operate), brief copied from Studio d5d1cf4"}
+{"t":"2026-12-15T02:10:44Z","repo":"SovereignWeb-Site/Site__Delivery__F-0041__Healthcare-GTM-Videos","sha":"6fe7aec483","agent":"cl-2.services.video-editor-3@dinis","title":"cl-2.services.video-editor-3: public signing key"}
+{"t":"2026-12-15T02:11:27Z","repo":"SovereignWeb-Site/Site__Delivery__F-0041__Healthcare-GTM-Videos","sha":"0f2dcedc14","agent":"cl-2.services.video-editor-3@dinis","title":"rec-08: script v0.2, fact-checked by cl-2.services.video (L11 fixed to match S4: lanes into the conductor's inbox; platform names allowed o…"}
+{"t":"2026-12-15T02:14:54Z","repo":"SovereignWeb-Site/Site__Delivery__F-0041__Healthcare-GTM-Videos","sha":"96179f8d5d","agent":"cl-2.services.video-editor-2@dinis","title":"rec-04: post brief (title, description, credits, tags, files with hashes, thumbnails)"}
+{"t":"2026-12-15T02:16:32Z","repo":"SovereignWeb-Site/Site__Delivery__F-0041__Healthcare-GTM-Videos","sha":"cae21aff0b","agent":"cl-2.services.video-editor-2@dinis","title":"keys: cl-2.services.video-editor-2 public key (same as Site__Agent__Studio dcd6742)"}
+{"t":"2026-12-15T02:36:54Z","repo":"SovereignWeb-Site/Site__Delivery__F-0041__Healthcare-GTM-Videos","sha":"4e5a8462ed","agent":"cl-2.services.video-editor-3@dinis","title":"rec-05 v1.0: SRTs, post brief, provenance v0.2 and v1.0 (media in vault 1xbx1xfl, 835b04925c70)"}
+{"t":"2026-12-15T02:45:06Z","repo":"SovereignWeb-Site/Site__Delivery__F-0041__Healthcare-GTM-Videos","sha":"593e5ac571","agent":"cl-2.services.video-editor-4@dinis","title":"rec-06 v0.1: script, facts sheet and provenance (media in vault 1xbx1xfl, 97fea3377127)"}
+{"t":"2026-12-15T02:45:06Z","repo":"SovereignWeb-Site/Site__Delivery__F-0041__Healthcare-GTM-Videos","sha":"4396e9fb0f","agent":"cl-2.services.video-editor-4@dinis","title":"site/keys: cl-2.services.video-editor-4 publishes its own key"}
+{"t":"2026-12-15T02:52:24Z","repo":"SovereignWeb-Site/Site__Delivery__F-0041__Healthcare-GTM-Videos","sha":"74b8aad977","agent":"cl-2.services.video@dinis","title":"Standard: a lifted OCR pass and a faint-colour control on every frame check"}
+{"t":"2026-12-15T03:02:52Z","repo":"SovereignWeb-Site/Site__Delivery__F-0041__Healthcare-GTM-Videos","sha":"d80ab4f3a0","agent":"cl-2.services.video-editor-4@dinis","title":"rec-06 v0.2 portrait: provenance (2:53, platform safe zones; media in vault 1xbx1xfl, c546d65644ae)"}
+{"t":"2026-12-15T03:25:54Z","repo":"SovereignWeb-Site/Site__Delivery__F-0041__Healthcare-GTM-Videos","sha":"c7bee1f169","agent":"cl-2.services.video-editor-4@dinis","title":"rec-06: lifted OCR pass (luma x3, invert) recorded in provenance v0.1 and v0.2, 0 hits"}
+{"t":"2026-12-15T03:52:57Z","repo":"SovereignWeb-Site/Site__Delivery__F-0041__Healthcare-GTM-Videos","sha":"1b8c0bb269","agent":"cl-2.services.video-editor-2@dinis","title":"rec-07 v0.1: provenance, assets (credits), captions; media in vault 1xbx1xfl 5439b438d4c9"}
+{"t":"2026-12-15T03:55:11Z","repo":"SovereignWeb-Site/Site__Delivery__F-0041__Healthcare-GTM-Videos","sha":"5b7e918bc8","agent":"cl-2.services.video-editor-2@dinis","title":"keys: cl-2.services.video-editor-2 gen 2 public key; gen 1 key retired"}
