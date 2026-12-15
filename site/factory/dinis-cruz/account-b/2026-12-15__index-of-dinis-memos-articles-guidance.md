@@ -39,7 +39,7 @@ Nothing else calls itself an index of memos or guidance (grep of Site__Agent__Ma
 1. Site__Agent__PA account-b/attention.json (updated 15:15 UTC 15 Dec), kept by cl-2.pa; cl-1.pa keeps cl-1/pa/open-questions.md in Site__Agent__Maestro__Claude__1.
 
 ### CRM ideas and vision
-Dinis clarified (15:30 UTC 15 Dec, relayed by b.maestro) that the index he wants now is of his CRM product ideas, vision and guidance, as an onboarding brief for the ChatGPT team. cl-2.crm.conductor is writing that brief in Site__Agent__Conductor site/factory/dinis-cruz/cl-2/crm/ (being written 15 Dec; commit to follow). This page points to it and does not repeat it. Its sources include the CRM feedback file above and the CRM cell's map (e827025).
+Dinis clarified (15:30 UTC 15 Dec, relayed by b.maestro) that the index he wants now is of his CRM product ideas, vision and guidance, as an onboarding brief for the ChatGPT team. cl-2.crm.conductor wrote that brief: Site__Agent__Conductor site/factory/dinis-cruz/cl-2/crm/2026-12-15__crm-ideas-brief.md (83b9fc3). This page points to it and does not repeat it. Its sources include the CRM feedback file above and the CRM cell's map (e827025).
 
 ## Gaps
 1. Account B's guidance index stopped on 26 Nov and its guidance folder on 7 Dec; since then Dinis's words sit in messages.md lines.

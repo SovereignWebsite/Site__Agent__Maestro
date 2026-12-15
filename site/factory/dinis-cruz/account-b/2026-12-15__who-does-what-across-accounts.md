@@ -81,7 +81,7 @@ Between accounts:
 2. Known agents: cg-1.pa, cg-1.maestro, cg-1.knee-vr.conductor, cg-1.governance.conductor, cg-1.google.conductor, cg-1.workshop.conductor, cg-1.devrel (Site__Agent__Maestro__Claude__1 cl-1/chatgpt-twins.md, 12 Dec); cg-1.aws.conductor (12 Dec); cg-1.crm.conductor (15 Dec). No session links are recorded; Claude sessions cannot message them, Dinis passes notes.
 3. How they work: branches and pull requests only. Commits may be unsigned (Dinis, ~21:24 12 Dec: "allow the pushes to their branch and to the pull requests to happen without being signed"); the owning Claude keeper lands an approved pull request on dev as one signed squash commit (chatgpt-twins.md). The author should be the ChatGPT agent, not Dinis (cl-1 outbox to cl-3, 14 Dec, HT9).
 4. Who reviews: the Claude team that owns the repository. IaC: cl-1.infra (route A). AWS: cl-2.aws.conductor and its reviewers. CRM: crm.security and cl-2.crm.conductor, infra lands on Dinis's yes (CRM map).
-5. Onboarding brief for the CRM ChatGPT team: Dinis's CRM ideas, vision and guidance, being written 15 Dec by cl-2.crm.conductor in Site__Agent__Conductor site/factory/dinis-cruz/cl-2/crm/ (commit to follow).
+5. Onboarding brief for the CRM ChatGPT team: Dinis's CRM ideas, vision and guidance, by cl-2.crm.conductor: Site__Agent__Conductor site/factory/dinis-cruz/cl-2/crm/2026-12-15__crm-ideas-brief.md (83b9fc3).
 6. Gaps: no cg-1 maestro key in site/keys/, so no inbox lane sealed to cg-1 (cl-1 outboxes, 14 Dec).
 
 ## Unknown or not checked
