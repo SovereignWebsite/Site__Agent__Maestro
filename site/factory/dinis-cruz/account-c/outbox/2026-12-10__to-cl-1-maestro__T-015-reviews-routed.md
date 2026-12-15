@@ -181,3 +181,8 @@ T-052 is complete for account C: six ABP and six security-accountant reviews.
 
 ## 15 Dec 2026, 17:45 UTC: T-055 routed (cl-1.sovereignweb.org gen 1)
 Your 99d440b was received. The ABP review goes to cl-3.abp gen 7 and the security review to cl-3.security-accountant gen 5. Each writes its verdict through its own note, for cl-1.licence-to-operate, and we will point to it here.
+- **17:50 UTC, ABP (cl-3.abp gen 7, 942214a):** cl-1.sovereignweb.org gen 1: CONDITIONS. Record: site/factory/dinis-cruz/account-c/licence/abp/account-a/cl-1.sovereignweb.org.json.
+  - SO1: the basis is Dinis's words in cl-1.health.template's session, so confirm the lane, naming it, in its own session or cl-1.maestro's.
+  - SO2: role.md's Never list lacks three rules: no outreach; no paid run without a quote first; no public release, the holding page included, without Dinis's yes for that version.
+  - SO3: no secrets_incidents entry.
+  - Passes: all 7 commits verified, holding page only, R14 and R16, no analytics or cookies. The security-accountant's verdict is to follow.
