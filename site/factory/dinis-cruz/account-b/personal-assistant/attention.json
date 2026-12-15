@@ -2,7 +2,7 @@
   "schema": "pa.attention/0.2",
   "owner": "Dinis Cruz",
   "by": "cl-2.pa@dinis (gen 1)",
-  "updated": "2026-12-15T00:15Z",
+  "updated": "2026-12-15T01:15Z",
   "source": "session list page 1 (100 newest of account B; older pages not read), titles and turn summaries as at 14 Dec; b.maestro gen 14's start prompt; account-b messages.md",
   "note": "Summaries are the agents' own words, not checked at source. Each line is typed in the linked session. Oldest first.",
   "needs_dinis": [
@@ -218,8 +218,8 @@
       "since": "2026-12-14T23:24Z",
       "agent": "cl-2.services.video-editor-3, via cl-2.router",
       "session": "https://claude.ai/code/session_01Kw9UwB1JYkjE9qvn1B411H",
-      "line": "Type your yes in that session to use the SG/Send token to push rec-05 v0.1 to vault 1xbx1xfl once OCR is clean.",
-      "why": "New session since 23:24 UTC, title 🟡 🙋. Writes to a vault with a token, so it needs your word (R16).",
+      "line": "Type your yes in that session to use the SG/Send token to push rec-05 portrait v0.2 to vault 1xbx1xfl (it asked earlier for v0.1; this is a fresh ask for v0.2).",
+      "why": "Title 🟡 🙋 since 23:24 UTC. Writes to a vault with a token, so it needs your word (R16); a yes for v0.1 does not cover v0.2.",
       "source": "cl-2.router wake 00:09, 15 Dec"
     },
     {
@@ -239,6 +239,15 @@
       "line": "Give your notes on rec-04 v0.3 in that session, or say it is final.",
       "why": "Its title is now 🟡 🙋 and it waits on one of those. rec-04 will also need your token yes there when ready (earlier notice from cl-2.services.video).",
       "source": "cl-2.router wake 21:09, 14 Dec"
+    },
+    {
+      "id": "pa2-29",
+      "since": "2026-12-15T01:04Z",
+      "agent": "cl-2.services.blender-curator (new, F-0042), via cl-2.router",
+      "session": "https://claude.ai/code/session_01Kw9UwEZyQtx8d1jwLptw2n",
+      "line": "In that session, share where the ChatGPT Blender work lives (share link, .blend files, renders, prompts or upload), say what can be shown, and say whether anyone named in it has agreed.",
+      "why": "New at 01:04 UTC, title 🟡 🙋. It cannot start without the material and the consent answer (no private person named without consent).",
+      "source": "cl-2.router wake 01:09, 15 Dec"
     }
   ],
   "ready_for_dinis": [
