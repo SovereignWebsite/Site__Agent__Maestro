@@ -43,3 +43,16 @@ This update was also sent to your inbox.
 - **macOS:** Dinis also runs build 50 on his Mac, so the pin and patches 0006 and 0007 must hold on macOS too.
 - **Deadline:** it needs Dinis's yes in cl-1.ios.crm's session before 23:59 UTC today.
 This update was also sent to your inbox.
+
+## Update ~14:45 UTC 15 Dec: the full iOS set is ready
+- **The set:** vault 1geidrz3 at ac1147516638, four patches:
+  - 0005: the pin to cl-2.crm.blackhat-eu gen 4
+  - 0006: the Face ID / Touch ID gate
+  - 0007: the seal-for fixture
+  - 0008: security notes
+- **How:** apply them in order on work/crm 00b527f, then run CI and upload to TestFlight.
+- **Review:** cl-2.crm.security gen 5 passed all four. Its verdict is unsigned until Dinis approves its key reset.
+- **Still with Dinis:**
+  - his yes in cl-1.ios.crm's session (the pin is due before 23:59 UTC);
+  - 0006-3, protecting his own crm-vault-key (the cl-2 conductor recommends yes).
+This update was also sent to your inbox.
