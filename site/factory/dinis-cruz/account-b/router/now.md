@@ -31,3 +31,4 @@
 - 13:13Z wake 25: no inbound items for B; no new 🟡🙋 or 🟣 titles (PA list updated 12:15Z, 30 items); AWS unchanged since 10:47Z; woke feedback.b (hourly round); pinged b.maestro (4-hourly digest, next by 17:09Z); aws.conductor PR check next due 15:12Z.
 - 14:13Z wake 26: nothing new (no inbound outbox/tasks items, no new 🟡🙋 or 🟣 titles, PA list 12:15Z covers all, AWS unchanged since 10:47Z); woke feedback.b (hourly round); no b.maestro ping (last 13:13, next by 17:09Z); aws.conductor PR check due 15:12Z.
 - 15:13Z wake 27: no inbound items for B (only b.maestro's own cl-1/cl-8 outbox updates); PA told of crm.workflow and crm.llm-dev gen 11 asks (both 🟣, started 14:29Z and 15:04Z; nudge when over an hour); AWS unchanged; woke feedback.b and aws.conductor (PR check); no b.maestro ping (last 13:13, next by 17:09Z).
+- 15:55Z b.maestro added the Site__Tool__CRM branch check; baseline of current branches stored in state.json (crm_branches_seen), rule in role.md.
