@@ -4331,6 +4331,22 @@
    ],
    "marks": "🟣",
    "work": "end-to-end CRM workflow on lw6wfak9; email via Gmail only on Dinis's yes"
+  },
+  {
+   "id": "session_01Kw9UwDh8Vf4LAoXyJL4KhV",
+   "agent": "cl-2.crm.llm-dev@dinis",
+   "gen": 11,
+   "parent": "session_01Kw9UwCnUBKXNyGotLuyrfo (cl-2.crm.conductor gen 12)",
+   "started_at": "2026-12-15T15:05Z",
+   "status": "running",
+   "bucket": "working",
+   "updated": "2026-12-15T15:05Z",
+   "repositories": [
+    "SovereignWebsite/site__agent__llm",
+    "SovereignWebsite/site__tool__crm"
+   ],
+   "marks": "🟣",
+   "work": "Dinis's CRM feedback F1 to F13: person page, then email from a person; key reset pending"
   }
  ],
  "scheduled_tasks": [
