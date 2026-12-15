@@ -4316,6 +4316,21 @@
    ],
    "marks": "🟣",
    "work": "F-0042 ChatGPT Blender work"
+  },
+  {
+   "id": "session_01Kw9UwEp3FLZPsvPXBBrC6R",
+   "agent": "cl-2.crm.workflow@dinis",
+   "gen": 1,
+   "parent": "session_01Kw9UwCnUBKXNyGotLuyrfo (cl-2.crm.conductor gen 12)",
+   "started_at": "2026-12-15T14:29Z",
+   "status": "running",
+   "bucket": "working",
+   "updated": "2026-12-15T14:29Z",
+   "repositories": [
+    "SovereignWebsite/site__agent__crm"
+   ],
+   "marks": "🟣",
+   "work": "end-to-end CRM workflow on lw6wfak9; email via Gmail only on Dinis's yes"
   }
  ],
  "scheduled_tasks": [
