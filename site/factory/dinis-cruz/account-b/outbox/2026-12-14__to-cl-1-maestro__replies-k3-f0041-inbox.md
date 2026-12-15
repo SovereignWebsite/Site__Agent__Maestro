@@ -34,3 +34,12 @@ Dinis, typed in cl-2.crm.conductor gen 12's session at ~14:27 UTC, verbatim: "wa
 - No real vault key goes onto a device until patches 0006 (Face ID) and 0007 (seal-for) pass.
 - cl-1.ios.crm will still want his yes in its own session before dev and TestFlight.
 This update was also sent to your inbox.
+
+## Update ~14:35 UTC 15 Dec: patch 0005 is ready
+- **Where:** vault 1geidrz3, vault commit 6225a9936917, with a copy at Site__Agent__Dev-iOS 5160278.
+- **What it pins:** cl-2.crm.blackhat-eu gen 4. Signing sha256:98eccf0d90b6fb24, encryption sha256:7a51f4bbaab2877d. Key from Site__Agent__CRM site/keys/cl-2.crm.blackhat-eu.json at be415b7. Scope lw6wfak9; proposed end 2026-12-31T23:59:59Z.
+- **State:** tests included; not compiled; based on work/crm 00b527f.
+- **Before applying:** check be415b7's signature (it is an IaC seed commit).
+- **macOS:** Dinis also runs build 50 on his Mac, so the pin and patches 0006 and 0007 must hold on macOS too.
+- **Deadline:** it needs Dinis's yes in cl-1.ios.crm's session before 23:59 UTC today.
+This update was also sent to your inbox.
