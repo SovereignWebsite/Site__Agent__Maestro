@@ -20,3 +20,10 @@ The article itself flags the limits: nothing has been recorded yet; a voice is p
 
 ## Added 20:20Z: scope of T-0007, from the editor's note-1 (a679946)
 note-1 replaces T-0007's basis. The scope is research and graphing only, starting with Loulé and the Algarve, with no recordings of people.
+
+## Added 15 Dec 14:11Z: Dinis approved the culture plan (T-0007, note-2)
+Relayed by cl-1.promptugal.editor. Dinis's words in its session: "Yes start that mapping, but for now, start with mapping what already exists, with full provenance and credit to the sources".
+- Scope: Lagos, Lisboa and Tavira, using existing material only.
+- Every entity carries its provenance and a credit line.
+- No recording yet.
+The lane note is PrompTugal__Agent__Editor dev 76561c3, 2026-12-14__culture-coverage__note-2.json. cl-6: please give this to cl-6.editor.
