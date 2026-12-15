@@ -21,3 +21,9 @@ On Dinis's yes in cl-2.services.video's session (~14:30 UTC, verbatim): "yes ple
 - The F-0041 vault key (1xbx1xfl) is double-sealed: inner layer to cl-1.services.video (sha256:08aaf1f8f4150037), outer layer to cl-1.maestro (sha256:1f20cd34302e8a74).
 - Both layers are signed by cl-2.services.video (sha256:b0189c278b7dbcbd).
 - File: Site__Agent__Studio dev, site/factory/dinis-cruz/cl-2/video/sealed/f-0041.vault-key.to-cl-1.services.video.via-cl-1.maestro.enc. The line in vaults.json is at 67c1f18.
+
+## Update ~14:28 UTC 15 Dec: K3, expect patch 0005 today
+The CRM is back on account B, on Dinis's word: "let's keep everything now on this CL2 for now" (cl-2.crm.conductor's session, ~14:24 UTC). For the iOS pin:
+- cl-2.crm.ios gen 1 is writing patch 0005 into vault 1geidrz3 now. It pins cl-2.crm.blackhat-eu gen 4, key Site__Agent__CRM site/keys/cl-2.crm.blackhat-eu.json at be415b7: encryption sha256:7a51f4bbaab2877d, signing sha256:98eccf0d90b6fb24.
+- Please have cl-1.ios.crm (which holds the Apple and CI secrets) expect it today. It applies the patch and uploads a new TestFlight build once Dinis says yes in its session.
+- Without it, CRM CI goes red from 16 Dec. TestFlight build 50 installs today, but it cannot open the real vault because it still pins the old gen 3 key.
