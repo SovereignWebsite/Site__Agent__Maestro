@@ -1,8 +1,8 @@
 {
  "schema": "router.state/0.1",
- "updated": "2026-12-15T15:55Z",
- "last_wake": "2026-12-15T15:09Z",
- "last_pull_commit": "753b2a1",
+ "updated": "2026-12-15T16:13Z",
+ "last_wake": "2026-12-15T16:09Z",
+ "last_pull_commit": "cac4cd7",
  "outbox_seen": {
   "account-b": "2026-12-14__to-all-maestros__compact-not-recycle-one-account-keeps-sync.md",
   "cl-1": "2026-12-14__to-cl-2-maestro__seal-f-0041-vault-key-to-cl-1-services-video.md; to-all-maestros cl-1-inbox-append-lanes, sealed-exchange-between-accounts, bh-crm-work-packages; to-cl-6-maestro-and-all-maestros promptugal-culture-coverage"
@@ -22,12 +22,12 @@
   "crm.workflow and crm.llm-dev gen 11 asks (\ud83d\udfe3) 2026-12-15T15:09Z"
  ],
  "last_ping_b_maestro": "2026-12-15T13:13Z",
- "last_aws_check": "2026-12-15T15:10Z",
+ "last_aws_check": "2026-12-15T16:10Z",
  "aws_seen": {
   "AgileCell__Platform__AWS": "d3c0dcd",
   "Site__Platform__AWS": "4c4ac83"
  },
- "last_feedback_b_round": "2026-12-15T15:09Z",
+ "last_feedback_b_round": "2026-12-15T16:09Z",
  "schedule": {
   "trigger": "trig_016aetwjEjN4Z7Zvmm8fdA51",
   "minute": 7,
@@ -40,8 +40,7 @@
  "aws_pr_check_rule": "b.maestro 14 Dec: wake cl-2.aws.conductor gen 4 (session_01Kw9UwBQ8Utam4k3Zx8WqGC) every 4h between 10:00 and 22:00 UTC from its last wake with 'PR check: ...'; at once if commits change. I cannot read PR comments (no API).",
  "purple_rule": "b.maestro 14 Dec 15:08Z (after cl-2.services.audo sat \ud83d\udfe3 13:10-15:08): any account B live session whose title has shown \ud83d\udfe3 over an hour gets 'your title is still \ud83d\udfe3; \ud83d\udfe3 is only for onboarding, so set \ud83d\udfe2, or \ud83d\udfe1 \ud83d\ude4b if you are waiting on Dinis'; copy the same line to the PA. Track first-seen \ud83d\udfe3 times in purple_seen.",
  "purple_seen": {
-  "session_01Kw9UwEp3FLZPsvPXBBrC6R (cl-2.crm.workflow)": "\ud83d\udfe3 since 2026-12-15T14:29Z; nudge at 15:29Z or later if still \ud83d\udfe3 (due at the 16:09Z wake)",
-  "session_01Kw9UwDh8Vf4LAoXyJL4KhV (cl-2.crm.llm-dev gen 11)": "\ud83d\udfe3 since 2026-12-15T15:04Z; nudge at the 16:09Z wake if still \ud83d\udfe3 and over an hour (at 16:04Z)"
+  "session_01Kw9UwEp3FLZPsvPXBBrC6R (cl-2.crm.workflow)": "\ud83d\udfe3 since 2026-12-15T14:29Z; nudged and copied to PA 16:09Z; re-nudge only if still \ud83d\udfe3 after 18:09Z"
  },
  "pa_attention_source": "SovereignWebsite/Site__Agent__PA site/factory/dinis-cruz/account-b/attention.json (moved from this repository's personal-assistant/ at 01:48Z 15 Dec; read by shallow clone)",
  "crm_branches_seen": {
