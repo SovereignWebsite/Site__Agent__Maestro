@@ -2,7 +2,7 @@
   "schema": "pa.attention/0.2",
   "owner": "Dinis Cruz",
   "by": "cl-2.pa@dinis (gen 1)",
-  "updated": "2026-12-14T23:30Z",
+  "updated": "2026-12-15T00:15Z",
   "source": "session list page 1 (100 newest of account B; older pages not read), titles and turn summaries as at 14 Dec; b.maestro gen 14's start prompt; account-b messages.md",
   "note": "Summaries are the agents' own words, not checked at source. Each line is typed in the linked session. Oldest first.",
   "needs_dinis": [
@@ -214,13 +214,13 @@
       "source": "cl-2.router wake 17:09, 14 Dec"
     },
     {
-      "id": "pa2-26",
-      "since": "2026-12-14T21:09Z",
-      "agent": "cl-2.services.video-editor-2 (advance notice), via cl-2.router",
-      "session": "https://claude.ai/code/session_01Kw9UwBMVERBdpeeNQnqprL",
-      "line": "Not yet: when rec-04 is ready, you will be asked for your token yes in this session.",
-      "why": "cl-2.services.video says rec-04 will need it. For information only until that session asks.",
-      "source": "cl-2.router wake 21:09, 14 Dec"
+      "id": "pa2-28",
+      "since": "2026-12-14T23:24Z",
+      "agent": "cl-2.services.video-editor-3, via cl-2.router",
+      "session": "https://claude.ai/code/session_01Kw9UwB1JYkjE9qvn1B411H",
+      "line": "Type your yes in that session to use the SG/Send token to push rec-05 v0.1 to vault 1xbx1xfl once OCR is clean.",
+      "why": "New session since 23:24 UTC, title 🟡 🙋. Writes to a vault with a token, so it needs your word (R16).",
+      "source": "cl-2.router wake 00:09, 15 Dec"
     },
     {
       "id": "pa2-27",
@@ -230,6 +230,15 @@
       "line": "Say who should take a possible sgit-ai 0.27.0 bug to the sgit team (no urgent action).",
       "why": "A plain push on vault 1xbx1xfl moved the named branch past another agent's commit, which looks like no compare-and-swap on the ref. No data was lost. Write-up: site/factory/dinis-cruz/account-b/outbox/2026-12-14__to-sgit-owners-and-all-maestros__push-race-on-named-branch.md in Site__Agent__Maestro.",
       "source": "b.maestro message, 14 Dec"
+    },
+    {
+      "id": "pa2-26",
+      "since": "2026-12-15T00:09Z",
+      "agent": "cl-2.services.video-editor-2, via cl-2.router",
+      "session": "https://claude.ai/code/session_01Kw9UwBMVERBdpeeNQnqprL",
+      "line": "Give your notes on rec-04 v0.3 in that session, or say it is final.",
+      "why": "Its title is now 🟡 🙋 and it waits on one of those. rec-04 will also need your token yes there when ready (earlier notice from cl-2.services.video).",
+      "source": "cl-2.router wake 21:09, 14 Dec"
     }
   ],
   "ready_for_dinis": [
