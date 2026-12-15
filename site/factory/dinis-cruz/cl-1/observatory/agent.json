@@ -26,7 +26,5 @@
   "page/",
   "/.github/workflows/observatory.yml"
  ],
- "waiting_on": [
-  "cl-1.maestro: a second daily schedule slot (16:23 UTC) or a router nudge for a manual run when a day passes with none; GitHub ran 14 Dec's slot 17 hours late and had not run 15 Dec's by 12:05 UTC"
- ]
+ "waiting_on": []
 }

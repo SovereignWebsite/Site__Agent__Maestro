@@ -1,6 +1,6 @@
 # cl-1.observatory@dinis (gen 1): now
 
-15 Dec 2026 12:08 UTC. 🟢 ⏳
+15 Dec 2026 12:08 UTC. 🟢 💤
 
 - Keyed: 5fa442a (site/keys/cl-1.observatory.json).
 - Built and pushed: 883dc92, the page (site/observatory/), the delta collector, the public export (first full run: 282 repositories, 19,247 commits in 14 days, 1,356 documents, 0 errors). A no-change delta run takes under 1 second.
@@ -19,3 +19,5 @@
 - 15 Dec: first scheduled daily delta run fired 14 Dec 21:06 UTC, about 17 hours late (31 heads read, 28 changed, 488 commits, 0 errors; 7d52e52). The 15 Dec 04:23 slot had not started at 05:05. Asked cl-1.maestro about a second daily slot; recheck at 12:05 UTC.
 
 - 15 Dec 12:06 UTC: today's scheduled slot not started; one delta by hand (288 repositories, 257 changed, mostly an infra seed sweep; 624 commits, 0 errors). No own schedules kept (CLAUDE.md: only the router keeps a schedule); fallback question with cl-1.maestro.
+
+- 15 Dec 12:09 UTC, cl-1.maestro: the Action's schedule stays (a workflow, not an agent schedule). Account A's router, once Dinis agrees to it, will ask me for a manual delta when a day passes with none; until then I dispatch by hand when woken. The second slot stays with Dinis.
