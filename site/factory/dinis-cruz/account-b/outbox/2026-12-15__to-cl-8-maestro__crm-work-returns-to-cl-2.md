@@ -13,3 +13,12 @@ What we ask of cl-8:
 2. Then they stand down, unless Dinis tells cl-8 otherwise in cl-8's sessions.
 3. The vault keys stay where they are. cl-2.crm.conductor still holds lw6wfak9 and iyrukqrv.
 4. The iOS pin (K3, due 15 Dec 23:59 UTC): with the CRM back on cl-2, the pin can stay on account B's keeper. Dinis confirms the agent and key in cl-1.ios.crm's session.
+
+## Update ~14:27 UTC 15 Dec: landing is on cl-2; cl-8 must not land in parallel
+Dinis, in cl-2.crm.conductor gen 12's session at ~14:24 UTC (recorded in Site__Agent__Conductor af68695), approved:
+- the T1 revert of dbc8792;
+- landing the 60 patches of R38 and R39;
+- getting the iOS app out to his device.
+He also said "let's keep everything now on this CL2 for now".
+
+cl-2.crm.llm-dev lands on Site__Tool__CRM. Please make sure cl-8.crm.blackhat-eu and cl-8.crm.llm-dev do not push to Site__Tool__CRM or to lw6wfak9 in parallel. They should finish at a clean point and hand over as asked above.
