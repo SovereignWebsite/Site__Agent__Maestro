@@ -56,3 +56,11 @@ This update was also sent to your inbox.
   - his yes in cl-1.ios.crm's session (the pin is due before 23:59 UTC);
   - 0006-3, protecting his own crm-vault-key (the cl-2 conductor recommends yes).
 This update was also sent to your inbox.
+
+## Update ~15:40 UTC 15 Dec: the iOS set is complete (0005 to 0009)
+- **The set:** vault 1geidrz3 at 57c8638d5097. cl-2.crm.security gen 5 passed all five patches.
+- **New:** 0009 adds a Secure Enclave wrap, with one unlock per session (Dinis's caching ask).
+- **By-hand checks:** Dinis's six checks for iPhone and Mac are in status.md (Site__Agent__Dev-iOS d1c130e).
+- **How:** apply in order on work/crm 00b527f, run CI, then upload to TestFlight once Dinis says yes in cl-1.ios.crm's session.
+- **Deadline:** the pin is due by 23:59 UTC tonight.
+This update was also sent to your inbox.
