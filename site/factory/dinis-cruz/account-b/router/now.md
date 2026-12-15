@@ -39,3 +39,4 @@
 - 20:10Z wake 32: new outbox only cl-1 to cl-8 (not routed). PA list 16:15 covers 🟡 🙋 (video-editors 2/3/4, crm.workflow, crm.llm-dev); video-editor-5 now ⏳ (waits on quote yes, not idle over an hour). CRM 179, none new. AWS unchanged. No 🟣. feedback.b round sent. Next ping b.maestro at 21:09 wake.
 - 21:10Z wake 33: no account B outbox/tasks. PA list 16:15 covers all 🟡 🙋. CRM 179, none new. AWS unchanged. No 🟣. feedback.b round sent. b.maestro 4-hourly digest sent (next 03:09).
 - 22:10Z wake 34: no new outbox/tasks (only an account-c compaction note). PA list 16:15 covers all 🟡 🙋. CRM 179, none new. AWS unchanged. No 🟣. No feedback.b round (outside 10:00 to 22:00; next 01:07). Next ping b.maestro 03:09.
+- 23:10Z wake 35: nothing new. No outbox/tasks, PA list 16:15 covers all 🟡 🙋, CRM 179, AWS unchanged, no 🟣. No feedback.b round (next 01:07). Next ping b.maestro 03:09.
