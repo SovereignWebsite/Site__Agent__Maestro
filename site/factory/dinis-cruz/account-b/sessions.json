@@ -4403,6 +4403,21 @@
    ],
    "marks": "",
    "work": "CRM code changes delegated by crm.workflow (F15, F17, F17a, F1(a), F8, F12, PR #6, F9 and F1(b) plans); route crm.security, conductor, infra, Dinis's yes"
+  },
+  {
+   "id": "session_01Kw9UwDgBgPgaygexCVLBfu",
+   "agent": "cl-2.services.video-editor-blackhat@dinis",
+   "gen": 1,
+   "parent": "session_01Kw9UwBEqdtEvxnQVDNDzxT (cl-2.services.conductor gen 4)",
+   "started_at": "2026-12-16T17:00Z",
+   "status": "running",
+   "bucket": "working",
+   "updated": "2026-12-16T17:01Z",
+   "repositories": [
+    "SovereignWebsite/Site__Agent__Studio"
+   ],
+   "marks": "",
+   "work": "Black Hat Europe interviews: Audo clean-up, full interview, clips, unlisted YouTube via b.social (test first), PromptUgal articles; private SG/Send vault"
   }
  ],
  "scheduled_tasks": [
