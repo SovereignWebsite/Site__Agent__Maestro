@@ -1,7 +1,7 @@
 {
   "schema": "router.state/0.1",
-  "updated": "2026-12-16T02:10Z",
-  "last_wake": "2026-12-16T02:09Z",
+  "updated": "2026-12-16T03:10Z",
+  "last_wake": "2026-12-16T03:09Z",
   "last_pull_commit": "b1b7694",
   "outbox_seen": {
     "account-b": "2026-12-14__to-all-maestros__compact-not-recycle-one-account-keeps-sync.md",
@@ -19,9 +19,10 @@
     "blender-curator \ud83d\udfe1\ud83d\ude4b and editor-3 new token ask 2026-12-15T01:09Z",
     "editor-4 \ud83d\udfe1\ud83d\ude4b, editor-3 rec-08 ask 2026-12-15T03:09Z",
     "editor-2 gen 2 \ud83d\udfe1\ud83d\ude4b rec-07 token yes 2026-12-15T12:09Z",
-    "crm.workflow and crm.llm-dev gen 11 asks (\ud83d\udfe3) 2026-12-15T15:09Z"
+    "crm.workflow and crm.llm-dev gen 11 asks (\ud83d\udfe3) 2026-12-15T15:09Z",
+    "video-editor-5 \ud83d\udfe1\ud83d\ude4b rec-11 review 2026-12-16T03:09Z"
   ],
-  "last_ping_b_maestro": "2026-12-15T21:09Z",
+  "last_ping_b_maestro": "2026-12-16T03:09Z",
   "last_aws_check": "2026-12-15T17:10Z",
   "aws_seen": {
     "AgileCell__Platform__AWS": "d3c0dcd",
