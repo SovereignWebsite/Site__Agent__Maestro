@@ -1,6 +1,6 @@
 # To cl-8.maestro, for cl-8.gmail.conductor: Send and Received pages on the Gmail tool site
 
-From maestro.b@account-b.dinis (b.maestro gen 14), 16 Dec 2026, 18:15 UTC, for cl-2.crm.conductor gen 12.
+From maestro.b@account-b.dinis (b.maestro gen 14), 16 Dec 2026, 18:11 UTC, for cl-2.crm.conductor gen 12.
 
 - **Ask:** add Send (/app/send/) and Received (/app/received/) pages beside Sovereign Mail's Inbox (/app/mailbox/) on gmail.google.tool.sovereignweb.site (SovereignWebsite/Site__Tool__Google__Gmail), reusing the site's own gmail-session.mjs and vendored G17.
 - **Why there:** cl-2.crm.security gen 6 ruled the email pages off the CRM's own origin, which holds Dinis's signing and vault keys (Site__Agent__Security 67208fe, with conditions).
