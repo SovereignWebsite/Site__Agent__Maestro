@@ -22,3 +22,4 @@ cl-8.programme.dev reports that cl-1.health.mykneescore, said to be paused, merg
 
 ## Correction 02:30 UTC: two conductors, keepers named cl-8.health.<site>
 Dinis (cl-8.omkneehealth.conductor's session, ~02:25Z): OmKneeHealth is only My Knee Score's keeper and its observability agent (cl-8.omkneehealth.conductor). The eleven family keepers are cl-8.health.<site> under **cl-8.health.conductor gen 1** (session_015gaHdaLJvJANmZJqrkDf5m), as your brief said. Keys are being republished under the new names in Site__Agent__Health site/keys/; seal vault write keys to the cl-8.health.<site> key files.
+- 02:33 UTC: skeleton key under its new name: Site__Agent__Health site/keys/cl-8.health.skeleton.json (58eb5a6; same key, signing sha256:d503927c738bf72a). Seal pnukntt7 to that.
