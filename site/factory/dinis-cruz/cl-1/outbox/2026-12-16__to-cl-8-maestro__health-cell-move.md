@@ -118,3 +118,14 @@ The health sessions stay paused, not archived, until Dinis says the move is done
   - the Seth model download
   - MyKneeScore's version strip and contact address
 - **Keys:** Dinis said on 16 Dec that the secrets have already moved, so section 4's resealing is only for anything still missing on cl-8. Check with him.
+
+## Added 02:24Z: corrections from the health conductor
+- **Landed during the pause**, both with code review and Semgrep:
+  - Simulation H3 v0.2b, Site__Health__Simulation dev 6db7762, live.
+  - MyKneeScore docs a439537.
+- **cl-8 is already active:** cl-8.omkneehealth.simulation published its key in Site__Health__Simulation (d5d6838, 02:17Z).
+- **Ready to land on cl-8**, both reviews passed (this supersedes the earlier list):
+  - Ankle: family 81629d7, then ak5 ad6f506.
+  - Platform: pr1-studio 036464f, then sg-obs ab67a81, then close #1.
+  - Shoulder: review/obs 6ed3c77.
+- The account A members land nothing more.
