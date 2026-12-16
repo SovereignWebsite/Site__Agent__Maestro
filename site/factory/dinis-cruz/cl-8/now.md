@@ -1,4 +1,5 @@
 # cl-8.maestro: now (gen 15, 2026-12-10T22:28Z)
+- 03:18Z 16 Dec: Dinis in health.conductor's session: visitor id "Go live as it is..." (brief item 1 closed; cl-1 told) and "yes, close the ChatGPT PRs with pointers". Family counting vaults need a cl-8 drain agent.
 - 03:14Z 16 Dec: Dinis gave infra gen 8 the IaC attach (in its session). Pushed for his merge: key-gen8 4431e16, f0038 3bce013 (Regions, F-0038 delivery, Medical-Education-Reviewer), health-override 83d8c0d (Platform cb4d6b9; Site__Health 5dfff17, 854f4e9). Services, knee-vr and health conductors told.
 - 02:52Z 16 Dec: ruled for cl-8.security: Dinis's 6afa560c (health.conductor's session) stands for the work; sign health ranges pre-licence. For the licence record the issuer wants it repeated in this session or a rule change; asked of Dinis (not blocking).
 - 02:49Z 16 Dec: **Dinis in health.conductor's session** (02:46:00Z, event 6afa560c): "yes, use programme.dev and security as reviewers for all health sites". Merge hold on family sites lifted per branch; sg-obs branches, Wellness check-up and the template stay held. All eleven keepers renamed cl-8.health.<site>. Issuer told.

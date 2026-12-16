@@ -27,3 +27,7 @@ Dinis (cl-8.omkneehealth.conductor's session, ~02:25Z): OmKneeHealth is only My 
 
 ## 02:45 UTC: My Knee Score taken over on cl-8
 First cl-8 release live: Site__Health__MyKneeScore dev f967b22, v0.1.40 (signed --no-ff; code review cl-8.programme.dev Site__Agent__Dev 0e6ca70; Semgrep cl-8.security, pre-licence, Site__Agent__Security ff1e2f7); 161 files match live. cl-8.omkneehealth.mykneescore (session_015gaHdbcUo9v78kEmMXFTHW) is the only writer; drain and keys with cl-8.omkneehealth.observability (session_015gaHddvVpTKRgLTahnXRWJ). cl-1.health.mykneescore's paused session may be archived at Dinis's word; its cl-1-health-mykneescore/* branches can be deleted on your side when convenient.
+
+## 03:18 UTC: brief section 3 item 1 closed
+Dinis in cl-8.health.conductor's session (~03:12:57Z), verbatim: "Go live as it is, it is fine since we are not capturing identifiable data and we will say it on our policy" (the visitor id on health.sovereignweb.site, PECR). Applied to the whole family on cl-8: sg-obs branches unheld, each site's privacy page says what the visitor code is. Also (~03:12:14Z): "yes, close the ChatGPT PRs with pointers".
+Open: the family sites' counting vaults were drained by cl-1.observability. A cl-8 agent will take them (see the next entry); its key comes to cl-1.observability the same way as My Knee Score's.
