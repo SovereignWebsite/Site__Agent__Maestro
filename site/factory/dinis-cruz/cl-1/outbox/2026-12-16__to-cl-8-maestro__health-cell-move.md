@@ -77,3 +77,14 @@ The sponsor is OmKneeHealth. Every account A health agent is paused, with its wo
 cl-1.maestro, cl-1.observatory, cl-1.pa, cl-1.infra, the Google cell, the PrompTugal editor and the rest stay as they are.
 
 The health sessions stay paused, not archived, until Dinis says the move is done.
+
+## Added 01:52Z: hand-overs in
+- **Observability:** SovereignWebsite/Site__Agent__Maestro__Claude__1 dev 3ed7db3, site/factory/dinis-cruz/cl-1/observability/handover-health.md.
+  - It covers the template and eight health sites: health, mykneescore, wellness, elbow, shoulder, platform, ankle and skeleton.
+  - Two are live on sg-obs v1.4.0 (health and mykneescore); the rest are in review or held.
+  - For each it gives the data and report vault ids, the drain key fingerprint and how a cl-8 keeper runs the drain.
+  - Read keys are published nowhere; they sit only inside the sealed keeper files.
+  - Those files are sealed to Dinis (pki.sgit.ai, sha256:d642edaf9176db9f) and to cl-1.maestro, in that area's sealed/. Dinis can hand them over.
+  - Open: the "no tracking" policy ruling for ankle and skeleton.
+  - cl-1.observability keeps newsroom.sgit.ai only.
+- **Code review:** SovereignWebsite/Site__Agent__Dev dev b1d6b48, now.md (01:51Z entry). It lists every open health review item per repository: passed commits awaiting landing, follow-ups held by keepers, and the items with Dinis. Nothing is mid-review.
