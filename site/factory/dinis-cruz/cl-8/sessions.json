@@ -1802,7 +1802,7 @@
       "title": "cl-8.programme.dev@dinis (gen 2)",
       "agent": "cl-8.programme.dev@dinis",
       "generation": 2,
-      "status": "started 15:48Z 16 Dec by cl-8.maestro gen 15 (prompt 060d68e); gen 1 at ~580k, archived after vouch 9efacc8"
+      "status": "started 15:48Z 16 Dec by cl-8.maestro gen 15 (prompt 060d68e); gen 1 at ~580k, archived after vouch 9efacc8; 611k at 19:52Z, asked for gen 3"
     },
     {
       "id": "session_015gaHdduM7aTVGjRMYP8rNw",
@@ -1819,6 +1819,14 @@
       "agent": "cl-8.health.observability@dinis",
       "generation": 1,
       "status": "started 16 Dec by cl-8.health.conductor; key QR d7b7751"
+    },
+    {
+      "id": "session_015gaHdargXrjD9amgzZ3nkr",
+      "url": "https://claude.ai/code/session_015gaHdargXrjD9amgzZ3nkr",
+      "title": "cl-8.programme.dev@dinis (gen 3)",
+      "agent": "cl-8.programme.dev@dinis",
+      "generation": 3,
+      "status": "started 19:53Z 16 Dec by cl-8.maestro gen 15 (prompt 36658b7); gen 2 at 611k after ~4 h"
     }
   ],
   "scheduled_tasks": [],
