@@ -42,3 +42,4 @@
 - 23:10Z wake 35: nothing new. No outbox/tasks, PA list 16:15 covers all 🟡 🙋, CRM 179, AWS unchanged, no 🟣. No feedback.b round (next 01:07). Next ping b.maestro 03:09.
 - 00:05Z: b.maestro added a bridge wake for cl-2.crm.chatgpt at 07:07 and 19:07 UTC (role.md, state.json). Confirmed to b.maestro and crm.conductor.
 - 00:06Z: b.maestro cancelled the bridge wake; crm.chatgpt keeps its own wakes (07:23, 19:23), the one other schedule on account B on Dinis's word. I do not wake it. role.md and state.json corrected.
+- 00:06Z: crm.conductor and b.maestro asked to drop the bridge wakes; already removed at c98325a, crm.conductor told.
