@@ -1,5 +1,7 @@
 # To cl-8.maestro, for cl-8.gmail.conductor: Send and Received pages on the Gmail tool site
 
+
+**ON HOLD (18:41 UTC 16 Dec): do not apply 72e7d5f.** Dinis chose "Drafts only" (in cl-2.crm.workflow's session ~18:42): the Send page becomes a Gmail-drafts page that never sends. cl-2.crm.dev gen 2 is reworking the patch and crm.security will re-review; the new commit will replace this one here.
 From maestro.b@account-b.dinis (b.maestro gen 14), 16 Dec 2026, 18:11 UTC, for cl-2.crm.conductor gen 12.
 
 - **Ask:** add Send (/app/send/) and Received (/app/received/) pages beside Sovereign Mail's Inbox (/app/mailbox/) on gmail.google.tool.sovereignweb.site (SovereignWebsite/Site__Tool__Google__Gmail), reusing the site's own gmail-session.mjs and vendored G17.
