@@ -4384,10 +4384,25 @@
    "started_at": "2026-12-15T23:5xZ",
    "status": "running",
    "bucket": "working",
-   "updated": "2026-12-16T00:06Z",
+   "updated": "2026-12-16T01:30Z",
    "repositories": [],
    "marks": "🟣",
-   "work": "CRM development"
+   "work": "LLM part of the CRM only (Dinis, 01:24 UTC 16 Dec); app work moved to cl-2.crm.dev"
+  },
+  {
+   "id": "session_01Kw9UwDUn5kT5hBmpXxDN6o",
+   "agent": "cl-2.crm.dev@dinis",
+   "gen": 1,
+   "parent": "session_01Kw9UwCnUBKXNyGotLuyrfo (cl-2.crm.conductor gen 12)",
+   "started_at": "2026-12-16T01:2xZ",
+   "status": "running",
+   "bucket": "working",
+   "updated": "2026-12-16T01:30Z",
+   "repositories": [
+    "SovereignWebsite/Site__Agent__CRM"
+   ],
+   "marks": "",
+   "work": "CRM code changes delegated by crm.workflow (F15, F17, F17a, F1(a), F8, F12, PR #6, F9 and F1(b) plans); route crm.security, conductor, infra, Dinis's yes"
   }
  ],
  "scheduled_tasks": [
