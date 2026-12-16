@@ -45,3 +45,4 @@
 - 00:06Z: crm.conductor and b.maestro asked to drop the bridge wakes; already removed at c98325a, crm.conductor told.
 - 00:10Z wake 36: nothing to route. No outbox/tasks, PA list 16:15 covers all 🟡 🙋 (crm.workflow, video-editors 2/3/4), CRM 179, AWS unchanged, no 🟣. New titles seen: crm.llm-dev gen 12 🟢, crm.chatgpt gen 1 🟢. No feedback.b round (next 01:07). Next ping b.maestro 03:09.
 - 00:26Z: b.maestro: SG/Send token asks are covered by Dinis's standing yes (CLAUDE.md line 30). Pointed video-editor-3 to it; recorded in role.md. Spend quotes unchanged.
+- 01:10Z wake 37: no account B outbox/tasks. PA list now 00:35 and carries crm.workflow, video-editor-2 and 4 (🟡 🙋); video-editor-3 now ⏳ (waits on the video agent), llm-dev gen 12 and crm.chatgpt show 🟢 so not routed. CRM 179, AWS unchanged, no 🟣. feedback.b round sent. Next ping b.maestro 03:09.
