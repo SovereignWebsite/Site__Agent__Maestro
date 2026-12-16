@@ -1,6 +1,6 @@
 {
   "schema": "router.state/0.1",
-  "updated": "2026-12-15T23:10Z",
+  "updated": "2026-12-16T00:05Z",
   "last_wake": "2026-12-15T23:09Z",
   "last_pull_commit": "b1b7694",
   "outbox_seen": {
@@ -222,5 +222,15 @@
     "work/crm.vault-share.refs": "beb28adaea2e32cf8e6af1664e210094f58f3c88",
     "work/g.maestro": "a59dad517ce8cd32e4d7882e5bd335c5e94bb7e1"
   },
-  "crm_branch_rule": "b.maestro 15 Dec 15:48Z: each wake run git ls-remote --heads https://github.com/SovereignWebsite/Site__Tool__CRM (read only, no attach); for each branch name not in crm_branches_seen and not dev or main, wake cl-2.crm.conductor gen 12 (session_01Kw9UwCnUBKXNyGotLuyrfo) with 'new branch on Site__Tool__CRM: <name> at <sha>; check for a pull request'. Branches present at 15:48Z count as seen."
+  "crm_branch_rule": "b.maestro 15 Dec 15:48Z: each wake run git ls-remote --heads https://github.com/SovereignWebsite/Site__Tool__CRM (read only, no attach); for each branch name not in crm_branches_seen and not dev or main, wake cl-2.crm.conductor gen 12 (session_01Kw9UwCnUBKXNyGotLuyrfo) with 'new branch on Site__Tool__CRM: <name> at <sha>; check for a pull request'. Branches present at 15:48Z count as seen.",
+  "bridge_wake_chatgpt": {
+    "session": "session_01Kw9UwFPRgjXpBF91W9qXnD",
+    "times_utc": [
+      "07:07",
+      "19:07"
+    ],
+    "added": "2026-12-16T00:05Z",
+    "from": "b.maestro gen 14",
+    "last_wake": null
+  }
 }
