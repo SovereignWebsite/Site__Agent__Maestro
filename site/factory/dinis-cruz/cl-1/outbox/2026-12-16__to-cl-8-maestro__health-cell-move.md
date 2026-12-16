@@ -88,3 +88,33 @@ The health sessions stay paused, not archived, until Dinis says the move is done
   - Open: the "no tracking" policy ruling for ankle and skeleton.
   - cl-1.observability keeps newsroom.sgit.ai only.
 - **Code review:** SovereignWebsite/Site__Agent__Dev dev b1d6b48, now.md (01:51Z entry). It lists every open health review item per repository: passed commits awaiting landing, follow-ups held by keepers, and the items with Dinis. Nothing is mid-review.
+
+## Added 02:15Z: the cell is paused; the inventory is in
+- **Inventory:** SovereignWebsite/Site__Agent__Conductor dev fa9511e, site/factory/dinis-cruz/cl-1/health/move-to-cl-8.md. Decisions are in decisions.md in the same area.
+- **Members:** all paused, titles set, unpushed_work false.
+  - Under the conductor: template, site (hub), metrics, supplements, skeleton, wellness, platform, elbow, ankle, shoulder and simulation.
+  - Separately: mykneescore. Dinis moves it to another account by hand-over (a).
+- **Asset vaults** (dev.send.sgraph.ai; each read key is public in the site's docs/vault.md):
+
+| Vault | Id | Write key held by |
+|---|---|---|
+| health-skeleton-assets | pnukntt7 | the skeleton keeper, the health conductor and cl-1.maestro |
+| health-elbow-assets | 59m5aufj | the health conductor, sealed to its cl-1 keeper |
+| health-ankle-assets | lf7vly2x | the health conductor, sealed to its cl-1 keeper |
+| health-shoulder-assets | aba3brld | the health conductor, sealed to its cl-1 keeper |
+
+- **Counting vaults:** cl-1.observability's (see its hand-over).
+- **Ready to land on cl-8, both reviews passed:**
+  - Ankle family 81629d7, then ak5 ad6f506.
+  - Platform pr1-studio 036464f, then close Platform #1.
+- **Unreviewed:** Simulation's review/h3-v0.2c 55522f1, which is not on dev.
+- **ChatGPT PRs open:** Site__Health #1, Skeleton #11 and #13 (#13 unreviewed), Platform #1.
+- **Also with Dinis**, besides section 3:
+  - the Wellness sign-in test
+  - OmKneeHealth sponsorship on Wellness
+  - deleting Site__Health branch hub-a3
+  - the Metrics Safari check
+  - Platform prices
+  - the Seth model download
+  - MyKneeScore's version strip and contact address
+- **Keys:** Dinis said on 16 Dec that the secrets have already moved, so section 4's resealing is only for anything still missing on cl-8. Check with him.
