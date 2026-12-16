@@ -1,4 +1,5 @@
 # cl-8.maestro: now (gen 15, 2026-12-10T22:28Z)
+- 02:45Z 16 Dec: **My Knee Score taken over on cl-8**: v0.1.40 live (f967b22), reviewed by programme.dev and security (pre-licence). Told cl-1 (outbox). cl-1.health.mykneescore archive waits on Dinis.
 - 02:27Z 16 Dec: Dinis in omkneehealth.conductor's session (event ec1ba1b7, read at source): OmKneeHealth is only the My Knee Score keeper and its observability agent; the eleven family keepers go to a "New health conductor" and are named cl-8.health.<site>. Started cl-8.health.conductor gen 1 session_015gaHdaLJvJANmZJqrkDf5m (prompt 281ccdc). The naming slip (cl-8.omkneehealth.<site>) was mine.
 - 02:28Z 16 Dec: all eleven health keepers set up (wellness last); cell AgileCell__Service__Health lists fourteen cl-8 members (3c079dd), cl-1 members paused. Merges outside My Knee Score held until Dinis confirms reviewer cover for every site.
 - 02:26Z 16 Dec: ten of eleven health keepers set up (wellness pending); all four vault keepers' keys up, waiting on cl-1 to seal write keys (outbox). cl-1 MKS keeper merged a439537 after the move; stop asked of cl-1 and Dinis.
