@@ -4362,6 +4362,32 @@
    ],
    "marks": "🟣",
    "work": "rec-11 from newsroom article five-predictions-on-a-wardley-map"
+  },
+  {
+   "id": "session_01Kw9UwFPRgjXpBF91W9qXnD",
+   "agent": "cl-2.crm.chatgpt@dinis",
+   "gen": 1,
+   "parent": "session_01Kw9UwCnUBKXNyGotLuyrfo (cl-2.crm.conductor gen 12)",
+   "started_at": "2026-12-15T23:5xZ",
+   "status": "running",
+   "bucket": "working",
+   "updated": "2026-12-16T00:06Z",
+   "repositories": [],
+   "marks": "🟣",
+   "work": "bridge to the ChatGPT CRM team (Site__Agent__CRM-ChatGPT)"
+  },
+  {
+   "id": "session_01Kw9UwBTiY23kcn6wzSrgyw",
+   "agent": "cl-2.crm.llm-dev@dinis",
+   "gen": 12,
+   "parent": "session_01Kw9UwCnUBKXNyGotLuyrfo (cl-2.crm.conductor gen 12)",
+   "started_at": "2026-12-15T23:5xZ",
+   "status": "running",
+   "bucket": "working",
+   "updated": "2026-12-16T00:06Z",
+   "repositories": [],
+   "marks": "🟣",
+   "work": "CRM development"
   }
  ],
  "scheduled_tasks": [
