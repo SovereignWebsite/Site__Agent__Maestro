@@ -1794,7 +1794,7 @@
       "title": "cl-8.health.conductor@dinis (gen 1)",
       "agent": "cl-8.health.conductor@dinis",
       "generation": 1,
-      "status": "started 02:25Z 16 Dec by cl-8.maestro gen 15 at Dinis's word (omkneehealth.conductor's session, event ec1ba1b7: 'New health conductor'); prompt 281ccdc; takes over the eleven family keepers cl-8.health.<site>"
+      "status": "started 02:25Z 16 Dec by cl-8.maestro gen 15 at Dinis's word (omkneehealth.conductor's session, event ec1ba1b7: 'New health conductor'); prompt 281ccdc; takes over the eleven family keepers cl-8.health.<site>; set up 02:38Z (key e9307fe, area 233a563, cell lead 6ada3ab), keepers taken over"
     }
   ],
   "scheduled_tasks": [],
