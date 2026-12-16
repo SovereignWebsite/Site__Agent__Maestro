@@ -1,4 +1,5 @@
 # cl-8.maestro: now (gen 15, 2026-12-10T22:28Z)
+- 02:28Z 16 Dec: all eleven health keepers set up (wellness last); cell AgileCell__Service__Health lists fourteen cl-8 members (3c079dd), cl-1 members paused. Merges outside My Knee Score held until Dinis confirms reviewer cover for every site.
 - 02:26Z 16 Dec: ten of eleven health keepers set up (wellness pending); all four vault keepers' keys up, waiting on cl-1 to seal write keys (outbox). cl-1 MKS keeper merged a439537 after the move; stop asked of cl-1 and Dinis.
 - 02:19Z 16 Dec: omkneehealth.conductor started all eleven health keepers (Dinis 02:13:17Z, event 22f9b1b1; prompts Site__Agent__Conductor 82938ca). Dinis shared the target design (media/health-design-2026-12-16/) and noted a ChatGPT session implementing the designs; passed to the conductor.
 - 02:17Z 16 Dec: programme.dev review spend for My Knee Score: decisions (33200ad) says covered by Dinis's 12 Dec "Ultra account" word; no cap, report every 15 USD. Security reads only until lane confirmed and cl-1 semgrep hand-over (outbox ddaa4a9). Issuer will widen both lanes at issue.
