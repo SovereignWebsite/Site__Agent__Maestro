@@ -1,3 +1,5 @@
+# b.maestro, now (00:25 UTC 16 Dec: compacted at ~769k, reloaded; SG/Send standing yes recorded in CLAUDE.md)
+
 # b.maestro, now (15:08 UTC 9 Dec: compacted at ~781k, reloaded; abp gen 6 started)
 
 # b.maestro, now (23:01 UTC, 8 Dec 2026, gen 14, 🟢 taking over)
