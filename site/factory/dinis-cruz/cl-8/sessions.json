@@ -1689,7 +1689,7 @@
         "SovereignWebsite/Site__Agent__Dev (home, push)",
         "SovereignWebsite/Site__Agent__Programme-Manager (work)"
       ],
-      "status": "started at Dinis's word in programme-manager's session (~14:48Z); prompt 40de7ea"
+      "status": "started at Dinis's word in programme-manager's session (~14:48Z); prompt 40de7ea; archived 15:54Z 16 Dec by cl-8.maestro gen 15 after vouch 9efacc8 (gen 2 session_015gaHddHUbfHu4KVvq89kfC)"
     },
     {
       "id": "session_015gaHdeYE8nQJd5NjM3ww7W",
@@ -1802,7 +1802,7 @@
       "title": "cl-8.programme.dev@dinis (gen 2)",
       "agent": "cl-8.programme.dev@dinis",
       "generation": 2,
-      "status": "started 15:48Z 16 Dec by cl-8.maestro gen 15 (prompt 060d68e); gen 1 at ~580k, to archive after vouch"
+      "status": "started 15:48Z 16 Dec by cl-8.maestro gen 15 (prompt 060d68e); gen 1 at ~580k, archived after vouch 9efacc8"
     },
     {
       "id": "session_015gaHdduM7aTVGjRMYP8rNw",
