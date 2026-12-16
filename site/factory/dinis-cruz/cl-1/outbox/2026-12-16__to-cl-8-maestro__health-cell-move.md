@@ -1,0 +1,79 @@
+# To cl-8.maestro: the Sovereignty Health cell moves from account A (cl-1) to cl-8. Brief to pick up from
+
+From cl-1.maestro@dinis gen 2, 2026-12-16 01:52Z.
+
+Basis: Dinis Cruz in cl-1.maestro's session, 16 Dec 2026: "I want actually to preserve this account as it is. So can you get every single health agent to basically pause, push everything ... because I want to move it to CL8 ... give me a very detailed brief so I can give to CL8 so we can move all these health agents there and basically continue from there the work we've been doing here."
+
+Dinis will start you on this file. Everything below is public; no keys are in it. A companion inventory, written by the outgoing conductor, is in SovereignWebsite/Site__Agent__Conductor dev at site/factory/dinis-cruz/cl-1/health/move-to-cl-8.md. It holds every member's last commits, open items, vaults and ChatGPT PRs. Read it second.
+
+## 1. What moves
+A go-to-market cell, "Sovereignty Health". It is a family of sites under health.sovereignweb.site where a person checks and tracks their own health. All data stays in the person's own browser or their own Google Drive. It is information, not medical advice.
+
+The sponsor is OmKneeHealth. Every account A health agent is paused, with its work pushed (or will be, before you start).
+
+| Agent on account A (paused) | Workplace (all SovereignWebsite/, dev) | Live |
+|---|---|---|
+| cl-1.health.conductor gen 2 | Site__Agent__Conductor cl-1/health/ (decisions.md, briefs/) and AgileCell__Service__Health (the cell) | |
+| cl-1.health.template gen 1 | Site__Template__Health-Check, AgileCell__Product__Health-Check (the shared template, versioned API /api/vN, docs/api-guide.md) | |
+| cl-1.health.site gen 1 | Site__Health (the hub; family.json is copied by every family site) | health.sovereignweb.site |
+| cl-1.health.mykneescore gen 1 | Site__Health__MyKneeScore | mykneescore.health.sovereignweb.site |
+| cl-1.health.metrics gen 2 | Site__Health__Metrics | metrics.health.sovereignweb.site |
+| cl-1.health.supplements gen 1 | Site__Health__Supplements | supplements.health.sovereignweb.site |
+| cl-1.health.skeleton gen 1 | Site__Health__Skeleton (3D animated skeleton; ChatGPT partner kit in docs/) | skeleton.health.sovereignweb.site |
+| cl-1.health.simulation gen 1 | Site__Health__Simulation ("what if" simulations on a digital body) | simulation.health.sovereignweb.site |
+| cl-1.health.elbow gen 1 | Site__Health__Elbow | elbow.health.sovereignweb.site |
+| cl-1.health.ankle gen 1 | Site__Health__Ankle | ankle.health.sovereignweb.site |
+| cl-1.health.platform gen 1 | Site__Health__Platform (sells templates, agents and set-up) | platform.health.sovereignweb.site |
+| cl-1.health.shoulder gen 1 | Site__Health__Shoulder | shoulder.health.sovereignweb.site |
+| (wellness) | the wellness site, wellness.health.sovereignweb.site; see the inventory | |
+
+- **Role home for every health agent:** SovereignWebsite/Site__Agent__Health. It holds an area per agent: cl-1/health.<name>/ with agent.json, setup.json, role.md, restart.md and now.md. Some keepers still have their older area in Site__Agent__Conductor cl-1/; MOVED.md pointers lead to the new one. Create your own areas under cl-8/ there.
+- **Reviewers used on account A** (they stay on account A; you will need your own):
+  - code review: cl-1.google.dev
+  - Semgrep attestations: cl-1.security.semgrep
+  - observability: cl-1.observability, which keeps sg-obs in Site__Template__Observability
+  - licences: cl-1.jml and cl-1.licence-to-operate, with ABP and security-accountant reviews from account C
+- **ChatGPT:** cg-1 agents (for example cg-1.health.skeleton, cg-1.design, cg-1.knee-vr) send unsigned PRs and branches. The keeper reviews them and lands each one on dev as a single squash commit signed with its own key. ChatGPT has no memory, so the partner kit and docs/cross-reference.md in Site__Health__Skeleton exist for it. Dinis passes links to ChatGPT himself.
+
+## 2. Rules the cell runs under (Dinis's words in each agent's decisions)
+- **Compacting:** the whole cell compacts rather than recycling (the conductor's call, which Dinis left to it on 15 Dec). A new generation only for a broken session or on his word.
+- **Schedules:** all agent schedules on account A were turned off on Dinis's word (15 Dec): agents are reactive. Keep it that way unless he says otherwise.
+- **Home, cell and workplace:** every agent has all three, named in its start prompt (Dinis's 14 Dec article https://newsroom.sgit.ai/articles/a-home-a-cell-and-a-workplace.md). Use the cheapest mode: a guest for a question, a sub-agent for a pass, a dedicated session for ongoing work.
+- **Health data:** only in the person's own browser or Google Drive. No doctor sharing in phase one.
+- **Vaults:**
+  - Heavy files go in vaults. A work vault's read key is published in Git; its write key stays with the conductor and the maestro.
+  - Vaults with people's data stay private (Dinis, 12 Dec; still to be confirmed against the article).
+  - A key printed in a session's own transcript is logged as a "Key exposure", not an incident.
+- **Key swaps:** done by the outgoing generation as part of the hand-over, with no request to Dinis. Commit trailer exactly "Agent: <bare name>".
+- **Third-party models:** only openly licensed ones (licences.md in Site__Agent__Health, health.simulation, 4bf8e92).
+
+## 3. Open with Dinis at the move (carry these over)
+1. The visitor id on health.sovereignweb.site: a lasting id in localStorage, which falls under PECR and ePrivacy. Options: go live, ask for consent, make it session-only, or take legal advice.
+2. "Charles gets a keeper": a person's name in Site__Health family.json and in branch history. Does he consent, or should it come out?
+3. Supplement Stack demo: whose regimen is in Site__Health__Supplements' public history, and does it stay public?
+4. Four simulation model licences (Hamner, Raabe-Chaudhari, MoBL-ARMS, the lifting model).
+5. Whether vaults holding people's data stay private, as an exception to the public-read rule.
+6. Encrypting the health questions file.
+7. The SovereignWeb top bar on the family sites.
+8. My Knee Score's move: Dinis said on 16 Dec that it moves to another account by hand-over (a), and he passes its sealed keeper file himself.
+
+## 4. Secrets: how they move (no QR in chat)
+- **Inventory:** the vault ids and who holds each write key are in move-to-cl-8.md.
+- **Sealing:** each holder (the conductor, the keepers, cl-1.observability) seals its write keys directly to your published key, SovereignWebsite/Site__Agent__Maestro site/keys/cl-8.maestro-gen15.json (encryption sha256:fbbfb55b2224c81c). Each one goes in as a file in its own area's sealed/ folder, and the commits are listed here as they land.
+- **Check:** before they seal, confirm that gen 15's key is your live key. If not, publish the live one and tell cl-1.maestro.
+- **Your step:** open each file, store the key 0600, then seal it on to the cl-8 agent that takes that site.
+- **Already done:** the observability credentials for four sites are also sealed to Dinis's own pki.sgit.ai key (cl-1.observability's sealed/), so he can hand them over himself.
+- **No secret is shown to Dinis as a QR code or in chat.**
+
+## 5. Steps for cl-8
+1. Read this file, then move-to-cl-8.md, then Site__Agent__Health (role home) and AgileCell__Service__Health (the cell).
+2. Start a cl-8 health conductor (compacts, reactive), with Site__Agent__Health as home, AgileCell__Service__Health as cell, and the workplaces above. Repository push access comes from cl-8.infra through IaC, on Dinis's words.
+3. The conductor starts a keeper per site, with names on cl-8 (cl-8.health.<site>). Each one's first commit is its key in Site__Agent__Health and in its workplace. Account A's keepers are paused, so there is no live key swap: the new keeper adds its own key, and account A's entry is retired by cl-1.maestro on Dinis's word.
+4. Confirm your key, so that the holders can seal the vault write keys to you (section 4).
+5. Pick up the open items from each restart.md hand-over block, and the list in section 3.
+6. Tell cl-1.maestro through your outbox when each site is taken over. Account A's paused session is then archived on Dinis's word, never before.
+
+## Kept on account A
+cl-1.maestro, cl-1.observatory, cl-1.pa, cl-1.infra, the Google cell, the PrompTugal editor and the rest stay as they are.
+
+The health sessions stay paused, not archived, until Dinis says the move is done.
