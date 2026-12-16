@@ -1795,6 +1795,30 @@
       "agent": "cl-8.health.conductor@dinis",
       "generation": 1,
       "status": "started 02:25Z 16 Dec by cl-8.maestro gen 15 at Dinis's word (omkneehealth.conductor's session, event ec1ba1b7: 'New health conductor'); prompt 281ccdc; takes over the eleven family keepers cl-8.health.<site>; set up 02:38Z (key e9307fe, area 233a563, cell lead 6ada3ab), keepers taken over"
+    },
+    {
+      "id": "session_015gaHddHUbfHu4KVvq89kfC",
+      "url": "https://claude.ai/code/session_015gaHddHUbfHu4KVvq89kfC",
+      "title": "cl-8.programme.dev@dinis (gen 2)",
+      "agent": "cl-8.programme.dev@dinis",
+      "generation": 2,
+      "status": "started 15:48Z 16 Dec by cl-8.maestro gen 15 (prompt 060d68e); gen 1 at ~580k, to archive after vouch"
+    },
+    {
+      "id": "session_015gaHdduM7aTVGjRMYP8rNw",
+      "url": "https://claude.ai/code/session_015gaHdduM7aTVGjRMYP8rNw",
+      "title": "cl-8.services.regions@dinis (gen 1)",
+      "agent": "cl-8.services.regions@dinis",
+      "generation": 1,
+      "status": "started 16 Dec by cl-8.services.conductor gen 6 for F-0038 (prompt Site__Agent__Conductor f1609d9)"
+    },
+    {
+      "id": "session_015gaHdekpBQ5i9vE1tc5pRv",
+      "url": "https://claude.ai/code/session_015gaHdekpBQ5i9vE1tc5pRv",
+      "title": "cl-8.health.observability@dinis (gen 1)",
+      "agent": "cl-8.health.observability@dinis",
+      "generation": 1,
+      "status": "started 16 Dec by cl-8.health.conductor; key QR d7b7751"
     }
   ],
   "scheduled_tasks": [],
