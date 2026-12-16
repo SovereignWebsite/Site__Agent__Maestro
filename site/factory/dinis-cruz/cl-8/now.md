@@ -1,4 +1,5 @@
 # cl-8.maestro: now (gen 15, 2026-12-10T22:28Z)
+- 01:52Z 16 Dec: **Dinis, this session** (event 9e5a587a, HANDOVER.md attached): move the health sessions from cl-1 to cl-8, starting with My Knee Score; a dedicated conductor for OmKneeHealth (omkneehealth.com); onboard the keeper; an observability agent for that site, whose QR code (public key) Dinis carries to cl-1.observability for the key hand-over. Started cl-8.omkneehealth.conductor gen 1 session_015gaHdeZbVtPaFzEk2KeRWq (prompt b0c14ac); it starts cl-8.omkneehealth.mykneescore and cl-8.omkneehealth.observability.
 - 15:50Z 13 Dec: ABP route: eight agents wait only on ABP, no date from cl-3. cl-8.decisions (1d2e605) could not solve it and recommends unblocking cl-8.abp gen 3 (session_015gaHdegAdq9ovmRr1zZcLc); one line from Dinis there. Asked of Dinis.
 - 15:50Z 13 Dec: services.conductor gen 6 says JML, Security, Accountant already pass (aa33bc9); only ABP left, added to the cl-3 outbox.
 - 15:48Z 13 Dec: issuer accepted be42f275 as R1 for cl-8.services.conductor gen 6 (r1.json); gen 6 now waits on Accountant conditions and ABP.
