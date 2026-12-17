@@ -4561,6 +4561,21 @@
    ],
    "marks": "🟣",
    "work": "sovereignweb.org cell dev: build; PRs from work/* to Site__SovereignWeb__Org dev, landed by cl-1.sovereignweb.org; start prompts Conductor e29e0bf"
+  },
+  {
+   "id": "session_01Kw9UwB1tmYeHE1APxkKJWr",
+   "agent": "cl-2.sovereignweb.qa@dinis",
+   "gen": 1,
+   "parent": "session_01Kw9UwCxiL5i6XBbHSPdsVW (cl-2.sovereignweb.conductor gen 1)",
+   "started_at": "2026-12-17T16:18Z",
+   "status": "running",
+   "bucket": "working",
+   "updated": "2026-12-17T16:18Z",
+   "repositories": [
+    "SovereignWebsite/Site__SovereignWeb__Org"
+   ],
+   "marks": "🟣",
+   "work": "sovereignweb.org cell QA (Dinis 'Start QA agent' ~16:18 in the conductor's session): merges passed PRs once account B keeps the repository; until then sends ready-to-merge notes for cl-1"
   }
  ],
  "scheduled_tasks": [
