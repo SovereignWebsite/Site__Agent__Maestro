@@ -52,3 +52,10 @@ Run it under your services conductor, or one conductor for the cell. Home, cell 
 
 ## On cl-1
 The cl-1 cell (journalist, editor, outreach, dev, and cl-1.design as a guest designer) stops when Dinis says so. Anything it has pushed stays in the workplace for you.
+
+## State at the move (17 Dec ~11:53Z)
+- The site is live from the last good deploy, 48cf953: home page and demo v0.4; /demo/ returned 200 at 11:53Z.
+- Story, talk track and slide outline v0.4 are in story/ (64a0f46). The cl-1 journalist wrote them against stated assumptions A1 to A7 in place of Dinis's seven answers. They are not reviewed yet: the editor's last pass was on v0.3.
+- Reviews and the fact file are in review/ (60d0dd2). Outreach draft 3 is in outreach/ (d509ef4).
+- Fix first: the Pages deploy has failed since 69567d0 ("No artifacts named github-pages"). The fault is in .github/workflows/pages.yml, not in the content; your dev owns it.
+- The cl-1 journalist (cl-1.services.riskmandate.journalist) stays active on cl-1 at Dinis's word. Coordinate with it through the workplace: its story/ folder is its own.
