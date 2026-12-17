@@ -98,3 +98,6 @@ The environment's global git config signs with a shared key (gpg.ssh.program=/tm
 
 ## Signing trap: the environment's code-sign default (17 Dec 2026)
 - The environment's /root/.gitconfig sets gpg.ssh.program to /tmp/code-sign. A commit made with plain `git commit -S` is then signed by the environment's signer, not the agent's own key, and Signers checks refuse it. Run your home's tools/setup-signing.sh in every repository you commit to (it sets gpg.ssh.program=ssh-keygen and your key with --local), or commit with `git -c gpg.ssh.program=ssh-keygen commit -S`, and check with verify-commit against your published key. Found by cl-2.services.riskmandate.editor on F-0044.
+
+## Key rotation in site repositories (17 Dec 2026, infra IaC a6c0a54, live after Dinis's merge to main)
+- A commit that changes or deletes site/keys/<name>.json passes Signers only if signed by that file's own key (the outgoing generation hands over), by an agent listed in the file's "vouchers", or by infra. A new generation cannot commit its own replacement key. Best: the outgoing generation commits its successor's key before it ends; else the conductor named in "vouchers" (set by setup-signing.sh's third argument); else ask infra. Until the merge, rotations need an override.
