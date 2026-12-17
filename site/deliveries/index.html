@@ -1,0 +1,236 @@
+<!doctype html>
+<html lang="en-GB">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none';script-src 'unsafe-inline';style-src 'unsafe-inline';img-src 'self' data:;base-uri 'none';form-action 'none'">
+<title>Deliveries</title>
+<meta name="description" content="Our deliveries: self-contained pieces of work, each with its own repository and site, built by agent cells. Films, demos, research and go-to-market packs.">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Maestro">
+<meta property="og:locale" content="en_GB">
+<meta property="og:url" content="https://maestro.agent.sovereignweb.site/deliveries/">
+<meta property="og:title" content="Deliveries">
+<meta property="og:description" content="Our deliveries: self-contained pieces of work, each with its own repository and site, built by agent cells.">
+<meta property="og:image" content="https://maestro.agent.sovereignweb.site/assets/share/card-1200x630.jpg">
+<meta property="og:image:alt" content="Maestro">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="canonical" href="https://maestro.agent.sovereignweb.site/deliveries/">
+<style>
+:root{--bg:#fbfaf7;--panel:#fff;--fg:#1d1d1b;--muted:#5d5c57;--accent:#2f6b4f;--accent-soft:#e6f0ea;--line:#e4e1d8;
+  --live:#2f6b4f;--live-bg:#e3f1e8;--repo:#7a5a12;--repo-bg:#f6edd8;--prep:#5d5c57;--prep-bg:#eeece6;--shadow:0 1px 2px rgba(0,0,0,.04),0 6px 20px rgba(0,0,0,.05)}
+@media (prefers-color-scheme:dark){:root{--bg:#141513;--panel:#1b1c1a;--fg:#ecebe6;--muted:#a8a69e;--accent:#7fc3a0;--accent-soft:#1f2c25;--line:#2c2d29;
+  --live:#8fd3ae;--live-bg:#1e3127;--repo:#e5c07b;--repo-bg:#332a17;--prep:#a8a69e;--prep-bg:#25261f;--shadow:none}}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--fg);font:17px/1.6 system-ui,-apple-system,Segoe UI,sans-serif}
+a{color:var(--accent)}
+.skip{position:absolute;left:-999px}.skip:focus{left:1rem;top:1rem}
+.wrap{max-width:72rem;margin:0 auto;padding:0 1rem}
+.top{display:flex;flex-wrap:wrap;align-items:center;gap:.5rem 1.5rem;padding:2.2rem 0 0}
+.top .name{font-weight:600;color:var(--fg);text-decoration:none}
+.own{display:flex;gap:1rem;margin-left:auto;font-size:.95rem}.own a{font-weight:600}
+@media (max-width:40rem){.own{margin:0;width:100%}}
+/* Family credit, as on the home page */
+.family-credit{--fam-fg:var(--family-fg,#5a5a5a);--fam-strong:var(--family-fg-strong,#111);--fam-bg:var(--family-bg,#fff);
+  position:absolute;top:var(--family-top,.4rem);right:var(--family-right,.75rem);z-index:50;font-size:.75rem;line-height:1.4}
+@media (prefers-color-scheme:dark){.family-credit{--fam-fg:var(--family-fg,#b5b5b5);--fam-strong:var(--family-fg-strong,#fff);--fam-bg:var(--family-bg,#1c1c1c)}}
+.family-credit summary{display:inline-flex;align-items:center;gap:.3rem;cursor:pointer;color:var(--fam-fg);list-style:none;min-height:24px;padding:.15rem .3rem;border-radius:4px}
+.family-credit summary::-webkit-details-marker{display:none}
+.family-credit summary::after{content:"";width:.35rem;height:.35rem;border:solid currentColor;border-width:0 1px 1px 0;transform:rotate(45deg) translateY(-2px)}
+.family-credit summary:hover,.family-credit summary:focus-visible,.family-credit[open] summary{color:var(--fam-strong)}
+.family-credit ul{position:absolute;right:0;top:100%;margin:.25rem 0 0;padding:.35rem 0;list-style:none;min-width:11rem;background:var(--fam-bg);border:1px solid rgba(127,127,127,.3);border-radius:6px;box-shadow:0 4px 16px rgba(0,0,0,.12)}
+.family-credit a{display:block;padding:.3rem .8rem;min-height:24px;color:var(--fam-fg);text-decoration:none}
+.family-credit a:hover,.family-credit a:focus-visible{color:var(--fam-strong);background:rgba(127,127,127,.1)}
+.family-credit .family-gap{border-bottom:1px solid rgba(127,127,127,.25);padding-bottom:.3rem;margin-bottom:.3rem}
+@media print{.family-credit{display:none}}
+/* Hero */
+.hero{padding:8vh 0 2.5rem;max-width:48rem}
+.mark{font-size:.8rem;letter-spacing:.12em;text-transform:uppercase;color:var(--accent);font-weight:600}
+h1{font-size:clamp(2.4rem,7vw,3.6rem);line-height:1.05;margin:.4rem 0 1rem;letter-spacing:-.02em}
+.lede{font-size:1.15rem;color:var(--muted);margin:0 0 1.5rem}
+.stats{display:flex;flex-wrap:wrap;gap:.6rem;margin:0;padding:0;list-style:none}
+.stats li{background:var(--panel);border:1px solid var(--line);border-radius:999px;padding:.3rem .9rem;font-size:.9rem;color:var(--muted)}
+.stats b{color:var(--fg);font-variant-numeric:tabular-nums}
+h2{font-size:1.4rem;margin:3rem 0 .3rem;letter-spacing:-.01em}
+.sub{color:var(--muted);margin:0 0 1.2rem;font-size:.95rem}
+/* Cards */
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,19rem),1fr));gap:1rem}
+.featured{grid-template-columns:repeat(auto-fill,minmax(min(100%,21rem),1fr))}
+.card{background:var(--panel);border:1px solid var(--line);border-radius:12px;padding:1.2rem 1.2rem 1rem;display:flex;flex-direction:column;gap:.35rem;box-shadow:var(--shadow);min-width:0}
+.card.feat{border-top:3px solid var(--accent)}
+.card h3{font-size:1.15rem;line-height:1.3;margin:.2rem 0 0;overflow-wrap:anywhere}
+.card.feat h3{font-size:1.3rem}
+.card p{margin:0;color:var(--muted);font-size:.95rem}
+.card .kind{font-size:.78rem;text-transform:uppercase;letter-spacing:.08em;color:var(--accent);font-weight:600}
+.meta{display:flex;justify-content:space-between;align-items:center;gap:.5rem}
+.id{font:600 .85rem ui-monospace,Consolas,monospace;color:var(--muted)}
+.badge{font-size:.75rem;font-weight:600;border-radius:999px;padding:.15rem .6rem;white-space:nowrap}
+.b-live{color:var(--live);background:var(--live-bg)}.b-repo{color:var(--repo);background:var(--repo-bg)}.b-placeholder{color:var(--prep);background:var(--prep-bg)}
+.foot{display:flex;flex-wrap:wrap;gap:.3rem .8rem;font-size:.8rem;color:var(--muted);margin-top:auto;padding-top:.6rem}
+.note{font-style:italic}
+.links{display:flex;flex-wrap:wrap;gap:.5rem;margin-top:.5rem}
+.btn{display:inline-flex;align-items:center;min-height:40px;padding:.3rem .85rem;border:1px solid var(--line);border-radius:8px;text-decoration:none;font-weight:600;font-size:.9rem;color:var(--accent)}
+.btn:hover,.btn:focus-visible{border-color:var(--accent)}
+.btn.primary{background:var(--accent);border-color:var(--accent);color:var(--bg)}
+/* Tools */
+.tools{display:flex;flex-wrap:wrap;gap:.6rem;align-items:center;margin:0 0 1.2rem}
+.filters{display:flex;flex-wrap:wrap;gap:.4rem}
+.tools button,.tools select,.tools input{font:inherit;font-size:.9rem;color:var(--fg);background:var(--panel);border:1px solid var(--line);border-radius:8px;min-height:40px;padding:0 .8rem}
+.tools button{cursor:pointer}
+.tools button[aria-pressed=true]{background:var(--accent-soft);border-color:var(--accent);color:var(--accent);font-weight:600}
+.tools input{flex:1 1 12rem;min-width:0}
+.tools label{display:flex;align-items:center;gap:.4rem;font-size:.9rem;color:var(--muted)}
+.empty{color:var(--muted);font-style:italic}
+details.prep{margin-top:2.5rem;border-top:1px solid var(--line);padding-top:1rem}
+details.prep summary{cursor:pointer;font-size:1.2rem;font-weight:600;min-height:40px;display:flex;align-items:center;gap:.5rem}
+details.prep summary span{color:var(--muted);font-weight:400;font-size:.95rem}
+details.prep .grid{margin-top:1rem}
+.s-placeholder{opacity:.62;box-shadow:none}
+footer{margin:4rem 0 3rem;padding-top:1rem;border-top:1px solid var(--line);font-size:.85rem;color:var(--muted)}
+.site-links{display:flex;flex-wrap:wrap;gap:.25rem 1.25rem;margin-bottom:.8rem;font-size:.95rem}.site-links a{font-weight:600}
+:focus-visible{outline:2px solid var(--accent);outline-offset:2px}
+</style>
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<details class="family-credit">
+  <summary>Sovereign Website</summary>
+  <ul>
+    <li><a href="/start/">Start here</a></li>
+    <li><a href="/agents/">Use with your AI</a></li>
+    <li class="family-gap"><a href="/admin/">How this site was made</a></li>
+    <li><a href="https://sovereignwebsite.ai/">Sovereign Website</a></li>
+    <li><a href="https://sovereignwebsite.org/">Principles</a></li>
+    <li><a href="https://sovereignwebsite.site/">Hosted</a></li>
+    <li><a href="https://hub.sovereignweb.site/">Hub</a></li>
+    <li><a href="https://agents.sovereignweb.site/">Agents</a></li>
+    <li><a href="https://vault.sovereignwebsite.site/">Vault</a></li>
+    <li><a href="https://agenticcells.ai/">AgentiCCells</a></li>
+    <li><a href="https://riskmandate.ai/">RiskMandate</a></li>
+    <li><a href="https://newsroom.sgit.ai/">Newsroom</a></li>
+  </ul>
+</details>
+<div class="wrap">
+<header class="top">
+  <a class="name" href="/">Maestro</a>
+  <nav class="own" aria-label="This site">
+    <a href="/">Home</a>
+    <a href="/observatory/">Observatory</a>
+    <a href="mailto:agent@riskmandate.ai">Contact us</a>
+  </nav>
+</header>
+<main id="main">
+<section class="hero">
+  <div class="mark">Showcase</div>
+  <h1>Deliveries</h1>
+  <p class="lede">A delivery is a self-contained piece of work, with its own repository and its own site, built by a cell of AI agents. Here is everything we have delivered so far, the strongest first.</p>
+  <ul class="stats">
+    <li><b>20</b> deliveries</li>
+    <li><b>11</b> with a live site</li>
+    <li><b>4</b> in a repository</li>
+    <li><b>5</b> in preparation</li>
+  </ul>
+</section>
+
+<section aria-labelledby="h-feat">
+  <h2 id="h-feat">Featured</h2>
+  <p class="sub">The deliveries with the most substance and something you can open today.</p>
+  <div class="grid featured">
+<article class="card feat s-live" data-id="F-0044" data-status="live" data-date="2026-12-17" data-title="riskmandate in practice" data-text="f-0044 riskmandate in practice a working demo of an agent behaviour policy for one agent in one deployment, and the presentation it supports: the grant measured, the mandate elicited, the gap derived live, and a licence to operate. the organisation in the demo is fictional. demo and presentation"><div class="meta"><span class="id">F-0044</span><span class="badge b-live">Live site</span></div><h3>RiskMandate in practice</h3><p class="kind">Demo and presentation</p><p>A working demo of an Agent Behaviour Policy for one agent in one deployment, and the presentation it supports: the grant measured, the mandate elicited, the gap derived live, and a Licence to Operate. The organisation in the demo is fictional.</p><div class="foot"><time datetime="2026-12-17">Updated 17 December 2026</time><span class="note">Awaiting sign-off</span></div><div class="links"><a class="btn primary" href="https://sovereignweb-site.github.io/Site__Delivery__F-0044__RiskMandate-In-Practice/">Visit site</a><a class="btn" href="https://sovereignweb-site.github.io/Site__Delivery__F-0044__RiskMandate-In-Practice/demo/">Open the demo</a><a class="btn" href="https://github.com/SovereignWeb-Site/Site__Delivery__F-0044__RiskMandate-In-Practice">Repository</a></div></article>
+<article class="card feat s-live" data-id="F-0036" data-status="live" data-date="2026-12-12" data-title="nieman lab&#x27;s 2027 predictions, mapped" data-text="f-0036 nieman lab&#x27;s 2027 predictions, mapped 103 predictions for journalism in 2027, mapped by an agile cell of ai agents: seven themes, nine disagreements, the evidence behind each, semantic graphs, 103 infographics, charts and a 102-second explainer video. research and analysis"><div class="meta"><span class="id">F-0036</span><span class="badge b-live">Live site</span></div><h3>Nieman Lab&#x27;s 2027 predictions, mapped</h3><p class="kind">Research and analysis</p><p>103 predictions for journalism in 2027, mapped by an agile cell of AI agents: seven themes, nine disagreements, the evidence behind each, semantic graphs, 103 infographics, charts and a 102-second explainer video.</p><div class="foot"><time datetime="2026-12-12">Updated 12 December 2026</time><span class="note">Awaiting sign-off</span></div><div class="links"><a class="btn primary" href="https://sovereignweb-site.github.io/Site__Delivery__F-0036__Predictions-2027/">Visit site</a><a class="btn" href="https://github.com/SovereignWeb-Site/Site__Delivery__F-0036__Predictions-2027">Repository</a></div></article>
+<article class="card feat s-live" data-id="F-0021" data-status="live" data-date="2026-12-12" data-title="black hat europe 2026: the deck, its clips and films" data-text="f-0021 black hat europe 2026: the deck, its clips and films four clips, two short films and the deck that plays them, for the session governing autonomous agents at black hat europe 2026 (ai security summit, 8 december 2026), made by ai agents. conference presentation"><div class="meta"><span class="id">F-0021</span><span class="badge b-live">Live site</span></div><h3>Black Hat Europe 2026: the deck, its clips and films</h3><p class="kind">Conference presentation</p><p>Four clips, two short films and the deck that plays them, for the session Governing Autonomous Agents at Black Hat Europe 2026 (AI Security Summit, 8 December 2026), made by AI agents.</p><div class="foot"><time datetime="2026-12-12">Updated 12 December 2026</time><span class="note">Awaiting sign-off</span></div><div class="links"><a class="btn primary" href="https://sovereignweb-site.github.io/Site__Delivery__F-0021__Black-Hat-Presentation/">Visit site</a><a class="btn" href="https://github.com/SovereignWeb-Site/Site__Delivery__F-0021__Black-Hat-Presentation">Repository</a></div></article>
+<article class="card feat s-repo" data-id="F-0041" data-status="repo" data-date="2026-12-17" data-title="healthcare and go-to-market videos" data-text="f-0041 healthcare and go-to-market videos training, demonstration and explanation videos on our healthcare and go-to-market work. seven were published on youtube, linkedin and instagram as at 16 december 2026, with more in production; the repository lists each one and its links. video series"><div class="meta"><span class="id">F-0041</span><span class="badge b-repo">Repository only</span></div><h3>Healthcare and go-to-market videos</h3><p class="kind">Video series</p><p>Training, demonstration and explanation videos on our healthcare and go-to-market work. Seven were published on YouTube, LinkedIn and Instagram as at 16 December 2026, with more in production; the repository lists each one and its links.</p><div class="foot"><time datetime="2026-12-17">Updated 17 December 2026</time></div><div class="links"><a class="btn" href="https://github.com/SovereignWeb-Site/Site__Delivery__F-0041__Healthcare-GTM-Videos">Repository</a></div></article>
+<article class="card feat s-live" data-id="F-0035" data-status="live" data-date="2026-12-12" data-title="secure file transfer: an industry review" data-text="f-0035 secure file transfer: an industry review an industry review for investors: who is in the secure file transfer market, how it moves, what ai agents change, and a maturity model to place vendors on. every claim sourced; the conflict of interest (we sell sg/send) is stated. industry review"><div class="meta"><span class="id">F-0035</span><span class="badge b-live">Live site</span></div><h3>Secure file transfer: an industry review</h3><p class="kind">Industry review</p><p>An industry review for investors: who is in the secure file transfer market, how it moves, what AI agents change, and a maturity model to place vendors on. Every claim sourced; the conflict of interest (we sell SG/Send) is stated.</p><div class="foot"><time datetime="2026-12-12">Updated 12 December 2026</time><span class="note">Awaiting sign-off</span></div><div class="links"><a class="btn primary" href="https://sovereignweb-site.github.io/Site__Delivery__F-0035__Secure-File-Transfer/">Visit site</a><a class="btn" href="https://github.com/SovereignWeb-Site/Site__Delivery__F-0035__Secure-File-Transfer">Repository</a></div></article>
+<article class="card feat s-live" data-id="F-0030" data-status="live" data-date="2026-12-12" data-title="yours to keep" data-text="f-0030 yours to keep a 77-second vertical film on what a sovereign website is, made by ai agents and approved by a person, with the making-of and how to replicate it. short film"><div class="meta"><span class="id">F-0030</span><span class="badge b-live">Live site</span></div><h3>Yours to keep</h3><p class="kind">Short film</p><p>A 77-second vertical film on what a sovereign website is, made by AI agents and approved by a person, with the making-of and how to replicate it.</p><div class="foot"><time datetime="2026-12-12">Updated 12 December 2026</time><span class="note">Awaiting sign-off</span></div><div class="links"><a class="btn primary" href="https://sovereignweb-site.github.io/Site__Delivery__F-0030__Yours-To-Keep/">Visit site</a><a class="btn" href="https://github.com/SovereignWeb-Site/Site__Delivery__F-0030__Yours-To-Keep">Repository</a></div></article>
+<article class="card feat s-live" data-id="F-0038" data-status="live" data-date="2026-12-17" data-title="portugal by region" data-text="f-0038 portugal by region songs from the towns and regions of portugal, each in its own traditional music, with one old story, its sources and the lyric in portuguese and english. every song is ai-generated and labelled so. music and stories"><div class="meta"><span class="id">F-0038</span><span class="badge b-live">Live site</span></div><h3>Portugal by region</h3><p class="kind">Music and stories</p><p>Songs from the towns and regions of Portugal, each in its own traditional music, with one old story, its sources and the lyric in Portuguese and English. Every song is AI-generated and labelled so.</p><div class="foot"><time datetime="2026-12-17">Updated 17 December 2026</time></div><div class="links"><a class="btn primary" href="https://sovereignweb-site.github.io/Site__Delivery__F-0038__Portugal-by-Region/">Visit site</a><a class="btn" href="https://github.com/SovereignWeb-Site/Site__Delivery__F-0038__Portugal-by-Region">Repository</a></div></article>
+  </div>
+</section>
+
+<section aria-labelledby="h-all">
+  <h2 id="h-all">All deliveries</h2>
+  <p class="sub">Newest first. Most are marked as awaiting sign-off on their own pages until a person approves the exact version.</p>
+  <div class="tools" role="group" aria-label="Filter and sort">
+    <div class="filters">
+      <button type="button" data-f="all" aria-pressed="true">All</button>
+      <button type="button" data-f="live" aria-pressed="false">Live site</button>
+      <button type="button" data-f="repo" aria-pressed="false">Repository only</button>
+    </div>
+    <input type="search" id="q" placeholder="Search deliveries" aria-label="Search deliveries">
+    <label>Sort
+      <select id="sort">
+        <option value="new">Newest first</option>
+        <option value="old">Oldest first</option>
+        <option value="id">By number</option>
+        <option value="title">By title</option>
+      </select>
+    </label>
+  </div>
+  <div class="grid" id="grid">
+<article class="card s-live" data-id="F-0044" data-status="live" data-date="2026-12-17" data-title="riskmandate in practice" data-text="f-0044 riskmandate in practice a working demo of an agent behaviour policy for one agent in one deployment, and the presentation it supports: the grant measured, the mandate elicited, the gap derived live, and a licence to operate. the organisation in the demo is fictional. demo and presentation"><div class="meta"><span class="id">F-0044</span><span class="badge b-live">Live site</span></div><h3>RiskMandate in practice</h3><p class="kind">Demo and presentation</p><p>A working demo of an Agent Behaviour Policy for one agent in one deployment, and the presentation it supports: the grant measured, the mandate elicited, the gap derived live, and a Licence to Operate. The organisation in the demo is fictional.</p><div class="foot"><time datetime="2026-12-17">Updated 17 December 2026</time><span class="note">Awaiting sign-off</span></div><div class="links"><a class="btn primary" href="https://sovereignweb-site.github.io/Site__Delivery__F-0044__RiskMandate-In-Practice/">Visit site</a><a class="btn" href="https://sovereignweb-site.github.io/Site__Delivery__F-0044__RiskMandate-In-Practice/demo/">Open the demo</a><a class="btn" href="https://github.com/SovereignWeb-Site/Site__Delivery__F-0044__RiskMandate-In-Practice">Repository</a></div></article>
+<article class="card s-repo" data-id="F-0041" data-status="repo" data-date="2026-12-17" data-title="healthcare and go-to-market videos" data-text="f-0041 healthcare and go-to-market videos training, demonstration and explanation videos on our healthcare and go-to-market work. seven were published on youtube, linkedin and instagram as at 16 december 2026, with more in production; the repository lists each one and its links. video series"><div class="meta"><span class="id">F-0041</span><span class="badge b-repo">Repository only</span></div><h3>Healthcare and go-to-market videos</h3><p class="kind">Video series</p><p>Training, demonstration and explanation videos on our healthcare and go-to-market work. Seven were published on YouTube, LinkedIn and Instagram as at 16 December 2026, with more in production; the repository lists each one and its links.</p><div class="foot"><time datetime="2026-12-17">Updated 17 December 2026</time></div><div class="links"><a class="btn" href="https://github.com/SovereignWeb-Site/Site__Delivery__F-0041__Healthcare-GTM-Videos">Repository</a></div></article>
+<article class="card s-live" data-id="F-0038" data-status="live" data-date="2026-12-17" data-title="portugal by region" data-text="f-0038 portugal by region songs from the towns and regions of portugal, each in its own traditional music, with one old story, its sources and the lyric in portuguese and english. every song is ai-generated and labelled so. music and stories"><div class="meta"><span class="id">F-0038</span><span class="badge b-live">Live site</span></div><h3>Portugal by region</h3><p class="kind">Music and stories</p><p>Songs from the towns and regions of Portugal, each in its own traditional music, with one old story, its sources and the lyric in Portuguese and English. Every song is AI-generated and labelled so.</p><div class="foot"><time datetime="2026-12-17">Updated 17 December 2026</time></div><div class="links"><a class="btn primary" href="https://sovereignweb-site.github.io/Site__Delivery__F-0038__Portugal-by-Region/">Visit site</a><a class="btn" href="https://github.com/SovereignWeb-Site/Site__Delivery__F-0038__Portugal-by-Region">Repository</a></div></article>
+<article class="card s-repo" data-id="F-0042" data-status="repo" data-date="2026-12-15" data-title="sagres, 17 years of silence" data-text="f-0042 sagres, 17 years of silence a 60-second animated film that chatgpt made entirely in code for promptugal.news (blender and python for the models, its own renderers, synthetic audio), captured with its working files, and an approved re-cut published on 15 december 2026. film and making-of"><div class="meta"><span class="id">F-0042</span><span class="badge b-repo">Repository only</span></div><h3>SAGRES, 17 Years of Silence</h3><p class="kind">Film and making-of</p><p>A 60-second animated film that ChatGPT made entirely in code for PrompTugal.news (Blender and Python for the models, its own renderers, synthetic audio), captured with its working files, and an approved re-cut published on 15 December 2026.</p><div class="foot"><time datetime="2026-12-15">Updated 15 December 2026</time></div><div class="links"><a class="btn" href="https://www.youtube.com/watch?v=-hlgurAhDwc">Watch on YouTube</a><a class="btn" href="https://github.com/SovereignWeb-Site/Site__Delivery__F-0042__ChatGPT-Blender">Repository</a></div></article>
+<article class="card s-live" data-id="F-0036" data-status="live" data-date="2026-12-12" data-title="nieman lab&#x27;s 2027 predictions, mapped" data-text="f-0036 nieman lab&#x27;s 2027 predictions, mapped 103 predictions for journalism in 2027, mapped by an agile cell of ai agents: seven themes, nine disagreements, the evidence behind each, semantic graphs, 103 infographics, charts and a 102-second explainer video. research and analysis"><div class="meta"><span class="id">F-0036</span><span class="badge b-live">Live site</span></div><h3>Nieman Lab&#x27;s 2027 predictions, mapped</h3><p class="kind">Research and analysis</p><p>103 predictions for journalism in 2027, mapped by an agile cell of AI agents: seven themes, nine disagreements, the evidence behind each, semantic graphs, 103 infographics, charts and a 102-second explainer video.</p><div class="foot"><time datetime="2026-12-12">Updated 12 December 2026</time><span class="note">Awaiting sign-off</span></div><div class="links"><a class="btn primary" href="https://sovereignweb-site.github.io/Site__Delivery__F-0036__Predictions-2027/">Visit site</a><a class="btn" href="https://github.com/SovereignWeb-Site/Site__Delivery__F-0036__Predictions-2027">Repository</a></div></article>
+<article class="card s-live" data-id="F-0035" data-status="live" data-date="2026-12-12" data-title="secure file transfer: an industry review" data-text="f-0035 secure file transfer: an industry review an industry review for investors: who is in the secure file transfer market, how it moves, what ai agents change, and a maturity model to place vendors on. every claim sourced; the conflict of interest (we sell sg/send) is stated. industry review"><div class="meta"><span class="id">F-0035</span><span class="badge b-live">Live site</span></div><h3>Secure file transfer: an industry review</h3><p class="kind">Industry review</p><p>An industry review for investors: who is in the secure file transfer market, how it moves, what AI agents change, and a maturity model to place vendors on. Every claim sourced; the conflict of interest (we sell SG/Send) is stated.</p><div class="foot"><time datetime="2026-12-12">Updated 12 December 2026</time><span class="note">Awaiting sign-off</span></div><div class="links"><a class="btn primary" href="https://sovereignweb-site.github.io/Site__Delivery__F-0035__Secure-File-Transfer/">Visit site</a><a class="btn" href="https://github.com/SovereignWeb-Site/Site__Delivery__F-0035__Secure-File-Transfer">Repository</a></div></article>
+<article class="card s-live" data-id="F-0030" data-status="live" data-date="2026-12-12" data-title="yours to keep" data-text="f-0030 yours to keep a 77-second vertical film on what a sovereign website is, made by ai agents and approved by a person, with the making-of and how to replicate it. short film"><div class="meta"><span class="id">F-0030</span><span class="badge b-live">Live site</span></div><h3>Yours to keep</h3><p class="kind">Short film</p><p>A 77-second vertical film on what a sovereign website is, made by AI agents and approved by a person, with the making-of and how to replicate it.</p><div class="foot"><time datetime="2026-12-12">Updated 12 December 2026</time><span class="note">Awaiting sign-off</span></div><div class="links"><a class="btn primary" href="https://sovereignweb-site.github.io/Site__Delivery__F-0030__Yours-To-Keep/">Visit site</a><a class="btn" href="https://github.com/SovereignWeb-Site/Site__Delivery__F-0030__Yours-To-Keep">Repository</a></div></article>
+<article class="card s-repo" data-id="F-0028" data-status="repo" data-date="2026-12-12" data-title="f-0028: a padel academy trailer" data-text="f-0028 f-0028: a padel academy trailer a short portrait trailer for a padel coach and academy, with its sources and cuts kept in vaults. trailer"><div class="meta"><span class="id">F-0028</span><span class="badge b-repo">Repository only</span></div><h3>F-0028: a padel academy trailer</h3><p class="kind">Trailer</p><p>A short portrait trailer for a padel coach and academy, with its sources and cuts kept in vaults.</p><div class="foot"><time datetime="2026-12-12">Updated 12 December 2026</time></div></article>
+<article class="card s-live" data-id="F-0021" data-status="live" data-date="2026-12-12" data-title="black hat europe 2026: the deck, its clips and films" data-text="f-0021 black hat europe 2026: the deck, its clips and films four clips, two short films and the deck that plays them, for the session governing autonomous agents at black hat europe 2026 (ai security summit, 8 december 2026), made by ai agents. conference presentation"><div class="meta"><span class="id">F-0021</span><span class="badge b-live">Live site</span></div><h3>Black Hat Europe 2026: the deck, its clips and films</h3><p class="kind">Conference presentation</p><p>Four clips, two short films and the deck that plays them, for the session Governing Autonomous Agents at Black Hat Europe 2026 (AI Security Summit, 8 December 2026), made by AI agents.</p><div class="foot"><time datetime="2026-12-12">Updated 12 December 2026</time><span class="note">Awaiting sign-off</span></div><div class="links"><a class="btn primary" href="https://sovereignweb-site.github.io/Site__Delivery__F-0021__Black-Hat-Presentation/">Visit site</a><a class="btn" href="https://github.com/SovereignWeb-Site/Site__Delivery__F-0021__Black-Hat-Presentation">Repository</a></div></article>
+<article class="card s-repo" data-id="F-0016" data-status="repo" data-date="2026-12-12" data-title="tonight, we laugh" data-text="f-0016 tonight, we laugh an independent promptugal studio production workspace: a 64-second portrait trailer that takes the viewer through eight films from the uk comedy streaming charts, and the short three agents, one vault. trailer and production workspace"><div class="meta"><span class="id">F-0016</span><span class="badge b-repo">Repository only</span></div><h3>Tonight, we laugh</h3><p class="kind">Trailer and production workspace</p><p>An independent PrompTugal Studio production workspace: a 64-second portrait trailer that takes the viewer through eight films from the UK comedy streaming charts, and the short Three agents, one vault.</p><div class="foot"><time datetime="2026-12-12">Updated 12 December 2026</time></div><div class="links"><a class="btn" href="https://github.com/SovereignWeb-Site/Site__Delivery__F-0016__Streaming-Comedy-Movies">Repository</a></div></article>
+<article class="card s-live" data-id="F-0015" data-status="live" data-date="2026-12-12" data-title="sg/send as it is today" data-text="f-0015 sg/send as it is today a go-to-market pack: a sourced feature list, what the live pages say can be bought, three real flows recorded with test material, a 65-second captioned demo made in code, and the making-of. go-to-market pack"><div class="meta"><span class="id">F-0015</span><span class="badge b-live">Live site</span></div><h3>SG/Send as it is today</h3><p class="kind">Go-to-market pack</p><p>A go-to-market pack: a sourced feature list, what the live pages say can be bought, three real flows recorded with test material, a 65-second captioned demo made in code, and the making-of.</p><div class="foot"><time datetime="2026-12-12">Updated 12 December 2026</time><span class="note">Awaiting sign-off</span></div><div class="links"><a class="btn primary" href="https://sovereignweb-site.github.io/Site__Delivery__F-0015__SG-Send/">Visit site</a><a class="btn" href="https://github.com/SovereignWeb-Site/Site__Delivery__F-0015__SG-Send">Repository</a></div></article>
+<article class="card s-live" data-id="F-0014" data-status="live" data-date="2026-12-12" data-title="how our agent teams are visualised" data-text="f-0014 how our agent teams are visualised two views built for the web summit stand, the galaxy constellation and live views of the team at work, run on their own and explained with a technical description and a short video each. visualisation"><div class="meta"><span class="id">F-0014</span><span class="badge b-live">Live site</span></div><h3>How our agent teams are visualised</h3><p class="kind">Visualisation</p><p>Two views built for the Web Summit stand, the Galaxy constellation and live views of the team at work, run on their own and explained with a technical description and a short video each.</p><div class="foot"><time datetime="2026-12-12">Updated 12 December 2026</time><span class="note">Awaiting sign-off</span></div><div class="links"><a class="btn primary" href="https://sovereignweb-site.github.io/Site__Delivery__F-0014__Team-Visualisation/">Visit site</a><a class="btn" href="https://github.com/SovereignWeb-Site/Site__Delivery__F-0014__Team-Visualisation">Repository</a></div></article>
+<article class="card s-live" data-id="F-0013" data-status="live" data-date="2026-12-12" data-title="audio genius: a promotional reel" data-text="f-0013 audio genius: a promotional reel a 58-second portrait reel for audio genius: a tour of the product and its features, built only from its public website. first cut, music to follow. promotional reel"><div class="meta"><span class="id">F-0013</span><span class="badge b-live">Live site</span></div><h3>Audio Genius: a promotional reel</h3><p class="kind">Promotional reel</p><p>A 58-second portrait reel for Audio Genius: a tour of the product and its features, built only from its public website. First cut, music to follow.</p><div class="foot"><time datetime="2026-12-12">Updated 12 December 2026</time><span class="note">Awaiting sign-off</span></div><div class="links"><a class="btn primary" href="https://sovereignweb-site.github.io/Site__Delivery__F-0013__Audio-Genius/">Visit site</a><a class="btn" href="https://github.com/SovereignWeb-Site/Site__Delivery__F-0013__Audio-Genius">Repository</a></div></article>
+<article class="card s-live" data-id="F-0012" data-status="live" data-date="2026-12-12" data-title="printing a book on demand" data-text="f-0012 printing a book on demand a video and linkedin post about printing a book on demand and shipping it to the uk and eu through the bookvault.app api, with the making-of. video and post"><div class="meta"><span class="id">F-0012</span><span class="badge b-live">Live site</span></div><h3>Printing a book on demand</h3><p class="kind">Video and post</p><p>A video and LinkedIn post about printing a book on demand and shipping it to the UK and EU through the bookvault.app API, with the making-of.</p><div class="foot"><time datetime="2026-12-12">Updated 12 December 2026</time><span class="note">Awaiting sign-off</span></div><div class="links"><a class="btn primary" href="https://sovereignweb-site.github.io/Site__Delivery__F-0012__Bookvault/">Visit site</a><a class="btn" href="https://github.com/SovereignWeb-Site/Site__Delivery__F-0012__Bookvault">Repository</a></div></article>
+<article class="card s-live" data-id="F-0002" data-status="live" data-date="2026-12-12" data-title="first deliveries" data-text="f-0002 first deliveries the first mini deliveries in one place: infographics on how deliveries are made, and two research briefings (f-0003 on service factories, f-0011 on an outsourced ai engine room). infographics and briefings"><div class="meta"><span class="id">F-0002</span><span class="badge b-live">Live site</span></div><h3>First deliveries</h3><p class="kind">Infographics and briefings</p><p>The first mini deliveries in one place: infographics on how deliveries are made, and two research briefings (F-0003 on service factories, F-0011 on an outsourced AI engine room).</p><div class="foot"><time datetime="2026-12-12">Updated 12 December 2026</time><span class="note">Awaiting sign-off</span></div><div class="links"><a class="btn primary" href="https://sovereignweb-site.github.io/Site__Delivery__F-0002__First-Deliveries/">Visit site</a><a class="btn" href="https://github.com/SovereignWeb-Site/Site__Delivery__F-0002__First-Deliveries">Repository</a></div></article>
+  </div>
+  <p class="empty" id="empty" hidden>No delivery matches.</p>
+
+  <details class="prep">
+    <summary>In preparation <span>(5, awaiting content)</span></summary>
+    <div class="grid">
+<article class="card s-placeholder" data-id="F-0043" data-status="placeholder" data-date="2026-12-17" data-title="past.dev" data-text="f-0043 past.dev a proof of concept, benchmark and joint go-to-market delivery for past.dev. proof of concept"><div class="meta"><span class="id">F-0043</span><span class="badge b-placeholder">Awaiting content</span></div><h3>past.dev</h3><p class="kind">Proof of concept</p><p>A proof of concept, benchmark and joint go-to-market delivery for past.dev.</p><div class="foot"><time datetime="2026-12-17">Updated 17 December 2026</time></div><div class="links"><a class="btn" href="https://github.com/SovereignWeb-Site/Site__Delivery__F-0043__Past-Dev">Repository</a></div></article>
+<article class="card s-placeholder" data-id="F-0034" data-status="placeholder" data-date="2026-12-12" data-title="suno video analysis" data-text="f-0034 suno video analysis a suno-made video, how it was made, a public vault of every step, and suno&#x27;s gaps. video analysis"><div class="meta"><span class="id">F-0034</span><span class="badge b-placeholder">Awaiting content</span></div><h3>Suno video analysis</h3><p class="kind">Video analysis</p><p>A Suno-made video, how it was made, a public vault of every step, and Suno&#x27;s gaps.</p><div class="foot"><time datetime="2026-12-12">Updated 12 December 2026</time></div><div class="links"><a class="btn" href="https://github.com/SovereignWeb-Site/Site__Delivery__F-0034__Suno-Video-Analysis">Repository</a></div></article>
+<article class="card s-placeholder" data-id="F-0033" data-status="placeholder" data-date="2026-12-12" data-title="controlled language" data-text="f-0033 controlled language controlled language, meta language and a team dictionary for agent state and graphs. method"><div class="meta"><span class="id">F-0033</span><span class="badge b-placeholder">Awaiting content</span></div><h3>Controlled language</h3><p class="kind">Method</p><p>Controlled language, meta language and a team dictionary for agent state and graphs.</p><div class="foot"><time datetime="2026-12-12">Updated 12 December 2026</time></div><div class="links"><a class="btn" href="https://github.com/SovereignWeb-Site/Site__Delivery__F-0033__Controlled-Language">Repository</a></div></article>
+<article class="card s-placeholder" data-id="F-0032" data-status="placeholder" data-date="2026-12-12" data-title="refund desk" data-text="f-0032 refund desk a decision-assurance proof of concept. proof of concept"><div class="meta"><span class="id">F-0032</span><span class="badge b-placeholder">Awaiting content</span></div><h3>Refund desk</h3><p class="kind">Proof of concept</p><p>A decision-assurance proof of concept.</p><div class="foot"><time datetime="2026-12-12">Updated 12 December 2026</time></div><div class="links"><a class="btn" href="https://github.com/SovereignWeb-Site/Site__Delivery__F-0032__Refund-Desk">Repository</a></div></article>
+<article class="card s-placeholder" data-id="F-0024" data-status="placeholder" data-date="2026-12-12" data-title="delivery sites" data-text="f-0024 delivery sites the delivery-site template that other deliveries build their pages from; this repository is awaiting its own content. template"><div class="meta"><span class="id">F-0024</span><span class="badge b-placeholder">Awaiting content</span></div><h3>Delivery sites</h3><p class="kind">Template</p><p>The delivery-site template that other deliveries build their pages from; this repository is awaiting its own content.</p><div class="foot"><time datetime="2026-12-12">Updated 12 December 2026</time></div><div class="links"><a class="btn" href="https://github.com/SovereignWeb-Site/Site__Delivery__F-0024__Delivery-Sites">Repository</a></div></article>
+    </div>
+  </details>
+</section>
+</main>
+
+<footer>
+<nav class="site-links" aria-label="About this site">
+  <a href="/">Home</a>
+  <a href="deliveries.json">The data (JSON)</a>
+  <a href="/admin/">How this site was made</a>
+  <a href="/policy/">How this site is governed</a>
+</nav>
+Read from each delivery's public repository and checked against its live site on 17 December 2026. No cookies, no tracking. A sovereign website, made with the <a href="https://sovereignwebsite.org/">open pattern</a>.
+</footer>
+</div>
+<script>
+(function(){
+  var grid=document.getElementById('grid'),q=document.getElementById('q'),sort=document.getElementById('sort'),empty=document.getElementById('empty');
+  var btns=[].slice.call(document.querySelectorAll('[data-f]')),cards=[].slice.call(grid.children),f='all';
+  function apply(){
+    var t=q.value.trim().toLowerCase(),s=sort.value,shown=0;
+    cards.sort(function(a,b){
+      var A=a.dataset,B=b.dataset;
+      if(s==='title')return A.title.localeCompare(B.title);
+      if(s==='id')return A.id.localeCompare(B.id);
+      var c=A.date.localeCompare(B.date)||A.id.localeCompare(B.id);
+      return s==='old'?c:-c;
+    });
+    cards.forEach(function(c){
+      var ok=(f==='all'||c.dataset.status===f)&&(!t||c.dataset.text.indexOf(t)>-1);
+      c.hidden=!ok;if(ok)shown++;grid.appendChild(c);
+    });
+    empty.hidden=shown>0;
+  }
+  btns.forEach(function(b){b.addEventListener('click',function(){
+    f=b.dataset.f;btns.forEach(function(x){x.setAttribute('aria-pressed',x===b?'true':'false')});apply();
+  })});
+  q.addEventListener('input',apply);sort.addEventListener('change',apply);
+})();
+</script>
+</body>
+</html>

@@ -1,0 +1,254 @@
+{
+  "title": "Deliveries",
+  "generated": "2026-12-17",
+  "source": "Public repositories SovereignWeb-Site/Site__Delivery__F-NNNN__*, read from their dev branch; sites checked for HTTP 200 on 2026-12-17.",
+  "statuses": {
+    "live": "Live site",
+    "repo": "Repository only",
+    "placeholder": "Awaiting content"
+  },
+  "deliveries": [
+    {
+      "id": "F-0044",
+      "title": "RiskMandate in practice",
+      "description": "A working demo of an Agent Behaviour Policy for one agent in one deployment, and the presentation it supports: the grant measured, the mandate elicited, the gap derived live, and a Licence to Operate. The organisation in the demo is fictional.",
+      "kind": "Demo and presentation",
+      "status": "live",
+      "site_url": "https://sovereignweb-site.github.io/Site__Delivery__F-0044__RiskMandate-In-Practice/",
+      "repo_url": "https://github.com/SovereignWeb-Site/Site__Delivery__F-0044__RiskMandate-In-Practice",
+      "last_commit": "2026-12-17",
+      "featured": true,
+      "note": "Awaiting sign-off",
+      "extra_links": [
+        {
+          "label": "Open the demo",
+          "url": "https://sovereignweb-site.github.io/Site__Delivery__F-0044__RiskMandate-In-Practice/demo/"
+        }
+      ]
+    },
+    {
+      "id": "F-0043",
+      "title": "past.dev",
+      "description": "A proof of concept, benchmark and joint go-to-market delivery for past.dev.",
+      "kind": "Proof of concept",
+      "status": "placeholder",
+      "site_url": null,
+      "repo_url": "https://github.com/SovereignWeb-Site/Site__Delivery__F-0043__Past-Dev",
+      "last_commit": "2026-12-17",
+      "featured": false
+    },
+    {
+      "id": "F-0042",
+      "title": "SAGRES, 17 Years of Silence",
+      "description": "A 60-second animated film that ChatGPT made entirely in code for PrompTugal.news (Blender and Python for the models, its own renderers, synthetic audio), captured with its working files, and an approved re-cut published on 15 December 2026.",
+      "kind": "Film and making-of",
+      "status": "repo",
+      "site_url": null,
+      "repo_url": "https://github.com/SovereignWeb-Site/Site__Delivery__F-0042__ChatGPT-Blender",
+      "last_commit": "2026-12-15",
+      "featured": false,
+      "extra_links": [
+        {
+          "label": "Watch on YouTube",
+          "url": "https://www.youtube.com/watch?v=-hlgurAhDwc"
+        }
+      ]
+    },
+    {
+      "id": "F-0041",
+      "title": "Healthcare and go-to-market videos",
+      "description": "Training, demonstration and explanation videos on our healthcare and go-to-market work. Seven were published on YouTube, LinkedIn and Instagram as at 16 December 2026, with more in production; the repository lists each one and its links.",
+      "kind": "Video series",
+      "status": "repo",
+      "site_url": null,
+      "repo_url": "https://github.com/SovereignWeb-Site/Site__Delivery__F-0041__Healthcare-GTM-Videos",
+      "last_commit": "2026-12-17",
+      "featured": true
+    },
+    {
+      "id": "F-0038",
+      "title": "Portugal by region",
+      "description": "Songs from the towns and regions of Portugal, each in its own traditional music, with one old story, its sources and the lyric in Portuguese and English. Every song is AI-generated and labelled so.",
+      "kind": "Music and stories",
+      "status": "live",
+      "site_url": "https://sovereignweb-site.github.io/Site__Delivery__F-0038__Portugal-by-Region/",
+      "repo_url": "https://github.com/SovereignWeb-Site/Site__Delivery__F-0038__Portugal-by-Region",
+      "last_commit": "2026-12-17",
+      "featured": true
+    },
+    {
+      "id": "F-0036",
+      "title": "Nieman Lab's 2027 predictions, mapped",
+      "description": "103 predictions for journalism in 2027, mapped by an agile cell of AI agents: seven themes, nine disagreements, the evidence behind each, semantic graphs, 103 infographics, charts and a 102-second explainer video.",
+      "kind": "Research and analysis",
+      "status": "live",
+      "site_url": "https://sovereignweb-site.github.io/Site__Delivery__F-0036__Predictions-2027/",
+      "repo_url": "https://github.com/SovereignWeb-Site/Site__Delivery__F-0036__Predictions-2027",
+      "last_commit": "2026-12-12",
+      "featured": true,
+      "note": "Awaiting sign-off"
+    },
+    {
+      "id": "F-0035",
+      "title": "Secure file transfer: an industry review",
+      "description": "An industry review for investors: who is in the secure file transfer market, how it moves, what AI agents change, and a maturity model to place vendors on. Every claim sourced; the conflict of interest (we sell SG/Send) is stated.",
+      "kind": "Industry review",
+      "status": "live",
+      "site_url": "https://sovereignweb-site.github.io/Site__Delivery__F-0035__Secure-File-Transfer/",
+      "repo_url": "https://github.com/SovereignWeb-Site/Site__Delivery__F-0035__Secure-File-Transfer",
+      "last_commit": "2026-12-12",
+      "featured": true,
+      "note": "Awaiting sign-off"
+    },
+    {
+      "id": "F-0034",
+      "title": "Suno video analysis",
+      "description": "A Suno-made video, how it was made, a public vault of every step, and Suno's gaps.",
+      "kind": "Video analysis",
+      "status": "placeholder",
+      "site_url": null,
+      "repo_url": "https://github.com/SovereignWeb-Site/Site__Delivery__F-0034__Suno-Video-Analysis",
+      "last_commit": "2026-12-12",
+      "featured": false
+    },
+    {
+      "id": "F-0033",
+      "title": "Controlled language",
+      "description": "Controlled language, meta language and a team dictionary for agent state and graphs.",
+      "kind": "Method",
+      "status": "placeholder",
+      "site_url": null,
+      "repo_url": "https://github.com/SovereignWeb-Site/Site__Delivery__F-0033__Controlled-Language",
+      "last_commit": "2026-12-12",
+      "featured": false
+    },
+    {
+      "id": "F-0032",
+      "title": "Refund desk",
+      "description": "A decision-assurance proof of concept.",
+      "kind": "Proof of concept",
+      "status": "placeholder",
+      "site_url": null,
+      "repo_url": "https://github.com/SovereignWeb-Site/Site__Delivery__F-0032__Refund-Desk",
+      "last_commit": "2026-12-12",
+      "featured": false
+    },
+    {
+      "id": "F-0030",
+      "title": "Yours to keep",
+      "description": "A 77-second vertical film on what a sovereign website is, made by AI agents and approved by a person, with the making-of and how to replicate it.",
+      "kind": "Short film",
+      "status": "live",
+      "site_url": "https://sovereignweb-site.github.io/Site__Delivery__F-0030__Yours-To-Keep/",
+      "repo_url": "https://github.com/SovereignWeb-Site/Site__Delivery__F-0030__Yours-To-Keep",
+      "last_commit": "2026-12-12",
+      "featured": true,
+      "note": "Awaiting sign-off"
+    },
+    {
+      "id": "F-0028",
+      "title": "F-0028: a padel academy trailer",
+      "description": "A short portrait trailer for a padel coach and academy, with its sources and cuts kept in vaults.",
+      "kind": "Trailer",
+      "status": "repo",
+      "site_url": null,
+      "repo_url": null,
+      "last_commit": "2026-12-12",
+      "featured": false
+    },
+    {
+      "id": "F-0024",
+      "title": "Delivery sites",
+      "description": "The delivery-site template that other deliveries build their pages from; this repository is awaiting its own content.",
+      "kind": "Template",
+      "status": "placeholder",
+      "site_url": null,
+      "repo_url": "https://github.com/SovereignWeb-Site/Site__Delivery__F-0024__Delivery-Sites",
+      "last_commit": "2026-12-12",
+      "featured": false
+    },
+    {
+      "id": "F-0021",
+      "title": "Black Hat Europe 2026: the deck, its clips and films",
+      "description": "Four clips, two short films and the deck that plays them, for the session Governing Autonomous Agents at Black Hat Europe 2026 (AI Security Summit, 8 December 2026), made by AI agents.",
+      "kind": "Conference presentation",
+      "status": "live",
+      "site_url": "https://sovereignweb-site.github.io/Site__Delivery__F-0021__Black-Hat-Presentation/",
+      "repo_url": "https://github.com/SovereignWeb-Site/Site__Delivery__F-0021__Black-Hat-Presentation",
+      "last_commit": "2026-12-12",
+      "featured": true,
+      "note": "Awaiting sign-off"
+    },
+    {
+      "id": "F-0016",
+      "title": "Tonight, we laugh",
+      "description": "An independent PrompTugal Studio production workspace: a 64-second portrait trailer that takes the viewer through eight films from the UK comedy streaming charts, and the short Three agents, one vault.",
+      "kind": "Trailer and production workspace",
+      "status": "repo",
+      "site_url": null,
+      "repo_url": "https://github.com/SovereignWeb-Site/Site__Delivery__F-0016__Streaming-Comedy-Movies",
+      "last_commit": "2026-12-12",
+      "featured": false
+    },
+    {
+      "id": "F-0015",
+      "title": "SG/Send as it is today",
+      "description": "A go-to-market pack: a sourced feature list, what the live pages say can be bought, three real flows recorded with test material, a 65-second captioned demo made in code, and the making-of.",
+      "kind": "Go-to-market pack",
+      "status": "live",
+      "site_url": "https://sovereignweb-site.github.io/Site__Delivery__F-0015__SG-Send/",
+      "repo_url": "https://github.com/SovereignWeb-Site/Site__Delivery__F-0015__SG-Send",
+      "last_commit": "2026-12-12",
+      "featured": false,
+      "note": "Awaiting sign-off"
+    },
+    {
+      "id": "F-0014",
+      "title": "How our agent teams are visualised",
+      "description": "Two views built for the Web Summit stand, the Galaxy constellation and live views of the team at work, run on their own and explained with a technical description and a short video each.",
+      "kind": "Visualisation",
+      "status": "live",
+      "site_url": "https://sovereignweb-site.github.io/Site__Delivery__F-0014__Team-Visualisation/",
+      "repo_url": "https://github.com/SovereignWeb-Site/Site__Delivery__F-0014__Team-Visualisation",
+      "last_commit": "2026-12-12",
+      "featured": false,
+      "note": "Awaiting sign-off"
+    },
+    {
+      "id": "F-0013",
+      "title": "Audio Genius: a promotional reel",
+      "description": "A 58-second portrait reel for Audio Genius: a tour of the product and its features, built only from its public website. First cut, music to follow.",
+      "kind": "Promotional reel",
+      "status": "live",
+      "site_url": "https://sovereignweb-site.github.io/Site__Delivery__F-0013__Audio-Genius/",
+      "repo_url": "https://github.com/SovereignWeb-Site/Site__Delivery__F-0013__Audio-Genius",
+      "last_commit": "2026-12-12",
+      "featured": false,
+      "note": "Awaiting sign-off"
+    },
+    {
+      "id": "F-0012",
+      "title": "Printing a book on demand",
+      "description": "A video and LinkedIn post about printing a book on demand and shipping it to the UK and EU through the bookvault.app API, with the making-of.",
+      "kind": "Video and post",
+      "status": "live",
+      "site_url": "https://sovereignweb-site.github.io/Site__Delivery__F-0012__Bookvault/",
+      "repo_url": "https://github.com/SovereignWeb-Site/Site__Delivery__F-0012__Bookvault",
+      "last_commit": "2026-12-12",
+      "featured": false,
+      "note": "Awaiting sign-off"
+    },
+    {
+      "id": "F-0002",
+      "title": "First deliveries",
+      "description": "The first mini deliveries in one place: infographics on how deliveries are made, and two research briefings (F-0003 on service factories, F-0011 on an outsourced AI engine room).",
+      "kind": "Infographics and briefings",
+      "status": "live",
+      "site_url": "https://sovereignweb-site.github.io/Site__Delivery__F-0002__First-Deliveries/",
+      "repo_url": "https://github.com/SovereignWeb-Site/Site__Delivery__F-0002__First-Deliveries",
+      "last_commit": "2026-12-12",
+      "featured": false,
+      "note": "Awaiting sign-off"
+    }
+  ]
+}
