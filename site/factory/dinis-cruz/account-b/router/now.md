@@ -88,3 +88,4 @@
 - 17:12Z wake 77: feedback.b round sent. cl-8 outbox to b.maestro (65ab674) pointed to b.maestro (counts as ping). PA told of f-0044.conductor sign-off ask and sovereignweb.conductor domain changes. CRM 189 unchanged, AWS unchanged, no 🟣. Next ping about 21:09; AWS PR check 18:09.
 - 18:11Z wake 78: feedback.b round sent. aws.conductor PR check sent. No new outbox items, CRM 189 unchanged, AWS unchanged since 6b6aa37, no new 🟡🙋 or 🟣 (PA list updated 17:15). No b.maestro ping (last 17:09; next about 21:09).
 - 19:11Z wake 79: feedback.b round sent. Nothing new to route: no outbox items, CRM 189 unchanged, AWS unchanged, no new 🟡🙋 or 🟣 (sessions unchanged since 18:09). No ping (last 17:09; next about 21:09).
+- 20:11Z wake 80: feedback.b round sent. PA told of crm.workflow gen 2 ask (owner key). Outbox: cl-8 to cl-4 (not ours), account-b newsroom note (own). CRM 189 unchanged, AWS unchanged, no 🟣. No ping (last 17:09; next about 21:09).
