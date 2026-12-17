@@ -80,3 +80,4 @@
 - 09:10Z wake 69: nothing new to route. CRM 188 unchanged, AWS unchanged, no outbox items, no new 🟡🙋 or 🟣. Next 10:09: feedback.b round, AWS PR check, b.maestro 4-hourly ping.
 - 10:11Z wake 70: feedback.b round sent. aws.conductor PR check sent. b.maestro 4-hourly digest sent. CRM 188 unchanged, AWS unchanged, no outbox items, no new 🟡🙋 or 🟣. Next ping about 14:09.
 - 11:11Z wake 71: feedback.b round sent. New CRM branch design/ask-restorable-task-paths at d7ad55c; crm.conductor woken. AWS unchanged, no outbox items, no new 🟡🙋 or 🟣. No b.maestro ping (last 10:09; next about 14:09).
+- 12:12Z wake 72: feedback.b round sent. Outbox: cl-1 F-0044 brief (1bc1968, a51b772, 7bf13de) pointed to b.maestro; account-c T-056/057 not ours. PA told of riskmandate.outreach 🟡🙋 (and journalist needing answers). riskmandate.dev 🟣 seen from 11:58; nudge due at 13:09 if still 🟣. CRM 189 unchanged, AWS unchanged. Next ping about 16:09 (this counts as a ping).
