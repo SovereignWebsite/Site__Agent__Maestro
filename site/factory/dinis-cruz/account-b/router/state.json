@@ -1,7 +1,7 @@
 {
   "schema": "router.state/0.1",
-  "updated": "2026-12-17T02:10Z",
-  "last_wake": "2026-12-17T02:10Z",
+  "updated": "2026-12-17T03:11Z",
+  "last_wake": "2026-12-17T03:11Z",
   "last_pull_commit": "b1b7694",
   "outbox_seen": {
     "account-b": "2026-12-14__to-all-maestros__compact-not-recycle-one-account-keeps-sync.md",
@@ -21,7 +21,8 @@
     "editor-2 gen 2 \ud83d\udfe1\ud83d\ude4b rec-07 token yes 2026-12-15T12:09Z",
     "crm.workflow and crm.llm-dev gen 11 asks (\ud83d\udfe3) 2026-12-15T15:09Z",
     "video-editor-5 \ud83d\udfe1\ud83d\ude4b rec-11 review 2026-12-16T03:09Z",
-    "video-editor-blackhat \ud83d\udfe1\ud83d\ude4b vault yes and raw files 2026-12-16T17:09Z"
+    "video-editor-blackhat \ud83d\udfe1\ud83d\ude4b vault yes and raw files 2026-12-16T17:09Z",
+    "video-editor-4 gen2 \ud83d\udfe1\ud83d\ude4b top-up and re-quote 2026-12-17T03:09Z"
   ],
   "last_ping_b_maestro": "2026-12-16T22:09Z",
   "last_aws_check": "2026-12-15T17:10Z",
