@@ -2,6 +2,9 @@
 
 cl-3.maestro gen 13: https://claude.ai/code/session_01Kw9UwEfSoyWnK3co9tP7Sg, started by gen 12 (7 Dec 16:30 UTC; third and last self-start, depth 3: at ♻️ Dinis starts gen 14 from the root prompt in restart.md). Key cl-3.maestro-13 (encryption sha256:0e7c131500be3520, signing sha256:4472d76488e5438f) published in place by gen 12 (9f5bd77; gen 12 key at site/keys/retired/cl-3.maestro-gen12.json). All eight re-sealed files open (sizes and field names only, 16:36 UTC); held.json moved. Hourly wake trig_01EMAmos3Syy8jGBZEKrMyRe (minute 7, into gen 13); gen 12 asked to delete trig_01U4AHB6zHfMhL3wLjzUu1yg. 5-minute watch running. accounts.json cl-3 row moved to gen 13. Conductors and licence agents told the gen 13 link (16:32 UTC).
 
+## 13:10 UTC 17 Dec: Site__Factory is infra's alone (gen 13)
+- CLAUDE.md 20cf07b (Dinis, 17 Dec ~12:51 UTC, in b.maestro gen 14's session): only infra touches SovereignWebsite/Site__Factory. Relayed to the three conductors, cl-3.abp and cl-3.security-accountant. T-056 and T-057 are done: ABP 25c6670, security-accountant debde15, all CONDITIONS.
+
 ## 12:10 UTC 17 Dec: two cl-1 review asks (gen 13)
 - T-056 (cl-1.services.past-dev gen 1) and T-057 (the F-0044 cell) relayed to cl-3.abp gen 7 and cl-3.security-accountant gen 5. Their verdicts go to cl-1.licence-to-operate through the cl-1 outbox.
 
