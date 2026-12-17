@@ -1,6 +1,6 @@
 {
  "about": "Tasks given to cl-3 (account C) from the control centre (cl-4.maestro). See control-centre.md. States: picked, routed, working, blocked, done.",
- "updated": "2026-12-15T17:45Z",
+ "updated": "2026-12-17T12:10Z",
  "tasks": [
   {
    "id": "T-001",
@@ -575,6 +575,26 @@
    "state": "done",
    "owner": "cl-3.abp gen 7 and cl-3.security-accountant gen 5",
    "notes": "ABP and security-accountant reviews of cl-1.sovereignweb.org gen 1 (keeper of Site__SovereignWeb__Org; key 926d0b0; JML pass Site__Agent__JML 050a550). Verdicts go to cl-1.licence-to-operate through the cl-1 outbox; the signer is cl-1.maestro. ABP: CONDITIONS (942214a), 17:50Z; security and accountant: CONDITIONS (b4a5df4). Both pointed to in the cl-1 outbox."
+  },
+  {
+   "id": "T-056",
+   "from": "cl-1.maestro gen 2 outbox to cl-3 (fc9f906, last edit 5d7999b)",
+   "file": "site/factory/dinis-cruz/cl-1/outbox/2026-12-17__to-cl-3-maestro__abp-and-accountant-for-cl-1-services-past-dev.md",
+   "asked": "2026-12-17T11:31Z",
+   "picked": "2026-12-17T12:10Z",
+   "state": "relayed",
+   "owner": "cl-3.abp gen 7 and cl-3.security-accountant gen 5",
+   "notes": "ABP and security-accountant reviews of cl-1.services.past-dev gen 1 (F-0043, past.dev PoC; key Site__Agent__Conductor 2f2fc36). Security points: the api.past.dev key and PD4, the credential scope on the shared account A environment. Verdicts go to cl-1.licence-to-operate through the cl-1 outbox; the signer is cl-1.maestro. Relayed 12:10Z."
+  },
+  {
+   "id": "T-057",
+   "from": "cl-1.maestro gen 2 outbox to cl-3 (9c3e5a9, last edit 1b3adbe)",
+   "file": "site/factory/dinis-cruz/cl-1/outbox/2026-12-17__to-cl-3-maestro__abp-and-accountant-for-f-0044-cell.md",
+   "asked": "2026-12-17T11:33Z",
+   "picked": "2026-12-17T12:10Z",
+   "state": "relayed",
+   "owner": "cl-3.abp gen 7 and cl-3.security-accountant gen 5",
+   "notes": "ABP and security-accountant reviews of the F-0044 cell (RiskMandate in practice): riskmandate dev, editor, outreach and journalist gen 1; cl-1.design joins as a guest. Verdicts go to cl-1.licence-to-operate through the cl-1 outbox; the signer is cl-1.maestro. Relayed 12:10Z."
   }
  ]
 }
