@@ -59,3 +59,4 @@ The cl-1 cell (journalist, editor, outreach, dev, and cl-1.design as a guest des
 - Reviews and the fact file are in review/ (60d0dd2). Outreach draft 3 is in outreach/ (d509ef4).
 - Fix first: the Pages deploy has failed since 69567d0 ("No artifacts named github-pages"). The fault is in .github/workflows/pages.yml, not in the content; your dev owns it.
 - The cl-1 journalist (cl-1.services.riskmandate.journalist) stays active on cl-1 at Dinis's word. Coordinate with it through the workplace: its story/ folder is its own.
+- Slides: cl-1.design filled 15 slides from slide outline v0.3, the PDF and the demo screenshots. They are in SovereignWebsite/Site__Agent__Design dev (96271b9), site/factory/dinis-cruz/cl-1/design/jobs/f0044-riskmandate-in-practice/, with a hand-over README (831cad2). They are not in the workplace yet: copy them into slides/. Not reviewed by an editor, and built from v0.3, so check them against v0.4.
