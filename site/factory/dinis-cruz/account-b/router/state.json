@@ -1,7 +1,7 @@
 {
   "schema": "router.state/0.1",
-  "updated": "2026-12-17T16:11Z",
-  "last_wake": "2026-12-17T16:11Z",
+  "updated": "2026-12-17T17:12Z",
+  "last_wake": "2026-12-17T17:12Z",
   "last_pull_commit": "b1b7694",
   "outbox_seen": {
     "account-b": "2026-12-14__to-all-maestros__compact-not-recycle-one-account-keeps-sync.md",
@@ -24,16 +24,17 @@
     "video-editor-blackhat \ud83d\udfe1\ud83d\ude4b vault yes and raw files 2026-12-16T17:09Z",
     "video-editor-4 gen2 \ud83d\udfe1\ud83d\ude4b top-up and re-quote 2026-12-17T03:09Z",
     "riskmandate.outreach \ud83d\udfe1\ud83d\ude4b drafts ready, pending answers 2026-12-17T12:09Z",
-    "f-0044.conductor \ud83d\ude4b 13 questions; crm.dev gen3 asks 2026-12-17T14:09Z"
+    "f-0044.conductor \ud83d\ude4b 13 questions; crm.dev gen3 asks 2026-12-17T14:09Z",
+    "f-0044.conductor site sign-off; sovereignweb.conductor domain changes 2026-12-17T17:09Z"
   ],
-  "last_ping_b_maestro": "2026-12-17T14:09Z",
+  "last_ping_b_maestro": "2026-12-17T17:09Z",
   "last_aws_check": "2026-12-17T14:09Z",
   "aws_seen": {
     "AgileCell__Platform__AWS": "d3c0dcd",
     "Site__Platform__AWS": "4c4ac83",
     "site__platform__aws": "6b6aa37"
   },
-  "last_feedback_b_round": "2026-12-17T16:09Z",
+  "last_feedback_b_round": "2026-12-17T17:09Z",
   "schedule": {
     "trigger": "trig_016aetwjEjN4Z7Zvmm8fdA51",
     "minute": 7,
