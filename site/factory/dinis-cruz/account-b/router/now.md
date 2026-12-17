@@ -75,3 +75,4 @@
 - 04:11Z wake 64: nothing new to route. feedback.b round sent. b.maestro 6-hourly digest sent. CRM 187 unchanged, AWS unchanged, no 🟣; video-editor-4 🟡🙋 already told to PA. Next ping about 10:09; AWS PR check 10:09.
 - 05:10Z wake 65: nothing new to route. CRM 187 unchanged, AWS unchanged, no outbox items, no 🟣. video-editor-4 🟡🙋 already with PA. Next 06:09 (nothing due), 07:09 feedback.b round.
 - 06:10Z wake 66: nothing new to route. CRM 187 unchanged, AWS unchanged, no outbox items, no new 🟡🙋 or 🟣 in the first 8. Next 07:09: feedback.b round.
+- 07:11Z wake 67: feedback.b round sent. New CRM branch design/vault-task-retry at ae21c3f; crm.conductor woken. Short pointer to b.maestro (counts as a ping; next about 13:09 overnight rule ends 10:00, so 4-hourly from 10:09 may be sooner). AWS unchanged, no outbox items, no new 🟡🙋 or 🟣.
