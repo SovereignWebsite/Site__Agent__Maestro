@@ -90,3 +90,4 @@
 - 19:11Z wake 79: feedback.b round sent. Nothing new to route: no outbox items, CRM 189 unchanged, AWS unchanged, no new 🟡🙋 or 🟣 (sessions unchanged since 18:09). No ping (last 17:09; next about 21:09).
 - 20:11Z wake 80: feedback.b round sent. PA told of crm.workflow gen 2 ask (owner key). Outbox: cl-8 to cl-4 (not ours), account-b newsroom note (own). CRM 189 unchanged, AWS unchanged, no 🟣. No ping (last 17:09; next about 21:09).
 - 21:11Z wake 81: feedback.b round sent (last hourly one; next 01:09). b.maestro digest sent (last evening ping). PA told of changed sovereignweb.conductor ask. CRM 189 unchanged, AWS unchanged, no 🟣. Next ping about 04:09 (6-hourly overnight; the 22:09 wake is not a ping time).
+- 21:13Z note: correction, the next b.maestro ping is due 03:09 (6 hours from 21:09), not 04:09; b.maestro was told 04:09, so 03:09 is early by an hour at most.
