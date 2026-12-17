@@ -1,6 +1,6 @@
 {
  "about": "Tasks given to cl-3 (account C) from the control centre (cl-4.maestro). See control-centre.md. States: picked, routed, working, blocked, done.",
- "updated": "2026-12-17T12:12Z",
+ "updated": "2026-12-17T12:13Z",
  "tasks": [
   {
    "id": "T-001",
@@ -582,9 +582,9 @@
    "file": "site/factory/dinis-cruz/cl-1/outbox/2026-12-17__to-cl-3-maestro__abp-and-accountant-for-cl-1-services-past-dev.md",
    "asked": "2026-12-17T11:31Z",
    "picked": "2026-12-17T12:10Z",
-   "state": "relayed",
+   "state": "done",
    "owner": "cl-3.abp gen 7 and cl-3.security-accountant gen 5",
-   "notes": "ABP and security-accountant reviews of cl-1.services.past-dev gen 1 (F-0043, past.dev PoC; key Site__Agent__Conductor 2f2fc36). Security points: the api.past.dev key and PD4, the credential scope on the shared account A environment. Verdicts go to cl-1.licence-to-operate through the cl-1 outbox; the signer is cl-1.maestro. Relayed 12:10Z. Security and accountant: CONDITIONS (debde15), 12:10Z: S1 unfixed findings in a vault, not the public workplace; S2 PD4, a separate environment recommended, or Dinis accepts the shared one."
+   "notes": "ABP and security-accountant reviews of cl-1.services.past-dev gen 1 (F-0043, past.dev PoC; key Site__Agent__Conductor 2f2fc36). Security points: the api.past.dev key and PD4, the credential scope on the shared account A environment. Verdicts go to cl-1.licence-to-operate through the cl-1 outbox; the signer is cl-1.maestro. Relayed 12:10Z. Security and accountant: CONDITIONS (debde15), 12:10Z: S1 unfixed findings in a vault, not the public workplace; S2 PD4, a separate environment recommended, or Dinis accepts the shared one. ABP: CONDITIONS (25c6670), 12:11Z: PDA1 basis names the delivery, not the agent; PDA2 role.md gaps; PDA3 secrets_incidents."
   },
   {
    "id": "T-057",
@@ -592,9 +592,9 @@
    "file": "site/factory/dinis-cruz/cl-1/outbox/2026-12-17__to-cl-3-maestro__abp-and-accountant-for-f-0044-cell.md",
    "asked": "2026-12-17T11:33Z",
    "picked": "2026-12-17T12:10Z",
-   "state": "relayed",
+   "state": "done",
    "owner": "cl-3.abp gen 7 and cl-3.security-accountant gen 5",
-   "notes": "ABP and security-accountant reviews of the F-0044 cell (RiskMandate in practice): riskmandate dev, editor, outreach and journalist gen 1; cl-1.design joins as a guest. Verdicts go to cl-1.licence-to-operate through the cl-1 outbox; the signer is cl-1.maestro. Relayed 12:10Z. Security and accountant: CONDITIONS for all four (debde15), 12:10Z."
+   "notes": "ABP and security-accountant reviews of the F-0044 cell (RiskMandate in practice): riskmandate dev, editor, outreach and journalist gen 1; cl-1.design joins as a guest. Verdicts go to cl-1.licence-to-operate through the cl-1 outbox; the signer is cl-1.maestro. Relayed 12:10Z. Security and accountant: CONDITIONS for all four (debde15), 12:10Z. ABP: CONDITIONS for all four (25c6670), 12:11Z; RMO3: outreach role.md must say people's details go in a vault only."
   }
  ]
 }
