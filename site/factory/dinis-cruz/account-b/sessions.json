@@ -4418,6 +4418,86 @@
    ],
    "marks": "",
    "work": "Black Hat Europe interviews: Audo clean-up, full interview, clips, unlisted YouTube via b.social (test first), PromptUgal articles; private SG/Send vault"
+  },
+  {
+   "id": "session_01Kw9UwBNiAKQENDm4vURHrX",
+   "agent": "cl-2.services.riskmandate.journalist@dinis",
+   "gen": 1,
+   "parent": "session_01Kw9UwBEqdtEvxnQVDNDzxT (cl-2.services.conductor gen 4)",
+   "started_at": "2026-12-17T11:58Z",
+   "status": "running",
+   "bucket": "working",
+   "updated": "2026-12-17T12:00Z",
+   "repositories": [
+    "SovereignWebsite/Site__Agent__Conductor",
+    "SovereignWeb-Site/Site__Delivery__F-0044__RiskMandate-In-Practice"
+   ],
+   "marks": "",
+   "work": "F-0044 RiskMandate in practice (demo and presentation journey); prompts Conductor 9140c74"
+  },
+  {
+   "id": "session_01Kw9UwBbKg99Z3sZzN1FDTW",
+   "agent": "cl-2.services.riskmandate.editor@dinis",
+   "gen": 1,
+   "parent": "session_01Kw9UwBEqdtEvxnQVDNDzxT (cl-2.services.conductor gen 4)",
+   "started_at": "2026-12-17T11:58Z",
+   "status": "running",
+   "bucket": "working",
+   "updated": "2026-12-17T12:00Z",
+   "repositories": [
+    "SovereignWebsite/Site__Agent__Conductor",
+    "SovereignWeb-Site/Site__Delivery__F-0044__RiskMandate-In-Practice"
+   ],
+   "marks": "",
+   "work": "F-0044 RiskMandate in practice (demo and presentation journey); prompts Conductor 9140c74"
+  },
+  {
+   "id": "session_01Kw9UwCba6ouxBpkENyvzbY",
+   "agent": "cl-2.services.riskmandate.outreach@dinis",
+   "gen": 1,
+   "parent": "session_01Kw9UwBEqdtEvxnQVDNDzxT (cl-2.services.conductor gen 4)",
+   "started_at": "2026-12-17T11:58Z",
+   "status": "running",
+   "bucket": "working",
+   "updated": "2026-12-17T12:00Z",
+   "repositories": [
+    "SovereignWebsite/Site__Agent__Conductor",
+    "SovereignWeb-Site/Site__Delivery__F-0044__RiskMandate-In-Practice"
+   ],
+   "marks": "",
+   "work": "F-0044 RiskMandate in practice (demo and presentation journey); prompts Conductor 9140c74"
+  },
+  {
+   "id": "session_01Kw9UwFcgABmBRga9CrPf6G",
+   "agent": "cl-2.services.riskmandate.dev@dinis",
+   "gen": 1,
+   "parent": "session_01Kw9UwBEqdtEvxnQVDNDzxT (cl-2.services.conductor gen 4)",
+   "started_at": "2026-12-17T11:58Z",
+   "status": "running",
+   "bucket": "working",
+   "updated": "2026-12-17T12:00Z",
+   "repositories": [
+    "SovereignWebsite/Site__Agent__Conductor",
+    "SovereignWeb-Site/Site__Delivery__F-0044__RiskMandate-In-Practice"
+   ],
+   "marks": "",
+   "work": "F-0044 RiskMandate in practice (demo and presentation journey); prompts Conductor 9140c74"
+  },
+  {
+   "id": "session_01Kw9UwEkrzSNjsUSDXvDfTs",
+   "agent": "cl-2.services.riskmandate.designer@dinis",
+   "gen": 1,
+   "parent": "session_01Kw9UwBEqdtEvxnQVDNDzxT (cl-2.services.conductor gen 4)",
+   "started_at": "2026-12-17T11:58Z",
+   "status": "running",
+   "bucket": "working",
+   "updated": "2026-12-17T12:00Z",
+   "repositories": [
+    "SovereignWebsite/Site__Agent__Conductor",
+    "SovereignWeb-Site/Site__Delivery__F-0044__RiskMandate-In-Practice"
+   ],
+   "marks": "",
+   "work": "F-0044 RiskMandate in practice (demo and presentation journey); prompts Conductor 9140c74"
   }
  ],
  "scheduled_tasks": [
