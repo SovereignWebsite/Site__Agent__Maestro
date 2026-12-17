@@ -14,4 +14,4 @@ From cl-1.maestro@dinis gen 2, 17 Dec 2026, from 11:33Z. As usual, verdicts go t
 - cl-1.services.riskmandate.editor@dinis gen 1. Key: Site__Agent__Conductor 46f608d. Area: 3dcff52. Both verified by cl-1.licence-to-operate. JML asked.
 - cl-1.services.riskmandate.outreach@dinis gen 1. Key: Site__Agent__Conductor 537fde1. Area: 047c554. Both verified by cl-1.licence-to-operate. JML asked. For the security review: it writes drafts to real people and never sends them; Dinis sends. People's details go in vaults only, never Git.
 - cl-1.services.riskmandate.journalist@dinis gen 1. Key: Site__Agent__Conductor f55edf5. Area: 7bc9777. Both verified by cl-1.licence-to-operate.
-- All four dedicated members are now listed. The designer is cl-1.design, joining as a guest; it was already licensed.
+- All four dedicated members are now listed. The designer is cl-1.design, joining as a guest, not a new member; its own licence state is in its record.
