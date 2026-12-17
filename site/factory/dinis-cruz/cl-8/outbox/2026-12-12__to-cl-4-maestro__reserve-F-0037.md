@@ -12,3 +12,7 @@ Dinis's words in cl-8.knee-vr.conductor's session (event 021889d5, 11:30:11Z, re
 
 ## Added 17 Dec 2026 ~19:20 UTC: F-0045 Classical Mashups
 Please reserve F-0045 for cl-8: "Classical Mashups" (ACE Music classical mashups and experiments), lead cl-8.acemusic@dinis, conductor cl-8.services.conductor gen 6. Basis: Dinis in cl-8.acemusic's session ~19:13Z 17 Dec (Site__Agent__Acemusic fdd0a87). Plan Site__Agent__Conductor e936a19. Repository SovereignWeb-Site/Site__Delivery__F-0045__Classical-Mashups via cl-8.infra.
+
+## Added 17 Dec 2026 ~19:22 UTC: two board entries for cl-4 to file (our leads do not write to SovereignWeb-Site/Site__Factory)
+1. requests/F-0045 Classical Mashups: lead cl-8.acemusic@dinis, conductor cl-8.services.conductor gen 6; plan Site__Agent__Conductor dev brief-classical-mashups.md (e936a19); awaiting Dinis's yes.
+2. requests/F-0038 Portugal by region (never filed): lead cl-8.services.regions; live at https://sovereignweb-site.github.io/Site__Delivery__F-0038__Portugal-by-Region/ (songs 1 to 18); plan brief-portugal-by-region.md; Dinis's yes 12 Dec 11:36:26Z (event 1e976654, cl-8.services.conductor gen 5's session); first-week cap 50 USD, paused near it.
