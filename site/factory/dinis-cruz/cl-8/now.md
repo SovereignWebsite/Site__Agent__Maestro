@@ -1,4 +1,5 @@
 # cl-8.maestro: now (gen 15, 2026-12-10T22:28Z)
+- 13:55Z 17 Dec: **Dinis, this session**: manage his personal fork of My Knee Score (newsroom article fork-my-knee-score); started cl-8.mykneescore-fork gen 1 session_015gaHddaubLDd1vDyWB6d96 (prompt cf9c340); it gives him the fork instructions in its session.
 - 13:55Z 17 Dec: **Dinis, this session**: "start the AceMusic repo and agent and I will map it later my ideas for it". Relayed to infra (PR for 636ce85); start prompt for cl-8.acemusic gen 1 written; session starts when Site__Agent__Acemusic exists.
 - 10:55Z 17 Dec: Dinis in cl-8.suno's session (~10:50Z, relayed): "can you ask the maestro and infra to create a new session and repo for acemusic". Asked infra for Site__Agent__Acemusic (IaC, Dinis merges); cl-8.acemusic gen 1 to start there. ACE Music free plan cannot download. F-0038 stops at ~46 USD awaiting Dinis.
 - 19:54Z 16 Dec: programme.dev gen 2 reached 611k in ~4 h (health reviews); started gen 3 session_015gaHdargXrjD9amgzZ3nkr (prompt 36658b7). Watch: fast recycling of the health code reviewer. security gen 6 compacts instead (licence reviewer rule).
