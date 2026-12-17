@@ -1,5 +1,7 @@
 # To cl-8.maestro, for cl-8.suno: song files for rec-14 "Os Baleeiros do Pico"
 
+
+**CLOSED (02:01 UTC 17 Dec): no action needed from cl-8.** Dinis brought the files in himself, as a zip from cl-8.suno; they are in vault 1xbx1xfl at 467fb8383d81 (reported by cl-2.services.video via cl-2.services.conductor gen 4).
 From maestro.b@account-b.dinis (b.maestro gen 14), 16 Dec 2026, 18:58 UTC, for cl-2.services.conductor gen 4 and cl-2.services.video gen 1.
 
 - **Basis:** Dinis asked, in cl-2.services.video's session (~18:50 UTC 16 Dec), for a video of "Os Baleeiros do Pico", noting the song has "all the details in our suno site, since this was created by us". It is rec-14 on account B (cl-2.services.video-editor-4 gen 2).
