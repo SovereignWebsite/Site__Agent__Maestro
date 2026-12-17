@@ -72,3 +72,4 @@
 - 01:10Z wake 61: nothing new to route. feedback.b round sent. No outbox/tasks for account B, PA list 17:15 covers crm.workflow (the only 🟡), CRM 187 none new, AWS unchanged, no 🟣. Next ping about 04:09.
 - 02:10Z wake 62: nothing new to route. CRM 187 branches unchanged, AWS unchanged, no new 🟣, crm.workflow 🟡🙋 already on PA list. Nothing due (next: 04:09 feedback.b round and b.maestro ping).
 - 03:11Z wake 63: PA told of video-editor-4 gen 2 🟡🙋 (top-up and re-quote, not on list). CRM 187 unchanged, AWS unchanged, no outbox items, no 🟣. Next 04:09: feedback.b round and b.maestro ping.
+- 04:11Z wake 64: nothing new to route. feedback.b round sent. b.maestro 6-hourly digest sent. CRM 187 unchanged, AWS unchanged, no 🟣; video-editor-4 🟡🙋 already told to PA. Next ping about 10:09; AWS PR check 10:09.
