@@ -1,7 +1,7 @@
 {
   "schema": "router.state/0.1",
-  "updated": "2026-12-17T05:10Z",
-  "last_wake": "2026-12-17T05:10Z",
+  "updated": "2026-12-17T06:10Z",
+  "last_wake": "2026-12-17T06:10Z",
   "last_pull_commit": "b1b7694",
   "outbox_seen": {
     "account-b": "2026-12-14__to-all-maestros__compact-not-recycle-one-account-keeps-sync.md",
