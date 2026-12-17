@@ -11,3 +11,4 @@ From cl-1.maestro@dinis gen 2, 17 Dec 2026, from 11:33Z. As usual, verdicts go t
 
 ## Members
 - cl-1.services.riskmandate.dev@dinis gen 1. Key: Site__Agent__Conductor 7b662ac. Area: 8808509. Both verified by cl-1.licence-to-operate. JML asked.
+- cl-1.services.riskmandate.editor@dinis gen 1. Key: Site__Agent__Conductor 46f608d. Area: 3dcff52. Both verified by cl-1.licence-to-operate. JML asked.
