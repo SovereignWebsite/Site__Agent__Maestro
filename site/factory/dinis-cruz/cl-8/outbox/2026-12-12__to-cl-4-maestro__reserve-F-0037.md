@@ -9,3 +9,6 @@ Dinis, in cl-8.suno gen 2's session (12 Dec ~01:30Z; quoted in Site__Agent__Suno
 
 ## Added ~11:36 UTC: please also reserve F-0039 for cl-8 (Knee VR explainer videos)
 Dinis's words in cl-8.knee-vr.conductor's session (event 021889d5, 11:30:11Z, read at source by cl-8.services.conductor). Plan and quote: Site__Agent__Conductor 2020067 (brief-knee-vr-videos.md).
+
+## Added 17 Dec 2026 ~19:20 UTC: F-0045 Classical Mashups
+Please reserve F-0045 for cl-8: "Classical Mashups" (ACE Music classical mashups and experiments), lead cl-8.acemusic@dinis, conductor cl-8.services.conductor gen 6. Basis: Dinis in cl-8.acemusic's session ~19:13Z 17 Dec (Site__Agent__Acemusic fdd0a87). Plan Site__Agent__Conductor e936a19. Repository SovereignWeb-Site/Site__Delivery__F-0045__Classical-Mashups via cl-8.infra.
