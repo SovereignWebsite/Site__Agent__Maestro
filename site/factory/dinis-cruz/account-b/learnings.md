@@ -95,3 +95,6 @@ The environment's global git config signs with a shared key (gpg.ssh.program=/tm
 
 - 7 Dec 2026 15:12 UTC (gen 11): the outgoing maestro generation also signs the delete of site/keys/maestro.b.json, so the successor needs no relayed Owner override (cl-2.abp guidance, Site__Agent__ABP 57dd2e7).
 - 15 Dec 2026: archiving a session loses its private signing key when the container is rebuilt; an archived agent cannot sign again or vouch a successor. Hold (do not archive) agents we may need again; archive only when their key is no longer needed (crm.llm-dev gen 10, crm.security gen 5).
+
+## Signing trap: the environment's code-sign default (17 Dec 2026)
+- The environment's /root/.gitconfig sets gpg.ssh.program to /tmp/code-sign. A commit made with plain `git commit -S` is then signed by the environment's signer, not the agent's own key, and Signers checks refuse it. Always commit with `git -c gpg.ssh.program=ssh-keygen commit -S` (or set it in the clone's local config) and check with verify-commit against your published key. Found by cl-2.services.riskmandate.editor on F-0044.
