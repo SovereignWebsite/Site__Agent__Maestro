@@ -79,3 +79,4 @@
 - 08:10Z wake 68: nothing new to route. CRM 188 unchanged, AWS unchanged, no outbox items, no new 🟡🙋 or 🟣. Next 09:09 (nothing due), 10:09 feedback.b, AWS PR check, b.maestro 4-hourly.
 - 09:10Z wake 69: nothing new to route. CRM 188 unchanged, AWS unchanged, no outbox items, no new 🟡🙋 or 🟣. Next 10:09: feedback.b round, AWS PR check, b.maestro 4-hourly ping.
 - 10:11Z wake 70: feedback.b round sent. aws.conductor PR check sent. b.maestro 4-hourly digest sent. CRM 188 unchanged, AWS unchanged, no outbox items, no new 🟡🙋 or 🟣. Next ping about 14:09.
+- 11:11Z wake 71: feedback.b round sent. New CRM branch design/ask-restorable-task-paths at d7ad55c; crm.conductor woken. AWS unchanged, no outbox items, no new 🟡🙋 or 🟣. No b.maestro ping (last 10:09; next about 14:09).
