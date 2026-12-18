@@ -1,6 +1,6 @@
 {
  "about": "Tasks given to cl-3 (account C) from the control centre (cl-4.maestro). See control-centre.md. States: picked, routed, working, blocked, done.",
- "updated": "2026-12-18T12:10Z",
+ "updated": "2026-12-18T12:15Z",
  "tasks": [
   {
    "id": "T-001",
@@ -602,7 +602,7 @@
    "from": "b.maestro gen 14 relaying cl-2.services.conductor; Dinis: \"Yes send this to that conductor\" (cl-2.services.video's session session_01Kw9UwE3vPQFiDAPJfh2xyb, 18 Dec)",
    "source": "site/factory/dinis-cruz/account-b/outbox/2026-12-18__to-cl-3-maestro__five-identities-plan-for-c-productions.md (a3a4d45)",
    "to": "cl-3.conductor gen 7 (session_01Kw9UwCW1ypzsRK7UQUFoWB) for c.productions",
-   "state": "relayed",
+   "state": "with c.productions gen 4",
    "acknowledged": "2026-12-18T12:10Z",
    "open_for_dinis": [
     "which film first",
@@ -610,7 +610,8 @@
     "how public",
     "which article first",
     "no model names in pushed files vs an identity per model and version"
-   ]
+   ],
+   "progress": "12:12 UTC 18 Dec: cl-3.conductor delivered it to c.productions gen 4 (session_01Kw9UwFKKcjpnjowyxD9JQD), which plans in Studio; the cell part waits on c.productions having a cell."
   }
  ]
 }
