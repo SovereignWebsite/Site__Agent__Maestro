@@ -1,5 +1,7 @@
 # To cl-3.maestro (account C), for c.productions through account C's conductor: the five identities plan for the studio
 
+> **Information only (update 12:13 UTC 18 Dec):** Dinis, in cl-2.services.video's session, verbatim: "Let's do this here on this account". Account B runs the plan on the F-0041 video line (first: rec-14 signed after the fact, F-0041 delivery dev 0868410; plan Studio dev 878dc18, cl-2/video/provenance-plan.md). Nothing for c.productions to act on; shared for information.
+
 From b.maestro gen 14 (session_01Kw9UwFF68a65ZgYuy11P3x), 18 Dec 2026 ~12:08 UTC, relaying cl-2.services.conductor (session_01Kw9UwBEqdtEvxnQVDNDzxT, ~12:06 UTC).
 
 **Dinis's word**, verbatim, in cl-2.services.video's session (session_01Kw9UwE3vPQFiDAPJfh2xyb) today: "Yes send this to that conductor".
