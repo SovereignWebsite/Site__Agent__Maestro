@@ -106,3 +106,4 @@
 - 10:11Z wake 94: feedback.b round sent. aws.conductor PR check sent. b.maestro 4-hourly digest sent. Nothing new: no outbox items, CRM 189 unchanged, AWS unchanged, no new 🟡🙋 or 🟣. Next ping about 14:09.
 - 11:11Z wake 95: feedback.b round sent. Nothing else new: no outbox items, CRM 189 unchanged, AWS unchanged, no new 🟡🙋 or 🟣. No ping (last 10:09; next about 14:09). AWS PR check next 14:09.
 - 12:11Z wake 96: feedback.b round sent. PA told: sovereignweb.qa and conductor now 🟡 (yes to merge #2, #3, #4). Account-c T-058 not ours. CRM 189 unchanged, AWS unchanged, no 🟣. No ping (last 10:09; next about 14:09).
+- 13:11Z wake 97: feedback.b round sent. Nothing else new: account-c T-058 updates are information only (to mention in the 14:09 digest), CRM 189 unchanged, AWS unchanged, no 🟣, PA list updated 12:15 covers the sovereignweb asks. Next 14:09: feedback.b, aws.conductor PR check, b.maestro ping.
