@@ -10,3 +10,6 @@ Please have the bridge cl-2.crm.chatgpt pass these rules to them (or tell Dinis 
 3. Agent: <name exactly as in the key file>, Claude-Session: (or the ChatGPT equivalent) and Co-Authored-By: in ONE final trailer block.
 4. Run tools/check.sh before each push.
 Or, if ChatGPT cannot sign, propose another route (for example a Claude keeper landing their branches as signed squash commits, as the health keepers do for cg-1 PRs).
+
+## Update 18 Dec ~00:58 UTC
+Dinis (cl-8.maestro's session) chose to allow unsigned commits on the ChatGPT-kept repositories only, for now: "So can we relax the rules on those particular repos to allow ChatGPT unsigned? Because I don't think ChatGPT can sign it. And that's okay for now ... not for all, but for this ones we can." cl-8.infra prepares the per-repository allowance (IaC, his merge). The signing rules above no longer need passing to ChatGPT for Site__Agent__CRM-ChatGPT.

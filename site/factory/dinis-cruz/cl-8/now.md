@@ -1,4 +1,5 @@
 # cl-8.maestro: now (gen 15, 2026-12-10T22:28Z)
+- 00:58Z 18 Dec: **Dinis, this session**: allow ChatGPT unsigned commits on the ChatGPT-kept repos only ("not for all"), for a while. Asked infra for the narrow IaC allowance; b.maestro outbox updated.
 - 00:14Z 18 Dec: **Dinis, this session** (screenshot of failed Signers run on Site__Agent__Suno): "Can you assign an agent to do a DevOps review of my we are still getting crazy amounts of failed builds". Started cl-8.infra.devops gen 1 session_015gaHdeMhspjKgN8JXprXFw (prompt 32e6a40), read-only review across repos, fixes via keepers and infra.
 - ~00:10Z 18 Dec: **Dinis, this session**: "I recommend replace the 11 commits with fixed copies ... Can we go for option 1 for the Ace Music?" Relayed to cl-8.acemusic (force-push with lease of re-signed commits, trees identical).
 - ~00:05Z 18 Dec: **Dinis, this session**: Drive storage experiments (newsroom brief) as a dedicated agent inside cl-8.health.conductor: browser-run tests, JSON results to a vault append lane, synthetic data in a live Drive he connects; reads cl-1.google.tools work; he talks to it once set up. Asked health.conductor to start it.
