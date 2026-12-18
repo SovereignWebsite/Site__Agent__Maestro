@@ -185,6 +185,72 @@
   "status": "active",
   "seen": "2026-12-15T11:24:00Z"
  },
+ "SovereignWeb-Site/Site__Delivery__F-0043__Past-Dev:site/keys/cl-1.services.past-dev.json": {
+  "kind": "key",
+  "id": "cl-1.services.past-dev@dinis",
+  "status": "active",
+  "seen": "2026-12-17T12:58:51Z"
+ },
+ "SovereignWeb-Site/Site__Delivery__F-0044__RiskMandate-In-Practice:site/keys/cl-1.services.riskmandate.dev.json": {
+  "kind": "key",
+  "id": "cl-1.services.riskmandate.dev@dinis",
+  "status": "active",
+  "seen": "2026-12-17T16:22:41Z"
+ },
+ "SovereignWeb-Site/Site__Delivery__F-0044__RiskMandate-In-Practice:site/keys/cl-1.services.riskmandate.editor.json": {
+  "kind": "key",
+  "id": "cl-1.services.riskmandate.editor@dinis",
+  "status": "active",
+  "seen": "2026-12-17T16:22:41Z"
+ },
+ "SovereignWeb-Site/Site__Delivery__F-0044__RiskMandate-In-Practice:site/keys/cl-1.services.riskmandate.journalist.json": {
+  "kind": "key",
+  "id": "cl-1.services.riskmandate.journalist@dinis",
+  "status": "active",
+  "seen": "2026-12-17T16:22:41Z"
+ },
+ "SovereignWeb-Site/Site__Delivery__F-0044__RiskMandate-In-Practice:site/keys/cl-1.services.riskmandate.outreach.json": {
+  "kind": "key",
+  "id": "cl-1.services.riskmandate.outreach@dinis",
+  "status": "active",
+  "seen": "2026-12-17T16:22:41Z"
+ },
+ "SovereignWeb-Site/Site__Delivery__F-0044__RiskMandate-In-Practice:site/keys/cl-2.f-0044.conductor.json": {
+  "kind": "key",
+  "id": "cl-2.f-0044.conductor@dinis",
+  "status": "active",
+  "seen": "2026-12-17T16:22:41Z"
+ },
+ "SovereignWeb-Site/Site__Delivery__F-0044__RiskMandate-In-Practice:site/keys/cl-2.services.riskmandate.designer.json": {
+  "kind": "key",
+  "id": "cl-2.services.riskmandate.designer@dinis",
+  "status": "active",
+  "seen": "2026-12-17T16:22:41Z"
+ },
+ "SovereignWeb-Site/Site__Delivery__F-0044__RiskMandate-In-Practice:site/keys/cl-2.services.riskmandate.dev.json": {
+  "kind": "key",
+  "id": "cl-2.services.riskmandate.dev@dinis",
+  "status": "active",
+  "seen": "2026-12-17T16:22:41Z"
+ },
+ "SovereignWeb-Site/Site__Delivery__F-0044__RiskMandate-In-Practice:site/keys/cl-2.services.riskmandate.editor.json": {
+  "kind": "key",
+  "id": "cl-2.services.riskmandate.editor@dinis",
+  "status": "active",
+  "seen": "2026-12-17T16:22:41Z"
+ },
+ "SovereignWeb-Site/Site__Delivery__F-0044__RiskMandate-In-Practice:site/keys/cl-2.services.riskmandate.outreach.json": {
+  "kind": "key",
+  "id": "cl-2.services.riskmandate.outreach@dinis",
+  "status": "active",
+  "seen": "2026-12-17T16:22:41Z"
+ },
+ "SovereignWeb-Site/Site__Delivery__F-0045__Classical-Mashups:site/keys/cl-8.acemusic.json": {
+  "kind": "key",
+  "id": "cl-8.acemusic@dinis",
+  "status": "active",
+  "seen": "2026-12-18T02:54:09Z"
+ },
  "SovereignWeb-Site/Site__Factory:team/padel-director/agent.json": {
   "kind": "agent",
   "id": "cl-2.services.padel-director@dinis",
@@ -637,9 +703,11 @@
    "cl-8.health.shoulder@dinis",
    "cl-8.health.platform@dinis",
    "cl-8.health.wellness@dinis",
-   "cl-8.health.observability@dinis"
+   "cl-8.health.observability@dinis",
+   "cl-8.health.drive-lab@dinis",
+   "cl-8.health.graph@dinis"
   ],
-  "seen": "2026-12-16T15:44:29Z"
+  "seen": "2026-12-18T01:06:35Z"
  },
  "SovereignWebsite/AgileCell__Service__Health:site/keys/cl-1.health.ankle.json": {
   "kind": "key",
@@ -1614,6 +1682,23 @@
   "status": "active",
   "seen": "2026-12-14T08:15:09Z"
  },
+ "SovereignWebsite/Site__Agent__Acemusic:site/factory/dinis-cruz/cl-8/acemusic/agent.json": {
+  "kind": "agent",
+  "id": "cl-8.acemusic@dinis",
+  "role": "ACE Music",
+  "cell": null,
+  "parent": "cl-8.maestro",
+  "generation": 1,
+  "updated": "2026-12-18T00:20Z",
+  "status": null,
+  "seen": "2026-12-18T02:54:11Z"
+ },
+ "SovereignWebsite/Site__Agent__Acemusic:site/keys/cl-8.acemusic.json": {
+  "kind": "key",
+  "id": "cl-8.acemusic@dinis",
+  "status": "active",
+  "seen": "2026-12-18T02:54:11Z"
+ },
  "SovereignWebsite/Site__Agent__Agile-Cells:site/factory/dinis-cruz/cl-4/agile-cells/agent.json": {
   "kind": "agent",
   "id": "cl-4.agile-cells.conductor@dinis",
@@ -2211,6 +2296,17 @@
   "status": null,
   "seen": "2026-12-14T11:49:49Z"
  },
+ "SovereignWebsite/Site__Agent__Conductor:site/factory/dinis-cruz/cl-1/services.past-dev/agent.json": {
+  "kind": "agent",
+  "id": "cl-1.services.past-dev@dinis",
+  "role": "F-0043 worker",
+  "cell": null,
+  "parent": "cl-1.services.conductor@dinis",
+  "generation": 1,
+  "updated": "2026-12-17T11:29:52Z",
+  "status": null,
+  "seen": "2026-12-18T10:18:34Z"
+ },
  "SovereignWebsite/Site__Agent__Conductor:site/factory/dinis-cruz/cl-1/services.refund-desk/agent.json": {
   "kind": "agent",
   "id": "cl-1.services.refund-desk@dinis",
@@ -2221,6 +2317,50 @@
   "updated": "2026-12-12T04:03:12Z",
   "status": null,
   "seen": "2026-12-14T11:49:49Z"
+ },
+ "SovereignWebsite/Site__Agent__Conductor:site/factory/dinis-cruz/cl-1/services.riskmandate.dev/agent.json": {
+  "kind": "agent",
+  "id": "cl-1.services.riskmandate.dev@dinis",
+  "role": "F-0044 dev",
+  "cell": null,
+  "parent": "cl-1.services.conductor@dinis",
+  "generation": 1,
+  "updated": "2026-12-17T11:49:51Z",
+  "status": null,
+  "seen": "2026-12-18T10:18:34Z"
+ },
+ "SovereignWebsite/Site__Agent__Conductor:site/factory/dinis-cruz/cl-1/services.riskmandate.editor/agent.json": {
+  "kind": "agent",
+  "id": "cl-1.services.riskmandate.editor@dinis",
+  "role": "F-0044 editor",
+  "cell": null,
+  "parent": "cl-1.services.conductor@dinis",
+  "generation": 1,
+  "updated": "2026-12-17T11:49Z",
+  "status": null,
+  "seen": "2026-12-18T10:18:34Z"
+ },
+ "SovereignWebsite/Site__Agent__Conductor:site/factory/dinis-cruz/cl-1/services.riskmandate.journalist/agent.json": {
+  "kind": "agent",
+  "id": "cl-1.services.riskmandate.journalist@dinis",
+  "role": "F-0044 journalist",
+  "cell": null,
+  "parent": "cl-1.services.conductor@dinis",
+  "generation": 1,
+  "updated": "2026-12-17T11:52:22Z",
+  "status": null,
+  "seen": "2026-12-18T10:18:34Z"
+ },
+ "SovereignWebsite/Site__Agent__Conductor:site/factory/dinis-cruz/cl-1/services.riskmandate.outreach/agent.json": {
+  "kind": "agent",
+  "id": "cl-1.services.riskmandate.outreach@dinis",
+  "role": "F-0044 outreach",
+  "cell": null,
+  "parent": "cl-1.services.conductor@dinis",
+  "generation": 1,
+  "updated": "2026-12-17T11:49:50Z",
+  "status": null,
+  "seen": "2026-12-18T10:18:34Z"
  },
  "SovereignWebsite/Site__Agent__Conductor:site/factory/dinis-cruz/cl-1/services/agent.json": {
   "kind": "agent",
@@ -2277,6 +2417,17 @@
   "status": null,
   "seen": "2026-12-14T11:49:49Z"
  },
+ "SovereignWebsite/Site__Agent__Conductor:site/factory/dinis-cruz/cl-2/f-0044.conductor/agent.json": {
+  "kind": "agent",
+  "id": "cl-2.f-0044.conductor@dinis",
+  "role": "The one agent whose only focus is F-0044",
+  "cell": null,
+  "parent": "b.maestro",
+  "generation": 1,
+  "updated": "2026-12-17T16:18Z",
+  "status": null,
+  "seen": "2026-12-18T10:18:34Z"
+ },
  "SovereignWebsite/Site__Agent__Conductor:site/factory/dinis-cruz/cl-2/gcp/agent.json": {
   "kind": "agent",
   "id": "cl-2.gcp@dinis",
@@ -2288,6 +2439,61 @@
   "status": null,
   "seen": "2026-12-14T11:49:49Z"
  },
+ "SovereignWebsite/Site__Agent__Conductor:site/factory/dinis-cruz/cl-2/services.riskmandate.designer/agent.json": {
+  "kind": "agent",
+  "id": "cl-2.services.riskmandate.designer@dinis",
+  "role": "F-0044 designer",
+  "cell": null,
+  "parent": "cl-2.f-0044.conductor@dinis",
+  "generation": 1,
+  "updated": "2026-12-17T13:19Z",
+  "status": null,
+  "seen": "2026-12-18T10:18:34Z"
+ },
+ "SovereignWebsite/Site__Agent__Conductor:site/factory/dinis-cruz/cl-2/services.riskmandate.dev/agent.json": {
+  "kind": "agent",
+  "id": "cl-2.services.riskmandate.dev@dinis",
+  "role": "F-0044 dev",
+  "cell": null,
+  "parent": "cl-2.services.conductor@dinis",
+  "generation": 1,
+  "updated": "2026-12-17T13:11:12Z",
+  "status": null,
+  "seen": "2026-12-18T10:18:34Z"
+ },
+ "SovereignWebsite/Site__Agent__Conductor:site/factory/dinis-cruz/cl-2/services.riskmandate.editor/agent.json": {
+  "kind": "agent",
+  "id": "cl-2.services.riskmandate.editor@dinis",
+  "role": "F-0044 editor",
+  "cell": null,
+  "parent": "cl-2.services.conductor@dinis",
+  "generation": 1,
+  "updated": "2026-12-17T16:23Z",
+  "status": null,
+  "seen": "2026-12-18T10:18:34Z"
+ },
+ "SovereignWebsite/Site__Agent__Conductor:site/factory/dinis-cruz/cl-2/services.riskmandate.journalist/agent.json": {
+  "kind": "agent",
+  "id": "cl-2.services.riskmandate.journalist@dinis",
+  "role": "F-0044 journalist",
+  "cell": null,
+  "parent": "cl-2.services.conductor@dinis",
+  "generation": 1,
+  "updated": "2026-12-17T16:21:47Z",
+  "status": null,
+  "seen": "2026-12-18T10:18:34Z"
+ },
+ "SovereignWebsite/Site__Agent__Conductor:site/factory/dinis-cruz/cl-2/services.riskmandate.outreach/agent.json": {
+  "kind": "agent",
+  "id": "cl-2.services.riskmandate.outreach@dinis",
+  "role": "F-0044 outreach",
+  "cell": null,
+  "parent": "cl-2.services.conductor@dinis",
+  "generation": 1,
+  "updated": "2026-12-17T16:23:07Z",
+  "status": null,
+  "seen": "2026-12-18T10:18:34Z"
+ },
  "SovereignWebsite/Site__Agent__Conductor:site/factory/dinis-cruz/cl-2/services/agent.json": {
   "kind": "agent",
   "id": "cl-2.services.conductor@dinis",
@@ -2295,9 +2501,53 @@
   "cell": null,
   "parent": "b.maestro",
   "generation": 4,
-  "updated": "2026-12-16T18:52:30Z",
+  "updated": "2026-12-17T11:59Z",
   "status": null,
-  "seen": "2026-12-17T10:18:45Z"
+  "seen": "2026-12-18T10:18:34Z"
+ },
+ "SovereignWebsite/Site__Agent__Conductor:site/factory/dinis-cruz/cl-2/sovereignweb.dev/agent.json": {
+  "kind": "agent",
+  "id": "cl-2.sovereignweb.dev@dinis",
+  "role": "Developer of the sovereignweb.org cell",
+  "cell": null,
+  "parent": "cl-2.sovereignweb.conductor@dinis",
+  "generation": 1,
+  "updated": "2026-12-17T20:48Z",
+  "status": null,
+  "seen": "2026-12-18T10:18:34Z"
+ },
+ "SovereignWebsite/Site__Agent__Conductor:site/factory/dinis-cruz/cl-2/sovereignweb.editor/agent.json": {
+  "kind": "agent",
+  "id": "cl-2.sovereignweb.editor@dinis",
+  "role": "Editor of the sovereignweb.org cell",
+  "cell": null,
+  "parent": "cl-2.sovereignweb.conductor@dinis",
+  "generation": 1,
+  "updated": "2026-12-18T08:51Z",
+  "status": null,
+  "seen": "2026-12-18T10:18:34Z"
+ },
+ "SovereignWebsite/Site__Agent__Conductor:site/factory/dinis-cruz/cl-2/sovereignweb.qa/agent.json": {
+  "kind": "agent",
+  "id": "cl-2.sovereignweb.qa@dinis",
+  "role": "QA and merger of the sovereignweb.org cell",
+  "cell": null,
+  "parent": "cl-2.sovereignweb.conductor@dinis",
+  "generation": 1,
+  "updated": "2026-12-17T20:49Z",
+  "status": null,
+  "seen": "2026-12-18T10:18:34Z"
+ },
+ "SovereignWebsite/Site__Agent__Conductor:site/factory/dinis-cruz/cl-2/sovereignwebsite.conductor/agent.json": {
+  "kind": "agent",
+  "id": "cl-2.sovereignweb.conductor@dinis",
+  "role": "Conductor of the agile cell that works on",
+  "cell": null,
+  "parent": "b.maestro",
+  "generation": 1,
+  "updated": "2026-12-17T15:49Z",
+  "status": null,
+  "seen": "2026-12-18T10:18:34Z"
  },
  "SovereignWebsite/Site__Agent__Conductor:site/factory/dinis-cruz/cl-3/conductor/agent.json": {
   "kind": "agent",
@@ -2341,7 +2591,7 @@
   "generation": 3,
   "updated": "2026-12-07T16:33Z",
   "status": null,
-  "seen": "2026-12-14T11:49:49Z"
+  "seen": "2026-12-18T10:18:34Z"
  },
  "SovereignWebsite/Site__Agent__Conductor:site/factory/dinis-cruz/cl-4/conductor.crm/agent.json": {
   "kind": "agent",
@@ -2416,9 +2666,9 @@
   "cell": "AgileCell__Service__Health",
   "parent": "cl-8.maestro@dinis",
   "generation": 1,
-  "updated": "2026-12-16T15:46Z",
+  "updated": "2026-12-18T01:07Z",
   "status": null,
-  "seen": "2026-12-17T10:18:45Z"
+  "seen": "2026-12-18T10:18:34Z"
  },
  "SovereignWebsite/Site__Agent__Conductor:site/factory/dinis-cruz/cl-8/knee-vr/agent.json": {
   "kind": "agent",
@@ -2427,9 +2677,9 @@
   "cell": null,
   "parent": "cl-8.maestro@dinis",
   "generation": 1,
-  "updated": "2026-12-16T15:46Z",
+  "updated": "2026-12-17T15:54Z",
   "status": null,
-  "seen": "2026-12-17T10:18:45Z"
+  "seen": "2026-12-18T10:18:34Z"
  },
  "SovereignWebsite/Site__Agent__Conductor:site/factory/dinis-cruz/cl-8/observability/agent.json": {
   "kind": "agent",
@@ -2449,9 +2699,9 @@
   "cell": null,
   "parent": "cl-8.maestro@dinis",
   "generation": 1,
-  "updated": "2026-12-16T18:10Z",
+  "updated": "2026-12-17T18:00Z",
   "status": null,
-  "seen": "2026-12-17T10:18:45Z"
+  "seen": "2026-12-18T10:18:34Z"
  },
  "SovereignWebsite/Site__Agent__Conductor:site/factory/dinis-cruz/cl-8/padel-movie/agent.json": {
   "kind": "agent",
@@ -2663,11 +2913,41 @@
   "status": "active",
   "seen": "2026-12-14T11:49:49Z"
  },
+ "SovereignWebsite/Site__Agent__Conductor:site/keys/cl-1.services.past-dev.json": {
+  "kind": "key",
+  "id": "cl-1.services.past-dev@dinis",
+  "status": "active",
+  "seen": "2026-12-18T10:18:34Z"
+ },
  "SovereignWebsite/Site__Agent__Conductor:site/keys/cl-1.services.refund-desk.json": {
   "kind": "key",
   "id": "cl-1.services.refund-desk@dinis",
   "status": "active",
   "seen": "2026-12-14T11:49:49Z"
+ },
+ "SovereignWebsite/Site__Agent__Conductor:site/keys/cl-1.services.riskmandate.dev.json": {
+  "kind": "key",
+  "id": "cl-1.services.riskmandate.dev@dinis",
+  "status": "active",
+  "seen": "2026-12-18T10:18:34Z"
+ },
+ "SovereignWebsite/Site__Agent__Conductor:site/keys/cl-1.services.riskmandate.editor.json": {
+  "kind": "key",
+  "id": "cl-1.services.riskmandate.editor@dinis",
+  "status": "active",
+  "seen": "2026-12-18T10:18:34Z"
+ },
+ "SovereignWebsite/Site__Agent__Conductor:site/keys/cl-1.services.riskmandate.journalist.json": {
+  "kind": "key",
+  "id": "cl-1.services.riskmandate.journalist@dinis",
+  "status": "active",
+  "seen": "2026-12-18T10:18:34Z"
+ },
+ "SovereignWebsite/Site__Agent__Conductor:site/keys/cl-1.services.riskmandate.outreach.json": {
+  "kind": "key",
+  "id": "cl-1.services.riskmandate.outreach@dinis",
+  "status": "active",
+  "seen": "2026-12-18T10:18:34Z"
  },
  "SovereignWebsite/Site__Agent__Conductor:site/keys/cl-2.aws.conductor.json": {
   "kind": "key",
@@ -2693,6 +2973,12 @@
   "status": "active",
   "seen": "2026-12-14T11:49:49Z"
  },
+ "SovereignWebsite/Site__Agent__Conductor:site/keys/cl-2.f-0044.conductor.json": {
+  "kind": "key",
+  "id": "cl-2.f-0044.conductor@dinis",
+  "status": "active",
+  "seen": "2026-12-18T10:18:34Z"
+ },
  "SovereignWebsite/Site__Agent__Conductor:site/keys/cl-2.gcp.json": {
   "kind": "key",
   "id": "cl-2.gcp@dinis",
@@ -2710,6 +2996,60 @@
   "id": "cl-2.services.conductor@dinis",
   "status": "active",
   "seen": "2026-12-14T11:49:49Z"
+ },
+ "SovereignWebsite/Site__Agent__Conductor:site/keys/cl-2.services.riskmandate.designer.json": {
+  "kind": "key",
+  "id": "cl-2.services.riskmandate.designer@dinis",
+  "status": "active",
+  "seen": "2026-12-18T10:18:34Z"
+ },
+ "SovereignWebsite/Site__Agent__Conductor:site/keys/cl-2.services.riskmandate.dev.json": {
+  "kind": "key",
+  "id": "cl-2.services.riskmandate.dev@dinis",
+  "status": "active",
+  "seen": "2026-12-18T10:18:34Z"
+ },
+ "SovereignWebsite/Site__Agent__Conductor:site/keys/cl-2.services.riskmandate.editor.json": {
+  "kind": "key",
+  "id": "cl-2.services.riskmandate.editor@dinis",
+  "status": "active",
+  "seen": "2026-12-18T10:18:34Z"
+ },
+ "SovereignWebsite/Site__Agent__Conductor:site/keys/cl-2.services.riskmandate.journalist.json": {
+  "kind": "key",
+  "id": "cl-2.services.riskmandate.journalist@dinis",
+  "status": "active",
+  "seen": "2026-12-18T10:18:34Z"
+ },
+ "SovereignWebsite/Site__Agent__Conductor:site/keys/cl-2.services.riskmandate.outreach.json": {
+  "kind": "key",
+  "id": "cl-2.services.riskmandate.outreach@dinis",
+  "status": "active",
+  "seen": "2026-12-18T10:18:34Z"
+ },
+ "SovereignWebsite/Site__Agent__Conductor:site/keys/cl-2.sovereignweb.dev.json": {
+  "kind": "key",
+  "id": "cl-2.sovereignweb.dev@dinis",
+  "status": "active",
+  "seen": "2026-12-18T10:18:34Z"
+ },
+ "SovereignWebsite/Site__Agent__Conductor:site/keys/cl-2.sovereignweb.editor.json": {
+  "kind": "key",
+  "id": "cl-2.sovereignweb.editor@dinis",
+  "status": "active",
+  "seen": "2026-12-18T10:18:34Z"
+ },
+ "SovereignWebsite/Site__Agent__Conductor:site/keys/cl-2.sovereignweb.qa.json": {
+  "kind": "key",
+  "id": "cl-2.sovereignweb.qa@dinis",
+  "status": "active",
+  "seen": "2026-12-18T10:18:34Z"
+ },
+ "SovereignWebsite/Site__Agent__Conductor:site/keys/cl-2.sovereignwebsite.conductor.json": {
+  "kind": "key",
+  "id": "cl-2.sovereignwebsite.conductor@dinis",
+  "status": "active",
+  "seen": "2026-12-18T10:18:34Z"
  },
  "SovereignWebsite/Site__Agent__Conductor:site/keys/cl-3.conductor.json": {
   "kind": "key",
@@ -3457,9 +3797,9 @@
   "cell": null,
   "parent": "cl-2.crm.conductor@dinis",
   "generation": 1,
-  "updated": "2026-12-17T07:24Z",
+  "updated": "2026-12-18T07:24Z",
   "status": null,
-  "seen": "2026-12-17T07:24:22Z"
+  "seen": "2026-12-18T07:25:32Z"
  },
  "SovereignWebsite/Site__Agent__CRM:site/factory/dinis-cruz/cl-2/crm-dev/agent.json": {
   "kind": "agent",
@@ -3468,9 +3808,9 @@
   "cell": null,
   "parent": "cl-2.crm.conductor@dinis",
   "generation": 3,
-  "updated": "2026-12-16T20:22Z",
+  "updated": "2026-12-17T13:49Z",
   "status": null,
-  "seen": "2026-12-17T07:24:22Z"
+  "seen": "2026-12-18T07:25:32Z"
  },
  "SovereignWebsite/Site__Agent__CRM:site/factory/dinis-cruz/cl-2/crm-pacer/agent.json": {
   "kind": "agent",
@@ -3479,9 +3819,9 @@
   "cell": null,
   "parent": "cl-2.crm.conductor@dinis",
   "generation": 2,
-  "updated": "2026-12-17T02:17Z",
+  "updated": "2026-12-17T21:16Z",
   "status": null,
-  "seen": "2026-12-17T07:24:22Z"
+  "seen": "2026-12-18T07:25:32Z"
  },
  "SovereignWebsite/Site__Agent__CRM:site/factory/dinis-cruz/cl-2/crm-workflow/agent.json": {
   "kind": "agent",
@@ -3489,10 +3829,10 @@
   "role": "Tests the whole CRM workflow end to end with Dinis Cruz",
   "cell": null,
   "parent": "cl-2.crm.conductor@dinis",
-  "generation": 1,
-  "updated": "2026-12-15T15:28Z",
+  "generation": 2,
+  "updated": "2026-12-17T19:30Z",
   "status": null,
-  "seen": "2026-12-16T00:25:55Z"
+  "seen": "2026-12-18T07:25:32Z"
  },
  "SovereignWebsite/Site__Agent__CRM:site/factory/dinis-cruz/cl-2/design-agencies/agent.json": {
   "kind": "agent",
@@ -3593,7 +3933,7 @@
   "kind": "key",
   "id": "cl-2.crm.workflow@dinis",
   "status": "active",
-  "seen": "2026-12-16T00:25:55Z"
+  "seen": "2026-12-18T07:25:32Z"
  },
  "SovereignWebsite/Site__Agent__CRM:site/keys/cl-4.crm.design-agencies.json": {
   "kind": "key",
@@ -6710,9 +7050,9 @@
   "cell": null,
   "parent": "cl-1.maestro@dinis",
   "generation": 1,
-  "updated": "2026-12-14T14:44Z",
+  "updated": "2026-12-17T11:54Z",
   "status": null,
-  "seen": "2026-12-14T15:13:33Z"
+  "seen": "2026-12-17T11:54:49Z"
  },
  "SovereignWebsite/Site__Agent__Design:site/factory/dinis-cruz/cl-2/crm-designer/agent.json": {
   "kind": "agent",
@@ -6928,9 +7268,9 @@
  },
  "SovereignWebsite/Site__Agent__Dev:site/keys/cl-8.programme.dev-gen3.json": {
   "kind": "key",
-  "id": "cl-8.programme.dev@dinis",
+  "id": "cl-8.programme.dev-gen3@dinis",
   "status": "active",
-  "seen": "2026-12-16T20:40:30Z"
+  "seen": "2026-12-18T01:08:18Z"
  },
  "SovereignWebsite/Site__Agent__Dev:site/keys/cl-8.programme.dev.json": {
   "kind": "key",
@@ -7057,11 +7397,28 @@
   "status": null,
   "seen": "2026-12-17T10:52:15Z"
  },
+ "SovereignWebsite/Site__Agent__Factory:site/factory/dinis-cruz/cl-8/infra.devops/agent.json": {
+  "kind": "agent",
+  "id": "cl-8.infra.devops@dinis",
+  "role": "DevOps reviewer for failed GitHub Actions runs across the organisations' repositories",
+  "cell": null,
+  "parent": "cl-8.maestro@dinis",
+  "generation": 1,
+  "updated": "2026-12-18T00:35Z",
+  "status": null,
+  "seen": "2026-12-18T00:56:57Z"
+ },
  "SovereignWebsite/Site__Agent__Factory:site/keys/cl-8.factory.json": {
   "kind": "key",
   "id": "cl-8.factory@dinis",
   "status": "active",
   "seen": "2026-12-13T13:42:44Z"
+ },
+ "SovereignWebsite/Site__Agent__Factory:site/keys/cl-8.infra.devops.json": {
+  "kind": "key",
+  "id": "cl-8.infra.devops@dinis",
+  "status": "active",
+  "seen": "2026-12-18T00:56:57Z"
  },
  "SovereignWebsite/Site__Agent__Feedback:site/factory/dinis-cruz/account-a/a.feedback/agent.json": {
   "kind": "agent",
@@ -7325,6 +7682,17 @@
   "status": null,
   "seen": "2026-12-16T20:51:20Z"
  },
+ "SovereignWebsite/Site__Agent__Health:site/factory/dinis-cruz/cl-8/health.drive-lab/agent.json": {
+  "kind": "agent",
+  "id": "cl-8.health.drive-lab@dinis",
+  "role": "Runs the Drive storage experiments for the health family",
+  "cell": null,
+  "parent": "cl-8.health.conductor@dinis",
+  "generation": 1,
+  "updated": "2026-12-18T00:25Z",
+  "status": null,
+  "seen": "2026-12-18T01:14:21Z"
+ },
  "SovereignWebsite/Site__Agent__Health:site/factory/dinis-cruz/cl-8/health.elbow/agent.json": {
   "kind": "agent",
   "id": "cl-8.health.elbow@dinis",
@@ -7335,6 +7703,17 @@
   "updated": "2026-12-16T20:30Z",
   "status": null,
   "seen": "2026-12-16T20:51:20Z"
+ },
+ "SovereignWebsite/Site__Agent__Health:site/factory/dinis-cruz/cl-8/health.graph/agent.json": {
+  "kind": "agent",
+  "id": "cl-8.health.graph@dinis",
+  "role": "role.md",
+  "cell": "AgileCell__Service__Health",
+  "parent": "cl-8.health.conductor@dinis",
+  "generation": 1,
+  "updated": "2026-12-18T01:10Z",
+  "status": null,
+  "seen": "2026-12-18T01:14:21Z"
  },
  "SovereignWebsite/Site__Agent__Health:site/factory/dinis-cruz/cl-8/health.metrics/agent.json": {
   "kind": "agent",
@@ -7435,6 +7814,17 @@
   "status": null,
   "seen": "2026-12-16T20:51:20Z"
  },
+ "SovereignWebsite/Site__Agent__Health:site/factory/dinis-cruz/cl-8/mykneescore-fork/agent.json": {
+  "kind": "agent",
+  "id": "cl-8.mykneescore-fork@dinis",
+  "role": "Keeper of the personal fork",
+  "cell": null,
+  "parent": "cl-8.maestro@dinis",
+  "generation": 1,
+  "updated": "2026-12-18T01:14Z",
+  "status": null,
+  "seen": "2026-12-18T01:14:21Z"
+ },
  "SovereignWebsite/Site__Agent__Health:site/factory/dinis-cruz/cl-8/omkneehealth.mykneescore/agent.json": {
   "kind": "agent",
   "id": "cl-8.omkneehealth.mykneescore@dinis",
@@ -7442,9 +7832,9 @@
   "cell": null,
   "parent": "cl-8.omkneehealth.conductor@dinis",
   "generation": 1,
-  "updated": "2026-12-16T18:09Z",
+  "updated": "2026-12-17T18:00Z",
   "status": null,
-  "seen": "2026-12-16T20:51:20Z"
+  "seen": "2026-12-18T01:14:21Z"
  },
  "SovereignWebsite/Site__Agent__Health:site/keys/cl-1.health.ankle.json": {
   "kind": "key",
@@ -7518,11 +7908,23 @@
   "status": "active",
   "seen": "2026-12-16T03:24:19Z"
  },
+ "SovereignWebsite/Site__Agent__Health:site/keys/cl-8.health.drive-lab.json": {
+  "kind": "key",
+  "id": "cl-8.health.drive-lab@dinis",
+  "status": "active",
+  "seen": "2026-12-18T01:14:21Z"
+ },
  "SovereignWebsite/Site__Agent__Health:site/keys/cl-8.health.elbow.json": {
   "kind": "key",
   "id": "cl-8.health.elbow@dinis",
   "status": "active",
   "seen": "2026-12-16T03:24:19Z"
+ },
+ "SovereignWebsite/Site__Agent__Health:site/keys/cl-8.health.graph.json": {
+  "kind": "key",
+  "id": "cl-8.health.graph@dinis",
+  "status": "active",
+  "seen": "2026-12-18T01:14:21Z"
  },
  "SovereignWebsite/Site__Agent__Health:site/keys/cl-8.health.metrics.json": {
   "kind": "key",
@@ -7577,6 +7979,12 @@
   "id": "cl-8.health.wellness@dinis",
   "status": "active",
   "seen": "2026-12-16T03:24:19Z"
+ },
+ "SovereignWebsite/Site__Agent__Health:site/keys/cl-8.mykneescore-fork.json": {
+  "kind": "key",
+  "id": "cl-8.mykneescore-fork@dinis",
+  "status": "active",
+  "seen": "2026-12-18T01:14:21Z"
  },
  "SovereignWebsite/Site__Agent__Health:site/keys/cl-8.omkneehealth.ankle.json": {
   "kind": "key",
@@ -7697,9 +8105,9 @@
   "cell": null,
   "parent": null,
   "generation": 4,
-  "updated": "2026-12-15T23:53Z",
+  "updated": "2026-12-17T11:45Z",
   "status": null,
-  "seen": "2026-12-15T23:53:15Z"
+  "seen": "2026-12-17T11:45:33Z"
  },
  "SovereignWebsite/Site__Agent__Infra:site/keys/cl-1.infra.json": {
   "kind": "key",
@@ -7720,9 +8128,9 @@
   "cell": null,
   "parent": "cl-1.maestro@dinis",
   "generation": 9,
-  "updated": "2026-12-15T17:40Z",
+  "updated": "2026-12-17T11:38Z",
   "status": null,
-  "seen": "2026-12-15T19:10:29Z"
+  "seen": "2026-12-17T11:48:51Z"
  },
  "SovereignWebsite/Site__Agent__JML:site/factory/dinis-cruz/cl-2/agent.json": {
   "kind": "agent",
@@ -7935,10 +8343,10 @@
   "role": "Developer of the CRM tool's in-page model and its LLM features",
   "cell": null,
   "parent": "cl-2.crm.conductor@dinis",
-  "generation": 12,
-  "updated": "2026-12-10T14:50Z",
+  "generation": 13,
+  "updated": "2026-12-17T13:27Z",
   "status": null,
-  "seen": "2026-12-16T03:48:30Z"
+  "seen": "2026-12-17T13:27:28Z"
  },
  "SovereignWebsite/Site__Agent__LLM:site/factory/dinis-cruz/cl-8/crm/llm-dev/agent.json": {
   "kind": "agent",
@@ -7955,7 +8363,7 @@
   "kind": "key",
   "id": "cl-2.crm.llm-dev@dinis",
   "status": "active",
-  "seen": "2026-12-16T00:24:26Z"
+  "seen": "2026-12-17T13:27:28Z"
  },
  "SovereignWebsite/Site__Agent__LLM:site/keys/cl-8.crm.llm-dev.json": {
   "kind": "key",
@@ -7978,7 +8386,7 @@
   "generation": 2,
   "updated": "2026-12-16T09:36Z",
   "status": null,
-  "seen": "2026-12-16T09:36:30Z"
+  "seen": "2026-12-17T15:45:12Z"
  },
  "SovereignWebsite/Site__Agent__Maestro__Claude__1:site/factory/dinis-cruz/cl-1/observability/agent.json": {
   "kind": "agent",
@@ -8451,9 +8859,9 @@
   "cell": null,
   "parent": "cl-8.knee-vr.conductor@dinis",
   "generation": 1,
-  "updated": "2026-12-16T16:55Z",
+  "updated": "2026-12-17T15:54Z",
   "status": null,
-  "seen": "2026-12-16T16:55:58Z"
+  "seen": "2026-12-17T15:55:00Z"
  },
  "SovereignWebsite/Site__Agent__Medical-Education-Reviewer:site/keys/cl-8.knee-vr.med-ed-reviewer.json": {
   "kind": "key",
@@ -8831,9 +9239,9 @@
   "cell": "AgileCell__Education__Knee-VR",
   "parent": "cl-8.knee-vr.conductor@dinis",
   "generation": 1,
-  "updated": "2026-12-16T16:20Z",
+  "updated": "2026-12-17T15:58Z",
   "status": null,
-  "seen": "2026-12-16T16:20:12Z"
+  "seen": "2026-12-17T15:58:35Z"
  },
  "SovereignWebsite/Site__Agent__QA:site/keys/cl-1.crm.qa.json": {
   "kind": "key",
@@ -10037,7 +10445,7 @@
   "generation": 2,
   "updated": "2026-12-17T01:45:00Z",
   "status": null,
-  "seen": "2026-12-17T10:51:50Z"
+  "seen": "2026-12-18T09:44:04Z"
  },
  "SovereignWebsite/Site__Agent__Suno:site/keys/cl-3.suno.json": {
   "kind": "key",
@@ -10161,9 +10569,9 @@
   "cell": null,
   "parent": "maestro.b",
   "generation": null,
-  "updated": "2026-11-28T01:42Z",
+  "updated": "2026-12-17T13:21Z",
   "status": null,
-  "seen": "2026-12-13T13:47:11Z"
+  "seen": "2026-12-17T13:21:07Z"
  },
  "SovereignWebsite/Site__Agent__Vault-Keeper:site/keys/b.vault.keeper.json": {
   "kind": "key",
@@ -10638,6 +11046,12 @@
   "status": "active",
   "seen": "2026-12-13T17:25:27Z"
  },
+ "SovereignWebsite/Site__Licences-To-Operate:site/keys/cl-2.licence-to-operate.json": {
+  "kind": "key",
+  "id": "cl-2.licence-to-operate@dinis",
+  "status": "active",
+  "seen": "2026-12-17T15:45:51Z"
+ },
  "SovereignWebsite/Site__Manager__Ben-Fung:docs/agent/agent.json": {
   "kind": "agent",
   "id": "a.ben-fung@SovereignWebsite.dinis",
@@ -10700,6 +11114,12 @@
   "id": "algarve-evolution.b@SovereignWebsite.dinis",
   "status": "active",
   "seen": "2026-12-14T08:15:21Z"
+ },
+ "SovereignWebsite/Site__Platform__AceMusic:site/keys/cl-8.acemusic.json": {
+  "kind": "key",
+  "id": "cl-8.acemusic@dinis",
+  "status": "active",
+  "seen": "2026-12-18T02:47:10Z"
  },
  "SovereignWebsite/Site__Platform__Apple:site/keys/apple.a.json": {
   "kind": "key",
