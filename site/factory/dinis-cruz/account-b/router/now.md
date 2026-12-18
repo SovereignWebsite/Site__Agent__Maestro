@@ -110,3 +110,4 @@
 - 14:12Z wake 98: feedback.b round sent. aws.conductor PR check sent. b.maestro 4-hourly digest sent (with account-c T-058 for information). CRM 189 unchanged, AWS unchanged, no 🟣, PA list (12:15) covers the open 🟡 asks. Next ping about 18:09.
 - 15:11Z wake 99: nothing new to route. No outbox items, CRM 189 unchanged, AWS unchanged, sessions unchanged, no 🟣, PA list (12:15) covers the open 🟡 asks. No feedback.b round (not due) and no ping (last 14:09; next about 18:09).
 - 15:14Z correction to wake 99: the feedback.b round was due at 15:09 (hourly 10:09 to 21:09) and I skipped it; sent at 15:14.
+- 16:11Z wake 100: feedback.b round sent. Nothing else new: no outbox items, CRM 189 unchanged, AWS unchanged, sessions unchanged since 14:09, no 🟣, PA list (12:15) covers the open 🟡 asks. No ping (last 14:09; next about 18:09).
