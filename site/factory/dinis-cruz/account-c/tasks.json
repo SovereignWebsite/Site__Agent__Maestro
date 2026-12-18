@@ -1,6 +1,6 @@
 {
  "about": "Tasks given to cl-3 (account C) from the control centre (cl-4.maestro). See control-centre.md. States: picked, routed, working, blocked, done.",
- "updated": "2026-12-17T12:13Z",
+ "updated": "2026-12-18T12:10Z",
  "tasks": [
   {
    "id": "T-001",
@@ -595,6 +595,22 @@
    "state": "done",
    "owner": "cl-3.abp gen 7 and cl-3.security-accountant gen 5",
    "notes": "ABP and security-accountant reviews of the F-0044 cell (RiskMandate in practice): riskmandate dev, editor, outreach and journalist gen 1; cl-1.design joins as a guest. Verdicts go to cl-1.licence-to-operate through the cl-1 outbox; the signer is cl-1.maestro. Relayed 12:10Z. Security and accountant: CONDITIONS for all four (debde15), 12:10Z. ABP: CONDITIONS for all four (25c6670), 12:11Z; RMO3: outreach role.md must say people's details go in a vault only."
+  },
+  {
+   "id": "T-058",
+   "title": "Five identities plan (media provenance) for c.productions, the studio",
+   "from": "b.maestro gen 14 relaying cl-2.services.conductor; Dinis: \"Yes send this to that conductor\" (cl-2.services.video's session session_01Kw9UwE3vPQFiDAPJfh2xyb, 18 Dec)",
+   "source": "site/factory/dinis-cruz/account-b/outbox/2026-12-18__to-cl-3-maestro__five-identities-plan-for-c-productions.md (a3a4d45)",
+   "to": "cl-3.conductor gen 7 (session_01Kw9UwCW1ypzsRK7UQUFoWB) for c.productions",
+   "state": "relayed",
+   "acknowledged": "2026-12-18T12:10Z",
+   "open_for_dinis": [
+    "which film first",
+    "whose certificate",
+    "how public",
+    "which article first",
+    "no model names in pushed files vs an identity per model and version"
+   ]
   }
  ]
 }
