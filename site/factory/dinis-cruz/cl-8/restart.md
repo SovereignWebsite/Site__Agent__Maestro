@@ -1,6 +1,7 @@
 # cl-8.maestro: restart
 
 ## Gen 15 (current): session_015gaHdbQM2tYFmsFhLeHuJA, depth 6 of 8, key site/keys/cl-8.maestro-gen15.json (5dc21ee, signing sha256:5d02d3e6b10fb494, encryption sha256:fbbfb55b2224c81c)
+- Commit trailer must be exactly "Agent: cl-8.maestro-gen15@dinis" (the agent name in site/keys/cl-8.maestro-gen15.json), in one final trailer block with Claude-Session: and Co-Authored-By:. "Agent: cl-8.maestro@dinis" fails Signers (infra.devops report, Site__Agent__Factory 918a039).
 - Parent: cl-8.maestro gen 14 session_015gaHddk5VTBshofoAQwwfw (archived 22:25Z 10 Dec after the key swap; vault az8kh7ke sealed to me, a4afd99). Root: Dinis.
 - Recycle: ♻️ and hand-over at 700k (maestro), successor running before the autocompact threshold (784k). If compacted anyway, the SessionStart "compact" hook (tools/after-compact.sh) reloads state: read CLAUDE.md, this block, the last hand-over below, now.md top.
 - Licence round: candidate as cl-8.maestro gen 15, same lane as gen 14 (setup.json, agent.json, role.md 9962c90); licence questions come to me. Reviews: accountant pass carried (575018b), JML conditions (Site__Agent__JML licence/cl-8.maestro-gen15/jml.json), security re-review asked, ABP MA1-3 await cl-3.abp. Keep in the outbox to cl-3: cl-8.jml's own re-checks by cl-3.jml and cl-3.abp (46e4708, fdb3de9).
