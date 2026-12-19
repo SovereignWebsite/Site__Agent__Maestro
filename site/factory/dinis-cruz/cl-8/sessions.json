@@ -1762,7 +1762,7 @@
         "SovereignWebsite/Site__Agent__Factory (home, push)",
         "SovereignWebsite/SovereignWebsite__IaC (work)"
       ],
-      "status": "set up: key swap 45d6be6; IaC key branch abf5a06/692dd9f and seed fix 280134d wait on Dinis's IaC attach line and merge"
+      "status": "set up: key swap 45d6be6; IaC key branch abf5a06/692dd9f and seed fix 280134d wait on Dinis's IaC attach line and merge; past 600k 19 Dec, gen 9 started"
     },
     {
       "id": "session_015gaHdeZbVtPaFzEk2KeRWq",
@@ -1867,6 +1867,14 @@
       "agent": "cl-8.health.graph@dinis",
       "generation": 1,
       "status": "started 18 Dec by cl-8.health.conductor at Dinis's word in its session; prompt Site__Agent__Conductor ce7c033; semantic graphs of health questionnaires (RAND-36)"
+    },
+    {
+      "id": "session_015gaHddTsvG9kJ8LG6Fc44Q",
+      "url": "https://claude.ai/code/session_015gaHddTsvG9kJ8LG6Fc44Q",
+      "title": "cl-8.infra@dinis (gen 9)",
+      "agent": "cl-8.infra@dinis",
+      "generation": 9,
+      "status": "started 13:57Z 19 Dec by cl-8.maestro gen 15 (prompt 474db34); gen 8 past 600k, Dinis quiet there since 18 Dec 00:57Z"
     }
   ],
   "scheduled_tasks": [],
