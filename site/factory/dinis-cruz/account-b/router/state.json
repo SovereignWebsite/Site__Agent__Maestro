@@ -1,7 +1,7 @@
 {
   "schema": "router.state/0.1",
-  "updated": "2026-12-19T17:12Z",
-  "last_wake": "2026-12-19T17:12Z",
+  "updated": "2026-12-19T18:11Z",
+  "last_wake": "2026-12-19T18:11Z",
   "last_pull_commit": "b1b7694",
   "outbox_seen": {
     "account-b": "2026-12-14__to-all-maestros__compact-not-recycle-one-account-keeps-sync.md",
@@ -37,13 +37,13 @@
     "video-editor-4 gen4 notes on rec-22 rec-23 drafts 2026-12-19T17:09Z"
   ],
   "last_ping_b_maestro": "2026-12-19T17:09Z",
-  "last_aws_check": "2026-12-19T14:09Z",
+  "last_aws_check": "2026-12-19T18:09Z",
   "aws_seen": {
     "AgileCell__Platform__AWS": "d3c0dcd",
     "Site__Platform__AWS": "4c4ac83",
     "site__platform__aws": "6b6aa37"
   },
-  "last_feedback_b_round": "2026-12-19T17:09Z",
+  "last_feedback_b_round": "2026-12-19T18:09Z",
   "schedule": {
     "trigger": "trig_016aetwjEjN4Z7Zvmm8fdA51",
     "minute": 7,
@@ -52,7 +52,7 @@
   },
   "note": "feedback.b and aws.conductor own schedules are paused: router is the only wake for both",
   "limits": "no GitHub API on AWS repos (not attached); PR comments not visible, commits read by shallow clone",
-  "last_aws_conductor_pr_wake": "2026-12-19T14:09Z",
+  "last_aws_conductor_pr_wake": "2026-12-19T18:09Z",
   "aws_pr_check_rule": "b.maestro 14 Dec: wake cl-2.aws.conductor gen 4 (session_01Kw9UwBQ8Utam4k3Zx8WqGC) every 4h between 10:00 and 22:00 UTC from its last wake with 'PR check: ...'; at once if commits change. I cannot read PR comments (no API).",
   "purple_rule": "b.maestro 14 Dec 15:08Z (after cl-2.services.audo sat \ud83d\udfe3 13:10-15:08): any account B live session whose title has shown \ud83d\udfe3 over an hour gets 'your title is still \ud83d\udfe3; \ud83d\udfe3 is only for onboarding, so set \ud83d\udfe2, or \ud83d\udfe1 \ud83d\ude4b if you are waiting on Dinis'; copy the same line to the PA. Track first-seen \ud83d\udfe3 times in purple_seen.",
   "purple_seen": {

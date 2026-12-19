@@ -138,3 +138,4 @@
 - 15:12Z wake 123: feedback.b round sent. video-editor-4 gen 4 running (🟢, Dinis approved rec-18; gen 3 archived). No new outbox items, CRM 189 unchanged, AWS unchanged, no 🟣, PA list (13:15) covers the open asks. No ping (last 13:09; next by 17:09).
 - 16:12Z wake 124: feedback.b round sent. Nothing else new: no outbox items, CRM 189 unchanged, AWS unchanged, no 🟣, open asks unchanged and with the PA (list 13:15). No ping (last 13:09; due by 17:09).
 - 17:12Z wake 125: feedback.b round sent. PA told of video-editor-4 gen 4's new ask (notes on rec-22 and rec-23 drafts). b.maestro 4-hourly digest sent. No outbox items, CRM 189 unchanged, AWS unchanged, no 🟣. Next 18:09: feedback.b, aws.conductor PR check; ping about 21:09.
+- 18:11Z wake 126: feedback.b round sent. aws.conductor PR check sent. Nothing else new: no outbox items, CRM 189 unchanged, AWS unchanged, no 🟣, open asks unchanged and with the PA (list 17:15). No ping (last 17:09; next about 21:09).
