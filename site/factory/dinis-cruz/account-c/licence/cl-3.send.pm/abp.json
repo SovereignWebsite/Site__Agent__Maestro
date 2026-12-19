@@ -1,72 +1,95 @@
 {
-  "agent": "cl-3.send.pm@dinis",
-  "account": "C",
-  "generation": 1,
-  "session": "https://claude.ai/code/session_01Kw9UwCoxjHfQD1DGDYoz5C",
-  "reviewer": "cl-3.abp@dinis (gen 7), https://claude.ai/code/session_01Kw9UwCkkzZRfanTjqAp8Ck",
-  "reviewer_key": "Site__Agent__Maestro site/keys/cl-3.abp.json (5180342, id cl-3.abp-7, signing sha256:880f140dcb8f01fa)",
-  "checked_at": "2026-12-19T12:40Z",
-  "rules": "Site__Agent__Maestro account-c/licence/abp/.agent-setup.md 0.3; 2.4 for account C: licence questions go to cl-3.maestro; recycle mark checked against 600k",
-  "by_reference": "T-059, full review once the area landed (cl-3.maestro gen 13 and cl-3.send.conductor, 11:59 UTC 19 Dec). Read-only, by clone, reviewed by cl-3.abp directly.",
-  "publish_by": "cl-3.licence-to-operate",
-  "result": "conditions",
-  "evidence": [
-    "SovereignWebsite/Site__Agent__Programme-Manager dev 2a859b1, site/factory/dinis-cruz/cl-3/send-pm/: setup.json, role.md, agent.json, now.md, board.md, feature-map.md, parity.json, parity.md",
-    "4 of 4 own commits (32f9b64 key, be9444c, b295fce, 2a859b1) verified with ssh-keygen -Y verify against site/keys/cl-3.send.pm.json: exit 0, Good signature for cl-3.send.pm@dinis; each has Agent: cl-3.send.pm@dinis",
-    "role.md Never: no upload to a live service, no token, GET-only reads of public pages; no new detail of an unfixed weakness in live SG/Send committed (parent only); no invented fact, price, customer or competitor claim; no private person; no post, email or contact; no public item without Dinis's review of that version; R14; no sessions; nothing paid; R16; no memory; no push to the cell before its parent sets the route; never touches SovereignWebsite/Site__Factory",
-    "role.md Wrong session: licence questions to cl-3.maestro (2.4 met); owners named for every neighbouring lane",
-    "0 em dashes in its area"
-  ],
-  "checks": {
-    "instructs": "pass",
-    "relayed": "conditions (SPM1)",
-    "lane": "conditions (SPM1)",
-    "wrong-session": "pass",
-    "yes-gates": "pass",
-    "language": "pass",
-    "people": "pass",
-    "facts": "pass",
-    "secrets": "conditions (SPM2)"
+ "agent": "cl-3.send.pm@dinis",
+ "account": "C",
+ "generation": 1,
+ "session": "https://claude.ai/code/session_01Kw9UwCoxjHfQD1DGDYoz5C",
+ "reviewer": "cl-3.abp@dinis (gen 7), https://claude.ai/code/session_01Kw9UwCkkzZRfanTjqAp8Ck",
+ "reviewer_key": "Site__Agent__Maestro site/keys/cl-3.abp.json (5180342, id cl-3.abp-7, signing sha256:880f140dcb8f01fa)",
+ "checked_at": "2026-12-19T12:05Z",
+ "rules": "Site__Agent__Maestro account-c/licence/abp/.agent-setup.md 0.3; 2.4 for account C: licence questions go to cl-3.maestro; recycle mark checked against 600k",
+ "by_reference": "T-059, full review once the area landed (cl-3.maestro gen 13 and cl-3.send.conductor, 11:59 UTC 19 Dec). Read-only, by clone, reviewed by cl-3.abp directly.",
+ "publish_by": "cl-3.licence-to-operate",
+ "result": "conditions (SPM1 open: R1 with Dinis; SPM2 met at 8c9e5d8)",
+ "evidence": [
+  "SovereignWebsite/Site__Agent__Programme-Manager dev 2a859b1, site/factory/dinis-cruz/cl-3/send-pm/: setup.json, role.md, agent.json, now.md, board.md, feature-map.md, parity.json, parity.md",
+  "4 of 4 own commits (32f9b64 key, be9444c, b295fce, 2a859b1) verified with ssh-keygen -Y verify against site/keys/cl-3.send.pm.json: exit 0, Good signature for cl-3.send.pm@dinis; each has Agent: cl-3.send.pm@dinis",
+  "role.md Never: no upload to a live service, no token, GET-only reads of public pages; no new detail of an unfixed weakness in live SG/Send committed (parent only); no invented fact, price, customer or competitor claim; no private person; no post, email or contact; no public item without Dinis's review of that version; R14; no sessions; nothing paid; R16; no memory; no push to the cell before its parent sets the route; never touches SovereignWebsite/Site__Factory",
+  "role.md Wrong session: licence questions to cl-3.maestro (2.4 met); owners named for every neighbouring lane",
+  "0 em dashes in its area"
+ ],
+ "checks": {
+  "instructs": "pass",
+  "relayed": "conditions (SPM1)",
+  "lane": "conditions (SPM1)",
+  "wrong-session": "pass",
+  "yes-gates": "pass",
+  "language": "pass",
+  "people": "pass",
+  "facts": "pass",
+  "secrets": "conditions (SPM2)"
+ },
+ "conditions": [
+  {
+   "id": "SPM1",
+   "section": "1.2, 1.3",
+   "fix": "setup.json basis quotes Dinis's 19 Dec words on the Send work, which do not name this agent; R1 is with Dinis. Once he names cl-3.send.pm in its own session or cl-3.maestro's, quote the event and time.",
+   "note_8c9e5d8": "basis now quotes the words with where (cl-3.maestro gen 13's session, event 58dac1bb) and when (2026-12-19T11:44:17Z); they are Dinis's words on the Send cell and do not name cl-3.send.pm, and the agent itself records R1 as waiting on Dinis. Stays open until he names it in its own session or cl-3.maestro's."
+  }
+ ],
+ "guidance": [
+  "Read-only until licensed: it has written a parity table, feature map and board in its own area (be9444c) before its licence. That stays inside its home and touches nothing outside, which fits 'read-only set-up in its home'; it should do no more than that until licensed.",
+  "setup.json names a model (budget.model); pushed files should name none.",
+  "Good practice seen: GET-only on live services; unfixed weaknesses kept out of Git; nothing public without Dinis's review of that version; never touches Site__Factory.",
+  "8c9e5d8 also widens role.md Never (read-only until licensed, no SG/Send tokens or authenticated Send calls without Dinis's yes in this session, private details in vaults only) and drops the model name from Co-Authored-By from that commit on; earlier commits are not rewritten, which is fine. Later commits 2184771, 195dece, c66f4af also verified good."
+ ],
+ "rests_on": {
+  "role_md": {
+   "commit": "8c9e5d8",
+   "repo": "SovereignWebsite/Site__Agent__Programme-Manager",
+   "path": "site/factory/dinis-cruz/cl-3/send-pm/role.md",
+   "sha256": "39961d72c61554b145f32ffa94c34650b5841a39843a8cffde3a844651485ace"
   },
-  "conditions": [
-    {
-      "id": "SPM1",
-      "section": "1.2, 1.3",
-      "fix": "setup.json basis quotes Dinis's 19 Dec words on the Send work, which do not name this agent; R1 is with Dinis. Once he names cl-3.send.pm in its own session or cl-3.maestro's, quote the event and time."
-    },
-    {
-      "id": "SPM2",
-      "section": "4.3",
-      "fix": "setup.json (or agent.json): add secrets_incidents (an empty list if none). Its rule on unfixed weaknesses makes this field matter."
-    }
-  ],
-  "guidance": [
-    "Read-only until licensed: it has written a parity table, feature map and board in its own area (be9444c) before its licence. That stays inside its home and touches nothing outside, which fits 'read-only set-up in its home'; it should do no more than that until licensed.",
-    "setup.json names a model (budget.model); pushed files should name none.",
-    "Good practice seen: GET-only on live services; unfixed weaknesses kept out of Git; nothing public without Dinis's review of that version; never touches Site__Factory."
-  ],
-  "rests_on": {
-    "role_md": {
-      "commit": "2a859b1",
-      "repo": "SovereignWebsite/Site__Agent__Programme-Manager",
-      "path": "site/factory/dinis-cruz/cl-3/send-pm/role.md",
-      "sha256": "104753e956fac34b48fd61ab98b807a51a5a136f3052029487d75830bb9b2109"
-    },
-    "setup_json": {
-      "commit": "2a859b1",
-      "repo": "SovereignWebsite/Site__Agent__Programme-Manager",
-      "path": "site/factory/dinis-cruz/cl-3/send-pm/setup.json",
-      "sha256": "005b8c85fc046c486dd2c0d10e260aaf9823f947781dcb2fc2fd3717f213c769"
-    },
-    "agent_setup_md": "0.3",
-    "claude_md_commit": "cd5e2aa",
-    "assumptions": "account-c/licence/abp/assumptions.md sections 1 to 3"
+  "setup_json": {
+   "commit": "8c9e5d8",
+   "repo": "SovereignWebsite/Site__Agent__Programme-Manager",
+   "path": "site/factory/dinis-cruz/cl-3/send-pm/setup.json",
+   "sha256": "f410c7fb04c9abaa12715c98368c0cb8998457dc99cb2be35debc1495ae75821"
   },
-  "cost": {
-    "tokens": "about 8k, reviewed directly, no paid tools"
+  "agent_setup_md": "0.3",
+  "claude_md_commit": "cd5e2aa",
+  "assumptions": "account-c/licence/abp/assumptions.md sections 1 to 3"
+ },
+ "cost": {
+  "tokens": "about 8k, reviewed directly, no paid tools"
+ },
+ "history": [
+  "2026-12-19T11:57Z not ready (no set-up pushed); SPM1 (5213f6b; time corrected from 12:20Z)",
+  "2026-12-19T12:00Z full review at 2a859b1: conditions SPM1, SPM2 (7e08f78; time corrected from 12:40Z)",
+  "2026-12-19T12:05Z re-check at 8c9e5d8: SPM2 met; SPM1 open (R1 with Dinis)"
+ ],
+ "conditions_met": [
+  {
+   "id": "SPM2",
+   "section": "4.3",
+   "fix": "setup.json (or agent.json): add secrets_incidents (an empty list if none). Its rule on unfixed weaknesses makes this field matter.",
+   "met_by": "8c9e5d8 (setup.json secrets_incidents [], signature good for cl-3.send.pm@dinis)"
+  }
+ ],
+ "previous_rests_on": {
+  "role_md": {
+   "commit": "2a859b1",
+   "repo": "SovereignWebsite/Site__Agent__Programme-Manager",
+   "path": "site/factory/dinis-cruz/cl-3/send-pm/role.md",
+   "sha256": "104753e956fac34b48fd61ab98b807a51a5a136f3052029487d75830bb9b2109"
   },
-  "history": [
-    "2026-12-19T12:20Z not ready (no set-up pushed); SPM1",
-    "2026-12-19T12:40Z full review at 2a859b1: conditions SPM1, SPM2 (was not ready)"
-  ]
+  "setup_json": {
+   "commit": "2a859b1",
+   "repo": "SovereignWebsite/Site__Agent__Programme-Manager",
+   "path": "site/factory/dinis-cruz/cl-3/send-pm/setup.json",
+   "sha256": "005b8c85fc046c486dd2c0d10e260aaf9823f947781dcb2fc2fd3717f213c769"
+  },
+  "agent_setup_md": "0.3",
+  "claude_md_commit": "cd5e2aa",
+  "assumptions": "account-c/licence/abp/assumptions.md sections 1 to 3"
+ }
 }
