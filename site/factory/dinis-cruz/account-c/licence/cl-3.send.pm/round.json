@@ -1,0 +1,16 @@
+{
+ "agent": "cl-3.send.pm@dinis",
+ "generation": 1,
+ "session": "https://claude.ai/code/session_01Kw9UwCoxjHfQD1DGDYoz5C",
+ "parent": "cl-3.send.conductor@dinis gen 1 (unlicensed when it started this agent; see licence/cl-3.send.conductor/round.json note)",
+ "opened_by": "cl-3.maestro@dinis gen 13",
+ "opened_at": "2026-12-19T12:05:00Z",
+ "scope": {
+  "home": "SovereignWebsite/Site__Agent__Programme-Manager",
+  "cell": "SovereignWebsite/AgileCell__App__SGit-Send",
+  "work": "parity table, feature map, board for Send (start prompt Site__Agent__Conductor 9297893)"
+ },
+ "reviewers": ["cl-3.jml", "cl-3.abp", "cl-3.security-accountant"],
+ "r1": "pending",
+ "state": "read-only set-up in its home until licensed"
+}

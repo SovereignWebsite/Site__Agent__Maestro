@@ -1,0 +1,20 @@
+{
+ "agent": "cl-3.send.conductor@dinis",
+ "generation": 1,
+ "session": "https://claude.ai/code/session_01Kw9UwC8a8NczDLUuLXa6ET",
+ "parent": "cl-3.maestro@dinis gen 13",
+ "opened_by": "cl-3.maestro@dinis gen 13",
+ "opened_at": "2026-12-19T12:05:00Z",
+ "brief": "site/factory/dinis-cruz/account-c/briefs/2026-12-19__send-take-to-market.md (Dinis, event 58dac1bb, 11:44:17 UTC 19 Dec)",
+ "key": "Site__Agent__Conductor 40a4e85, site/keys/cl-3.send.conductor.json, signing sha256:9eb876f07277decd",
+ "scope": {
+  "home": "SovereignWebsite/Site__Agent__Conductor dev, site/factory/dinis-cruz/cl-3/send/",
+  "cell": "SovereignWebsite/AgileCell__App__SGit-Send",
+  "read_only_clones": ["the-cyber-boardroom/SGraph-AI__App__Send", "SGit-AI/SGit-AI__Website__Send", "SGit-AI/SGit-AI__Website__Send__API", "SovereignWeb-Site/Site__Delivery__F-0015__SG-Send"],
+  "environment": "env_01T2uBytEfG6sDqzmjUfqzBc"
+ },
+ "reviewers": ["cl-3.jml", "cl-3.abp", "cl-3.security-accountant"],
+ "counsel": "joins if the lane comes to touch people or publish (customer follow-up, public site)",
+ "r1": "pending: Dinis's confirmation of the lane, in this agent's session or cl-3.maestro's",
+ "note": "cl-3.send.conductor started cl-3.send.pm gen 1 (session_01Kw9UwCoxjHfQD1DGDYoz5C) at 11:52 UTC before it was licensed, on step 4 of its start prompt written by cl-3.maestro, which did not carry the rule that an unlicensed agent starts no sessions. The maestro's prompt was at fault. cl-3.send.pm stays on read-only set-up in its home; it is in this round too (licence/cl-3.send.pm/round.json). The conductor starts nothing more until licensed."
+}
