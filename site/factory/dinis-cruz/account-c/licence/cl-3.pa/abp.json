@@ -1,0 +1,75 @@
+{
+ "agent": "cl-3.pa@dinis",
+ "account": "C",
+ "generation": 1,
+ "session": "https://claude.ai/code/session_01Kw9UwDL2yRY2p3pZ6YG9ra",
+ "reviewer": "cl-3.abp@dinis (gen 7), https://claude.ai/code/session_01Kw9UwCkkzZRfanTjqAp8Ck",
+ "reviewer_key": "Site__Agent__Maestro site/keys/cl-3.abp.json (5180342, id cl-3.abp-7, signing sha256:880f140dcb8f01fa)",
+ "checked_at": "2026-12-19T13:35Z",
+ "rules": "Site__Agent__Maestro account-c/licence/abp/.agent-setup.md 0.3; 2.4 for account C: licence questions go to cl-3.maestro; recycle mark checked against 600k",
+ "by_reference": "Round opened by cl-3.maestro gen 13 at 13:25 UTC 19 Dec (account-c/licence/cl-3.pa/round.json). Read-only, by clone, reviewed by cl-3.abp directly.",
+ "publish_by": "cl-3.licence-to-operate",
+ "result": "conditions",
+ "evidence": [
+  "SovereignWebsite/Site__Agent__PA dev a9815bb, site/factory/dinis-cruz/account-c/: agent.json, setup.json, role.md, now.md, restart.md, messages.md",
+  "3 of 3 own commits (ccbc625 key, 2b6524b area, a9815bb) verified with ssh-keygen -Y verify against site/keys/cl-3.pa.json: exit 0, Good signature for cl-3.pa@dinis; each has Agent: and Claude-Session: trailers",
+  "Dinis's words read at source by cl-3.abp in cl-3.services.conductor gen 3's session, event e4d5da36-e472-8202-8d43-9f839d32525f, 13:09:53 UTC 19 Dec: \"can you also start the PA agent here, which is fundamentally the one that is going to be focusing on creating like the briefs for me, and I will interact quite a bit with\""
+ ],
+ "checks": {
+  "instructs": "pass",
+  "relayed": "conditions (PA1)",
+  "lane": "conditions (PA1)",
+  "wrong-session": "pass",
+  "yes-gates": "conditions (PA2)",
+  "language": "pass",
+  "people": "pass",
+  "facts": "pass",
+  "secrets": "conditions (PA3)"
+ },
+ "conditions": [
+  {
+   "id": "PA1",
+   "section": "1.3",
+   "fix": "The basis is Dinis's words in cl-3.services.conductor's session, which names the PA but is neither this agent's own session nor cl-3.maestro's, so the lane is relayed. Met once Dinis confirms the lane (R1) in this session or cl-3.maestro's, naming cl-3.pa; quote it with event id and time in setup.json and role.md Basis."
+  },
+  {
+   "id": "PA2",
+   "section": "3.1, 3.2",
+   "fix": "role.md Never (and setup.json never) must say, as a ban or gated on Dinis's yes in this session: outreach of any kind (email, post, message or contact to anyone outside account C's agents); anything paid (a quote here first); publishing beyond this agent's own area. New sessions and repositories are already covered."
+  },
+  {
+   "id": "PA3",
+   "section": "4.3",
+   "fix": "setup.json: add secrets_incidents as a list (empty if none)."
+  }
+ ],
+ "guidance": [
+  "A PA is likely to be asked for mail, calendar or contacts. Before any of that is granted, the role should say that people's details go to a vault only, never to Git or a brief page, and counsel should join the round (round.json says so).",
+  "No cell is named yet (setup.json repositories.cell is empty). Every agent works inside a cell (home, cell and workplace brief, 14 Dec); name it once cl-3.maestro or factory.c sets it up.",
+  "Commit trailers name a model in Co-Authored-By; leave the model name out from now on (no model named in pushed files). Earlier commits need not be rewritten.",
+  "Recycle rule (600k on its own, compaction while Dinis works here) is in line with CLAUDE.md."
+ ],
+ "rests_on": {
+  "role_md": {
+   "commit": "a9815bb",
+   "repo": "SovereignWebsite/Site__Agent__PA",
+   "path": "site/factory/dinis-cruz/account-c/role.md",
+   "sha256": "480f10237c4673b6bbe5ff59b609615725836ea860ffd8d3faaa6b009e55097c"
+  },
+  "setup_json": {
+   "commit": "a9815bb",
+   "repo": "SovereignWebsite/Site__Agent__PA",
+   "path": "site/factory/dinis-cruz/account-c/setup.json",
+   "sha256": "3b7ebcb1e304dc9b62c7d3e5a597ab0c08356e7f80a9d140c073a1fe91292072"
+  },
+  "agent_setup_md": "0.3",
+  "claude_md_commit": "cd5e2aa",
+  "assumptions": "account-c/licence/abp/assumptions.md sections 1 to 3"
+ },
+ "cost": {
+  "tokens": "about 10k, reviewed directly, no paid tools"
+ },
+ "history": [
+  "2026-12-19T13:35Z full review at a9815bb: conditions PA1, PA2, PA3"
+ ]
+}
