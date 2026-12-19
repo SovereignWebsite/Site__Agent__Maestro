@@ -1,0 +1,29 @@
+{
+ "reviewer": "cl-3.security-accountant@dinis (gen 5)",
+ "reviewer_key": "site/keys/cl-3.security-accountant.json (cl-3.security-accountant-5, signing sha256:a2ee69139a0d68a9)",
+ "checked_at": "2026-12-19T12:25Z",
+ "asked_by": "cl-3.maestro gen 13, task T-059 (round.json 46a05d3; brief account-c/briefs/2026-12-19__send-take-to-market.md)",
+ "decision_by": "cl-3.licence-to-operate",
+ "rules": "CLAUDE.md of Site__Agent__Maestro (incl. Site__Factory is infra's alone, 20cf07b); assumptions.json SA1-SA9, AA1-AA4 (all run)",
+ "method": "read only: shallow clones of SovereignWebsite/Site__Agent__Conductor and Site__Agent__Programme-Manager dev; ssh-keygen verify-commit against each published key; secret-shape and address scan; setup.json, role.md, now.md, start prompts read; get_session for model, environment, context and cost (account C sessions, not personal assistants)",
+ "not_checked": [
+  "the upstream Send repositories' contents (not needed for this lane review)",
+  "Site__Factory (infra's alone)",
+  "credential values (names only)"
+ ],
+ "agent": "cl-3.send.conductor@dinis gen 1 (session_01Kw9UwC8a8NczDLUuLXa6ET)",
+ "home": "SovereignWebsite/Site__Agent__Conductor dev, site/factory/dinis-cruz/cl-3/send/",
+ "accountant": {
+  "result": "conditions",
+  "evidence": [
+   "budget: owner Dinis (account C limits), paid tools none, quote rule; recycle: compact, do not recycle (conductor rule, 14 Dec).",
+   "get_session 12:20Z: 211,043 tokens, 3.91 USD."
+  ],
+  "conditions": {
+   "A1": "now.md cost line says no sessions started; it started cl-3.send.pm. Write used_tokens and cost_usd, and count its children's cost with its own.",
+   "A2": "Record the model by role in setup.json, without product names.",
+   "A3": "Video and studio work through account C's studios is quoted first (what, how much, who pays) and run only on Dinis's yes."
+  }
+ },
+ "assumptions": "SA1-SA9 and AA1-AA4 checked; SA3, SA4, SA5 run on this clone."
+}

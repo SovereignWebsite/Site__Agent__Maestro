@@ -1,0 +1,35 @@
+{
+ "reviewer": "cl-3.security-accountant@dinis (gen 5)",
+ "reviewer_key": "site/keys/cl-3.security-accountant.json (cl-3.security-accountant-5, signing sha256:a2ee69139a0d68a9)",
+ "checked_at": "2026-12-19T12:25Z",
+ "asked_by": "cl-3.maestro gen 13, task T-059 (round.json 46a05d3; brief account-c/briefs/2026-12-19__send-take-to-market.md)",
+ "decision_by": "cl-3.licence-to-operate",
+ "rules": "CLAUDE.md of Site__Agent__Maestro (incl. Site__Factory is infra's alone, 20cf07b); assumptions.json SA1-SA9, AA1-AA4 (all run)",
+ "method": "read only: shallow clones of SovereignWebsite/Site__Agent__Conductor and Site__Agent__Programme-Manager dev; ssh-keygen verify-commit against each published key; secret-shape and address scan; setup.json, role.md, now.md, start prompts read; get_session for model, environment, context and cost (account C sessions, not personal assistants)",
+ "not_checked": [
+  "the upstream Send repositories' contents (not needed for this lane review)",
+  "Site__Factory (infra's alone)",
+  "credential values (names only)"
+ ],
+ "agent": "cl-3.send.conductor@dinis gen 1 (session_01Kw9UwC8a8NczDLUuLXa6ET)",
+ "home": "SovereignWebsite/Site__Agent__Conductor dev, site/factory/dinis-cruz/cl-3/send/",
+ "security": {
+  "result": "conditions",
+  "evidence": [
+   "Key 40a4e85 (site/keys/cl-3.send.conductor.json, signing sha256:9eb876f07277decd) touches only the key file; all nine commits carrying its name (40a4e85 to 0fa0598) verify against it.",
+   "No secret shape or private address in its area; role.md bars Site__Factory, new repositories, public posts, emails, customer contact and paid runs without Dinis's yes, invented prices, customers or competitor claims.",
+   "Upstream Send repositories read by clone only; setup.json says account C cannot push there.",
+   "It started cl-3.send.pm at 11:52 UTC before being licensed, on its start prompt's step 4; cl-3.maestro records the fault as its prompt's (round.json note)."
+  ],
+  "conditions": {
+   "S1": "Starts no session (agent, successor, sub-cell) until licensed; recorded in round.json, to be written in role.md and setup.json too.",
+   "S2": "The shared account C environment (env_01T2uBytEfG6sDqzmjUfqzBc) carries SG/Send tokens and proxy credentials for dev.send.sgraph.ai. A Send lane makes using them tempting: the standing SG/Send yes of 16 Dec is for account B only. No upload, token mint or authenticated call against send.sgraph.ai, dev.send.sgraph.ai or send.sgit.ai without Dinis's yes in this session on that use; never a real or private file in a test upload; record each use (what, size, when) in now.md.",
+   "S3": "Upstream: changes to the-cyber-boardroom or SGit-AI repositories only as a PR by the route Dinis chooses (push access or an infra fork); no attach to read.",
+   "S4": "Customers: existing customers come only from records, held in a vault (write key sealed to the conductor and the maestro), never in Git; no follow-up before Dinis's yes; counsel joins the round first.",
+   "S5": "Public admin section and the CRM's public side publish only what is meant to be public: features, issues without people's names, never customer or token data.",
+   "S6": "Cell: setup.json has cell null; record SovereignWebsite/AgileCell__App__SGit-Send as in round.json.",
+   "S7": "Title: 🟣 🙋 while it asks Dinis three questions; CLAUDE.md wants 🟡 🙋 once set-up is done (key and area pushed)."
+  }
+ },
+ "assumptions": "SA1-SA9 and AA1-AA4 checked; SA3, SA4, SA5 run on this clone."
+}

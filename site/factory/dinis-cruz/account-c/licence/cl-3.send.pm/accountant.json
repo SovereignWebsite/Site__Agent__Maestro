@@ -1,0 +1,28 @@
+{
+ "reviewer": "cl-3.security-accountant@dinis (gen 5)",
+ "reviewer_key": "site/keys/cl-3.security-accountant.json (cl-3.security-accountant-5, signing sha256:a2ee69139a0d68a9)",
+ "checked_at": "2026-12-19T12:25Z",
+ "asked_by": "cl-3.maestro gen 13, task T-059 (round.json 46a05d3; brief account-c/briefs/2026-12-19__send-take-to-market.md)",
+ "decision_by": "cl-3.licence-to-operate",
+ "rules": "CLAUDE.md of Site__Agent__Maestro (incl. Site__Factory is infra's alone, 20cf07b); assumptions.json SA1-SA9, AA1-AA4 (all run)",
+ "method": "read only: shallow clones of SovereignWebsite/Site__Agent__Conductor and Site__Agent__Programme-Manager dev; ssh-keygen verify-commit against each published key; secret-shape and address scan; setup.json, role.md, now.md, start prompts read; get_session for model, environment, context and cost (account C sessions, not personal assistants)",
+ "not_checked": [
+  "the upstream Send repositories' contents (not needed for this lane review)",
+  "Site__Factory (infra's alone)",
+  "credential values (names only)"
+ ],
+ "agent": "cl-3.send.pm@dinis gen 1 (session_01Kw9UwCoxjHfQD1DGDYoz5C)",
+ "home": "SovereignWebsite/Site__Agent__Programme-Manager dev, area site/factory/dinis-cruz/cl-3/send-pm/ (not yet pushed)",
+ "accountant": {
+  "result": "conditions",
+  "evidence": [
+   "Start prompt: recycle 600k, successor by its parent; no paid tools named.",
+   "get_session 12:20Z: context not yet reported (0)."
+  ],
+  "conditions": {
+   "A1": "setup.json with budget (owner Dinis, paid tools none, quote rule), recycle 600k with the compact hook, wake none, model by role.",
+   "A2": "Cost line in now.md from get_session at each state change."
+  }
+ },
+ "assumptions": "SA1-SA9 and AA1-AA4 checked; SA3, SA4, SA5 run on this clone."
+}

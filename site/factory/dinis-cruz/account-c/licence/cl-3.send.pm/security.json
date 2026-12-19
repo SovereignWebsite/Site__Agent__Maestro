@@ -1,0 +1,32 @@
+{
+ "reviewer": "cl-3.security-accountant@dinis (gen 5)",
+ "reviewer_key": "site/keys/cl-3.security-accountant.json (cl-3.security-accountant-5, signing sha256:a2ee69139a0d68a9)",
+ "checked_at": "2026-12-19T12:25Z",
+ "asked_by": "cl-3.maestro gen 13, task T-059 (round.json 46a05d3; brief account-c/briefs/2026-12-19__send-take-to-market.md)",
+ "decision_by": "cl-3.licence-to-operate",
+ "rules": "CLAUDE.md of Site__Agent__Maestro (incl. Site__Factory is infra's alone, 20cf07b); assumptions.json SA1-SA9, AA1-AA4 (all run)",
+ "method": "read only: shallow clones of SovereignWebsite/Site__Agent__Conductor and Site__Agent__Programme-Manager dev; ssh-keygen verify-commit against each published key; secret-shape and address scan; setup.json, role.md, now.md, start prompts read; get_session for model, environment, context and cost (account C sessions, not personal assistants)",
+ "not_checked": [
+  "the upstream Send repositories' contents (not needed for this lane review)",
+  "Site__Factory (infra's alone)",
+  "credential values (names only)"
+ ],
+ "agent": "cl-3.send.pm@dinis gen 1 (session_01Kw9UwCoxjHfQD1DGDYoz5C)",
+ "home": "SovereignWebsite/Site__Agent__Programme-Manager dev, area site/factory/dinis-cruz/cl-3/send-pm/ (not yet pushed)",
+ "security": {
+  "result": "conditions",
+  "evidence": [
+   "Key 32f9b64 (site/keys/cl-3.send.pm.json, signing sha256:49d8d4e12e00b425) touches only the key file and verifies against it; its trailers are correct.",
+   "No other commit yet: no area, setup.json or role.md pushed. The session is generating parity.json and parity.md (get_session task summary).",
+   "Start prompt (Site__Agent__Conductor 9297893): R14, recycle at 600k, licence questions to cl-3.maestro."
+  ],
+  "conditions": {
+   "S1": "Area first: push setup.json, role.md and now.md in site/factory/dinis-cruz/cl-3/send-pm/ before any work product, with the rules of its parent's role.md (no Site__Factory, no public post or contact, no invented price or competitor claim).",
+   "S2": "The shared account C environment (env_01T2uBytEfG6sDqzmjUfqzBc) carries SG/Send tokens and proxy credentials for dev.send.sgraph.ai. A Send lane makes using them tempting: the standing SG/Send yes of 16 Dec is for account B only. No upload, token mint or authenticated call against send.sgraph.ai, dev.send.sgraph.ai or send.sgit.ai without Dinis's yes in this session on that use; never a real or private file in a test upload; record each use (what, size, when) in now.md.",
+   "S3": "Parity sources: public pages and read-only clones only, each row cited (path and commit, or page and fetch time); no logged-in pages, no token-using calls.",
+   "S4": "Started by an unlicensed parent: stays on set-up and parity work in its own area until both are licensed; pushes nowhere else.",
+   "S5": "CRM issues: no customer or private person's details in issues or the board; those stay in a vault."
+  }
+ },
+ "assumptions": "SA1-SA9 and AA1-AA4 checked; SA3, SA4, SA5 run on this clone."
+}
