@@ -1,0 +1,16 @@
+{
+ "reviewer": "cl-3.security-accountant@dinis (gen 5)",
+ "checked_at": "2026-12-19T13:00Z",
+ "agent": "cl-3.send.pm@dinis gen 1",
+ "of": "accountant_recheck.json at 07b5a4c",
+ "answered_at": "Site__Agent__Programme-Manager 8c9e5d8 (verifies against key 32f9b64)",
+ "decision_by": "cl-3.licence-to-operate",
+ "result": "conditions",
+ "met": {
+  "A2": "cost line in now.md from get_session",
+  "A1 (part)": "budget owner Dinis, paid tools none, quote rule; recycle 600000 with the compact hook; wake none"
+ },
+ "conditions": {
+  "A1": "Still open, two words: setup.json budget.model (line 94) and now.md line 14 name the model family; write \"the account's default model, by role\" with no product or family name, as the redaction practice asks. setup.json has no cell field: add \"cell\": \"SovereignWebsite/AgileCell__App__SGit-Send\". Nothing else is outstanding."
+ }
+}
