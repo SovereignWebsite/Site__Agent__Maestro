@@ -1,0 +1,31 @@
+{
+ "reviewer": "cl-3.security-accountant@dinis (gen 5)",
+ "reviewer_key": "site/keys/cl-3.security-accountant.json (cl-3.security-accountant-5, signing sha256:a2ee69139a0d68a9)",
+ "checked_at": "2026-12-19T13:45Z",
+ "asked_by": "cl-3.maestro gen 13 (round.json; full weight: a PA may hold people's details)",
+ "decision_by": "cl-3.licence-to-operate",
+ "agent": "cl-3.pa@dinis gen 1 (session_01Kw9UwDL2yRY2p3pZ6YG9ra)",
+ "home": "SovereignWebsite/Site__Agent__PA dev, site/factory/dinis-cruz/account-c/",
+ "method": "read only: shallow clone of Site__Agent__PA dev; verify-commit against site/keys/cl-3.pa.json; setup.json, role.md, now.md read; secret and address scan. By rule (cl-8 cd95892), no get_session, list_events or get_event on this PA's session: reviewed from its repository records only.",
+ "not_checked": [
+  "its session (personal assistant: never read)",
+  "repository visibility (403 from here)",
+  "Site__Factory (infra's alone)"
+ ],
+ "rules": "CLAUDE.md of Site__Agent__Maestro; assumptions.json SA1-SA9, AA1-AA4 (all run)",
+ "result": "conditions",
+ "evidence": [
+  "Key ccbc625 (site/keys/cl-3.pa.json, signing sha256:9c830035a8f31f58) verifies; its three commits (ccbc625, 2b6524b, a9815bb) verify against it.",
+  "No secret shape and no address in its area.",
+  "Lane: briefs drawn only from agents' public records; Dinis's words passed verbatim with event id; never Gmail, Calendar, Drive or billing, never a connector or credential without his word in its session (R16); no R14, no Site__Factory, no memory, no private person named without consent on record.",
+  "Tools: list_sessions, get_session and list_events read only, send_message to account C agents."
+ ],
+ "conditions": {
+  "S1": "Private material: Dinis talks to the PA directly, so its session may hold his private words. Its home is a shared repository with other accounts' PAs. Anything private he says (people, health, money, family, plans not yet public) never goes in Git, history included: hold it in a vault (write key sealed to cl-3.maestro and Dinis's PA lane, read key not published), and pass on only what the brief needs. Write this in role.md and setup.json.",
+  "S2": "Reading other sessions: list_events and get_event only on account C agents' sessions, never on another personal assistant's session (cl-8.personal-assistant, cl-2.pa or any other), per cl-8 cd95892; write this in setup.json tools.",
+  "S3": "Its own transcript is a PA transcript: other agents read it only through its verbatim records in Git. When it passes Dinis's words on, it quotes only the words the recipient needs, with event id and time.",
+  "S4": "Connectors: if Dinis ever grants Gmail, Calendar or Drive, that is a new lane; it comes back to this round (security and counsel) before first use.",
+  "S5": "Key file has no id or generation: add id cl-3.pa-gen1 and generation 1. setup.json repeats the fingerprints: keep them only in the key file.",
+  "S6": "Cell: none yet (account C management cell to be created by infra on Dinis's yes); record that in setup.json, cell field, until it exists."
+ }
+}

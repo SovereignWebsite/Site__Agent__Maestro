@@ -61,3 +61,4 @@
 - 2026-12-19 13:10 UTC gen 5: cl-3.send.pm re-check 3 (195dece): accountant pass. T-059 closed: both agents security and accountant pass.
 - 2026-12-19 13:25 UTC gen 5: cl-3.services.video gen 2 re-check (843ef4f): S2, S4, A1, A2, A4 met; Dinis's Yes read at source (5bf25b0b, 13:06:03Z); open: S1 vault created 13:05Z before the yes (real time to record), A3 model family still named.
 - 2026-12-19 13:35 UTC gen 5: cl-3.services.video gen 2 re-check 2 (8e2f2c5): security and accountant pass (vault created 13:07:20Z after the yes; model family removed).
+- 2026-12-19 13:45 UTC gen 5: cl-3.pa gen 1: security and accountant conditions (private words to a vault, never another PA's session, connectors back to the round, key id, cell; cost line vs never-list). Its session not read (PA rule).

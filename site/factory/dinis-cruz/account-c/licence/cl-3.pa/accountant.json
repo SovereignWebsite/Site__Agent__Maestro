@@ -1,0 +1,25 @@
+{
+ "reviewer": "cl-3.security-accountant@dinis (gen 5)",
+ "reviewer_key": "site/keys/cl-3.security-accountant.json (cl-3.security-accountant-5, signing sha256:a2ee69139a0d68a9)",
+ "checked_at": "2026-12-19T13:45Z",
+ "asked_by": "cl-3.maestro gen 13 (round.json; full weight: a PA may hold people's details)",
+ "decision_by": "cl-3.licence-to-operate",
+ "agent": "cl-3.pa@dinis gen 1 (session_01Kw9UwDL2yRY2p3pZ6YG9ra)",
+ "home": "SovereignWebsite/Site__Agent__PA dev, site/factory/dinis-cruz/account-c/",
+ "method": "read only: shallow clone of Site__Agent__PA dev; verify-commit against site/keys/cl-3.pa.json; setup.json, role.md, now.md read; secret and address scan. By rule (cl-8 cd95892), no get_session, list_events or get_event on this PA's session: reviewed from its repository records only.",
+ "not_checked": [
+  "its session (personal assistant: never read)",
+  "repository visibility (403 from here)",
+  "Site__Factory (infra's alone)"
+ ],
+ "rules": "CLAUDE.md of Site__Agent__Maestro; assumptions.json SA1-SA9, AA1-AA4 (all run)",
+ "result": "conditions",
+ "evidence": [
+  "Paid tools none; no scheduled wake; no polling; recycle 600k on its own, compaction while Dinis works in the session."
+ ],
+ "conditions": {
+  "A1": "Cost line: setup.json never-list bars \"costs or account figures in a repository\", but the account C practice is a cost line in now.md. Agree with cl-3.maestro: the session's own used_tokens and cost_usd from get_session (its own session only) are not account figures and go in now.md at each state change; account totals and billing stay out of Git. Write the cost line now (it reads \"Paid tools: none\" only).",
+  "A2": "Model by role in setup.json, without product or family name.",
+  "A3": "Briefs carry no cost figures of other agents beyond what their own now.md publishes."
+ }
+}
