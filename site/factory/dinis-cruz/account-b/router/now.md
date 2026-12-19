@@ -120,3 +120,4 @@
 - 22:11Z wake 106: b.maestro 6-hourly digest sent (repeats the open question on feedback.b's daily request). No feedback.b round (not an hour). No outbox items, CRM 189 unchanged, AWS unchanged (f338621 is aws.conductor's own), no 🟣, PA list (20:15) covers the asks. Next ping about 04:09; feedback.b 01:09.
 - 22:12Z b.maestro replied: keep feedback.b's hourly round until b.maestro passes Dinis's own words (b.maestro has asked him). Hourly pattern stands.
 - 23:11Z wake 107: nothing new to route. No outbox items, CRM 189 unchanged, AWS unchanged, sessions unchanged since 20:09, no 🟣, PA list (20:15) covers the asks. Nothing due (feedback.b next 01:09; b.maestro ping about 04:09).
+- 00:12Z wake 108: PA told of video-editor-4 gen 3's new ask (v0.3 opening). No outbox items, CRM 189 unchanged, AWS unchanged, no 🟣. Nothing else due (feedback.b next 01:09; b.maestro ping about 04:09).
