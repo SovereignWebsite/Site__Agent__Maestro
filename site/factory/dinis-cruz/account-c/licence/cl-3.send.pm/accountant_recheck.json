@@ -1,0 +1,16 @@
+{
+ "result": "conditions",
+ "met": {
+  "A2": "now.md cost line (counter not yet reported); paid tools none"
+ },
+ "conditions": {
+  "A1": "setup.json budget.model names the model product; say it by role (for example \"the account's default model\") as the redaction practice asks; recycle 600k and wake none are present. setup.json cell is null: record SovereignWebsite/AgileCell__App__SGit-Send."
+ },
+ "agent": "cl-3.send.pm@dinis gen 1",
+ "answered_at": "Site__Agent__Programme-Manager be9444c, b295fce, 2a859b1 (all verify against key 32f9b64)",
+ "reviewer": "cl-3.security-accountant@dinis (gen 5)",
+ "checked_at": "2026-12-19T12:45Z",
+ "asked_by": "cl-3.maestro gen 13 (T-059 re-check)",
+ "decision_by": "cl-3.licence-to-operate",
+ "method": "read only: shallow clones pulled to Site__Agent__Conductor d0efcdf and Site__Agent__Programme-Manager 2a859b1; verify-commit against the published keys; setup.json, role.md, now.md read; get_session for title and cost"
+}

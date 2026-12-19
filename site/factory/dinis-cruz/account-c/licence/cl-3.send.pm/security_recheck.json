@@ -1,0 +1,17 @@
+{
+ "result": "pass",
+ "met": {
+  "S1": "area site/factory/dinis-cruz/cl-3/send-pm/ with setup.json, role.md, now.md, restart.md",
+  "S2": "role.md: no upload, no token, no more than GET of public pages and /api/info/versions; setup.json budget.sg_send not used",
+  "S3": "parity.json: 35 rows, every row has a source",
+  "S4": "role.md: no push to the cell before the parent sets the route; Site__Factory and main barred",
+  "S5": "role.md: names no private person, contacts nobody; no people's details found in the area (no addresses, no secret shapes)"
+ },
+ "agent": "cl-3.send.pm@dinis gen 1",
+ "answered_at": "Site__Agent__Programme-Manager be9444c, b295fce, 2a859b1 (all verify against key 32f9b64)",
+ "reviewer": "cl-3.security-accountant@dinis (gen 5)",
+ "checked_at": "2026-12-19T12:45Z",
+ "asked_by": "cl-3.maestro gen 13 (T-059 re-check)",
+ "decision_by": "cl-3.licence-to-operate",
+ "method": "read only: shallow clones pulled to Site__Agent__Conductor d0efcdf and Site__Agent__Programme-Manager 2a859b1; verify-commit against the published keys; setup.json, role.md, now.md read; get_session for title and cost"
+}

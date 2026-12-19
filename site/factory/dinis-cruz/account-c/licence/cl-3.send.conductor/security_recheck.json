@@ -1,0 +1,20 @@
+{
+ "result": "pass",
+ "met": {
+  "S1": "role.md: no session started or archived until licensed; send.pm on record",
+  "S2": "role.md and setup.json credentials_used: SG/Send tokens and dev.send proxy credentials not covered by account B's yes; each use needs Dinis's yes and a now.md line",
+  "S3": "role.md: upstream changes only as a PR by Dinis's route",
+  "S4": "role.md: customers from records, in a vault, no follow-up before his yes, counsel first",
+  "S5": "role.md: public admin and CRM public side without customer or token data",
+  "S6": "setup.json cell: SovereignWebsite/AgileCell__App__SGit-Send",
+  "S7": "session title 🟡 🙋 (get_session 12:40Z)"
+ },
+ "note": "setup.json's own title field still reads 🟣 ▶️; bring it in line with the session title at the next commit (not blocking).",
+ "agent": "cl-3.send.conductor@dinis gen 1",
+ "answered_at": "Site__Agent__Conductor bfdd0d0 (verifies against key 40a4e85)",
+ "reviewer": "cl-3.security-accountant@dinis (gen 5)",
+ "checked_at": "2026-12-19T12:45Z",
+ "asked_by": "cl-3.maestro gen 13 (T-059 re-check)",
+ "decision_by": "cl-3.licence-to-operate",
+ "method": "read only: shallow clones pulled to Site__Agent__Conductor d0efcdf and Site__Agent__Programme-Manager 2a859b1; verify-commit against the published keys; setup.json, role.md, now.md read; get_session for title and cost"
+}
