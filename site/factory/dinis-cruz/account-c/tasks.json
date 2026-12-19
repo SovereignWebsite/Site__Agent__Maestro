@@ -1,6 +1,6 @@
 {
  "about": "Tasks given to cl-3 (account C) from the control centre (cl-4.maestro). See control-centre.md. States: picked, routed, working, blocked, done.",
- "updated": "2026-12-18T12:17Z",
+ "updated": "2026-12-19T12:00:00Z",
  "tasks": [
   {
    "id": "T-001",
@@ -614,6 +614,16 @@
    "progress": "12:12 UTC 18 Dec: cl-3.conductor delivered it to c.productions gen 4 (session_01Kw9UwFKKcjpnjowyxD9JQD), which plans in Studio; the cell part waits on c.productions having a cell.",
    "plan": "Studio dev site/productions/plans/2026-12-18-five-identities.md (ca25f21); five questions put to Dinis in c.productions gen 4's session; nothing built; a Studio productions cell is infra's to create.",
    "closed": "12:17 UTC 18 Dec: Dinis in cl-2.services.video's session, \"Let's do this here on this account\"; account B runs it on F-0041 (outbox note marked information only, 87af028). c.productions parked; its plan Studio ca25f21 kept as reference."
+  },
+  {
+   "id": "T-059",
+   "title": "Send (send.sgit) taken to market: account C's main focus",
+   "source": "Dinis Cruz in cl-3.maestro gen 13's session, event 58dac1bb, 11:44:17 UTC 19 Dec; brief account-c/briefs/2026-12-19__send-take-to-market.md",
+   "received": "2026-12-19T11:44:17Z",
+   "acknowledged": "2026-12-19T11:45:00Z",
+   "owner": "cl-3.send.conductor@dinis gen 1 (started by cl-3.maestro)",
+   "state": "in progress",
+   "notes": "Second cell asked of infra (outbox 2026-12-19__to-b-maestro-infra__second-send-cell-for-account-c.md); twins told (outbox 2026-12-19__to-cl-8-and-cl-1-maestros__send-is-account-c-focus.md). Upstream push route is Dinis's question."
   }
  ]
 }

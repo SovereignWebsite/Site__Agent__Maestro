@@ -21,3 +21,5 @@
 - 12:13 UTC 18 Dec, from cl-3.services.conductor gen 3: Studio meta tags fixed (Site__Agent__Studio dev 9cda414, cl-3.services.video gen 2). check.sh still flags the emoji-timelapse vault read key published on cl-3/video/index.html and vaults.json (published on Dinis's words, 6 Dec 22:12 UTC; the 14 Dec brief publishes work-vault read keys). Put to Dinis: allow published read keys in the scan, or remove it. Also open: productions/newsreel/v0.1's external link returns 404 (not services').
 - 12:17 UTC 18 Dec, to cl-3.conductor: T-058 information only (Dinis on account B: "Let's do this here on this account"; 87af028); c.productions parks it.
 - 05:08 UTC 19 Dec: gen 13 compacted (auto, between 04:08 and 05:08 UTC), reloaded by the hook, 215k after the boundary.
+- 11:44 UTC 19 Dec, from Dinis in this session (event 58dac1bb): Send is account C's main focus (T-059); brief briefs/2026-12-19__send-take-to-market.md.
+- 12:00 UTC 19 Dec, to b.maestro for infra: second Send cell for account C (outbox). To cl-8.maestro and cl-1.maestro: Send is account C's focus, cl-3.send.conductor joins the Send cell as a twin (outbox).
