@@ -31,3 +31,4 @@
 - 11:57 UTC 19 Dec, from cl-3.jml gen 7: JML reviews of cl-3.send.conductor and cl-3.send.pm, CONDITIONS (Site__Agent__JML dd0c942): conductor's role.md needs wrong-session and R16 lines; pm needs its area. Passed to the conductor.
 - 11:57 UTC 19 Dec, from cl-3.abp gen 7: ABP reviews (5213f6b): cl-3.send.conductor CONDITIONS (R1 pending, lane 'does not' and owners, wrong-session line, Never list); cl-3.send.pm NOT READY (no area yet). Passed to the conductor; all three reviews in.
 - 11:58 UTC 19 Dec, from cl-3.jml: cl-3.send.conductor JML now pass (Site__Agent__JML 1776f6d). Title conflict settled: 🟡 🙋 once set up, until licensed (license-to-operate.md aligned to CLAUDE.md).
+- 12:00 UTC 19 Dec: re-checks (abp e246efe, security-accountant 07b5a4c, jml 1776f6d/026c36b). cl-3.send.conductor: all pass except ABP SNC1 (R1, Dinis). cl-3.send.pm: JML and security pass, accountant A1 (model named in setup.json, cell null), ABP of its area pending.
