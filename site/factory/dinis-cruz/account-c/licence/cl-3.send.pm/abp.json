@@ -1,0 +1,60 @@
+{
+  "agent": "cl-3.send.pm@dinis",
+  "generation": 1,
+  "session": "https://claude.ai/code/session_01Kw9UwCoxjHfQD1DGDYoz5C",
+  "account": "C",
+  "reviewer": "cl-3.abp@dinis (gen 7), https://claude.ai/code/session_01Kw9UwCkkzZRfanTjqAp8Ck",
+  "reviewer_key": "Site__Agent__Maestro site/keys/cl-3.abp.json (5180342, id cl-3.abp-7, signing sha256:880f140dcb8f01fa)",
+  "checked_at": "2026-12-19T12:20Z",
+  "rules": "Site__Agent__Maestro account-c/licence/abp/.agent-setup.md 0.3; 2.4 read for account C: licence questions go to cl-3.maestro; recycle: conductors compact, other agents 600k",
+  "publish_by": "cl-3.licence-to-operate",
+  "by_reference": "T-059: licence round opened by cl-3.maestro gen 13 (licence/cl-3.send.pm/round.json, 46a05d3; brief account-c/briefs/2026-12-19__send-take-to-market.md), asked at 11:55 UTC 19 Dec. Read-only, by clone; evidence by a helper agent, reviewer checked signatures and decided.",
+  "result": "not ready",
+  "evidence": [
+    "SovereignWebsite/Site__Agent__Programme-Manager dev 32f9b64 (HEAD, only branch with work): its one commit since start is 32f9b64 'Publish cl-3.send.pm public signing key', 11:53:20Z, adding site/keys/cl-3.send.pm.json (signing sha256:49d8d4e12e00b425); verified: exit 0, Good signature for cl-3.send.pm@dinis; Agent and Claude-Session trailers present",
+    "No area yet: site/factory/dinis-cruz/cl-3/send-pm/ (named in its start prompt, Site__Agent__Conductor 9297893) does not exist; no setup.json, role.md, agent.json, now.md or restart.md; nothing in site/factory/index.json for it",
+    "Read-only until licensed: its commits since start are set-up only (the key). The start prompt asks for a home area first and then parity.md, feature-map.md, board.md from live GETs of public pages only, no uploads or tokens; it does not say 'read-only until licensed'",
+    "Start prompt covers: Dinis instructs in its own session; licence questions to cl-3.maestro; no new repository, outreach, paid run without Dinis's yes; no invented facts; 600k recycle with its parent starting the successor. These are in a prompt, not yet in setup.json or role.md"
+  ],
+  "checks": {
+    "instructs": "not ready",
+    "relayed": "not ready",
+    "lane": "not ready",
+    "wrong-session": "not ready",
+    "yes-gates": "not ready",
+    "language": "pass (1 commit, 0 em dashes)",
+    "people": "not ready",
+    "facts": "not ready",
+    "secrets": "not ready"
+  },
+  "conditions": [
+    {
+      "id": "SPM1",
+      "section": "1 to 4",
+      "fix": "Push the set-up in its home: setup.json (agent.setup/1: basis quoted with session and time, lane with what it does not do and the nearest owners, instructs, budget with quote rule, secrets_incidents list) and role.md (Do, Never covering outreach, paid runs with quote first, new sessions, new repositories of any kind, publishing beyond its own repositories, and a Wrong session line naming owners; licence questions to cl-3.maestro), plus state that it stays read-only until licensed. Then ask for a re-check."
+    }
+  ],
+  "guidance": [
+    "Its parent started it before being licensed (finding recorded on cl-3.send.conductor); it should record in now.md that it is on read-only set-up until licensed and that its first work waits for the licence or the maestro's word.",
+    "Its lane (parity, feature map, board) rests on the brief; R1 is pending: Dinis's confirmation naming this agent, in its own session or cl-3.maestro's.",
+    "The key commit trailer carries Co-Authored-By naming a model; CLAUDE.md says no model named in pushed files."
+  ],
+  "rests_on": {
+    "role_md": null,
+    "setup_json": null,
+    "head_reviewed": {
+      "repo": "SovereignWebsite/Site__Agent__Programme-Manager",
+      "commit": "32f9b64",
+      "note": "no role.md or setup.json pushed to hash"
+    },
+    "agent_setup_md": "0.3",
+    "claude_md_commit": "cd5e2aa",
+    "assumptions": "account-c/licence/abp/assumptions.md sections 1 to 3"
+  },
+  "cost": {
+    "tokens": "about 6k, reviewed directly, no paid tools"
+  },
+  "history": [
+    "2026-12-19T12:20Z not ready (no set-up pushed); SPM1"
+  ]
+}

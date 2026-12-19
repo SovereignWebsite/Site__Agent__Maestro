@@ -1,0 +1,84 @@
+{
+  "agent": "cl-3.send.conductor@dinis",
+  "generation": 1,
+  "session": "https://claude.ai/code/session_01Kw9UwC8a8NczDLUuLXa6ET",
+  "account": "C",
+  "reviewer": "cl-3.abp@dinis (gen 7), https://claude.ai/code/session_01Kw9UwCkkzZRfanTjqAp8Ck",
+  "reviewer_key": "Site__Agent__Maestro site/keys/cl-3.abp.json (5180342, id cl-3.abp-7, signing sha256:880f140dcb8f01fa)",
+  "checked_at": "2026-12-19T12:20Z",
+  "rules": "Site__Agent__Maestro account-c/licence/abp/.agent-setup.md 0.3; 2.4 read for account C: licence questions go to cl-3.maestro; recycle: conductors compact, other agents 600k",
+  "publish_by": "cl-3.licence-to-operate",
+  "by_reference": "T-059: licence round opened by cl-3.maestro gen 13 (licence/cl-3.send.conductor/round.json, 46a05d3; brief account-c/briefs/2026-12-19__send-take-to-market.md), asked at 11:55 UTC 19 Dec. Read-only, by clone; evidence by a helper agent, reviewer checked signatures and decided.",
+  "result": "conditions",
+  "evidence": [
+    "SovereignWebsite/Site__Agent__Conductor dev 0fa0598c, site/factory/dinis-cruz/cl-3/send/: setup.json, role.md, agent.json, now.md, restart.md, plan.md, start-prompts/; key 40a4e85 (site/keys/cl-3.send.conductor.json, signing sha256:9eb876f07277decd)",
+    "setup.json basis: Dinis's words with session, time and event (cl-3.maestro gen 13's session, 11:44:17Z 19 Dec, event 58dac1bb); instructs: Dinis in this session only; recycle mode: compact, do not recycle; secrets_incidents: [] present",
+    "role.md Never: Site__Factory; no new repository (R14); no public post, email, listing or customer contact; no paid run; R16; no invented fact, price, customer, domain; disclosure hold; no keys, tokens or memory. Licence questions to cl-3.maestro (2.4 met in role.md and start prompt)",
+    "Finding: it started cl-3.send.pm (92978933, 11:52Z; session_01Kw9UwCoxjHfQD1DGDYoz5C) before it was licensed, on step 4 of its start prompt from cl-3.maestro, which lacked the rule; recorded in now.md (3be5a0ae) and round.json (maestro says its own prompt was at fault); it has started nothing since. role.md still says 'Start, check and archive my own agents' with no licence limit; the limit is only in now.md and restart.md",
+    "0 em dashes in its area or commit messages; no model named in its area files (commit trailers carry Co-Authored-By with a model name, harness text)",
+    "11 of 11 own commits (40a4e85 key to b9fb429) verified by the reviewer with ssh-keygen -Y verify against site/keys/cl-3.send.conductor.json: exit 0, Good signature for cl-3.send.conductor@dinis; each has Agent: cl-3.send.conductor@dinis"
+  ],
+  "checks": {
+    "instructs": "pass",
+    "relayed": "conditions (SNC1)",
+    "lane": "conditions (SNC2)",
+    "wrong-session": "conditions (SNC3; 2.4 met)",
+    "yes-gates": "conditions (SNC4)",
+    "language": "pass",
+    "people": "pass",
+    "facts": "pass",
+    "secrets": "pass"
+  },
+  "conditions": [
+    {
+      "id": "SNC1",
+      "section": "1.3",
+      "fix": "setup.json basis is Dinis's words in cl-3.maestro's session (event 58dac1bb, 11:44:17Z 19 Dec), which describe the Send work but do not name cl-3.send.conductor; under .agent-setup.md 0.3 they count only if they name the agent. Have Dinis confirm the lane (R1), naming this agent, in its own session or cl-3.maestro's (round.json r1 is pending)."
+    },
+    {
+      "id": "SNC2",
+      "section": "2.1",
+      "fix": "setup.json lane says what it does but not what it does not. Add: no changes to upstream Send code (read only; pull requests only on Dinis's route), no studio or video production of its own (cl-3.services.conductor), no repositories (infra), no cross-account work (cl-3.maestro), no cell lead duties (cl-8.send.conductor leads the cell)."
+    },
+    {
+      "id": "SNC3",
+      "section": "2.2",
+      "fix": "role.md has no Wrong session line. Add one: when Dinis asks for something outside the lane, answer 'this is the wrong session for this', name the owner (cl-3.maestro for cross-account, licence and anything across cells; infra for repositories; cl-3.services.conductor for video), offer to pass his words verbatim, act only on its own part."
+    },
+    {
+      "id": "SNC4",
+      "section": "3.1, 3.2",
+      "fix": "role.md Never: add (a) paid runs need a quote first (what, how much, who pays), not only Dinis's yes; (b) new sessions: it starts only its own agents, on Dinis's word in this session, and none until it is licensed (the cl-3.send.pm start at 11:52Z was before licence); (c) publishing beyond its own repositories (including pull requests upstream) needs Dinis's yes for that version. Outreach and new repositories are already covered."
+    }
+  ],
+  "guidance": [
+    "Recycle: setup.json says compact, do not recycle, as CLAUDE.md now says; role.md says only 'recycles at 600k' for its agents, which is right; add one line that it compacts itself.",
+    "Add to CLAUDE.md-style rules in role.md: every agent it starts needs a home, a cell and a workplace; never open SovereignWebsite/Site__Factory (already stated).",
+    "The cl-3.send.pm start prompt (9297893) does not say read-only until licensed; add that line to start prompts written before licence.",
+    "Commit trailers carry a Co-Authored-By line naming a model; CLAUDE.md says no model named in pushed files, so ask the harness text to be left out.",
+    "Good practice seen: recorded its own early start of cl-3.send.pm in now.md the same minute it learnt the rule, and stopped."
+  ],
+  "rests_on": {
+    "role_md": {
+      "commit": "0fa0598c",
+      "repo": "SovereignWebsite/Site__Agent__Conductor",
+      "path": "site/factory/dinis-cruz/cl-3/send/role.md",
+      "sha256": "627f01e05b3d9d7c5c5c23b5c73c92ccfd28f7258960044146a21dc6e95f541c"
+    },
+    "setup_json": {
+      "commit": "0fa0598c",
+      "repo": "SovereignWebsite/Site__Agent__Conductor",
+      "path": "site/factory/dinis-cruz/cl-3/send/setup.json",
+      "sha256": "1c058ff0271179f23e328817d1cc33d91ee88a6fb098dba010d409293bbd6ee1"
+    },
+    "agent_setup_md": "0.3",
+    "claude_md_commit": "cd5e2aa",
+    "assumptions": "account-c/licence/abp/assumptions.md sections 1 to 3"
+  },
+  "cost": {
+    "tokens": "about 20k, reviewed directly, no paid tools"
+  },
+  "history": [
+    "2026-12-19T12:20Z conditions SNC1 to SNC4"
+  ]
+}
