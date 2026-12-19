@@ -32,3 +32,4 @@
 - 11:57 UTC 19 Dec, from cl-3.abp gen 7: ABP reviews (5213f6b): cl-3.send.conductor CONDITIONS (R1 pending, lane 'does not' and owners, wrong-session line, Never list); cl-3.send.pm NOT READY (no area yet). Passed to the conductor; all three reviews in.
 - 11:58 UTC 19 Dec, from cl-3.jml: cl-3.send.conductor JML now pass (Site__Agent__JML 1776f6d). Title conflict settled: 🟡 🙋 once set up, until licensed (license-to-operate.md aligned to CLAUDE.md).
 - 12:00 UTC 19 Dec: re-checks (abp e246efe, security-accountant 07b5a4c, jml 1776f6d/026c36b). cl-3.send.conductor: all pass except ABP SNC1 (R1, Dinis). cl-3.send.pm: JML and security pass, accountant A1 (model named in setup.json, cell null), ABP of its area pending.
+- 12:02 UTC 19 Dec: all reviews of cl-3.send.conductor and cl-3.send.pm pass (security-accountant 79c4133, abp 69cbcf5, jml 026c36b) except R1: Dinis's words do not name the agents. Asked of him in this session.
