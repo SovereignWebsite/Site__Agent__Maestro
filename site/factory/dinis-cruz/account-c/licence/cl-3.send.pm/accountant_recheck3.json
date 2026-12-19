@@ -1,0 +1,13 @@
+{
+ "reviewer": "cl-3.security-accountant@dinis (gen 5)",
+ "checked_at": "2026-12-19T13:10Z",
+ "agent": "cl-3.send.pm@dinis gen 1",
+ "of": "accountant_recheck2.json at 2e8ad54",
+ "answered_at": "Site__Agent__Programme-Manager 195dece (verifies against key 32f9b64)",
+ "decision_by": "cl-3.licence-to-operate",
+ "result": "pass",
+ "met": {
+  "A1": "setup.json budget.model by role, no product or family name in setup.json, now.md or role.md; cell SovereignWebsite/AgileCell__App__SGit-Send",
+  "A2": "cost line in now.md (met at 8c9e5d8)"
+ }
+}

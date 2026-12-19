@@ -58,3 +58,4 @@
 - 2026-12-19 12:25 UTC gen 5: T-059 cl-3.send.conductor and cl-3.send.pm gen 1: security and accountant conditions (no sessions until licensed; SG/Send tokens on the shared environment need Dinis's yes per use; customers in vaults only; pm area first; cost lines). Cost 135.35 USD, 173k context.
 - 2026-12-19 12:45 UTC gen 5: T-059 re-check: cl-3.send.conductor security and accountant pass (bfdd0d0); cl-3.send.pm security pass, accountant one condition (model named by product in setup.json; cell null).
 - 2026-12-19 13:00 UTC gen 5: cl-3.send.pm re-check 2 (8c9e5d8): A1 still open (model family named in setup.json:94 and now.md:14; no cell field); all else met.
+- 2026-12-19 13:10 UTC gen 5: cl-3.send.pm re-check 3 (195dece): accountant pass. T-059 closed: both agents security and accountant pass.
