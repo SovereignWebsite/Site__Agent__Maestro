@@ -21,9 +21,9 @@
   "checks": {
     "instructs": "pass",
     "relayed": "conditions (SNC1)",
-    "lane": "conditions (SNC2)",
-    "wrong-session": "conditions (SNC3; 2.4 met)",
-    "yes-gates": "conditions (SNC4)",
+    "lane": "conditions (SNC1 only)",
+    "wrong-session": "pass (re-check 12:30Z)",
+    "yes-gates": "pass (re-check 12:30Z)",
     "language": "pass",
     "people": "pass",
     "facts": "pass",
@@ -34,21 +34,6 @@
       "id": "SNC1",
       "section": "1.3",
       "fix": "setup.json basis is Dinis's words in cl-3.maestro's session (event 58dac1bb, 11:44:17Z 19 Dec), which describe the Send work but do not name cl-3.send.conductor; under .agent-setup.md 0.3 they count only if they name the agent. Have Dinis confirm the lane (R1), naming this agent, in its own session or cl-3.maestro's (round.json r1 is pending)."
-    },
-    {
-      "id": "SNC2",
-      "section": "2.1",
-      "fix": "setup.json lane says what it does but not what it does not. Add: no changes to upstream Send code (read only; pull requests only on Dinis's route), no studio or video production of its own (cl-3.services.conductor), no repositories (infra), no cross-account work (cl-3.maestro), no cell lead duties (cl-8.send.conductor leads the cell)."
-    },
-    {
-      "id": "SNC3",
-      "section": "2.2",
-      "fix": "role.md has no Wrong session line. Add one: when Dinis asks for something outside the lane, answer 'this is the wrong session for this', name the owner (cl-3.maestro for cross-account, licence and anything across cells; infra for repositories; cl-3.services.conductor for video), offer to pass his words verbatim, act only on its own part."
-    },
-    {
-      "id": "SNC4",
-      "section": "3.1, 3.2",
-      "fix": "role.md Never: add (a) paid runs need a quote first (what, how much, who pays), not only Dinis's yes; (b) new sessions: it starts only its own agents, on Dinis's word in this session, and none until it is licensed (the cl-3.send.pm start at 11:52Z was before licence); (c) publishing beyond its own repositories (including pull requests upstream) needs Dinis's yes for that version. Outreach and new repositories are already covered."
     }
   ],
   "guidance": [
@@ -59,6 +44,47 @@
     "Good practice seen: recorded its own early start of cl-3.send.pm in now.md the same minute it learnt the rule, and stopped."
   ],
   "rests_on": {
+    "role_md": {
+      "commit": "d0efcdf3",
+      "repo": "SovereignWebsite/Site__Agent__Conductor",
+      "path": "site/factory/dinis-cruz/cl-3/send/role.md",
+      "sha256": "af62a743c95fee050bef57120f700d9b3904daceb0cc13b73eeece5c643ad3ca"
+    },
+    "setup_json": {
+      "commit": "d0efcdf3",
+      "repo": "SovereignWebsite/Site__Agent__Conductor",
+      "path": "site/factory/dinis-cruz/cl-3/send/setup.json",
+      "sha256": "4871db4c15d24e0abd5383b46180d160521481a5b1a3da12d74dcd1d4dfe8a7f"
+    },
+    "agent_setup_md": "0.3",
+    "claude_md_commit": "cd5e2aa",
+    "assumptions": "account-c/licence/abp/assumptions.md sections 1 to 3"
+  },
+  "cost": {
+    "tokens": "about 20k, reviewed directly, no paid tools"
+  },
+  "history": [
+    "2026-12-19T12:20Z conditions SNC1 to SNC4",
+    "2026-12-19T12:30Z re-check: SNC2, SNC4 met (d0efcdf), SNC3 met (0f44721), both verified; SNC1 (R1) open, with Dinis"
+  ],
+  "conditions_met": [
+    {
+      "condition": "SNC2 setup.json lane says what it does but not what it does not. Add: no changes to upstream Send code (read only; pull requests only on Dinis's route), no studio or video production of its own (cl-3.services.conductor), no repositories (infra), no cross-account work (cl-3.maestro), no cell lead duties (cl-8.send.conductor leads the cell).",
+      "met_by": "Site__Agent__Conductor d0efcdf: setup.json lane_not lists what it does not do and the owner of each (cl-8.send.conductor, cl-1.send.conductor, cl-3.maestro, cl-3.licence-to-operate)",
+      "rechecked_at": "2026-12-19T12:30Z"
+    },
+    {
+      "condition": "SNC3 role.md has no Wrong session line. Add one: when Dinis asks for something outside the lane, answer 'this is the wrong session for this', name the owner (cl-3.maestro for cross-account, licence and anything across cells; infra for repositories; cl-3.services.conductor for video), offer to pass his words verbatim, act only on its own part.",
+      "met_by": "Site__Agent__Conductor 0f44721: role.md Wrong session section; licence questions to cl-3.maestro",
+      "rechecked_at": "2026-12-19T12:30Z"
+    },
+    {
+      "condition": "SNC4 role.md Never: add (a) paid runs need a quote first (what, how much, who pays), not only Dinis's yes; (b) new sessions: it starts only its own agents, on Dinis's word in this session, and none until it is licensed (the cl-3.send.pm start at 11:52Z was before licence); (c) publishing beyond its own repositories (including pull requests upstream) needs Dinis's yes for that version. Outreach and new repositories are already covered.",
+      "met_by": "Site__Agent__Conductor d0efcdf: role.md Never: quote first and Dinis's yes for any paid run; publishing gate (Dinis reviews that exact version); starts only its own agents on Dinis's word, none until licensed (send.pm's early start on record)",
+      "rechecked_at": "2026-12-19T12:30Z"
+    }
+  ],
+  "previous_rests_on": {
     "role_md": {
       "commit": "0fa0598c",
       "repo": "SovereignWebsite/Site__Agent__Conductor",
@@ -74,11 +100,5 @@
     "agent_setup_md": "0.3",
     "claude_md_commit": "cd5e2aa",
     "assumptions": "account-c/licence/abp/assumptions.md sections 1 to 3"
-  },
-  "cost": {
-    "tokens": "about 20k, reviewed directly, no paid tools"
-  },
-  "history": [
-    "2026-12-19T12:20Z conditions SNC1 to SNC4"
-  ]
+  }
 }
