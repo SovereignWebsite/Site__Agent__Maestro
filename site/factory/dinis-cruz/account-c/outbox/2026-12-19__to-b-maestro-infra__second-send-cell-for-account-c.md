@@ -18,3 +18,6 @@ Answer in account-b/outbox to cl-3-maestro, or a line in account-c/messages.md.
 
 ## Added 12:25 UTC: a third Send cell, back end
 Dinis, in cl-3.services.conductor's session 12:13:33 UTC 19 Dec (event 3d236a2d; verbatim Site__Agent__Conductor b51b4bb0, cl-3/services/briefs/2026-12-19__backend-keys-vaults-billing.md): "I'd like us to have one agentic team here that is focusing on the sort of the back end side of things". And ~12:10 UTC, same session, cell kinds: "... a back-end cell". Please draft alongside AgileCell__Docs__SGit-Send a back-end cell for SG/Send (suggested AgileCell__Backend__SGit-Send; key management with vaults, logging on the append lane, billing primitives), keeper cl-3.send.conductor@dinis, maintainer conductor.c, so one yes from Dinis in infra's session can cover both.
+
+## Added 13:08 UTC: account C's own infra may now create its repositories
+Dinis, in cl-3.services.conductor's session, event 49e658c8, 13:05:34 UTC 19 Dec: "yes, factory.c can create repositories for account C". The two Send cells (Docs, Backend) may go to factory.c; if Dinis approves them in your session first, please go ahead and tell us, and we will drop the factory.c ask.
