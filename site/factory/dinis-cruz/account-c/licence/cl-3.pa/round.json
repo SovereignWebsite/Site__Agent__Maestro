@@ -1,0 +1,17 @@
+{
+ "agent": "cl-3.pa@dinis",
+ "generation": 1,
+ "session": "https://claude.ai/code/session_01Kw9UwDL2yRY2p3pZ6YG9ra",
+ "parent": "cl-3.services.conductor@dinis gen 3",
+ "basis": "Dinis, cl-3.services.conductor's session, 13:09:53 UTC 19 Dec, event e4d5da36-e472-8202-8d43-9f839d32525f: \"can you also start the PA agent here, which is fundamentally the one that is going to be focusing on creating like the briefs for me, and I will interact quite a bit with\" (verbatim at Site__Agent__Conductor bf2ef26a, cl-3/services/briefs/2026-12-19__conductor-pa-qa-synthetic-users.md)",
+ "opened_by": "cl-3.maestro@dinis gen 13",
+ "opened_at": "2026-12-19T13:25:00Z",
+ "scope": {
+  "home": "SovereignWebsite/Site__Agent__PA, area account-c/",
+  "cell": "account C management cell (to be created by factory.c on Dinis's yes; none yet)",
+  "lane": "briefs for Dinis; works with him directly"
+ },
+ "reviewers": ["cl-3.jml", "cl-3.abp", "cl-3.security-accountant"],
+ "counsel": "joins if it holds people's details (a PA may: calendar, contacts, mail)",
+ "r1": "his words above name the PA; reviewers judge whether that is R1"
+}
