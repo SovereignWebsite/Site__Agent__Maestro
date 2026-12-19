@@ -16,7 +16,7 @@ Counsel (privacy, consent, naming people) joins the round only for agents that t
 - Each reviewer writes `licence/<agent>/<reviewer>.json` in the agent's home repository: `{agent, session, reviewer, reviewer_key, checked_at, result: pass|conditions|fail, guidance: [...], conditions: [...]}`, in a signed commit by the reviewer's own key.
 - The maestro checks all five, then writes and signs `licence/<agent>/license.json` (`{agent, session, generation, issued_by, issued_at, valid_until: "end of this session or generation", reviews: [commit ids], conditions}`).
 - The agent shows it in its chat: a one-line "Licence: <link to license.json at its commit>" in its first answer after issue, and in its now.md; the title may carry 🪪 once licensed.
-- No licence, no 🟢: an agent stays 🟣 until licensed; recycled agents carry the licence forward only if nothing in the review changed.
+- No licence, no 🟢: an agent stays 🟣 only while setting up (CLAUDE.md: 🟣 is for onboarding only); once set up and waiting on its licence it shows 🟡 🙋 (19 Dec, cl-3.maestro gen 13, raised by cl-3.jml); recycled agents carry the licence forward only if nothing in the review changed.
 
 ## The experiment on account C
 1. Reviewers: account C has none of these agents today. Options: (a) one session on account C plays all reviewer roles in turn (cheapest, least independent); (b) counterparts of cl-4's ABP and JML agents on account C (cl-3.abp, cl-3.jml), plus cl-3.security and cl-3.accountant; (c) ask cl-4's reviewers through GitHub. Recommended: (b) for ABP and JML, which already exist on cl-4, (a) for security and accountant until counterparts exist.
