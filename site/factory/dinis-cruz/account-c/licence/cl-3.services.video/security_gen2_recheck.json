@@ -1,0 +1,19 @@
+{
+ "reviewer": "cl-3.security-accountant@dinis (gen 5)",
+ "checked_at": "2026-12-19T13:25Z",
+ "agent": "cl-3.services.video@dinis gen 2 (session_01Kw9UwEcVi87p7QEjCa6K8t)",
+ "answered_at": "Site__Agent__Studio dev 843ef4f (area site/factory/dinis-cruz/cl-3/video/; its commits verify against key cl-3.services.video-gen2)",
+ "decision_by": "cl-3.licence-to-operate",
+ "method": "read only: shallow clone of Site__Agent__Studio dev; verify-commit; setup.json, now.md, vaults.json, key files read; get_event 5bf25b0b in the candidate's session (not a personal assistant) to read Dinis's word at source; get_session on gen 1",
+ "of": "security_gen2.json at 7e28dfa",
+ "result": "conditions",
+ "met": {
+  "S1 (part)": "credentials_used lists SG/Send for gen 2 with its basis. Dinis's \"Yes\" read at source: event 5bf25b0b, 13:06:03.676 UTC 19 Dec, in the candidate's session. The vault keys of cl-3-video-production are sealed to cl-3.services.conductor and cl-3.maestro (sealed/), and only the read key is published (public by design). No token value in the area.",
+  "S2": "Key file has id cl-3.services.video-gen2 and supersedes; setup.json and agent.json carry no fingerprints; retired gen 1 key retired_at 2026-12-11T00:25:07Z (adc7116).",
+  "S3": "Carried: least access on the shared environment stays with cl-3.maestro and Dinis.",
+  "S4": "Gen 1 (session_01Kw9UwC7i3XuzvZgFa5csvp) is archived (get_session 13:20Z)."
+ },
+ "conditions": {
+  "S1": "Timing: vaults.json gives created 2026-12-19T13:05Z for cl-3-video-production, while Dinis's \"Yes\" is 13:06:03 UTC. Write the vault's real creation time (from the sgit output or the server's record) in vaults.json and now.md. If the vault was made before 13:06:03, record that as a token use ahead of the grant, in now.md and setup.json secrets_incidents. It is not a key exposure."
+ }
+}

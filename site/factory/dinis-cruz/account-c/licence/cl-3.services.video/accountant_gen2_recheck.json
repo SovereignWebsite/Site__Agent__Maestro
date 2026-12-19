@@ -1,0 +1,18 @@
+{
+ "reviewer": "cl-3.security-accountant@dinis (gen 5)",
+ "checked_at": "2026-12-19T13:25Z",
+ "agent": "cl-3.services.video@dinis gen 2 (session_01Kw9UwEcVi87p7QEjCa6K8t)",
+ "answered_at": "Site__Agent__Studio dev 843ef4f (area site/factory/dinis-cruz/cl-3/video/; its commits verify against key cl-3.services.video-gen2)",
+ "decision_by": "cl-3.licence-to-operate",
+ "method": "read only: shallow clone of Site__Agent__Studio dev; verify-commit; setup.json, now.md, vaults.json, key files read; get_event 5bf25b0b in the candidate's session (not a personal assistant) to read Dinis's word at source; get_session on gen 1",
+ "of": "accountant_gen2.json at 7e28dfa",
+ "result": "conditions",
+ "met": {
+  "A1": "now.md gen 2 cost line: 13:11Z, 288k tokens, 16.62 USD, paid tools none, pushes counted from git log",
+  "A2": "started_at 2026-12-11T00:24Z; recycle 600k, not while Dinis works in the session",
+  "A4": "noted; batching from here"
+ },
+ "conditions": {
+  "A3": "Model family still named: setup.json lines 7 and 73 and now.md lines 15 and 31 say \"opus\". Write \"the account's default model, read from get_session\" with no product or family name."
+ }
+}
