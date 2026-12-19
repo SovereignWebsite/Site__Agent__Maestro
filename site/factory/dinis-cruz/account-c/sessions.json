@@ -202,6 +202,13 @@
    "started_at": "2026-12-06T12:47Z",
    "repositories": [],
    "status": "idle"
+  },
+  {
+   "title": "cl-3.send.conductor@dinis (gen 1)",
+   "id": "session_01Kw9UwC8a8NczDLUuLXa6ET",
+   "gen": 1,
+   "parent": "cl-3.maestro gen 13",
+   "status": "started 11:47 UTC 19 Dec by cl-3.maestro gen 13 on Dinis's words (event 58dac1bb); start prompt start-prompts/2026-12-19__cl-3.send.conductor-gen1.md"
   }
  ],
  "scheduled_tasks": [

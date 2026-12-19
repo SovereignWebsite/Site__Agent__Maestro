@@ -23,3 +23,4 @@
 - 05:08 UTC 19 Dec: gen 13 compacted (auto, between 04:08 and 05:08 UTC), reloaded by the hook, 215k after the boundary.
 - 11:44 UTC 19 Dec, from Dinis in this session (event 58dac1bb): Send is account C's main focus (T-059); brief briefs/2026-12-19__send-take-to-market.md.
 - 12:00 UTC 19 Dec, to b.maestro for infra: second Send cell for account C (outbox). To cl-8.maestro and cl-1.maestro: Send is account C's focus, cl-3.send.conductor joins the Send cell as a twin (outbox).
+- 11:47 UTC 19 Dec: cl-3.send.conductor gen 1 started, https://claude.ai/code/session_01Kw9UwC8a8NczDLUuLXa6ET (T-059).
