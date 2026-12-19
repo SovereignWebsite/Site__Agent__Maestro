@@ -39,3 +39,4 @@
 - 12:20 UTC 19 Dec: Dinis's 12:13 brief (via cl-3.services.conductor): public vault register and ChatGPT onboarding to cl-3.send.conductor; vault rule and leak-scan fix to cl-3.services.conductor. Recorded in now.md.
 - 12:25 UTC 19 Dec: back-end Send cell added to the infra ask (on cl-3.send.conductor's ask, Dinis's 12:13 words).
 - 13:08 UTC 19 Dec: Dinis (event 49e658c8, 13:05:34 UTC, cl-3.services.conductor's session, read at source): "yes, factory.c can create repositories for account C". Recorded against R14 for account C; cl-3.abp and cl-3.conductor told; b.maestro told in the infra ask.
+- 13:15 UTC 19 Dec, from cl-3.services.video gen 2: video production vault cl-3-video-production (a9z5o8mf) created on Dinis's yes in its session; read key in Studio vaults.json (6572943); vault key sealed to cl-3.maestro opens (size and shape only); held.json updated. For the public vault register (cl-3.send.conductor).

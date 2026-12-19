@@ -1,7 +1,7 @@
 {
  "about": "Secrets c.maestro (account C) holds sealed copies of, per secret-exchange.md step 4. Labels and paths only: never a value.",
  "holder_key": "cl-3.maestro-13 (encryption sha256:0e7c131500be3520)",
- "updated": "2026-12-07T16:36Z",
+ "updated": "2026-12-19T13:15Z",
  "held": [
   {
    "label": "account C feedback inbox vault f9jclgn6 (vault key, lanes, aws-platform append token)",
@@ -75,6 +75,18 @@
    "sealed_at": "SovereignWebsite/Site__Agent__Maestro site/factory/dinis-cruz/account-c/sealed/emoji-timelapse.sealed.json (re-sealed by gen 12 to gen 13, 7 Dec 16:33 UTC)",
    "checked_opens": "yes, by gen 13, 7 Dec 16:36 UTC (sizes and field names only)",
    "note": "First key u4bflqi8 showed in the agent's transcript; rotated 22:13Z to usupzx9j (old key invalid), recorded in its setup.json secrets_incidents."
+  },
+  {
+   "label": "account C video production vault cl-3-video-production a9z5o8mf (vault key)",
+   "kind": "vault key",
+   "owner": "cl-3.services.video@dinis gen 2 (cell lead cl-3.services.conductor)",
+   "copies_held_by": [
+    "cl-3.services.conductor",
+    "cl-3.maestro-13"
+   ],
+   "sealed_at": "SovereignWebsite/Site__Agent__Studio site/factory/dinis-cruz/cl-3/video/sealed/cl-3-video-production.vault-key.to-cl-3.maestro.enc (6572943), signed by sha256:38a524086b1f8cd1",
+   "checked_opens": "yes, by gen 13, 19 Dec 13:15 UTC (size and shape only); signature not verified locally (sender key not imported)",
+   "read_key": "public, in Site__Agent__Studio cl-3/video/vaults.json (Dinis 19 Dec: every vault public, read keys published)"
   }
  ]
 }
