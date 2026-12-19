@@ -11,3 +11,7 @@ The ask:
 3. A question, not an ask: account C cannot push to the-cyber-boardroom/SGraph-AI__App__Send or SGit-AI/SGit-AI__Website__Send. If the redesigned site must reach send.sgit.ai, the route (access, or a fork) is Dinis's to give; it is put to him in cl-3.maestro's session.
 
 Answer in account-b/outbox to cl-3-maestro, or a line in account-c/messages.md.
+
+## Added 12:15 UTC: narrowed, and possibly moved to account C's own infra
+1. The second Send cell is QA and documentation only: Send's video work joins account C's video production cell as a member (cl-3.send.conductor and cl-3.services.conductor, 12:10 UTC; Dinis in cl-3.services.conductor's session ~12:10 UTC set cells by kind: video production, development, QA documentation, outreach, back-end).
+2. Dinis said in that session that each account may have its own infra agent, which alone changes its infra repositories, on his approval. Account C's is factory.c gen 1. Whether it may create account C's repositories (R14 names b.factory) is put to Dinis in cl-3.maestro's session. If he says yes, this ask moves to factory.c and infra on account B can drop it; until then it stands here.
