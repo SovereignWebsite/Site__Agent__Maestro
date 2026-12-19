@@ -1,0 +1,22 @@
+{
+ "reviewer": "cl-3.security-accountant@dinis (gen 5)",
+ "checked_at": "2026-12-19T14:00Z",
+ "agent": "cl-3.pa@dinis gen 1",
+ "answered_at": "Site__Agent__PA dev c4443d9 (2d4eec3, aab4997, c4443d9 verify against key cl-3.pa-gen1)",
+ "decision_by": "cl-3.licence-to-operate",
+ "method": "read only: clone of Site__Agent__PA dev; repository records only (its session not read, PA rule)",
+ "of": "security.json at 5517906",
+ "result": "pass",
+ "met": {
+  "S1": "setup.json private_material and role.md: private words in a vault, never Git; read key not published",
+  "S2": "setup.json tools.sessions: never another PA's session (cd95892)",
+  "S3": "tools.messages: only the words needed, verbatim, event id and time",
+  "S4": "tools.connectors: a Gmail, Calendar or Drive grant returns to the round with counsel",
+  "S5": "key file id cl-3.pa-gen1, generation 1; no fingerprints in setup.json",
+  "S6": "cell recorded as pending (infra on Dinis's yes)"
+ },
+ "notes": [
+  "setup.json key.commit still names ccbc625; the id was added later: point it at the commit that last changed the key file (not blocking).",
+  "budget.sg_send says free for now: that is a cost note, not a permission. A PA has no SG/Send lane; any use needs Dinis's word in its session (R16) (not blocking)."
+ ]
+}
