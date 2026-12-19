@@ -1,0 +1,15 @@
+{
+ "reviewer": "cl-3.security-accountant@dinis (gen 5)",
+ "checked_at": "2026-12-19T13:35Z",
+ "agent": "cl-3.services.video@dinis gen 2",
+ "answered_at": "Site__Agent__Studio dev 8e2f2c5 (verifies against key cl-3.services.video-gen2)",
+ "decision_by": "cl-3.licence-to-operate",
+ "of": "accountant_gen2_recheck.json at 96751a3",
+ "result": "pass",
+ "met": {
+  "A3": "no model product or family name left in setup.json or now.md; \"the account's default model, read from get_session\"",
+  "A1": "met",
+  "A2": "met",
+  "A4": "met"
+ }
+}

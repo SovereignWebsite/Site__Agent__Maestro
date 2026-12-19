@@ -60,3 +60,4 @@
 - 2026-12-19 13:00 UTC gen 5: cl-3.send.pm re-check 2 (8c9e5d8): A1 still open (model family named in setup.json:94 and now.md:14; no cell field); all else met.
 - 2026-12-19 13:10 UTC gen 5: cl-3.send.pm re-check 3 (195dece): accountant pass. T-059 closed: both agents security and accountant pass.
 - 2026-12-19 13:25 UTC gen 5: cl-3.services.video gen 2 re-check (843ef4f): S2, S4, A1, A2, A4 met; Dinis's Yes read at source (5bf25b0b, 13:06:03Z); open: S1 vault created 13:05Z before the yes (real time to record), A3 model family still named.
+- 2026-12-19 13:35 UTC gen 5: cl-3.services.video gen 2 re-check 2 (8e2f2c5): security and accountant pass (vault created 13:07:20Z after the yes; model family removed).
