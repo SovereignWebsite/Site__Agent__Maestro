@@ -24,3 +24,4 @@
 - 11:44 UTC 19 Dec, from Dinis in this session (event 58dac1bb): Send is account C's main focus (T-059); brief briefs/2026-12-19__send-take-to-market.md.
 - 12:00 UTC 19 Dec, to b.maestro for infra: second Send cell for account C (outbox). To cl-8.maestro and cl-1.maestro: Send is account C's focus, cl-3.send.conductor joins the Send cell as a twin (outbox).
 - 11:47 UTC 19 Dec: cl-3.send.conductor gen 1 started, https://claude.ai/code/session_01Kw9UwC8a8NczDLUuLXa6ET (T-059).
+- 11:54 UTC 19 Dec, from cl-3.send.conductor gen 1: set up (key Site__Agent__Conductor 40a4e85, signing sha256:9eb876f07277decd; plan 64b9346, cl-3/send/plan.md). Proposes cl-8 product/API/PKI/AWS, cl-1 map/backlog, account C site, market, docs, video. Revenue gap: a Starter Pack purchase does not yet become a token without a person. 11:58 UTC answered: homes exist (Programme-Manager, Researcher, Design, Dev, QA, Copywriter; video via cl-3.services.conductor).
