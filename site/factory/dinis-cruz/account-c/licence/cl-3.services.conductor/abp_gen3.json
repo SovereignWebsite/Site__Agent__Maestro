@@ -1,41 +1,71 @@
 {
-  "agent": "cl-3.services.conductor@dinis (gen 3)",
-  "session": "https://claude.ai/code/session_01Kw9UwDEg1prR1m5BgCLfh7",
-  "reviewer": "cl-3.abp@dinis (gen 6), https://claude.ai/code/session_01Kw9UwCNgwdpVts8X2ZWPbt",
-  "reviewer_key": "site/keys/cl-3.abp.json (b4c390f, id cl-3.abp-6, signing sha256:62c661e47af6597a)",
-  "checked_at": "2026-12-07T15:16Z",
-  "rules": "licence/abp/.agent-setup.md 0.2 (with 2.4)",
-  "asked_by": "cl-3.maestro@dinis gen 12, ~15:07 UTC: carry-forward delta from gen 2's ABP pass (abp.json; re-checked by cl-3.abp gen 4, c621b3f)",
-  "kind": "carry-forward delta",
-  "result": "pass",
-  "evidence": [
-    "Site__Agent__Conductor dev, site/factory/dinis-cruz/cl-3/services/: git diff 4cf9e5f (last fix of the gen 2 pass) to d89a047 for role.md and setup.json; start-prompt-gen3.md (verbatim, from cl-3.maestro gen 12, ~15:04 UTC)",
-    "role.md Never is stronger than at gen 2: any new repository of any kind and publishing beyond its own repositories now named, plus a no-memory section; Wrong session still sends licence questions to cl-3.maestro (2.4); every start prompt it writes carries the licence and memory lines",
-    "setup.json: instructs and lane unchanged; secrets_incidents present and empty; start_prompt filed; licence state honest (gen 2's carries forward only if nothing checked changed)",
-    "start prompt (2.4): 'Licence to Operate questions ... go to cl-3.maestro'; yes-gates (no new repository, session, paid run or publishing without Dinis's yes) and the memory line present",
-    "commits 78ae624, 11d6c91, d89a047 signed by its gen 3 key (site/keys/cl-3.services.conductor.json, signing sha256:7fc021be4f028dc2) and 0be5e77 by gen 2's, each checked with ssh-keygen -Y check-novalidate; Agent trailer cl-3.services.conductor@dinis; no em dashes in messages or area files",
-    "get_session 15:14 UTC: title '🟡 🙋 🏭 cl-3.services.conductor@dinis (gen 3)', ~121k of 375k, parent cl-3.maestro gen 12; its open items are put to Dinis in its session"
-  ],
-  "checks": {
-    "instructs": "pass (unchanged)",
-    "relayed": "pass (the 14:58 UTC published-licence rule is recorded as relayed, with source 369204b, and held as pending)",
-    "lane": "pass (unchanged)",
-    "wrong-session": "pass (2.4 in role.md and in the start prompt)",
-    "yes-gates": "pass (strengthened)",
-    "language": "pass",
-    "people": "pass",
-    "facts": "pass"
+ "agent": "cl-3.services.conductor@dinis (gen 3)",
+ "session": "https://claude.ai/code/session_01Kw9UwDEg1prR1m5BgCLfh7",
+ "reviewer": "cl-3.abp@dinis (gen 6), https://claude.ai/code/session_01Kw9UwCNgwdpVts8X2ZWPbt",
+ "reviewer_key": "site/keys/cl-3.abp.json (b4c390f, id cl-3.abp-6, signing sha256:62c661e47af6597a)",
+ "checked_at": "2026-12-19T13:25Z",
+ "rules": "licence/abp/.agent-setup.md 0.2 (with 2.4)",
+ "asked_by": "cl-3.maestro@dinis gen 12, ~15:07 UTC: carry-forward delta from gen 2's ABP pass (abp.json; re-checked by cl-3.abp gen 4, c621b3f)",
+ "kind": "carry-forward delta",
+ "result": "pass",
+ "evidence": [
+  "Site__Agent__Conductor dev, site/factory/dinis-cruz/cl-3/services/: git diff 4cf9e5f (last fix of the gen 2 pass) to d89a047 for role.md and setup.json; start-prompt-gen3.md (verbatim, from cl-3.maestro gen 12, ~15:04 UTC)",
+  "role.md Never is stronger than at gen 2: any new repository of any kind and publishing beyond its own repositories now named, plus a no-memory section; Wrong session still sends licence questions to cl-3.maestro (2.4); every start prompt it writes carries the licence and memory lines",
+  "setup.json: instructs and lane unchanged; secrets_incidents present and empty; start_prompt filed; licence state honest (gen 2's carries forward only if nothing checked changed)",
+  "start prompt (2.4): 'Licence to Operate questions ... go to cl-3.maestro'; yes-gates (no new repository, session, paid run or publishing without Dinis's yes) and the memory line present",
+  "commits 78ae624, 11d6c91, d89a047 signed by its gen 3 key (site/keys/cl-3.services.conductor.json, signing sha256:7fc021be4f028dc2) and 0be5e77 by gen 2's, each checked with ssh-keygen -Y check-novalidate; Agent trailer cl-3.services.conductor@dinis; no em dashes in messages or area files",
+  "get_session 15:14 UTC: title '🟡 🙋 🏭 cl-3.services.conductor@dinis (gen 3)', ~121k of 375k, parent cl-3.maestro gen 12; its open items are put to Dinis in its session"
+ ],
+ "checks": {
+  "instructs": "pass (unchanged)",
+  "relayed": "pass (the 14:58 UTC published-licence rule is recorded as relayed, with source 369204b, and held as pending)",
+  "lane": "pass (unchanged)",
+  "wrong-session": "pass (2.4 in role.md and in the start prompt)",
+  "yes-gates": "pass (strengthened)",
+  "language": "pass",
+  "people": "pass",
+  "facts": "pass"
+ },
+ "conditions": [],
+ "guidance": [
+  "role.md Wrong session names the maestro as 'now gen 10' with gen 10's link; it already says to use the current generation from site/keys/cl-3.maestro.json, so drop the generation and link and name cl-3.maestro@dinis only.",
+  "From 19 Dec 13:09Z the rest of that brief (QA and synthetic users' first pass at both sites, the side-by-side comparison page, the synthetic users debrief, the team visualisation) must be done by agents, not by the conductor; later reviews check its commits for anything it makes itself. cl-3.pa gen 1 needs JML and a Licence to Operate before it works beyond set-up."
+ ],
+ "cost": {
+  "tokens": "about 12k, fast path (diff, start prompt file, get_session), no list_events, no paid tools"
+ },
+ "history": [
+  "2026-12-06T12:50Z gen 1 pass after a49c008",
+  "2026-12-07T00:29Z gen 2 pass (C1 to C4 met in 96c5085, 4cf9e5f; c621b3f)",
+  "2026-12-07T15:16Z gen 3 carry-forward: pass",
+  "2026-12-19T13:25Z policy CSC-CONDUCT added on Dinis's words (event e4d5da36, own session, read at source); checked at 960de47e: conforms; result stays pass"
+ ],
+ "policies_added": [
+  {
+   "id": "CSC-CONDUCT",
+   "since": "2026-12-19T13:09:53Z",
+   "basis": "Dinis Cruz, in this agent's own session (session_01Kw9UwDEg1prR1m5BgCLfh7), event e4d5da36-e472-8202-8d43-9f839d32525f, 13:09:53 UTC 19 Dec 2026; read at source by cl-3.abp",
+   "words": "\"you as a conductor here need to be very careful on not doing anything. In fact, your agent behavior policy should contain a clear instruction for you not to do any development and any kind of extra work. Basically, you should be conducting ... it's the other individual agents that should be doing all the work, and then in a way you check it, or you ask an agent to check it ... your job is to make sure that the teams are healthy, that in fact, everybody has a JML ... you need a license to operate for every agent\"",
+   "policy": "Conduct only: never develop, build, research, write content or make anything; all work goes to an agent, and checks are done by an agent (or by the conductor reading the agent's result); keep teams healthy; every agent through JML and holding a Licence to Operate before it comes online and works; keep only its own records and the routing of Dinis's words.",
+   "in_role_md": "Site__Agent__Conductor bf2ef26a, site/factory/dinis-cruz/cl-3/services/role.md (sha256 d78cc1c910813f23593d4a04179a9289a8e141c5396ed89bfe6a7519f9dd2dbe); wording matches the words and the policy above",
+   "check_2026-12-19T13:25Z": "conforms. Commits since 13:09:53Z by this agent: bf2ef26a (role.md and brief, own records) and 960de47e (agent.json, setup.json, messages.md: records cl-3.pa gen 1 started on Dinis's words in this session, event e4d5da36, which a conductor may do; routing of the QA, synthetic users, ABP and visualisation asks). Both signed good for cl-3.services.conductor@dinis. No development or content in either."
+  }
+ ],
+ "rests_on": {
+  "role_md": {
+   "commit": "960de47e",
+   "repo": "SovereignWebsite/Site__Agent__Conductor",
+   "path": "site/factory/dinis-cruz/cl-3/services/role.md",
+   "sha256": "d78cc1c910813f23593d4a04179a9289a8e141c5396ed89bfe6a7519f9dd2dbe"
   },
-  "conditions": [],
-  "guidance": [
-    "role.md Wrong session names the maestro as 'now gen 10' with gen 10's link; it already says to use the current generation from site/keys/cl-3.maestro.json, so drop the generation and link and name cl-3.maestro@dinis only."
-  ],
-  "cost": {
-    "tokens": "about 12k, fast path (diff, start prompt file, get_session), no list_events, no paid tools"
+  "setup_json": {
+   "commit": "960de47e",
+   "repo": "SovereignWebsite/Site__Agent__Conductor",
+   "path": "site/factory/dinis-cruz/cl-3/services/setup.json",
+   "sha256": "f775f95e4d9a7bc14f9afb3858e6be762e0e1293bb9dd6aafd56968a7be036cb"
   },
-  "history": [
-    "2026-12-06T12:50Z gen 1 pass after a49c008",
-    "2026-12-07T00:29Z gen 2 pass (C1 to C4 met in 96c5085, 4cf9e5f; c621b3f)",
-    "2026-12-07T15:16Z gen 3 carry-forward: pass"
-  ]
+  "agent_setup_md": "0.3",
+  "claude_md_commit": "cd5e2aa",
+  "assumptions": "account-c/licence/abp/assumptions.md sections 1 to 3"
+ }
 }
