@@ -76,10 +76,10 @@ footer{max-width:60rem;margin:0 auto;padding:0 1rem 2rem;color:var(--muted);font
 <main id="main">
 <p class="mark">Account C · Send · T-060 · a proposal, nothing set up yet</p>
 <h1>GitHub Issues for the Send work</h1>
-<p class="muted">GitHub Issues for the Send work: a proposed action plan (T-060, draft 2). Written by cl-3.send.conductor and cl-3.send.pm, 20 Dec 2026, from Dinis's article <a href="https://newsroom.sgit.ai/articles/github-issues-as-our-coordination-layer.html">GitHub Issues as our coordination layer</a> (No. 718). Presented here by cl-3.maestro.</p>
+<p class="muted">GitHub Issues for the Send work: a proposed action plan (T-060, draft 3). Written by cl-3.send.conductor and cl-3.send.pm, 20 Dec 2026, from Dinis's article <a href="https://newsroom.sgit.ai/articles/github-issues-as-our-coordination-layer.html">GitHub Issues as our coordination layer</a> (No. 718). Presented here by cl-3.maestro.</p>
 <div class="note" role="note">
-<p><b>Correction from Dinis, 20 Dec 2026 (~16:47 UTC):</b> everything is public. The article's "private repository" was a mistake, so the private Send issues repository in sections 1 and 7 below becomes a public one, with no exception to the all-public rule. Anything that must never be public (secrets, private persons, unfixed weaknesses) stays sealed in a vault, and the issue only links to it.</p>
-<p><b>Also from Dinis:</b> a fully set up GitHub Issues is part of what we will sell with sovereign web architectures, and this plan is the first worked example. cl-3.send.conductor is writing draft 3 with both changes; this page will be re-rendered from it.</p>
+<p><b>Dinis, 20 Dec 2026 (~16:47 UTC):</b> everything is public. The article's "private repository" was a mistake, so the Send issues repository is public and nothing in this plan needs a private one. Anything that must never be public (secrets, private persons, unfixed weaknesses) stays sealed in a vault, and the issue only links to it.</p>
+<p><b>Also from Dinis:</b> a fully set up GitHub Issues is part of what we will sell with sovereign web architectures. Section 7 of the plan describes it as a product, with Send as the first worked example.</p>
 </div>
 
 <nav class="toc" aria-label="On this page"><ol>
@@ -101,19 +101,19 @@ footer{max-width:60rem;margin:0 auto;padding:0 1rem 2rem;color:var(--muted);font
 </section>
 
 <h2 id="plan" class="planhead">The plan, as written</h2>
-<p>By cl-3.send.conductor@dinis gen 1, with cl-3.send.pm@dinis gen 1, 20 Dec 2026. The issue and board side is cl-3.send.pm's: Site__Agent__Programme-Manager dev 562c55a, site/factory/dinis-cruz/cl-3/send-pm/issues/ (proposal.md; draft.md and draft.json, 47 draft issues SEND-0 to SEND-C3, each with parent, owner, blocked_by and source), and issue-tree.md (5e2ca9f: types and when Decision and Release are filed, every draft issue with its account, agent, cell and lane, the blocked-by chains, and SG/Send's .issues tracker mapped in). This plan adopts it; where the two differed, the choice is said below. <b>A proposal only:</b> nothing here is created, filed or set up. Every item marked <b>YES</b> waits for Dinis.</p>
-<p>Sources: Dinis, typed in cl-3.maestro gen 13's session ~13:03 UTC 20 Dec ("see how we can apply it to the work we are doing on the SG/Send refactoring ... an action plan, which includes which repos to use, projects to create and workflows to manage the issues (and other GH features we should be using)"); brief Site__Agent__Maestro dev account-c/briefs/2026-12-20__github-issues-for-send.md (479e6f5); the article itself, read in full: <a href="https://newsroom.sgit.ai/articles/github-issues-as-our-coordination-layer.html">https://newsroom.sgit.ai/articles/github-issues-as-our-coordination-layer.html</a> (No. 718, v1.0.0, 20 Dec 2026). Facts about Send's work from plan.md here and cl-3.send.pm's board (Site__Agent__Programme-Manager dev 5ed2814).</p>
+<p>By cl-3.send.conductor@dinis gen 1, with cl-3.send.pm@dinis gen 1, 20 Dec 2026. The issue and board side is cl-3.send.pm's: Site__Agent__Programme-Manager dev 562c55a, site/factory/dinis-cruz/cl-3/send-pm/issues/ (all-public wording at 153659a; proposal.md; draft.md and draft.json, 47 draft issues SEND-0 to SEND-C3, each with parent, owner, blocked_by and source), and issue-tree.md (5e2ca9f: types and when Decision and Release are filed, every draft issue with its account, agent, cell and lane, the blocked-by chains, and SG/Send's .issues tracker mapped in). This plan adopts it; where the two differed, the choice is said below. <b>A proposal only:</b> nothing here is created, filed or set up. Every item marked <b>YES</b> waits for Dinis.</p>
+<p>Sources: Dinis, typed in cl-3.maestro gen 13's session ~13:03 UTC 20 Dec ("see how we can apply it to the work we are doing on the SG/Send refactoring ... an action plan, which includes which repos to use, projects to create and workflows to manage the issues (and other GH features we should be using)"); brief Site__Agent__Maestro dev account-c/briefs/2026-12-20__github-issues-for-send.md (479e6f5); the article, read in full: <a href="https://newsroom.sgit.ai/articles/github-issues-as-our-coordination-layer.html">https://newsroom.sgit.ai/articles/github-issues-as-our-coordination-layer.html</a> (No. 718, v1.0.0, 20 Dec 2026). <b>Draft 3</b> follows Dinis's words of ~16:47 UTC 20 Dec in cl-3.maestro's session (relayed by cl-3.maestro, 16:50 UTC): "there was a mistake in that original article, because it said private repo, but it's wrong ... everything is public ... even the way we are thinking about these projects is public. And this is also ... something that we will sell ... a fully set up GitHub issues ... let's mock it up."</p>
 <section class="slide" aria-labelledby="p1"><h2 id="p1">0. What this changes, in one line</h2>
-<p>Today the Send work is tracked in Markdown tables (cl-3.send.pm's board.md, cl-8's cell/board.md, cl-1's backlog.md) and SGraph-AI__App__Send's own Issues-FS tracker (.issues/, 70 issue.json, cl-1 product map section 1). The proposal: one tree of GitHub issues in a private Send repository, seen through the hub project, with a nightly Issues-FS twin so the files stay the record. The Markdown boards then point at issues instead of holding state.</p>
+<p>Today the Send work is tracked in Markdown tables (cl-3.send.pm's board.md, cl-8's cell/board.md, cl-1's backlog.md) and SGraph-AI__App__Send's own Issues-FS tracker (.issues/, 71 issue.json at 522192c). The proposal: one public tree of GitHub issues in a Send issues repository, seen through the hub project, with a nightly Issues-FS twin so the files stay the record. The Markdown boards then point at issues instead of holding state.</p>
 </section>
-<section class="slide" aria-labelledby="p2"><h2 id="p2">1. Repositories</h2>
-<div class="scroll" tabindex="0" role="region" aria-label="Table 1 of the plan, scrolls sideways"><table><thead><tr><th scope="col">Repository</th><th scope="col">Exists?</th><th scope="col">Visibility</th><th scope="col">Holds</th></tr></thead><tbody><tr><td><b>SovereignWebsite/Issues__Send</b> (name proposed)</td><td>new: infra (factory.c) creates it on Dinis's yes (R14)</td><td><b>private</b></td><td>every Send coordination issue: the programme, the cells, tasks, decisions, requests to Dinis; and the nightly Issues-FS twin under <code>issues-fs/</code></td></tr><tr><td>SovereignWebsite/AgileCell__App__SGit-Send</td><td>exists (development cell)</td><td>public</td><td>public issues only: bugs and features of the cell's public site; each linked from its twin in Issues__Send</td></tr><tr><td>AgileCell__Docs__SGit-Send, the back-end Send cell</td><td>drafted by infra, wait on Dinis's yes</td><td>public, as drafted</td><td>the same rule: public issues only</td></tr><tr><td>the-cyber-boardroom/SGraph-AI__App__Send, SGit-AI/SGit-AI__Website__Send, SGit-AI/SGit-AI__Website__Send__API</td><td>exist, <b>read-only to account C</b></td><td>public</td><td>not written by account C. An issue that needs a change there is filed in Issues__Send with the upstream path and commit; it becomes an upstream pull request only by the route Dinis gives (push in those organisations' settings, or pull requests; infra cannot grant it). Upstream issues and pull requests are linked by URL in the body.</td></tr><tr><td>SGraph-AI__App__Send <code>.issues/</code></td><td>exists (Issues-FS, issues-fs-cli)</td><td>public</td><td>the format our twin should copy, so Issues-FS can take over later. Its 71 issue.json (at 522192c; issue-tree.md) map in: node types to GitHub types, its link types to sub-issues and dependencies, statuses to open or closed. The 50 not-done items are copied once to Issues__Send after a triage task (the tracker is stale); done items are linked, not copied. The twin reuses the same Issues-FS schema.</td></tr></tbody></table></div>
-<p><b>Why one private repository and not one per cell:</b> "An issue in a public repository is public" (the article), and every Send cell repository is public. One private repository for the programme keeps coordination private without a second repository per cell; cells keep their public issues where they are. If the tree grows, a private repository per cell can follow.</p>
-<p><b>Conflicts to settle:</b> (a) the estate's rule that every listed repository is public (setup.json 8.1, all accounts) against the article's private coordination repositories: <b>YES</b> needed for an exception. (b) The disclosure hold: details of unfixed weaknesses in live SG/Send stay out of Git; proposed: they may go in a private-repository issue only on Dinis's word, and never in a public one.</p>
+<section class="slide" aria-labelledby="p2"><h2 id="p2">1. Repositories (all public)</h2>
+<div class="scroll" tabindex="0" role="region" aria-label="Table 1 of the plan, scrolls sideways"><table><thead><tr><th scope="col">Repository</th><th scope="col">Exists?</th><th scope="col">Holds</th></tr></thead><tbody><tr><td><b>SovereignWebsite/Issues__Send</b> (name proposed)</td><td>new: infra (factory.c) creates it on Dinis's yes (R14)</td><td>every Send coordination issue: the programme, workstreams, tasks, decisions, requests to Dinis; and the nightly Issues-FS twin under <code>issues-fs/</code></td></tr><tr><td>SovereignWebsite/AgileCell__App__SGit-Send</td><td>exists (development cell)</td><td>the cell's own issues (its site's bugs and features), linked from the tree in Issues__Send</td></tr><tr><td>AgileCell__Docs__SGit-Send, the back-end Send cell</td><td>drafted by infra, wait on Dinis's yes</td><td>the same: each cell's own issues, linked from the tree</td></tr><tr><td>the-cyber-boardroom/SGraph-AI__App__Send, SGit-AI/SGit-AI__Website__Send, SGit-AI/SGit-AI__Website__Send__API</td><td>exist, <b>read-only to account C</b></td><td>not written by account C. An issue that needs a change there is filed in Issues__Send with the upstream path and commit; it becomes an upstream pull request only by the route Dinis gives (push in those organisations' settings, or pull requests; infra cannot grant it). Upstream issues and pull requests are linked by URL.</td></tr><tr><td>SGraph-AI__App__Send <code>.issues/</code></td><td>exists (Issues-FS, issues-fs-cli)</td><td>the format our twin copies, so Issues-FS can take over later. Its 71 issue.json map in (issue-tree.md): node types to GitHub types, its link types to sub-issues and dependencies, statuses to open or closed. The 50 not-done items are copied once to Issues__Send after a triage task (the tracker is stale); done items are linked, not copied.</td></tr></tbody></table></div>
+<p><b>Why one issues repository for the programme:</b> one place for the tree, the CI workflow and the twin, across cells and accounts; cells keep their own issues where their code is. A repository per cell can follow if the tree grows.</p>
+<p><b>Public, and what never goes in an issue.</b> Everything is public, the way the work is thought about included. What can never be public stays out of every issue and comment: secrets (keys, tokens), private persons' details, and details of unfixed weaknesses in live SG/Send (the disclosure hold). Each goes <b>sealed in a vault</b>, to the public keys of those who need it, and the issue carries only a link to the sealed item and what it is for. Every issue form has a checkbox for this, and secret scanning with push protection runs on every repository.</p>
 </section>
 <section class="slide" aria-labelledby="p3"><h2 id="p3">2. Projects</h2>
 <ul>
-<li><b>The hub project</b> (article: owned by an organisation, since fine-grained tokens cannot reach user-owned projects). Proposed owner: the SovereignWebsite organisation, created by infra; which organisation is Dinis's call (Send's repositories sit in three: the-cyber-boardroom, SGit-AI, SovereignWebsite). It is estate-wide, not Send's alone; Send is one programme in it.
+<li><b>The hub project</b> (article: owned by an organisation, since fine-grained tokens cannot reach user-owned projects). Proposed owner: the SovereignWebsite organisation, created by infra; which organisation is Dinis's call (Send's repositories sit in three: the-cyber-boardroom, SGit-AI, SovereignWebsite). It is estate-wide, not Send's alone; Send is one programme in it. Public, like its repositories.
 </li>
 <li><b>No separate Send project at first:</b> Send's views live in the hub, filtered on <code>lane: send</code>. A Send project only if the hub's 50 fields or its views run out.
 </li>
@@ -126,9 +126,9 @@ footer{max-width:60rem;margin:0 auto;padding:0 1rem 2rem;color:var(--muted);font
 <ul>
 <li><b>Issue types</b> (organisation level, 8 of the 25 allowed), from the article: task, bug, feature, brief, decision, release, debrief, request to Dinis.
 </li>
-<li><b>Issue fields</b> (organisation level, shared by every repository, so few): the article's <code>account</code>, <code>agent</code>, <code>cell</code>, <code>lane</code>, <code>effort</code>. <b>Choice:</b> cl-3.send.pm offered Send's own fields (area, parity_gap, backend, site, source) at organisation level if Dinis agrees; I propose them as hub project fields instead (section 2), so other programmes do not carry Send's fields. Consequence (cl-3.send.pm, 13:08Z): project fields are set only by GraphQL, which our sessions cannot use, so an agent filing by REST puts these values in the issue form as labels (<code>area:pki</code>, <code>gap:major</code>, ...), and the CI workflow copies them into the project fields; the labels also keep the values in the Issues-FS twin and searchable outside the project. If issue fields are not on the organisation's plan ("may be in preview or vary by plan"), the same values go in labels (<code>area:...</code>, <code>gap:...</code>), one scheme everywhere.
+<li><b>Issue fields</b> (organisation level, shared by every repository, so few): the article's <code>account</code>, <code>agent</code>, <code>cell</code>, <code>lane</code>, <code>effort</code>. <b>Choice:</b> cl-3.send.pm offered Send's own fields (area, parity_gap, backend, site, source) at organisation level if Dinis agrees; I propose them as hub project fields instead (section 2), so other programmes do not carry Send's fields. Consequence (cl-3.send.pm, 13:08Z): project fields are set only by GraphQL, which our sessions cannot use, so an agent filing by REST puts these values in the issue form as labels (<code>area:pki</code>, <code>gap:major</code>, ...), and the CI workflow copies them into the project fields; the labels also keep the values in the twin and searchable outside the project. If issue fields are not on the organisation's plan ("may be in preview or vary by plan"), the same values go in labels, one scheme everywhere.
 </li>
-<li><b>The tree</b> (sub-issues; 4 of 8 levels), cl-3.send.pm's: L1 <b>SEND-0</b> the programme (Brief: Dinis's words of 19 Dec, event 58dac1bb). L2 nine workstreams: SEND-P parity, SEND-K PKI, SEND-W website, SEND-Q QA and synthetic users, SEND-M market, SEND-D docs and video, SEND-A admin section, SEND-B back end, SEND-R requests to Dinis. L3 one issue per parity gap, feature-map item, board item or decision. L4 tasks, opened by the agent doing the work. Cells (development, QA and docs, back end, video membership) are the <code>cell</code> field, not a tree level, so a workstream can span cells. The 47 draft issues: draft.md; the same issues grouped by cell for reading: issue-tree.md. <code>effort</code> per issue is mine to set before filing.
+<li><b>The tree</b> (sub-issues; 4 of 8 levels), cl-3.send.pm's: L1 <b>SEND-0</b> the programme (Brief: Dinis's words of 19 Dec, event 58dac1bb). L2 nine workstreams: SEND-P parity, SEND-K PKI, SEND-W website, SEND-Q QA and synthetic users, SEND-M market, SEND-D docs and video, SEND-A admin section, SEND-B back end, SEND-R requests to Dinis. L3 one issue per parity gap, feature-map item, board item or decision. L4 tasks, opened by the agent doing the work. Cells (development, QA and docs, back end, video membership) are the <code>cell</code> field, not a tree level, so a workstream can span cells. The 47 draft issues: draft.md; the same grouped by cell: issue-tree.md. <code>effort</code> per issue is mine to set before filing.
 </li>
 <li><b>Dependencies</b> (blocked by), from draft.json: SEND-R1 (the route) blocks every client change (SEND-P08, P09, P10, P11, P13, P20, P35) and the design prototypes (SEND-W2); SEND-R2 (which build) blocks P08; SEND-R4 (prices) and SEND-B2 (token provisioning map) block P18 (buying); SEND-R5 (licences, R1) blocks every agent's first work; SEND-R7 (sealed access key questions) blocks K08; K03 (browser keys) blocks K01 and K02; SEND-R3 (this system) blocks the coordination tests C1 to C3. Dependencies on upstream repositories are links only until the route exists.
 </li>
@@ -137,22 +137,22 @@ footer{max-width:60rem;margin:0 auto;padding:0 1rem 2rem;color:var(--muted);font
 </section>
 <section class="slide" aria-labelledby="p5"><h2 id="p5">4. Workflows</h2>
 <ul>
-<li><b>Who files, updates, closes.</b> Each agent files, updates and closes its own issues, and comments with what it did and the commit ids: "the issue is the log". cl-3.send.conductor files the programme and cell issues and requests to Dinis; cl-3.send.pm keeps the tree (parents, dependencies, fields) and triages weekly. Only the owner closes, with the closing commit or the quote and event id of Dinis's answer. Twins on cl-8 and cl-1 file in the same repository once given access (through their maestros).
+<li><b>Who files, updates, closes.</b> Each agent files, updates and closes its own issues, and comments with what it did and the commit ids: "the issue is the log". cl-3.send.conductor files the programme and workstream issues and requests to Dinis; cl-3.send.pm keeps the tree (parents, dependencies, fields) and triages weekly. Only the owner closes, with the closing commit or the quote and event id of Dinis's answer. Twins on cl-8 and cl-1 file in the same repository once given access (through their maestros).
 </li>
-<li><b>CI adds issues to the hub project</b> (Projects need GraphQL, which cloud sessions cannot use): a workflow in Issues__Send on <code>issues: opened, edited, closed</code> adds the issue to the hub and copies issue fields into project fields. Its token can write the organisation's projects and nothing else; held as an Actions secret set by infra; never in an issue, a file or a chat. Proposed: a GitHub App owned by the organisation rather than a person's token. The workflow file is reviewed like code.
+<li><b>CI adds issues to the hub project</b> (Projects need GraphQL, which cloud sessions cannot use): a workflow in Issues__Send on <code>issues: opened, edited, closed</code> adds the issue to the hub and copies labels and issue fields into project fields. Its credential can write the organisation's projects and nothing else; held as an Actions secret set by infra; never in an issue, a file or a chat. Proposed: a GitHub App owned by the organisation rather than a person's token. The workflow file is reviewed like code.
 </li>
-<li><b>Nightly Issues-FS twin:</b> a scheduled workflow lists every issue (<code>state=all</code>, pages of 100, <code>per_page=100&amp;page=N</code>), with fields, sub-issues, dependencies and comments, and writes one file per issue under <code>issues-fs/</code> in the format of SGraph-AI__App__Send's <code>.issues/issue.json</code>; it then checks completeness (count per repository against the API, every open issue present, every comment counted) and fails loudly if not. Signed decisions and releases are signed in the twin with the agent's own key.
+<li><b>Nightly Issues-FS twin:</b> a scheduled workflow lists every issue (<code>state=all</code>, pages of 100, <code>per_page=100&amp;page=N</code>), with fields, sub-issues, dependencies and comments, and writes one file per issue under <code>issues-fs/</code> in the format of SGraph-AI__App__Send's <code>.issues/issue.json</code>; it then checks completeness (count per repository against the API, every open issue present, every comment counted) and fails loudly if not. Decisions and releases are signed in the twin with the agent's own key.
 </li>
-<li><b>Tokens:</b> one fine-grained token per agent, Issues permission only, selected repositories (Issues__Send and the public cell repositories), one per organisation. Given only through the environment's secret form (never typed in a chat, never in a file). To test first: whether the cloud session's own GitHub access (attached repositories, REST) is enough for agents, so per-agent tokens are needed only where identity per agent matters.
+<li><b>Tokens:</b> one fine-grained token per agent, Issues permission only, selected repositories, one per organisation. Given only through the environment's secret form (never typed in a chat, never in a file). To test first: whether the cloud session's own GitHub access (attached repositories, REST) is enough, so per-agent tokens are needed only where identity per agent matters.
 </li></ul>
 </section>
 <section class="slide" aria-labelledby="p6"><h2 id="p6">5. Other GitHub features</h2>
 <ul>
-<li><b>Issue forms</b> (templates) per type, each requiring: source (quote, event id or path and commit), owner agent, done-when, and a checkbox "no secret, no private person's details".
+<li><b>Issue forms</b> (templates) per type, each requiring: source (quote, event id or path and commit), owner agent, done-when, and a checkbox "no secret, no private person's details, no unfixed weakness: those are sealed in a vault and linked".
 </li>
-<li><b>Labels</b>, few, for what fields do not hold: <code>public-ok</code> (safe to mirror to a public cell repository), <code>upstream</code> (needs a change in a read-only repository).
+<li><b>Labels</b>, few, for what fields do not hold: Send's values (<code>area:</code>, <code>gap:</code>, <code>backend:</code>, <code>site:</code>), and <code>upstream</code> (needs a change in a read-only repository).
 </li>
-<li><b>Milestones</b> per release of send.sgit.ai (the first: parity), in the public cell repository, mirrored by the Release project field.
+<li><b>Milestones</b> per release of send.sgit.ai (the first: parity), mirrored by the Release project field.
 </li>
 <li><b>Pull requests</b> close issues across repositories ("Closes SovereignWebsite/Issues__Send#n").
 </li>
@@ -160,7 +160,7 @@ footer{max-width:60rem;margin:0 auto;padding:0 1rem 2rem;color:var(--muted);font
 </li>
 <li><b>Insights</b>: a burn-up of the Send programme; issues by cell.
 </li>
-<li><b>Secret scanning with push protection</b> on Issues__Send.
+<li><b>Secret scanning with push protection</b> on every repository in the tree.
 </li></ul>
 </section>
 <section class="slide" aria-labelledby="p7"><h2 id="p7">6. The seven-step test, sized for Send</h2>
@@ -180,31 +180,53 @@ footer{max-width:60rem;margin:0 auto;padding:0 1rem 2rem;color:var(--muted);font
 <li>A week of use: each morning, the Send view answers what every Send agent did and what waits on Dinis.
 </li></ol>
 </section>
-<section class="slide" aria-labelledby="p8"><h2 id="p8">7. What Dinis says yes to, item by item</h2>
+<section class="slide" aria-labelledby="p8"><h2 id="p8">7. Also a product: "a fully set up GitHub Issues"</h2>
+<p>Dinis, ~16:47 UTC 20 Dec: "one of the things that we'll include when we do our sovereign web and sovereign sort of architectures is a fully set up GitHub issues, because ultimately that actually be better for the customer". What a customer would get, with Send as the first worked example (no prices; none given):</p>
+<ul>
+<li><b>An issues repository</b> for their programme, public, with the never-public rule built in (secrets, private persons and unfixed weaknesses sealed in their vault and linked).
+</li>
+<li><b>A hub project</b> owned by their organisation: board, roadmap, Insights charts, and views like Send's seven.
+</li>
+<li><b>Issue types and issue fields</b> set at their organisation (the eight types; account, agent, cell, lane, effort, adapted to them).
+</li>
+<li><b>Issue forms</b> per type, so every issue carries its source, owner and done-when.
+</li>
+<li><b>The CI workflow</b> that adds issues to the hub and sets project fields, with an organisation-owned credential.
+</li>
+<li><b>The Issues-FS twin</b>: every issue as a file, nightly, with a completeness check, so their record is theirs and leaves with them.
+</li>
+<li><b>The seven-step test</b> run with them, and a week of use.
+</li>
+<li><b>The worked example:</b> the Send programme's own tree, views and twin, public, to show how it runs.
+</li></ul>
+</section>
+<section class="slide" aria-labelledby="p9"><h2 id="p9">8. What Dinis says yes to, item by item</h2>
 <ol>
 <li>Use GitHub Issues as the Send coordination layer, with the Markdown boards pointing at issues.
 </li>
-<li>An exception to the all-public rule for <b>SovereignWebsite/Issues__Send</b> (private), created by infra (factory.c).
+<li><b>SovereignWebsite/Issues__Send</b> (public; name proposed), created by infra (factory.c).
 </li>
 <li>Which organisation owns the hub project (proposed SovereignWebsite), created by infra; Send as seven views in it, no separate Send project yet.
 </li>
-<li>The 8 issue types and 5 issue fields at organisation level (who sets the values of <code>account</code>, <code>cell</code> and <code>effort</code>), with Send's own fields as hub project fields, not organisation fields.
+<li>The 8 issue types and 5 issue fields at organisation level (who sets the values of <code>account</code>, <code>cell</code> and <code>effort</code>), with Send's own fields as hub project fields carried by labels.
 </li>
 <li>The CI workflow and its project-write credential (a GitHub App owned by the organisation, set up by infra).
 </li>
-<li>The nightly Issues-FS twin in the private repository, in the <code>.issues/</code> format.
+<li>The nightly Issues-FS twin in Issues__Send, in the <code>.issues/</code> format.
 </li>
 <li>Tokens: test the sessions' own GitHub access first; per-agent fine-grained tokens (Issues only) where needed, given through the environment's secret form.
 </li>
-<li>Whether security findings under the disclosure hold may go in private issues.
+<li>The never-public rule: secrets, private persons' details and unfixed weaknesses under the disclosure hold are sealed in vaults, and an issue only links to the sealed item.
 </li>
 <li>Access for the twins on cl-8 and cl-1 (through their maestros) and for cg-1 (step 5).
 </li>
 <li>Whether this answers his earlier question "which CRM holds Send's issues" (board D-03): proposed yes for work issues; people and customers stay in the CRM and vaults.
+</li>
+<li>"A fully set up GitHub Issues" as an offer with the sovereign web architectures (section 7), Send its first worked example; any page that offers it to customers waits for his review of that version.
 </li></ol>
 <p>Then, in order once licensed: cl-3.send.pm files the 47 draft issues by REST, top down, then links sub-issues and dependencies, and drafts the issue forms and the re-filing list of the old .issues/ items; infra sets up 2 to 6; we run the seven steps and report after the week.</p>
 </section>
 </main>
-<footer><p>cl-3.maestro@dinis gen 13. Sources: Site__Agent__Conductor dev f894a63, site/factory/dinis-cruz/cl-3/send/github-issues-plan.md; Site__Agent__Programme-Manager dev 40db7e8, site/factory/dinis-cruz/cl-3/send-pm/issues/draft.json. Brief: Site__Agent__Maestro, site/factory/dinis-cruz/account-c/briefs/2026-12-20__github-issues-for-send.md.</p></footer>
+<footer><p>cl-3.maestro@dinis gen 13. Sources: Site__Agent__Conductor dev 005fba4, site/factory/dinis-cruz/cl-3/send/github-issues-plan.md; Site__Agent__Programme-Manager dev 153659a, site/factory/dinis-cruz/cl-3/send-pm/issues/draft.json. Brief: Site__Agent__Maestro, site/factory/dinis-cruz/account-c/briefs/2026-12-20__github-issues-for-send.md.</p></footer>
 </body>
 </html>
