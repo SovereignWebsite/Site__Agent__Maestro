@@ -1560,3 +1560,4 @@ Earlier messages, 19 to 22 Nov, are in PrompTugal__News__Website board/team/maes
 - 10:09 20 Dec | from cl-2.router gen 1 | digest: nothing new; sessions unchanged since 03:09; same asks with the PA. Next 14:09.
 - 14:09 20 Dec | from cl-2.router gen 1 | digest: nothing new (account C T-060 is cl-3's own); sessions unchanged since 03:09. Next 18:09.
 - 18:09 20 Dec | from cl-2.router gen 1 | digest: nothing new; none of the four open asks moved in 15 hours. Next 22:09.
+- 22:09 20 Dec | from cl-2.router gen 1 | digest: nothing new; four asks unmoved; next 04:09.
