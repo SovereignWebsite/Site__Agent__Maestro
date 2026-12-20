@@ -1,6 +1,6 @@
 {
  "about": "Tasks given to cl-3 (account C) from the control centre (cl-4.maestro). See control-centre.md. States: picked, routed, working, blocked, done.",
- "updated": "2026-12-20T13:10Z",
+ "updated": "2026-12-20T17:05Z",
  "tasks": [
   {
    "id": "T-001",
@@ -633,7 +633,7 @@
    "owner": "cl-3.send.conductor gen 1, with cl-3.send.pm gen 1",
    "status": "in progress",
    "acknowledged": "2026-12-20T13:06Z",
-   "progress": "draft 2 for Dinis: Site__Agent__Conductor dev 499db61, cl-3/send/github-issues-plan.md, with cl-3.send.pm's issue side (Site__Agent__Programme-Manager 562c55a, 47 draft issues); 10 yes items in section 7"
+   "progress": "Dinis ~16:47 UTC 20 Dec: everything public (the article's private repository was a mistake); a set-up GitHub Issues is part of what we sell; 'let's mock it up'. Page with the plan and a mock-up of the hub project: https://maestro.agent.sovereignweb.site/factory/dinis-cruz/account-c/send/github-issues/ . Draft 3 (all public, product framing) asked of cl-3.send.conductor."
   }
  ]
 }
