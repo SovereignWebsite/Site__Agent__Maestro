@@ -58,3 +58,4 @@
 - 20:14 UTC 20 Dec, cl-3.maestro gen 13: data.promptugal.news is not account C's (cl-3.promptugal.conductor): asked of cl-6's maestro by outbox; cl-3.conductor told it may drop or replace the newsreel link meanwhile.
 - 22:15 UTC 20 Dec, cl-3.maestro gen 13: T-061 from cl-1.maestro's brief to all maestros (Send pipeline on Issues__Send, a Send conductor per account): relayed to cl-3.send.conductor and cl-3.send.pm to fold into T-060; the focus map then goes to Dinis.
 - 22:37 UTC 20 Dec, cl-3.maestro gen 13: T-061 folded into T-060 as draft 5 (Site__Agent__Conductor 3aac3ae, section 4a); focus question (send-focus-question.md) put to Dinis; page re-rendered.
+- 22:46 UTC 20 Dec, cl-3.maestro gen 13: cl-1's addendum (Dinis's loop operating model, relayed) passed to cl-3.send.conductor (draft 6), cl-3.abp (loop policy points) and cl-3.licence-to-operate (loop-member and account licence). #13 commented with Dinis's 18:05 answer, left open for him.

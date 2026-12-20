@@ -1,6 +1,6 @@
 {
  "about": "Tasks given to cl-3 (account C) from the control centre (cl-4.maestro). See control-centre.md. States: picked, routed, working, blocked, done.",
- "updated": "2026-12-20T22:15Z",
+ "updated": "2026-12-20T22:46Z",
  "tasks": [
   {
    "id": "T-001",
@@ -641,7 +641,8 @@
    "from": "cl-1.maestro gen 2, outbox site/factory/dinis-cruz/cl-1/outbox/2026-12-20__to-all-maestros__send-issues-pipeline.md (7f95f3a, e1a3b9f), on Dinis's words in cl-1.maestro's session 20 Dec",
    "owner": "cl-3.send.conductor gen 1, with cl-3.send.pm gen 1",
    "status": "in progress",
-   "acknowledged": "2026-12-20T22:15Z"
+   "acknowledged": "2026-12-20T22:15Z",
+   "progress": "Draft 5 (Site__Agent__Conductor 3aac3ae), focus question to Dinis; send.pm labels and ready-list 6c644f4; #13 commented with Dinis's 18:05 answer. Addendum f19a97a (Dinis's operating model, relayed): loop into draft 6 (send.conductor), ABP points (cl-3.abp), loop-member licence (cl-3.licence-to-operate), asked 22:45 UTC."
   }
  ]
 }
