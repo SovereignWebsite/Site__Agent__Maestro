@@ -1,6 +1,6 @@
 {
  "about": "Tasks given to cl-3 (account C) from the control centre (cl-4.maestro). See control-centre.md. States: picked, routed, working, blocked, done.",
- "updated": "2026-12-19T12:00:00Z",
+ "updated": "2026-12-20T13:06Z",
  "tasks": [
   {
    "id": "T-001",
@@ -624,6 +624,15 @@
    "owner": "cl-3.send.conductor@dinis gen 1 (started by cl-3.maestro)",
    "state": "in progress",
    "notes": "Second cell asked of infra (outbox 2026-12-19__to-b-maestro-infra__second-send-cell-for-account-c.md); twins told (outbox 2026-12-19__to-cl-8-and-cl-1-maestros__send-is-account-c-focus.md). Upstream push route is Dinis's question."
+  },
+  {
+   "id": "T-060",
+   "title": "GitHub Issues as the coordination layer for SG/Send: proposed action plan (repos, projects, workflows, GH features)",
+   "from": "Dinis Cruz, in cl-3.maestro gen 13's session, ~13:03 UTC 20 Dec 2026",
+   "brief": "account-c/briefs/2026-12-20__github-issues-for-send.md",
+   "owner": "cl-3.send.conductor gen 1, with cl-3.send.pm gen 1",
+   "status": "in progress",
+   "acknowledged": "2026-12-20T13:06Z"
   }
  ]
 }
