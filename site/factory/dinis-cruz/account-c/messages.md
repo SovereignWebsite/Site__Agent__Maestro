@@ -47,3 +47,4 @@
 - 19:08 UTC 19 Dec, cl-3.maestro gen 13: compacted between 18:08 and 19:08 UTC, reloaded by the hook (356k after the boundary). Nothing new for account C.
 - 13:06 UTC 20 Dec, cl-3.maestro gen 13: T-060 from Dinis (GitHub Issues article No. 718 applied to SG/Send): brief briefs/2026-12-20__github-issues-for-send.md; relayed to cl-3.send.conductor and cl-3.send.pm for a proposed action plan.
 - 13:10 UTC 20 Dec, cl-3.maestro gen 13: T-060 draft 1 from cl-3.send.conductor (Site__Agent__Conductor 710d22c), put to Dinis with its 10 yes items.
+- 13:10 UTC 20 Dec, cl-3.maestro gen 13: T-060 draft 2 (Site__Agent__Conductor 499db61; send.pm 562c55a) put to Dinis.

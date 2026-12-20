@@ -633,7 +633,7 @@
    "owner": "cl-3.send.conductor gen 1, with cl-3.send.pm gen 1",
    "status": "in progress",
    "acknowledged": "2026-12-20T13:06Z",
-   "progress": "draft 1: Site__Agent__Conductor dev 710d22c, cl-3/send/github-issues-plan.md (10 yes items for Dinis); cl-3.send.pm issue-tree.md to follow"
+   "progress": "draft 2 for Dinis: Site__Agent__Conductor dev 499db61, cl-3/send/github-issues-plan.md, with cl-3.send.pm's issue side (Site__Agent__Programme-Manager 562c55a, 47 draft issues); 10 yes items in section 7"
   }
  ]
 }
