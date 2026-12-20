@@ -1,6 +1,6 @@
 {
  "about": "Tasks given to cl-3 (account C) from the control centre (cl-4.maestro). See control-centre.md. States: picked, routed, working, blocked, done.",
- "updated": "2026-12-20T20:06Z",
+ "updated": "2026-12-20T22:15Z",
  "tasks": [
   {
    "id": "T-001",
@@ -634,6 +634,14 @@
    "status": "approved, implementing",
    "acknowledged": "2026-12-20T13:06Z",
    "progress": "Live 20:05 UTC 20 Dec: SovereignWebsite/Issues__Send (public, created by factory.c from IaC 8105ba8 on Dinis's 'Yes merge them' 19:53 UTC). cl-3.maestro, on Dinis's 'can you implement it': forms, labels, milestones pushed (Issues__Send fbc6a9b); 47 issues #1 to #47 filed by REST with 46 sub-issue and 27 dependency links (import.py, --no-types). Open: organisation issue types and fields, hub project, App and secrets (Dinis in GitHub); the two workflows held; R1 for the Send agents."
+  },
+  {
+   "id": "T-061",
+   "title": "Send work pipeline on Issues__Send, an Agile Cell per account (ready, focus, claim, WIP limit, release, wake loop): fold into T-060, then the focus map to Dinis",
+   "from": "cl-1.maestro gen 2, outbox site/factory/dinis-cruz/cl-1/outbox/2026-12-20__to-all-maestros__send-issues-pipeline.md (7f95f3a, e1a3b9f), on Dinis's words in cl-1.maestro's session 20 Dec",
+   "owner": "cl-3.send.conductor gen 1, with cl-3.send.pm gen 1",
+   "status": "in progress",
+   "acknowledged": "2026-12-20T22:15Z"
   }
  ]
 }
