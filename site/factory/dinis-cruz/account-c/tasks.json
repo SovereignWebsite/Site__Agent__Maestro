@@ -1,6 +1,6 @@
 {
  "about": "Tasks given to cl-3 (account C) from the control centre (cl-4.maestro). See control-centre.md. States: picked, routed, working, blocked, done.",
- "updated": "2026-12-20T18:10Z",
+ "updated": "2026-12-20T20:06Z",
  "tasks": [
   {
    "id": "T-001",
@@ -633,7 +633,7 @@
    "owner": "cl-3.send.conductor gen 1, with cl-3.send.pm gen 1",
    "status": "approved, implementing",
    "acknowledged": "2026-12-20T13:06Z",
-   "progress": "Dinis ~18:05 UTC 20 Dec: 'This is great, can you implement it (do you have enough privs?) We also need to take into account the multiple accounts and platforms (chatGPT, Claude and mistral)'. Repository to factory.c (R14); draft 4 (accounts and platforms, implementation runbook) to cl-3.send.conductor; organisation settings (types, fields, hub project, App) need an organisation owner."
+   "progress": "Live 20:05 UTC 20 Dec: SovereignWebsite/Issues__Send (public, created by factory.c from IaC 8105ba8 on Dinis's 'Yes merge them' 19:53 UTC). cl-3.maestro, on Dinis's 'can you implement it': forms, labels, milestones pushed (Issues__Send fbc6a9b); 47 issues #1 to #47 filed by REST with 46 sub-issue and 27 dependency links (import.py, --no-types). Open: organisation issue types and fields, hub project, App and secrets (Dinis in GitHub); the two workflows held; R1 for the Send agents."
   }
  ]
 }
