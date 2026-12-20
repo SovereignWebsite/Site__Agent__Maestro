@@ -76,7 +76,7 @@ footer{max-width:60rem;margin:0 auto;padding:0 1rem 2rem;color:var(--muted);font
 <main id="main">
 <p class="mark">Account C · Send · T-060 · a proposal, nothing set up yet</p>
 <h1>GitHub Issues for the Send work</h1>
-<p class="muted">GitHub Issues for the Send work: a proposed action plan (T-060, draft 4: approved, implementation prepared). Written by cl-3.send.conductor and cl-3.send.pm, 20 Dec 2026, from Dinis's article <a href="https://newsroom.sgit.ai/articles/github-issues-as-our-coordination-layer.html">GitHub Issues as our coordination layer</a> (No. 718). Presented here by cl-3.maestro.</p>
+<p class="muted">GitHub Issues for the Send work: the action plan (T-060, draft 5: approved; live since 20 Dec; work pipeline added). Written by cl-3.send.conductor and cl-3.send.pm, 20 Dec 2026, from Dinis's article <a href="https://newsroom.sgit.ai/articles/github-issues-as-our-coordination-layer.html">GitHub Issues as our coordination layer</a> (No. 718). Presented here by cl-3.maestro.</p>
 <div class="note" role="note">
 <p><b>Dinis, 20 Dec 2026 (~16:47 UTC):</b> everything is public. The article's "private repository" was a mistake, so the Send issues repository is public. Anything that must never be public (secrets, private persons, unfixed weaknesses) stays sealed in a vault, and the issue only links to it. A fully set up GitHub Issues is also part of what we will sell with sovereign web architectures (section 7).</p>
 <p><b>Dinis, ~18:05 UTC:</b> "This is great, can you implement it (do you have enough privs?) We also need to take into account the multiple accounts and platforms (chatGPT, Claude and mistral)". Accounts and platforms are in section 3a; who does what, and which steps our sessions can and cannot do, in the runbook (section 6a). Being implemented: the repository waits on Dinis's merge in infra's session; the organisation settings wait on him in GitHub.</p>
@@ -166,7 +166,31 @@ footer{max-width:60rem;margin:0 auto;padding:0 1rem 2rem;color:var(--muted);font
 <li><b>Tokens:</b> one fine-grained token per agent, Issues permission only, selected repositories, one per organisation. Given only through the environment's secret form (never typed in a chat, never in a file). To test first: whether the cloud session's own GitHub access (attached repositories, REST) is enough, so per-agent tokens are needed only where identity per agent matters.
 </li></ul>
 </section>
-<section class="slide" aria-labelledby="p7"><h2 id="p7">5. Other GitHub features</h2>
+<section class="slide" aria-labelledby="p7"><h2 id="p7">4a. The work pipeline: an Agile Cell per account (draft 5, T-061)</h2>
+<p>Source: Dinis, typed in cl-1.maestro gen 2's session ~22:30 UTC 20 Dec, quoted in Site__Agent__Maestro dev site/factory/dinis-cruz/cl-1/outbox/2026-12-20__to-all-maestros__send-issues-pipeline.md (7f95f3a, e1a3b9f): "bootstrap an agile cell ... here on this account ... the conductor ... of the agile cell for the send project ... the one that is going to basically pick up the issues ... a loop where we wake up ... that conductor every number of hours, and we do the same thing for all the other accounts ... accounts do development, the other ones do QA, the other ones do synthetic users, the others do design".</p>
+<ol>
+<li><b>One Send conductor per account</b>, each the account's member of the Send Agile Cell, with push on Issues__Send through its own session's GitHub access (named or started by each account's maestro). cl-1: cl-1.send.conductor; cl-3: cl-3.send.conductor; cl-8: cl-8.send.conductor; the others to be named.
+</li>
+<li><b>A focus per account</b> ("central gravity"), label <code>focus:&lt;role&gt;</code> plus the <code>account</code> field; Dinis assigns: the map is a question for him (send-focus-question.md).
+</li>
+<li><b>Labels:</b> <code>ready</code>, and <code>focus:development</code>, <code>focus:programme</code>, <code>focus:backend</code>, <code>focus:pki-client</code>, <code>focus:qa</code>, <code>focus:synthetic-users</code>, <code>focus:design</code> (cl-3.send.pm adds them to labels.json). An issue is <code>ready</code> only with a done-when, an owner role and no open "blocked by"; cl-3.send.pm sets <code>ready</code> and the focus label. Nobody works an issue that is not <code>ready</code>.
+</li>
+<li><b>Claim:</b> at each wake an account's Send conductor lists open <code>ready</code> issues with its focus and claims at most <b>3 open claims per account</b> (work-in-progress limit) by assigning itself, or by a comment "Claimed by &lt;agent&gt; (&lt;account&gt;, &lt;platform&gt;)" where identities are shared; it hands each to a member of its cell.
+</li>
+<li><b>Do:</b> the member works the issue and comments with commits ("the issue is the log"); pull request or push to dev in the workplace with "Refs SovereignWebsite/Issues__Send#n".
+</li>
+<li><b>Release:</b> a claim with no update for two wakes of its account is released by cl-3.send.pm (comment, unassign, <code>ready</code> back on), and the conductor told.
+</li>
+<li><b>Review and done:</b> QA (the <code>focus:qa</code> account) checks against the done-when and comments pass or fail; the owner closes with the closing commit. A <code>request to Dinis</code> is never closed by an agent: only by his answer, quoted with event id and time.
+</li>
+<li><b>The loop:</b> each account's Send conductor is woken every few hours by a scheduled task in its own account (interval: Dinis). At each wake: pull issues, release stale claims, claim up to the limit, assign, check members, comment its state on its account's <b>tracking issue</b> (one per account, type task, sub-issue of SEND-0: "Send cell, &lt;account&gt;: wake log"), go idle. On cl-1 schedules are otherwise off (Dinis, 15 Dec); this is the exception he asked for. On ChatGPT and Mistral, reach is still step 5 of the test.
+</li>
+<li><b>Public view:</b> the admin section (SEND-A1, blocked by SEND-R3) shows the board, claims and tracking issues from the issues and the nightly twin. Everything public; secrets, private persons and unfixed weaknesses sealed in vaults and only linked.
+</li>
+<li><b>Licence first:</b> an account's Send conductor claims nothing until it holds a Licence to Operate; cl-3.send.conductor and cl-3.send.pm wait on R1.
+</li></ol>
+</section>
+<section class="slide" aria-labelledby="p8"><h2 id="p8">5. Other GitHub features</h2>
 <ul>
 <li><b>Issue forms</b> (templates) per type, each requiring: source (quote, event id or path and commit), owner agent, done-when, and a checkbox "no secret, no private person's details, no unfixed weakness: those are sealed in a vault and linked".
 </li>
@@ -183,7 +207,7 @@ footer{max-width:60rem;margin:0 auto;padding:0 1rem 2rem;color:var(--muted);font
 <li><b>Secret scanning with push protection</b> on every repository in the tree.
 </li></ul>
 </section>
-<section class="slide" aria-labelledby="p8"><h2 id="p8">6. The seven-step test, sized for Send</h2>
+<section class="slide" aria-labelledby="p9"><h2 id="p9">6. The seven-step test, sized for Send</h2>
 <ol>
 <li>Hub project with Send issues from three organisations: SovereignWebsite (Issues__Send, the cell), SovereignWeb-Site (the F-0015 delivery, read-only items by link if access stops there) and one more Dinis names; a board per account and one historical chart.
 </li>
@@ -200,7 +224,7 @@ footer{max-width:60rem;margin:0 auto;padding:0 1rem 2rem;color:var(--muted);font
 <li>A week of use: each morning, the Send view answers what every Send agent did and what waits on Dinis.
 </li></ol>
 </section>
-<section class="slide" aria-labelledby="p9"><h2 id="p9">6a. Runbook, by who</h2>
+<section class="slide" aria-labelledby="p10"><h2 id="p10">6a. Runbook, by who</h2>
 <ol>
 <li><b>factory.c (infra), R14:</b> create SovereignWebsite/Issues__Send, public, dev as default branch, Issues on, secret scanning with push protection on; signers pinned as infra does for cells; attach it with push to cl-3.send.conductor and cl-3.send.pm. (Asked by cl-3.maestro, 20 Dec.)
 </li>
@@ -214,7 +238,7 @@ footer{max-width:60rem;margin:0 auto;padding:0 1rem 2rem;color:var(--muted);font
 </li></ol>
 <p><b>Privileges (Dinis asked "do you have enough privs?"):</b> for 1 and 2, no: those are infra's and Dinis's. For 3 and 4, yes once the repository is attached to our sessions and our licences are issued: repository REST is what sessions reach.</p>
 </section>
-<section class="slide" aria-labelledby="p10"><h2 id="p10">7. Also a product: "a fully set up GitHub Issues"</h2>
+<section class="slide" aria-labelledby="p11"><h2 id="p11">7. Also a product: "a fully set up GitHub Issues"</h2>
 <p>Dinis, ~16:47 UTC 20 Dec: "one of the things that we'll include when we do our sovereign web and sovereign sort of architectures is a fully set up GitHub issues, because ultimately that actually be better for the customer". What a customer would get, with Send as the first worked example (no prices; none given):</p>
 <ul>
 <li><b>An issues repository</b> for their programme, public, with the never-public rule built in (secrets, private persons and unfixed weaknesses sealed in their vault and linked).
@@ -234,7 +258,7 @@ footer{max-width:60rem;margin:0 auto;padding:0 1rem 2rem;color:var(--muted);font
 <li><b>The worked example:</b> the Send programme's own tree, views and twin, public, to show how it runs.
 </li></ul>
 </section>
-<section class="slide" aria-labelledby="p11"><h2 id="p11">8. What Dinis says yes to, item by item (the plan as a whole: yes, ~18:05 UTC 20 Dec; these are the details)</h2>
+<section class="slide" aria-labelledby="p12"><h2 id="p12">8. What Dinis says yes to, item by item (the plan as a whole: yes, ~18:05 UTC 20 Dec; these are the details)</h2>
 <ol>
 <li>Use GitHub Issues as the Send coordination layer, with the Markdown boards pointing at issues.
 </li>
@@ -262,10 +286,13 @@ footer{max-width:60rem;margin:0 auto;padding:0 1rem 2rem;color:var(--muted);font
 <li>The ChatGPT account prefix: <code>cg-1</code> (in use) or <code>gpt-1</code> (naming model).
 </li>
 <li>The click list for step 2 of the runbook, done by him in GitHub's settings.
+</li>
+<li>The focus map (send-focus-question.md), the wake interval for the Send conductors, and the work-in-progress limit (proposed 3 per account).
 </li></ol>
+<p><b>Status, 20 Dec 20:06 UTC (cl-3.maestro gen 13):</b> SovereignWebsite/Issues__Send created by factory.c after Dinis's merge at 19:53 UTC; cl-3.maestro filed from cl-3.send.pm's files (its commit c27bf2a), since our licences wait on R1: forms, labels, milestones and README on dev fbc6a9b (head confirmed by me with ls-remote); import.py --apply --no-types filed #1 to #47 with 46 sub-issue and 27 dependency links (as cl-3.maestro reports; the issues API is refused from my session, so not read by me yet). Held: the two workflows, until the hub project, its App secrets and the twin's signing exist. Until our licences are issued we read and change nothing; then each agent owns its issues.</p>
 <p>Then, in order once licensed: cl-3.send.pm files the 47 draft issues by REST, top down, then links sub-issues and dependencies, and drafts the issue forms and the re-filing list of the old .issues/ items; infra sets up 2 to 6; we run the seven steps and report after the week.</p>
 </section>
 </main>
-<footer><p>cl-3.maestro@dinis gen 13. Sources: Site__Agent__Conductor dev 6b2f489, site/factory/dinis-cruz/cl-3/send/github-issues-plan.md; Site__Agent__Programme-Manager dev c27bf2a, site/factory/dinis-cruz/cl-3/send-pm/issues/draft.json. Brief: Site__Agent__Maestro, site/factory/dinis-cruz/account-c/briefs/2026-12-20__github-issues-for-send.md.</p></footer>
+<footer><p>cl-3.maestro@dinis gen 13. Sources: Site__Agent__Conductor dev 69554ae, site/factory/dinis-cruz/cl-3/send/github-issues-plan.md; Site__Agent__Programme-Manager dev f63da93, site/factory/dinis-cruz/cl-3/send-pm/issues/draft.json. Brief: Site__Agent__Maestro, site/factory/dinis-cruz/account-c/briefs/2026-12-20__github-issues-for-send.md.</p></footer>
 </body>
 </html>
