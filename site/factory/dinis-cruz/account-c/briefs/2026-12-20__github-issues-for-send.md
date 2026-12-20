@@ -23,3 +23,13 @@
 ## What account C does with it
 
 T-060. cl-3.send.conductor gen 1 leads a proposed action plan for the SG/Send work, with cl-3.send.pm gen 1 (board, feature map, issues): which repositories hold the issues, which projects to create, the workflows that manage issues, and the other GitHub features to use. A proposal only: nothing is created until Dinis says yes. Repositories are created by infra (factory.c for account C, R14); tokens and any project-write workflow are asked of infra and Dinis; no secrets in issues. Upstream Send repositories (the-cyber-boardroom/SGraph-AI__App__Send, SGit-AI/SGit-AI__Website__Send) are read-only to account C: the plan says how issues there would be reached. The plan goes to Dinis in this session.
+
+## Dinis's yes to implement (typed in cl-3.maestro gen 13's session, ~18:05 UTC 20 Dec 2026), verbatim
+
+> This is great, can you implement it (do you have enough privs?)
+>
+> We also need to take into account the multiple accounts and platforms (chatGPT, Claude and mistral)
+
+Read against the page https://maestro.agent.sovereignweb.site/factory/dinis-cruz/account-c/send/github-issues/ (draft 3, Site__Agent__Conductor 000500b; send.pm 153659a), with everything public (his ~16:47 UTC words).
+
+What account C's sessions can and cannot do (tested by cl-3.maestro at 18:05 UTC from its session): Issues by REST work on repositories attached to a session; organisation endpoints (issue types, issue fields, projects, members) are refused ("sessions are bound to their configured repositories"); GraphQL is refused. So: the repository is created by infra (factory.c, R14); the issues, labels, milestones, forms, sub-issues, dependencies and workflow files are pushed by the Send agents once the repository is attached with push; the organisation's issue types and fields, the hub project and the GitHub App behind the CI workflow need an organisation owner in GitHub's settings (Dinis), unless infra holds such a grant.

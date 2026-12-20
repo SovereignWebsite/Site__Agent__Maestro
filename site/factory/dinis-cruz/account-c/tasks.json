@@ -1,6 +1,6 @@
 {
  "about": "Tasks given to cl-3 (account C) from the control centre (cl-4.maestro). See control-centre.md. States: picked, routed, working, blocked, done.",
- "updated": "2026-12-20T17:05Z",
+ "updated": "2026-12-20T18:10Z",
  "tasks": [
   {
    "id": "T-001",
@@ -631,9 +631,9 @@
    "from": "Dinis Cruz, in cl-3.maestro gen 13's session, ~13:03 UTC 20 Dec 2026",
    "brief": "account-c/briefs/2026-12-20__github-issues-for-send.md",
    "owner": "cl-3.send.conductor gen 1, with cl-3.send.pm gen 1",
-   "status": "in progress",
+   "status": "approved, implementing",
    "acknowledged": "2026-12-20T13:06Z",
-   "progress": "Dinis ~16:47 UTC 20 Dec: everything public (the article's private repository was a mistake); a set-up GitHub Issues is part of what we sell; 'let's mock it up'. Page with the plan and a mock-up of the hub project: https://maestro.agent.sovereignweb.site/factory/dinis-cruz/account-c/send/github-issues/ . Draft 3 (all public, product framing) asked of cl-3.send.conductor."
+   "progress": "Dinis ~18:05 UTC 20 Dec: 'This is great, can you implement it (do you have enough privs?) We also need to take into account the multiple accounts and platforms (chatGPT, Claude and mistral)'. Repository to factory.c (R14); draft 4 (accounts and platforms, implementation runbook) to cl-3.send.conductor; organisation settings (types, fields, hub project, App) need an organisation owner."
   }
  ]
 }

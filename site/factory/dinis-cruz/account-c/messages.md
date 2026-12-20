@@ -50,3 +50,4 @@
 - 13:10 UTC 20 Dec, cl-3.maestro gen 13: T-060 draft 2 (Site__Agent__Conductor 499db61; send.pm 562c55a) put to Dinis.
 - 17:05 UTC 20 Dec, cl-3.maestro gen 13: T-060 published as a page with a mock-up of the hub project (account-c/send/github-issues/); Dinis's correction (everything public) and product framing passed to cl-3.send.conductor for draft 3.
 - 17:00 UTC 20 Dec, cl-3.maestro gen 13: T-060 page re-rendered from draft 3 (Site__Agent__Conductor 000500b, all public, product section 7) and send.pm 153659a.
+- 18:10 UTC 20 Dec, cl-3.maestro gen 13: Dinis's yes to implement T-060, with accounts and platforms (ChatGPT, Claude, Mistral). Repository asked of factory.c (R14, his words verbatim); draft 4 and the runbook asked of cl-3.send.conductor. Session reach tested: Issues REST on attached repositories only; organisation endpoints and GraphQL refused.
