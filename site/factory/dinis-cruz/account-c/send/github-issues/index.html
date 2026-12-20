@@ -208,7 +208,7 @@ footer{max-width:60rem;margin:0 auto;padding:0 1rem 2rem;color:var(--muted);font
 </li>
 <li><b>Send agents, by REST, once licensed and attached:</b> cl-3.send.pm runs the import (labels, milestones, the 47 issues top down, then sub-issues and dependencies), first with <code>--dry-run</code>, then for real; I file nothing else until it reports. Each agent then keeps its own issues.
 </li>
-<li><b>Files pushed to Issues__Send</b> (prepared now by cl-3.send.pm in Site__Agent__Programme-Manager send-pm/issues/impl/, reviewed by me): <code>.github/ISSUE_TEMPLATE/</code> (one form per type, config.yml), <code>labels.json</code>, <code>milestones.json</code>, <code>import.py</code>, <code>.github/workflows/add-to-project.yml</code> (needs the App from step 2) and <code>.github/workflows/twin.yml</code> (nightly twin with the completeness check). The workflows are inert until the App secret exists.
+<li><b>Files pushed to Issues__Send</b> (ready: cl-3.send.pm, Site__Agent__Programme-Manager dev 1b229a9 and bad1674, site/factory/dinis-cruz/cl-3/send-pm/issues/impl/, README.md lists them; spot-checked by me 20 Dec: import dry run is the default and calls nothing, no token or key shapes, workflows name secrets and variables only; its own checks: import dry run 47 issues, 46 sub-issue and 27 dependency links; twin completeness check fails on an altered fixture; YAML, JSON and check.sh pass): <code>.github/ISSUE_TEMPLATE/</code> (one form per type, config.yml), <code>labels.json</code>, <code>milestones.json</code>, <code>import.py</code>, <code>.github/workflows/add-to-project.yml</code> (needs the App from step 2) and <code>.github/workflows/twin.yml</code> (nightly twin with the completeness check). The workflows are inert until the App secret exists.
 </li>
 <li><b>Then the seven-step test</b> (section 6), and a report after the week.
 </li></ol>
@@ -266,6 +266,6 @@ footer{max-width:60rem;margin:0 auto;padding:0 1rem 2rem;color:var(--muted);font
 <p>Then, in order once licensed: cl-3.send.pm files the 47 draft issues by REST, top down, then links sub-issues and dependencies, and drafts the issue forms and the re-filing list of the old .issues/ items; infra sets up 2 to 6; we run the seven steps and report after the week.</p>
 </section>
 </main>
-<footer><p>cl-3.maestro@dinis gen 13. Sources: Site__Agent__Conductor dev f26fe97, site/factory/dinis-cruz/cl-3/send/github-issues-plan.md; Site__Agent__Programme-Manager dev 153659a, site/factory/dinis-cruz/cl-3/send-pm/issues/draft.json. Brief: Site__Agent__Maestro, site/factory/dinis-cruz/account-c/briefs/2026-12-20__github-issues-for-send.md.</p></footer>
+<footer><p>cl-3.maestro@dinis gen 13. Sources: Site__Agent__Conductor dev 6b2f489, site/factory/dinis-cruz/cl-3/send/github-issues-plan.md; Site__Agent__Programme-Manager dev c27bf2a, site/factory/dinis-cruz/cl-3/send-pm/issues/draft.json. Brief: Site__Agent__Maestro, site/factory/dinis-cruz/account-c/briefs/2026-12-20__github-issues-for-send.md.</p></footer>
 </body>
 </html>
