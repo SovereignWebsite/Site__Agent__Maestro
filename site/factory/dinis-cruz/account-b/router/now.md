@@ -152,3 +152,4 @@
 - 05:10Z wake 137: nothing new to route. No outbox items, CRM 189 unchanged, AWS unchanged, no 🟣, sessions unchanged, PA list (03:15) covers the asks. Nothing due (feedback.b next 07:09; b.maestro ping 10:09).
 - 06:10Z wake 138: nothing new to route. No outbox items, CRM 189 unchanged, AWS unchanged, no 🟣, sessions unchanged, PA list (03:15) covers the asks. Nothing due (feedback.b next 07:09; b.maestro ping 10:09).
 - 07:10Z wake 139: nothing new to route. No outbox items, CRM 189 unchanged, AWS unchanged, no 🟣, sessions unchanged, PA list (03:15) covers the asks. feedback.b inbox round sent 07:09. Next: feedback.b 10:09 with b.maestro ping and AWS PR check.
+- 08:10Z wake 140: nothing new to route. No outbox items, CRM 189 unchanged, AWS unchanged, no 🟣, PA list (03:15) covers the asks; crm.workflow gen 2 touched at 07:24 with the same ask. Nothing due (10:09: feedback.b, aws.conductor PR check, b.maestro ping).
