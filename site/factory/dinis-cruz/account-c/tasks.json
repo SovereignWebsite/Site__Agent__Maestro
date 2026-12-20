@@ -1,6 +1,6 @@
 {
  "about": "Tasks given to cl-3 (account C) from the control centre (cl-4.maestro). See control-centre.md. States: picked, routed, working, blocked, done.",
- "updated": "2026-12-20T13:06Z",
+ "updated": "2026-12-20T13:10Z",
  "tasks": [
   {
    "id": "T-001",
@@ -632,7 +632,8 @@
    "brief": "account-c/briefs/2026-12-20__github-issues-for-send.md",
    "owner": "cl-3.send.conductor gen 1, with cl-3.send.pm gen 1",
    "status": "in progress",
-   "acknowledged": "2026-12-20T13:06Z"
+   "acknowledged": "2026-12-20T13:06Z",
+   "progress": "draft 1: Site__Agent__Conductor dev 710d22c, cl-3/send/github-issues-plan.md (10 yes items for Dinis); cl-3.send.pm issue-tree.md to follow"
   }
  ]
 }
