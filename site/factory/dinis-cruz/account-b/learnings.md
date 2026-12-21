@@ -101,3 +101,6 @@ The environment's global git config signs with a shared key (gpg.ssh.program=/tm
 
 ## Key rotation in site repositories (17 Dec 2026, infra IaC a6c0a54, live since ~13:22 UTC via the org apply sweep from IaC dev, e.g. Site__Tool__CRM 02fa04b)
 - A commit that changes or deletes site/keys/<name>.json passes Signers only if signed by that file's own key (the outgoing generation hands over), by an agent listed in the file's "vouchers", or by infra. A new generation cannot commit its own replacement key. Best: the outgoing generation commits its successor's key before it ends; else the conductor named in "vouchers" (set by setup-signing.sh's third argument); else ask infra. The three paths work now.
+
+## Deliveries need their own pages.yml (21 Dec)
+IaC turns Pages on (source GitHub Actions) but seeds no workflow; a new delivery 404s until its dev copies F-0044's .github/workflows/pages.yml and pushes signed to dev. Tell every new delivery cell on day one.
