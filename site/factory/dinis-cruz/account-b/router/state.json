@@ -1,6 +1,6 @@
 {
   "schema": "router.state/0.1",
-  "updated": "2026-12-21T13:10Z",
+  "updated": "2026-12-21T13:35Z",
   "last_wake": "2026-12-21T13:09Z",
   "last_pull_commit": "b1b7694",
   "outbox_seen": {
@@ -264,5 +264,13 @@
     ],
     "router_wakes_it": false,
     "basis": "Dinis, crm.workflow session, ~15:54 UTC 15 Dec 2026, via b.maestro"
+  },
+  "send_conductor_wake": {
+    "session": "session_01Kw9UwCZhyz7xjcztF63RSX",
+    "every_hours": 4,
+    "first": "2026-12-21T14:09Z",
+    "last": null,
+    "line": "Send wake: pull Issues__Send, claim ready focus:qa issues (limit 3), check, comment, report state, go idle.",
+    "source": "b.maestro gen 14 peer message 13:33Z 21 Dec, quoting Dinis: Every 4 hours"
   }
 }
