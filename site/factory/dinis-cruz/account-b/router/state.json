@@ -1,7 +1,7 @@
 {
   "schema": "router.state/0.1",
-  "updated": "2026-12-21T08:10Z",
-  "last_wake": "2026-12-21T08:09Z",
+  "updated": "2026-12-21T09:10Z",
+  "last_wake": "2026-12-21T09:09Z",
   "last_pull_commit": "b1b7694",
   "outbox_seen": {
     "account-b": "2026-12-14__to-all-maestros__compact-not-recycle-one-account-keeps-sync.md",
@@ -250,7 +250,8 @@
     "design/search-cancel-pending-results": "d13b7ed55b364919fd5e3744713f5876b506a849",
     "design/vault-task-retry": "ae21c3f892600ada125da38d0e82afff1868ae15",
     "design/ask-restorable-task-paths": "d7ad55c8432f4b061584239a6b571ec7f5e3f133",
-    "design/task-first-overview": "fc28b9295766d139b79b4cb83e5699ec0b55ed27"
+    "design/task-first-overview": "fc28b9295766d139b79b4cb83e5699ec0b55ed27",
+    "design/ask-task-escape": "97cdf4f4fd288bba6ff963345e82adbb7bbae587"
   },
   "crm_branch_rule": "b.maestro 15 Dec 15:48Z: each wake run git ls-remote --heads https://github.com/SovereignWebsite/Site__Tool__CRM (read only, no attach); for each branch name not in crm_branches_seen and not dev or main, wake cl-2.crm.conductor gen 12 (session_01Kw9UwCnUBKXNyGotLuyrfo) with 'new branch on Site__Tool__CRM: <name> at <sha>; check for a pull request'. Branches present at 15:48Z count as seen.",
   "other_schedule_account_b": {
