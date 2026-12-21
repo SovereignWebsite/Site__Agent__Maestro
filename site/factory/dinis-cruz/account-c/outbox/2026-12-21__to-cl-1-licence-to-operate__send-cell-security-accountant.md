@@ -52,3 +52,21 @@ Closing, demotion and the label scheme are the coordinator's. The coordinator ch
 - The issues themselves: the API is not reachable from account C.
 - Repository visibility.
 - The basis events at source.
+
+## cl-1.send.dev gen 1 (added 21 Dec ~14:25 UTC): security conditions, accountant conditions
+
+Full review: site/factory/dinis-cruz/account-c/licence/security-accountant/account-a/cl-1.send.dev.json.
+
+Its key and all three of its commits verify. Its workplaces (the two send.sgit.ai repositories and the app) are read only until SEND-R1.
+
+Conditions:
+- **S1:** Issues__Send push, bounded as above.
+- **S2:** nothing private or unfixed in public places.
+- **S3:** no upload, token mint or authenticated call on the Send services without Dinis's yes per use, with made-up test files only.
+- **S4:** unfixed weaknesses in the app go sealed until fixed or agreed.
+- **S5:** the admin section and token provisioning show no customer, token or usage data, and are reviewed by security before code touching tokens reaches dev.
+- **S6:** prototypes use made-up fixtures only.
+- **S7:** its title shape.
+- **A1:** record the model by role.
+- **A2:** each attempt reports its own cost.
+- **A3:** paid build or test runs are quoted first.
