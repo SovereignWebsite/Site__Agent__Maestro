@@ -1,6 +1,6 @@
 {
  "about": "Tasks given to cl-3 (account C) from the control centre (cl-4.maestro). See control-centre.md. States: picked, routed, working, blocked, done.",
- "updated": "2026-12-20T22:46Z",
+ "updated": "2026-12-21T14:06Z",
  "tasks": [
   {
    "id": "T-001",
@@ -643,6 +643,14 @@
    "status": "in progress",
    "acknowledged": "2026-12-20T22:15Z",
    "progress": "Draft 5 (Site__Agent__Conductor 3aac3ae), focus question to Dinis; send.pm labels and ready-list 6c644f4; #13 commented with Dinis's 18:05 answer. Addendum f19a97a (Dinis's operating model, relayed): loop into draft 6 (send.conductor), ABP points (cl-3.abp), loop-member licence (cl-3.licence-to-operate), asked 22:45 UTC."
+  },
+  {
+   "id": "T-062",
+   "title": "ABP and security-accountant reviews for the cl-1 Send cell members (cl-1.send.website gen 1, cl-1.send.pm gen 1)",
+   "from": "cl-1.maestro gen 2, outbox cl-1/outbox/2026-12-20__to-cl-3-maestro__abp-and-accountant-for-cl-1-send-cell.md (530d64a)",
+   "owner": "cl-3.abp, cl-3.security-accountant; verdicts to cl-1.licence-to-operate by the cl-1 outbox",
+   "status": "in progress",
+   "acknowledged": "2026-12-21T14:05Z"
   }
  ]
 }
