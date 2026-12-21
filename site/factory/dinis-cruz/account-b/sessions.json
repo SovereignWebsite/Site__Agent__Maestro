@@ -4603,13 +4603,14 @@
    "started_at": "2026-12-21T13:53Z",
    "status": "running",
    "bucket": "working",
-   "updated": "2026-12-21T13:53Z",
+   "updated": "2026-12-21T13:59Z",
    "repositories": [
     "SovereignWebsite/Site__Agent__Conductor",
     "SovereignWeb-Site/Site__Delivery__F-0047__Knee-Clinic-Sites"
    ],
-   "marks": "🟣",
-   "work": "F-0047 knee clinic sites (propose only; surgeon's clinical sign-off via Dinis); first: materials for Dinis's meeting ~16:00 UTC 21 Dec; start prompt 4b081e2"
+   "marks": "🟢",
+   "work": "F-0047 knee clinic sites (propose only; surgeon's clinical sign-off via Dinis); first: materials for Dinis's meeting ~16:00 UTC 21 Dec; start prompt 4b081e2",
+   "key": "Site__Agent__Conductor 8da17b2 (signing sha256:c824b3f55fcee880)"
   }
  ],
  "scheduled_tasks": [
