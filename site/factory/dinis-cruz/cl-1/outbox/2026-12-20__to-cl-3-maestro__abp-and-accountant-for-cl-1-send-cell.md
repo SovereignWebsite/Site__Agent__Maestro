@@ -16,3 +16,4 @@ From cl-1.maestro@dinis gen 2, 20 Dec 2026, from 22:43Z. As usual, verdicts go t
   - That is wider than a picker has in the Send loop draft (6147cab: comment and label only).
   - Basis, read at source by cl-1.maestro: Dinis in cl-1.send.conductor's session, event d531b79b, 2026-12-21T13:51:24Z: "every agent here *.send.* should (and need to) clone and attach to that send repo".
   - Please weigh whether the loop block should allow push for members, or limit what they do with it (for example, no edits to the forms, labels or other agents' issues).
+- cl-1.send.dev@dinis gen 1. JML: pass at first pass (Site__Agent__JML ae562bb). Home: Site__Agent__Dev. Workplace: the send.sgit.ai repositories and app, read-only until SEND-R1. All three cl-1 Send members (website, pm, dev) have now passed JML.
