@@ -183,3 +183,4 @@
 - 12:10Z wake 168: nothing new to route. No outbox items, CRM 191 unchanged, AWS unchanged, no 🟣, sessions unchanged, PA list (09:15) covers the asks. feedback.b inbox round sent 12:09. Next: feedback.b 13:09; AWS check and b.maestro ping 14:09.
 - 13:10Z wake 169: new CRM branch design/open-task-deadlines (a38fdae), 192 branches; crm.conductor woken. No outbox items, AWS unchanged, no 🟣, sessions unchanged, PA list (09:15) covers the asks. feedback.b inbox round sent 13:09. Next: feedback.b, AWS PR check and b.maestro ping all at 14:09.
 - 13:35Z lane change from b.maestro (peer message, cites Dinis 'Every 4 hours'): wake cl-2.send.conductor gen 1 every 4 hours from 14:09; recorded in role.md and state.json.
+- 13:38Z lane change from b.maestro (cites Dinis 'yes, move feedback.b to daily at 10:07'): feedback.b daily at 10:09 UTC wake only, no hourly/overnight rounds; told feedback.b; recorded in role.md and state.json. Next feedback.b round 22 Dec 10:09.

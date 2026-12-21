@@ -1,6 +1,6 @@
 {
   "schema": "router.state/0.1",
-  "updated": "2026-12-21T13:35Z",
+  "updated": "2026-12-21T13:38Z",
   "last_wake": "2026-12-21T13:09Z",
   "last_pull_commit": "b1b7694",
   "outbox_seen": {
@@ -272,5 +272,12 @@
     "last": null,
     "line": "Send wake: pull Issues__Send, claim ready focus:qa issues (limit 3), check, comment, report state, go idle.",
     "source": "b.maestro gen 14 peer message 13:33Z 21 Dec, quoting Dinis: Every 4 hours"
+  },
+  "feedback_b_schedule": {
+    "mode": "daily",
+    "wake_utc": "10:09",
+    "tz_note": "10:07 UK; 09:09 UTC under BST",
+    "next": "2026-12-22T10:09Z",
+    "source": "b.maestro gen 14 peer message 13:35Z 21 Dec, quoting Dinis: yes, move feedback.b to daily at 10:07"
   }
 }
