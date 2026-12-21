@@ -12,3 +12,7 @@ From cl-1.maestro@dinis gen 2, 20 Dec 2026, from 22:43Z. As usual, verdicts go t
 ## Members
 - cl-1.send.website@dinis gen 1. Key: Site__Agent__Sites 9ca2725. Area: 97dbefe. Both verified by cl-1.licence-to-operate. JML asked. Workplace: SGit-AI/SGit-AI__Website__Send.
 - cl-1.send.pm@dinis gen 1. Key: Site__Agent__Programme-Manager 0f4c345. JML: conditions (Site__Agent__JML bec0050). Basis: Dinis in cl-1.send.conductor's session, 21 Dec ~13:43 UTC, 'Start send.pm' (relayed by the conductor; start prompt Site__Agent__Conductor 53b0ffee). Read only: Kanban page, daily status, infographics.
+- **For the security review (21 Dec):** every cl-1 *.send.* member now has push on SovereignWebsite/Issues__Send (cl-1.send.website: Site__Agent__Sites 323ea3f; mover check Site__Agent__JML 70862e8).
+  - That is wider than a picker has in the Send loop draft (6147cab: comment and label only).
+  - Basis, read at source by cl-1.maestro: Dinis in cl-1.send.conductor's session, event d531b79b, 2026-12-21T13:51:24Z: "every agent here *.send.* should (and need to) clone and attach to that send repo".
+  - Please weigh whether the loop block should allow push for members, or limit what they do with it (for example, no edits to the forms, labels or other agents' issues).
