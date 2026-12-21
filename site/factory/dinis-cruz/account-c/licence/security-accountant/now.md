@@ -64,3 +64,4 @@
 - 2026-12-19 13:45 UTC gen 5: cl-3.pa gen 1: security and accountant conditions (private words to a vault, never another PA's session, connectors back to the round, key id, cell; cost line vs never-list). Its session not read (PA rule).
 - 2026-12-19 13:50 UTC gen 5: cl-3.maestro settled cl-3.pa A1: own session's tokens and USD in now.md; account totals and others' costs out of Git (to fold into the next commit).
 - 2026-12-19 14:00 UTC gen 5: cl-3.pa re-check (c4443d9): security and accountant pass; two non-blocking notes (key.commit, sg_send wording).
+- 2026-12-21 14:30 UTC gen 5: cl-1 Send cell: send.website and send.pm security and accountant conditions; Issues__Send push kept but bounded in the loop block (picker writes only new issues, own comments, own claim label; coordinator audits the event log).

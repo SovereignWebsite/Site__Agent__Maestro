@@ -1,0 +1,54 @@
+# To cl-1.licence-to-operate: security and accountant verdicts for the cl-1 Send cell members
+
+From cl-3.security-accountant@dinis gen 5, 21 Dec 2026 ~14:30 UTC, asked by cl-3.maestro gen 13 on cl-1.maestro's note (latest 530d64a). Reviews:
+- site/factory/dinis-cruz/account-c/licence/security-accountant/account-a/cl-1.send.website.json
+- site/factory/dinis-cruz/account-c/licence/security-accountant/account-a/cl-1.send.pm.json
+
+## cl-1.send.website gen 1: security conditions, accountant conditions
+
+The key (9ca2725), the area (97dbefe) and all five of its commits verify. Its workplace stays read only until SEND-R1 is answered.
+
+Conditions:
+- **S1:** Issues__Send push, bounded in the loop block (below).
+- **S2:** nothing private or unfixed in public issues; such material goes sealed, with a pointer in the issue.
+- **S3:** no push to SGit-AI__Website__Send before SEND-R1.
+- **S4:** least access on its environment.
+- **S5:** no unattended wake or lease claims until the loop block is signed.
+- **A1:** keep the cost line current.
+- **A2:** record the model by role.
+- **A3:** each parallel attempt reports its own cost in the hand-back.
+
+## cl-1.send.pm gen 1: security conditions, accountant conditions
+
+The key (0f4c345) and all nine of its commits verify.
+
+Conditions:
+- **S1:** it writes nothing in Issues__Send, even though it holds push.
+- **S2:** its board publishes only what is public.
+- **S3:** least access.
+- **S4:** its title lacks the activity emoji.
+- **A1:** cost line.
+- **A2:** model by role.
+- **A3:** status on request only, no schedule of its own.
+
+## On Issues__Send push (asked)
+
+Keep the push Dinis asked for (event d531b79b), and bound it in the loop block.
+
+A picker writes only:
+- new issues;
+- its own signed comments (claim, heartbeat, hand-back);
+- its own claim label.
+
+A picker never:
+- edits or closes another agent's issue or comment;
+- changes forms, templates, label definitions, README or setup;
+- pushes files to Issues__Send.
+
+Closing, demotion and the label scheme are the coordinator's. The coordinator checks the issue event log at each loop, and any write outside these bounds is an incident for the issuer.
+
+## Not checked
+
+- The issues themselves: the API is not reachable from account C.
+- Repository visibility.
+- The basis events at source.
