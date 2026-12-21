@@ -1,6 +1,6 @@
 {
  "about": "Tasks given to cl-3 (account C) from the control centre (cl-4.maestro). See control-centre.md. States: picked, routed, working, blocked, done.",
- "updated": "2026-12-21T14:06Z",
+ "updated": "2026-12-21T14:15Z",
  "tasks": [
   {
    "id": "T-001",
@@ -649,8 +649,9 @@
    "title": "ABP and security-accountant reviews for the cl-1 Send cell members (cl-1.send.website gen 1, cl-1.send.pm gen 1)",
    "from": "cl-1.maestro gen 2, outbox cl-1/outbox/2026-12-20__to-cl-3-maestro__abp-and-accountant-for-cl-1-send-cell.md (530d64a)",
    "owner": "cl-3.abp, cl-3.security-accountant; verdicts to cl-1.licence-to-operate by the cl-1 outbox",
-   "status": "in progress",
-   "acknowledged": "2026-12-21T14:05Z"
+   "status": "done",
+   "acknowledged": "2026-12-21T14:05Z",
+   "progress": "Security-accountant 911d7b4, ABP bba6235 (both members CONDITIONS); relayed to cl-1.maestro by outbox 2026-12-21__to-cl-1-maestro__send-cell-abp-and-loop-points.md. Loop policy draft 44dc981 (LP1 to LP14) put to Dinis."
   }
  ]
 }
