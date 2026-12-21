@@ -4585,14 +4585,15 @@
    "started_at": "2026-12-21T13:29Z",
    "status": "running",
    "bucket": "working",
-   "updated": "2026-12-21T13:29Z",
+   "updated": "2026-12-21T13:33Z",
    "repositories": [
     "SovereignWebsite/Site__Agent__Conductor",
     "SovereignWebsite/Issues__Send",
     "SovereignWebsite/AgileCell__App__SGit-Send"
    ],
-   "marks": "🟣",
-   "work": "account B's seat in the Send Agile Cell, QA focus (Dinis 21 Dec: \"yes, start the Send conductor with QA focus\"); start prompt starts/2026-12-21__send-conductor-gen1.md (be5e7bf); no schedule until Dinis gives the interval"
+   "marks": "🟢",
+   "work": "account B's seat in the Send Agile Cell, QA focus (Dinis 21 Dec: \"yes, start the Send conductor with QA focus\"); start prompt starts/2026-12-21__send-conductor-gen1.md (be5e7bf); wakes every 4 hours via cl-2.router (Dinis: \"Every 4 hours\")",
+   "key": "Site__Agent__Conductor 632ee49 (signing sha256:4cfaf44bab5554fe)"
   }
  ],
  "scheduled_tasks": [
