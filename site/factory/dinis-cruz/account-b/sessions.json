@@ -4576,6 +4576,23 @@
    ],
    "marks": "🟣",
    "work": "sovereignweb.org cell QA (Dinis 'Start QA agent' ~16:18 in the conductor's session): merges passed PRs once account B keeps the repository; until then sends ready-to-merge notes for cl-1"
+  },
+  {
+   "id": "session_01Kw9UwCZhyz7xjcztF63RSX",
+   "agent": "cl-2.send.conductor@dinis",
+   "gen": 1,
+   "parent": "session_01Kw9UwFF68a65ZgYuy11P3x (b.maestro gen 14)",
+   "started_at": "2026-12-21T13:29Z",
+   "status": "running",
+   "bucket": "working",
+   "updated": "2026-12-21T13:29Z",
+   "repositories": [
+    "SovereignWebsite/Site__Agent__Conductor",
+    "SovereignWebsite/Issues__Send",
+    "SovereignWebsite/AgileCell__App__SGit-Send"
+   ],
+   "marks": "🟣",
+   "work": "account B's seat in the Send Agile Cell, QA focus (Dinis 21 Dec: \"yes, start the Send conductor with QA focus\"); start prompt starts/2026-12-21__send-conductor-gen1.md (be5e7bf); no schedule until Dinis gives the interval"
   }
  ],
  "scheduled_tasks": [
