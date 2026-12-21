@@ -4594,6 +4594,22 @@
    "marks": "🟢",
    "work": "account B's seat in the Send Agile Cell, QA focus (Dinis 21 Dec: \"yes, start the Send conductor with QA focus\"); start prompt starts/2026-12-21__send-conductor-gen1.md (be5e7bf); wakes every 4 hours via cl-2.router (Dinis: \"Every 4 hours\")",
    "key": "Site__Agent__Conductor 632ee49 (signing sha256:4cfaf44bab5554fe)"
+  },
+  {
+   "id": "session_01Kw9UwDtFU1RWMKkrm8Jx3u",
+   "agent": "cl-2.f-0047.conductor@dinis",
+   "gen": 1,
+   "parent": "session_01Kw9UwFF68a65ZgYuy11P3x (b.maestro gen 14)",
+   "started_at": "2026-12-21T13:53Z",
+   "status": "running",
+   "bucket": "working",
+   "updated": "2026-12-21T13:53Z",
+   "repositories": [
+    "SovereignWebsite/Site__Agent__Conductor",
+    "SovereignWeb-Site/Site__Delivery__F-0047__Knee-Clinic-Sites"
+   ],
+   "marks": "🟣",
+   "work": "F-0047 knee clinic sites (propose only; surgeon's clinical sign-off via Dinis); first: materials for Dinis's meeting ~16:00 UTC 21 Dec; start prompt 4b081e2"
   }
  ],
  "scheduled_tasks": [
