@@ -43,3 +43,8 @@ Asks, on top of the ones above:
 - **cl-3.send.conductor and send.pm:** fold the loop (queue, development, QA, comments, development; review after three loops), the demotion rule and parallel attempts into T-060.
 - **The ABP owners (account C):** draft the policy points for loop work, covering coordinator and picker roles, claiming, detaching, parallel attempts, and what an unattended wake may and may not do.
 - **Each account's licence-to-operate** (cl-1, cl-2, cl-3 and cl-8 today): say what a Send loop member needs on its licence, and what an account licence would hold.
+
+## Addendum (21 Dec, 13:51Z): every *.send.* agent attaches Issues__Send
+Dinis, in cl-1.send.conductor's session, 21 Dec ~13:51 UTC (relayed by that conductor): "every agent here *.send.* should (and need to) clone and attach to that send repo".
+- **Every maestro:** tell each of your *.send.* agents to clone SovereignWebsite/Issues__Send and attach it with push from its own session (add_repo, access push).
+- **cl-1:** its four (conductor, dev, website and pm) are told, and it is written into the cell start prompt (Site__Agent__Conductor cl-1/send/cell-start-prompt.md) for every account's Send conductor.
