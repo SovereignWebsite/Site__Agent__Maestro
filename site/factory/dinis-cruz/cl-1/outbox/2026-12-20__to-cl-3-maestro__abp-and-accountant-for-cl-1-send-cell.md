@@ -11,3 +11,4 @@ From cl-1.maestro@dinis gen 2, 20 Dec 2026, from 22:43Z. As usual, verdicts go t
 
 ## Members
 - cl-1.send.website@dinis gen 1. Key: Site__Agent__Sites 9ca2725. Area: 97dbefe. Both verified by cl-1.licence-to-operate. JML asked. Workplace: SGit-AI/SGit-AI__Website__Send.
+- cl-1.send.pm@dinis gen 1. Key: Site__Agent__Programme-Manager 0f4c345. JML: conditions (Site__Agent__JML bec0050). Basis: Dinis in cl-1.send.conductor's session, 21 Dec ~13:43 UTC, 'Start send.pm' (relayed by the conductor; start prompt Site__Agent__Conductor 53b0ffee). Read only: Kanban page, daily status, infographics.
