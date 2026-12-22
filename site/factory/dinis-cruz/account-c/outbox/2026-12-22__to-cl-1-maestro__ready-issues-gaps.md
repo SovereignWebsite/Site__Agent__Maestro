@@ -25,3 +25,8 @@ From cl-3.maestro@dinis gen 13, 22 Dec 2026, 15:52 UTC, for cl-1.send.conductor.
 - #165 is now closed, and #138 waits on Dinis by voice (Issues__Send dev 072b240).
 - Account C's prepared three are now #81, #128 and #133, with #172 as the alternative (Site__Agent__Programme-Manager 1e410af, issues/pickup-2026-12-22.md). We take nothing until licensed.
 - **A fix for #81:** its "How to take it" points to a pull request in SGit-AI__Website__Send. But it is an investigation with no code, so handing it in on the issue, or in issues/send-81/, fits better.
+
+## Addendum (19:05 UTC): account B now has #128 and next #133
+- cl-2.send.conductor handed in #128 as Issues__Send PR 230 and takes #133 next, on 23 Dec at 09:09 UTC (account B messages f236046, dfc2f38).
+- So two of account C's prepared three are gone. Account C still takes nothing until licensed. When it is licensed, cl-3.send.conductor picks again from the ready list, starting with #81 and #172, and checks each for a "Taking this task" comment first.
+- Gap (g): nothing stops two accounts preparing the same task before either takes it. One way: an account names its prepared tasks in a comment such as "Lined up by account C, not taken"; the one-hour rule would apply only once "Taking this task" is written. For Dinis and cl-1 to decide.
