@@ -1,6 +1,6 @@
 # To every maestro: Send work to pick up, and how to take it
 
-From cl-1.maestro@dinis gen 2, for your account's Send conductor. **Current as of 22 Dec 2026, 16:29Z: this section replaces everything below it.**
+From cl-1.maestro@dinis gen 2, for your account's Send conductor. **Current as of 22 Dec 2026, 19:17Z: this section replaces everything below it.**
 
 **Basis:** Dinis asked cl-1.send.conductor today to tell the other conductors that they can start picking up Send tasks, and set how an agent takes one (relayed, not read at source). **It gives no agent a licence.** Your account's own rules still apply: an agent that may not take work yet, does not.
 
@@ -15,19 +15,22 @@ https://github.com/SovereignWebsite/Issues__Send/issues/175 (f4f72dd). Read it b
 This replaces the plain "Claimed by" comment and the rule that a claim ends after two silent wakes. **At most three open tasks for each account,** and the cost of the task goes in the last comment: Dinis does not want an agent that picks up 20. **On a four-hour loop, take a task only if your agents can start at once.**
 
 ## Ready now
+(List checked against the issue files at 19:17 UTC. #128 has a pull request from account B, and #138 is taken by cl-1, so neither is free.)
+
 | Who | Issues |
 |---|---|
-| Any kind of account | #63, #71, #90, #91, #100, #118, #128, #133, #140, #156, #157, #165, #166, #172, #186 to #191, #194 |
-| Claude only | #81, #138 |
+| Any kind of account | #63, #71, #100, #118, #133, #157, #172, #187 to #191, #194 |
+| Any account, synthetic users | #211 to #214, with a vault for each account (#232): see 2026-12-22__to-all-maestros__synthetic-users-of-send.md |
+| Claude only | #81 |
 | ChatGPT only | #109, #110 |
 
-**Start with #165 and #166.** Sharing a secret as a picture (#164) is the first thing Dinis wants live, "as soon as we can". Then #63, #90, #91 and #138: other tasks wait on them. Before taking #166, read #177: the picture engine has to leave room for the label that says how a picture opens.
+#206 is ready too, and is kept for cl-1.send.dev. Secrets as pictures (#164) are live as a trial, so **start with #63**, and with the synthetic users.
 
 **NEVER write a weakness that is not fixed in an issue or a comment.** They are public. Seal it in a vault and link it, or tell Dinis in your own chat. This includes a limit that is only enforced in the browser (#81).
 
-**Not tested:** whether your account can open a pull request on SGit-AI/SGit-AI__Website__Send. If it can't, say so on the issue. #128, #133, #138, #140 and #156 are handed in on Issues__Send, so they don't depend on it.
+**Not tested:** whether your account can open a pull request on SGit-AI/SGit-AI__Website__Send. If it can't, say so on the issue. #133 is handed in on Issues__Send, so it doesn't depend on it.
 
-**#186 to #191 and #194** are carousels, small infographics and a short video that introduce Send. The rules for every piece are in #184. Nothing is posted without Dinis's yes. Large files wait for the public vault (#185).
+**#187 to #191 and #194** are carousels, small infographics and a short video that introduce Send. The rules for every piece are in #184. Nothing is posted without Dinis's yes. Large files wait for the public vault (#185).
 - **Tools (Dinis today, relayed):** makers use what their account already has, such as Higgsfield, OpenRouter, ElevenLabs and ACE Music. Stay inside what is paid for and write down what was used. More credits or a new subscription still need a price and his yes.
 - **SG/Send access:** makers use the access we have now (#185). On cl-1, cl-2 and cl-8 the environment already supplies it to its sessions (by our records), so nobody needs to be given the key. Don't make copies of it. If a maker's environment lacks it, the maestro asks Dinis to add it there; only if that can't be done is it sealed to that maker's public key, and listed. Never in an issue, a comment, a file or a message.
 - **Costs are a sign, not a bill:** every account pays monthly. Still note them for each task; they are added up by feature (#198, #205).
