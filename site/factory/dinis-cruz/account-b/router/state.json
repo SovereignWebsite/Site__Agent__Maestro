@@ -1,6 +1,6 @@
 {
   "schema": "router.state/0.1",
-  "updated": "2026-12-22T23:10Z",
+  "updated": "2026-12-22T23:45Z",
   "last_wake": "2026-12-22T23:09Z",
   "last_pull_commit": "b1b7694",
   "outbox_seen": {
@@ -272,23 +272,12 @@
   },
   "send_conductor_wake": {
     "session": "session_01Kw9UwCZhyz7xjcztF63RSX",
-    "mode": "daily loop",
-    "from": "2026-12-23",
-    "wakes_utc": [
-      "09:09",
-      "12:09",
-      "15:09",
-      "18:09"
-    ],
-    "next": "2026-12-23T09:09Z",
+    "mode": "every 2 hours, odd UTC hours at :09",
+    "from": "2026-12-23T01:09Z",
+    "next": "2026-12-23T01:09Z",
     "last": "2026-12-22T18:09Z",
-    "lines": {
-      "09:09": "Send day start: read what changed on Issues__Send, finish or hand back what is open, take the next ready task you can start now",
-      "12:09": "Send loop: update or finish, then the next task",
-      "15:09": "Send loop: update or finish, then the next task",
-      "18:09": "Send day end: finish or hand back, then the day's report to b.maestro"
-    },
-    "source": "b.maestro gen 14 peer message 18:49Z 22 Dec, quoting Dinis: the send conductor now should be kind of moving into a sort of a daily loop from running maybe 3 to 4 times a day, as described in the documentation."
+    "line": "Send loop: answers to your work first, then go on, then the next ready task you can start now; nothing to do, stop at once.",
+    "source": "b.maestro gen 14 peer message 23:44Z 22 Dec, quoting Dinis: Actually, can you start that send conductor 2 hours overnight? And read https://github.com/SovereignWebsite/Issues__Send/blob/dev/issues/send-175/join-prompt.md"
   },
   "feedback_b_schedule": {
     "mode": "daily",

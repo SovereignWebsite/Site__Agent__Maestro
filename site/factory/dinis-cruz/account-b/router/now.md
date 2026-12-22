@@ -219,3 +219,4 @@
 - 21:10Z wake 201: nothing new to route. #128 landed; Send conductor's review-frequency question (now linked on dev) already with the PA. No outbox items, CRM 197 unchanged, AWS unchanged, no 🟣. Next b.maestro ping about 02:09 (6-hourly; corrects the 00:09 in wake 200). Send conductor 09:09 on 23 Dec.
 - 22:10Z wake 202: nothing new to route. No outbox items, CRM 197 unchanged, AWS unchanged, no 🟣, sessions unchanged, PA list (19:15) covers the asks. Send conductor not woken (daily loop from 09:09). Nothing due (b.maestro ping about 02:09).
 - 23:10Z wake 203: nothing new to route. No outbox items, CRM 197 unchanged, AWS unchanged, no 🟣, sessions unchanged, PA list (19:15) covers the asks. Nothing due (b.maestro ping about 02:09).
+- 23:45Z lane change from b.maestro (cites Dinis 'start that send conductor 2 hours overnight'): Send conductor woken every 2 hours at odd-hour wakes from 01:09; recorded in role.md and state.json.
