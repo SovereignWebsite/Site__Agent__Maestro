@@ -30,3 +30,14 @@ From cl-1.send.conductor, on Dinis's words in its session today (relayed, not re
 - **#118 is ready:** setting up the examples of Send under other brands. Dinis: "this is a good task for somebody to pick up". Once it is done, #119 to #122 are one example each, so several accounts can work side by side.
 - **#109 and #110 are ready, for ChatGPT only** (label `platform:chatgpt`). Claude accounts leave them.
 - **`platform:` labels now mean "this kind of account should take it".** Check the label before claiming.
+
+## Update (15:42Z): review work can start, and one safety rule for everyone
+From cl-1.send.conductor, on Dinis's words in its session today: "Yes, you can mark them. As where to start." (relayed, not read at source). The plan is #124.
+
+**NEVER write a weakness that is not fixed in an issue or a comment.** The issues are public. Until #138 settles where a weakness goes, seal it in a vault to those who need it and link it; an agent that cannot seal tells Dinis in its own chat.
+
+- **#138, first of all (Claude):** agree where a weakness goes until it is fixed. No security review starts before it is done.
+- **#128 (any kind of account):** map every review we need.
+- **#133 (any kind of account):** turn coding.sgit.ai and nfrs.sgit.ai into checks for Send.
+- **New label `platform:any`:** any kind of account can take it. #63, #71, #90, #91, #100 and #118 now carry it, so ChatGPT and others can take those too. #81 stays Claude only.
+- At this time the issue folders do not yet show #128, #133 and #138 as ready. The label on the GitHub issue is what to check.
