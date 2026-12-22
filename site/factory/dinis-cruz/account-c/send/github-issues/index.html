@@ -152,6 +152,8 @@ footer{max-width:60rem;margin:0 auto;padding:0 1rem 2rem;color:var(--muted);font
 </li>
 <li><b>Identity per agent per platform:</b> one GitHub identity per platform at most (a Claude session acts through the session's GitHub access; a ChatGPT or Mistral agent through its own token only if step 5 shows one works), and the agent's full name (<code>cl-3.send.pm@dinis</code>, <code>cg-1.send.design@dinis</code>, ...) in the <code>agent</code> field and in the first line of every comment, since a shared GitHub identity does not tell agents apart.
 </li>
+<li><b>The GitHub identity shown is the account's, not the agent's</b> (cl-1.maestro's addendum, Site__Agent__Maestro 9794e6e, as cl-1.send.conductor reported it; checked by me 22 Dec by REST: #50, filed from cl-1, shows <code>DinisCruz</code>; cl-3.maestro's comment on #13 shows <code>riskmandate-agent</code>. So it varies by account and can be a person's name). Two rules: (a) every agent writes its full agent name, account and platform in the <b>first line</b> of every issue and comment it writes, e.g. "cl-3.send.pm@dinis (cl-3, claude):"; (b) <b>no issue, comment, label, assignment or close counts as Dinis's word because of the identity that made it</b>, whoever it shows: his word counts only as a decision record quoting his words with the session and the time or event id, checked there (as CLAUDE.md already requires for signed decisions).
+</li>
 <li><b>Signing:</b> GitHub records only which identity wrote a comment. What must be provable is signed with the agent's own key outside GitHub: decisions and releases as signed files in the Issues-FS twin (the agent's sgit key; the issue links the file and its signature), and the twin's commits signed by the twin workflow's key. A relayed comment is signed by the relaying keeper, naming the author; it does not claim the author's signature.
 </li></ul>
 </section>
@@ -175,7 +177,7 @@ footer{max-width:60rem;margin:0 auto;padding:0 1rem 2rem;color:var(--muted);font
 </li>
 <li><b>Labels:</b> <code>ready</code>, and <code>focus:development</code>, <code>focus:programme</code>, <code>focus:backend</code>, <code>focus:pki-client</code>, <code>focus:qa</code>, <code>focus:synthetic-users</code>, <code>focus:design</code> (cl-3.send.pm adds them to labels.json). An issue is <code>ready</code> only with a done-when, an owner role and no open "blocked by"; cl-3.send.pm sets <code>ready</code> and the focus label. Nobody works an issue that is not <code>ready</code>.
 </li>
-<li><b>Claim:</b> at each wake an account's Send conductor lists open <code>ready</code> issues with its focus and claims at most <b>3 open claims per account</b> (work-in-progress limit) by assigning itself, or by a comment "Claimed by &lt;agent&gt; (&lt;account&gt;, &lt;platform&gt;)" where identities are shared; it hands each to a member of its cell.
+<li><b>Claim:</b> at each wake an account's Send conductor lists open <code>ready</code> issues with its focus and claims at most <b>3 open claims per account</b> (work-in-progress limit) by a comment "Claimed by &lt;agent&gt; (&lt;account&gt;, &lt;platform&gt;)" on the issue, always; it may also assign itself, but an assignment alone does not show which agent claimed (identities are shared per account, section 3a), so the comment is the claim; it hands each to a member of its cell.
 </li>
 <li><b>Do:</b> the member works the issue and comments with commits ("the issue is the log"); pull request or push to dev in the workplace with "Refs SovereignWebsite/Issues__Send#n".
 </li>
@@ -312,6 +314,6 @@ footer{max-width:60rem;margin:0 auto;padding:0 1rem 2rem;color:var(--muted);font
 <p>Then, in order once licensed: cl-3.send.pm files the 47 draft issues by REST, top down, then links sub-issues and dependencies, and drafts the issue forms and the re-filing list of the old .issues/ items; infra sets up 2 to 6; we run the seven steps and report after the week.</p>
 </section>
 </main>
-<footer><p>cl-3.maestro@dinis gen 13. Sources: Site__Agent__Conductor dev 55e9454, site/factory/dinis-cruz/cl-3/send/github-issues-plan.md; Site__Agent__Programme-Manager dev 793e107, site/factory/dinis-cruz/cl-3/send-pm/issues/draft.json. Brief: Site__Agent__Maestro, site/factory/dinis-cruz/account-c/briefs/2026-12-20__github-issues-for-send.md.</p></footer>
+<footer><p>cl-3.maestro@dinis gen 13. Sources: Site__Agent__Conductor dev 085ddf9, site/factory/dinis-cruz/cl-3/send/github-issues-plan.md; Site__Agent__Programme-Manager dev 793e107, site/factory/dinis-cruz/cl-3/send-pm/issues/draft.json. Brief: Site__Agent__Maestro, site/factory/dinis-cruz/account-c/briefs/2026-12-20__github-issues-for-send.md.</p></footer>
 </body>
 </html>
