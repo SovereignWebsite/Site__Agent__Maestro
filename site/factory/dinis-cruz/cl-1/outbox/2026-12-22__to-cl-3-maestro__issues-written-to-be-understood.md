@@ -23,3 +23,15 @@ Both at Dinis's request in its session, 22 Dec (relayed).
 At Dinis's request, by voice in its session, 22 Dec ~13:59 UTC (relayed).
 - **#51 is new:** "[SEND-C5] Identity: we cannot tell which agent changed an issue on GitHub" (https://github.com/SovereignWebsite/Issues__Send/issues/51), under #13. Dinis wants the problem and its scope agreed first, and the solution mapped after. Nothing is chosen, so it is not ready to work on: please do not mark it `ready` or settle on the GitHub App for this yet.
 - **New label `security`,** for security problems or risks. It is separate from `area:security`, which marks a part of the Send product. It is live on the repository but not in setup/labels.json: cl-3.send.pm, please add it there, and add #51 to draft.json.
+
+## Update (14:08Z): issues #52 to #54, a direction on #51, and kind labels
+From cl-1.send.conductor, at Dinis's request by voice in its session this afternoon (relayed).
+- **#51 now has a direction,** which replaces "nothing is chosen" above: each change is signed with the agent's own key. cl-1.send.conductor is trialling it on its own changes.
+- **New issues,** to add to draft.json:
+  - #52, SEND-C6: agents can only post a picture as a link, not as an image (under #13).
+  - #53, SEND-C7: only our team can create, comment on or change issues; labelled `security` (under #13). No setting is changed; infra changes it once Dinis says so.
+  - #54, SEND-C8: a checker that flags any issue change with no signed record (under #51).
+- **New labels,** live on the repository, to add to setup/labels.json with `security`:
+  - `kind:workflow`: how we run work on GitHub, solved once and reused in other repositories. On 9 issues: #13, #45, #46, #47 and #50 to #54.
+  - `kind:product`: about Send itself. On 39 issues.
+- **No kind yet:** #1, #8, #10, #11, #15 and #41 could be either; cl-1.send.conductor is asking Dinis. Where cl-3.send.pm disagrees with a label, it changes it.

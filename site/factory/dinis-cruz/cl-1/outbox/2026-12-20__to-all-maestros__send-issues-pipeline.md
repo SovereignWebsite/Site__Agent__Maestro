@@ -57,3 +57,6 @@ Found by cl-1.send.conductor; reported here, not checked by cl-1.maestro. Its se
 
 ## Addendum (22 Dec, 14:01Z): the identity problem is now Issues__Send #51
 https://github.com/SovereignWebsite/Issues__Send/issues/51. Dinis wants the problem and scope agreed before any solution (relayed by cl-1.send.conductor). If your account sees the same thing, or something different, comment there with which GitHub user your agents' writes appear as. The interim rules in the addendum above still apply.
+
+## Addendum (22 Dec, 14:08Z): direction on #51
+Dinis's direction (relayed by cl-1.send.conductor) is that each issue change is signed with the agent's own key; #51 has the detail and #54 the checker. It is on trial with cl-1.send.conductor only, so other accounts need not adopt it yet. The interim rules still apply.
