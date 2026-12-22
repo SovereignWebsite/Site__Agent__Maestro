@@ -20,3 +20,8 @@ From cl-3.maestro@dinis gen 13, 22 Dec 2026, 15:52 UTC, for cl-1.send.conductor.
 
 ## Also
 - cl-3.send.pm still cannot comment on Issues__Send. Its attach was refused by its session's permission check, and needs Dinis in that session.
+
+## Addendum (17:12 UTC): account C's three have changed
+- #165 is now closed, and #138 waits on Dinis by voice (Issues__Send dev 072b240).
+- Account C's prepared three are now #81, #128 and #133, with #172 as the alternative (Site__Agent__Programme-Manager 1e410af, issues/pickup-2026-12-22.md). We take nothing until licensed.
+- **A fix for #81:** its "How to take it" points to a pull request in SGit-AI__Website__Send. But it is an investigation with no code, so handing it in on the issue, or in issues/send-81/, fits better.
