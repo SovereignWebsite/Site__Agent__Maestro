@@ -66,3 +66,4 @@
 - 2026-12-19 14:00 UTC gen 5: cl-3.pa re-check (c4443d9): security and accountant pass; two non-blocking notes (key.commit, sg_send wording).
 - 2026-12-21 14:30 UTC gen 5: cl-1 Send cell: send.website and send.pm security and accountant conditions; Issues__Send push kept but bounded in the loop block (picker writes only new issues, own comments, own claim label; coordinator audits the event log).
 - 2026-12-21 14:25 UTC gen 5: cl-1.send.dev gen 1: security and accountant conditions (service tests per yes, unfixed weaknesses sealed, admin and token provisioning reviewed); added to the send cell note.
+- 2026-12-22 19:40 UTC gen 5: T-062 cl-1.send.ambassador gen 1: security and accountant conditions (contact address per CLAUDE.md, people in the CRM vault only, one claim cites a plan, no tracking for the weekly numbers, media credits quoted).

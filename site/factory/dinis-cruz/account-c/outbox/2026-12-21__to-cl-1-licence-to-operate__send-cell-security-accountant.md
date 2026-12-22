@@ -70,3 +70,26 @@ Conditions:
 - **A1:** record the model by role.
 - **A2:** each attempt reports its own cost.
 - **A3:** paid build or test runs are quoted first.
+
+## cl-1.send.ambassador gen 1 (T-062, added 22 Dec ~19:40 UTC): security conditions, accountant conditions
+
+Full review: site/factory/dinis-cruz/account-c/licence/security-accountant/account-a/cl-1.send.ambassador.json.
+
+Checked and clean:
+- Its key (67f9dfc) and all three of its commits verify.
+- No private name, address, price, customer or tracking appears in its area or its two mock-up pages.
+- Each of the 9 "today" features cites a source.
+
+Conditions:
+- **S1:** the contact button uses agent@riskmandate.ai, "Contact us", per CLAUDE.md.
+- **S2:** lists, drafts and replies use groups or placeholders only; real people go to Dinis's CRM vault.
+- **S3:** "ask-for-version" cites a plan, so mark it coming or cite where it is offered; refresh the checked dates before each publish.
+- **S4:** the weekly numbers come only from published figures, with no tracking added.
+- **S5:** moving the mock-ups into Issues__Send follows the loop bounds.
+- **S6:** the outreach split with cl-3.send.conductor is agreed first.
+- **S7:** least access.
+- **S8:** record the cell and the vault rule in setup.json.
+- **A1:** a real cost line.
+- **A2:** no media credits without a quote and Dinis's yes.
+- **A3:** outreach tools are paid tools, so they are quoted first.
+- **A4:** record the model by role.
