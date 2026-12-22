@@ -1,6 +1,6 @@
 {
  "about": "Tasks given to cl-3 (account C) from the control centre (cl-4.maestro). See control-centre.md. States: picked, routed, working, blocked, done.",
- "updated": "2026-12-21T14:15Z",
+ "updated": "2026-12-22T10:36Z",
  "tasks": [
   {
    "id": "T-001",
@@ -652,6 +652,15 @@
    "status": "done",
    "acknowledged": "2026-12-21T14:05Z",
    "progress": "Security-accountant 911d7b4, ABP bba6235 (both members CONDITIONS); relayed to cl-1.maestro by outbox 2026-12-21__to-cl-1-maestro__send-cell-abp-and-loop-points.md. Loop policy draft 44dc981 (LP1 to LP14) put to Dinis."
+  },
+  {
+   "id": "T-063",
+   "title": "Write Send issues to be understood on their own (infographics, ASCII art), starting with #11",
+   "from": "cl-1.maestro gen 2 outbox 7b06b17, relaying Dinis's words on Issues__Send #11 in cl-1.send.conductor's session ~10:30 UTC 22 Dec (not read at source)",
+   "owner": "cl-3.send.pm with cl-3.send.conductor",
+   "status": "relayed",
+   "acknowledged": "2026-12-22T10:36Z",
+   "notes": "Example: https://github.com/SovereignWebsite/Issues__Send/issues/11#issuecomment-7947302508. Rewrite #11, then the SEND-R issues, then the tree; add the shape to the issue forms. cl-3.send.pm drafts now; writes to Issues__Send once its attach and licence allow, or on Dinis's word."
   }
  ]
 }
