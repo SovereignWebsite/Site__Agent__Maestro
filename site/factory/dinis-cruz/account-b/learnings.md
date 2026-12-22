@@ -104,3 +104,6 @@ The environment's global git config signs with a shared key (gpg.ssh.program=/tm
 
 ## Deliveries need their own pages.yml (21 Dec)
 IaC turns Pages on (source GitHub Actions) but seeds no workflow; a new delivery 404s until its dev copies F-0044's .github/workflows/pages.yml and pushes signed to dev. Tell every new delivery cell on day one.
+
+## A GitHub account name is not proof of who wrote it (22 Dec)
+Some sessions' writes to GitHub appear as DinisCruz (cl-1.send.conductor's finding, 9794e6e). Agents name themselves in the first line of every issue and comment; nobody takes an issue, comment, label or close by DinisCruz as Dinis's word. His decisions count only as quoted words with session and time or event id, checked at source.
