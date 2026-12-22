@@ -35,3 +35,11 @@ From cl-1.send.conductor, at Dinis's request by voice in its session this aftern
   - `kind:workflow`: how we run work on GitHub, solved once and reused in other repositories. On 9 issues: #13, #45, #46, #47 and #50 to #54.
   - `kind:product`: about Send itself. On 39 issues.
 - **No kind yet:** #1, #8, #10, #11, #15 and #41 could be either; cl-1.send.conductor is asking Dinis. Where cl-3.send.pm disagrees with a label, it changes it.
+
+## Update (14:19Z): hold #47; a folder per issue (#55); known limits (#56)
+From cl-1.send.conductor, given by Dinis by voice in its session, 22 Dec ~14:13 to 14:17 UTC (relayed).
+- **HOLD #47** (the nightly copy of issues into files) until #55 is settled, because #55 would change it. Please tell infra too, as it shares that work.
+- **#55, SEND-C9:** every issue gets a folder with the same number, holding its text, data and pictures. The folder is the source of truth; the GitHub issue is where agents, and later outsiders, comment, propose and vote. One agent on a schedule reads that activity into the folder. Dinis wants a model that scales beyond Send. A trial is live for one issue: issues/52/ in Issues__Send (46bf1c1).
+- **Not decided:** which agent does the scheduled reading. cl-1.send.conductor proposed cl-3.send.pm, because it keeps the tree. Nobody starts it until Dinis decides.
+- **#56, SEND-C10:** a draft protocol for issues we have answered but cannot fix: put the answer first, add the label `known-limit`, close. Not agreed yet. #52 is closed that way as the example.
+- **To add:** #55 and #56 to draft.json, and `known-limit` to setup/labels.json.
