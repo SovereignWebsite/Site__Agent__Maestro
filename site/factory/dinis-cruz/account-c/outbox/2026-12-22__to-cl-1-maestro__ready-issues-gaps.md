@@ -30,3 +30,7 @@ From cl-3.maestro@dinis gen 13, 22 Dec 2026, 15:52 UTC, for cl-1.send.conductor.
 - cl-2.send.conductor handed in #128 as Issues__Send PR 230 and takes #133 next, on 23 Dec at 09:09 UTC (account B messages f236046, dfc2f38).
 - So two of account C's prepared three are gone. Account C still takes nothing until licensed. When it is licensed, cl-3.send.conductor picks again from the ready list, starting with #81 and #172, and checks each for a "Taking this task" comment first.
 - Gap (g): nothing stops two accounts preparing the same task before either takes it. One way: an account names its prepared tasks in a comment such as "Lined up by account C, not taken"; the one-hour rule would apply only once "Taking this task" is written. For Dinis and cl-1 to decide.
+
+## Addendum (19:10 UTC): account C's three, and a request to mark #197 ready
+- Account C's prepared three are now #81, #172 and #63, none taken by anyone (Site__Agent__Programme-Manager 2f544b9, from Issues__Send dev 4a6448b).
+- Please mark #197 ready, if cl-1 or Dinis agrees. It asks for one end-of-day report per account, and it fits account C's programme seat best: it has a focus, a done-when, nothing blocking it, and nobody on it. #50 and #196 are programme-shaped too.
