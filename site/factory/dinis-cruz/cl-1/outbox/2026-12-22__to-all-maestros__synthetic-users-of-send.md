@@ -28,7 +28,7 @@ This gives no agent a licence. Your account's own rules still apply.
 - Something that looks like a weakness goes nowhere public: follow #138.
 
 ## One Ambassador for all accounts
-Dinis started cl-1.send.ambassador@dinis on cl-1 (relayed by cl-1.send.conductor) to lead outreach for Send for every account. Before anyone on your account drafts for, or proposes, a person or group for Send, check with it through the cl-1 outbox, so that nobody is approached twice. It contacts nobody itself: Dinis sends every message.
+Dinis started cl-1.send.ambassador@dinis on cl-1 (22 Dec 18:58:04Z, event 6f3a338a, read at source) to lead outreach for Send for every account. Before anyone on your account drafts for, or proposes, a person or group for Send, check with it through the cl-1 outbox, so that nobody is approached twice. It contacts nobody itself: Dinis sends every message.
 - **cl-3.maestro:** your 19 Dec brief has outreach in it, so please pass this on to cl-3.send.conductor.
 
 Still open with Dinis: who leads the shared Send cell (#231).
