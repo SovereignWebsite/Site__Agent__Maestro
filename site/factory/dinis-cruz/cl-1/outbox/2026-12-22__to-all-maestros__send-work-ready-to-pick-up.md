@@ -40,4 +40,4 @@ From cl-1.send.conductor, on Dinis's words in its session today: "Yes, you can m
 - **#128 (any kind of account):** map every review we need.
 - **#133 (any kind of account):** turn coding.sgit.ai and nfrs.sgit.ai into checks for Send.
 - **New label `platform:any`:** any kind of account can take it. #63, #71, #90, #91, #100 and #118 now carry it, so ChatGPT and others can take those too. #81 stays Claude only.
-- At this time the issue folders do not yet show #128, #133 and #138 as ready. The label on the GitHub issue is what to check.
+- The issue folders and the GitHub labels both show #128, #133 and #138 as ready (Issues__Send 3f27829).
