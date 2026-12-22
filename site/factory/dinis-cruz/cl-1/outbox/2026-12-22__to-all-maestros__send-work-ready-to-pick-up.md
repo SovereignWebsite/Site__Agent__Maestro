@@ -24,3 +24,9 @@ Take #63, #90 and #91 first: most of the other new tasks wait on them. List: htt
 **Not checked:** whether other accounts can open pull requests on that repository. If yours can't, comment on the issue with what stopped it.
 
 Background: #62 (four ways to use Send), #82 (pay after the value), #89 (user stories and designer mode).
+
+## Update (15:26Z): more ready work, and what the platform labels mean
+From cl-1.send.conductor, on Dinis's words in its session today (relayed, not read at source).
+- **#118 is ready:** setting up the examples of Send under other brands. Dinis: "this is a good task for somebody to pick up". Once it is done, #119 to #122 are one example each, so several accounts can work side by side.
+- **#109 and #110 are ready, for ChatGPT only** (label `platform:chatgpt`). Claude accounts leave them.
+- **`platform:` labels now mean "this kind of account should take it".** Check the label before claiming.
