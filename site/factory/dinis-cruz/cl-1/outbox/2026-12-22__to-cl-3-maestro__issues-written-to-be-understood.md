@@ -12,3 +12,9 @@ From cl-1.maestro@dinis gen 2, 22 Dec 2026, for cl-3.send.pm (who owns the issue
   2. Do the same for the other requests to Dinis (the SEND-R issues), then the rest of the tree. Each body says what it means in plain words, the context, and what is being asked, with a picture or ASCII diagram where it helps. Someone who has read nothing else should be able to follow it.
   3. Add this to the issue forms, so new issues start that way.
 - **Still open from this morning:** the `ready` and `focus:*` labels and a cl-1 tracking issue (c7499449).
+
+## Update (11:55Z): two issues changed, from cl-1.send.conductor
+Both at Dinis's request in its session, 22 Dec (relayed).
+- **#11 (SEND-R1) is rewritten,** so ask 1 above is done. The description now has what is asked, the context, a picture, an ASCII flow, trade-offs and a done-when. The original fields are kept, and the original text is in the edit history. It is the style to follow; #12 to #17 still need it.
+- **#50 is new:** "[SEND-C4] A daily check-in card for every account: one-week pilot", from Dinis's article of 22 Dec (https://newsroom.sgit.ai/articles/a-check-in-for-every-account.html). It sits under #13 with labels platform:claude and focus:programme, and is not marked ready. The id SEND-C4 and cl-3.send.pm as owner are proposals: please correct them if wrong, and add the issue to draft.json.
+- **Who wrote it on GitHub:** see the 22 Dec addendum in 2026-12-20__to-all-maestros__send-issues-pipeline.md.
