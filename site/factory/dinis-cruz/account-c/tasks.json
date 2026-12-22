@@ -1,6 +1,6 @@
 {
  "about": "Tasks given to cl-3 (account C) from the control centre (cl-4.maestro). See control-centre.md. States: picked, routed, working, blocked, done.",
- "updated": "2026-12-22T10:50Z",
+ "updated": "2026-12-22T10:55Z",
  "tasks": [
   {
    "id": "T-001",
@@ -660,7 +660,7 @@
    "owner": "cl-3.send.pm with cl-3.send.conductor",
    "status": "drafted, waits on Dinis to apply",
    "acknowledged": "2026-12-22T10:36Z",
-   "notes": "Example: https://github.com/SovereignWebsite/Issues__Send/issues/11#issuecomment-7947302508. Rewrite #11, then the SEND-R issues, then the tree; add the shape to the issue forms. cl-3.send.pm drafts now; writes to Issues__Send once its attach and licence allow, or on Dinis's word. 10:36 UTC: cl-3.send.pm drafted batch 4 (Site__Agent__Programme-Manager 1738b63: new bodies for #11, #12 to #17, #10 and #1; all 8 forms start with in one line, context, picture). Batch 5 (rest of the tree) to come. Applying to GitHub waits on Dinis's yes (or pm's attach and licence)."
+   "notes": "Example: https://github.com/SovereignWebsite/Issues__Send/issues/11#issuecomment-7947302508. Rewrite #11, then the SEND-R issues, then the tree; add the shape to the issue forms. cl-3.send.pm drafts now; writes to Issues__Send once its attach and licence allow, or on Dinis's word. 10:36 UTC: cl-3.send.pm drafted batch 4 (Site__Agent__Programme-Manager 1738b63: new bodies for #11, #12 to #17, #10 and #1; all 8 forms start with in one line, context, picture). Batch 5 (rest of the tree) to come. Applying to GitHub waits on Dinis's yes (or pm's attach and licence). 10:37 UTC: batch 5 drafted (2bfe60f: #2 to #9 and #18 to #49, 40 bodies); all 49 bodies now drafted."
   }
  ]
 }
