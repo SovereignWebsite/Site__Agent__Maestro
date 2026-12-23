@@ -242,3 +242,4 @@
 - 19:10Z wake 223: nothing new to route (no outbox items, CRM 199 unchanged, AWS unchanged, no 🟣, sessions unchanged, PA list 16:15). Send loop wake sent 19:09. Next: b.maestro ping 20:09; Send wake 21:09.
 - 20:10Z wake 224: cl-1 outbox note to b.maestro (conductor site check fails) pointed in the 4-hourly digest; PA told of crm.chatgpt gen 2's snapshot question and send.conductor's drawings question. CRM 199 unchanged, AWS unchanged, no 🟣. Next: Send wake 21:09; AWS check 10:09 on 24 Dec; b.maestro ping 02:09.
 - 21:10Z wake 225: pointed b.maestro to cl-3's updated site-checks note; told PA that crm.dev waits on Dinis's yes for the vault-link fix. Send loop wake sent 21:09. CRM 199 unchanged, AWS unchanged, no 🟣. Next: Send wake 23:09; b.maestro ping 03:09.
+- 22:10Z wake 226: told PA that rec-27/rec-30 YouTube posts wait on a day from Dinis. No outbox items, CRM 199 unchanged, AWS unchanged, no 🟣. Next: Send wake 23:09; b.maestro ping 03:09.
