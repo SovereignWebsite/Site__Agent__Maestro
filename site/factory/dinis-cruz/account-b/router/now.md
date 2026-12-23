@@ -228,3 +228,4 @@
 - 05:10Z wake 209: nothing new to route. No outbox items, CRM 198 unchanged, AWS unchanged, no 🟣, sessions unchanged, PA list (19:15) covers the asks. Send loop wake sent 05:09. Next: Send wake 07:09; b.maestro ping about 08:09.
 - 06:10Z wake 210: nothing new to route. No outbox items, CRM 198 unchanged, AWS unchanged, no 🟣; Send conductor handed in #214 and #234, takes #194 at 07:09. PA list (19:15) covers the asks. Nothing due (07:09 Send wake; b.maestro ping about 08:09).
 - 07:10Z wake 211: nothing new to route. No outbox items, CRM 198 unchanged, AWS unchanged, no 🟣, sessions unchanged, PA list (19:15) covers the asks. Send loop wake sent 07:09. Next: b.maestro ping about 08:09; Send wake 09:09.
+- 08:10Z wake 212: nothing new to route. CRM 198 unchanged, AWS unchanged, no 🟣; Send conductor handed in #194. b.maestro 6-hourly digest sent. Next: 09:09 Send wake; 10:09 feedback.b daily round and AWS PR check; b.maestro ping about 12:09.
