@@ -209,6 +209,19 @@
    "gen": 1,
    "parent": "cl-3.maestro gen 13",
    "status": "started 11:47 UTC 19 Dec by cl-3.maestro gen 13 on Dinis's words (event 58dac1bb); start prompt start-prompts/2026-12-19__cl-3.send.conductor-gen1.md"
+  },
+  {
+   "id": "session_01Kw9UwEvWgVLge427Afxdha",
+   "url": "https://claude.ai/code/session_01Kw9UwEvWgVLge427Afxdha",
+   "agent": "cl-3.send.pm@dinis",
+   "generation": 2,
+   "started_by": "cl-3.send.conductor gen 1",
+   "started_at": "2026-12-23T19:34Z",
+   "repositories": [
+    "SovereignWebsite/Issues__Send (source, push)",
+    "SovereignWebsite/Site__Agent__Programme-Manager (home; attach refused, waits on Dinis in its session)"
+   ],
+   "status": "setting up; not licensed"
   }
  ],
  "scheduled_tasks": [

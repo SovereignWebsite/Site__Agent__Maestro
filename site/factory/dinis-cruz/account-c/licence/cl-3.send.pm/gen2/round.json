@@ -9,5 +9,6 @@
   "cl-3.security-accountant"
  ],
  "r1": "given 2026-12-23T19:31:58Z, event c58642ef (r1.json)",
- "state": "waiting for the session to start and publish its key and area; no push to Issues__Send until licensed"
+ "state": "started 19:34 UTC 23 Dec; its home attach (Site__Agent__Programme-Manager) was refused by its session's permission check and waits on Dinis there; no key yet",
+ "session": "https://claude.ai/code/session_01Kw9UwEvWgVLge427Afxdha"
 }
