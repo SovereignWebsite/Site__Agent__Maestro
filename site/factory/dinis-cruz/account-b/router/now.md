@@ -240,3 +240,4 @@
 - 17:10Z wake 221: nothing new to route (no outbox items, CRM 199 unchanged, AWS unchanged, no 🟣, sessions unchanged, PA list 16:15). Send loop wake sent 17:09. Next: AWS check 18:09; Send wake 19:09; b.maestro ping 20:09.
 - 18:10Z wake 222: nothing new to route (no outbox items, CRM 199 unchanged, AWS unchanged, no 🟣, PA list 16:15). AWS PR check sent to aws.conductor. Next: Send wake 19:09; b.maestro ping 20:09.
 - 19:10Z wake 223: nothing new to route (no outbox items, CRM 199 unchanged, AWS unchanged, no 🟣, sessions unchanged, PA list 16:15). Send loop wake sent 19:09. Next: b.maestro ping 20:09; Send wake 21:09.
+- 20:10Z wake 224: cl-1 outbox note to b.maestro (conductor site check fails) pointed in the 4-hourly digest; PA told of crm.chatgpt gen 2's snapshot question and send.conductor's drawings question. CRM 199 unchanged, AWS unchanged, no 🟣. Next: Send wake 21:09; AWS check 10:09 on 24 Dec; b.maestro ping 02:09.
