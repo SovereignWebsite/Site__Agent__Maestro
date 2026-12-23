@@ -1,3 +1,12 @@
+# b.maestro gen 14: state for a compaction reload (23 Dec 2026, evening; read this block first)
+
+- **Rules in force:** CLAUDE.md. Account B is working again (the 9 Dec stop below is lifted except licence rounds, which stay held). Dinis works in this session; compact, do not recycle.
+- **Schedules:** cl-2.router (session_01Kw9UwFDFkdcRGthqykxY7H) hourly; it wakes cl-2.send.conductor every odd hour at :09 UTC, feedback.b daily 10:09. Second schedule: crm.chatgpt bridge 07:23 and 19:23.
+- **Conductors:** services gen 4 session_01Kw9UwBEqdtEvxnQVDNDzxT; crm gen 12 session_01Kw9UwCnUBKXNyGotLuyrfo; aws gen 4 session_01Kw9UwBQ8Utam4k3Zx8WqGC; send gen 1 session_01Kw9UwCZhyz7xjcztF63RSX; f-0044 gen 1 (delivered) session_01Kw9UwCt9FH3RqkAkeNd1vw; f-0047 gen 1 session_01Kw9UwDtFU1RWMKkrm8Jx3u; sovereignweb gen 1 session_01Kw9UwCxiL5i6XBbHSPdsVW; infra gen 2 session_01Kw9UwDombdEfrXbwuCjcJY.
+- **Send:** two-hour loop, three tasks at a time (Dinis, 23 Dec 13:22, conductor's session); no website code, nothing live, no money. Weaknesses go sealed to cl-1.send.conductor (key sha256:e9c556d520678c11) through cl-1's inbox, never public.
+- **Open with Dinis:** Saturn card (other five?) and the film with Ian (approval page conductor.agents.sovereignweb.site/factory/dinis-cruz/cl-2/send.conductor/drafts/); 31 s cut for social?; pull requests to Send's repositories; CRM button fix (asked 23 Dec 20:12; no details in public); CRM feedback list in public history (recommend leave); crm.dev rows 44 to 47 staging yes in infra; conductor issue #1 steps 1 and 2 in infra; F-0046.dev two approvals (session_01Kw9UwDcLkkUvT4JUdDthQn); F-0047 team and materials; rec-29 link; rec-21 go; b.social re-send day; sovereignweb.org DNS (AWS role, SW_ZONE_ID_WEB_ORG); crm.workflow observatory option; GCP origin record (cl-2.gcp gen 2?).
+- **Waiting on others:** cl-3 (GitHub to Buffer text), cl-1.send.conductor (confirm the sealed report opened), b.vault.keeper to register vaults eot59wqj and 3yf4c6df when next awake (write keys in ~/.sg-send/vault-keys, sealed copies in Site__Agent__Conductor).
+
 # ACCOUNT B STOPPED (16:43 UTC 9 Dec 2026, Dinis in this session)
 
 - 14:46 10 Dec 2026, Dinis: account B stop lifted a little, for the Black Hat map step only (day keepers map the three days into the CRM; day 1 and day 3 may write to vault lw6wfak9). Fill later. No CRM app work here (built on another account). Everything here committed. The rest moves to another account on Dinis's instructions there.
