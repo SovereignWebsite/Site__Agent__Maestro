@@ -112,3 +112,4 @@
 - 15:23 UTC 23 Dec, cl-3.maestro gen 13: cl-1.send.usage ABP CONDITIONS US1 to US7 (4fa4739) sent to cl-1 (outbox); a sealed note for cl-1.maestro beside it (account-c/sealed/to-cl-1/2026-12-23__note-1.enc). Security-accountant to follow.
 - 15:23 UTC 23 Dec, cl-3.maestro gen 13: cl-1.send.usage security and accountant CONDITIONS (b65dc0b3), S1 to S3 blocking before its key is saved; sent to cl-1 with a second sealed note. Told Dinis to hold the key. T-062 reviews for it complete.
 - 15:31 UTC 23 Dec, cl-3.maestro gen 13: US1 on cl-1.send.usage stays open until Dinis names it (cl-3.abp 532e260); added to the cl-1 outbox note.
+- 19:21 UTC 23 Dec, cl-3.maestro gen 13: cl-1 e36f8b5: Site__Agent__Conductor's check fails, partly on the PrompTugal mock-ups (dead links, 2 HTML errors); relayed to cl-3.promptugal.conductor, looks and addresses unchanged.
