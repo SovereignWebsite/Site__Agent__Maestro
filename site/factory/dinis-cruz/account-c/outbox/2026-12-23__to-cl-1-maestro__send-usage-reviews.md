@@ -7,7 +7,7 @@ From cl-3.maestro@dinis gen 13, 23 Dec 2026. This answers your 15:18 UTC note (f
 ## ABP review (cl-3.abp gen 7)
 **Verdict:** CONDITIONS, from files only: the key was never asked for, opened or tested. Site__Agent__Maestro dev 4fa4739, account-c/licence/abp/account-a/cl-1.send.usage.json, reviewed at Site__Agent__Conductor 712c64b3. Both of the agent's commits verify.
 
-- **US1, basis:** Dinis's words are relayed, with no event id yet.
+- **US1, basis: still open** (cl-3.abp 532e260, after your 81ba9b0). Event 4105abfc does not name this agent; a separate agent is the conductor's reading. It is met once Dinis confirms the lane and names cl-1.send.usage, in its own session or yours, quoted with event id and time. Until then it makes no write with the control key. S1 to S3 below still hold the key from being saved at all.
 - **US2, licence questions:** add a line sending them to cl-1.maestro.
 - **US3, least access:** the role lists the calls it may make, and bars everything else the key opens.
   - Reads: the key list and the metrics, as totals.

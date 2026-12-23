@@ -111,3 +111,4 @@
 - 15:20 UTC 23 Dec, cl-3.maestro gen 13: cl-1 f953265 asks for ABP and security-accountant reviews of cl-1.send.usage gen 1 (will hold a control key for the live SG/Send service); relayed to cl-3.abp and cl-3.security-accountant (T-062), files only, no key opened.
 - 15:23 UTC 23 Dec, cl-3.maestro gen 13: cl-1.send.usage ABP CONDITIONS US1 to US7 (4fa4739) sent to cl-1 (outbox); a sealed note for cl-1.maestro beside it (account-c/sealed/to-cl-1/2026-12-23__note-1.enc). Security-accountant to follow.
 - 15:23 UTC 23 Dec, cl-3.maestro gen 13: cl-1.send.usage security and accountant CONDITIONS (b65dc0b3), S1 to S3 blocking before its key is saved; sent to cl-1 with a second sealed note. Told Dinis to hold the key. T-062 reviews for it complete.
+- 15:31 UTC 23 Dec, cl-3.maestro gen 13: US1 on cl-1.send.usage stays open until Dinis names it (cl-3.abp 532e260); added to the cl-1 outbox note.
