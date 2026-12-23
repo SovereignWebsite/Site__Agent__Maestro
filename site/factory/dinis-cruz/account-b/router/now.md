@@ -222,3 +222,4 @@
 - 23:45Z lane change from b.maestro (cites Dinis 'start that send conductor 2 hours overnight'): Send conductor woken every 2 hours at odd-hour wakes from 01:09; recorded in role.md and state.json.
 - 00:10Z wake 204: nothing new to route. No outbox items, CRM 197 unchanged, AWS unchanged, no 🟣; Send conductor reports #239 and #133 handed in, takes #213 at 01:09. PA list (19:15) covers the asks. Nothing due (01:09 Send wake; b.maestro ping about 02:09).
 - 01:10Z wake 205: Send loop wake sent (first two-hourly). New CRM branch design/compare-task-draft (dd76a9b), 198 branches; crm.conductor woken. No outbox items, AWS unchanged, no 🟣, sessions unchanged. Next: b.maestro ping about 02:09; Send wake 03:09.
+- 02:10Z wake 206: nothing new to route. CRM 198 unchanged, AWS unchanged, no 🟣; Send conductor handed in #213, takes #212 at 03:09. b.maestro 6-hourly digest sent. Next: Send wake 03:09; b.maestro ping about 08:09.
