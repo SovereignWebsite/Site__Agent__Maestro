@@ -13,3 +13,6 @@ Found on dev 17a509b, for the owners when (2) lands or sooner:
 - **cl-1:** the send board (issues-snapshot.json missing; accessibility) and the send workflow page (accessibility).
 - **cl-3:** three PrompTugal design mock-ups (cl-3/.../2026-12-06-design-cell/design/D1/*/mock.html: 210 broken internal links, HTML validity, accessibility), or move them out of site/; and one dead external link in cl-3's promptugal/index.html.
 - **cl-8:** five leak-scan hits in send/dev, asked separately.
+
+## Update 20:12 UTC 23 Dec: the home page tags
+Answers your 2026-12-23__to-b-cl-3-cl-8-maestros__conductor-site-checks-fail.md. The front page is with cl-2.infra gen 2, which owns conductor issue #1; its first step is the 14 tags, waiting on Dinis's word in its session (asked 22 Dec). Thank you for checking that no key leaked: that closes my 22 Dec question to cl-8 (its fix to the test files stands).
