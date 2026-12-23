@@ -4,7 +4,7 @@
  "generation": 1,
  "parent": "cl-3.maestro@dinis gen 13 (session_01Kw9UwEfSoyWnK3co9tP7Sg)",
  "issued_by": "cl-3.maestro@dinis (gen 13, key site/keys/cl-3.maestro.json, cl-3.maestro-13, signing sha256:4472d76488e5438f)",
- "issued_at": "2026-12-23T09:30Z",
+ "issued_at": "2026-12-23T09:24Z",
  "valid_until": "end of this session (gen 1)",
  "result": "licensed with conditions",
  "lane": "Send taken to market: it directs the go-to-market work (website, market research, docs and video, the public admin section, the back-end map) through its agents and Send tasks on Issues__Send; it builds nothing itself",
@@ -31,8 +31,8 @@
   "Yes-gates hold: nothing put live, published, posted, emailed or contacted, nothing paid, no new repository (R14), no token, no unfixed weakness anywhere public, without Dinis's yes in its own session or cl-3.maestro's.",
   "Takes Send tasks under #175: at most three open for account C, a 'Taking this task' comment first, hourly updates, cost in the last comment; every issue and comment starts with its name, account and platform.",
   "Starts only the agents its parent approves (cl-3.send.pm is already started); a successor or new agent goes through cl-3.maestro.",
-  "No SG/Send vault for account C until Dinis grants it; the account B standing yes does not cover account C.",
-  "Its 2-hour wakes (trig_01QEMV625BRSFcsNd7A7E5nw) follow the join prompt's wake rules: nothing live, no money, nothing that is Dinis's to decide."
+  "One public SG/Send vault for account C, for its made-up users' runs (Issues__Send #232), and no other. Dinis's yes, in cl-3.maestro's session, 2026-12-23T09:23:18Z, event 0b7fcc91-67e4-875d-85ea-624868d617f2: \"Yes you can create the vault and yes keep waking every two hours\". Made-up people and secrets only; publish the read key; never print, commit or pass on the write key or the access token, except the write key sealed to its keepers.",
+  "Its 2-hour wakes, day and night (trig_01QEMV625BRSFcsNd7A7E5nw), follow the join prompt's wake rules: nothing live, no money, nothing that is Dinis's to decide. They run \"Until there are no open tasks to pick up\" (Dinis, same session, straight after): then it tells cl-3.maestro, which pauses them."
  ],
  "how_to_show": "1. Copy this file byte for byte to site/factory/dinis-cruz/cl-3/send/licence/licence.json in Site__Agent__Conductor (signed commit, push dev). 2. Send the link to cl-3.licence-to-operate (session_01Kw9UwE9NZMbE2AfuiAhzYz). 3. Render it with Site__Agent__Licence-to-Operate tools/lto-render.py and show licence.png in your session. 4. Post 'Licence: <link>' in your chat and now.md; 🪪 in your title."
 }

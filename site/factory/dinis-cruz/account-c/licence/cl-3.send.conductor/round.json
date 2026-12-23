@@ -27,5 +27,5 @@
  "r1": "given: Dinis in cl-3.maestro's session, 2026-12-23T09:22:45Z, event ca7ce744-dcdc-847b-9e65-978bbb0bfaa7: \"cl-3.send.conductor: Send taken to market is your lane.\" (r1.json)",
  "note": "cl-3.send.conductor started cl-3.send.pm gen 1 (session_01Kw9UwCoxjHfQD1DGDYoz5C) at 11:52 UTC before it was licensed, on step 4 of its start prompt written by cl-3.maestro, which did not carry the rule that an unlicensed agent starts no sessions. The maestro's prompt was at fault. cl-3.send.pm stays on read-only set-up in its home; it is in this round too (licence/cl-3.send.pm/round.json). The conductor starts nothing more until licensed.",
  "note_pm_r1": "cl-3.send.pm's R1 given 22 Dec 16:53:42Z in its own session (licence/cl-3.send.pm/r1.json); this conductor's R1 still pending. Dinis's 'Yeah, confirm.' in cl-1.send.conductor's session (14:53:57Z, event 01764456, relayed by cl-1.maestro, unreadable from account C) is not R1 under CLAUDE.md's R1 line.",
- "state": "licensed 23 Dec 09:30 UTC (license.json)"
+ "state": "licensed 23 Dec 09:24 UTC (license.json)"
 }

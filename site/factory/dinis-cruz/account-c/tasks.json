@@ -1,6 +1,6 @@
 {
  "about": "Tasks given to cl-3 (account C) from the control centre (cl-4.maestro). See control-centre.md. States: picked, routed, working, blocked, done.",
- "updated": "2026-12-23T09:30Z",
+ "updated": "2026-12-23T09:24Z",
  "tasks": [
   {
    "id": "T-001",
@@ -672,7 +672,7 @@
    "notes": "Ready marks license no agent. Safety rule: never write an unfixed weakness in an issue or comment; seal and link. R1 for cl-3.send.conductor and cl-3.send.pm with Dinis in cl-3.maestro's session.",
    "progress": [
     "19:05 22 Dec: account B took #128 (PR 230) and takes #133 next; account C's prepared list is down to #81, with #172 as the alternative; pick again once licensed; gap (g) to cl-1.",
-    "09:30 23 Dec: Dinis confirmed cl-3.send.conductor's lane; cl-3.send.conductor and cl-3.send.pm licensed; account C may take Send tasks."
+    "09:24 23 Dec: Dinis confirmed cl-3.send.conductor's lane; cl-3.send.conductor and cl-3.send.pm licensed; account C may take Send tasks."
    ]
   }
  ]
