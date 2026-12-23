@@ -30,7 +30,8 @@
   {
    "id": "US1",
    "section": "1.3",
-   "fix": "The basis is Dinis's words by voice in cl-1.send.conductor's session, quoted in the start prompt, with no event id and not heard by this agent. Met once Dinis confirms the lane, naming cl-1.send.usage, in its own session or cl-1.maestro's, or once cl-1.maestro reads the conductor's event at source and the words name this agent; quote the event id and time in setup.json basis."
+   "fix": "The basis is Dinis's words by voice in cl-1.send.conductor's session, quoted in the start prompt, with no event id and not heard by this agent. Met once Dinis confirms the lane, naming cl-1.send.usage, in its own session or cl-1.maestro's, or once cl-1.maestro reads the conductor's event at source and the words name this agent; quote the event id and time in setup.json basis.",
+   "progress_2026-12-23": "cl-1.maestro read the basis at source (Site__Agent__Maestro 81ba9b0): event 4105abfc, 15:10:26Z, in cl-1.send.conductor's session. By cl-1's own account Dinis spoke of a new session, \"maybe it's the outreach session or the ambassador session\"; a separate usage agent is the conductor's reading. His words do not name cl-1.send.usage, so US1 stays open until Dinis confirms this lane and names cl-1.send.usage, in its own session or cl-1.maestro's, quoted with event id and time."
   },
   {
    "id": "US2",
@@ -90,6 +91,7 @@
   "tokens": "about 25k, reviewed directly, no paid tools"
  },
  "history": [
-  "2026-12-23T15:45Z full review at 712c64b3: conditions US1 to US7"
+  "2026-12-23T15:45Z full review at 712c64b3: conditions US1 to US7",
+  "2026-12-23T15:35Z US1 re-weighed on cl-1.maestro's read at source (event 4105abfc, 81ba9b0): words do not name this agent; US1 stays open until Dinis names it"
  ]
 }
