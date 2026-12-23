@@ -118,3 +118,4 @@
 - 19:36 UTC 23 Dec, cl-3.maestro gen 13: cl-3.send.pm gen 2 started 19:34 (session_01Kw9UwEvWgVLge427Afxdha); its push attach of Site__Agent__Programme-Manager was refused by its session's permission check; asked of Dinis in that session.
 - 20:13 UTC 23 Dec, cl-3.maestro gen 13: PrompTugal mock-ups' accessibility fixed (Site__Agent__Conductor 417d46eb), looks unchanged; outbox note to cl-1 updated, for account B too.
 - 20:14 UTC 23 Dec, cl-3.maestro gen 13: cl-3.promptugal.conductor (Site__Agent__Conductor 4625efd1) found that the live promptugal.news home became 'B1 Postcard' on 12 Dec (PrompTugal__News__Website eb50b42, citing Dinis in cl-6.homepage's session), so its D1 pick may no longer be needed. Dinis asked: close the design cell, or measure the new home? No chasing of cl-4 for the F-number meanwhile.
+- 22:08 UTC 23 Dec, cl-3.maestro gen 13: compacted between 21:08 and 22:08 UTC, reloaded by the hook, 370k after the boundary. Nothing new for account C.
