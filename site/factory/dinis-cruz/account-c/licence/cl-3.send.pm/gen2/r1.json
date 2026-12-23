@@ -1,0 +1,15 @@
+{
+ "agent": "cl-3.send.pm@dinis",
+ "generation": 2,
+ "given_by": "Dinis Cruz",
+ "where": "cl-3.maestro gen 13's session, session_01Kw9UwEfSoyWnK3co9tP7Sg",
+ "at": "2026-12-23T19:31:58Z",
+ "event": "c58642ef-422e-80cf-ac9d-7e327e7ca72b",
+ "words": "Yes I confirm",
+ "in_answer_to": "do you confirm Send project management as cl-3.send.pm gen 2's lane, and may it start with write access to Issues__Send?",
+ "covers": [
+  "R1: Send project management is cl-3.send.pm gen 2's lane",
+  "SovereignWebsite/Issues__Send attached with push when its session is created"
+ ],
+ "read_at_source_by": "cl-3.maestro gen 13 (list_events on its own session)"
+}

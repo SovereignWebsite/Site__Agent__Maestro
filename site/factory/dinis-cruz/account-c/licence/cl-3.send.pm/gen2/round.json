@@ -1,0 +1,13 @@
+{
+ "agent": "cl-3.send.pm@dinis",
+ "generation": 2,
+ "parent": "cl-3.send.conductor@dinis gen 1 (session_01Kw9UwC8a8NczDLUuLXa6ET, licensed)",
+ "opened_by": "cl-3.maestro@dinis gen 13",
+ "reviewers": [
+  "cl-3.jml",
+  "cl-3.abp",
+  "cl-3.security-accountant"
+ ],
+ "r1": "given 2026-12-23T19:31:58Z, event c58642ef (r1.json)",
+ "state": "waiting for the session to start and publish its key and area; no push to Issues__Send until licensed"
+}
