@@ -1,7 +1,7 @@
 {
   "schema": "router.state/0.1",
-  "updated": "2026-12-23T08:10Z",
-  "last_wake": "2026-12-23T08:09Z",
+  "updated": "2026-12-23T09:10Z",
+  "last_wake": "2026-12-23T09:09Z",
   "last_pull_commit": "b1b7694",
   "outbox_seen": {
     "account-b": "2026-12-14__to-all-maestros__compact-not-recycle-one-account-keeps-sync.md",
@@ -258,7 +258,8 @@
     "design/ask-greeting-focus": "0c582f4bb505193ac0dcb61ccae6795182de27cd",
     "design/ask-session-replay": "eb80161816e59040f08d3604bb40acacfa0640c6",
     "design/task-file-change": "aa0acbbaf95636f02d9e19828928f6c23349417e",
-    "design/compare-task-draft": "dd76a9b55b2d5071294b32407713c458ddca6376"
+    "design/compare-task-draft": "dd76a9b55b2d5071294b32407713c458ddca6376",
+    "design/task-return-focus": "32eeed23ca47eb7bd03bcbbaa61d4323a41977e0"
   },
   "crm_branch_rule": "b.maestro 15 Dec 15:48Z: each wake run git ls-remote --heads https://github.com/SovereignWebsite/Site__Tool__CRM (read only, no attach); for each branch name not in crm_branches_seen and not dev or main, wake cl-2.crm.conductor gen 12 (session_01Kw9UwCnUBKXNyGotLuyrfo) with 'new branch on Site__Tool__CRM: <name> at <sha>; check for a pull request'. Branches present at 15:48Z count as seen.",
   "other_schedule_account_b": {
@@ -275,8 +276,8 @@
     "session": "session_01Kw9UwCZhyz7xjcztF63RSX",
     "mode": "every 2 hours, odd UTC hours at :09",
     "from": "2026-12-23T01:09Z",
-    "next": "2026-12-23T09:09Z",
-    "last": "2026-12-23T07:09Z",
+    "next": "2026-12-23T11:09Z",
+    "last": "2026-12-23T09:09Z",
     "line": "Send loop: answers to your work first, then go on, then the next ready task you can start now; nothing to do, stop at once.",
     "source": "b.maestro gen 14 peer message 23:44Z 22 Dec, quoting Dinis: Actually, can you start that send conductor 2 hours overnight? And read https://github.com/SovereignWebsite/Issues__Send/blob/dev/issues/send-175/join-prompt.md"
   },
