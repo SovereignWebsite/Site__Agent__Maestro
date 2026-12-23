@@ -224,3 +224,4 @@
 - 01:10Z wake 205: Send loop wake sent (first two-hourly). New CRM branch design/compare-task-draft (dd76a9b), 198 branches; crm.conductor woken. No outbox items, AWS unchanged, no 🟣, sessions unchanged. Next: b.maestro ping about 02:09; Send wake 03:09.
 - 02:10Z wake 206: nothing new to route. CRM 198 unchanged, AWS unchanged, no 🟣; Send conductor handed in #213, takes #212 at 03:09. b.maestro 6-hourly digest sent. Next: Send wake 03:09; b.maestro ping about 08:09.
 - 03:10Z wake 207: nothing new to route. No outbox items, CRM 198 unchanged, AWS unchanged, no 🟣, sessions unchanged, PA list (19:15) covers the asks. Send loop wake sent 03:09. Next: Send wake 05:09; b.maestro ping about 08:09.
+- 04:10Z wake 208: nothing new to route. No outbox items, CRM 198 unchanged, AWS unchanged, no 🟣; Send conductor handed in #211 and #212, takes #214 and #234 at 05:09. PA list (19:15) covers the asks. Nothing due (05:09 Send wake; b.maestro ping about 08:09).
