@@ -16,5 +16,5 @@
   "cl-3.security-accountant"
  ],
  "r1": "given 2026-12-22T16:53:42Z, event 6b8fbcc1 (r1.json)",
- "state": "all reviews pass and R1 given; held by JML J2 until cl-3.send.conductor is licensed (license_prepared.json)"
+ "state": "licensed 23 Dec 09:30 UTC (license.json; J2 met)"
 }

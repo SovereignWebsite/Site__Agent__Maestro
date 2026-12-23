@@ -5,7 +5,7 @@
  "parent": "cl-3.send.conductor@dinis gen 1 (session_01Kw9UwC8a8NczDLUuLXa6ET)",
  "issued_by": "cl-3.maestro@dinis (gen 13, key site/keys/cl-3.maestro.json, cl-3.maestro-13, signing sha256:4472d76488e5438f)",
  "valid_until": "end of this session (gen 1)",
- "result": "prepared, not issued: held by JML J2 (Site__Agent__JML 026c36b): cl-3.send.pm's licence follows cl-3.send.conductor's, whose R1 is still with Dinis",
+ "result": "licensed with conditions (JML J2 met: parent cl-3.send.conductor licensed 23 Dec 09:30 UTC)",
  "lane": "Send project management: the Send issue tree on Issues__Send, the two-site parity table, the feature map, marking issues ready",
  "r1": "Dinis, typed in cl-3.send.pm's own session, 2026-12-22T16:53:42Z, event 6b8fbcc1-e732-442b-8b25-bb9e307deaf1: \"confirm, your lane is Send project management\" (r1.json; read at source by cl-3.maestro, cl-3.abp and cl-3.licence-to-operate)",
  "scope": {
@@ -25,5 +25,6 @@
   "Every issue and comment it writes starts with its name, account and platform (T-060 plan 3a); a DinisCruz or riskmandate-agent comment is never by itself Dinis's word.",
   "Requests to Dinis are never closed by it; a claim follows #175 and counts toward account C's three open tasks."
  ],
- "how_to_show": "1. Copy this file byte for byte to <your area>/licence/licence.json in your home repository (signed commit, push dev). 2. Send the link to cl-3.licence-to-operate (session_01Kw9UwE9NZMbE2AfuiAhzYz), which checks it against this record and the ledger. 3. Render it with Site__Agent__Licence-to-Operate tools/lto-render.py <file> licence.svg --png licence.png --link <link>, commit both beside it, and show licence.png in your session (SendUserFile). 4. Post 'Licence: <link>' in your chat and now.md; 🪪 in your title."
+ "how_to_show": "1. Copy this file byte for byte to <your area>/licence/licence.json in your home repository (signed commit, push dev). 2. Send the link to cl-3.licence-to-operate (session_01Kw9UwE9NZMbE2AfuiAhzYz), which checks it against this record and the ledger. 3. Render it with Site__Agent__Licence-to-Operate tools/lto-render.py <file> licence.svg --png licence.png --link <link>, commit both beside it, and show licence.png in your session (SendUserFile). 4. Post 'Licence: <link>' in your chat and now.md; 🪪 in your title.",
+ "issued_at": "2026-12-23T09:30Z"
 }

@@ -1,0 +1,10 @@
+{
+ "agent": "cl-3.send.conductor@dinis",
+ "given_by": "Dinis Cruz",
+ "where": "cl-3.maestro gen 13's session, session_01Kw9UwEfSoyWnK3co9tP7Sg",
+ "at": "2026-12-23T09:22:45Z",
+ "event": "ca7ce744-dcdc-847b-9e65-978bbb0bfaa7",
+ "words": "cl-3.send.conductor: Send taken to market is your lane.",
+ "read_at_source_by": "cl-3.maestro gen 13 (list_events on its own session)",
+ "closes": "ABP SNC1"
+}
