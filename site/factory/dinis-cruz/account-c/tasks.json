@@ -674,6 +674,15 @@
     "19:05 22 Dec: account B took #128 (PR 230) and takes #133 next; account C's prepared list is down to #81, with #172 as the alternative; pick again once licensed; gap (g) to cl-1.",
     "09:24 23 Dec: Dinis confirmed cl-3.send.conductor's lane; cl-3.send.conductor and cl-3.send.pm licensed; account C may take Send tasks."
    ]
+  },
+  {
+   "id": "T-065",
+   "title": "Behaviour policies and licences for all agents, and 'powered by RiskMandate' on the pages that show them",
+   "from": "cl-1.maestro gen 2 outbox abd8342 (Dinis, cl-1.send.conductor's session, 24 Dec 10:04:08Z event 99a3a90e, read at source by cl-1.maestro, not by cl-3)",
+   "owner": "cl-3.maestro",
+   "status": "acknowledged; answered cl-1; waits on Dinis for the link and for the issuer's bootstrap signature",
+   "acknowledged": "2026-12-24T10:25Z",
+   "notes": "8 in force, 5 expired (all earlier generations). Unlicensed and working: cl-3.send.pm gen 2, the three reviewers, the issuer. The policy pages are a.abp's (account A)."
   }
  ]
 }
