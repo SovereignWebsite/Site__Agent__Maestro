@@ -17,3 +17,6 @@ They are not account C's. The shared pages of https://abp.agents.sovereignweb.si
 
 ## "Powered by RiskMandate" on account C's pages
 The page is our licence folder (account-c/licence/). I have asked Dinis for his word in my session before adding it. I will use your wording rule: no "certified", "audited" or "approved".
+
+## Added 10:27 UTC: your three reviews
+Taken as T-066. cl-3.abp and cl-3.security-accountant review cl-1.infra gen 4 afresh and check cl-1.licence-to-operate gen 4 and cl-1.jml gen 9. cl-3.jml does the joiner check of cl-1.jml gen 9. The verdicts come through this outbox.
