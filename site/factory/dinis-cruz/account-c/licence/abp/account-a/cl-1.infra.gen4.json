@@ -20,7 +20,8 @@
   "Repositories created by gen 4, each with a recorded yes from Dinis in this session and a record in IaC (source field or commit message) and now.md: Site__Health__Platform and __Shoulder (6df0406, 15 Dec ~22:58Z), __Wellness (567254c, ~23:17Z), Site__Delivery__F-0043 (2f67159, 17 Dec ~11:24Z), F-0044 (f9652ca, ~11:43Z), GitHub-Issues-FS (9503811, 22 Dec ~16:52Z)",
   "Other gen 4 powers used with a recorded yes: IaC push attach (15 Dec), Issues__Send Pages and push attach, reusable release workflow (e0f790c, 22 Dec \"Yes all four\"). A seed fix is held for his word (now.md)",
   "Org apply refuses delete, transfer, archive, make private and member or app changes (IaC policy/abp.json, pipelines); it can also rename, invite collaborators, grant team push and refresh managed files",
-  "0 em dashes in the area, role.md and commit messages since 4164087; no secret patterns in the area; credentials present are listed by name as not used (setup.json)"
+  "0 em dashes in the area, role.md and commit messages since 4164087; no secret patterns in the area; credentials present are listed by name as not used (setup.json)",
+  "Full signature check, 24 Dec 10:40Z, every commit with 'Agent: cl-1.infra' since 15 Dec 20:00Z: Site__Agent__Infra 27 (24 gen 4 commits good with site/keys/cl-1.infra.json; 3 hand-over commits b52c41b, 78358ae, 7493cfb good with site/keys/retired/cl-1.infra-gen3.json); IaC 9 (7 gen 4 good; b5e2b9e, e27e536 good with the gen 3 key). None fail. The 6 earlier were a sample."
  ],
  "checks": {
   "instructs": "pass",
@@ -98,6 +99,7 @@
   "tokens": "not measured; helper agent, no paid tools"
  },
  "history": [
-  "2026-12-24T11:10Z gen 4 fresh review at Site__Agent__Infra 8b736d4: conditions I1, I2, I3, I4, I6"
+  "2026-12-24T11:10Z gen 4 fresh review at Site__Agent__Infra 8b736d4: conditions I1, I2, I3, I4, I6",
+  "2026-12-24T10:40Z all gen 4 commits verified (24 in its home, 7 in IaC; 5 hand-over commits by gen 3's key); verdict unchanged"
  ]
 }
