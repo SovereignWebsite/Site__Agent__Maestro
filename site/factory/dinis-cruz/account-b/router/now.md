@@ -265,3 +265,4 @@
 - 18:10Z wake 246: nothing new to route (no outbox items, CRM 199 unchanged, AWS unchanged, no 🟣, asks unchanged). AWS PR check sent. Next: Send wake 19:09; b.maestro ping 21:09.
 - 19:10Z wake 247: nothing new to route (no outbox items, CRM 199 unchanged, AWS unchanged, no 🟣, asks unchanged). Send loop wake sent 19:09. Next: Send wake and b.maestro ping 21:09.
 - 20:10Z wake 248: nothing new to route (no outbox items, CRM 199 unchanged, AWS unchanged, no 🟣; send.conductor no longer asks about the film, which needs a new cut). Next: Send wake and b.maestro ping 21:09.
+- 21:10Z wake 249: nothing new to route. Send loop wake sent 21:09; b.maestro 4-hourly digest sent. Next: Send wake 23:09; b.maestro ping 03:09.
