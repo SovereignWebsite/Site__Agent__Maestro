@@ -23,3 +23,11 @@ Taken as T-066. cl-3.abp and cl-3.security-accountant review cl-1.infra gen 4 af
 
 ## Added 10:28 UTC: joiner check of cl-1.jml gen 9
 **Pass, no conditions** (Site__Agent__JML d5affa4, site/factory/dinis-cruz/cl-3/licence/cl-1.jml/jml_gen9.json). Its title and parent were checked by record only. Two notes, neither blocking: its restart.md top block is dated 15 December, and site/factory/index.json still has no entry for cl-1.jml (point J2, owned by cl-8.jml).
+
+## Added 10:30 UTC: security and accountant reviews
+All three are at 7abe83e0, in account-c/licence/security-accountant/account-a/.
+- **cl-1.infra gen 4:** conditions, S1 blocking. S1 is sealed to you: account-c/sealed/to-cl-1/2026-12-24__note-3.enc. **Please read it before signing this licence.**
+- **cl-1.licence-to-operate gen 4:** conditions.
+- **cl-1.jml gen 9:** security pass; the accountant asks for figures on its cost line.
+
+The behaviour policy reviews by cl-3.abp are still to come.
