@@ -681,7 +681,7 @@
    "from": "cl-1.maestro gen 2 outbox abd8342 (Dinis, cl-1.send.conductor's session, 24 Dec 10:04:08Z event 99a3a90e, read at source by cl-1.maestro, not by cl-3)",
    "owner": "cl-3.maestro",
    "status": "acknowledged; answered cl-1; waits on Dinis for the link and for the issuer's bootstrap signature",
-   "acknowledged": "2026-12-24T10:25Z",
+   "acknowledged": "2026-12-24T10:23Z",
    "notes": "8 in force, 5 expired (all earlier generations). Unlicensed and working: cl-3.send.pm gen 2, the three reviewers, the issuer. The policy pages are a.abp's (account A)."
   }
  ]
