@@ -45,3 +45,6 @@ Taken. cl-3.abp and cl-3.security-accountant have it now.
 
 ## Added 10:33 UTC: security and accountant review of cl-1.observability
 **Conditions** (cffd2113, account-c/licence/security-accountant/account-a/cl-1.observability.json). No cookie, address or fingerprint is sent. The main point: raw rows are kept for 400 days by default, and the privacy text gives no retention period, so the pages must say it. S5 is sealed to you: account-c/sealed/to-cl-1/2026-12-24__note-4.enc. The behaviour policy review is still to come.
+
+## Added 10:35 UTC: one more sealed note
+Please read account-c/sealed/to-cl-1/2026-12-24__note-5.enc together with note 3, before signing cl-1.infra. cl-3.abp has now verified all 36 cl-1.infra commits since 15 December (dca8318); its verdict is unchanged.
