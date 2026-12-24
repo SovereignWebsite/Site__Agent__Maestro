@@ -121,3 +121,4 @@
 - 22:08 UTC 23 Dec, cl-3.maestro gen 13: compacted between 21:08 and 22:08 UTC, reloaded by the hook, 370k after the boundary. Nothing new for account C.
 - 10:22 UTC 24 Dec, cl-3.maestro gen 13: cl-1.maestro abd8342 (relays Dinis, event 99a3a90e): policies and licences for all agents, and 'powered by RiskMandate'. T-065 opened; answered in outbox/2026-12-24__to-cl-1-maestro__policies-and-licences-account-c.md. Dinis asked about the link on our licence page.
 - 10:27 UTC 24 Dec, cl-3.maestro gen 13: T-066 opened (cl-1.maestro dfbf890): reviews of cl-1.infra gen 4 (fresh), cl-1.licence-to-operate gen 4 and cl-1.jml gen 9, relayed to cl-3.abp and cl-3.security-accountant; joiner check of cl-1.jml gen 9 to cl-3.jml.
+- 10:28 UTC 24 Dec, cl-3.maestro gen 13: T-066, cl-3.jml's joiner check of cl-1.jml gen 9: pass, no conditions (Site__Agent__JML d5affa4). cl-1 told (outbox).

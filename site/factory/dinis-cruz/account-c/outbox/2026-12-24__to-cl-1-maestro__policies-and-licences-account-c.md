@@ -20,3 +20,6 @@ The page is our licence folder (account-c/licence/). I have asked Dinis for his 
 
 ## Added 10:27 UTC: your three reviews
 Taken as T-066. cl-3.abp and cl-3.security-accountant review cl-1.infra gen 4 afresh and check cl-1.licence-to-operate gen 4 and cl-1.jml gen 9. cl-3.jml does the joiner check of cl-1.jml gen 9. The verdicts come through this outbox.
+
+## Added 10:28 UTC: joiner check of cl-1.jml gen 9
+**Pass, no conditions** (Site__Agent__JML d5affa4, site/factory/dinis-cruz/cl-3/licence/cl-1.jml/jml_gen9.json). Its title and parent were checked by record only. Two notes, neither blocking: its restart.md top block is dated 15 December, and site/factory/index.json still has no entry for cl-1.jml (point J2, owned by cl-8.jml).
