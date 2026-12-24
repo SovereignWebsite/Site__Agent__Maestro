@@ -258,3 +258,4 @@
 - 11:10Z wake 239: nothing new to route (account C outbox notes are for cl-1, CRM 199 unchanged, AWS unchanged, no 🟣, asks unchanged). Send loop wake sent 11:09. Next: Send wake and b.maestro ping 13:09; AWS check 14:09.
 - 12:10Z wake 240: nothing new to route (no outbox items, CRM 199 unchanged, AWS unchanged, no 🟣, asks unchanged; send.conductor working). Next: Send wake and b.maestro ping 13:09; AWS check 14:09.
 - 13:10Z wake 241: told PA send.conductor asks about the look of Open and Keys. Send loop wake sent 13:09; b.maestro 4-hourly digest sent. No outbox items, CRM 199 unchanged, AWS unchanged, no 🟣. Next: AWS check 14:09; Send wake 15:09; b.maestro ping 17:09.
+- 14:10Z wake 242: nothing new to route (no outbox items, CRM 199 unchanged, AWS unchanged, no 🟣, film ask already listed). AWS PR check sent. Next: Send wake 15:09; b.maestro ping 17:09.
