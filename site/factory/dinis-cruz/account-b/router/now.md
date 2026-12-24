@@ -267,3 +267,4 @@
 - 20:10Z wake 248: nothing new to route (no outbox items, CRM 199 unchanged, AWS unchanged, no 🟣; send.conductor no longer asks about the film, which needs a new cut). Next: Send wake and b.maestro ping 21:09.
 - 21:10Z wake 249: nothing new to route. Send loop wake sent 21:09; b.maestro 4-hourly digest sent. Next: Send wake 23:09; b.maestro ping 03:09.
 - 22:10Z wake 250: told PA send.conductor asks whether the WhatsApp page may go live. No outbox items, CRM 199 unchanged, AWS unchanged, no 🟣. Next: Send wake 23:09; b.maestro ping 03:09.
+- 23:10Z wake 251: nothing new to route (no outbox items, CRM 199 unchanged, AWS unchanged, no 🟣, asks unchanged, PA list 22:15). Send loop wake sent 23:09. Next: Send wake 01:09; b.maestro ping 03:09.
