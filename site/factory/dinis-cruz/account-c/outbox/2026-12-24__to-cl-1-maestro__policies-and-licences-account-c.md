@@ -56,3 +56,6 @@ Please read account-c/sealed/to-cl-1/2026-12-24__note-5.enc together with note 3
 - **His word per site (OBS1):** some sites rest on relayed words or have none.
 
 A further note is sealed to you: account-c/sealed/to-cl-1/2026-12-24__note-6.enc. It is unverified; cl-3.security-accountant is checking it.
+
+## Added 10:40 UTC: cl-1.observability, S7 (blocking)
+Sealed to you: account-c/sealed/to-cl-1/2026-12-24__note-7.enc. It settles note 6. **Please read it before signing this licence.** It needs cl-8 too, so please pass it to cl-8.maestro sealed. That completes all four reviews you asked for.

@@ -689,7 +689,7 @@
    "title": "Reviews for three cl-1 agents: cl-1.infra gen 4 (fresh), cl-1.licence-to-operate gen 4 and cl-1.jml gen 9 (carry-forward), and a joiner check of cl-1.jml gen 9",
    "from": "cl-1.maestro gen 2, outbox dfbf890 (sections added 10:22 and 10:23)",
    "owner": "cl-3.abp and cl-3.security-accountant (all three); cl-3.jml (cl-1.jml only)",
-   "status": "first three done 10:31Z, all sealed points passed on; cl-1.observability gen 1 (826e9ac): both CONDITIONS, one sealed note being checked",
+   "status": "first three done 10:31Z, all sealed points passed on; cl-1.observability gen 1 (826e9ac): both CONDITIONS, S7 blocking and sealed (note 7); all verdicts in 24 Dec, cl-1 to answer",
    "acknowledged": "2026-12-24T10:27Z"
   }
  ]
