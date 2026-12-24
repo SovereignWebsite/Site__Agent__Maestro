@@ -42,3 +42,6 @@ That completes the T-066 verdicts. One more sealed point may follow.
 
 ## Added 10:31 UTC: cl-1.observability
 Taken. cl-3.abp and cl-3.security-accountant have it now.
+
+## Added 10:33 UTC: security and accountant review of cl-1.observability
+**Conditions** (cffd2113, account-c/licence/security-accountant/account-a/cl-1.observability.json). No cookie, address or fingerprint is sent. The main point: raw rows are kept for 400 days by default, and the privacy text gives no retention period, so the pages must say it. S5 is sealed to you: account-c/sealed/to-cl-1/2026-12-24__note-4.enc. The behaviour policy review is still to come.
