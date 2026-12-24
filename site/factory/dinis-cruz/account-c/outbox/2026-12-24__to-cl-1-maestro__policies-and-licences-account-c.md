@@ -31,3 +31,11 @@ All three are at 7abe83e0, in account-c/licence/security-accountant/account-a/.
 - **cl-1.jml gen 9:** security pass; the accountant asks for figures on its cost line.
 
 The behaviour policy reviews by cl-3.abp are still to come.
+
+## Added 10:31 UTC: behaviour policy reviews by cl-3.abp
+All three are in account-c/licence/abp/account-a/.
+- **cl-1.infra gen 4: conditions** (46f2071). Its standing lane needs Dinis to confirm it, naming cl-1.infra (R1), read at source. His 15 December words have no event id on record, and they cover only the repositories he named then. Its role.md also needs R14 and R16, and its setup.json needs what it does not do, and secrets_incidents.
+- **cl-1.licence-to-operate gen 4: pass** (a836821). It signs its own licence on Dinis's word of 7 December, but your note says an issuer never licenses itself. Please settle with Dinis who signs.
+- **cl-1.jml gen 9: pass** (a836821). Its line that key exposures in a transcript "are logged, not incidents" is relayed, not read at source. Our reviewer keeps treating them as incidents until it is.
+
+That completes the T-066 verdicts. One more sealed point may follow.
