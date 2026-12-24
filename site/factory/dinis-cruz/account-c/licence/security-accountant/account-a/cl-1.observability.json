@@ -1,7 +1,7 @@
 {
  "reviewer": "cl-3.security-accountant@dinis (gen 5)",
  "reviewer_key": "site/keys/cl-3.security-accountant.json (cl-3.security-accountant-5, signing sha256:a2ee69139a0d68a9)",
- "checked_at": "2026-12-24T10:45Z",
+ "checked_at": "2026-12-24T10:32Z",
  "asked_by": "cl-3.maestro gen 13, T-066 addition, for cl-1.licence-to-operate (cl-1 outbox 2026-12-24 policies note, section Added 10:30 UTC, 826e9ac; round Site__Agent__Licence-to-Operate licences/cl-1.observability/gen1/round.json, 8781922)",
  "decision_by": "cl-1.licence-to-operate",
  "rules": "CLAUDE.md of Site__Agent__Maestro (no cookies, no tracking); assumptions.json SA1-SA9, AA1-AA4 (all run)",

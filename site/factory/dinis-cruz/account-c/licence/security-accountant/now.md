@@ -69,4 +69,4 @@
 - 2026-12-22 19:40 UTC gen 5: T-062 cl-1.send.ambassador gen 1: security and accountant conditions (contact address per CLAUDE.md, people in the CRM vault only, one claim cites a plan, no tracking for the weekly numbers, media credits quoted).
 - 2026-12-23 15:50 UTC gen 5: cl-1.send.usage gen 1: security and accountant conditions (S1 to S3 blocking before the control key is saved: least access, environment boundary, names never in tool output). One finding about the key's reach sealed and sent to cl-3.maestro by message only.
 - 2026-12-24 10:29 UTC gen 5: T-066: cl-1.infra gen 4 fresh review (security conditions, S1 blocking: sealed), cl-1.licence-to-operate gen 4 (conditions; key fix from gen 3 still open), cl-1.jml gen 9 (security pass, cost line).
-- 2026-12-24 10:45 UTC gen 5: T-066 addition cl-1.observability gen 1: security and accountant conditions (retention on privacy pages, host logs, read-key holders, totals only; one point sealed).
+- 2026-12-24 10:32 UTC gen 5: T-066 addition cl-1.observability gen 1: security and accountant conditions (retention on privacy pages, host logs, read-key holders, totals only; one point sealed).

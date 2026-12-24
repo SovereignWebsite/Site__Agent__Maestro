@@ -34,7 +34,7 @@ Gen 2 S1 and S2 are met. Its model is recorded by role.
 
 - **A1:** its cost line still shows no figures.
 
-## cl-1.observability gen 1 (first round, added ~10:45 UTC): security conditions, accountant conditions
+## cl-1.observability gen 1 (first round, added ~10:32 UTC): security conditions, accountant conditions
 
 Full review: site/factory/dinis-cruz/account-c/licence/security-accountant/account-a/cl-1.observability.json.
 
