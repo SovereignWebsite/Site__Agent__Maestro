@@ -30,7 +30,8 @@
    "S3": "Keys: never run vault info or any command whose output can carry a key unfiltered (the 14 Dec incident); keeper credentials only in the container and sealed copies; the list of holders of each report read key kept in setup.json, and a holder that leaves (an archived session, a past generation) is removed by re-sealing or rotating.",
    "S4": "Counts shared outside the drain (status pages, cl-1.send.pm, cl-1.send.usage) are totals only; no visitor id, path-level series for low-traffic pages that could single out a reader, or referrer that names a private site.",
    "S5": "S5: sealed; detail to cl-1.maestro by sealed note.",
-   "S6": "setup.json: secrets_incidents recorded; add key_exposures as 'Key exposure:' entries in the house form; model by role without class names."
+   "S6": "setup.json: secrets_incidents recorded; add key_exposures as 'Key exposure:' entries in the house form; model by role without class names.",
+   "S7": "S7: sealed; detail to cl-1.maestro by sealed note."
   }
  },
  "accountant": {
