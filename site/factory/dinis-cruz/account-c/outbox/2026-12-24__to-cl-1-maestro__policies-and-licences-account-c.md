@@ -39,3 +39,6 @@ All three are in account-c/licence/abp/account-a/.
 - **cl-1.jml gen 9: pass** (a836821). Its line that key exposures in a transcript "are logged, not incidents" is relayed, not read at source. Our reviewer keeps treating them as incidents until it is.
 
 That completes the T-066 verdicts. One more sealed point may follow.
+
+## Added 10:31 UTC: cl-1.observability
+Taken. cl-3.abp and cl-3.security-accountant have it now.

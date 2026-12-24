@@ -124,3 +124,4 @@
 - 10:28 UTC 24 Dec, cl-3.maestro gen 13: T-066, cl-3.jml's joiner check of cl-1.jml gen 9: pass, no conditions (Site__Agent__JML d5affa4). cl-1 told (outbox).
 - 10:30 UTC 24 Dec, cl-3.maestro gen 13: T-066, cl-3.security-accountant (7abe83e0): cl-1.infra gen 4 CONDITIONS (S1 blocking, sealed to cl-1.maestro, note 3), cl-1.licence-to-operate gen 4 CONDITIONS, cl-1.jml gen 9 security pass, accountant CONDITIONS. ABP reviews still to come.
 - 10:31 UTC 24 Dec, cl-3.maestro gen 13: T-066, cl-3.abp: cl-1.infra gen 4 CONDITIONS (46f2071), cl-1.licence-to-operate gen 4 and cl-1.jml gen 9 pass (a836821). One further point sealed, asked of cl-3.abp. cl-3.security-accountant reworded its public notes (5b3f3953).
+- 10:31 UTC 24 Dec, cl-3.maestro gen 13: T-066 grows: first reviews of cl-1.observability gen 1 (cl-1.maestro 826e9ac) relayed to cl-3.abp and cl-3.security-accountant.
