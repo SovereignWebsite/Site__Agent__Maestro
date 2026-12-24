@@ -252,3 +252,4 @@
 - 05:10Z wake 233: nothing new to route (no outbox items, CRM 199 unchanged, AWS unchanged, no 🟣, asks unchanged). Send loop wake sent 05:09. Next: Send wake 07:09; b.maestro ping 09:09.
 - 06:10Z wake 234: told PA send.conductor asks whether all six explaining films should have the look of the first two. No outbox items, CRM 199 unchanged, AWS unchanged, no 🟣. Next: Send wake 07:09; b.maestro ping 09:09.
 - 07:10Z wake 235: nothing new to route (no outbox items, CRM 199 unchanged, AWS unchanged, no 🟣, asks unchanged, PA list 06:15). Send loop wake sent 07:09. Next: Send wake 09:09; b.maestro ping 09:09; AWS check 10:09; feedback.b 10:09.
+- 08:10Z wake 236: told PA send.conductor's open choices (new: name plus key, or one code). No outbox items, CRM 199 unchanged, AWS unchanged, no 🟣. Next: Send wake and b.maestro ping 09:09.
