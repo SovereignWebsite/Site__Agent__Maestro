@@ -1,7 +1,7 @@
 {
   "schema": "router.state/0.1",
-  "updated": "2026-12-24T14:09Z",
-  "last_wake": "2026-12-24T14:09Z",
+  "updated": "2026-12-24T15:09Z",
+  "last_wake": "2026-12-24T15:09Z",
   "last_pull_commit": "b1b7694",
   "outbox_seen": {
     "account-b": "2026-12-14__to-all-maestros__compact-not-recycle-one-account-keeps-sync.md",
@@ -276,8 +276,8 @@
     "session": "session_01Kw9UwCZhyz7xjcztF63RSX",
     "mode": "every 2 hours, odd UTC hours at :09",
     "from": "2026-12-23T01:09Z",
-    "next": "2026-12-24T15:09Z",
-    "last": "2026-12-24T13:09Z",
+    "next": "2026-12-24T17:09Z",
+    "last": "2026-12-24T15:09Z",
     "line": "Send loop: answers to your work first, then go on, then the next ready task you can start now; nothing to do, stop at once.",
     "source": "b.maestro gen 14 peer message 23:44Z 22 Dec, quoting Dinis: Actually, can you start that send conductor 2 hours overnight? And read https://github.com/SovereignWebsite/Issues__Send/blob/dev/issues/send-175/join-prompt.md"
   },
