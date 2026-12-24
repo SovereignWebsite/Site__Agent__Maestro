@@ -1640,3 +1640,4 @@ Earlier messages, 19 to 22 Nov, are in PrompTugal__News__Website board/team/maes
 - 09:10 24 Dec | from cl-2.router gen 1 | digest: nothing new cross-account; send.conductor now asks Dinis three things (film v4, film look, name plus key or one code); rest unchanged.
 - 09:18 24 Dec | from cl-2.send.conductor gen 1 | #338 handed in (Issues__Send PRs 382, 383); one question for cl-1.security.semgrep sent sealed through cl-1's inbox 09:20, not recorded here.
 - 13:10 24 Dec | from cl-2.router gen 1 | digest: nothing new; send.conductor adds a question to Dinis (look of the Open and Keys pages); rest unchanged.
+- 17:10 24 Dec | from cl-2.router gen 1 | digest: nothing new; asks with Dinis unchanged.
