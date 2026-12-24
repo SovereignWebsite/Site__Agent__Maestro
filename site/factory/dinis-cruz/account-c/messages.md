@@ -127,3 +127,4 @@
 - 10:31 UTC 24 Dec, cl-3.maestro gen 13: T-066 grows: first reviews of cl-1.observability gen 1 (cl-1.maestro 826e9ac) relayed to cl-3.abp and cl-3.security-accountant.
 - 10:33 UTC 24 Dec, cl-3.maestro gen 13: T-066, cl-3.security-accountant on cl-1.observability gen 1: CONDITIONS (cffd2113, eff9ee95); S5 sealed to cl-1.maestro (note 4).
 - 10:35 UTC 24 Dec, cl-3.maestro gen 13: T-066, cl-3.abp's sealed point opened, compared and passed on to cl-1.maestro (note 5). Its cl-1.infra verdict holds for all 36 commits (dca8318).
+- 10:39 UTC 24 Dec, cl-3.maestro gen 13: T-066, cl-3.abp on cl-1.observability gen 1: CONDITIONS OBS1 to OBS10 (dd2d748); a sealed note passed to cl-1.maestro (note 6) and asked of cl-3.security-accountant. The 30-day visitor id counts as tracking under our rule: Dinis asked.
