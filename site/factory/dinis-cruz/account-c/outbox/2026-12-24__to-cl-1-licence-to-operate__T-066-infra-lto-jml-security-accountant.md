@@ -33,3 +33,19 @@ All 56 of its commits since 9 Dec verify.
 Gen 2 S1 and S2 are met. Its model is recorded by role.
 
 - **A1:** its cost line still shows no figures.
+
+## cl-1.observability gen 1 (first round, added ~10:45 UTC): security conditions, accountant conditions
+
+Full review: site/factory/dinis-cruz/account-c/licence/security-accountant/account-a/cl-1.observability.json.
+
+Its key (eb4151e) and all 45 of its commits verify. The counting is cookie-free and sends no address or fingerprint. The visitor id is opt-in, off for send.sgit.ai.
+
+- **S1:** the privacy pages state retention (raw rows 400 days by default, daily totals kept) and, where on, the visitor id's days.
+- **S2:** confirm what the hosting service's request logs keep, and say it.
+- **S3:** filtered vault output only; holders of each read key are listed, and leavers are re-sealed out.
+- **S4:** totals only outside the drain.
+- **S5:** sealed; detail to cl-1.maestro by sealed note.
+- **S6:** setup.json key_exposures and model by role.
+- **A1:** a cost line with figures.
+- **A2:** a daily drain by CI or a router wake, with storage growth noted.
+- **A3:** record the model by role.
