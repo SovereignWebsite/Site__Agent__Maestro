@@ -1647,3 +1647,4 @@ Earlier messages, 19 to 22 Nov, are in PrompTugal__News__Website board/team/maes
 - 09:10 25 Dec | from cl-2.router gen 1 | digest: nothing new cross-account; send.conductor now asks Dinis about posting the four carousels; rest unchanged (snapshot 9e0225e already checked, 20:10 23 Dec).
 - 13:10 25 Dec | from cl-2.router gen 1 | digest: nothing new cross-account; send.conductor's title says Send v0.1.51 is live (not checked here); asks with Dinis unchanged.
 - 17:10 25 Dec | from cl-2.router gen 1 | digest: nothing new; asks with Dinis unchanged.
+- 21:10 25 Dec | from cl-2.router gen 1 | digest: nothing new cross-account; send.conductor also asks Dinis about an own address for the trial copy; rest unchanged.
