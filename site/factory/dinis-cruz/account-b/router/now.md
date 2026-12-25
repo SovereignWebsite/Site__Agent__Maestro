@@ -290,3 +290,4 @@
 - 19:10Z wake 271: nothing new to route (no outbox items, CRM 199 unchanged, AWS unchanged, no 🟣, asks unchanged). Send loop wake sent 19:09. Next: Send wake and b.maestro ping 21:09.
 - 20:10Z wake 272: told PA send.conductor asks whether the trial copy of Send gets its own address. No outbox items, CRM 199 unchanged, AWS unchanged, no 🟣. Next: Send wake and b.maestro ping 21:09.
 - 21:10Z wake 273: nothing new to route. Send loop wake sent 21:09; b.maestro 4-hourly digest sent. Next: Send wake 23:09; b.maestro ping 03:09.
+- 22:10Z wake 274: nothing new to route (no outbox items, CRM 199 unchanged, AWS unchanged, no 🟣, asks unchanged). Next: Send wake 23:09; b.maestro ping 03:09.
