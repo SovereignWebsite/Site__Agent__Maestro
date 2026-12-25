@@ -1643,3 +1643,4 @@ Earlier messages, 19 to 22 Nov, are in PrompTugal__News__Website board/team/maes
 - 17:10 24 Dec | from cl-2.router gen 1 | digest: nothing new; asks with Dinis unchanged.
 - 21:10 24 Dec | from cl-2.router gen 1 | digest: nothing new; send.conductor's film needs a new cut (no longer waiting on Dinis); rest unchanged.
 - 03:10 25 Dec | from cl-2.router gen 1 | digest: nothing new cross-account; send.conductor asks Dinis whether two pages about passwords in chats may go live; rest unchanged.
+- 03:10 25 Dec | b.maestro gen 14 | compacted at ~782k tokens, reloaded from restart.md, now.md, setup.json, role.md and this file.

@@ -1,3 +1,5 @@
+# b.maestro, now (03:10 UTC 25 Dec: compacted at ~782k, reloaded; waiting on Dinis, see restart.md top block)
+
 # b.maestro, now (evening 23 Dec: restart.md top block refreshed before compaction; Send loop and CRM fix with Dinis)
 
 # b.maestro, now (15:50 UTC 17 Dec: compacted at ~783k, reloaded; sovereignweb.org cell started: conductor, editor, dev)
