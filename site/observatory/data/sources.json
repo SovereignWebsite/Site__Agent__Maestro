@@ -2530,9 +2530,9 @@
   "cell": null,
   "parent": "b.maestro",
   "generation": 1,
-  "updated": "2026-12-24T11:33Z",
+  "updated": "2026-12-25T11:28Z",
   "status": null,
-  "seen": "2026-12-24T11:33:18Z"
+  "seen": "2026-12-25T11:28:52Z"
  },
  "SovereignWebsite/Site__Agent__Conductor:site/factory/dinis-cruz/cl-2/services.riskmandate.designer/agent.json": {
   "kind": "agent",
@@ -3701,9 +3701,9 @@
   "cell": null,
   "parent": "cl-2.crm.conductor@dinis",
   "generation": 2,
-  "updated": "2026-12-23T19:30Z",
+  "updated": "2026-12-25T07:26Z",
   "status": null,
-  "seen": "2026-12-24T10:35:38Z"
+  "seen": "2026-12-25T10:31:40Z"
  },
  "SovereignWebsite/Site__Agent__CRM-ChatGPT:site/keys/cl-2.crm.chatgpt.json": {
   "kind": "key",
@@ -3927,9 +3927,9 @@
   "cell": null,
   "parent": "cl-2.crm.conductor@dinis",
   "generation": 2,
-  "updated": "2026-12-24T07:25Z",
+  "updated": "2026-12-25T07:26Z",
   "status": null,
-  "seen": "2026-12-24T07:27:15Z"
+  "seen": "2026-12-25T07:25:17Z"
  },
  "SovereignWebsite/Site__Agent__CRM:site/factory/dinis-cruz/cl-2/crm-dev/agent.json": {
   "kind": "agent",
@@ -8548,9 +8548,9 @@
   "cell": null,
   "parent": "cl-1.maestro@dinis",
   "generation": 1,
-  "updated": "2026-12-22T18:49Z",
+  "updated": "2026-12-24T16:31Z",
   "status": null,
-  "seen": "2026-12-22T23:29:11Z"
+  "seen": "2026-12-25T08:23:14Z"
  },
  "SovereignWebsite/Site__Agent__Maestro__Claude__1:site/factory/dinis-cruz/cl-1/pa/agent.json": {
   "kind": "agent",
