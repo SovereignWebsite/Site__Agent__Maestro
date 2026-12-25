@@ -274,3 +274,4 @@
 - 03:10Z wake 255: told PA send.conductor asks whether the two chat-password pages may go live. Send loop wake sent 03:09; b.maestro 6-hourly digest sent. Next: Send wake 05:09; b.maestro ping 09:09.
 - 04:10Z wake 256: told PA send.conductor asks who can try Send inside LinkedIn and WhatsApp on phones. No outbox items, CRM 199 unchanged, AWS unchanged, no 🟣. Next: Send wake 05:09; b.maestro ping 09:09.
 - 05:10Z wake 257: nothing new to route (no outbox items, CRM 199 unchanged, AWS unchanged, no 🟣, asks unchanged). Send loop wake sent 05:09. Next: Send wake 07:09; b.maestro ping 09:09.
+- 06:10Z wake 258: told PA send.conductor asks whether the four redrawn carousels may be posted. No outbox items, CRM 199 unchanged, AWS unchanged, no 🟣. Next: Send wake 07:09; b.maestro ping 09:09.
