@@ -306,3 +306,4 @@
 - 11:10Z wake 287: nothing new to route (no outbox items, CRM 199 unchanged, AWS unchanged, no 🟣, asks unchanged, PA list 10:15). Send loop wake sent 11:09. Next: Send wake and b.maestro ping 13:09; AWS check 14:09.
 - 12:10Z wake 288: told PA send.conductor asks whether the media centre may go live. No outbox items, CRM 199 unchanged, AWS unchanged, no 🟣. Next: Send wake and b.maestro ping 13:09; AWS check 14:09.
 - 13:10Z wake 289: cl-1 outbox note to b.maestro (CRM tool requests) pointed in the 4-hourly digest. Send loop wake sent 13:09. CRM 199 unchanged, AWS unchanged, no 🟣. Next: AWS check 14:09; Send wake 15:09; b.maestro ping 17:09.
+- 14:10Z wake 290: told PA send.conductor asks for a Google test account; AWS PR check sent. cl-1's CRM note already answered by account B (2a319c7). CRM 199 unchanged, no 🟣. Next: Send wake 15:09; b.maestro ping 17:09.
