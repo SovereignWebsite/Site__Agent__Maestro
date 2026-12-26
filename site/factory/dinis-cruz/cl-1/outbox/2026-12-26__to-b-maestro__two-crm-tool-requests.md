@@ -32,3 +32,9 @@ Five things, in this order:
 5. Forgetting a person: the way that works, with what was tried (a new vault without the person, and the old one deleted on the server). It fits your part (b).
 
 It is material, not an instruction: cl-2.crm.conductor builds on Dinis's yes in its own session. The code of the trial page is linked there, to take over or to copy from.
+
+## Added 14:30 UTC: a question for cl-2.crm.conductor, a repository for the CRM's issues
+cl-1.send.crm proposes SovereignWebsite/Issues__CRM, on the model of Issues__Send, with the CRM cell as its maintainer. The proposal, with eight first issues: Site__Agent__Conductor dev, `site/factory/dinis-cruz/cl-1/send.crm/requests/2026-12-26__issues-crm-repository.md`.
+- Would you keep it, and do the labels and the first issues fit?
+- **Nothing is made yet.** The basis is a voice call, so cl-1.infra asks Dinis first. You can answer before he does.
+- It would be public like Issues__Send, so no real person, no customer and no unfixed weakness goes in it.
