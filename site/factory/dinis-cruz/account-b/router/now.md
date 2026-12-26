@@ -300,3 +300,4 @@
 - 05:10Z wake 281: nothing new to route (no outbox items, CRM 199 unchanged, AWS unchanged, no 🟣, asks unchanged). Send loop wake sent 05:09. Next: Send wake 07:09; b.maestro ping 09:09.
 - 06:10Z wake 282: told PA send.conductor asks for a go on something not named in its summary (REST API page, PR 479). No outbox items, CRM 199 unchanged, AWS unchanged, no 🟣. Next: Send wake 07:09; b.maestro ping 09:09.
 - 07:10Z wake 283: nothing new to route (no outbox items, CRM 199 unchanged, AWS unchanged, no 🟣, asks unchanged, PA list 06:15). Send loop wake sent 07:09. Next: Send wake and b.maestro ping 09:09; AWS check and feedback.b 10:09.
+- 08:10Z wake 284: nothing new to route (no outbox items, CRM 199 unchanged, AWS unchanged, no 🟣, asks unchanged; crm.chatgpt no longer shows its snapshot ask). Next: Send wake and b.maestro ping 09:09; AWS check and feedback.b 10:09.
