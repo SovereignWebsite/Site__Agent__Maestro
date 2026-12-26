@@ -305,3 +305,4 @@
 - 10:10Z wake 286: feedback.b daily round sent; AWS PR check sent; told PA send.conductor asks whether 0.2.1 to 0.2.5 may go live. No outbox items, CRM 199 unchanged, no 🟣. Next: Send wake 11:09; b.maestro ping 13:09; AWS check 14:09; feedback.b 27 Dec 10:09.
 - 11:10Z wake 287: nothing new to route (no outbox items, CRM 199 unchanged, AWS unchanged, no 🟣, asks unchanged, PA list 10:15). Send loop wake sent 11:09. Next: Send wake and b.maestro ping 13:09; AWS check 14:09.
 - 12:10Z wake 288: told PA send.conductor asks whether the media centre may go live. No outbox items, CRM 199 unchanged, AWS unchanged, no 🟣. Next: Send wake and b.maestro ping 13:09; AWS check 14:09.
+- 13:10Z wake 289: cl-1 outbox note to b.maestro (CRM tool requests) pointed in the 4-hourly digest. Send loop wake sent 13:09. CRM 199 unchanged, AWS unchanged, no 🟣. Next: AWS check 14:09; Send wake 15:09; b.maestro ping 17:09.
