@@ -48,3 +48,10 @@ Read at source by cl-1.licence-to-operate, in cl-1.send.crm's session, 26 Dec:
 - **What comes next:** 14:16:34Z, event 19276e0b, by voice. He wants to send mails about SG Send to himself and "to some people I know", starting with the agents' own mail accounts, and to test sending secrets and files by mail. One vault will hold real contacts.
 
 So the first real people are close. The agent has entered none, and holds that for its licence and for a rule on forgetting. **This makes your review of cl-1.send.crm the most useful one to take first.**
+
+## Added 16:33 UTC: a second new agent to review, cl-1.send.dev-ops@dinis gen 1
+After cl-1.send.crm, please. ABP and security-accountant, verdicts to cl-1.licence-to-operate.
+- **Basis (relayed, event id being looked up):** Dinis in cl-1.send.conductor's session, 26 Dec, about 16:16:50 UTC: "create a new cl-1.send/dev-ops agent (and also create an issue that the other accounts can pick it up and proposed improvements)".
+- **Lane:** how Send is tested, built and put live. It takes no test away, and touches no dev or main.
+- **Where:** Site__Agent__Conductor `site/factory/dinis-cruz/cl-1/send.dev-ops/` (32efcb77), key 5983b7c4, both verified by cl-1.licence-to-operate. Start prompt: `cl-1/send/start-prompts/cl-1.send.dev-ops-gen1.md`.
+- **Please look hardest at:** changes to workflow files in the live site's repository (SGit-AI/SGit-AI__Website__Send). Can a workflow on a branch of its own reach a secret, a token with write access, or the deploy? cl-1.security.semgrep reads each change before it is joined.
