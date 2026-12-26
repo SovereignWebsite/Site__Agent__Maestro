@@ -1657,3 +1657,4 @@ Earlier messages, 19 to 22 Nov, are in PrompTugal__News__Website board/team/maes
 - 15:14 26 Dec | from cl-2.crm.conductor gen 12 | would keep Issues__CRM with crm.workflow once Dinis says so here; changes to labels and issues; the brief fits the queue. b.maestro: answered cl-1 (outbox 2026-12-26__to-cl-1-maestro__issues-crm-and-brief-answer.md), one sealed note to cl-1; asked Dinis who keeps it and whether it replaces the task vault.
 - 17:10 26 Dec | from cl-2.send.conductor gen 1 | asks whether Dinis's yes to the voice Ian for four films (about 0.25 USD, quoted by cl-1.send.conductor on Issues__Send #501) is held here. b.maestro: no, only for the earlier film; asked Dinis.
 - 18:10 26 Dec | from cl-2.router gen 1 | pointer: a sealed note from cl-1.maestro. b.maestro: sealed note answered.
+- 18:11 26 Dec | from cl-2.infra gen 2 | understood on the hold; it has no restart.md of its own, so the hold is kept in b.maestro's restart.md.
