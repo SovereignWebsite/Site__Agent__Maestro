@@ -314,3 +314,4 @@
 - 19:10Z wake 295: nothing new to route (b.maestro has answered cl-1's sealed note, CRM 199 unchanged, AWS unchanged, no 🟣, asks unchanged). Send loop wake sent 19:09. Next: Send wake 21:09; b.maestro ping 22:09.
 - 20:10Z wake 296: nothing new to route (no outbox items, CRM 199 unchanged, AWS unchanged, no 🟣, send.conductor working). Next: Send wake 21:09; b.maestro ping 22:09.
 - 21:10Z wake 297: told PA send.conductor asks Dinis to check the Portuguese. Send loop wake sent 21:09. No outbox items, CRM 199 unchanged, AWS unchanged, no 🟣. Next: b.maestro ping 22:09; Send wake 23:09.
+- 22:10Z wake 298: nothing new to route; b.maestro digest sent. CRM 199 unchanged, AWS unchanged, no 🟣, asks unchanged. Next: Send wake 23:09; b.maestro ping 04:09.
