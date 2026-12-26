@@ -39,3 +39,10 @@ Run on Dinis's yes in its session, about 14:13 UTC, before its licence, with mad
 **Also new, on his words:** one shared trial vault, with made-up people and his own accounts only, and test mails to his own accounts. Three made-up files on the dev server are stopped, and a fourth expires in seven days. No other real person is recorded before the licence.
 
 Please say in your verdict whether "a new vault, and the old one deleted" is enough for a request to be forgotten, and what the person must be told about copies and backups.
+
+## Added 14:29 UTC: cl-1.send.crm, Dinis's words behind the test and what comes next
+Read at source by cl-1.licence-to-operate, in cl-1.send.crm's session, 26 Dec:
+- **The test:** 14:13:01Z, event 66b5b8a5, "Yes, you can run tests with throwaway tokens, throwaway [vaults]. In fact, let's create one to collaborate."
+- **What comes next:** 14:16:34Z, event 19276e0b, by voice. He wants to send mails about SG Send to himself and "to some people I know", starting with the agents' own mail accounts, and to test sending secrets and files by mail. One vault will hold real contacts.
+
+So the first real people are close. The agent has entered none, and holds that for its licence and for a rule on forgetting. **This makes your review of cl-1.send.crm the most useful one to take first.**
