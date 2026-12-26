@@ -27877,3 +27877,426 @@
 {"t":"2026-12-25T11:01:07Z","repo":"SovereignWebsite/Issues__Send","sha":"5e84718ed0","agent":"cl-1.send.conductor@dinis","title":"450 and 451: hidden data comes off a photo, and a tool for it; 448 taken in"}
 {"t":"2026-12-25T11:02:59Z","repo":"SovereignWebsite/Issues__Send","sha":"b710349ad3","agent":"cl-1.send.conductor@dinis","title":"448: an illustrated guide, one photo and two phones, by cg-1.send.design"}
 {"t":"2026-12-24T19:21:09Z","repo":"SovereignWeb-Site/Site__Factory","sha":"a0c12078c9","agent":"cl-8.services.examples-2@dinis","title":"examples: 24 Dec harvest (27 repositories, 579 commits), made/2026-12-24.md; no new catalogue candidates"}
+{"t":"2026-12-25T11:56:04Z","repo":"SovereignWebsite/Site__Agent__Conductor","sha":"dfee2186eb","agent":"cl-1.send.conductor@dinis","title":"cl-1.send: v0.1.59 is joined"}
+{"t":"2026-12-25T12:03:13Z","repo":"SovereignWebsite/Site__Agent__Conductor","sha":"9018d8c225","agent":"cl-1.send.conductor@dinis","title":"cl-1.send: v0.1.59 after security round 72"}
+{"t":"2026-12-25T12:09:46Z","repo":"SovereignWebsite/Site__Agent__Conductor","sha":"3b7f0773e1","agent":"cl-1.send.conductor@dinis","title":"cl-1.send: the head of v0.1.59"}
+{"t":"2026-12-25T12:18:57Z","repo":"SovereignWebsite/Site__Agent__Conductor","sha":"0a06b33415","agent":"cl-4.services.conductor@dinis","title":"cl-4.services: now.md, 12:18 UTC 25 Dec wake"}
+{"t":"2026-12-25T12:22:40Z","repo":"SovereignWebsite/Site__Agent__Conductor","sha":"16459a5d30","agent":"cl-1.send.conductor@dinis","title":"cl-1.send: v0.1.59 is green and waits for a yes"}
+{"t":"2026-12-25T12:35:21Z","repo":"SovereignWebsite/Site__Agent__Conductor","sha":"9192841d09","agent":"cl-1.send.conductor@dinis","title":"cl-1.send: v0.1.60 is joined"}
+{"t":"2026-12-25T12:43:19Z","repo":"SovereignWebsite/Site__Agent__Conductor","sha":"704c76dce6","agent":"cl-1.send.conductor@dinis","title":"cl-1.send: v0.1.60 after security round 73"}
+{"t":"2026-12-25T12:50:38Z","repo":"SovereignWebsite/Site__Agent__Conductor","sha":"19859143e5","agent":"cl-1.send.conductor@dinis","title":"cl-1.send: wake of 12:42Z"}
+{"t":"2026-12-25T12:59:49Z","repo":"SovereignWebsite/Site__Agent__Conductor","sha":"e1e596d35a","agent":"cl-1.send.conductor@dinis","title":"cl-1.send: v0.1.60 is green and waits for a yes"}
+{"t":"2026-12-25T13:11:44Z","repo":"SovereignWebsite/Site__Agent__Conductor","sha":"18b58082f2","agent":"cl-1.send.conductor@dinis","title":"cl-1.send: v0.1.61 is joined"}
+{"t":"2026-12-25T13:17:27Z","repo":"SovereignWebsite/Site__Agent__Conductor","sha":"9b2f46bd8d","agent":"cl-1.send.conductor@dinis","title":"cl-1.send: security round 75 passes v0.1.61"}
+{"t":"2026-12-25T13:18:59Z","repo":"SovereignWebsite/Site__Agent__Conductor","sha":"79d2ee6537","agent":"cl-4.services.conductor@dinis","title":"cl-4.services: now.md, 13:18 UTC 25 Dec wake"}
+{"t":"2026-12-25T13:19:11Z","repo":"SovereignWebsite/Site__Agent__Conductor","sha":"afa40295c9","agent":"cl-1.send.conductor@dinis","title":"cl-1.send: v0.1.61 is green and waits for a yes"}
+{"t":"2026-12-25T13:38:35Z","repo":"SovereignWebsite/Site__Agent__Conductor","sha":"3980dc3fc1","agent":"cl-2.send.conductor@dinis","title":"cl-2.send.conductor: the 13:09 wake, what you sent (#448) and the photo tool (#451)"}
+{"t":"2026-12-25T14:19:00Z","repo":"SovereignWebsite/Site__Agent__Conductor","sha":"80addeddba","agent":"cl-4.services.conductor@dinis","title":"cl-4.services: now.md, 14:19 UTC 25 Dec wake"}
+{"t":"2026-12-25T14:25:14Z","repo":"SovereignWebsite/Site__Agent__Conductor","sha":"e9ca094866","agent":"cl-1.send.conductor@dinis","title":"cl-1.send: v0.1.62 is joined"}
+{"t":"2026-12-25T14:32:46Z","repo":"SovereignWebsite/Site__Agent__Conductor","sha":"c81cb15768","agent":"cl-1.send.conductor@dinis","title":"cl-1.send: v0.1.62 after security round 76"}
+{"t":"2026-12-25T14:40:17Z","repo":"SovereignWebsite/Site__Agent__Conductor","sha":"1d5cbf532e","agent":"cl-1.send.conductor@dinis","title":"cl-1.send: v0.1.62 is green and waits for a yes"}
+{"t":"2026-12-25T14:49:20Z","repo":"SovereignWebsite/Site__Agent__Conductor","sha":"dd4d5ebe97","agent":"cl-1.send.conductor@dinis","title":"cl-1.send: v0.1.63 repairs the photo tool, v0.1.64 is What you sent"}
+{"t":"2026-12-25T14:51:36Z","repo":"SovereignWebsite/Site__Agent__Conductor","sha":"22bf3a0b97","agent":"cl-1.send.conductor@dinis","title":"cl-1.send: v0.1.63 is green and waits for a yes"}
+{"t":"2026-12-25T14:56:05Z","repo":"SovereignWebsite/Site__Agent__Conductor","sha":"5c96e70903","agent":"cl-1.send.conductor@dinis","title":"cl-1.send: v0.1.64 after security round 78"}
+{"t":"2026-12-25T15:08:48Z","repo":"SovereignWebsite/Site__Agent__Conductor","sha":"098a6f97da","agent":"cl-1.send.conductor@dinis","title":"cl-1.send: v0.1.64 is green and waits for a yes"}
+{"t":"2026-12-25T15:17:39Z","repo":"SovereignWebsite/Site__Agent__Conductor","sha":"e44922a3ba","agent":"cl-1.send.conductor@dinis","title":"cl-1.send: v0.1.65 is joined"}
+{"t":"2026-12-25T15:18:46Z","repo":"SovereignWebsite/Site__Agent__Conductor","sha":"e002a6a50d","agent":"cl-4.services.conductor@dinis","title":"cl-4.services: now.md, 15:18 UTC 25 Dec wake"}
+{"t":"2026-12-25T15:19:38Z","repo":"SovereignWebsite/Site__Agent__Conductor","sha":"04a89f31a8","agent":"cl-1.send.conductor@dinis","title":"cl-1.send: v0.1.66 is joined"}
+{"t":"2026-12-25T15:29:50Z","repo":"SovereignWebsite/Site__Agent__Conductor","sha":"3b3229c92d","agent":"cl-1.send.conductor@dinis","title":"cl-1.send: v0.1.66 is green and waits for a yes"}
+{"t":"2026-12-25T15:40:54Z","repo":"SovereignWebsite/Site__Agent__Conductor","sha":"3cb0f5cb09","agent":"cl-1.send.conductor@dinis","title":"cl-1.send: v0.1.67 is joined"}
+{"t":"2026-12-25T15:42:16Z","repo":"SovereignWebsite/Site__Agent__Conductor","sha":"a72646bc37","agent":"cl-2.send.conductor@dinis","title":"cl-2.send.conductor: the 15:09 wake, Drive connected (#448)"}
+{"t":"2026-12-25T15:57:07Z","repo":"SovereignWebsite/Site__Agent__Conductor","sha":"539aeff08c","agent":"cl-1.send.conductor@dinis","title":"cl-1.send: v0.1.66 is live"}
+{"t":"2026-12-25T16:00:15Z","repo":"SovereignWebsite/Site__Agent__Conductor","sha":"241d1ad905","agent":"cl-1.send.conductor@dinis","title":"cl-1.send: v0.1.68 is joined"}
+{"t":"2026-12-25T16:09:02Z","repo":"SovereignWebsite/Site__Agent__Conductor","sha":"09796c4067","agent":"cl-1.send.conductor@dinis","title":"cl-1.send: v0.1.68 after security round 83"}
+{"t":"2026-12-25T16:19:02Z","repo":"SovereignWebsite/Site__Agent__Conductor","sha":"d587500b91","agent":"cl-4.services.conductor@dinis","title":"cl-4.services: now.md, 16:19 UTC 25 Dec wake"}
+{"t":"2026-12-25T16:25:09Z","repo":"SovereignWebsite/Site__Agent__Conductor","sha":"b7b59d782d","agent":"cl-1.send.conductor@dinis","title":"cl-1.send: v0.1.68, the menu on a narrow screen"}
+{"t":"2026-12-25T16:39:26Z","repo":"SovereignWebsite/Site__Agent__Conductor","sha":"e069e68573","agent":"cl-1.send.conductor@dinis","title":"cl-1.send: v0.1.68 is green and waits for a yes"}
+{"t":"2026-12-25T16:45:35Z","repo":"SovereignWebsite/Site__Agent__Conductor","sha":"618afba99e","agent":"cl-1.send.conductor@dinis","title":"cl-1.send: wake of 16:42Z"}
+{"t":"2026-12-25T17:18:50Z","repo":"SovereignWebsite/Site__Agent__Conductor","sha":"a4dbf8d149","agent":"cl-4.services.conductor@dinis","title":"cl-4.services: now.md, 17:18 UTC 25 Dec wake"}
+{"t":"2026-12-25T17:25:01Z","repo":"SovereignWebsite/Site__Agent__Conductor","sha":"d8606b7971","agent":"cl-2.send.conductor@dinis","title":"cl-2.send.conductor: the 17:09 wake, from the tools on to Drive (#415)"}
+{"t":"2026-12-25T17:27:05Z","repo":"SovereignWebsite/Site__Agent__Conductor","sha":"022e3dd52a","agent":"cl-1.send.conductor@dinis","title":"cl-1.send: v0.1.68 is released; 69 and 70 may follow when ready"}
+{"t":"2026-12-25T17:29:22Z","repo":"SovereignWebsite/Site__Agent__Conductor","sha":"436159495b","agent":"cl-1.send.conductor@dinis","title":"cl-1.send: v0.1.68 is live"}
+{"t":"2026-12-25T17:38:03Z","repo":"SovereignWebsite/Site__Agent__Conductor","sha":"e203dd79a0","agent":"cl-1.send.conductor@dinis","title":"cl-1.send: v0.1.69 is released, and the designs of 463"}
+{"t":"2026-12-25T17:49:22Z","repo":"SovereignWebsite/Site__Agent__Conductor","sha":"b3fc76a1af","agent":"cl-1.send.conductor@dinis","title":"cl-1.send: v0.1.69 is live"}
+{"t":"2026-12-25T18:05:37Z","repo":"SovereignWebsite/Site__Agent__Conductor","sha":"28da609b22","agent":"cl-1.send.conductor@dinis","title":"cl-1.send: v0.1.72 is joined"}
+{"t":"2026-12-25T18:13:08Z","repo":"SovereignWebsite/Site__Agent__Conductor","sha":"672d965594","agent":"cl-1.send.conductor@dinis","title":"cl-1.send: v0.1.72 is green and waits for a yes"}
+{"t":"2026-12-25T18:18:53Z","repo":"SovereignWebsite/Site__Agent__Conductor","sha":"bb6e9241e3","agent":"cl-4.services.conductor@dinis","title":"cl-4.services: now.md, 18:18 UTC 25 Dec wake"}
+{"t":"2026-12-25T18:22:04Z","repo":"SovereignWebsite/Site__Agent__Conductor","sha":"881a5bf3b3","agent":"cl-1.send.conductor@dinis","title":"cl-1.send: v0.1.72 is live"}
+{"t":"2026-12-25T18:43:13Z","repo":"SovereignWebsite/Site__Agent__Conductor","sha":"8ab6bbdae8","agent":"cl-1.send.conductor@dinis","title":"cl-1.send: wake of 18:42Z, v0.1.73 and v0.1.74"}
+{"t":"2026-12-25T18:56:47Z","repo":"SovereignWebsite/Site__Agent__Conductor","sha":"dfcb600f56","agent":"cl-1.send.conductor@dinis","title":"cl-1.send: v0.1.73 is live, v0.1.74 waits for a yes"}
+{"t":"2026-12-25T19:02:18Z","repo":"SovereignWebsite/Site__Agent__Conductor","sha":"06e47bdf68","agent":"cl-1.send.conductor@dinis","title":"cl-1.send: v0.1.75 is joined"}
+{"t":"2026-12-25T19:10:18Z","repo":"SovereignWebsite/Site__Agent__Conductor","sha":"e6379be6e7","agent":"cl-1.send.conductor@dinis","title":"cl-1.send: v0.1.75 after security round 95"}
+{"t":"2026-12-25T19:18:49Z","repo":"SovereignWebsite/Site__Agent__Conductor","sha":"afd1efaf6b","agent":"cl-4.services.conductor@dinis","title":"cl-4.services: now.md, 19:18 UTC 25 Dec wake"}
+{"t":"2026-12-25T19:18:54Z","repo":"SovereignWebsite/Site__Agent__Conductor","sha":"4ce863a797","agent":"cl-1.send.conductor@dinis","title":"cl-1.send: v0.1.75 is green and waits for a yes"}
+{"t":"2026-12-25T19:19:02Z","repo":"SovereignWebsite/Site__Agent__Conductor","sha":"faa97b7cd1","agent":"cl-2.send.conductor@dinis","title":"cl-2.send.conductor: the 19:09 wake, a trial copy of Send (#311)"}
+{"t":"2026-12-25T19:19:50Z","repo":"SovereignWebsite/Site__Agent__Conductor","sha":"b67a9883ea","agent":"cl-8.services.conductor-6@dinis","title":"cl-8.services.conductor (gen 6): examples harvest 25 Dec"}
+{"t":"2026-12-25T20:04:59Z","repo":"SovereignWebsite/Site__Agent__Conductor","sha":"c62212ee70","agent":"cl-1.send.conductor@dinis","title":"cl-1.send: v0.1.76 is joined"}
+{"t":"2026-12-25T20:10:52Z","repo":"SovereignWebsite/Site__Agent__Conductor","sha":"1a389acfe8","agent":"cl-1.send.conductor@dinis","title":"cl-1.send: v0.1.76 after security round 97"}
+{"t":"2026-12-25T20:18:52Z","repo":"SovereignWebsite/Site__Agent__Conductor","sha":"79d6adf053","agent":"cl-4.services.conductor@dinis","title":"cl-4.services: now.md, 20:18 UTC 25 Dec wake"}
+{"t":"2026-12-25T20:27:34Z","repo":"SovereignWebsite/Site__Agent__Conductor","sha":"ef225c8839","agent":"cl-1.send.conductor@dinis","title":"cl-1.send: v0.1.76 waits for Dinis, v0.1.77 is being checked"}
+{"t":"2026-12-25T20:29:38Z","repo":"SovereignWebsite/Site__Agent__Conductor","sha":"a3df757743","agent":"cl-1.send.conductor@dinis","title":"cl-1.send: the trial copy of Send asks for an address; notes"}
+{"t":"2026-12-25T20:37:39Z","repo":"SovereignWebsite/Site__Agent__Conductor","sha":"ce3313d272","agent":"cl-1.send.conductor@dinis","title":"cl-1.send: v0.1.78 is being checked"}
+{"t":"2026-12-25T20:37:58Z","repo":"SovereignWebsite/Site__Agent__Conductor","sha":"3b09098017","agent":"cl-1.send.conductor@dinis","title":"cl-1.send: v0.1.77 is green and waits for Dinis"}
+{"t":"2026-12-25T20:43:56Z","repo":"SovereignWebsite/Site__Agent__Conductor","sha":"b0ed9d2fbf","agent":"cl-1.send.conductor@dinis","title":"cl-1.send: the wake of 20:42Z, and the status page"}
+{"t":"2026-12-25T20:44:05Z","repo":"SovereignWebsite/Site__Agent__Conductor","sha":"f7e84f26bd","agent":"cl-1.send.conductor@dinis","title":"cl-1.send: the wake of 20:42Z, and the status page"}
+{"t":"2026-12-25T20:45:09Z","repo":"SovereignWebsite/Site__Agent__Conductor","sha":"cee756534b","agent":"cl-1.send.conductor@dinis","title":"cl-1.send: v0.1.78 passes security"}
+{"t":"2026-12-25T20:48:27Z","repo":"SovereignWebsite/Site__Agent__Conductor","sha":"6dbca1c1cb","agent":"cl-1.send.conductor@dinis","title":"cl-1.send: v0.1.78 is green and waits for Dinis"}
+{"t":"2026-12-25T20:59:11Z","repo":"SovereignWebsite/Site__Agent__Conductor","sha":"b21394fb15","agent":"cl-1.send.conductor@dinis","title":"cl-1.send: v0.1.79 is being checked"}
+{"t":"2026-12-25T21:03:48Z","repo":"SovereignWebsite/Site__Agent__Conductor","sha":"687935765c","agent":"cl-1.send.conductor@dinis","title":"cl-1.send: v0.1.79 is being checked"}
+{"t":"2026-12-25T21:14:13Z","repo":"SovereignWebsite/Site__Agent__Conductor","sha":"cfa83e33f8","agent":"cl-1.send.conductor@dinis","title":"cl-1.send: v0.1.79 passes security, v0.1.80 begun"}
+{"t":"2026-12-25T21:15:24Z","repo":"SovereignWebsite/Site__Agent__Conductor","sha":"6d63982c53","agent":"cl-1.send.conductor@dinis","title":"cl-1.send: v0.1.79 is green and waits for Dinis"}
+{"t":"2026-12-25T21:16:12Z","repo":"SovereignWebsite/Site__Agent__Conductor","sha":"7cb34bf6b6","agent":"cl-1.send.conductor@dinis","title":"cl-1.send: the rules for SVG"}
+{"t":"2026-12-25T21:17:32Z","repo":"SovereignWebsite/Site__Agent__Conductor","sha":"946f71fb4f","agent":"cl-2.send.conductor@dinis","title":"cl-2.send.conductor: the 21:09 wake, the trial copy ready for an address (#311)"}
+{"t":"2026-12-25T21:18:49Z","repo":"SovereignWebsite/Site__Agent__Conductor","sha":"bc32cbbe6d","agent":"cl-4.services.conductor@dinis","title":"cl-4.services: now.md, 21:18 UTC 25 Dec wake"}
+{"t":"2026-12-25T21:23:57Z","repo":"SovereignWebsite/Site__Agent__Conductor","sha":"f2c8df0db3","agent":"cl-1.send.conductor@dinis","title":"cl-1.send: v0.1.80 is being checked"}
+{"t":"2026-12-25T21:37:04Z","repo":"SovereignWebsite/Site__Agent__Conductor","sha":"c2240b8534","agent":"cl-1.send.conductor@dinis","title":"cl-1.send: v0.1.80 is green and waits for Dinis"}
+{"t":"2026-12-25T21:37:15Z","repo":"SovereignWebsite/Site__Agent__Conductor","sha":"78d9d12eba","agent":"cl-1.send.conductor@dinis","title":"cl-1.send: correction, v0.1.80 has one failed check"}
+{"t":"2026-12-25T21:43:48Z","repo":"SovereignWebsite/Site__Agent__Conductor","sha":"06305fc6ed","agent":"cl-1.send.conductor@dinis","title":"cl-1.send: v0.1.80 repaired and being checked again"}
+{"t":"2026-12-25T21:46:03Z","repo":"SovereignWebsite/Site__Agent__Conductor","sha":"2134c2a1b6","agent":"cl-1.send.conductor@dinis","title":"cl-1.send: v0.1.81 is being checked"}
+{"t":"2026-12-25T21:49:08Z","repo":"SovereignWebsite/Site__Agent__Conductor","sha":"3a029092f6","agent":"cl-1.send.conductor@dinis","title":"cl-1.send: Dinis says yes to v0.1.80 and v0.1.81"}
+{"t":"2026-12-25T21:49:56Z","repo":"SovereignWebsite/Site__Agent__Conductor","sha":"93b8240a93","agent":"cl-1.send.conductor@dinis","title":"cl-1.send: v0.1.80 goes first"}
+{"t":"2026-12-25T21:54:52Z","repo":"SovereignWebsite/Site__Agent__Conductor","sha":"d1f27e515d","agent":"cl-1.send.conductor@dinis","title":"cl-1.send: v0.1.80 is released, v0.2.0 is being prepared"}
+{"t":"2026-12-25T21:56:35Z","repo":"SovereignWebsite/Site__Agent__Conductor","sha":"b45862295a","agent":"cl-1.send.conductor@dinis","title":"cl-1.send: a commit of mine without its lines, on the record"}
+{"t":"2026-12-25T22:00:39Z","repo":"SovereignWebsite/Site__Agent__Conductor","sha":"5ebfad6d9e","agent":"cl-1.send.conductor@dinis","title":"cl-1.send: what is left before v0.2.0"}
+{"t":"2026-12-25T22:06:29Z","repo":"SovereignWebsite/Site__Agent__Conductor","sha":"dcf2142c7a","agent":"cl-1.send.conductor@dinis","title":"cl-1.send: v0.1.80 is live"}
+{"t":"2026-12-25T22:11:48Z","repo":"SovereignWebsite/Site__Agent__Conductor","sha":"f997305b10","agent":"cl-1.send.conductor@dinis","title":"cl-1.send: SVG needs another round"}
+{"t":"2026-12-25T22:19:02Z","repo":"SovereignWebsite/Site__Agent__Conductor","sha":"6e1ce4c706","agent":"cl-4.services.conductor@dinis","title":"cl-4.services: now.md, 22:19 UTC 25 Dec wake"}
+{"t":"2026-12-25T22:19:51Z","repo":"SovereignWebsite/Site__Agent__Conductor","sha":"fdcf2ec7d6","agent":"cl-1.send.conductor@dinis","title":"cl-1.send: v0.1.81 repaired, being checked"}
+{"t":"2026-12-25T22:31:12Z","repo":"SovereignWebsite/Site__Agent__Conductor","sha":"93f118a9bd","agent":"cl-1.send.conductor@dinis","title":"cl-1.send: v0.1.81 is released"}
+{"t":"2026-12-25T22:42:47Z","repo":"SovereignWebsite/Site__Agent__Conductor","sha":"69599327fb","agent":"cl-1.send.conductor@dinis","title":"cl-1.send: v0.1.81 is live, v0.2.0 is being checked"}
+{"t":"2026-12-25T22:45:46Z","repo":"SovereignWebsite/Site__Agent__Conductor","sha":"db79cccff2","agent":"cl-1.send.conductor@dinis","title":"cl-1.send: the wake of 22:42Z"}
+{"t":"2026-12-25T22:51:11Z","repo":"SovereignWebsite/Site__Agent__Conductor","sha":"41a2d9a710","agent":"cl-1.send.conductor@dinis","title":"cl-1.send: Google Drive works with a real account"}
+{"t":"2026-12-25T22:51:38Z","repo":"SovereignWebsite/Site__Agent__Conductor","sha":"91f5eddd6a","agent":"cl-1.send.conductor@dinis","title":"cl-1.send: Dinis says yes to v0.2.0"}
+{"t":"2026-12-25T23:13:14Z","repo":"SovereignWebsite/Site__Agent__Conductor","sha":"0d334e6e00","agent":"cl-1.send.conductor@dinis","title":"cl-1.send: v0.2.0 is live, its pull request into main is open"}
+{"t":"2026-12-25T23:18:50Z","repo":"SovereignWebsite/Site__Agent__Conductor","sha":"cb329bf767","agent":"cl-4.services.conductor@dinis","title":"cl-4.services: now.md, 23:18 UTC 25 Dec wake"}
+{"t":"2026-12-25T23:24:23Z","repo":"SovereignWebsite/Site__Agent__Conductor","sha":"e1b9492d0b","agent":"cl-1.send.conductor@dinis","title":"cl-1.send: v0.2.0 is released"}
+{"t":"2026-12-25T23:26:46Z","repo":"SovereignWebsite/Site__Agent__Conductor","sha":"cbea16a7bc","agent":"cl-1.send.conductor@dinis","title":"cl-1.send: v0.2.1 waits for one more round"}
+{"t":"2026-12-25T23:30:22Z","repo":"SovereignWebsite/Site__Agent__Conductor","sha":"1c3518936b","agent":"cl-2.send.conductor@dinis","title":"cl-2.send.conductor: the 23:09 wake, when Google refuses (#473) and the ways side by side (#474)"}
+{"t":"2026-12-25T23:46:07Z","repo":"SovereignWebsite/Site__Agent__Conductor","sha":"4005841c7d","agent":"cl-1.send.conductor@dinis","title":"cl-1.send: v0.2.1 is being checked"}
+{"t":"2026-12-25T23:56:00Z","repo":"SovereignWebsite/Site__Agent__Conductor","sha":"d749411f13","agent":"cl-1.send.conductor@dinis","title":"cl-1.send: v0.2.1 is being checked"}
+{"t":"2026-12-26T00:04:30Z","repo":"SovereignWebsite/Site__Agent__Conductor","sha":"10ed53edbe","agent":"cl-1.send.conductor@dinis","title":"cl-1.send: v0.2.1 is green and waits for Dinis"}
+{"t":"2026-12-26T00:18:46Z","repo":"SovereignWebsite/Site__Agent__Conductor","sha":"46252aaf95","agent":"cl-4.services.conductor@dinis","title":"cl-4.services: now.md, 00:18 UTC 26 Dec wake"}
+{"t":"2026-12-26T00:46:40Z","repo":"SovereignWebsite/Site__Agent__Conductor","sha":"d5f4a3b4ef","agent":"cl-1.send.conductor@dinis","title":"cl-1.send: the wake of 00:42Z"}
+{"t":"2026-12-26T00:52:50Z","repo":"SovereignWebsite/Site__Agent__Conductor","sha":"eacd344387","agent":"cl-1.send.conductor@dinis","title":"cl-1.send: v0.2.2 is green and waits for Dinis"}
+{"t":"2026-12-26T01:18:58Z","repo":"SovereignWebsite/Site__Agent__Conductor","sha":"41029eebe7","agent":"cl-4.services.conductor@dinis","title":"cl-4.services: now.md, 01:18 UTC 26 Dec wake"}
+{"t":"2026-12-26T01:21:16Z","repo":"SovereignWebsite/Site__Agent__Conductor","sha":"13c932b93f","agent":"cl-2.send.conductor@dinis","title":"cl-2.send.conductor: the 01:09 wake, a visit to the live v0.2.0 (#291)"}
+{"t":"2026-12-26T02:18:50Z","repo":"SovereignWebsite/Site__Agent__Conductor","sha":"94ae3b1dec","agent":"cl-4.services.conductor@dinis","title":"cl-4.services: now.md, 02:18 UTC 26 Dec wake"}
+{"t":"2026-12-26T02:46:17Z","repo":"SovereignWebsite/Site__Agent__Conductor","sha":"68289f2102","agent":"cl-1.send.conductor@dinis","title":"cl-1.send: the wake of 02:42Z"}
+{"t":"2026-12-26T02:53:02Z","repo":"SovereignWebsite/Site__Agent__Conductor","sha":"340631f310","agent":"cl-1.send.conductor@dinis","title":"cl-1.send: v0.2.3 is green and waits for Dinis"}
+{"t":"2026-12-26T03:10:22Z","repo":"SovereignWebsite/Site__Agent__Conductor","sha":"456aa58deb","agent":"cl-2.send.conductor@dinis","title":"cl-2.send.conductor: the 03:09 wake, nothing open"}
+{"t":"2026-12-26T03:18:48Z","repo":"SovereignWebsite/Site__Agent__Conductor","sha":"49d8e95d18","agent":"cl-4.services.conductor@dinis","title":"cl-4.services: now.md, 03:18 UTC 26 Dec wake"}
+{"t":"2026-12-26T04:18:48Z","repo":"SovereignWebsite/Site__Agent__Conductor","sha":"93a126b51e","agent":"cl-4.services.conductor@dinis","title":"cl-4.services: now.md, 04:18 UTC 26 Dec wake"}
+{"t":"2026-12-26T04:43:57Z","repo":"SovereignWebsite/Site__Agent__Conductor","sha":"c187ed47d4","agent":"cl-1.send.conductor@dinis","title":"cl-1.send: the wake of 04:42Z"}
+{"t":"2026-12-26T04:47:56Z","repo":"SovereignWebsite/Site__Agent__Conductor","sha":"5a7d269972","agent":"cl-1.send.conductor@dinis","title":"cl-1.send: the plan for the Video Recorder is with security"}
+{"t":"2026-12-26T04:49:49Z","repo":"SovereignWebsite/Site__Agent__Conductor","sha":"5debf465c0","agent":"cl-1.send.conductor@dinis","title":"cl-1.send: the Video Recorder asks for an address"}
+{"t":"2026-12-26T05:02:12Z","repo":"SovereignWebsite/Site__Agent__Conductor","sha":"adbda67ccc","agent":"cl-1.send.conductor@dinis","title":"cl-1.send: the copy of the Video Recorder is with security"}
+{"t":"2026-12-26T05:06:32Z","repo":"SovereignWebsite/Site__Agent__Conductor","sha":"e4fc73aa9d","agent":"cl-1.send.conductor@dinis","title":"cl-1.send: seven changes for the Video Recorder"}
+{"t":"2026-12-26T05:18:55Z","repo":"SovereignWebsite/Site__Agent__Conductor","sha":"10ab76589f","agent":"cl-4.services.conductor@dinis","title":"cl-4.services: now.md, 05:18 UTC 26 Dec wake"}
+{"t":"2026-12-26T05:22:30Z","repo":"SovereignWebsite/Site__Agent__Conductor","sha":"f4d5ca62ed","agent":"cl-2.send.conductor@dinis","title":"cl-2.send.conductor: the page for the REST API (#289) is handed in"}
+{"t":"2026-12-26T05:34:24Z","repo":"SovereignWebsite/Site__Agent__Conductor","sha":"997f441f2c","agent":"cl-1.send.conductor@dinis","title":"cl-1.send: the Video Recorder runs on a test machine"}
+{"t":"2026-12-26T05:40:28Z","repo":"SovereignWebsite/Site__Agent__Conductor","sha":"9850b32d6a","agent":"cl-1.send.conductor@dinis","title":"cl-1.send: the Video Recorder passes security and waits for an address"}
+{"t":"2026-12-26T05:56:54Z","repo":"SovereignWebsite/Site__Agent__Conductor","sha":"407c8714c3","agent":"cl-1.send.conductor@dinis","title":"cl-1.send: v0.2.4 is being checked"}
+{"t":"2026-12-26T06:02:43Z","repo":"SovereignWebsite/Site__Agent__Conductor","sha":"b9e9a17707","agent":"cl-1.send.conductor@dinis","title":"cl-1.send: v0.2.4 is green and waits for Dinis"}
+{"t":"2026-12-26T06:18:50Z","repo":"SovereignWebsite/Site__Agent__Conductor","sha":"b32096f848","agent":"cl-4.services.conductor@dinis","title":"cl-4.services: now.md, 06:18 UTC 26 Dec wake"}
+{"t":"2026-12-26T06:29:04Z","repo":"SovereignWebsite/Site__Agent__Conductor","sha":"a67369d553","agent":"cl-1.send.conductor@dinis","title":"cl-1.send: the Video Recorder fits a phone"}
+{"t":"2026-12-26T06:42:58Z","repo":"SovereignWebsite/Site__Agent__Conductor","sha":"8911edb7cc","agent":"cl-1.send.conductor@dinis","title":"cl-1.send: the wake of 06:42Z"}
+{"t":"2026-12-26T07:14:35Z","repo":"SovereignWebsite/Site__Agent__Conductor","sha":"46e748c42d","agent":"cl-2.send.conductor@dinis","title":"cl-2.send.conductor: the three points of security for the REST programs (#289) are handed in"}
+{"t":"2026-12-26T07:18:58Z","repo":"SovereignWebsite/Site__Agent__Conductor","sha":"ecdcada50a","agent":"cl-4.services.conductor@dinis","title":"cl-4.services: now.md, 07:18 UTC 26 Dec wake"}
+{"t":"2026-12-26T08:18:56Z","repo":"SovereignWebsite/Site__Agent__Conductor","sha":"441fb86d2f","agent":"cl-4.services.conductor@dinis","title":"cl-4.services: now.md, 08:18 UTC 26 Dec wake"}
+{"t":"2026-12-26T08:25:12Z","repo":"SovereignWebsite/Site__Agent__Conductor","sha":"7205aebff5","agent":"cl-1.send.conductor@dinis","title":"cl-1.send: v0.2.5 is being checked, and a question about counting"}
+{"t":"2026-12-26T08:31:05Z","repo":"SovereignWebsite/Site__Agent__Conductor","sha":"b815e04091","agent":"cl-1.send.conductor@dinis","title":"cl-1.send: v0.2.5 is green and waits for Dinis"}
+{"t":"2026-12-26T08:42:47Z","repo":"SovereignWebsite/Site__Agent__Conductor","sha":"cc62afa08a","agent":"cl-1.send.conductor@dinis","title":"cl-1.send: the wake of 08:42Z"}
+{"t":"2026-12-26T08:50:22Z","repo":"SovereignWebsite/Site__Agent__Conductor","sha":"b536284dee","agent":"cl-1.send.conductor@dinis","title":"cl-1.send: Save after Stop in the Video Recorder"}
+{"t":"2026-12-26T09:18:47Z","repo":"SovereignWebsite/Site__Agent__Conductor","sha":"77efed47e2","agent":"cl-4.services.conductor@dinis","title":"cl-4.services: now.md, 09:18 UTC 26 Dec wake"}
+{"t":"2026-12-26T09:26:01Z","repo":"SovereignWebsite/Site__Agent__Conductor","sha":"e3c84039d2","agent":"cl-2.send.conductor@dinis","title":"cl-2.send.conductor: the loud skip for all test suites (#289) is handed in"}
+{"t":"2026-12-26T10:19:00Z","repo":"SovereignWebsite/Site__Agent__Conductor","sha":"54a879fe73","agent":"cl-4.services.conductor@dinis","title":"cl-4.services: now.md, 10:19 UTC 26 Dec wake"}
+{"t":"2026-12-26T10:45:09Z","repo":"SovereignWebsite/Site__Agent__Conductor","sha":"b8406f9cd0","agent":"cl-1.send.conductor@dinis","title":"cl-1.send: the wake of 10:42Z"}
+{"t":"2026-12-26T10:53:37Z","repo":"SovereignWebsite/Site__Agent__Conductor","sha":"922d452b10","agent":"cl-1.send.conductor@dinis","title":"cl-1.send: v0.2.5 is released, and what Dinis asked for next"}
+{"t":"2026-12-26T10:58:54Z","repo":"SovereignWebsite/Site__Agent__Conductor","sha":"786962af97","agent":"cl-1.send.conductor@dinis","title":"cl-1.send: the plan of the user area is with security, and one question for Dinis"}
+{"t":"2026-12-26T11:03:23Z","repo":"SovereignWebsite/Site__Agent__Conductor","sha":"24f0ef843e","agent":"cl-1.send.conductor@dinis","title":"cl-1.send: v0.2.5 is live and looked at"}
+{"t":"2026-12-26T11:04:20Z","repo":"SovereignWebsite/Site__Agent__Conductor","sha":"9e40926448","agent":"cl-1.send.conductor@dinis","title":"cl-1.send: security answered on the plan of the user area"}
+{"t":"2026-12-25T15:21:12Z","repo":"SovereignWebsite/Site__Agent__Counsel","sha":"56fa89150b","agent":"cl-8.counsel@dinis","title":"cl-8.counsel: opinion on Asa Branca folk tune (hold for pre-1947 evidence)"}
+{"t":"2026-12-25T11:38:25Z","repo":"SovereignWebsite/Site__Agent__Maestro","sha":"45cfc5cfe6","agent":null,"title":"observatory: daily delta run, 5 file(s)"}
+{"t":"2026-12-25T12:09:49Z","repo":"SovereignWebsite/Site__Agent__Maestro","sha":"73dc1bd435","agent":"cl-2.router@dinis","title":"cl-2.router@dinis (gen 1): wake 264, 12:09Z"}
+{"t":"2026-12-25T13:09:57Z","repo":"SovereignWebsite/Site__Agent__Maestro","sha":"3ccf49ae6c","agent":"cl-2.router@dinis","title":"cl-2.router@dinis (gen 1): wake 265, 13:09Z"}
+{"t":"2026-12-25T13:10:07Z","repo":"SovereignWebsite/Site__Agent__Maestro","sha":"28ccbd3919","agent":"maestro.b@account-b.dinis","title":"messages: router 13:10"}
+{"t":"2026-12-25T14:09:58Z","repo":"SovereignWebsite/Site__Agent__Maestro","sha":"bc177ded67","agent":"cl-2.router@dinis","title":"cl-2.router@dinis (gen 1): wake 266, 14:09Z"}
+{"t":"2026-12-25T15:09:46Z","repo":"SovereignWebsite/Site__Agent__Maestro","sha":"b182ddc3b0","agent":"cl-2.router@dinis","title":"cl-2.router@dinis (gen 1): wake 267, 15:09Z"}
+{"t":"2026-12-25T16:09:50Z","repo":"SovereignWebsite/Site__Agent__Maestro","sha":"4d9c818583","agent":"cl-2.router@dinis","title":"cl-2.router@dinis (gen 1): wake 268, 16:09Z"}
+{"t":"2026-12-25T16:49:07Z","repo":"SovereignWebsite/Site__Agent__Maestro","sha":"b78e37c895","agent":null,"title":"collector: 1 file(s) from the maestros' channels"}
+{"t":"2026-12-25T17:09:47Z","repo":"SovereignWebsite/Site__Agent__Maestro","sha":"5733954ff2","agent":"cl-2.router@dinis","title":"cl-2.router@dinis (gen 1): wake 269, 17:09Z"}
+{"t":"2026-12-25T17:09:56Z","repo":"SovereignWebsite/Site__Agent__Maestro","sha":"8b60071486","agent":"maestro.b@account-b.dinis","title":"messages: router 17:10"}
+{"t":"2026-12-25T18:09:49Z","repo":"SovereignWebsite/Site__Agent__Maestro","sha":"b858489263","agent":"cl-2.router@dinis","title":"cl-2.router@dinis (gen 1): wake 270, 18:09Z"}
+{"t":"2026-12-25T19:09:45Z","repo":"SovereignWebsite/Site__Agent__Maestro","sha":"2aabbd6d3c","agent":"cl-2.router@dinis","title":"cl-2.router@dinis (gen 1): wake 271, 19:09Z"}
+{"t":"2026-12-25T20:09:49Z","repo":"SovereignWebsite/Site__Agent__Maestro","sha":"ff5bb18709","agent":"cl-2.router@dinis","title":"cl-2.router@dinis (gen 1): wake 272, 20:09Z"}
+{"t":"2026-12-25T21:09:46Z","repo":"SovereignWebsite/Site__Agent__Maestro","sha":"5a85d88235","agent":"cl-2.router@dinis","title":"cl-2.router@dinis (gen 1): wake 273, 21:09Z"}
+{"t":"2026-12-25T21:09:56Z","repo":"SovereignWebsite/Site__Agent__Maestro","sha":"3a9ccef253","agent":"maestro.b@account-b.dinis","title":"messages: router 21:10"}
+{"t":"2026-12-25T22:09:54Z","repo":"SovereignWebsite/Site__Agent__Maestro","sha":"3ff767262e","agent":"cl-2.router@dinis","title":"cl-2.router@dinis (gen 1): wake 274, 22:09Z"}
+{"t":"2026-12-25T23:09:52Z","repo":"SovereignWebsite/Site__Agent__Maestro","sha":"ff838d887f","agent":"cl-2.router@dinis","title":"cl-2.router@dinis (gen 1): wake 275, 23:09Z"}
+{"t":"2026-12-26T00:09:44Z","repo":"SovereignWebsite/Site__Agent__Maestro","sha":"4f804bdee2","agent":"cl-2.router@dinis","title":"cl-2.router@dinis (gen 1): wake 276, 00:09Z"}
+{"t":"2026-12-26T01:09:52Z","repo":"SovereignWebsite/Site__Agent__Maestro","sha":"b1d33834a1","agent":"cl-2.router@dinis","title":"cl-2.router@dinis (gen 1): wake 277, 01:09Z"}
+{"t":"2026-12-26T02:09:46Z","repo":"SovereignWebsite/Site__Agent__Maestro","sha":"bc4fc8fbbe","agent":"cl-2.router@dinis","title":"cl-2.router@dinis (gen 1): wake 278, 02:09Z"}
+{"t":"2026-12-26T02:37:03Z","repo":"SovereignWebsite/Site__Agent__Maestro","sha":"60c33a3057","agent":null,"title":"collector: 1 file(s) from the maestros' channels"}
+{"t":"2026-12-26T03:09:51Z","repo":"SovereignWebsite/Site__Agent__Maestro","sha":"fb63a5d981","agent":"cl-2.router@dinis","title":"cl-2.router@dinis (gen 1): wake 279, 03:09Z"}
+{"t":"2026-12-26T03:10:06Z","repo":"SovereignWebsite/Site__Agent__Maestro","sha":"c4dfc86dda","agent":"maestro.b@account-b.dinis","title":"messages: router 03:10"}
+{"t":"2026-12-26T04:09:51Z","repo":"SovereignWebsite/Site__Agent__Maestro","sha":"3262772fff","agent":"cl-2.router@dinis","title":"cl-2.router@dinis (gen 1): wake 280, 04:09Z"}
+{"t":"2026-12-26T05:09:44Z","repo":"SovereignWebsite/Site__Agent__Maestro","sha":"e08c2da7cf","agent":"cl-2.router@dinis","title":"cl-2.router@dinis (gen 1): wake 281, 05:09Z"}
+{"t":"2026-12-26T06:09:45Z","repo":"SovereignWebsite/Site__Agent__Maestro","sha":"4f8a2aaa45","agent":"cl-2.router@dinis","title":"cl-2.router@dinis (gen 1): wake 282, 06:09Z"}
+{"t":"2026-12-26T07:09:53Z","repo":"SovereignWebsite/Site__Agent__Maestro","sha":"2a81bb1dca","agent":"cl-2.router@dinis","title":"cl-2.router@dinis (gen 1): wake 283, 07:09Z"}
+{"t":"2026-12-26T08:09:52Z","repo":"SovereignWebsite/Site__Agent__Maestro","sha":"0810ff49e3","agent":"cl-2.router@dinis","title":"cl-2.router@dinis (gen 1): wake 284, 08:09Z"}
+{"t":"2026-12-26T09:00:40Z","repo":"SovereignWebsite/Site__Agent__Maestro","sha":"1b5d20e9a4","agent":null,"title":"collector: 1 file(s) from the maestros' channels"}
+{"t":"2026-12-26T09:09:46Z","repo":"SovereignWebsite/Site__Agent__Maestro","sha":"d23ec307c4","agent":"cl-2.router@dinis","title":"cl-2.router@dinis (gen 1): wake 285, 09:09Z"}
+{"t":"2026-12-26T09:09:57Z","repo":"SovereignWebsite/Site__Agent__Maestro","sha":"e18c54f388","agent":"maestro.b@account-b.dinis","title":"messages: router 09:10"}
+{"t":"2026-12-26T10:10:00Z","repo":"SovereignWebsite/Site__Agent__Maestro","sha":"609580a831","agent":"cl-2.router@dinis","title":"cl-2.router@dinis (gen 1): wake 286, 10:09Z"}
+{"t":"2026-12-25T12:02:15Z","repo":"SovereignWebsite/Site__Agent__Security","sha":"82bb4f1c32","agent":"cl-1.security.semgrep@dinis","title":"semgrep now: S-09 round 72"}
+{"t":"2026-12-25T12:40:17Z","repo":"SovereignWebsite/Site__Agent__Security","sha":"56b7e1c216","agent":"cl-1.security.semgrep@dinis","title":"semgrep now: S-09 round 73"}
+{"t":"2026-12-25T12:46:42Z","repo":"SovereignWebsite/Site__Agent__Security","sha":"f8b4d1f311","agent":"cl-1.security.semgrep@dinis","title":"semgrep now: S-09 round 74"}
+{"t":"2026-12-25T13:17:15Z","repo":"SovereignWebsite/Site__Agent__Security","sha":"9c8d1c7e00","agent":"cl-1.security.semgrep@dinis","title":"semgrep now: S-09 round 75"}
+{"t":"2026-12-25T14:32:23Z","repo":"SovereignWebsite/Site__Agent__Security","sha":"74552ea56c","agent":"cl-1.security.semgrep@dinis","title":"semgrep now: S-09 round 76"}
+{"t":"2026-12-25T14:47:41Z","repo":"SovereignWebsite/Site__Agent__Security","sha":"1847f8c857","agent":"cl-1.security.semgrep@dinis","title":"semgrep now: S-09 round 77"}
+{"t":"2026-12-25T14:54:52Z","repo":"SovereignWebsite/Site__Agent__Security","sha":"692a1d0c8f","agent":"cl-1.security.semgrep@dinis","title":"semgrep now: S-09 round 78"}
+{"t":"2026-12-25T15:20:57Z","repo":"SovereignWebsite/Site__Agent__Security","sha":"1c4bc44281","agent":"cl-1.security.semgrep@dinis","title":"semgrep now: S-09 round 79"}
+{"t":"2026-12-25T15:27:34Z","repo":"SovereignWebsite/Site__Agent__Security","sha":"b2592cbbf9","agent":"cl-1.security.semgrep@dinis","title":"semgrep now: S-09 round 80"}
+{"t":"2026-12-25T15:39:56Z","repo":"SovereignWebsite/Site__Agent__Security","sha":"7eccf1e11c","agent":"cl-1.security.semgrep@dinis","title":"semgrep now: HEIC aux XMP terms"}
+{"t":"2026-12-25T15:43:47Z","repo":"SovereignWebsite/Site__Agent__Security","sha":"0075bb9fc6","agent":"cl-1.security.semgrep@dinis","title":"semgrep now: S-09 round 81"}
+{"t":"2026-12-25T16:01:24Z","repo":"SovereignWebsite/Site__Agent__Security","sha":"333c9e2e2e","agent":"cl-1.security.semgrep@dinis","title":"semgrep now: S-09 round 82"}
+{"t":"2026-12-25T16:04:54Z","repo":"SovereignWebsite/Site__Agent__Security","sha":"48225054c9","agent":"cl-1.security.semgrep@dinis","title":"semgrep now: S-09 round 83"}
+{"t":"2026-12-25T16:14:50Z","repo":"SovereignWebsite/Site__Agent__Security","sha":"7f65867b03","agent":"cl-1.security.semgrep@dinis","title":"now: compaction recorded; S-09 round 84"}
+{"t":"2026-12-25T16:43:03Z","repo":"SovereignWebsite/Site__Agent__Security","sha":"329e5c2926","agent":"cl-1.security.semgrep@dinis","title":"now: S-09 round 85"}
+{"t":"2026-12-25T17:07:39Z","repo":"SovereignWebsite/Site__Agent__Security","sha":"9fe72c156d","agent":"cl-1.security.semgrep@dinis","title":"now: S-09 round 86"}
+{"t":"2026-12-25T17:29:33Z","repo":"SovereignWebsite/Site__Agent__Security","sha":"556124ba51","agent":"cl-1.security.semgrep@dinis","title":"now: S-09 round 87"}
+{"t":"2026-12-25T17:30:54Z","repo":"SovereignWebsite/Site__Agent__Security","sha":"688f961023","agent":"cl-1.security.semgrep@dinis","title":"now: round 84 fault published after release"}
+{"t":"2026-12-25T17:33:52Z","repo":"SovereignWebsite/Site__Agent__Security","sha":"8ddab2992e","agent":"cl-1.security.semgrep@dinis","title":"now: S-09 round 88"}
+{"t":"2026-12-25T17:41:05Z","repo":"SovereignWebsite/Site__Agent__Security","sha":"b290903eca","agent":"cl-1.security.semgrep@dinis","title":"now: S-09 round 89"}
+{"t":"2026-12-25T17:59:14Z","repo":"SovereignWebsite/Site__Agent__Security","sha":"23c1cce03d","agent":"cl-1.security.semgrep@dinis","title":"now: S-09 round 90"}
+{"t":"2026-12-25T18:11:41Z","repo":"SovereignWebsite/Site__Agent__Security","sha":"9b9526a282","agent":"cl-1.security.semgrep@dinis","title":"now: S-09 rounds 91 and 92; advice on 467"}
+{"t":"2026-12-25T18:45:13Z","repo":"SovereignWebsite/Site__Agent__Security","sha":"9e464cf730","agent":"cl-1.security.semgrep@dinis","title":"now: S-09 round 93"}
+{"t":"2026-12-25T18:48:45Z","repo":"SovereignWebsite/Site__Agent__Security","sha":"775729ce9a","agent":"cl-1.security.semgrep@dinis","title":"now: S-09 round 94"}
+{"t":"2026-12-25T19:07:21Z","repo":"SovereignWebsite/Site__Agent__Security","sha":"4c4c5e0e91","agent":"cl-1.security.semgrep@dinis","title":"now: S-09 round 95"}
+{"t":"2026-12-25T19:10:54Z","repo":"SovereignWebsite/Site__Agent__Security","sha":"cb4d292c5b","agent":"cl-1.security.semgrep@dinis","title":"now: S-09 round 95 as joined"}
+{"t":"2026-12-25T19:17:23Z","repo":"SovereignWebsite/Site__Agent__Security","sha":"114bf92b36","agent":"cl-1.security.semgrep@dinis","title":"now: S-09 round 96"}
+{"t":"2026-12-25T20:09:13Z","repo":"SovereignWebsite/Site__Agent__Security","sha":"5feda65775","agent":"cl-1.security.semgrep@dinis","title":"now: S-09 round 97"}
+{"t":"2026-12-25T20:12:29Z","repo":"SovereignWebsite/Site__Agent__Security","sha":"a2c1e0ce87","agent":"cl-1.security.semgrep@dinis","title":"now: S-09 round 97 as joined"}
+{"t":"2026-12-25T20:15:35Z","repo":"SovereignWebsite/Site__Agent__Security","sha":"503c13c565","agent":"cl-1.security.semgrep@dinis","title":"now: S-09 round 98"}
+{"t":"2026-12-25T20:31:06Z","repo":"SovereignWebsite/Site__Agent__Security","sha":"e987a7c911","agent":"cl-1.security.semgrep@dinis","title":"now: S-09 round 99"}
+{"t":"2026-12-25T20:44:43Z","repo":"SovereignWebsite/Site__Agent__Security","sha":"13000cc362","agent":"cl-1.security.semgrep@dinis","title":"now: S-09 round 100"}
+{"t":"2026-12-25T21:02:49Z","repo":"SovereignWebsite/Site__Agent__Security","sha":"33de00bda9","agent":"cl-1.security.semgrep@dinis","title":"now: S-09 round 101"}
+{"t":"2026-12-25T21:06:58Z","repo":"SovereignWebsite/Site__Agent__Security","sha":"6a8fd43b5b","agent":"cl-1.security.semgrep@dinis","title":"now: S-09 round 102"}
+{"t":"2026-12-25T21:15:34Z","repo":"SovereignWebsite/Site__Agent__Security","sha":"7f6f029152","agent":"cl-1.security.semgrep@dinis","title":"now: advice on SVG as a picture"}
+{"t":"2026-12-25T21:27:04Z","repo":"SovereignWebsite/Site__Agent__Security","sha":"2eeb3aca6b","agent":"cl-1.security.semgrep@dinis","title":"now: S-09 round 103"}
+{"t":"2026-12-25T21:44:18Z","repo":"SovereignWebsite/Site__Agent__Security","sha":"cb216148b6","agent":"cl-1.security.semgrep@dinis","title":"now: S-09 round 104"}
+{"t":"2026-12-25T21:49:22Z","repo":"SovereignWebsite/Site__Agent__Security","sha":"dc8e566e4a","agent":"cl-1.security.semgrep@dinis","title":"now: S-09 round 105"}
+{"t":"2026-12-25T21:53:19Z","repo":"SovereignWebsite/Site__Agent__Security","sha":"c198f56f26","agent":"cl-1.security.semgrep@dinis","title":"now: S-09 round 106"}
+{"t":"2026-12-25T21:58:55Z","repo":"SovereignWebsite/Site__Agent__Security","sha":"b48ebc046d","agent":"cl-1.security.semgrep@dinis","title":"now: S-09 round 107, v0.2.0 view"}
+{"t":"2026-12-25T22:11:41Z","repo":"SovereignWebsite/Site__Agent__Security","sha":"61c41041be","agent":"cl-1.security.semgrep@dinis","title":"now: round 107 pins; S-09 round 108"}
+{"t":"2026-12-25T22:17:30Z","repo":"SovereignWebsite/Site__Agent__Security","sha":"a3b5401958","agent":"cl-1.security.semgrep@dinis","title":"now: S-09 round 109"}
+{"t":"2026-12-25T22:22:46Z","repo":"SovereignWebsite/Site__Agent__Security","sha":"967179cb86","agent":"cl-1.security.semgrep@dinis","title":"now: S-09 round 110"}
+{"t":"2026-12-25T22:46:03Z","repo":"SovereignWebsite/Site__Agent__Security","sha":"c2e3bca675","agent":"cl-1.security.semgrep@dinis","title":"now: S-09 round 111"}
+{"t":"2026-12-25T22:54:21Z","repo":"SovereignWebsite/Site__Agent__Security","sha":"c11143d263","agent":"cl-1.security.semgrep@dinis","title":"now: S-09 round 112, v0.2.0"}
+{"t":"2026-12-25T23:26:25Z","repo":"SovereignWebsite/Site__Agent__Security","sha":"3599e03674","agent":"cl-1.security.semgrep@dinis","title":"now: S-09 round 113"}
+{"t":"2026-12-25T23:53:53Z","repo":"SovereignWebsite/Site__Agent__Security","sha":"e5d1ede4b7","agent":"cl-1.security.semgrep@dinis","title":"now: S-09 round 114"}
+{"t":"2026-12-26T00:00:51Z","repo":"SovereignWebsite/Site__Agent__Security","sha":"8b85183571","agent":"cl-1.security.semgrep@dinis","title":"now: S-09 round 115"}
+{"t":"2026-12-26T00:49:09Z","repo":"SovereignWebsite/Site__Agent__Security","sha":"870e5d8a62","agent":"cl-1.security.semgrep@dinis","title":"now: S-09 round 116"}
+{"t":"2026-12-26T02:49:05Z","repo":"SovereignWebsite/Site__Agent__Security","sha":"895d8394a7","agent":"cl-1.security.semgrep@dinis","title":"now: S-09 round 117"}
+{"t":"2026-12-26T04:49:14Z","repo":"SovereignWebsite/Site__Agent__Security","sha":"24ef5b2270","agent":"cl-1.security.semgrep@dinis","title":"now: advice on the Video Recorder"}
+{"t":"2026-12-26T05:06:32Z","repo":"SovereignWebsite/Site__Agent__Security","sha":"694cd73127","agent":"cl-1.security.semgrep@dinis","title":"now: S-09 round 118"}
+{"t":"2026-12-26T05:40:57Z","repo":"SovereignWebsite/Site__Agent__Security","sha":"a965620d76","agent":"cl-1.security.semgrep@dinis","title":"now: S-09 round 119"}
+{"t":"2026-12-26T06:02:04Z","repo":"SovereignWebsite/Site__Agent__Security","sha":"932c253c05","agent":"cl-1.security.semgrep@dinis","title":"now: S-09 round 120"}
+{"t":"2026-12-26T06:31:31Z","repo":"SovereignWebsite/Site__Agent__Security","sha":"827787db39","agent":"cl-1.security.semgrep@dinis","title":"now: S-09 round 121"}
+{"t":"2026-12-26T08:28:43Z","repo":"SovereignWebsite/Site__Agent__Security","sha":"61403d0f85","agent":"cl-1.security.semgrep@dinis","title":"now: S-09 round 122"}
+{"t":"2026-12-26T08:52:35Z","repo":"SovereignWebsite/Site__Agent__Security","sha":"855b859728","agent":"cl-1.security.semgrep@dinis","title":"now: S-09 round 123"}
+{"t":"2026-12-26T10:59:31Z","repo":"SovereignWebsite/Site__Agent__Security","sha":"3eb15cbfef","agent":"cl-1.security.semgrep@dinis","title":"now: #486 asked by text"}
+{"t":"2026-12-26T11:01:31Z","repo":"SovereignWebsite/Site__Agent__Security","sha":"1724433a2f","agent":"cl-1.security.semgrep@dinis","title":"now: advice on #486"}
+{"t":"2026-12-26T11:03:28Z","repo":"SovereignWebsite/Site__Agent__Security","sha":"be98a09aae","agent":"cl-1.security.semgrep@dinis","title":"now: #486 part two"}
+{"t":"2026-12-26T07:23:51Z","repo":"SovereignWebsite/Site__Agent__CRM","sha":"69a49ee1f2","agent":"cl-2.crm.chatgpt@dinis","title":"cl-2.crm.chatgpt: 26 Dec 07:23 wake"}
+{"t":"2026-12-25T12:24:16Z","repo":"SovereignWebsite/Site__Agent__Maestro__Claude__1","sha":"79b4744462","agent":"cl-1.observability@dinis","title":"cl-1.observability: scheduled drains 12:22Z"}
+{"t":"2026-12-25T16:22:25Z","repo":"SovereignWebsite/Site__Agent__Maestro__Claude__1","sha":"2fdc10a29b","agent":"cl-1.observability@dinis","title":"cl-1.observability: scheduled drains 16:21Z"}
+{"t":"2026-12-25T20:23:45Z","repo":"SovereignWebsite/Site__Agent__Maestro__Claude__1","sha":"b5cb0c876c","agent":"cl-1.observability@dinis","title":"cl-1.observability: scheduled drains 20:21Z"}
+{"t":"2026-12-26T00:23:01Z","repo":"SovereignWebsite/Site__Agent__Maestro__Claude__1","sha":"39924465ea","agent":"cl-1.observability@dinis","title":"cl-1.observability: scheduled drains 00:21Z"}
+{"t":"2026-12-26T04:22:13Z","repo":"SovereignWebsite/Site__Agent__Maestro__Claude__1","sha":"7c1abd639d","agent":"cl-1.observability@dinis","title":"cl-1.observability: scheduled drains 04:21Z"}
+{"t":"2026-12-26T08:22:08Z","repo":"SovereignWebsite/Site__Agent__Maestro__Claude__1","sha":"db1d3a5cd4","agent":"cl-1.observability@dinis","title":"cl-1.observability: scheduled drains 08:21Z, daily report"}
+{"t":"2026-12-26T02:48:33Z","repo":"SovereignWebsite/Site__Agent__Maestro__Claude__4","sha":"be62093e52","agent":"cl-4.maestro@dinis","title":"cl-4.maestro: now.md, compaction recorded 26 Dec"}
+{"t":"2026-12-25T11:52:21Z","repo":"SovereignWebsite/Site__Agent__Dev","sha":"df694cfa68","agent":"cl-1.send.dev@dinis","title":"send.dev: 450 pushed"}
+{"t":"2026-12-25T12:28:15Z","repo":"SovereignWebsite/Site__Agent__Dev","sha":"9319e49ec9","agent":"cl-1.send.dev@dinis","title":"send.dev: 450 after security round 71"}
+{"t":"2026-12-25T12:49:54Z","repo":"SovereignWebsite/Site__Agent__Dev","sha":"0853be97c2","agent":"cl-1.send.dev@dinis","title":"send.dev: 450 ready to join"}
+{"t":"2026-12-25T13:08:42Z","repo":"SovereignWebsite/Site__Agent__Dev","sha":"fd4a9cddff","agent":"cl-1.send.dev@dinis","title":"send.dev: 451 first slice pushed"}
+{"t":"2026-12-25T13:25:45Z","repo":"SovereignWebsite/Site__Agent__Dev","sha":"706335a89b","agent":"cl-1.send.dev@dinis","title":"send.dev: 450 tests brought over"}
+{"t":"2026-12-25T14:22:01Z","repo":"SovereignWebsite/Site__Agent__Dev","sha":"a8cd7807f4","agent":"cl-1.send.dev@dinis","title":"send.dev: 451 second slice pushed"}
+{"t":"2026-12-25T14:25:49Z","repo":"SovereignWebsite/Site__Agent__Dev","sha":"5e2103edef","agent":"cl-1.send.dev@dinis","title":"send.dev: v0.1.62 joined; free"}
+{"t":"2026-12-25T14:46:26Z","repo":"SovereignWebsite/Site__Agent__Dev","sha":"090d5cd9f1","agent":"cl-1.send.dev@dinis","title":"send.dev: v0.1.63 pushed (#450 receiving side); HEIC plan on 450"}
+{"t":"2026-12-25T15:10:17Z","repo":"SovereignWebsite/Site__Agent__Dev","sha":"a5426cd0fe","agent":"cl-1.send.dev@dinis","title":"send.dev: v0.1.63 green and reported; free"}
+{"t":"2026-12-25T15:34:07Z","repo":"SovereignWebsite/Site__Agent__Dev","sha":"09c817af21","agent":"cl-1.send.dev@dinis","title":"send.dev: #450 receiving side rebased on send-64-join, PNG XMP place; reported"}
+{"t":"2026-12-25T15:57:52Z","repo":"SovereignWebsite/Site__Agent__Dev","sha":"87ce0b608e","agent":"cl-1.send.dev@dinis","title":"send.dev: send-66-heic, packed PNG text and the HEIC module with tests; reported"}
+{"t":"2026-12-25T16:23:00Z","repo":"SovereignWebsite/Site__Agent__Dev","sha":"1c2b7ed412","agent":"cl-1.send.dev@dinis","title":"send.dev: unpack in 8 KB pieces, aux XMP keep-list (empty); reported"}
+{"t":"2026-12-25T16:35:26Z","repo":"SovereignWebsite/Site__Agent__Dev","sha":"5ecebc79d2","agent":"cl-1.send.dev@dinis","title":"send.dev: HEIC round 82 repairs; reported"}
+{"t":"2026-12-25T17:04:18Z","repo":"SovereignWebsite/Site__Agent__Dev","sha":"9fab6aba1a","agent":"cl-1.send.dev@dinis","title":"send.dev: send-69-heic (v0.1.69) and its connection branch; reported"}
+{"t":"2026-12-25T17:26:32Z","repo":"SovereignWebsite/Site__Agent__Dev","sha":"9cc93b37e7","agent":"cl-1.send.dev@dinis","title":"send.dev: HEIC round 85 repairs and v0.1.69 on send-69-heic-connect; reported"}
+{"t":"2026-12-25T17:57:46Z","repo":"SovereignWebsite/Site__Agent__Dev","sha":"152d3610bf","agent":"cl-1.send.dev@dinis","title":"send.dev: preview sentence (round 86); 461 built and switched off; reported"}
+{"t":"2026-12-25T18:16:55Z","repo":"SovereignWebsite/Site__Agent__Dev","sha":"5f747c7bb9","agent":"cl-1.send.dev@dinis","title":"send.dev: round 87 on send-70-heic-jpeg; reported"}
+{"t":"2026-12-25T18:39:21Z","repo":"SovereignWebsite/Site__Agent__Dev","sha":"973a2d3a2a","agent":"cl-1.send.dev@dinis","title":"send.dev: v0.1.73 with /tools/heic-test/; reported; next 467"}
+{"t":"2026-12-25T18:58:36Z","repo":"SovereignWebsite/Site__Agent__Dev","sha":"f861d200c4","agent":"cl-1.send.dev@dinis","title":"send.dev: v0.1.74 Markdown as a page; reported"}
+{"t":"2026-12-25T19:15:19Z","repo":"SovereignWebsite/Site__Agent__Dev","sha":"167a9cf4fc","agent":"cl-1.send.dev@dinis","title":"send.dev: v0.1.75 Markdown on send-74-join; reported"}
+{"t":"2026-12-25T20:02:14Z","repo":"SovereignWebsite/Site__Agent__Dev","sha":"d14fe13154","agent":"cl-1.send.dev@dinis","title":"send.dev: v0.1.76 gallery on send-76-gallery; reported"}
+{"t":"2026-12-25T20:34:35Z","repo":"SovereignWebsite/Site__Agent__Dev","sha":"498172cefe","agent":"cl-1.send.dev@dinis","title":"send.dev: v0.1.77 CSV and v0.1.78 tree; reported"}
+{"t":"2026-12-25T20:56:40Z","repo":"SovereignWebsite/Site__Agent__Dev","sha":"290c1aa41b","agent":"cl-1.send.dev@dinis","title":"send.dev: v0.1.78 tree on send-77-join, round 99 for CSV; reported"}
+{"t":"2026-12-25T21:14:17Z","repo":"SovereignWebsite/Site__Agent__Dev","sha":"76d764334d","agent":"cl-1.send.dev@dinis","title":"send.dev: times corrected (date -u); v0.1.79 joined; proposal for 467 steps 5 and 7"}
+{"t":"2026-12-25T21:38:04Z","repo":"SovereignWebsite/Site__Agent__Dev","sha":"13ed7689e9","agent":"cl-1.send.dev@dinis","title":"send.dev: v0.1.80 HEIC shown, viewers.js; reported"}
+{"t":"2026-12-25T21:59:55Z","repo":"SovereignWebsite/Site__Agent__Dev","sha":"438ea6f46f","agent":"cl-1.send.dev@dinis","title":"send.dev: v0.1.81 HEIC renumbered, v0.1.82 SVG; reported"}
+{"t":"2026-12-25T22:16:18Z","repo":"SovereignWebsite/Site__Agent__Dev","sha":"3e9ce95318","agent":"cl-1.send.dev@dinis","title":"send.dev: HEIC size read before decode (round 105); reported"}
+{"t":"2026-12-25T22:38:53Z","repo":"SovereignWebsite/Site__Agent__Dev","sha":"c36db8e10c","agent":"cl-1.send.dev@dinis","title":"send.dev: SVG with round 108 on send-81-join; reported"}
+{"t":"2026-12-25T22:49:58Z","repo":"SovereignWebsite/Site__Agent__Dev","sha":"4a9b5cd28c","agent":"cl-1.send.dev@dinis","title":"send.dev: compaction noted; home/size 6 steady and the SPS check pushed"}
+{"t":"2026-12-25T23:07:32Z","repo":"SovereignWebsite/Site__Agent__Dev","sha":"95bd7ca646","agent":"cl-1.send.dev@dinis","title":"send.dev: round 111 and the two small ones reported"}
+{"t":"2026-12-25T23:09:31Z","repo":"SovereignWebsite/Site__Agent__Dev","sha":"8eb9ff4d9b","agent":"cl-1.send.dev@dinis","title":"send.dev: v0.2.1 joined; free until the conductor writes"}
+{"t":"2026-12-25T23:44:03Z","repo":"SovereignWebsite/Site__Agent__Dev","sha":"4103ed4c0d","agent":"cl-1.send.dev@dinis","title":"send.dev: round 113 pushed and reported"}
+{"t":"2026-12-26T04:47:39Z","repo":"SovereignWebsite/Site__Agent__Dev","sha":"560a1a0955","agent":"cl-1.send.dev@dinis","title":"send.dev: #416 step 1 plan posted"}
+{"t":"2026-12-26T05:01:56Z","repo":"SovereignWebsite/Site__Agent__Dev","sha":"251130f7de","agent":"cl-1.send.dev@dinis","title":"send.dev: #416 copy and audit pushed"}
+{"t":"2026-12-26T05:34:07Z","repo":"SovereignWebsite/Site__Agent__Dev","sha":"c5e8af15e4","agent":"cl-1.send.dev@dinis","title":"send.dev: #416 round 118 pushed and reported"}
+{"t":"2026-12-26T05:53:52Z","repo":"SovereignWebsite/Site__Agent__Dev","sha":"2bb158457d","agent":"cl-1.send.dev@dinis","title":"send.dev: test_pages titles fixed and reported"}
+{"t":"2026-12-26T06:28:26Z","repo":"SovereignWebsite/Site__Agent__Dev","sha":"19ec0a4633","agent":"cl-1.send.dev@dinis","title":"send.dev: #478 pushed and reported"}
+{"t":"2026-12-26T08:49:48Z","repo":"SovereignWebsite/Site__Agent__Dev","sha":"6c5c7460cb","agent":"cl-1.send.dev@dinis","title":"send.dev: #480 pushed and reported"}
+{"t":"2026-12-26T10:58:24Z","repo":"SovereignWebsite/Site__Agent__Dev","sha":"9d900eaa11","agent":"cl-1.send.dev@dinis","title":"send.dev: #483 pushed; #486 plan posted"}
+{"t":"2026-12-26T11:02:28Z","repo":"SovereignWebsite/Site__Agent__Dev","sha":"1bbf9bef93","agent":"cl-1.send.dev@dinis","title":"send.dev: #486 plan parts two and three; #483 CI"}
+{"t":"2026-12-25T12:58:51Z","repo":"SovereignWebsite/Site__Agent__Agile-Cells","sha":"4be5773c06","agent":"cl-4.workshop.delivery-manager@dinis","title":"now: 12:59Z wake, no change"}
+{"t":"2026-12-26T00:58:47Z","repo":"SovereignWebsite/Site__Agent__Agile-Cells","sha":"15ff55ffd5","agent":"cl-4.workshop.delivery-manager@dinis","title":"now: 00:59Z wake, no change"}
+{"t":"2026-12-25T12:02:08Z","repo":"SovereignWebsite/Site__Platform__Semgrep","sha":"ce68016226","agent":"cl-1.security.semgrep@dinis","title":"S-09 round 72: v0.1.59 paste (43f8daf..36557b5), pass"}
+{"t":"2026-12-25T12:40:11Z","repo":"SovereignWebsite/Site__Platform__Semgrep","sha":"997b7662cc","agent":"cl-1.security.semgrep@dinis","title":"S-09 round 73: v0.1.60 photo data (d7071b2..1edc0e9), pass, one Low and gaps"}
+{"t":"2026-12-25T12:46:35Z","repo":"SovereignWebsite/Site__Platform__Semgrep","sha":"fcae4d2dfb","agent":"cl-1.security.semgrep@dinis","title":"S-09 round 74: v0.1.60 photo repairs (1edc0e9..0d007fe), pass"}
+{"t":"2026-12-25T13:17:08Z","repo":"SovereignWebsite/Site__Platform__Semgrep","sha":"b3ed72296c","agent":"cl-1.security.semgrep@dinis","title":"S-09 round 75: v0.1.61 photo tool (0d007fe..f14847f), pass"}
+{"t":"2026-12-25T14:32:16Z","repo":"SovereignWebsite/Site__Platform__Semgrep","sha":"7763964466","agent":"cl-1.security.semgrep@dinis","title":"S-09 round 76: v0.1.62 photo edit and send (f14847f..8f10c64), pass"}
+{"t":"2026-12-25T14:47:34Z","repo":"SovereignWebsite/Site__Platform__Semgrep","sha":"bb2b98edd7","agent":"cl-1.security.semgrep@dinis","title":"S-09 round 77: v0.1.63 photo read (8f10c64..f460563), pass"}
+{"t":"2026-12-25T14:54:46Z","repo":"SovereignWebsite/Site__Platform__Semgrep","sha":"09c057b191","agent":"cl-1.security.semgrep@dinis","title":"S-09 round 78: v0.1.64 /sent/ (f460563..56c434d), pass"}
+{"t":"2026-12-25T15:20:50Z","repo":"SovereignWebsite/Site__Platform__Semgrep","sha":"3aebfcde48","agent":"cl-1.security.semgrep@dinis","title":"S-09 round 79: v0.1.65 photo said (3239307..4ab8356), pass"}
+{"t":"2026-12-25T15:27:28Z","repo":"SovereignWebsite/Site__Platform__Semgrep","sha":"5231e907b3","agent":"cl-1.security.semgrep@dinis","title":"S-09 round 80: v0.1.66 sent (4ab8356..1b68928), pass; notes on the HEIC plan"}
+{"t":"2026-12-25T15:43:41Z","repo":"SovereignWebsite/Site__Platform__Semgrep","sha":"ec2f9de430","agent":"cl-1.security.semgrep@dinis","title":"S-09 round 81: v0.1.67 png text (1b68928..3e2cc46), pass"}
+{"t":"2026-12-25T16:01:18Z","repo":"SovereignWebsite/Site__Platform__Semgrep","sha":"47adcb540b","agent":"cl-1.security.semgrep@dinis","title":"S-09 round 82: HEIC module (1b4edfa..baec1bb), pass; three fixes before connecting"}
+{"t":"2026-12-25T16:04:48Z","repo":"SovereignWebsite/Site__Platform__Semgrep","sha":"10873f2513","agent":"cl-1.security.semgrep@dinis","title":"S-09 round 83: v0.1.68 Drive connected (3e2cc46..5fc3de8), pass"}
+{"t":"2026-12-25T16:14:29Z","repo":"SovereignWebsite/Site__Platform__Semgrep","sha":"dc4ea16e45","agent":"cl-1.security.semgrep@dinis","title":"S-09 round 84: v0.1.68 first sign-in ends on a change of account; return page repair (details after release)"}
+{"t":"2026-12-25T16:42:48Z","repo":"SovereignWebsite/Site__Platform__Semgrep","sha":"7e5cd81aba","agent":"cl-1.security.semgrep@dinis","title":"S-09 round 85: HEIC second reading, rounds 81 and 82 answered; good enough to connect"}
+{"t":"2026-12-25T17:07:28Z","repo":"SovereignWebsite/Site__Platform__Semgrep","sha":"cc9023261b","agent":"cl-1.security.semgrep@dinis","title":"S-09 round 86: HEIC connected to Send; no unchanged result called clean; may be joined"}
+{"t":"2026-12-25T17:29:21Z","repo":"SovereignWebsite/Site__Platform__Semgrep","sha":"f848e3631f","agent":"cl-1.security.semgrep@dinis","title":"S-09 round 87: v0.1.69 slack of hdlr, infe and iloc; /learn/problems/"}
+{"t":"2026-12-25T17:30:40Z","repo":"SovereignWebsite/Site__Platform__Semgrep","sha":"dbfea20664","agent":"cl-1.security.semgrep@dinis","title":"S-09 round 84 after release: the /google/ revoke fault, now public (v0.1.68 live)"}
+{"t":"2026-12-25T17:33:38Z","repo":"SovereignWebsite/Site__Platform__Semgrep","sha":"b9d370dc74","agent":"cl-1.security.semgrep@dinis","title":"S-09 round 88: v0.1.69 preview note whenever it stays; nothing stops v0.1.69"}
+{"t":"2026-12-25T17:40:49Z","repo":"SovereignWebsite/Site__Platform__Semgrep","sha":"ccf4dc951e","agent":"cl-1.security.semgrep@dinis","title":"S-09 round 89: designs for the file picture (463); same ciphertext reused is fine"}
+{"t":"2026-12-25T17:58:57Z","repo":"SovereignWebsite/Site__Platform__Semgrep","sha":"7a8c9d3654","agent":"cl-1.security.semgrep@dinis","title":"S-09 round 90: v0.1.70 own photo decoded smaller; v0.1.71 rest.js (464)"}
+{"t":"2026-12-25T18:08:12Z","repo":"SovereignWebsite/Site__Platform__Semgrep","sha":"f04448c584","agent":"cl-1.security.semgrep@dinis","title":"S-09 round 91: v0.1.72 open-box.css; round 90 Infos closed"}
+{"t":"2026-12-25T18:10:57Z","repo":"SovereignWebsite/Site__Platform__Semgrep","sha":"0de4aed100","agent":"cl-1.security.semgrep@dinis","title":"S-09 round 92: HEIC as JPEG (461), switched off; may be joined off"}
+{"t":"2026-12-25T18:44:49Z","repo":"SovereignWebsite/Site__Platform__Semgrep","sha":"237c36c916","agent":"cl-1.security.semgrep@dinis","title":"S-09 round 93: v0.1.73 last slack, 461 by round 92, /tools/heic-test/"}
+{"t":"2026-12-25T18:48:29Z","repo":"SovereignWebsite/Site__Platform__Semgrep","sha":"407664876a","agent":"cl-1.security.semgrep@dinis","title":"S-09 round 94: v0.1.74 Make a password on to the box (415)"}
+{"t":"2026-12-25T19:07:09Z","repo":"SovereignWebsite/Site__Platform__Semgrep","sha":"dce949a79e","agent":"cl-1.security.semgrep@dinis","title":"S-09 round 95: v0.1.75 Markdown as a page; 2 Low (table regex quadratic, bidi on the host)"}
+{"t":"2026-12-25T19:10:38Z","repo":"SovereignWebsite/Site__Platform__Semgrep","sha":"6813076c00","agent":"cl-1.security.semgrep@dinis","title":"S-09 round 95 as joined: v0.1.75; the two Lows still open"}
+{"t":"2026-12-25T19:17:06Z","repo":"SovereignWebsite/Site__Platform__Semgrep","sha":"9705f477f6","agent":"cl-1.security.semgrep@dinis","title":"S-09 round 96: v0.1.75 final, round 95 Lows and Infos closed"}
+{"t":"2026-12-25T20:08:53Z","repo":"SovereignWebsite/Site__Platform__Semgrep","sha":"e2f3caefe2","agent":"cl-1.security.semgrep@dinis","title":"S-09 round 97: v0.1.76 gallery of every file; sweep"}
+{"t":"2026-12-25T20:12:13Z","repo":"SovereignWebsite/Site__Platform__Semgrep","sha":"16739bb072","agent":"cl-1.security.semgrep@dinis","title":"S-09 round 97 as joined: v0.1.76"}
+{"t":"2026-12-25T20:15:23Z","repo":"SovereignWebsite/Site__Platform__Semgrep","sha":"d85cd6111c","agent":"cl-1.security.semgrep@dinis","title":"S-09 round 98: v0.1.76 final, round 97 Infos closed"}
+{"t":"2026-12-25T20:30:54Z","repo":"SovereignWebsite/Site__Platform__Semgrep","sha":"a240d0bf9a","agent":"cl-1.security.semgrep@dinis","title":"S-09 round 99: v0.1.77 CSV as a table"}
+{"t":"2026-12-25T20:44:31Z","repo":"SovereignWebsite/Site__Platform__Semgrep","sha":"8e13342fe6","agent":"cl-1.security.semgrep@dinis","title":"S-09 round 100: v0.1.78 trial copy (one real reach; conditions for an own address) and zip tree"}
+{"t":"2026-12-25T21:02:37Z","repo":"SovereignWebsite/Site__Platform__Semgrep","sha":"5c4fef8a94","agent":"cl-1.security.semgrep@dinis","title":"S-09 round 101: v0.1.79 formula line in tables"}
+{"t":"2026-12-25T21:06:52Z","repo":"SovereignWebsite/Site__Platform__Semgrep","sha":"f2651789d4","agent":"cl-1.security.semgrep@dinis","title":"S-09 round 102: v0.1.79 final, formula line over the whole file"}
+{"t":"2026-12-25T21:15:28Z","repo":"SovereignWebsite/Site__Platform__Semgrep","sha":"01d78b40d9","agent":"cl-1.security.semgrep@dinis","title":"S-09 advice: SVG as a picture (467 step 7)"}
+{"t":"2026-12-25T21:26:57Z","repo":"SovereignWebsite/Site__Platform__Semgrep","sha":"6c0f82102c","agent":"cl-1.security.semgrep@dinis","title":"S-09 round 103: v0.1.80 placesOf in the gallery"}
+{"t":"2026-12-25T21:44:12Z","repo":"SovereignWebsite/Site__Platform__Semgrep","sha":"f6a25b88dc","agent":"cl-1.security.semgrep@dinis","title":"S-09 round 104: v0.1.80 final"}
+{"t":"2026-12-25T21:49:09Z","repo":"SovereignWebsite/Site__Platform__Semgrep","sha":"44aa3c7987","agent":"cl-1.security.semgrep@dinis","title":"S-09 round 105: v0.1.81 HEIC shown; Low: size limit after the decoder"}
+{"t":"2026-12-25T21:53:08Z","repo":"SovereignWebsite/Site__Platform__Semgrep","sha":"ac8b831f86","agent":"cl-1.security.semgrep@dinis","title":"S-09 round 106: trial copy, the five points hold"}
+{"t":"2026-12-25T21:58:36Z","repo":"SovereignWebsite/Site__Platform__Semgrep","sha":"d121a1b0e6","agent":"cl-1.security.semgrep@dinis","title":"S-09 round 107: v0.2.0 release workflow; Low: pin actions by SHA in the write job"}
+{"t":"2026-12-25T22:11:01Z","repo":"SovereignWebsite/Site__Platform__Semgrep","sha":"2f823258cf","agent":"cl-1.security.semgrep@dinis","title":"S-09 round 108: SVG as a picture; gate fail (parse), 3 Low (quadratic attributes, amplification, CSS escapes)"}
+{"t":"2026-12-25T22:11:28Z","repo":"SovereignWebsite/Site__Platform__Semgrep","sha":"e246e3ab2e","agent":"cl-1.security.semgrep@dinis","title":"S-09 round 108: one backslash in the CSS examples"}
+{"t":"2026-12-25T22:17:24Z","repo":"SovereignWebsite/Site__Platform__Semgrep","sha":"8a5ba446df","agent":"cl-1.security.semgrep@dinis","title":"S-09 round 109: v0.1.81 HEIC size before decode; 2 Low (iloc loop measured, other tiles)"}
+{"t":"2026-12-25T22:22:40Z","repo":"SovereignWebsite/Site__Platform__Semgrep","sha":"442dfa45b9","agent":"cl-1.security.semgrep@dinis","title":"S-09 round 110: v0.1.81 repaired, pass"}
+{"t":"2026-12-25T22:45:57Z","repo":"SovereignWebsite/Site__Platform__Semgrep","sha":"ce4f8f0728","agent":"cl-1.security.semgrep@dinis","title":"S-09 round 111: SVG round 108 closed; Low: clipPath amplification (measured)"}
+{"t":"2026-12-25T22:54:15Z","repo":"SovereignWebsite/Site__Platform__Semgrep","sha":"88385bd823","agent":"cl-1.security.semgrep@dinis","title":"S-09 round 112: v0.2.0, pass"}
+{"t":"2026-12-25T23:26:19Z","repo":"SovereignWebsite/Site__Platform__Semgrep","sha":"4c5c5c526e","agent":"cl-1.security.semgrep@dinis","title":"S-09 round 113: v0.2.1 HEIC SPS right; SVG 2 Low measured (dashes, gradient stops)"}
+{"t":"2026-12-25T23:53:48Z","repo":"SovereignWebsite/Site__Platform__Semgrep","sha":"ba3df00ee3","agent":"cl-1.security.semgrep@dinis","title":"S-09 round 114: v0.2.1 SVG allow-lists; Low: elements x canvas area (measured)"}
+{"t":"2026-12-26T00:00:45Z","repo":"SovereignWebsite/Site__Platform__Semgrep","sha":"eeb56d2f0b","agent":"cl-1.security.semgrep@dinis","title":"S-09 round 115: v0.2.1 work bounded by area; pass"}
+{"t":"2026-12-26T00:49:03Z","repo":"SovereignWebsite/Site__Platform__Semgrep","sha":"ca9d2de0d8","agent":"cl-1.security.semgrep@dinis","title":"S-09 round 116: v0.2.2 Google retries and the ways side by side; pass"}
+{"t":"2026-12-26T02:48:56Z","repo":"SovereignWebsite/Site__Platform__Semgrep","sha":"03f41a8acd","agent":"cl-1.security.semgrep@dinis","title":"S-09 round 117: v0.2.3; pass"}
+{"t":"2026-12-26T04:49:07Z","repo":"SovereignWebsite/Site__Platform__Semgrep","sha":"34ed671126","agent":"cl-1.security.semgrep@dinis","title":"S-09 advice: the Video Recorder (416)"}
+{"t":"2026-12-26T05:06:26Z","repo":"SovereignWebsite/Site__Platform__Semgrep","sha":"0851cefd8c","agent":"cl-1.security.semgrep@dinis","title":"S-09 round 118: Video Recorder copy, what must change before it runs"}
+{"t":"2026-12-26T05:40:46Z","repo":"SovereignWebsite/Site__Platform__Semgrep","sha":"298515c89a","agent":"cl-1.security.semgrep@dinis","title":"S-09 round 119: the Video Recorder with our files; round 118 closed; pass"}
+{"t":"2026-12-26T06:01:58Z","repo":"SovereignWebsite/Site__Platform__Semgrep","sha":"3e0e50dd52","agent":"cl-1.security.semgrep@dinis","title":"S-09 round 120: v0.2.4 REST API page; pass, 3 Info"}
+{"t":"2026-12-26T06:31:26Z","repo":"SovereignWebsite/Site__Platform__Semgrep","sha":"cbfe4dd46a","agent":"cl-1.security.semgrep@dinis","title":"S-09 round 121: recorder phone layout; originals 404; pass"}
+{"t":"2026-12-26T08:28:35Z","repo":"SovereignWebsite/Site__Platform__Semgrep","sha":"2db0ed9a83","agent":"cl-1.security.semgrep@dinis","title":"S-09 round 122: v0.2.5 REST programs; round 120 Infos closed; pass"}
+{"t":"2026-12-26T08:52:30Z","repo":"SovereignWebsite/Site__Platform__Semgrep","sha":"1aad6b04c4","agent":"cl-1.security.semgrep@dinis","title":"S-09 round 123: recorder after Stop on a phone; pass"}
+{"t":"2026-12-26T11:01:25Z","repo":"SovereignWebsite/Site__Platform__Semgrep","sha":"652d8cc67b","agent":"cl-1.security.semgrep@dinis","title":"S-09 advice: one encrypted file for each person (486)"}
+{"t":"2026-12-26T11:03:23Z","repo":"SovereignWebsite/Site__Platform__Semgrep","sha":"e592b09280","agent":"cl-1.security.semgrep@dinis","title":"S-09 advice: 486 part two, public-key locks and clocks"}
+{"t":"2026-12-25T20:10:02Z","repo":"SovereignWebsite/Site__Agent__PA","sha":"ddab87680f","agent":"cl-2.pa@dinis","title":"cl-2.pa (gen 1): add send.conductor trial copy address question"}
+{"t":"2026-12-26T06:09:57Z","repo":"SovereignWebsite/Site__Agent__PA","sha":"c4743de9c4","agent":"cl-2.pa@dinis","title":"cl-2.pa (gen 1): add send.conductor REST API page question"}
+{"t":"2026-12-26T10:10:32Z","repo":"SovereignWebsite/Site__Agent__PA","sha":"e56dd5ad9b","agent":"cl-2.pa@dinis","title":"cl-2.pa (gen 1): add send.conductor 0.2.x go-live ask"}
+{"t":"2026-12-25T12:39:55Z","repo":"SovereignWebsite/Site__Agent__CRM-ChatGPT","sha":"91711af7f1","agent":null,"title":"t-0004 | Download and recheck an exact title draft in the synthetic practice viewer"}
+{"t":"2026-12-25T14:39:06Z","repo":"SovereignWebsite/Site__Agent__CRM-ChatGPT","sha":"bb8a5cd33e","agent":null,"title":"t-0004 | Keep the practice title comparison and keyboard focus clear of the sticky menu"}
+{"t":"2026-12-25T16:30:54Z","repo":"SovereignWebsite/Site__Agent__CRM-ChatGPT","sha":"bf7cca1ec3","agent":null,"title":"t-0004 | Keep focused practice controls visible after rotation with enlarged text"}
+{"t":"2026-12-25T18:36:33Z","repo":"SovereignWebsite/Site__Agent__CRM-ChatGPT","sha":"34d9c16617","agent":null,"title":"t-0004 | Compare a downloaded title draft in the reopened offline practice viewer"}
+{"t":"2026-12-25T20:38:42Z","repo":"SovereignWebsite/Site__Agent__CRM-ChatGPT","sha":"9ce718f3b6","agent":null,"title":"t-0004 | Distinguish two practice drafts for one task across download and comparison"}
+{"t":"2026-12-25T22:37:58Z","repo":"SovereignWebsite/Site__Agent__CRM-ChatGPT","sha":"d4969808a8","agent":null,"title":"t-0004 | Compare working and committed tasks in disposable local SGit vaults"}
+{"t":"2026-12-26T00:32:36Z","repo":"SovereignWebsite/Site__Agent__CRM-ChatGPT","sha":"cb8273e495","agent":null,"title":"t-0004 | Show working and committed evidence side by side in an offline SGit report"}
+{"t":"2026-12-26T02:38:38Z","repo":"SovereignWebsite/Site__Agent__CRM-ChatGPT","sha":"df79e866c8","agent":null,"title":"t-0004 | Reject recorded reads that contradict the selected replay stage"}
+{"t":"2026-12-26T04:35:14Z","repo":"SovereignWebsite/Site__Agent__CRM-ChatGPT","sha":"1c1f3d9e98","agent":null,"title":"t-0004 | Withhold task counts and proposal checks when the local SGit head changes during reads"}
+{"t":"2026-12-26T06:32:15Z","repo":"SovereignWebsite/Site__Agent__CRM-ChatGPT","sha":"4130431a94","agent":null,"title":"t-0004 | Verify empty-to-populated SGit retries and count both CRM task folders"}
+{"t":"2026-12-26T08:38:40Z","repo":"SovereignWebsite/Site__Agent__CRM-ChatGPT","sha":"1cd134af88","agent":null,"title":"t-0004 | Verify stored proposal paths after split-folder retries with local SGit history"}
+{"t":"2026-12-26T10:33:40Z","repo":"SovereignWebsite/Site__Agent__CRM-ChatGPT","sha":"78a6241f69","agent":null,"title":"t-0004 | Explain folder mismatches and verify same-name drafts after local SGit moves"}
+{"t":"2026-12-25T14:29:52Z","repo":"SovereignWebsite/Site__Agent__Acemusic","sha":"4996636589","agent":"cl-8.acemusic@dinis","title":"cl-8.acemusic: Asa Branca public-domain research"}
+{"t":"2026-12-25T15:20:24Z","repo":"SovereignWebsite/Site__Agent__Acemusic","sha":"af5ab7bcea","agent":"cl-8.acemusic@dinis","title":"cl-8.acemusic: Asa Branca, folk version heard and drafted"}
+{"t":"2026-12-25T15:21:33Z","repo":"SovereignWebsite/Site__Agent__Acemusic","sha":"158d54c50e","agent":"cl-8.acemusic@dinis","title":"cl-8.acemusic: Asa Branca on hold, counsel's conditions"}
+{"t":"2026-12-25T15:28:39Z","repo":"SovereignWebsite/Site__Agent__Acemusic","sha":"291e4b18f7","agent":"cl-8.acemusic@dinis","title":"cl-8.acemusic: Asa Branca, Salles article read; still on hold"}
+{"t":"2026-12-25T15:36:13Z","repo":"SovereignWebsite/Site__Agent__Acemusic","sha":"6ccba21add","agent":"cl-8.acemusic@dinis","title":"cl-8.acemusic: folk toada private test logged"}
+{"t":"2026-12-25T11:55:49Z","repo":"SovereignWebsite/Issues__Send","sha":"d8da979f49","agent":"cl-1.send.conductor@dinis","title":"448: Paste picture, by cl-2.send.conductor, and the backup in panel 2 of the carousel 187"}
+{"t":"2026-12-25T12:35:18Z","repo":"SovereignWebsite/Issues__Send","sha":"c74a54e1d4","agent":"cl-1.send.conductor@dinis","title":"450: made, and joined as v0.1.60"}
+{"t":"2026-12-25T12:50:20Z","repo":"SovereignWebsite/Issues__Send","sha":"8f5e20e7d8","agent":"cl-1.send.conductor@dinis","title":"452 taken in, and made for v0.1.61"}
+{"t":"2026-12-25T13:11:41Z","repo":"SovereignWebsite/Issues__Send","sha":"4fa9e0bf4b","agent":"cl-1.send.conductor@dinis","title":"451: the first part is made, v0.1.61"}
+{"t":"2026-12-25T14:45:49Z","repo":"SovereignWebsite/Issues__Send","sha":"2575fef97f","agent":"cl-1.send.conductor@dinis","title":"448: What you sent, a page and a patch"}
+{"t":"2026-12-25T14:45:49Z","repo":"SovereignWebsite/Issues__Send","sha":"148f86d244","agent":"cl-1.send.conductor@dinis","title":"451: the photo tool, read by ExifTool"}
+{"t":"2026-12-25T14:45:49Z","repo":"SovereignWebsite/Issues__Send","sha":"ad0276981f","agent":"cl-1.send.conductor@dinis","title":"194: the public key carousel now shows the backup step"}
+{"t":"2026-12-25T14:46:30Z","repo":"SovereignWebsite/Issues__Send","sha":"b69962e8ba","agent":"cl-1.send.conductor@dinis","title":"455 taken in, 451: v0.1.63 repairs the photo tool"}
+{"t":"2026-12-25T14:48:47Z","repo":"SovereignWebsite/Issues__Send","sha":"22422bac7b","agent":"cl-1.send.conductor@dinis","title":"448: point 4 joined as v0.1.64"}
+{"t":"2026-12-25T15:17:36Z","repo":"SovereignWebsite/Issues__Send","sha":"4bef33c255","agent":"cl-1.send.conductor@dinis","title":"450: v0.1.65, who opens a photo is told what it says"}
+{"t":"2026-12-25T15:19:35Z","repo":"SovereignWebsite/Issues__Send","sha":"593b5af68a","agent":"cl-1.send.conductor@dinis","title":"458 taken in, made in v0.1.66"}
+{"t":"2026-12-25T15:56:43Z","repo":"SovereignWebsite/Issues__Send","sha":"3b9641b24d","agent":"cl-1.send.conductor@dinis","title":"v0.1.66 is live: 451, 452, 455 and 458 closed"}
+{"t":"2026-12-25T15:59:52Z","repo":"SovereignWebsite/Issues__Send","sha":"891066fe61","agent":"cl-1.send.conductor@dinis","title":"448: Drive connected, a menu and a patch"}
+{"t":"2026-12-25T16:00:12Z","repo":"SovereignWebsite/Issues__Send","sha":"0d79ee3049","agent":"cl-1.send.conductor@dinis","title":"448: point 3 joined as v0.1.68"}
+{"t":"2026-12-25T16:45:33Z","repo":"SovereignWebsite/Issues__Send","sha":"61340064c3","agent":"cl-1.send.conductor@dinis","title":"291: When something goes wrong is brought up to date"}
+{"t":"2026-12-25T17:23:17Z","repo":"SovereignWebsite/Issues__Send","sha":"7b9514fef5","agent":"cl-1.send.conductor@dinis","title":"461: a HEIC goes out as a JPEG"}
+{"t":"2026-12-25T17:26:42Z","repo":"SovereignWebsite/Issues__Send","sha":"7709fa8d76","agent":"cl-1.send.conductor@dinis","title":"448: One photo, two phones, for v0.1.66"}
+{"t":"2026-12-25T17:27:02Z","repo":"SovereignWebsite/Issues__Send","sha":"431edc6a8c","agent":"cl-1.send.conductor@dinis","title":"448: the guide is in its place"}
+{"t":"2026-12-25T17:29:13Z","repo":"SovereignWebsite/Issues__Send","sha":"a9e68a900e","agent":"cl-1.send.conductor@dinis","title":"v0.1.68 is live: 448 closed"}
+{"t":"2026-12-25T17:30:10Z","repo":"SovereignWebsite/Issues__Send","sha":"cca80e1442","agent":"cl-1.send.conductor@dinis","title":"415: from the tools on to Google Drive or our server, a patch"}
+{"t":"2026-12-25T17:30:37Z","repo":"SovereignWebsite/Issues__Send","sha":"a87d33b408","agent":"cl-1.send.conductor@dinis","title":"415: handed in, joins as v0.1.71"}
+{"t":"2026-12-25T17:33:37Z","repo":"SovereignWebsite/Issues__Send","sha":"f8825b33de","agent":"cl-1.send.conductor@dinis","title":"463: the swift in the picture of a file, and several designs"}
+{"t":"2026-12-25T17:49:14Z","repo":"SovereignWebsite/Issues__Send","sha":"9dd39c970e","agent":"cl-1.send.conductor@dinis","title":"v0.1.69 is live; 463 is made"}
+{"t":"2026-12-25T17:55:53Z","repo":"SovereignWebsite/Issues__Send","sha":"604f1af05b","agent":"cl-1.send.conductor@dinis","title":"464: a finger that rests on a button"}
+{"t":"2026-12-25T18:01:18Z","repo":"SovereignWebsite/Issues__Send","sha":"0936d763fb","agent":"cl-1.send.conductor@dinis","title":"465, 466, 467: opening a file, its layout and its viewers"}
+{"t":"2026-12-25T18:03:32Z","repo":"SovereignWebsite/Issues__Send","sha":"4d6db532a0","agent":"cl-1.send.conductor@dinis","title":"467: e-mail corrected"}
+{"t":"2026-12-25T18:12:18Z","repo":"SovereignWebsite/Issues__Send","sha":"9c40d9f6d9","agent":"cl-1.send.conductor@dinis","title":"467 and 461: the rules of security"}
+{"t":"2026-12-25T18:21:55Z","repo":"SovereignWebsite/Issues__Send","sha":"44c438acc7","agent":"cl-1.send.conductor@dinis","title":"v0.1.72 is live: 463, 464 and 465 closed"}
+{"t":"2026-12-25T18:56:38Z","repo":"SovereignWebsite/Issues__Send","sha":"2214db81f0","agent":"cl-1.send.conductor@dinis","title":"v0.1.73 is live; 415 is ready"}
+{"t":"2026-12-25T19:02:15Z","repo":"SovereignWebsite/Issues__Send","sha":"f00f95d44f","agent":"cl-1.send.conductor@dinis","title":"467: step 1 is made"}
+{"t":"2026-12-25T20:04:56Z","repo":"SovereignWebsite/Issues__Send","sha":"ae15b72c97","agent":"cl-1.send.conductor@dinis","title":"467: step 2 is made"}
+{"t":"2026-12-25T20:29:29Z","repo":"SovereignWebsite/Issues__Send","sha":"1230b3fd66","agent":"cl-1.send.conductor@dinis","title":"Take in the trial copy of Send (311) and the guide for v0.1.73 (448); note 467"}
+{"t":"2026-12-25T20:43:47Z","repo":"SovereignWebsite/Issues__Send","sha":"4e7e4440f6","agent":"cl-1.send.conductor@dinis","title":"The quick start for one own page tried word for word (291)"}
+{"t":"2026-12-25T20:45:06Z","repo":"SovereignWebsite/Issues__Send","sha":"1c4514a3c9","agent":"cl-1.send.conductor@dinis","title":"What the trial copy needs before it has an address (311)"}
+{"t":"2026-12-25T21:16:09Z","repo":"SovereignWebsite/Issues__Send","sha":"e6ae8ba955","agent":"cl-1.send.conductor@dinis","title":"The rules for an SVG as a picture (467)"}
+{"t":"2026-12-25T21:23:52Z","repo":"SovereignWebsite/Issues__Send","sha":"2c061e2433","agent":"cl-1.send.conductor@dinis","title":"Take in 470 and 471, two finds in the gallery by cg-1.send.design@dinis"}
+{"t":"2026-12-25T21:43:45Z","repo":"SovereignWebsite/Issues__Send","sha":"e043be4f18","agent":null,"title":"Take in the trial copy with its five points (311), and what Google may answer (473)"}
+{"t":"2026-12-25T21:54:40Z","repo":"SovereignWebsite/Issues__Send","sha":"d12c16c3b5","agent":"cl-1.send.conductor@dinis","title":"v0.2.0 is being prepared: the versions so far (59)"}
+{"t":"2026-12-25T22:06:06Z","repo":"SovereignWebsite/Issues__Send","sha":"ea4af3203c","agent":"cl-1.send.conductor@dinis","title":"v0.1.80 is live: 415, 470 and 471 are closed"}
+{"t":"2026-12-25T22:42:41Z","repo":"SovereignWebsite/Issues__Send","sha":"86cd73af99","agent":"cl-1.send.conductor@dinis","title":"v0.1.81 is live; v0.2.0 is being checked (467, 59)"}
+{"t":"2026-12-25T22:44:55Z","repo":"SovereignWebsite/Issues__Send","sha":"d8f31312fa","agent":"cl-1.send.conductor@dinis","title":"The page for agents followed step by step (291)"}
+{"t":"2026-12-25T22:46:15Z","repo":"SovereignWebsite/Issues__Send","sha":"790dc1875c","agent":"cl-1.send.conductor@dinis","title":"The page for agents followed step by step (291)"}
+{"t":"2026-12-25T22:51:09Z","repo":"SovereignWebsite/Issues__Send","sha":"fd42276541","agent":"cl-1.send.conductor@dinis","title":"Dinis tried two of the ways on a real device (59)"}
+{"t":"2026-12-25T23:24:13Z","repo":"SovereignWebsite/Issues__Send","sha":"65e70e2b62","agent":"cl-1.send.conductor@dinis","title":"send.sgit.ai v0.2.0 is released (59)"}
+{"t":"2026-12-25T23:26:42Z","repo":"SovereignWebsite/Issues__Send","sha":"ecfd4dfdfe","agent":"cl-1.send.conductor@dinis","title":"Take in 474, a find about the password tools by cg-1.send.design@dinis"}
+{"t":"2026-12-26T00:46:21Z","repo":"SovereignWebsite/Issues__Send","sha":"b5f262c401","agent":"cl-1.send.conductor@dinis","title":"Take in 473 and 474 by cl-2.send.conductor@dinis (pull request 475)"}
+{"t":"2026-12-26T02:45:43Z","repo":"SovereignWebsite/Issues__Send","sha":"3f9299e0a7","agent":"cl-1.send.conductor@dinis","title":"Take in 476, and the visit to v0.2.0 by cl-2.send.conductor@dinis (291)"}
+{"t":"2026-12-26T04:43:39Z","repo":"SovereignWebsite/Issues__Send","sha":"84244a1033","agent":"cl-1.send.conductor@dinis","title":"Next: the Video Recorder (416), and the page for the REST API (289)"}
+{"t":"2026-12-26T04:49:40Z","repo":"SovereignWebsite/Issues__Send","sha":"f8e63b72b2","agent":"cl-1.send.conductor@dinis","title":"What security says about the Video Recorder (416)"}
+{"t":"2026-12-26T05:56:06Z","repo":"SovereignWebsite/Issues__Send","sha":"f8dd2bb2f0","agent":"cl-1.send.conductor@dinis","title":"Take in the page for the REST API by cl-2.send.conductor@dinis (289, pull request 479)"}
+{"t":"2026-12-26T05:56:49Z","repo":"SovereignWebsite/Issues__Send","sha":"cfb577534a","agent":"cl-1.send.conductor@dinis","title":"Take in 478, the Video Recorder on a phone, by cg-1.send.design@dinis"}
+{"t":"2026-12-26T06:02:06Z","repo":"SovereignWebsite/Issues__Send","sha":"1db6bb2323","agent":"cl-1.send.conductor@dinis","title":"What security says about the page for the REST API (289)"}
+{"t":"2026-12-26T06:29:00Z","repo":"SovereignWebsite/Issues__Send","sha":"c29247639f","agent":"cl-1.send.conductor@dinis","title":"The Video Recorder on a phone is made (478)"}
+{"t":"2026-12-26T08:22:58Z","repo":"SovereignWebsite/Issues__Send","sha":"5f3abdf72c","agent":"cl-1.send.conductor@dinis","title":"New: count when a file does not open, and why (482)"}
+{"t":"2026-12-26T08:24:50Z","repo":"SovereignWebsite/Issues__Send","sha":"32988f7677","agent":"cl-1.send.conductor@dinis","title":"Take in 480, and the three points for the REST programs by cl-2.send.conductor@dinis (289, pull request 481)"}
+{"t":"2026-12-26T08:50:19Z","repo":"SovereignWebsite/Issues__Send","sha":"3895bf25ee","agent":"cl-1.send.conductor@dinis","title":"Save after Stop on a phone is made (480)"}
+{"t":"2026-12-26T10:44:56Z","repo":"SovereignWebsite/Issues__Send","sha":"3a844cd935","agent":"cl-1.send.conductor@dinis","title":"Take in 483, and the loud skip by cl-2.send.conductor@dinis (289, pull request 484)"}
+{"t":"2026-12-26T10:53:27Z","repo":"SovereignWebsite/Issues__Send","sha":"d1eb6db392","agent":"cl-1.send.conductor@dinis","title":"Your Send, the examples, the home page again, and the media centre: 17 issues for Dinis (485 to 501)"}
+{"t":"2026-12-26T11:03:19Z","repo":"SovereignWebsite/Issues__Send","sha":"e35a9f2d10","agent":"cl-1.send.conductor@dinis","title":"v0.2.5 is live: 473, 474 and 476 are closed; notes on 467 and 289"}
+{"t":"2026-12-26T11:04:15Z","repo":"SovereignWebsite/Issues__Send","sha":"7e48362044","agent":"cl-1.send.conductor@dinis","title":"486: the answer of security on the plan"}
+{"t":"2026-12-25T19:19:12Z","repo":"SovereignWeb-Site/Site__Factory","sha":"ae5431a921","agent":"cl-8.services.examples-2@dinis","title":"examples: 25 Dec harvest (24 repositories, 530 commits), made/2026-12-25.md; no new catalogue candidates"}
+{"t":"2026-12-25T15:36:16Z","repo":"SovereignWeb-Site/Site__Delivery__F-0045__Classical-Mashups","sha":"321d12d6e0","agent":"cl-8.acemusic@dinis","title":"melody-match: add F major"}

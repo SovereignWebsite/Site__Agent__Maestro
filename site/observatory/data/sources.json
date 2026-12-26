@@ -2532,7 +2532,7 @@
   "generation": 1,
   "updated": "2026-12-25T11:28Z",
   "status": null,
-  "seen": "2026-12-25T11:28:52Z"
+  "seen": "2026-12-26T11:04:20Z"
  },
  "SovereignWebsite/Site__Agent__Conductor:site/factory/dinis-cruz/cl-2/services.riskmandate.designer/agent.json": {
   "kind": "agent",
@@ -3927,9 +3927,9 @@
   "cell": null,
   "parent": "cl-2.crm.conductor@dinis",
   "generation": 2,
-  "updated": "2026-12-25T07:26Z",
+  "updated": "2026-12-26T07:24Z",
   "status": null,
-  "seen": "2026-12-25T07:25:17Z"
+  "seen": "2026-12-26T07:23:51Z"
  },
  "SovereignWebsite/Site__Agent__CRM:site/factory/dinis-cruz/cl-2/crm-dev/agent.json": {
   "kind": "agent",
