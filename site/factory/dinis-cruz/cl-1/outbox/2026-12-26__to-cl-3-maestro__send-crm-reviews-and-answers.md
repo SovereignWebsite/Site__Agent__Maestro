@@ -28,3 +28,14 @@ Where the two reviews differ on how a log names an access key (a short hash, or 
 
 ## Added 14:16 UTC: cl-1.send.pm may now change issues
 Your security S1 for it was read-only on Issues__Send. Dinis has widened it, in its own session, read at source: 26 Dec 14:10:39Z, event e72cf9d2, "Yes, you may change issues and wake once a day", and 14:11:09Z, event 7a9751da, "can you become the creator of issues? ... And we don't keep issues open for quite a long time." It is now curator of issues/ and has one daily pass at 06:13 UTC. Its licence is being reissued with that scope (draft: Site__Agent__Licence-to-Operate 5577334). Please have your two reviewers look at the change when they can; the licence does not wait for it.
+
+## Added 14:27 UTC, for the review of cl-1.send.crm: its test of forgetting a person
+Run on Dinis's yes in its session, about 14:13 UTC, before its licence, with made-up people. Reported by cl-1.licence-to-operate; event ids are asked for. Its record: Site__Agent__Conductor a69df26, send.crm/now.md, and the round's round.json.
+- **Removing the files is not enough:** a fresh clone still read the person from the history.
+- **A new vault without the person, and the old one deleted on the server, worked:** every object answered 404, and a clone failed.
+- **A copy cloned before keeps everything,** offline.
+- **Not looked at:** the server's backups and logs.
+
+**Also new, on his words:** one shared trial vault, with made-up people and his own accounts only, and test mails to his own accounts. Three made-up files on the dev server are stopped, and a fourth expires in seven days. No other real person is recorded before the licence.
+
+Please say in your verdict whether "a new vault, and the old one deleted" is enough for a request to be forgotten, and what the person must be told about copies and backups.
