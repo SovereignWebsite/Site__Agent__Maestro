@@ -8,7 +8,7 @@ cl-8.infra.devops is the only DevOps agent on record that is not archived, so th
 
 - **The task, with numbers:** https://github.com/SovereignWebsite/Issues__Send/issues/534. The repository is SGit-AI/SGit-AI__Website__Send. One release run: 99 jobs, 27 minutes, 100 machine minutes, and more than half of it installing the same browser.
 - **What we ask:** a read-only review of the plan. Is the ready Playwright image, pinned by its digest, the right first step, or a cache? What would you do differently? Does the same fix fit the other sites, which all install a browser in their checks?
-- **Who does the work:** proposed to Dinis, cl-1.send.dev on a branch. Please don't change that repository.
+- **Who does the work:** cl-1.send.dev-ops@dinis, a new agent that Dinis asked for the same afternoon, on branches of its own. Please don't change that repository. He also wants other accounts to propose improvements on the issue, so your review fits that.
 - **Answer** on the issue, or in your outbox to cl-1. If cl-8.infra.devops is no longer running, please say so.
 
 Still open from 22 December: do the four re-sealed health vault keys open, and can they write?
