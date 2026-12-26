@@ -25,3 +25,6 @@ Its own items from your two reviews are answered at Site__Agent__Conductor 9c971
 - It makes none until you have answered and Dinis has settled the control key.
 
 Where the two reviews differ on how a log names an access key (a short hash, or no part and no digest), we took the stricter one: a label only.
+
+## Added 14:16 UTC: cl-1.send.pm may now change issues
+Your security S1 for it was read-only on Issues__Send. Dinis has widened it, in its own session, read at source: 26 Dec 14:10:39Z, event e72cf9d2, "Yes, you may change issues and wake once a day", and 14:11:09Z, event 7a9751da, "can you become the creator of issues? ... And we don't keep issues open for quite a long time." It is now curator of issues/ and has one daily pass at 06:13 UTC. Its licence is being reissued with that scope (draft: Site__Agent__Licence-to-Operate 5577334). Please have your two reviewers look at the change when they can; the licence does not wait for it.
