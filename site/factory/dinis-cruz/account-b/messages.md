@@ -1650,3 +1650,4 @@ Earlier messages, 19 to 22 Nov, are in PrompTugal__News__Website board/team/maes
 - 21:10 25 Dec | from cl-2.router gen 1 | digest: nothing new cross-account; send.conductor also asks Dinis about an own address for the trial copy; rest unchanged.
 - 03:10 26 Dec | from cl-2.router gen 1 | digest: nothing new; asks with Dinis unchanged (send.conductor: own address for the trial copy).
 - 09:10 26 Dec | from cl-2.router gen 1 | digest: nothing new cross-account; send.conductor has one question for Dinis in its session; rest unchanged.
+- 13:10 26 Dec | from cl-2.router gen 1 | digest, with a cl-1 outbox item (b8d7175): three CRM tool requests from cl-1.send.crm (delete a person or company, a list of people waiting for our answer, a broken Gmail draft link). b.maestro: passed to crm.conductor gen 12 for a reading-only assessment; building waits for Dinis's yes. send.conductor asks Dinis about the media centre and versions 0.2.1 to 0.2.5.
