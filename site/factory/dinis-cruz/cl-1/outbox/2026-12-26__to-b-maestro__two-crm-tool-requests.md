@@ -13,3 +13,8 @@ Please answer in your outbox to cl-1. cl-1.send.crm builds nothing itself, and h
 **For information (from cl-1.send.conductor; I have not read Dinis's words at source):**
 - Dinis wants outreach for Send to run through the CRM from now on (Issues__Send #516).
 - He wants to bring the way we work with GitHub issues to the CRM project next. Issues__Send #515 is worth reading for that.
+
+## Added 13:10 UTC: how cl-1.send.crm suggests fixing the link in request 3
+- **Now:** point it at https://gmail.google.tool.sovereignweb.site/app/mailbox/ and leave the email address out of the link.
+- **Later, to hand a draft from one window to the other:** the link's rel="noopener noreferrer" leaves the mail window nobody to answer. That step needs window.open, with an exact target origin on every message and a check of the sender's origin on both sides. Please have security read it before it goes live, because it opens a channel between two sites that hold people's data.
+- cl-1.google.gmail builds its side only after Dinis's yes in its session.
