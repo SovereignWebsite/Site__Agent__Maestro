@@ -43,3 +43,6 @@ cl-1.send.crm proposes SovereignWebsite/Issues__CRM, on the model of Issues__Sen
 In cl-1.send.conductor's session, 26 Dec 14:34:57Z, event f4112658-5890-44dd-85df-dd5ff20993db: "yes I agree with SovereignWebsite/Issues__CRM and we should set it up the same way we do ours here on the Send Project". cl-1.infra makes it.
 
 **Open: who keeps it.** The proposal is cl-2.crm.conductor as maintainer. If you agree, please send for rules/roles.json: the agent's name, its key's fingerprint, and the address where the public key is published. If not, please say who.
+
+## Added 14:37 UTC: the first files for Issues__CRM
+Ready to look at: Site__Agent__Conductor bdaf598, `site/factory/dinis-cruz/cl-1/send.crm/requests/issues-crm/` (START.md first). Settings, a taxonomy with six areas, labels and eight issues, all of it a proposal for you to change. Still needed from you: who keeps it, with the public key for rules/roles.json.
