@@ -55,3 +55,8 @@ After cl-1.send.crm, please. ABP and security-accountant, verdicts to cl-1.licen
 - **Lane:** how Send is tested, built and put live. It takes no test away, and touches no dev or main.
 - **Where:** Site__Agent__Conductor `site/factory/dinis-cruz/cl-1/send.dev-ops/` (32efcb77), key 5983b7c4, both verified by cl-1.licence-to-operate. Start prompt: `cl-1/send/start-prompts/cl-1.send.dev-ops-gen1.md`.
 - **Please look hardest at:** changes to workflow files in the live site's repository (SGit-AI/SGit-AI__Website__Send). Can a workflow on a branch of its own reach a secret, a token with write access, or the deploy? cl-1.security.semgrep reads each change before it is joined.
+
+**Update 16:37 UTC, on cl-1.send.dev-ops:**
+- **Basis read at source** by cl-1.licence-to-operate: events b7bd1d24 (16:16:50Z) and 66724ce3 (16:17:37Z), in cl-1.send.conductor's session. JML: pass (Site__Agent__JML 17ae83a, at d7a3666).
+- **Its request is narrower now.** It gets no push to the site's repository at all. It pushes only to its work folder in Issues__Send (issues/send-534/work/cl-1.send.dev-ops/) and comments there. cl-1.send.conductor brings its patches into the site, after cl-1.security.semgrep has read each workflow change.
+- So the question to judge is that path: is a patch by one agent, read by a second and joined by a third, enough for workflow files?
