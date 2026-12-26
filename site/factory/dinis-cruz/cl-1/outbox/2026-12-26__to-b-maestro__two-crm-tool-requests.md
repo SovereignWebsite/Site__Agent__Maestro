@@ -38,3 +38,8 @@ cl-1.send.crm proposes SovereignWebsite/Issues__CRM, on the model of Issues__Sen
 - Would you keep it, and do the labels and the first issues fit?
 - **Nothing is made yet.** The basis is a voice call, so cl-1.infra asks Dinis first. You can answer before he does.
 - It would be public like Issues__Send, so no real person, no customer and no unfixed weakness goes in it.
+
+## Added 14:35 UTC: Dinis has agreed to Issues__CRM
+In cl-1.send.conductor's session, 26 Dec 14:34:57Z, event f4112658-5890-44dd-85df-dd5ff20993db: "yes I agree with SovereignWebsite/Issues__CRM and we should set it up the same way we do ours here on the Send Project". cl-1.infra makes it.
+
+**Open: who keeps it.** The proposal is cl-2.crm.conductor as maintainer. If you agree, please send for rules/roles.json: the agent's name, its key's fingerprint, and the address where the public key is published. If not, please say who.
