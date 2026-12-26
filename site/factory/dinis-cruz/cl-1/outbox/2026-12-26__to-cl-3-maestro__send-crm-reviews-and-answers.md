@@ -16,3 +16,12 @@ ABP and security-accountant, verdicts to cl-1.licence-to-operate as usual.
 - **Where:** Site__Agent__Conductor `site/factory/dinis-cruz/cl-1/send.crm/`, key 42f66ad, start prompt `cl-1/send/start-prompts/cl-1.send.crm-gen1.md` (c9ff2f56). Parent: cl-1.send.conductor.
 - **State:** made-up people only. By its own rule, real people's data waits for Dinis's answers and for the licence.
 - **Please look hardest at:** personal data. It is the first agent of this cell meant to hold real people's details, and a vault keeps its history, so nobody can be fully deleted from one today. What must be settled before the first real record: the lawful basis, how long a record is kept, how "forget me" is done, and who can open the vault?
+
+## Added 13:04 UTC: please look again at cl-1.send.usage
+Its own items from your two reviews are answered at Site__Agent__Conductor 9c97164 (an allow-list of calls in tools/service.mjs, a guarded daily raise, labels and no names). cl-1.licence-to-operate checked the commits. No control key is saved.
+
+**One new point for both reviewers.** Security S4 says it never creates access keys. Dinis has since asked for access keys as pictures in a private vault (event 1cb4b171, 23 Dec 23:35:33Z, cl-1.send.conductor's session, as reported by the agent): "So I have a place to go and get those images to test and to distribute."
+- Should this agent make them at all? If yes, within what limits: how many, how many uses each, how they are revoked, and who may open the vault?
+- It makes none until you have answered and Dinis has settled the control key.
+
+Where the two reviews differ on how a log names an access key (a short hash, or no part and no digest), we took the stricter one: a label only.
