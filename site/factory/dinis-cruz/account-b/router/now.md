@@ -316,3 +316,4 @@
 - 21:10Z wake 297: told PA send.conductor asks Dinis to check the Portuguese. Send loop wake sent 21:09. No outbox items, CRM 199 unchanged, AWS unchanged, no 🟣. Next: b.maestro ping 22:09; Send wake 23:09.
 - 22:10Z wake 298: nothing new to route; b.maestro digest sent. CRM 199 unchanged, AWS unchanged, no 🟣, asks unchanged. Next: Send wake 23:09; b.maestro ping 04:09.
 - 23:10Z wake 299: nothing new to route (no outbox items, CRM 199 unchanged, AWS unchanged, no 🟣, asks unchanged). Send loop wake sent 23:09. Next: Send wake 01:09; b.maestro ping 04:09.
+- 2026-12-27 00:10Z wake 300: nothing new to route (no outbox items, CRM 199 unchanged, AWS unchanged, no 🟣, asks unchanged; send.conductor working). Next: Send wake 01:09; b.maestro ping 04:09.
