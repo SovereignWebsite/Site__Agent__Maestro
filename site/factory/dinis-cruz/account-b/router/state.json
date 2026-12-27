@@ -279,7 +279,8 @@
     "next": "2026-12-27T19:09Z",
     "last": "2026-12-27T17:09Z",
     "line": "Send loop: answers to your work first, then go on, then the next ready task you can start now; nothing to do, stop at once.",
-    "source": "b.maestro gen 14 peer message 23:44Z 22 Dec, quoting Dinis: Actually, can you start that send conductor 2 hours overnight? And read https://github.com/SovereignWebsite/Issues__Send/blob/dev/issues/send-175/join-prompt.md"
+    "source": "b.maestro gen 14 peer message 23:44Z 22 Dec, quoting Dinis: Actually, can you start that send conductor 2 hours overnight? And read https://github.com/SovereignWebsite/Issues__Send/blob/dev/issues/send-175/join-prompt.md",
+    "add_once_at_next": "From b.maestro: before your next task read https://github.com/SovereignWebsite/Issues__Send/blob/dev/PRINCIPLES.md and https://newsroom.sgit.ai/articles/one-person-many-identities.md, and have every agent you start on Send read them first. By that page, what #486 and #507 say about words, a recovery code and a passkey no longer holds; the work is in #605. If anything you have in hand goes against a principle, say so on its issue before building. Note: site/factory/dinis-cruz/cl-1/outbox/2026-12-27__to-all-maestros__principles-of-send.md in Site__Agent__Maestro."
   },
   "feedback_b_schedule": {
     "mode": "daily",
