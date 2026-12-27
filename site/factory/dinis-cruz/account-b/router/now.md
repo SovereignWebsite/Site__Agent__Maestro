@@ -337,3 +337,4 @@
 - 17:10Z wake 317: pointed b.maestro to cl-1's note on Send's principles (d5073da); no new CRM branch (199), AWS unchanged, nothing new for the PA; Send loop wake sent to send.conductor. Next ping 21:09.
 - 17:11Z b.maestro asked: add its line on Send's principles to the 19:09 Send wake, once (kept in state.json send_conductor_wake.add_once_at_next).
 - 18:10Z wake 318: told PA send.conductor asks to post the four films once Dinis has listened; sent aws.conductor's PR check; no new outbox or task items, CRM 199 unchanged, AWS unchanged. Next: Send wake 19:09 with b.maestro's line.
+- 19:10Z wake 319: sent send.conductor's Send loop wake with b.maestro's line on Send's principles (done, once); no new outbox or task items, CRM 199 unchanged, AWS unchanged, nothing new for the PA. Next ping 21:09.
