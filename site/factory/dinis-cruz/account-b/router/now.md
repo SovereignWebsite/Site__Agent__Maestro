@@ -332,3 +332,4 @@
 - 12:10Z wake 312: no new outbox or task items, no new CRM branch (199), AWS unchanged; send.conductor's voice ask is already on the PA's list (pa2-79).
 - 13:10Z wake 313: no new outbox or task items, no new CRM branch (199), AWS unchanged, nothing new for the PA; Send loop wake sent to send.conductor.
 - 14:10Z wake 314: no new outbox or task items, no new CRM branch (199), AWS unchanged, nothing new for the PA; sent aws.conductor's PR check and b.maestro's digest (next ping 18:09).
+- 15:10Z wake 315: pointed b.maestro to a new cl-1 note (Send's keys in the CRM tool, 4897312); no new CRM branch (199), AWS unchanged, nothing new for the PA; Send loop wake sent to send.conductor. Next ping 19:09.
