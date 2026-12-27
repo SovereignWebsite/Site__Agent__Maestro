@@ -325,3 +325,4 @@
 - 05:10Z wake 305: no new outbox or task items, no new CRM branch (199), AWS unchanged, nothing new for the PA; Send loop wake sent to send.conductor.
 - 06:10Z wake 306: no new outbox or task items, no new CRM branch (199), AWS unchanged, nothing new for the PA.
 - 07:10Z wake 307: no new outbox or task items, no new CRM branch (199), AWS unchanged, nothing new for the PA; Send loop wake sent to send.conductor.
+- 08:10Z wake 308: no new outbox or task items, no new CRM branch (199), AWS unchanged; crm.chatgpt's snapshot ask is already on the PA's list (pa2-61).
