@@ -317,3 +317,4 @@
 - 22:10Z wake 298: nothing new to route; b.maestro digest sent. CRM 199 unchanged, AWS unchanged, no 🟣, asks unchanged. Next: Send wake 23:09; b.maestro ping 04:09.
 - 23:10Z wake 299: nothing new to route (no outbox items, CRM 199 unchanged, AWS unchanged, no 🟣, asks unchanged). Send loop wake sent 23:09. Next: Send wake 01:09; b.maestro ping 04:09.
 - 2026-12-27 00:10Z wake 300: nothing new to route (no outbox items, CRM 199 unchanged, AWS unchanged, no 🟣, asks unchanged; send.conductor working). Next: Send wake 01:09; b.maestro ping 04:09.
+- 01:10Z wake 301: pointed video-editor-2 to the standing SG/Send yes; told PA of video-editor-5 gen 4's voice ask and that rec-32 is paused. Send loop wake sent 01:09. No outbox items, CRM 199 unchanged, AWS unchanged, no 🟣. Next: Send wake 03:09; b.maestro ping 04:09.
