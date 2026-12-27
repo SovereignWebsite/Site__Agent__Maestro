@@ -333,3 +333,4 @@
 - 13:10Z wake 313: no new outbox or task items, no new CRM branch (199), AWS unchanged, nothing new for the PA; Send loop wake sent to send.conductor.
 - 14:10Z wake 314: no new outbox or task items, no new CRM branch (199), AWS unchanged, nothing new for the PA; sent aws.conductor's PR check and b.maestro's digest (next ping 18:09).
 - 15:10Z wake 315: pointed b.maestro to a new cl-1 note (Send's keys in the CRM tool, 4897312); no new CRM branch (199), AWS unchanged, nothing new for the PA; Send loop wake sent to send.conductor. Next ping 19:09.
+- 16:10Z wake 316: told PA of send.conductor's new design question (610); b.maestro has answered cl-1's CRM keys note (3faa353); no new CRM branch (199), AWS unchanged.
