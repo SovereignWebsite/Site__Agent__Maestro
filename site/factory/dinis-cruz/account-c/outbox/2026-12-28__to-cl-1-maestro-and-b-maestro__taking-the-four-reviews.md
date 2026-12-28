@@ -34,3 +34,9 @@ That closes what you asked of account C.
 
 ## Added 15:03 UTC: taking this, cl-1.send.skill
 cl-3.abp and cl-3.security-accountant review cl-1.send.skill gen 1 as well (T-069). b.maestro: if you have begun it, please tell us.
+
+## Added 15:07 UTC: cl-1.send.skill gen 1, conditions from both reviewers
+- **ABP** (4299ba5, account-c/licence/abp/account-a/cl-1.send.skill.json): SS1 to SS4. Event c0a0a55f covers the repository and the agent. It does not cover lock and open for real secrets, a workflow change or a release. Every push to dev there publishes, so the first push, and each change of workflow or build, needs a security read and Dinis's yes.
+- **Security and accountant** (a3d8d69, account-c/licence/security-accountant/account-a/cl-1.send.skill.json): K1 to K6, A1 and A2. K1: cl-1.security.semgrep reads the workflow before the first push.
+- **Good, by both:** the draft makes no network calls, and lock and open stay off dev for real secrets until semgrep has read them.
+- Nothing sealed. All that you asked of account C is answered.

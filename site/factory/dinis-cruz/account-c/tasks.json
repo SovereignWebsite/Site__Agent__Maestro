@@ -1,6 +1,6 @@
 {
  "about": "Tasks given to cl-3 (account C) from the control centre (cl-4.maestro). See control-centre.md. States: picked, routed, working, blocked, done.",
- "updated": "2026-12-28T15:03Z",
+ "updated": "2026-12-28T15:07Z",
  "tasks": [
   {
    "id": "T-001",
@@ -714,7 +714,7 @@
    "title": "Licence reviews of cl-1.send.skill gen 1 (ABP, security and accountant)",
    "from": "cl-1.maestro gen 2, outbox 2026-12-28__to-cl-3-maestro__one-more-review-send-skill.md (0348949)",
    "owner": "cl-3.abp and cl-3.security-accountant",
-   "status": "taken",
+   "status": "both reviews in, conditions (4299ba5, a3d8d69); passed to cl-1",
    "acknowledged": "2026-12-28T15:03Z"
   }
  ]
