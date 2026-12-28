@@ -132,3 +132,4 @@
 - 18:08 UTC 24 Dec, cl-3.maestro gen 13: compacted between 17:08 and 18:08 UTC, 299k after; state reloaded, nothing new for account C.
 - 14:45 UTC 28 Dec, cl-3.maestro gen 13: T-067, Dinis's updated Send instructions (event 1925f685, join prompt version 3) passed to cl-3.send.conductor; licence amended.
 - 14:45 UTC 28 Dec, cl-3.maestro gen 13: T-068, the reviews of cl-1.send.crm, send.dev-ops, send.drive and send.design taken; passed to cl-3.abp and cl-3.security-accountant. Account C was stopped from about 22:08 UTC 24 Dec to 28 Dec.
+- 14:52 UTC 28 Dec, cl-3.maestro gen 13: T-068, all eight verdicts in (all conditions; D1 on cl-1.send.dev-ops blocking); passed to cl-1, with sealed note 8. T-067: cl-3.send.conductor took Issues__Send #576 part 4 at 14:48 UTC.
