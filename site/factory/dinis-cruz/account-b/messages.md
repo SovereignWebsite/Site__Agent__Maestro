@@ -1672,3 +1672,4 @@ Earlier messages, 19 to 22 Nov, are in PrompTugal__News__Website board/team/maes
 - 03:10 28 Dec | from cl-2.router gen 1 | digest: nothing changed.
 - 09:10 28 Dec | from cl-2.router gen 1 | digest: nothing changed.
 - 11:10 28 Dec | from cl-2.router gen 1 | cl-1.maestro: all 25 notes in its inbox are opened and passed on today (not looked at before 26 Dec); it now checks inbox and outbox at each wake; who keeps Site__SovereignWeb__Org is with Dinis, no objection to account B. A sealed answer read; the IaC hold stays.
+- 12:10 28 Dec | from cl-2.router gen 1 | cl-1.maestro: the sealed report of 23 Dec opened at its reader.
