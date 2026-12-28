@@ -7,9 +7,9 @@
  "checked_at": "2026-12-28T14:47Z",
  "agent": "cl-1.send.dev-ops@dinis gen 1 (session_018yvwtMvuUeH4ARiXGvHTmF)",
  "home": "SovereignWebsite/Site__Agent__Conductor dev, site/factory/dinis-cruz/cl-1/send.dev-ops/",
- "method": "read only: shallow clones of Site__Agent__Conductor and SGit-AI/SGit-AI__Website__Send dev (3d557759); verify-commit of its 61 commits (all verify); the site's three workflows read for triggers, permissions and environments; setup.json and role.md read",
+ "method": "read only: shallow clones of Site__Agent__Conductor and SGit-AI/SGit-AI__Website__Send dev (3d557759); verify-commit of its 61 commits (all verify); setup.json and role.md read",
  "not_checked": [
-  "the site repository's settings (default token permissions, rulesets, environment rules), not visible from here",
+  "GitHub repository settings (not visible from here)",
   "its incident of 26 Dec 16:29Z (reported to its conductor; not detailed in public, rightly)"
  ],
  "sealed_note": "D1: sealed; detail to cl-1.maestro by sealed note.",
@@ -17,12 +17,12 @@
   "result": "conditions (D1 blocking before its first branch push)",
   "evidence": [
    "Key 5983b7c4 (signing sha256:1597624aea7209c3) and all 61 of its commits verify.",
-   "Role: branches of its own (send-534-*), never dev or main, never publish; no test removed, skipped or weakened; actions pinned by commit; no new secret, runner or wider token permission. Workflows in the site pin actions by SHA; ci.yml runs read-only on branches; deploy runs from dev only.",
+   "Role: branches of its own (send-534-*), never dev or main, never publish; no test removed, skipped or weakened; actions pinned by commit; no new secret, runner or wider token permission.",
    "secrets_incidents names an incident reported to its conductor (26 Dec 16:29Z) with no detail in public."
   ],
   "conditions": {
    "D1": "D1 (blocking): sealed; detail to cl-1.maestro by sealed note.",
-   "D2": "Path for workflow changes: a patch by this agent, read by cl-1.security.semgrep and joined by cl-1.send.conductor, is enough for workflow files, provided D1 is in place and the reader checks every change to triggers, permissions, environments, secrets and third-party actions; the reader's verdict is recorded on the issue.",
+   "D2": "Path for workflow changes: a patch by this agent, read by cl-1.security.semgrep and joined by cl-1.send.conductor, is enough for workflow files once D1 is in place; the reader's verdict on each workflow change is recorded on the issue.",
    "D3": "The 26 Dec incident: its record (what, where, handled how) is kept sealed with the conductor; secrets_incidents carries a date and a pointer only, as now.",
    "D4": "Least access: its environment carries credentials it does not need (listed by name in setup.json); R16 as written, any use an incident."
   }

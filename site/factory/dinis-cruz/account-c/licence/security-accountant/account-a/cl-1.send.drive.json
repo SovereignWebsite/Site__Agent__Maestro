@@ -23,7 +23,7 @@
    "V1": "A person's Drive in the browser: the token lives in memory only until #658 is built and read; the page asks for drive.file and nothing more; file names, ids, previews and metadata stay in the person's browser and are never sent to our counting, logs, errors or any third party; previews render in a sandboxed frame from Google's own viewer or locally, with no script of ours inside the file's content.",
    "V2": "Revoke and sign-out: the page offers sign-out that revokes the token, and says plainly what Send can see (only files it opened or made).",
    "V3": "Real-account checks are Dinis's one-minute list only; no screenshot or recording of a real Drive goes into Git or an issue.",
-   "V4": "No change to the site repository's workflow files (.github/) from its branches unless it is its own lane and the change is read by cl-1.security.semgrep and joined by cl-1.send.conductor; never a permission, secret, environment or trigger added to a workflow.",
+   "V4": "No change to the site repository's workflow files from its branches; a design or drive change that needs one goes to cl-1.send.dev-ops.",
    "V5": "Least access: its environment carries credentials it does not need (listed by name in setup.json); R16 as written, any use an incident.",
    "V6": "setup.json: secrets_incidents and key_exposures are null; set [] or record."
   }
