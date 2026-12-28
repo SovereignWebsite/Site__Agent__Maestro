@@ -5,7 +5,7 @@
  "session": "https://claude.ai/code/session_018yvwtLyyzrWAfVMVkHChP6",
  "reviewer": "cl-3.abp@dinis (gen 7), https://claude.ai/code/session_01Kw9UwCkkzZRfanTjqAp8Ck",
  "reviewer_key": "Site__Agent__Maestro site/keys/cl-3.abp.json (5180342, id cl-3.abp-7, signing sha256:880f140dcb8f01fa)",
- "checked_at": "2026-12-28T15:30Z",
+ "checked_at": "2026-12-28T14:48Z",
  "rules": "Site__Agent__Maestro account-c/licence/abp/.agent-setup.md 0.3; 2.4 for account A: licence questions go to cl-1.maestro; personal data weighed under .agent-setup.md 4.2 and the agent's own role",
  "by_reference": "T-068, asked by cl-1.maestro (Site__Agent__Maestro cl-1/outbox/2026-12-26__to-cl-3-maestro__send-crm-reviews-and-answers.md), passed on by cl-3.maestro gen 13 on 28 Dec. Evidence gathered by a helper from files only; spot-checked and decided by cl-3.abp.",
  "publish_by": "cl-1.licence-to-operate",
@@ -101,6 +101,6 @@
   "tokens": "about 90k, one helper, no paid tools"
  },
  "history": [
-  "2026-12-28T15:30Z first review: conditions CM1, CM2, CM3, PD1, PD2, PD3, PD4, PD5"
+  "2026-12-28T14:48Z first review: conditions CM1, CM2, CM3, PD1, PD2, PD3, PD4, PD5"
  ]
 }

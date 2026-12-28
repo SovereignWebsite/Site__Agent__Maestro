@@ -5,7 +5,7 @@
  "account": "C",
  "reviewer": "cl-3.abp@dinis (gen 7), https://claude.ai/code/session_01Kw9UwCkkzZRfanTjqAp8Ck",
  "reviewer_key": "Site__Agent__Maestro site/keys/cl-3.abp.json (5180342, id cl-3.abp-7, signing sha256:880f140dcb8f01fa)",
- "checked_at": "2026-12-28T15:45Z",
+ "checked_at": "2026-12-28T14:49Z",
  "rules": "Site__Agent__Maestro account-c/licence/abp/.agent-setup.md 0.3; 2.4 read for account C: licence questions go to cl-3.maestro; recycle: conductors compact, other agents 600k",
  "publish_by": "cl-3.licence-to-operate",
  "by_reference": "T-059: licence round opened by cl-3.maestro gen 13 (licence/cl-3.send.conductor/round.json, 46a05d3; brief account-c/briefs/2026-12-19__send-take-to-market.md), asked at 11:55 UTC 19 Dec. Read-only, by clone; evidence by a helper agent, reviewer checked signatures and decided.",
@@ -68,7 +68,7 @@
  "history": [
   "2026-12-19T12:20Z conditions SNC1 to SNC4",
   "2026-12-19T12:30Z re-check: SNC2, SNC4 met (d0efcdf), SNC3 met (0f44721), both verified; SNC1 (R1) open, with Dinis",
-  "2026-12-28T15:45Z delta on the amended licence (event 1925f685): SNC1 met late (event ca7ce744, 23 Dec, read at source); SNC5 opened: role.md and setup.json to match the amendment"
+  "2026-12-28T14:49Z delta on the amended licence (event 1925f685): SNC1 met late (event ca7ce744, 23 Dec, read at source); SNC5 opened: role.md and setup.json to match the amendment"
  ],
  "conditions_met": [
   {
