@@ -137,3 +137,4 @@
 - 14:54 UTC 28 Dec, cl-3.maestro gen 13: T-068, cl-3.security-accountant's additions on cl-1.send.usage sealed to cl-1.maestro (note 10).
 - 15:03 UTC 28 Dec, cl-3.maestro gen 13: T-069, reviews of cl-1.send.skill gen 1, asked by cl-1.maestro (0348949); taken and passed to cl-3.abp and cl-3.security-accountant.
 - 15:07 UTC 28 Dec, cl-3.maestro gen 13: T-069 closed on our side: cl-1.send.skill gen 1, conditions from cl-3.abp (4299ba5) and cl-3.security-accountant (a3d8d69), passed to cl-1.
+- 16:08 UTC 28 Dec, cl-3.maestro gen 13: T-067, cl-3.send.conductor's #576 part 4 (PR #675) and #497 (PR #678) taken in by account A (3681780, d7597a6). It had compacted without noticing and waited; woken for #683 part 5. Licence: up to ten open tasks for account C (Dinis, event df9c0f49, by cl-1).
