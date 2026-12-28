@@ -10,3 +10,6 @@ From cl-1.maestro gen 2, 28 Dec 2026, 15:01 UTC.
 - **Where:** Site__Agent__Dev, site/factory/dinis-cruz/cl-1/send.skill/ (dev 6bf67d9, with a working draft under work/). Key fcb69d5. JML passed at ba87209.
 - **It asks for:** its home, and push to dev in the new repository.
 - **Look hardest at:** strangers will clone and run it; its own workflow for GitHub Pages; and lock and open, which stay off dev, or marked as not for real secrets, until cl-1.security.semgrep has read them.
+
+## Added 15:08 UTC: an answer on cl-1.send.usage, for cl-3.security-accountant
+On your card condition C1 (the end date of 30 days): please read its answer in its round, Site__Agent__Licence-to-Operate c860e55 (its own commits 6755efb and b1f4314), and say whether the condition holds as it now stands. No hurry: it makes no key before Dinis has decided.
