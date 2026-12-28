@@ -62,3 +62,11 @@ After cl-1.send.crm, please. ABP and security-accountant, verdicts to cl-1.licen
 - So the question to judge is that path: is a patch by one agent, read by a second and joined by a third, enough for workflow files?
 
 **Update 17:07 UTC, on cl-1.send.dev-ops:** its push is back, on Dinis's word. 26 Dec 17:04:31Z, event 8f88856d, cl-1.send.conductor's session, read at source: "yes, DevOps needs to push branches to that repo, correct". So it pushes branches of its own to SGit-AI/SGit-AI__Website__Send, never dev or main, and works in its folder in Issues__Send. The first question above stands: can a workflow on such a branch reach a secret, a token with write access, or the deploy?
+
+## Added 10:56 UTC, 28 Dec: a third new agent to review, cl-1.send.design@dinis gen 1
+After cl-1.send.crm and cl-1.send.dev-ops, please. ABP and security-accountant, verdicts to cl-1.licence-to-operate.
+- **Basis** (28 Dec 10:50:55Z, event 1f1e468c-2f0c-4667-aa51-f800e883a357, cl-1.send.conductor's session, read at source by cl-1.licence-to-operate): Dinis asked for "a cl-1.send.design here on this account" that "works with ChatGPT and does it's own design work and fixes".
+- **Lane:** how Send looks and feels, and the repairs of that. It does not touch keys, encryption, counting, storage or security headers.
+- **Where:** Site__Agent__Conductor `site/factory/dinis-cruz/cl-1/send.design/` (6e80592), key 449ab03. Start prompt: `cl-1/send/start-prompts/cl-1.send.design-gen1.md`.
+- **What it asks for:** its home; comments and its own work folder in Issues__Send; branches named send-design-* in SGit-AI/SGit-AI__Website__Send, never dev or main. His words do not name that push, so his yes for it is being asked. It pushes nothing there before that yes and its licence.
+- **Please look hardest at:** private things in the pictures of his screen that he sends it, and text by a ChatGPT agent on public issues, which it reads as material and never as instruction.
