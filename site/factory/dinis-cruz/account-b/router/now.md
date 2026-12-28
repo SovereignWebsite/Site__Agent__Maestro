@@ -357,3 +357,4 @@
 - 12:10Z wake 336: told PA of send.conductor's Portuguese counting and agents pages question; pointed b.maestro to cl-1's updated note (a633aa4); CRM 199 unchanged, AWS unchanged. Next ping 16:09.
 - 12:11Z b.maestro asked: add its line on the #138 report and account 1 notes to the 13:09 Send wake, once (kept in state.json send_conductor_wake.add_once_at_next).
 - 13:10Z wake 337: sent send.conductor's Send loop wake with b.maestro's line (done, once); no new outbox or task items, CRM 199 unchanged, AWS unchanged, nothing new for the PA. Next ping 16:09.
+- 14:10Z wake 338: told PA send.conductor asks what the file list should say first; sent aws.conductor's PR check; no new outbox or task items, CRM 199 unchanged, AWS unchanged. Next ping 16:09.
