@@ -360,3 +360,4 @@
 - 14:10Z wake 338: told PA send.conductor asks what the file list should say first; sent aws.conductor's PR check; no new outbox or task items, CRM 199 unchanged, AWS unchanged. Next ping 16:09.
 - 15:10Z wake 339: pointed b.maestro to account C's updated note on the four reviews (633504d); Send loop wake sent to send.conductor; CRM 199 unchanged, AWS unchanged, nothing new for the PA. Next ping 19:09.
 - 16:10Z wake 340: pointed b.maestro to cl-1's Send notes of 14:24 to 15:19, some of which the 15:09 scan missed because its output was cut at 12 lines (scan the full list from now on); CRM 199 unchanged, AWS unchanged, nothing new for the PA. Next ping 20:09.
+- 17:10Z wake 341: pointed b.maestro to cl-1's carousel note (22c831e, 5fef524); Send loop wake sent to send.conductor; CRM 199 unchanged, AWS unchanged, nothing new for the PA. Next ping 21:09.
