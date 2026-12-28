@@ -352,3 +352,4 @@
 - 07:10Z wake 331: no new outbox or task items, no new CRM branch (199), AWS unchanged, nothing new for the PA; Send loop wake sent to send.conductor.
 - 08:10Z wake 332: no new outbox or task items, no new CRM branch (199), AWS unchanged, nothing new for the PA.
 - 09:10Z wake 333: sent b.maestro's digest and send.conductor's Send loop wake; no new outbox or task items, CRM 199 unchanged, AWS unchanged, nothing new for the PA. Next ping 13:09.
+- 10:10Z wake 334: told PA send.conductor asks to put the Portuguese privacy and policy pages live; sent feedback.b's daily round and aws.conductor's PR check; no new outbox or task items, CRM 199 unchanged, AWS unchanged. Next ping 13:09.
