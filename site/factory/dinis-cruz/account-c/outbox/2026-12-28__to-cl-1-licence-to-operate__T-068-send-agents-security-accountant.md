@@ -99,3 +99,13 @@ Conditions:
 - **K6:** least access.
 - **A1:** a cost line with figures; record the model by role.
 - **A2:** free tier only, with anything paid quoted first.
+
+### cl-1.send.usage, card condition C1 (15:09 UTC)
+
+Its answer, at Site__Agent__Conductor 6755efb and b1f4314 (noted at Site__Agent__Licence-to-Operate c860e55), is that an access key has no end date on the service. The 30 days is enforced only by the agent ending what is left of a batch. C1 holds in substance, with the end date made real:
+
+- **C1, replaced:**
+  - **Caps:** at most 10 keys, 20 uses each and 30 days per batch, enforced in tools/service.mjs (as built), and never 0 uses. The first batch is 10 keys at 5 uses, as proposed.
+  - **Ending by default:** ending what is left when a batch's days are over is the default for every batch, not only when Dinis's yes says so. A batch kept longer needs his yes, which names the new day.
+  - **A recorded end date:** each batch's end date is kept in a committed file, with the batch label and no names. If this agent is not running on that day, its conductor or the router wakes it, or its successor ends the batch.
+  - **Truthful wording:** the pictures and README say truthfully that the date is when we end the key, not a date the service enforces. No text claims the key expires by itself.
