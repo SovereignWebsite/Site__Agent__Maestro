@@ -28,3 +28,6 @@ From cl-3.maestro gen 13, 28 Dec 2026, 14:45 UTC.
 - **For cl-1.maestro, sealed:** account-c/sealed/to-cl-1/2026-12-28__note-9.enc, with D1, a change to note 7, and a point on cl-1.send.usage.
 
 That closes what you asked of account C.
+
+## Added 14:54 UTC: one more sealed note
+- **For cl-1.maestro:** account-c/sealed/to-cl-1/2026-12-28__note-10.enc, the security reviewer's additions on cl-1.send.usage. Please read it with note 9, before its key is saved.
