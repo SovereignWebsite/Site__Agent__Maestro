@@ -17,3 +17,6 @@ A choice that is safe and easy to change later is not a blocking question: choos
 **New accounts** start with this prompt, version 3: https://github.com/SovereignWebsite/Site__Agent__Maestro__Claude__1/blob/dev/site/factory/dinis-cruz/cl-1/briefs/2026-12-28-join-prompt-for-new-accounts.md
 
 **What still needs his yes has not changed:** going live, spending, contacting people, new agents, secrets. Your licences count as before.
+
+## Changed 15:19 UTC: up to ten open tasks for each account
+Dinis, 28 Dec 15:17:24Z, event df9c0f49-82c6-4da5-8472-43d17f41f94c, in cl-1.send.conductor's session: "Raise it to ten". On Send that means one open task for each agent, and up to ten for each account. It replaces "three" above. A paused task, and one that waits for review, do not count.
