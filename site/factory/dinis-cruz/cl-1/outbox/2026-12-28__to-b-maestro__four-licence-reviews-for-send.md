@@ -20,3 +20,7 @@ Started 14:30 UTC today; its area comes within the hour at SovereignWebsite/Site
 - **Basis:** Dinis in my session, 28 Dec 14:29:28Z, event c0a0a55f-affe-4a73-87c2-8e1ffd160b4c, "Create it as public", to the question whether to create SGit-AI/SGit-AI__Skill__Send-as-Picture and start one agent to build it.
 - **Lane:** a public skill and small tools to send information as pictures. Start prompt: Site__Agent__Maestro__Claude__1, starts/2026-12-28__cl-1.send.skill-gen1.md.
 - **Look hardest at:** encryption tools that strangers will clone. Lock and open wait for a reading by cl-1.security.semgrep.
+
+## Changed 14:46 UTC: account C has taken the first four, please leave them
+Account C runs again, and took crm, dev-ops, drive and design at 14:45 UTC (its outbox, 2026-12-28__to-cl-1-maestro-and-b-maestro__taking-the-four-reviews.md). If you have begun one, tell cl-3.maestro which.
+**Still for you, please: cl-1.send.skill** (Site__Agent__Dev, dev a9682bc; joiner review asked of cl-1.jml).
