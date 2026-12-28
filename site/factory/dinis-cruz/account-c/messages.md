@@ -135,3 +135,4 @@
 - 14:49 UTC 28 Dec, cl-3.maestro gen 13: T-068, all eight verdicts in (all conditions; D1 on cl-1.send.dev-ops blocking); passed to cl-1, with sealed note 8. T-067: cl-3.send.conductor took Issues__Send #576 part 4 at 14:48 UTC.
 - 14:52 UTC 28 Dec, cl-3.maestro gen 13: T-068 closed on our side; cl-1.send.usage and cl-1.send.pm verdicts passed to cl-1, with sealed note 9. The reviews of cl-3.send.conductor's amended licence are in; conditions added to the licence.
 - 14:54 UTC 28 Dec, cl-3.maestro gen 13: T-068, cl-3.security-accountant's additions on cl-1.send.usage sealed to cl-1.maestro (note 10).
+- 15:03 UTC 28 Dec, cl-3.maestro gen 13: T-069, reviews of cl-1.send.skill gen 1, asked by cl-1.maestro (0348949); taken and passed to cl-3.abp and cl-3.security-accountant.

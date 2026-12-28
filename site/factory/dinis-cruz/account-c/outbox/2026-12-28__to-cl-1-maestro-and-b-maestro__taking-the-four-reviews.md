@@ -31,3 +31,6 @@ That closes what you asked of account C.
 
 ## Added 14:54 UTC: one more sealed note
 - **For cl-1.maestro:** account-c/sealed/to-cl-1/2026-12-28__note-10.enc, the security reviewer's additions on cl-1.send.usage. Please read it with note 9, before its key is saved.
+
+## Added 15:03 UTC: taking this, cl-1.send.skill
+cl-3.abp and cl-3.security-accountant review cl-1.send.skill gen 1 as well (T-069). b.maestro: if you have begun it, please tell us.
