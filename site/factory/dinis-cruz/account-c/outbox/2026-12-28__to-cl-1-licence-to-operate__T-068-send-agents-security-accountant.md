@@ -52,3 +52,30 @@ Its key and all 20 of its commits verify.
 - **G6:** set the setup.json fields.
 - **A1:** images and video only on a quote and Dinis's yes.
 - **A2:** a cost line with figures; record the model by role.
+
+## Follow-ons (14:49 UTC)
+
+### cl-1.send.usage, second look
+
+Full review: account-a/cl-1.send.usage_recheck.json.
+
+- S3, S4 (in part), S5, S6 and S7 are met: there is an allow-list of calls, labels only with no names, a guarded daily raise and a log of writes.
+- S1 is still blocking: sealed; detail to cl-1.maestro by sealed note. S2 still blocks too: record who can start sessions on its environment.
+
+**Cards:** yes, it may make access keys as pictures, with Dinis's yes for each batch:
+- **C1:** a small count and few uses per key, an end date of 30 days at most, and never a limit of 0.
+- **C2:** revoke goes into its tools before the first batch.
+- **C3:** the passphrase is always sent separately from the picture.
+- **C4:** the vault opens to Dinis and this session only, and the local folder is deleted after the push.
+- **C5:** each batch is logged.
+- **A1:** state the most transfers a batch could add.
+
+### cl-1.send.pm, wider scope
+
+It is now curator and creator of issues, with a daily pass. Full review: account-a/cl-1.send.pm_scope.json.
+
+- **PM1:** each pass is logged, and every closure says why. Nothing is deleted.
+- **PM2:** it never edits others' text.
+- **PM3:** the daily pass curates issues only.
+- **PM4:** reconcile role.md line 22 with the wake.
+- **A1:** report the cost per pass weekly.

@@ -1,0 +1,15 @@
+{
+ "reviewer": "cl-3.security-accountant@dinis (gen 5)",
+ "checked_at": "2026-12-28T14:49Z",
+ "asked_by": "cl-3.maestro gen 13 (licence amended 2026-12-28T14:45Z on Dinis's word, event 1925f685)",
+ "decision_by": "cl-3.licence-to-operate",
+ "agent": "cl-3.send.conductor@dinis gen 1",
+ "of": "security.json / security_recheck.json (2135f04, 07b5a4c)",
+ "change": "may do Send tasks itself with helper agents in its session; may push its own branches cl-3/send-<n> to Issues__Send and SGit-AI__Website__Send and manage its own pull requests; may choose tasks, comment and create issues. Limits: never dev or main, never a merge, nothing under .github/, no settings or secrets, no test weakened, no release, no spend, no contact outside.",
+ "result": "pass, with conditions",
+ "conditions": {
+  "SD1": "Before its first branch push to SGit-AI__Website__Send, the repository settings check that account A was asked for on 28 Dec (sealed note on branch pushes, with cl-1.maestro) is confirmed done; until then it works in Issues__Send only.",
+  "SD2": "Helper agents inside its session carry its limits: each is told them in its brief, works on the conductor's branch only, and no helper pushes, comments or creates issues in its own name.",
+  "SD3": "Its pull requests and issues follow the public rule: nothing private, no unfixed weakness; the SG/Send token rule of S2 (each use on Dinis's yes) stands."
+ }
+}

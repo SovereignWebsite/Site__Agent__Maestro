@@ -72,3 +72,4 @@
 - 2026-12-24 10:32 UTC gen 5: T-066 addition cl-1.observability gen 1: security and accountant conditions (retention on privacy pages, host logs, read-key holders, totals only; one point sealed).
 - 2026-12-28 14:46 UTC gen 5: T-068 cl-1.send.crm gen 1: security conditions (P1-P5 before the first real person: lawful basis, retention, forgetting notice incl. backups and session records, transcript treated as PA, key holders), accountant conditions.
 - 2026-12-28 14:47 UTC gen 5: T-068 cl-1.send.dev-ops (D1 blocking, sealed), cl-1.send.drive and cl-1.send.design: security and accountant conditions.
+- 2026-12-28 14:49 UTC gen 5: T-068 follow-ons: cl-1.send.usage second look (cards allowed within C1-C5, S1/S2 still blocking), cl-1.send.pm scope (PM1-PM4), cl-3.send.conductor amended licence delta (pass with SD1-SD3, AD1-AD2).

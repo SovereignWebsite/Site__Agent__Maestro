@@ -1,0 +1,13 @@
+{
+ "reviewer": "cl-3.security-accountant@dinis (gen 5)",
+ "checked_at": "2026-12-28T14:49Z",
+ "asked_by": "cl-3.maestro gen 13 (licence amended 2026-12-28T14:45Z on Dinis's word, event 1925f685)",
+ "decision_by": "cl-3.licence-to-operate",
+ "agent": "cl-3.send.conductor@dinis gen 1",
+ "of": "accountant.json / accountant_recheck.json",
+ "result": "pass, with conditions",
+ "conditions": {
+  "AD1": "Doing tasks itself, with helpers, costs more than conducting: the cost line in now.md counts helper runs too, per task, so the cost of a task can be compared with its value.",
+  "AD2": "CI minutes its branches use are part of that cost; no paid runner."
+ }
+}
