@@ -354,3 +354,4 @@
 - 09:10Z wake 333: sent b.maestro's digest and send.conductor's Send loop wake; no new outbox or task items, CRM 199 unchanged, AWS unchanged, nothing new for the PA. Next ping 13:09.
 - 10:10Z wake 334: told PA send.conductor asks to put the Portuguese privacy and policy pages live; sent feedback.b's daily round and aws.conductor's PR check; no new outbox or task items, CRM 199 unchanged, AWS unchanged. Next ping 13:09.
 - 11:10Z wake 335: pointed b.maestro to cl-1's new notes (fcc7176, one sealed, not opened); Send loop wake sent to send.conductor; CRM 199 unchanged, AWS unchanged, nothing new for the PA. Next ping 15:09.
+- 12:10Z wake 336: told PA of send.conductor's Portuguese counting and agents pages question; pointed b.maestro to cl-1's updated note (a633aa4); CRM 199 unchanged, AWS unchanged. Next ping 16:09.
