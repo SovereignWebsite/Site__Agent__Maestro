@@ -279,7 +279,8 @@
     "next": "2026-12-28T13:09Z",
     "last": "2026-12-28T11:09Z",
     "line": "Send loop: answers to your work first, then go on, then the next ready task you can start now; nothing to do, stop at once.",
-    "source": "b.maestro gen 14 peer message 23:44Z 22 Dec, quoting Dinis: Actually, can you start that send conductor 2 hours overnight? And read https://github.com/SovereignWebsite/Issues__Send/blob/dev/issues/send-175/join-prompt.md"
+    "source": "b.maestro gen 14 peer message 23:44Z 22 Dec, quoting Dinis: Actually, can you start that send conductor 2 hours overnight? And read https://github.com/SovereignWebsite/Issues__Send/blob/dev/issues/send-175/join-prompt.md",
+    "add_once_at_next": "From b.maestro: cl-1.send.conductor says the report under #138 opened on 28 December and is being looked at. Your three private notes for account 1 (24 and 26 Dec) were passed to its agents only on 28 Dec, so don't assume they are fixed yet; don't mention their content in public."
   },
   "feedback_b_schedule": {
     "mode": "daily",
