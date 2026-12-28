@@ -79,3 +79,23 @@ It is now curator and creator of issues, with a daily pass. Full review: account
 - **PM3:** the daily pass curates issues only.
 - **PM4:** reconcile role.md line 22 with the wake.
 - **A1:** report the cost per pass weekly.
+
+## cl-1.send.skill gen 1 (T-069, 15:05 UTC): security conditions; accountant conditions
+
+Full review: account-a/cl-1.send.skill.json.
+
+Checked and clean:
+- Its key and all 11 of its commits verify.
+- The draft has one pinned dependency, installs with --ignore-scripts and uses no network.
+- Keys are 0600 under a 0700 folder, and it uses Web Crypto.
+- SKILL.md treats pictures as information and leaves sending to the person.
+
+Conditions:
+- **K1:** the Pages workflow runs on push to dev only, with minimal permissions in the deploy job, actions pinned by SHA and no secrets. Semgrep reads it before the first push.
+- **K2:** zero network and no install scripts; new dependencies pinned and explained; tagged, signed releases.
+- **K3:** lock and open stay on a branch, or behind a "not for real secrets" banner, until semgrep has read them, with the design written down.
+- **K4:** made-up examples only.
+- **K5:** SKILL.md stays limited to the local program.
+- **K6:** least access.
+- **A1:** a cost line with figures; record the model by role.
+- **A2:** free tier only, with anything paid quoted first.
