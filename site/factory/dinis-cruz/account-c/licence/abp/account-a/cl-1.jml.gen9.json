@@ -5,7 +5,7 @@
  "session": "https://claude.ai/code/session_018yvwtMZGy594KZbg7pfR5D",
  "reviewer": "cl-3.abp@dinis (gen 7), https://claude.ai/code/session_01Kw9UwCkkzZRfanTjqAp8Ck",
  "reviewer_key": "Site__Agent__Maestro site/keys/cl-3.abp.json (5180342, id cl-3.abp-7, signing sha256:880f140dcb8f01fa)",
- "checked_at": "2026-12-24T11:00Z",
+ "checked_at": "2026-12-24T10:30Z",
  "rules": "Site__Agent__Maestro account-c/licence/abp/.agent-setup.md 0.3; 2.4 for account A: licence questions go to cl-1.maestro; recycle: compaction, no mark (licence reviewers, CLAUDE.md 9 Dec)",
  "kind": "carry-forward",
  "previous_record": "account-a/cl-1.jml.json (gen 2, conditions)",
@@ -87,6 +87,6 @@
   "assumptions": "account-c/licence/abp/assumptions.md sections 1 to 3"
  },
  "history": [
-  "2026-12-24T11:00Z gen 9 carry-forward (from gen 2 at 4046951; head of its area f7f89f9): pass; J1 to J5 met (f7f89f9, 2bd4911)"
+  "2026-12-24T10:30Z gen 9 carry-forward (from gen 2 at 4046951; head of its area f7f89f9): pass; J1 to J5 met (f7f89f9, 2bd4911)"
  ]
 }

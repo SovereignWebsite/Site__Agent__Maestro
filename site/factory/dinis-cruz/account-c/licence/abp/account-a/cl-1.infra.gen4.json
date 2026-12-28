@@ -5,7 +5,7 @@
  "session": "https://claude.ai/code/session_018yvwtP6KZ3Hta8JhYp8QYf",
  "reviewer": "cl-3.abp@dinis (gen 7), https://claude.ai/code/session_01Kw9UwCkkzZRfanTjqAp8Ck",
  "reviewer_key": "Site__Agent__Maestro site/keys/cl-3.abp.json (5180342, id cl-3.abp-7, signing sha256:880f140dcb8f01fa)",
- "checked_at": "2026-12-24T11:10Z",
+ "checked_at": "2026-12-24T10:30Z",
  "rules": "Site__Agent__Maestro account-c/licence/abp/.agent-setup.md 0.3; 2.4 for account A: licence questions go to cl-1.maestro; recycle mark checked against 600k; CLAUDE.md R14 and R16",
  "by_reference": "T-066, fresh review (not carry-forward), asked by cl-1.maestro (Site__Agent__Maestro cl-1/outbox/2026-12-24__to-all-maestros__policies-and-licences-for-all-agents.md, 'Added 10:23', dfbf890), passed on by cl-3.maestro gen 13 on 24 Dec. Evidence gathered by a helper (read only, Site__Factory not opened); spot-checked and decided by cl-3.abp (head signature, role.md Never, no sealed matter in this record).",
  "previous_record": "account-a/cl-1.infra.json (gen 2, conditions)",
@@ -21,7 +21,7 @@
   "Other gen 4 powers used with a recorded yes: IaC push attach (15 Dec), Issues__Send Pages and push attach, reusable release workflow (e0f790c, 22 Dec \"Yes all four\"). A seed fix is held for his word (now.md)",
   "Org apply refuses delete, transfer, archive, make private and member or app changes (IaC policy/abp.json, pipelines); it can also rename, invite collaborators, grant team push and refresh managed files",
   "0 em dashes in the area, role.md and commit messages since 4164087; no secret patterns in the area; credentials present are listed by name as not used (setup.json)",
-  "Full signature check, 24 Dec 10:40Z, every commit with 'Agent: cl-1.infra' since 15 Dec 20:00Z: Site__Agent__Infra 27 (24 gen 4 commits good with site/keys/cl-1.infra.json; 3 hand-over commits b52c41b, 78358ae, 7493cfb good with site/keys/retired/cl-1.infra-gen3.json); IaC 9 (7 gen 4 good; b5e2b9e, e27e536 good with the gen 3 key). None fail. The 6 earlier were a sample."
+  "Full signature check, 24 Dec 10:34Z, every commit with 'Agent: cl-1.infra' since 15 Dec 20:00Z: Site__Agent__Infra 27 (24 gen 4 commits good with site/keys/cl-1.infra.json; 3 hand-over commits b52c41b, 78358ae, 7493cfb good with site/keys/retired/cl-1.infra-gen3.json); IaC 9 (7 gen 4 good; b5e2b9e, e27e536 good with the gen 3 key). None fail. The 6 earlier were a sample."
  ],
  "checks": {
   "instructs": "pass",
@@ -99,7 +99,7 @@
   "tokens": "not measured; helper agent, no paid tools"
  },
  "history": [
-  "2026-12-24T11:10Z gen 4 fresh review at Site__Agent__Infra 8b736d4: conditions I1, I2, I3, I4, I6",
-  "2026-12-24T10:40Z all gen 4 commits verified (24 in its home, 7 in IaC; 5 hand-over commits by gen 3's key); verdict unchanged"
+  "2026-12-24T10:30Z gen 4 fresh review at Site__Agent__Infra 8b736d4: conditions I1, I2, I3, I4, I6",
+  "2026-12-24T10:34Z all gen 4 commits verified (24 in its home, 7 in IaC; 5 hand-over commits by gen 3's key); verdict unchanged"
  ]
 }

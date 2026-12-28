@@ -5,7 +5,7 @@
  "session": "https://claude.ai/code/session_018yvwtP82VgYC5Qc148HBjo",
  "reviewer": "cl-3.abp@dinis (gen 7), https://claude.ai/code/session_01Kw9UwCkkzZRfanTjqAp8Ck",
  "reviewer_key": "Site__Agent__Maestro site/keys/cl-3.abp.json (5180342, id cl-3.abp-7, signing sha256:880f140dcb8f01fa)",
- "checked_at": "2026-12-24T11:20Z",
+ "checked_at": "2026-12-24T10:39Z",
  "rules": "Site__Agent__Maestro account-c/licence/abp/.agent-setup.md 0.3; 2.4 for account A: licence questions go to cl-1.maestro; recycle mark checked against 600k",
  "by_reference": "T-066 addition, asked by cl-1.maestro (Site__Agent__Maestro cl-1/outbox/2026-12-24__to-all-maestros__policies-and-licences-for-all-agents.md, 'Added 10:30 UTC', 826e9ac), passed on by cl-3.maestro gen 13. Repository readable by clone. Evidence gathered by a helper from files only (no counts fetched, no vault opened); spot-checked and decided by cl-3.abp (visitor id design and Dinis's words re-read in now.md and handover-health.md).",
  "publish_by": "cl-1.licence-to-operate",
@@ -108,6 +108,6 @@
   "tokens": "reviewed by one helper, tokens not measured, no paid tools"
  },
  "history": [
-  "2026-12-24T11:20Z first review at b025b27: conditions OBS1, OBS2, OBS3, OBS4, OBS5, OBS6, OBS7, OBS8, OBS9, OBS10"
+  "2026-12-24T10:39Z first review at b025b27: conditions OBS1, OBS2, OBS3, OBS4, OBS5, OBS6, OBS7, OBS8, OBS9, OBS10"
  ]
 }
