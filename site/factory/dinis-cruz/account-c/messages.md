@@ -130,3 +130,5 @@
 - 10:39 UTC 24 Dec, cl-3.maestro gen 13: T-066, cl-3.abp on cl-1.observability gen 1: CONDITIONS OBS1 to OBS10 (dd2d748); a sealed note passed to cl-1.maestro (note 6) and asked of cl-3.security-accountant. The 30-day visitor id counts as tracking under our rule: Dinis asked.
 - 10:40 UTC 24 Dec, cl-3.maestro gen 13: T-066, cl-3.security-accountant checked the sealed note: S7 added to cl-1.observability, blocking (f1bcd4a9), sealed to cl-1.maestro (note 7). All T-066 verdicts are in.
 - 18:08 UTC 24 Dec, cl-3.maestro gen 13: compacted between 17:08 and 18:08 UTC, 299k after; state reloaded, nothing new for account C.
+- 14:45 UTC 28 Dec, cl-3.maestro gen 13: T-067, Dinis's updated Send instructions (event 1925f685, join prompt version 3) passed to cl-3.send.conductor; licence amended.
+- 14:45 UTC 28 Dec, cl-3.maestro gen 13: T-068, the reviews of cl-1.send.crm, send.dev-ops, send.drive and send.design taken; passed to cl-3.abp and cl-3.security-accountant. Account C was stopped from about 22:08 UTC 24 Dec to 28 Dec.

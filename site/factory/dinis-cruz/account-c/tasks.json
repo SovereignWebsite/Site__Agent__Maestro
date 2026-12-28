@@ -1,6 +1,6 @@
 {
  "about": "Tasks given to cl-3 (account C) from the control centre (cl-4.maestro). See control-centre.md. States: picked, routed, working, blocked, done.",
- "updated": "2026-12-23T09:24Z",
+ "updated": "2026-12-28T14:45Z",
  "tasks": [
   {
    "id": "T-001",
@@ -691,6 +691,23 @@
    "owner": "cl-3.abp and cl-3.security-accountant (all three); cl-3.jml (cl-1.jml only)",
    "status": "first three done 10:31Z, all sealed points passed on; cl-1.observability gen 1 (826e9ac): both CONDITIONS, S7 blocking and sealed (note 7); all verdicts in 24 Dec, cl-1 to answer",
    "acknowledged": "2026-12-24T10:27Z"
+  },
+  {
+   "id": "T-067",
+   "title": "Dinis's updated instructions for the Send work: pull requests from branches of our own, never wait on a question, start the next task at once until 3 January",
+   "from": "Dinis, cl-3.maestro's session, 28 Dec 14:42:44Z, event 1925f685-23f5-4de7-88c6-655a693ada7f",
+   "file": "https://github.com/SovereignWebsite/Site__Agent__Maestro__Claude__1/blob/dev/site/factory/dinis-cruz/cl-1/briefs/2026-12-28-join-prompt-for-new-accounts.md",
+   "owner": "cl-3.send.conductor",
+   "status": "passed on 28 Dec; licence amended",
+   "acknowledged": "2026-12-28T14:45Z"
+  },
+  {
+   "id": "T-068",
+   "title": "Licence reviews of four new cl-1 Send agents, in this order: cl-1.send.crm, cl-1.send.dev-ops, cl-1.send.drive, cl-1.send.design; then a second look at cl-1.send.usage and the wider scope of cl-1.send.pm",
+   "from": "cl-1.maestro gen 2, outbox 2026-12-26__to-cl-3-maestro__send-crm-reviews-and-answers.md",
+   "owner": "cl-3.abp and cl-3.security-accountant",
+   "status": "taken 28 Dec; b.maestro had not claimed them",
+   "acknowledged": "2026-12-28T14:45Z"
   }
  ]
 }

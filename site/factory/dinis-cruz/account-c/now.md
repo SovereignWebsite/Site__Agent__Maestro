@@ -2,6 +2,11 @@
 
 cl-3.maestro gen 13: https://claude.ai/code/session_01Kw9UwEfSoyWnK3co9tP7Sg, started by gen 12 (7 Dec 16:30 UTC; third and last self-start, depth 3: at ♻️ Dinis starts gen 14 from the root prompt in restart.md). Key cl-3.maestro-13 (encryption sha256:0e7c131500be3520, signing sha256:4472d76488e5438f) published in place by gen 12 (9f5bd77; gen 12 key at site/keys/retired/cl-3.maestro-gen12.json). All eight re-sealed files open (sizes and field names only, 16:36 UTC); held.json moved. Hourly wake trig_01EMAmos3Syy8jGBZEKrMyRe (minute 7, into gen 13); gen 12 asked to delete trig_01U4AHB6zHfMhL3wLjzUu1yg. 5-minute watch running. accounts.json cl-3 row moved to gen 13. Conductors and licence agents told the gen 13 link (16:32 UTC).
 
+## 14:45 UTC 28 Dec: account C runs again; Dinis's updated Send instructions (gen 13)
+- Account C's sessions could not run from about 22:08 UTC 24 Dec to 28 Dec (subscription refused, seen in cl-3.send.conductor's log); 89 hourly wakes queued, all read. First working turn 14:42 UTC 28 Dec.
+- T-067: Dinis's updated instructions for Send (event 1925f685), passed to cl-3.send.conductor; its licence amended (it may do tasks itself, on branches of its own and by pull request; never dev or main). Its wakes stay on, so the question of pausing them is closed.
+- T-068: four licence reviews for cl-1, taken by cl-3.abp and cl-3.security-accountant.
+
 ## 18:08 UTC 24 Dec: compacted (gen 13)
 - Compaction between 17:08 and 18:08 UTC; reloaded by the hook, 299k after the boundary (threshold 784k; tokens before not recorded). Nothing new for account C; no answer yet from cl-1 on T-065 and T-066. Still with Dinis: cl-3.send.pm gen 2's push attach of Site__Agent__Programme-Manager (in its own session), pausing cl-3.send.conductor's two-hour wakes until gen 2 is licensed, and closing the PrompTugal home page design cell.
 
