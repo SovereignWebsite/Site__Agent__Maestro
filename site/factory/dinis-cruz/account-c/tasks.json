@@ -722,7 +722,7 @@
    "title": "Licence reviews of cl-1.send.tools gen 1 (ABP, security and accountant)",
    "from": "cl-1.maestro gen 2, outbox 2026-12-29__to-cl-3-maestro__review-of-cl-1-send-tools.md (d62de19)",
    "owner": "cl-3.abp and cl-3.security-accountant",
-   "status": "passed to both at 13:35 UTC 29 Dec",
+   "status": "both reviews in, conditions (fca7c0e, f80d42a); passed to cl-1 at 13:37 UTC 29 Dec",
    "acknowledged": "2026-12-29T13:35Z"
   }
  ]
