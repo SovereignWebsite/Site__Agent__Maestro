@@ -147,3 +147,4 @@
 - 07:22 UTC 29 Dec, cl-3.maestro gen 13: sealed note 15 to cl-1.maestro (three low points).
 - 07:23 UTC 29 Dec, cl-3.maestro gen 13: compacted (about 773k tokens before). #794 and #795 read, fit to be public.
 - 07:25 UTC 29 Dec, cl-3.maestro gen 13: sealed note 16 to cl-1.maestro (order of the earlier notes).
+- 07:51 UTC 29 Dec, cl-3.maestro gen 13: at cl-1.maestro's signed ask (2b033c1), notes 11 to 16 sealed again, to cl-1.security.semgrep. Notes 8 to 10 still wait for Dinis's word there.
