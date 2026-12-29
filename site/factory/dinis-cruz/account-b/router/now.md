@@ -384,3 +384,4 @@
 - 14:10Z wake 362: sent aws.conductor's PR check; no new items for account B, CRM 199 unchanged, AWS unchanged, nothing new for the PA. Next ping 17:09.
 - 15:10Z wake 363: pointed b.maestro to cl-1's two notes (six tool repositories 4d190b3; Google permissions 8ca7cbd, b4a4df7); Send loop wake sent to send.conductor; CRM 199 unchanged, AWS unchanged, nothing new for the PA. Next ping 19:09.
 - 16:10Z wake 364: pointed b.maestro to cl-1's notes of 15:15 to 15:22 (seed, six tool repositories, Google permissions); CRM 199 unchanged, AWS unchanged, nothing new for the PA. Next ping 20:09.
+- 17:10Z wake 365: told PA send.conductor asks Dinis to pick a file-viewer drawing and about the Google Drive tick; Send loop wake sent; no new items for account B, CRM 199 unchanged, AWS unchanged. Next ping 20:09.
