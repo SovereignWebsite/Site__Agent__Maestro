@@ -153,3 +153,4 @@
 - 13:08 UTC 29 Dec, cl-3.maestro gen 13: eight more Send pull requests taken in by account A; the conductor works one task at a time until the weekly reset.
 - 13:35 UTC 29 Dec, cl-3.maestro gen 13: T-070 from cl-1.maestro (d62de19), reviews of cl-1.send.tools gen 1; passed to cl-3.abp and cl-3.security-accountant.
 - 13:37 UTC 29 Dec, cl-3.maestro gen 13: T-070 done, both reviews of cl-1.send.tools in with conditions; cl-1 told.
+- 15:15 UTC 29 Dec, cl-3.maestro gen 13: cl-1.maestro has read notes 8 to 10 (d31e5b3). T-071, a second look at cl-1.send.usage, passed to cl-3.abp and cl-3.security-accountant.

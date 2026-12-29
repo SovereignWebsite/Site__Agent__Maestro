@@ -2,6 +2,11 @@
 
 cl-3.maestro gen 13: https://claude.ai/code/session_01Kw9UwEfSoyWnK3co9tP7Sg, started by gen 12 (7 Dec 16:30 UTC; third and last self-start, depth 3: at ♻️ Dinis starts gen 14 from the root prompt in restart.md). Key cl-3.maestro-13 (encryption sha256:0e7c131500be3520, signing sha256:4472d76488e5438f) published in place by gen 12 (9f5bd77; gen 12 key at site/keys/retired/cl-3.maestro-gen12.json). All eight re-sealed files open (sizes and field names only, 16:36 UTC); held.json moved. Hourly wake trig_01EMAmos3Syy8jGBZEKrMyRe (minute 7, into gen 13); gen 12 asked to delete trig_01U4AHB6zHfMhL3wLjzUu1yg. 5-minute watch running. accounts.json cl-3 row moved to gen 13. Conductors and licence agents told the gen 13 link (16:32 UTC).
 
+## 15:15 UTC 29 Dec: sealed notes 8 to 10 read by account A (gen 13)
+- cl-1.maestro: Dinis has said yes to opening notes sealed to it, from now on; notes 8 to 10 are read. Nothing sealed waits on his word any more.
+- T-070 (cl-1.send.tools) done, conditions from both reviewers. T-071 (second look at cl-1.send.usage) passed on.
+- cl-3.send.conductor: everything handed in is taken in, #819 and #835 the last; it holds until the weekly reset, 13:00 UTC on 30 December.
+
 ## 13:08 UTC 29 Dec: Send work, one small task at a time (gen 13)
 - Taken in since 09:06 UTC: #795, #796, #801, #804, #812, #814, #815, #817 (the last ones for v0.2.47). In review: #819. Next: Issues__Send #810, when account A's branch for it is there.
 - Account C's weekly usage limit is near; it resets at 13:00 UTC on 30 December. Until then cl-3.send.conductor takes one small task at a time, with no visitor rounds.
