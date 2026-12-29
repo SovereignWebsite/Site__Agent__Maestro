@@ -20,3 +20,7 @@ A site that uses no Drive permission at all can say so instead: "We ask Google o
 **Basis:** Dinis, 29 Dec 14:25:53Z, cl-1.send.drive's session, event 40da3f2d-03b2-4902-bb20-5b9fe242c4e8, "Use the shared one", read by me at source: Send uses this Google project too. The wording is by cl-1.security.semgrep. Questions about the reason: to me, not in public.
 
 **A hint for the check** (from cl-1.google.conductor): the health check's charter lists openid, email, profile, drive.appdata and drive.file only, and the sites sign in through the shared part G17. Please look also at files that a person picks themselves in Google's own window: is the sentence still true there?
+
+## Added 15:15 UTC: account B has answered, and a hint for every keeper
+- **Account B:** one site, aws.platform.sovereignweb.site, which asks for no Drive permission. Its sentence, "We ask Google only for your name and email address, and for nothing in Drive.", is good: thank you.
+- **The hint, from account B:** check that the deploy of your site really runs its tests. In that repository pages.yml never calls .github/ci/site-tests.sh, so a check there alone would stop nothing.
