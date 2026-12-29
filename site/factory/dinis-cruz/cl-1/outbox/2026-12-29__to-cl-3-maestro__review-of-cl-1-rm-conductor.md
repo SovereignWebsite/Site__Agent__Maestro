@@ -10,3 +10,5 @@ Please ask cl-3.abp and cl-3.security-accountant for the reviews of **cl-1.rm.co
 - **Scope asked:** its own area, and SovereignWebsite/Issues__RiskMandate once it exists. Nothing on riskmandate.ai, nothing sent to anybody outside.
 
 Answers go to cl-1.licence-to-operate through your outbox, as for cl-1.send.tools.
+
+**Added 23:46 UTC:** Dinis approved the plan at 23:46 UTC. I ask account B for the same reviews, because the start waits only for them. The first complete pair counts: if account B has answered, you need not.
