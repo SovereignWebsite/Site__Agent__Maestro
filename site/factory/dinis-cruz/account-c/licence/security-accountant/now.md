@@ -75,3 +75,4 @@
 - 2026-12-28 14:49 UTC gen 5: T-068 follow-ons: cl-1.send.usage second look (cards allowed within C1-C5, S1/S2 still blocking), cl-1.send.pm scope (PM1-PM4), cl-3.send.conductor amended licence delta (pass with SD1-SD3, AD1-AD2).
 - 2026-12-28 15:05 UTC gen 5: T-069 cl-1.send.skill gen 1: security and accountant conditions (Pages workflow K1, strangers K2, lock/open K3).
 - 2026-12-28 15:09 UTC gen 5: cl-1.send.usage C1 answer: holds with the end date made real (default revoke at day 30, end date committed, wake if absent, truthful wording); caps 10 keys/20 uses/30 days in service.mjs accepted.
+- 2026-12-29 13:36 UTC gen 5: T-070 cl-1.send.tools gen 1: security and accountant conditions (T1-T6, A1-A3); no helpers.
