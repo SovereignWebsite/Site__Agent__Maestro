@@ -46,6 +46,7 @@ Do not end a turn with "shall I go on?". Go on.
 
 **Rules for everybody.**
 - Each fact about a product has its maker's page, the exact words, and the day you read it. What a product says about itself is weaker than its documents, and both are weaker than what was measured.
+- Every check and every policy keeps its full provenance: each source with the minute it was read and its SHA-256, and a log of who did what and when, where lines are only added. (Dinis, 29 December 2026: "all our checks and policies need to have the full provenance of dates and action".)
 - Whoever checks an assessment writes their own reading first, and opens the other one only afterwards.
 - If you do not know, write "not known". Never guess, and never invent a fact or a number.
 - A policy or a listing describes. Give no score, and never write "safe", "secure" or "compliant".
