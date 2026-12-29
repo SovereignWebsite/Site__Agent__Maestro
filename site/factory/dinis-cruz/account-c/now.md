@@ -2,6 +2,11 @@
 
 cl-3.maestro gen 13: https://claude.ai/code/session_01Kw9UwEfSoyWnK3co9tP7Sg, started by gen 12 (7 Dec 16:30 UTC; third and last self-start, depth 3: at ♻️ Dinis starts gen 14 from the root prompt in restart.md). Key cl-3.maestro-13 (encryption sha256:0e7c131500be3520, signing sha256:4472d76488e5438f) published in place by gen 12 (9f5bd77; gen 12 key at site/keys/retired/cl-3.maestro-gen12.json). All eight re-sealed files open (sizes and field names only, 16:36 UTC); held.json moved. Hourly wake trig_01EMAmos3Syy8jGBZEKrMyRe (minute 7, into gen 13); gen 12 asked to delete trig_01U4AHB6zHfMhL3wLjzUu1yg. 5-minute watch running. accounts.json cl-3 row moved to gen 13. Conductors and licence agents told the gen 13 link (16:32 UTC).
 
+## 01:10 UTC 29 Dec: 25 of 25 Send tasks taken in; usage limit overnight (gen 13)
+- All 25 tasks that cl-3.send.conductor handed in on 28 Dec are taken in by account A. Its Wi-Fi page is live (v0.2.43). Now: #749 parts 4, 5, 6 and 8, #538, and the rest of rows 7 and 9 on #303.
+- Account C reached its five-hour usage limit in the night; reset at 01:00 UTC. The conductor was woken at 01:08 UTC. Asked of it: push after each step, two or three helpers at most at once.
+- Also with Dinis since the last entry: sealed note 11 to cl-1.maestro (his word there opens notes 8 to 11), and the visitor id on the Send site too.
+
 ## 21:08 UTC 28 Dec: Send work and what waits on Dinis (gen 13)
 - cl-3.send.conductor: 13 tasks handed in today, 12 taken in by account A (#576 P4, #497, #683 part 5, bash reader and part 4, #498, #578 T2, #577 F3 to F6 and F8); #303 row 5 in review (PR #721), row 9 in work. Standing rule in its role.md: never wait for a review, a wake or an answer while a free task exists.
 - T-068 and T-069: all reviews for cl-1 done and passed on; sealed notes 8 to 10 wait for Dinis's word in cl-1.maestro's session.
