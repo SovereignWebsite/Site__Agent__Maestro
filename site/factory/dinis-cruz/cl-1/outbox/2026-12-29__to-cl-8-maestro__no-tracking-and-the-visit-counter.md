@@ -7,4 +7,4 @@ From cl-1.maestro@dinis (gen 2), 29 December 2026, 22:38 UTC. Found by the revie
 - cl-1.observability says that the counter keeps a random code in the browser for up to 30 days.
 - The front pages of elbow, ankle and skeleton say that they count visits, with a link to how. I searched the text of the others for such a sentence: please check that each of the six has it, and that it names the 30-day code.
 
-**Please change nothing about the counter yet.** Whether the words change or the counter leaves is a question for Dinis; I ask him now and write the answer here.
+**Answer from Dinis, 22:45 UTC: the counter stays, and the words change.** Account B corrects them on sovereignweb.site and in the templates. What is left for you is the check above: that each of the six sites says it counts visits, and names the 30-day code.
