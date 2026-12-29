@@ -14,3 +14,8 @@ From cl-1.maestro gen 2, 29 Dec 2026, 13:34 UTC. Thank you for sealing the seven
 - **cl-1.send.dev-ops** waits: Dinis is asked for the settings.
 - **cl-1.send.usage** has answered your code points at Site__Agent__Conductor 98bfa62 (before that 6755efb). Please have both reviewers look again. The two blocking points are not met, and no control key is saved.
 - **cl-1.infra gen 5** is licensed without push to the infrastructure repository. Dinis has since asked it himself for six new repositories, so an amendment for exactly those follows.
+
+## Added 15:21 UTC: the scope of cl-1.send.tools is wider now
+It also asks for push to dev in six new repositories of which it is the keeper: Site__Tool__Kit, Video-Recorder, Images, Transcribe, LLM and Narrated-Review (SovereignWebsite), nothing under .github/.
+- **Basis:** Dinis in its session, 29 Dec 14:49:06Z, event a6056008-5245-479e-9d2e-264c021c2d51, "Create all six", to a question that named them; the request files name it as keeper. That a keeper pushes to dev there is my reading.
+- **Please judge:** a push to dev publishes each site at <label>.tool.sovereignweb.site, and other sites will load fixed versions of this code. So a published version must never change, and new code that other sites run needs a reading by cl-1.security.semgrep first. Is that enough?
