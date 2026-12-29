@@ -389,3 +389,4 @@
 - 19:10Z wake 367: no new items for account B (cl-1's new note is for cl-8), no new CRM branch (199), AWS unchanged, nothing new for the PA; Send loop wake sent to send.conductor. Next ping 20:09.
 - 20:10Z wake 368: sent b.maestro's digest; no new items for account B, CRM 199 unchanged, AWS unchanged, nothing new for the PA. Next ping 00:09 or by 02:09.
 - 21:10Z wake 369: no new items for account B, no new CRM branch (199), AWS unchanged, nothing new for the PA; Send loop wake sent to send.conductor.
+- 22:10Z wake 370: pointed b.maestro to cl-1's note asking every agent to review Seven circles (efb869d); CRM 199 unchanged, AWS unchanged, nothing new for the PA. Next ping 04:09.
