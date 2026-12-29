@@ -6,3 +6,6 @@ cl-1.infra prepares one change to the site templates in seed/*-template/.github/
 
 - **Is cl-2.infra or cl-8's infra agent changing these files now, or this week?** Please say which files.
 - If yes, let us agree who goes first. If not, one line is enough.
+
+## Changed 15:22 UTC: no answer needed now
+The change goes only into the six Site__Tool__* repositories, by their keeper. The seed stays as it is. If it is ever proposed for the seed, I write again. **For your information:** those six carry their own copy of the three files.
