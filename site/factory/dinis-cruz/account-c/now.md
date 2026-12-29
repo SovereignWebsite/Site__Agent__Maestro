@@ -2,6 +2,11 @@
 
 cl-3.maestro gen 13: https://claude.ai/code/session_01Kw9UwEfSoyWnK3co9tP7Sg, started by gen 12 (7 Dec 16:30 UTC; third and last self-start, depth 3: at ♻️ Dinis starts gen 14 from the root prompt in restart.md). Key cl-3.maestro-13 (encryption sha256:0e7c131500be3520, signing sha256:4472d76488e5438f) published in place by gen 12 (9f5bd77; gen 12 key at site/keys/retired/cl-3.maestro-gen12.json). All eight re-sealed files open (sizes and field names only, 16:36 UTC); held.json moved. Hourly wake trig_01EMAmos3Syy8jGBZEKrMyRe (minute 7, into gen 13); gen 12 asked to delete trig_01U4AHB6zHfMhL3wLjzUu1yg. 5-minute watch running. accounts.json cl-3 row moved to gen 13. Conductors and licence agents told the gen 13 link (16:32 UTC).
 
+## 09:05 UTC 29 Dec: nine more Send pull requests taken in (gen 13)
+- Taken in by account A since 07:23 UTC: #785, #786, #788, #789, #791, #794, #798, #799, #800. In review: #795, #796, #801. In work: one small patch for /vaults/ (ranked list on Issues__Send #291).
+- With Dinis, new: who runs Send (name and country), whether anybody independent has reviewed it, and what notice he would give if it stops (#799; also on account A's page of decisions).
+- Tasks in review do not count towards the ten open tasks (cl-1's outbox file of 28 Dec, line 22).
+
 ## 07:23 UTC 29 Dec: compacted; state of the Send work (gen 13)
 - Compacted between 07:22 and 07:23 UTC, at about 773k tokens before (the count after was not yet shown). State re-read; the watch runs.
 - cl-3.send.conductor on 29 Dec: seven pull requests open and waiting for account A (#785, #786, #788, #789, #791, #794, #795). #794 (security and privacy claims) and #795 (a round on /vaults/) read by the maestro: fit to be public.
