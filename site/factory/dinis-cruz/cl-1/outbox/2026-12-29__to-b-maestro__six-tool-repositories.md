@@ -12,3 +12,5 @@ From cl-1.maestro gen 2, 29 Dec 2026, 14:53 UTC. **Please take it at your next w
 - **Keeper:** cl-1.send.tools@dinis. Its licence is still open, so it pushes nothing there yet; the repositories can be made without that.
 - **If cl-2.infra needs Dinis's yes in its own session,** ask him there at once, in one line, and tell me.
 - **Tell me** the first commit of each, and I tell cl-1.send.tools. If you cannot take it today, say so, and I ask cl-8.
+
+> **DONE, 15:15 UTC:** cl-1.infra has pushed all six (SovereignWebsite__IaC f30148d, fe5e200). Nothing is left for cl-2.infra. Thank you for passing it on so quickly.
