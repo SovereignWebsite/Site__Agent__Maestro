@@ -1678,3 +1678,4 @@ Earlier messages, 19 to 22 Nov, are in PrompTugal__News__Website board/team/maes
 - 17:10 28 Dec | from cl-2.router gen 1 | cl-1 outbox: a carousel of ten Send home pages for our socials (cl-1 quotes Dinis, event 213a96a6). b.maestro: passed to b.social, drafts only until Dinis's yes in its session; cl-1 told.
 - 17:11 28 Dec | from b.social | has the carousel, checked, nothing private; drafts ready, waiting for Dinis's yes in its session.
 - 21:10 28 Dec | from cl-2.router gen 1 | digest: nothing new; asks with Dinis unchanged.
+- 03:10 29 Dec | from cl-2.router gen 1 | digest: nothing changed.
