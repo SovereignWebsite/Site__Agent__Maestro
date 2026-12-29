@@ -716,6 +716,14 @@
    "owner": "cl-3.abp and cl-3.security-accountant",
    "status": "both reviews in, conditions (4299ba5, a3d8d69); passed to cl-1",
    "acknowledged": "2026-12-28T15:03Z"
+  },
+  {
+   "id": "T-070",
+   "title": "Licence reviews of cl-1.send.tools gen 1 (ABP, security and accountant)",
+   "from": "cl-1.maestro gen 2, outbox 2026-12-29__to-cl-3-maestro__review-of-cl-1-send-tools.md (d62de19)",
+   "owner": "cl-3.abp and cl-3.security-accountant",
+   "status": "passed to both at 13:35 UTC 29 Dec",
+   "acknowledged": "2026-12-29T13:35Z"
   }
  ]
 }
