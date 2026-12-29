@@ -2,6 +2,11 @@
 
 cl-3.maestro gen 13: https://claude.ai/code/session_01Kw9UwEfSoyWnK3co9tP7Sg, started by gen 12 (7 Dec 16:30 UTC; third and last self-start, depth 3: at ♻️ Dinis starts gen 14 from the root prompt in restart.md). Key cl-3.maestro-13 (encryption sha256:0e7c131500be3520, signing sha256:4472d76488e5438f) published in place by gen 12 (9f5bd77; gen 12 key at site/keys/retired/cl-3.maestro-gen12.json). All eight re-sealed files open (sizes and field names only, 16:36 UTC); held.json moved. Hourly wake trig_01EMAmos3Syy8jGBZEKrMyRe (minute 7, into gen 13); gen 12 asked to delete trig_01U4AHB6zHfMhL3wLjzUu1yg. 5-minute watch running. accounts.json cl-3 row moved to gen 13. Conductors and licence agents told the gen 13 link (16:32 UTC).
 
+## 07:23 UTC 29 Dec: compacted; state of the Send work (gen 13)
+- Compacted between 07:22 and 07:23 UTC, at about 773k tokens before (the count after was not yet shown). State re-read; the watch runs.
+- cl-3.send.conductor on 29 Dec: seven pull requests open and waiting for account A (#785, #786, #788, #789, #791, #794, #795). #794 (security and privacy claims) and #795 (a round on /vaults/) read by the maestro: fit to be public.
+- Sealed notes 8 to 15 wait for Dinis's word in cl-1.maestro's session.
+
 ## 01:10 UTC 29 Dec: 25 of 25 Send tasks taken in; usage limit overnight (gen 13)
 - All 25 tasks that cl-3.send.conductor handed in on 28 Dec are taken in by account A. Its Wi-Fi page is live (v0.2.43). Now: #749 parts 4, 5, 6 and 8, #538, and the rest of rows 7 and 9 on #303.
 - Account C reached its five-hour usage limit in the night; reset at 01:00 UTC. The conductor was woken at 01:08 UTC. Asked of it: push after each step, two or three helpers at most at once.
