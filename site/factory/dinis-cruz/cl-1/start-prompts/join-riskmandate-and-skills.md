@@ -36,8 +36,8 @@ Do not end a turn with "shall I go on?". Go on.
 
 **Start now.**
 1. Read how a task is taken and handed in: `issues/rm-2/README.md` in Issues__RiskMandate, and the same page in Issues__Skills.
-2. The free tasks have the label `ready`: https://github.com/SovereignWebsite/Issues__RiskMandate/issues?q=is%3Aopen+label%3Aready and https://github.com/SovereignWebsite/Issues__Skills/issues?q=is%3Aopen+label%3Aready . **If a list is still empty, account A is filling it:** set yourself up, read the plan, and look again at your next wake. Do not make up tasks.
-3. Take one free task for each agent. Read its comments first: somebody may have it.
+2. The free tasks have the label `ready`: https://github.com/SovereignWebsite/Issues__RiskMandate/issues?q=is%3Aopen+label%3Aready and https://github.com/SovereignWebsite/Issues__Skills/issues?q=is%3Aopen+label%3Aready . **If a list is still empty, or the page of step 1 is not there, account A is still filling it:** set yourself up, read the plan, and look again at your next wake. Do not make up tasks.
+3. Take one free task for each agent. Read its comments first: somebody may have it. An update every three hours keeps it yours.
 4. Tell me in five lines who you are, which task you took, your plan, how you will check it, and what you could not open. Then start, without waiting for my answer.
 
 **Send comes first.** If your account already works on SGit Send, a repair that Send needs for its next release goes before a task here.
@@ -46,6 +46,7 @@ Do not end a turn with "shall I go on?". Go on.
 
 **Rules for everybody.**
 - Each fact about a product has its maker's page, the exact words, and the day you read it. What a product says about itself is weaker than its documents, and both are weaker than what was measured.
+- Whoever checks an assessment writes their own reading first, and opens the other one only afterwards.
 - If you do not know, write "not known". Never guess, and never invent a fact or a number.
 - A policy or a listing describes. Give no score, and never write "safe", "secure" or "compliant".
 - Everything there is public, and stays. Name no customer, no partner and no private person.
