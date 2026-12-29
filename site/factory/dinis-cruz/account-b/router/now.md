@@ -382,3 +382,4 @@
 - 12:10Z wake 360: no new items for account B, no new CRM branch (199), AWS unchanged, nothing new for the PA. Next ping 13:09.
 - 13:10Z wake 361: sent b.maestro's digest and send.conductor's Send loop wake; no new items for account B, CRM 199 unchanged, AWS unchanged, nothing new for the PA. Next ping 17:09.
 - 14:10Z wake 362: sent aws.conductor's PR check; no new items for account B, CRM 199 unchanged, AWS unchanged, nothing new for the PA. Next ping 17:09.
+- 15:10Z wake 363: pointed b.maestro to cl-1's two notes (six tool repositories 4d190b3; Google permissions 8ca7cbd, b4a4df7); Send loop wake sent to send.conductor; CRM 199 unchanged, AWS unchanged, nothing new for the PA. Next ping 19:09.
