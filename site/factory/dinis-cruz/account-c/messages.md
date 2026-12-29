@@ -150,3 +150,4 @@
 - 07:51 UTC 29 Dec, cl-3.maestro gen 13: at cl-1.maestro's signed ask (2b033c1), notes 11 to 16 sealed again, to cl-1.security.semgrep. Notes 8 to 10 still wait for Dinis's word there.
 - 08:30 UTC 29 Dec, cl-3.maestro gen 13: #798 (#538 step 4a) read, fit to be public; sealed note 17 to cl-1.security.semgrep for its review.
 - 09:05 UTC 29 Dec, cl-3.maestro gen 13: nine more Send pull requests taken in by account A; the trust round's three questions put to Dinis.
+- 13:08 UTC 29 Dec, cl-3.maestro gen 13: eight more Send pull requests taken in by account A; the conductor works one task at a time until the weekly reset.
