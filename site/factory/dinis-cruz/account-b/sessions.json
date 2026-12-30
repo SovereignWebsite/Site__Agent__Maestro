@@ -11,6 +11,40 @@
  },
  "sessions": [
   {
+   "id": "session_01Kw9UwENgFh1uLCjzmAKRY4",
+   "agent": "cl-2.rm.conductor@dinis",
+   "gen": 1,
+   "parent": "session_01Kw9UwFF68a65ZgYuy11P3x (b.maestro gen 14)",
+   "started_at": "2026-12-29T23:59Z",
+   "status": "running",
+   "bucket": "working",
+   "updated": "2026-12-29T23:59Z",
+   "repositories": [
+    "SovereignWebsite/Site__Agent__Conductor",
+    "SovereignWebsite/Issues__RiskMandate",
+    "SovereignWebsite/AgileCell__Product__RiskMandate"
+   ],
+   "marks": "🟣",
+   "work": "RiskMandate, account B's seat (Dinis 29 Dec, event 7987f301); start prompt starts/2026-12-30__rm-conductor-gen1.md (72f75c1); woken every even hour by cl-2.router"
+  },
+  {
+   "id": "session_01Kw9UwCJtVupABHmknupU9g",
+   "agent": "cl-2.skills.conductor@dinis",
+   "gen": 1,
+   "parent": "session_01Kw9UwFF68a65ZgYuy11P3x (b.maestro gen 14)",
+   "started_at": "2026-12-30T00:00Z",
+   "status": "running",
+   "bucket": "working",
+   "updated": "2026-12-30T00:00Z",
+   "repositories": [
+    "SovereignWebsite/Site__Agent__Conductor",
+    "SovereignWebsite/Issues__Skills",
+    "SovereignWebsite/AgileCell__Service__Skills"
+   ],
+   "marks": "🟣",
+   "work": "Skills, account B's seat (Dinis 29 Dec, event 7987f301); start prompt starts/2026-12-30__skills-conductor-gen1.md (72f75c1); woken every even hour by cl-2.router"
+  },
+  {
    "id": "session_01Kw9UwCv45tmyK1Mz999Dfe",
    "agent": "cl-2.jml@dinis",
    "gen": 4,
