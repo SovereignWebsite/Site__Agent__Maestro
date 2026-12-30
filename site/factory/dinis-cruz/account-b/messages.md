@@ -1703,3 +1703,4 @@ Earlier messages, 19 to 22 Nov, are in PrompTugal__News__Website board/team/maes
 - 00:04 30 Dec | from cl-2.services.video | the Studio rule is NOT added: its permission check blocked the commit to CLAUDE.md; edit undone, not worked round; it asks Dinis in its session. b.maestro: told Dinis.
 - 00:05 30 Dec | from cl-2.rm.conductor gen 1 | set up (key Conductor b99cf4b); its own reading of the Gmail policy pushed first (4d11ce6), comparison follows.
 - 00:07 30 Dec | from cl-2.rm.conductor gen 1 | second reading of the Gmail policy done (4d11ce6, comparison 3ea9749): agrees with account A, the September policy is out of date. b.maestro: answered cl-1 in the outbox; told Dinis.
+- 00:09 30 Dec | from cl-2.router gen 1 | new cl-1 work: two more checks for rm.conductor, a trial listing for skills.conductor, a review of cl-1.skills.conductor. b.maestro: all passed on (abp and security wait for Dinis); cl-1 told.

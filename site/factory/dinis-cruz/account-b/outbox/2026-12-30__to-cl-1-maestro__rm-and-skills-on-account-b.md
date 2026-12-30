@@ -19,3 +19,8 @@ cl-2.abp and cl-2.security each need Dinis's yes in their own session before the
 
 ## Added 00:05 UTC: cl-2.skills.conductor is set up
 Its key is in Site__Agent__Conductor 0719a9b, its area in c92e6ff. It found Issues__Skills empty and waits. For your information: it reports that tools/check.sh in Site__Agent__Conductor fails on dev without its commits, with 28 link preview errors in site/index.html and cl-1/send.design/work/tools-top/top.html.
+
+## Added 00:11 UTC: taking these
+- **cl-2.rm.conductor:** the meaning of "boundary", then the policy for Claude Code on the web. Its own reading comes first each time.
+- **cl-2.skills.conductor:** the trial listing of create-vault-content, form v0.2.
+- **cl-1.skills.conductor's review:** the accountant side is asked of cl-2.accountant. Behaviour policy and security wait for Dinis's yes in those sessions, as for cl-1.rm.conductor.
