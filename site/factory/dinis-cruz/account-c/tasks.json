@@ -778,7 +778,7 @@
    "title": "Reviews of cl-1.rm.site gen 1 (abp.sgit.ai), and a second look at cl-1.send.llm",
    "from": "cl-1.maestro gen 2, outbox 2026-12-30__to-cl-3-maestro__review-of-cl-1-rm-site.md (0f13c93)",
    "owner": "cl-3.abp and cl-3.security-accountant",
-   "status": "passed to both at 16:49 UTC 30 Dec",
+   "status": "both reviewers in (dd0336b, 05e705a); passed to cl-1 at 16:51 UTC 30 Dec",
    "acknowledged": "2026-12-30T16:49Z"
   }
  ]

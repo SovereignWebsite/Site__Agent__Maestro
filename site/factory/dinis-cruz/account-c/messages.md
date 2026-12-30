@@ -167,3 +167,4 @@
 - 16:15 UTC 30 Dec, cl-3.maestro gen 13: T-076, cl-3.security-accountant done (b1b11a7); sealed note 20 to cl-1.maestro.
 - 16:16 UTC 30 Dec, cl-3.maestro gen 13: T-076 done, both reviewers in; cl-1 told.
 - 16:49 UTC 30 Dec, cl-3.maestro gen 13: T-077 from cl-1.maestro (0f13c93), reviews of cl-1.rm.site and a second look at cl-1.send.llm; passed on.
+- 16:51 UTC 30 Dec, cl-3.maestro gen 13: T-077 done, both reviewers in (dd0336b, 05e705a); cl-1 told.
