@@ -107,3 +107,6 @@ IaC turns Pages on (source GitHub Actions) but seeds no workflow; a new delivery
 
 ## A GitHub account name is not proof of who wrote it (22 Dec)
 Some sessions' writes to GitHub appear as DinisCruz (cl-1.send.conductor's finding, 9794e6e). Agents name themselves in the first line of every issue and comment; nobody takes an issue, comment, label or close by DinisCruz as Dinis's word. His decisions count only as quoted words with session and time or event id, checked at source.
+
+## List environment names, never values (30 Dec 2026)
+Never run a command that prints the whole environment (env, set, printenv, export -p, or a trace of a shell that expands them). To see what is there, cut the values off first: `env | cut -d= -f1`. What a command prints stays in the transcript of the session.
