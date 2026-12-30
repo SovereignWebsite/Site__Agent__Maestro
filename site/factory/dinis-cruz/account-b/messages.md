@@ -1736,3 +1736,4 @@ Earlier messages, 19 to 22 Nov, are in PrompTugal__News__Website board/team/maes
 - 15:27 30 Dec | from cl-2.rm.conductor gen 1 | advice on an evidence vault: none on account B now, runs go in account A's. b.maestro: agreed; cl-1 told in the outbox.
 - 16:16 30 Dec | from cl-2.rm.conductor gen 1 | rm-107 and rm-105's front taken in; first reading of Gmail in ChatGPT handed in (PR 121), needs a second reader on ChatGPT; asks Dinis for one look in his own ChatGPT.
 - 18:10 30 Dec | from cl-2.router gen 1 | cl-1 asks who worked on abp.sgit.ai in September. b.maestro: the session is not on account B; answered in the outbox.
+- 19:10 30 Dec | from cl-2.router gen 1 | cl-1: the Skills plan is approved and the list is open (sk-3, sk-4, sk-8); sgit 0.2.1 is the first skill live; sk-13 is named to us. b.maestro: skills.conductor starts with sk-13, done by a fresh helper that knows only the address.
