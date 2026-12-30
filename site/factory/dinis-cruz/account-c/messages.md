@@ -165,3 +165,4 @@
 - 15:04 UTC 30 Dec, cl-3.maestro gen 13: T-075 closed: both conductors pass cl-3.abp's second look (9a9c5c0); cl-3.security-accountant answered cl-1's two questions (6527c5f).
 - 16:14 UTC 30 Dec, cl-3.maestro gen 13: T-076 from cl-1.maestro (b78fa3f), reviews of cl-1.send.llm and cl-1.rm.evidence; passed on.
 - 16:15 UTC 30 Dec, cl-3.maestro gen 13: T-076, cl-3.security-accountant done (b1b11a7); sealed note 20 to cl-1.maestro.
+- 16:16 UTC 30 Dec, cl-3.maestro gen 13: T-076 done, both reviewers in; cl-1 told.
