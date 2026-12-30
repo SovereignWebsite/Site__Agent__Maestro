@@ -402,3 +402,4 @@
 - 07:10Z wake 379: no new items for account B, no new CRM branch (199), AWS unchanged, nothing new for the PA; Send loop wake sent to send.conductor. Next ping 10:09.
 - 08:10Z wake 380: pointed b.maestro to cl-1's note on the night's work (7ec7218, c826d2d); sent the two-hour wake to the rm and skills conductors; CRM 199 unchanged, AWS unchanged, nothing new for the PA. Next ping 12:09.
 - 09:10Z wake 381: told PA cl-2.skills.conductor needs Dinis's yes to the Skills plan and the signing key; Send loop wake sent; no new items for account B, CRM 199 unchanged, AWS unchanged.
+- 10:10Z wake 382: sent the two-hour wake to the rm and skills conductors, feedback.b's daily round and aws.conductor's PR check; no new items for account B, CRM 199 unchanged, AWS unchanged, nothing new for the PA. Next ping 12:09.
