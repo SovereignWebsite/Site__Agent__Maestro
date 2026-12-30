@@ -14,7 +14,8 @@
   "basis checked (addition 2)": "met: said() at line 60 refuses an event that is not written in now.md as 'Dinis said, event <id>'.",
   "once a day survives a new container (addition 4)": "met: writes.jsonl, yes.json and now.md must match origin/dev before a write (line 46), and a second raise in a UTC day is refused (line 84).",
   "revoke before the first batch (C2)": "met: revoke on the allow-list (line 13) and ending keys at lines 120-128.",
-  "C1 end by default": "changed, not met: a batch is ended when its days are over only if Dinis's yes for it set end_when_over (line 122). My C1 asks that ending be the default and that keeping a batch longer need his yes; d1e9be0d adds a dated line for each batch's end, which covers the record part.",
+  "C1 end by default": "met at Site__Agent__Conductor 3a9822fd: role.md Write 3 and tools/service.mjs line 8: a batch ends when its days are over with no other yes; keeping it longer needs its own yes, by at most 30 days; no new batch while one is overdue; the router wake may end an overdue batch.",
   "labels, no names (S3)": "met, as before."
- }
+ },
+ "c1_rechecked_at": "2026-12-30T14:50Z"
 }
