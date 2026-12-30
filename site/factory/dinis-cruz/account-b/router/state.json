@@ -313,6 +313,17 @@
         "session": "session_01Kw9UwCJtVupABHmknupU9g",
         "line": "Two-hour wake: answers and reviews first, then one ready task in Issues__Skills; if nothing is ready, stop."
       }
-    ]
+    ],
+    "speed_up": {
+      "from": "2026-12-30T12:09Z",
+      "until": "2027-01-03T09:00Z",
+      "mode": "every :09 run, read the public ready lists without signing in; if a list has something and its conductor is idle, wake it with its usual line; if a list is empty, wake only at even hours; if the pages cannot be read, wake each hourly when idle",
+      "lists": {
+        "cl-2.rm.conductor": "https://github.com/SovereignWebsite/Issues__RiskMandate/issues?q=is%3Aopen+label%3Aready",
+        "cl-2.skills.conductor": "https://github.com/SovereignWebsite/Issues__Skills/issues?q=is%3Aopen+label%3Aready"
+      },
+      "after": "from 3 Jan 09:09 every even hour for both",
+      "source": "b.maestro 30 Dec 11:23Z, citing Dinis about 11:24 UTC in b.maestro's session ('Speed those up too'; not read by me at source)"
+    }
   }
 }

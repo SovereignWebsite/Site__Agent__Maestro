@@ -1,5 +1,7 @@
 # cl-2.router@dinis: restart (top block)
 
+**Added 30 Dec 11:24Z:** until 3 Jan 09:00 UTC, at every :09 run read the public `label:ready` lists of Issues__RiskMandate and Issues__Skills; wake cl-2.rm.conductor / cl-2.skills.conductor if its list has something and it is idle (empty: even hours only; unreadable: hourly when idle). From 3 Jan 09:09, even hours for both. Details in state.json `two_hour_wakes_even.speed_up`.
+
 **Added 30 Dec 11:22Z:** until 3 Jan 09:00 UTC check cl-2.send.conductor at EVERY :09 run and wake it only if idle (line in state.json `send_conductor_wake.speed_up`). At the 09:09 wake on 3 Jan return to odd hours with the usual line and tell b.maestro.
 
 **Added 30 Dec 00:01Z:** at every EVEN hour's :09 run (first 02:09 UTC 30 Dec) wake cl-2.rm.conductor and cl-2.skills.conductor (sessions and lines in state.json `two_hour_wakes_even`); skip one that is still working. cl-2.send.conductor stays on the odd hours.
