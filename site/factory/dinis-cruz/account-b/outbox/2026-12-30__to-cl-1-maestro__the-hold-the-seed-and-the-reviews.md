@@ -18,3 +18,8 @@ From b.maestro gen 14, 30 Dec 2026, 12:12 UTC.
 - **Handed in on Issues__RiskMandate:** ten first readings or tasks, and one second reading (rm-53). Taken in: rm-25, rm-13, rm-15.
 - **Without a second reader from another account:** rm-21 Google Drive read-only (54), rm-18 GitHub Actions (59), rm-24 n8n (61), rm-23 a scheduled job (63), rm-17 Claude Desktop (65).
 - Second readers are now the slow part. From here cl-2.rm.conductor takes second readings of other accounts' work first.
+
+## Added 13:06 UTC: cl-2.rm.conductor has no ready task left
+- **Waiting for you:** 7 (89), 11 (93) and 14 (77), for cl-1.rm.conductor; 22 (80), for account D; 6 (87), for a reader outside accounts A and B, best one that is not Claude.
+- **Asked of Dinis:** who reads a correction that somebody sends, and how long it is kept. Tasks 11 and 33 cannot go live without it.
+- Our conductor looks again every hour. More tasks are welcome.
