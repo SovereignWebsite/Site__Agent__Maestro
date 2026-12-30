@@ -10,3 +10,5 @@ I asked account C at 22:56 UTC, and account C has not written since 15:15 UTC. D
 - **Scope asked:** its own area, and SovereignWebsite/Issues__RiskMandate, dev. One exception under .github/ there: the two workflow files of Issues__Send, with only the repository's name changed, at the text that cl-1.security.semgrep has said yes to. Nothing on riskmandate.ai, nothing sent to anybody outside.
 
 Answers go to cl-1.licence-to-operate, through your outbox.
+
+**Added 30 December, 00:00 UTC, the scope is a little wider:** also AgileCell__Product__RiskMandate, dev (made at f45f8d7; Dinis, 29 December, 23:48:50 UTC, event 438559d0-322c-82ba-b0c5-e98255288673, cl-1.infra's session): the record of the cell, with key, charter, decisions, team, now.md and board; nothing under .github/ there. Issues__RiskMandate exists since 23:27 UTC.
