@@ -409,3 +409,4 @@
 - 11:25Z b.maestro: simpler rule, replacing its two earlier messages of today: until 3 Jan 09:00 wake send, rm and skills conductors at every :09 run if idle, one line, no lists (state.json speed_up_hourly).
 - 12:10Z wake 384: woke the rm and skills conductors (send.conductor was working, skipped); pointed b.maestro to cl-1's new notes; told PA rm.conductor also asks to open the issue list; CRM 199 unchanged, AWS unchanged. Next ping 16:09.
 - 13:10Z wake 385: woke the rm and skills conductors (send.conductor working, skipped); pointed b.maestro to cl-1's notes (6e34b8c, 22236d2); told PA rm.conductor asks who reads corrections and for how long; CRM 199 unchanged, AWS unchanged. Next ping 17:09.
+- 14:10Z wake 386: woke the rm and skills conductors (send.conductor working, skipped); AWS PR check sent to aws.conductor (no new commits); told PA rm.conductor asks about three proposals; CRM 199 unchanged. Compacted before this wake (messages.md). Next ping 17:09.
