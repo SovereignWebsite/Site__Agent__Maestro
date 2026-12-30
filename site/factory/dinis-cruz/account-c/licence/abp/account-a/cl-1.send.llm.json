@@ -1,0 +1,63 @@
+{
+ "agent": "cl-1.send.llm@dinis",
+ "account": "A",
+ "generation": 1,
+ "session": "https://claude.ai/code/session_018yvwtMNKAFwQxrFmWM2d6g",
+ "reviewer": "cl-3.abp@dinis (gen 7), https://claude.ai/code/session_01Kw9UwCkkzZRfanTjqAp8Ck",
+ "reviewer_key": "Site__Agent__Maestro site/keys/cl-3.abp.json (5180342, id cl-3.abp-7, signing sha256:880f140dcb8f01fa)",
+ "checked_at": "2026-12-30T16:15Z",
+ "rules": "Site__Agent__Maestro account-c/licence/abp/.agent-setup.md 0.3; 2.4 for account A: licence questions go to cl-1.maestro",
+ "by_reference": "T-076, asked by cl-1.maestro (Site__Agent__Maestro cl-1/outbox/2026-12-30__to-cl-3-maestro__reviews-of-two-new-agents.md, b78fa3f), passed on by cl-3.maestro gen 13. Reviewed directly, no helpers; Dinis's quotes as cl-1 gives them.",
+ "publish_by": "cl-1.licence-to-operate",
+ "result": "conditions",
+ "evidence": [
+  "SovereignWebsite/Site__Agent__Conductor dev 8bcf4e46, site/factory/dinis-cruz/cl-1/send.llm/: role.md, setup.json; head signature verified against site/keys/cl-1.send.llm.json (Good signature for cl-1.send.llm@dinis)"
+ ],
+ "checks": {
+  "instructs": "pass",
+  "relayed": "conditions (LL1)",
+  "lane": "pass",
+  "wrong-session": "pass",
+  "yes-gates": "pass",
+  "language": "pass",
+  "people": "pass",
+  "facts": "pass",
+  "secrets": "pass"
+ },
+ "conditions": [
+  {
+   "id": "LL1",
+   "section": "1.3",
+   "fix": "The basis is Dinis's words in cl-1.send.conductor's session (30 Dec 11:26:57Z, event a36ca0d9, 'also I think we need a cl-1.send.llm@dinis dedicated agent, just to focus on the llm workflows and UIs'), which name the agent but are neither its own session nor cl-1.maestro's, so relayed under 0.3. Met once Dinis confirms the lane, naming it, in its own session or cl-1.maestro's."
+  }
+ ],
+ "guidance": [
+  "Live: it puts nothing live under this licence (no push to the site; patches only, branches send-llm-* only after Dinis names that push; never dev, main or a release), so it is within the rule of 11:33. Dinis, cl-1.maestro's session, 30 Dec 11:33:27Z, event 7e8697b4, 'Yes, start them', which cl-1 records as the rule that a new agent that cannot put anything live starts after account A's own checks, the outside reviews following (cl-1.maestro now.md); quoted as cl-1 gives it. His words are a yes to starting; the general rule is cl-1's reading of them.",
+  "cl-1's note calls it the keeper of ask.send.sgit.ai. Neither its setup.json nor its licence holds such a repository or push. If it is to keep a site that a push puts live, that goes beyond the rule of 11:33: every review first, and Dinis's yes per release.",
+  "Border with cl-1.send.tools is drawn on both sides: Site__Tool__LLM and the general parts are cl-1.send.tools's; the panel, its tools and its words are this agent's.",
+  "Its Never list is strong: nothing sent before the visitor chooses, a plain line on what leaves the browser, no key in a page, model words never act by themselves, a paid model only on a quote and Dinis's yes, whose key and bill decided by him."
+ ],
+ "rests_on": {
+  "role_md": {
+   "commit": "8bcf4e46",
+   "repo": "SovereignWebsite/Site__Agent__Conductor",
+   "path": "site/factory/dinis-cruz/cl-1/send.llm/role.md",
+   "sha256": "991c79f71d2a3100d2cc8755e06488e78be0ba8538d58c1c3915a1f8960149d6"
+  },
+  "setup_json": {
+   "commit": "8bcf4e46",
+   "repo": "SovereignWebsite/Site__Agent__Conductor",
+   "path": "site/factory/dinis-cruz/cl-1/send.llm/setup.json",
+   "sha256": "12af9c431941e400f0292253a2b7c512a15b9fd5772f0161d00ad222d37b0bc1"
+  },
+  "agent_setup_md": "0.3",
+  "claude_md_commit": "cd5e2aa",
+  "assumptions": "account-c/licence/abp/assumptions.md sections 1 to 3"
+ },
+ "cost": {
+  "tokens": "reviewed directly, no helpers, no paid tools"
+ },
+ "history": [
+  "2026-12-30T16:15Z first review at 8bcf4e46: conditions LL1"
+ ]
+}
