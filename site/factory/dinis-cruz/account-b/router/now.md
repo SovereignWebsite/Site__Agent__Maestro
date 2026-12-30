@@ -404,3 +404,4 @@
 - 09:10Z wake 381: told PA cl-2.skills.conductor needs Dinis's yes to the Skills plan and the signing key; Send loop wake sent; no new items for account B, CRM 199 unchanged, AWS unchanged.
 - 10:10Z wake 382: sent the two-hour wake to the rm and skills conductors, feedback.b's daily round and aws.conductor's PR check; no new items for account B, CRM 199 unchanged, AWS unchanged, nothing new for the PA. Next ping 12:09.
 - 11:10Z wake 383: pointed b.maestro to cl-1's updated note (3b9d9cf, Gmail patch check); Send loop wake sent; CRM 199 unchanged, AWS unchanged, nothing new for the PA. Next ping 15:09.
+- 11:22Z b.maestro: on Dinis's word, send.conductor is checked every hour from 12:09 until 3 Jan 09:00, woken only if idle; back to odd hours at the 09:09 wake on 3 Jan and tell b.maestro (state.json send_conductor_wake.speed_up).

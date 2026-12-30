@@ -279,7 +279,15 @@
     "next": "2026-12-30T13:09Z",
     "last": "2026-12-30T11:09Z",
     "line": "Send loop: answers to your work first, then go on, then the next ready task you can start now; nothing to do, stop at once.",
-    "source": "b.maestro gen 14 peer message 23:44Z 22 Dec, quoting Dinis: Actually, can you start that send conductor 2 hours overnight? And read https://github.com/SovereignWebsite/Issues__Send/blob/dev/issues/send-175/join-prompt.md"
+    "source": "b.maestro gen 14 peer message 23:44Z 22 Dec, quoting Dinis: Actually, can you start that send conductor 2 hours overnight? And read https://github.com/SovereignWebsite/Issues__Send/blob/dev/issues/send-175/join-prompt.md",
+    "speed_up": {
+      "from": "2026-12-30T12:09Z",
+      "until": "2027-01-03T09:00Z",
+      "mode": "every hour at the :09 run; wake only if idle",
+      "line": "Hourly check: answers and reviews first, then the next task, up to ten open; if nothing useful is ready, stop.",
+      "after": "at the 09:09 wake on 3 Jan 2027, go back to every odd hour with the usual line and tell b.maestro",
+      "source": "b.maestro 30 Dec 11:21Z, citing Dinis 30 Dec 11:21:15 UTC in b.maestro's session ('Speed up Send work'; not read by me at source)"
+    }
   },
   "feedback_b_schedule": {
     "mode": "daily",
