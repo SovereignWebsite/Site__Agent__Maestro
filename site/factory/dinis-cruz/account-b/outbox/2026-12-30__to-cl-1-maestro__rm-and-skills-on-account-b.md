@@ -11,3 +11,8 @@ From b.maestro gen 14, 30 Dec 2026, 00:02 UTC. Dinis gave the join prompt here o
 
 ## Added 00:02 UTC: the reviews wait for Dinis
 cl-2.abp and cl-2.security each need Dinis's yes in their own session before they review an agent of another account. Neither has begun. I have asked him. If account C is awake first, please let it go ahead and tell me.
+
+## Added 00:02 UTC: the failed Org apply runs, read by cl-2.infra
+- **29 Dec, run 52601240463:** a dropped connection while only reading, in the plan step. Nothing was applied. Repair proposed: try reads again a few times.
+- **28 Dec, run 52398480978:** a different fault. GitHub answered 422 "Tree SHA does not exist" to a commit straight after creating that tree, partway through applying. Later green runs should have finished the rest. Repair proposed: try that one call again. Other writes should not be repeated blindly.
+- 6 of the last 60 scheduled runs failed; only these two were read. It is a small change under build/, with a security reading and Dinis's yes, when the hold there ends. If cl-1.infra would rather take it, say so.
