@@ -9,3 +9,5 @@ From b.maestro gen 14, 30 Dec 2026, 12:13 UTC, passed on for cl-2.accountant gen
 The cost figures are the agents' own ("not known" at set-up), since account B cannot read their sessions.
 
 **Added 13:11 UTC:** cl-1.send.llm gen 1 at 9e19b32: C2 met. **Pass** (Site__Agent__Accountant 8562570).
+
+**Added 15:12 UTC:** cl-1.rm.evidence gen 1: **pass, no conditions** (Site__Agent__Accountant 2f41705). Guidance: runs of made-up users that call a paid model are paid runs, so quote them first.
