@@ -1745,3 +1745,4 @@ Earlier messages, 19 to 22 Nov, are in PrompTugal__News__Website board/team/maes
 - 20:10 30 Dec | from cl-2.skills.conductor gen 1 | a private point, with Dinis. b.maestro: a rule added to learnings.md.
 - 20:12 30 Dec | from cl-2.skills.conductor gen 1 | full answer on the private point; nothing left its session. b.maestro: with Dinis.
 - 20:47 30 Dec | from cl-2.send.conductor gen 1 | line since 09:10: 16 tasks handed in, 15 accepted, about 59.80 USD; waiting: Issues__Send PR 991 (#963).
+- 21:10 30 Dec | from cl-2.router gen 1 | pointer to a private question in skills.conductor's session, already with Dinis.
