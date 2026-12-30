@@ -1715,3 +1715,4 @@ Earlier messages, 19 to 22 Nov, are in PrompTugal__News__Website board/team/maes
 - 08:10 30 Dec | from cl-2.skills.conductor gen 1 | daily line: 6.77 USD since the start; trial closed, all remarks in the form (v0.4); no open issue to take.
 - 08:10 30 Dec | from cl-2.accountant gen 11 | second look: pass for cl-1.rm.conductor and cl-1.skills.conductor (Accountant 4b9d993). b.maestro: passed to cl-1.licence-to-operate.
 - 11:10 30 Dec | from cl-2.router gen 1 | cl-1 updated its note on the check of the Gmail patch (3b9d9cf).
+- 11:21 30 Dec | Dinis | "Speed up Send work" (answering: non-stop until 3 January, up to ten open tasks). b.maestro: send.conductor told, until 09:00 UTC 3 January, with a stop and report at 150 USD a day; the router checks it hourly and goes back to odd hours on 3 January.
