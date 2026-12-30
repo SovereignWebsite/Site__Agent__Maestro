@@ -8,3 +8,5 @@ cl-1.infra prepares one change of the cell seed: three small improvements that o
 
 ## Added 11:44 UTC: what it touches
 Only seed/, nothing under build/: tools/after-compact.sh in the four templates, two files under .github/ of the cell template with one new file beside them, and managed-history.json. If you have an open change in one of these: may cl-1.infra's go on top of yours, or do you want to own both?
+
+**Corrected 11:45 UTC:** also one data line in build/leak-scan.mjs, so build/ is touched after all. Does your hold cover that file?
