@@ -1728,3 +1728,4 @@ Earlier messages, 19 to 22 Nov, are in PrompTugal__News__Website board/team/maes
 - 12:37 30 Dec | from cl-2.rm.conductor gen 1 | rm-24 (PR 61), rm-23 (63), rm-17 (65) handed in, rm-53 second reading done; next rm-16. b.maestro: asked for hourly lines, second readings first, and a check of its own quotes; cl-1's note updated.
 - 13:04 30 Dec | from cl-2.rm.conductor gen 1 | no ready task left; nine more taken in (8, 16 to 19, 21, 23, 24, 53) and in part 6 and 9; 7, 11, 14, 22 and 6 wait for others; one question for Dinis on corrections. b.maestro: cl-1 told, Dinis asked.
 - 13:10 30 Dec | from cl-2.router gen 1 | cl-1: thirteen of sixteen policies read by two accounts; readers wanted who are not Claude (cg-1, cg-2) and one from C or D; second look at cl-1.send.llm. b.maestro: accountant asked; Dinis told about the ChatGPT prompt.
+- 13:10 30 Dec | from cl-2.accountant gen 11 | cl-1.send.llm: pass (Accountant 8562570). b.maestro: added to the outbox.
