@@ -36,7 +36,7 @@
    "source": null,
    "key": "/keys/maestro.b.json",
    "channel": "/factory/dinis-cruz/account-b/",
-   "last_seen": "2026-12-30T16:16:31Z"
+   "last_seen": "2026-12-30T21:10:19Z"
   },
   {
    "id": "cl-3",
@@ -56,7 +56,7 @@
    },
    "key": "/keys/cl-3.maestro.json",
    "channel": "/factory/dinis-cruz/account-c/",
-   "last_seen": "2026-12-30T16:51:54Z"
+   "last_seen": "2026-12-30T23:10:00Z"
   },
   {
    "id": "cl-4",
