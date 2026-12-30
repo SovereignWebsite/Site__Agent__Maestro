@@ -1701,3 +1701,4 @@ Earlier messages, 19 to 22 Nov, are in PrompTugal__News__Website board/team/maes
 - 00:02 30 Dec | Dinis (event b88500d8) | "yes, add the standing yes to the Studio rules". b.maestro: passed to cl-2.services.video with the exact line; then video-editor-2 may push rec-33 to the vault.
 - 00:04 30 Dec | from cl-2.skills.conductor gen 1 | set up (key Conductor 0719a9b, area c92e6ff), idle: Issues__Skills has no open issue. b.maestro: cl-1 told, with a check.sh fault it found.
 - 00:04 30 Dec | from cl-2.services.video | the Studio rule is NOT added: its permission check blocked the commit to CLAUDE.md; edit undone, not worked round; it asks Dinis in its session. b.maestro: told Dinis.
+- 00:05 30 Dec | from cl-2.rm.conductor gen 1 | set up (key Conductor b99cf4b); its own reading of the Gmail policy pushed first (4d11ce6), comparison follows.

@@ -24,8 +24,9 @@
     "SovereignWebsite/Issues__RiskMandate",
     "SovereignWebsite/AgileCell__Product__RiskMandate"
    ],
-   "marks": "🟣",
-   "work": "RiskMandate, account B's seat (Dinis 29 Dec, event 7987f301); start prompt starts/2026-12-30__rm-conductor-gen1.md (72f75c1); woken every even hour by cl-2.router"
+   "marks": "🟢",
+   "work": "RiskMandate, account B's seat (Dinis 29 Dec, event 7987f301); start prompt starts/2026-12-30__rm-conductor-gen1.md (72f75c1); woken every even hour by cl-2.router",
+   "key": "Site__Agent__Conductor b99cf4b"
   },
   {
    "id": "session_01Kw9UwCJtVupABHmknupU9g",
