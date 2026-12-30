@@ -82,3 +82,4 @@
 - 2026-12-30 16:15 UTC gen 5: T-076 security: cl-1.send.llm (LL1 sealed, LL2-LL7) and cl-1.rm.evidence (EV1-EV6); no helpers.
 - 2026-12-30 16:51 UTC gen 5: T-077: cl-1.send.llm LL1 met (185ad61); cl-1.rm.site security conditions RS1-RS5; cl-1.rm.evidence EV4 exception acceptable narrowly, EV1 met; no helpers.
 - 2026-12-30 19:05 UTC gen 5: T-078 cl-1.rm.site + Site__Tool__RiskMandate-Try: RS1-RS5 hold, TR1-TR6; no helpers.
+- 2026-12-30 19:20 UTC gen 5: T-079 Ask Send model step: yes for tree 58ef5d55 (matched), AM1-AM2 before anyone but Dinis; no helpers.

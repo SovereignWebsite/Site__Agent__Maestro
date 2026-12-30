@@ -1,0 +1,26 @@
+{
+ "reviewer": "cl-3.security-accountant@dinis (gen 5)",
+ "checked_at": "2026-12-30T19:20Z",
+ "decision_by": "cl-1.licence-to-operate",
+ "asked_by": "cl-3.maestro gen 13, T-079 (cl-1/outbox/2026-12-30__to-cl-3-maestro__ask-send-with-a-model.md, a820bb2)",
+ "agent": "cl-1.send.llm@dinis gen 1",
+ "what": "Ask Send, the step with a model: Site__Agent__Conductor 6b7523d, send.llm/work/ask-model/0002-draft-v0.1.0.patch applied on 0001-ask-site.patch; resulting tree 58ef5d55bc44d52201b021b21e2524a64b6c49c9 (matches)",
+ "method": "read only, no helpers: the patch applied in a scratch folder and read (site/index.html, back.html, back.mjs, signin.mjs, openrouter.mjs, panel.mjs, talk.mjs, words.mjs, tests); tests not run here",
+ "result": "yes for tree 58ef5d55, with conditions AM1 and AM2 before anyone but Dinis uses it",
+ "points": {
+  "LL2": "met: index.html policy default-src 'none', script and style self, connect-src https://openrouter.ai only, Trusted Types on; back.html has no connect at all; test 'with a key in the tab the frame reaches OpenRouter, and nothing else'.",
+  "LL4": "met for who: the line above the box names OpenRouter and the provider of the chosen model, and changes with the model (test). Not yet said: how long they keep a question (AM1).",
+  "LL5": "met: answers are text nodes, no link, picture, markup or request (test); talk.mjs treats a tool call as a wish that the page checks against its own list, and a test uses a model that obeys every order it reads.",
+  "LL7": "met: the limit and end are read from OpenRouter's /key for the key itself (openrouter.mjs line 86-89, panel.mjs line 31), not from the person; a key with no limit or no end is dropped and the person told (test).",
+  "fallback": "met: every request sends provider.only = [that provider] and data_collection 'deny', so OpenRouter cannot route to another provider; a provider that cannot meet 'deny' makes the request fail rather than move.",
+  "sign-in": "met: PKCE with S256 and a fresh state; the verifier stays in memory; back.mjs takes the code and state, replaces the address at once (history.replaceState), passes them inside the origin only, and the code is taken only with the open state and once; no referrer on either page.",
+  "key in errors": "met: the key is checked for printable characters before it reaches a header, and every server message is cut to 300 characters with the key replaced (clean()); test 'the key is in none of it'.",
+  "long or cut answers": "met: maxTokens 1200; finish 'length' ends with a plain note; tool results cut with a marked end; a cost cap of $0.10 per question; repeated calls and too many rounds end the question.",
+  "context": "met: what goes out is the rules, the page's path and language, the last four questions and answers of this tab, and the question; shown under 'What goes out'; nothing else of the person or the site.",
+  "extra tests": "met: script off and a sandboxed frame made by Send draw nothing (test at line 65); the frame guard of LL1 stays."
+ },
+ "conditions": {
+  "AM1": "Before anyone but Dinis: the line above the box also says how long OpenRouter and the chosen provider may keep a question, from their own published policies with the date read (or that we asked them not to keep it, data_collection 'deny', and what that means); /about/privacy/ says the same.",
+  "AM2": "Each change of the model list is a release: the provider of each model is checked to accept data_collection 'deny', and the list's words name the right company."
+ }
+}
