@@ -1,5 +1,7 @@
 # cl-2.router@dinis: restart (top block)
 
+**Added 30 Dec 00:01Z:** at every EVEN hour's :09 run (first 02:09 UTC 30 Dec) wake cl-2.rm.conductor and cl-2.skills.conductor (sessions and lines in state.json `two_hour_wakes_even`); skip one that is still working. cl-2.send.conductor stays on the odd hours.
+
 **State (2026-12-23T14:11Z):** gen 1, session_01Kw9UwFDFkdcRGthqykxY7H, parent b.maestro gen 14 (session_01Kw9UwFF68a65ZgYuy11P3x). Hourly wake at minute 9 (trig_016aetwjEjN4Z7Zvmm8fdA51, not mine). Current lane: role.md, later paragraphs replace earlier ones. Send conductor at odd-hour wakes (next 15:09); AWS PR check 10:09, 14:09, 18:09; b.maestro ping about 16:09; feedback.b daily at 10:09 (next 24 Dec). What I have seen is in state.json; one line per wake in now.md. After a compaction: read CLAUDE.md, role.md, state.json, then carry on. I create no schedules.
 
 ---

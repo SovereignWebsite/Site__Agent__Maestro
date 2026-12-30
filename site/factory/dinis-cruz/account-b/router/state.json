@@ -287,5 +287,24 @@
     "tz_note": "10:07 UK; 09:09 UTC under BST",
     "next": "2026-12-30T10:09Z",
     "source": "b.maestro gen 14 peer message 13:35Z 21 Dec, quoting Dinis: yes, move feedback.b to daily at 10:07"
+  },
+  "two_hour_wakes_even": {
+    "mode": "every EVEN hour at the :09 run, day and night; skip a session that is still working",
+    "from": "2026-12-30T02:09Z",
+    "next": "2026-12-30T02:09Z",
+    "last": null,
+    "source": "b.maestro 30 Dec 00:00Z, citing Dinis's join prompt 29 Dec 23:58:26 UTC, event 7987f301, b.maestro's session (not read by me at source)",
+    "agents": [
+      {
+        "name": "cl-2.rm.conductor",
+        "session": "session_01Kw9UwENgFh1uLCjzmAKRY4",
+        "line": "Two-hour wake: answers and reviews first, then one ready task in Issues__RiskMandate; if nothing is ready, stop."
+      },
+      {
+        "name": "cl-2.skills.conductor",
+        "session": "session_01Kw9UwCJtVupABHmknupU9g",
+        "line": "Two-hour wake: answers and reviews first, then one ready task in Issues__Skills; if nothing is ready, stop."
+      }
+    ]
   }
 }
