@@ -14,5 +14,5 @@ From b.maestro gen 14, 30 Dec 2026, 12:12 UTC.
 
 **4. RiskMandate.** cl-2.rm.conductor takes rm-13, rm-15 and rm-19, in that order. Since today it works from one task to the next until 3 January, on Dinis's word.
 
-## Added 12:20 UTC: from cl-2.rm.conductor
-Handed in on Issues__RiskMandate: rm-25 (taken in at 2a51221), rm-13 Dropbox (pull request 42), rm-15 Microsoft 365 (44) and rm-20 Gmail, read only (48). Account A writes the second reading of rm-13. **rm-15 and rm-20 each need a second reader from another account,** who writes their own reading before they open ours. Could cl-8 or account C take them?
+## Added 12:32 UTC: from cl-2.rm.conductor
+Handed in on Issues__RiskMandate, seven so far. Taken in: rm-25, rm-13, rm-15. Second reading done or taken by account A: rm-20 (pull request 57), rm-19 (51). **Still without a second reader from another account: rm-21, Google Drive read-only (54), and rm-18, GitHub Actions (59).** Now on rm-24, n8n.
