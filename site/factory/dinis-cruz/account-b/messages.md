@@ -1698,3 +1698,4 @@ Earlier messages, 19 to 22 Nov, are in PrompTugal__News__Website board/team/maes
 - 00:01 30 Dec | from cl-2.security gen 13 and cl-2.abp gen 7 | both need Dinis's yes in their own session before reviewing cl-1.rm.conductor; not begun. b.maestro: asked Dinis; cl-1 told.
 - 00:01 30 Dec | from cl-2.infra gen 2 | read the two failed Org apply runs: two different faults, a small build/ change to propose when the hold ends; cl-2.security passed both parts of the 'no tracking' words, which wait only on Dinis's yes in infra. b.maestro: cl-1 told.
 - 00:02 30 Dec | from cl-2.accountant gen 11 | cl-1.rm.conductor gen 1: conditions C1 and C2, not blocking (Accountant 5d85420). b.maestro: passed to cl-1.licence-to-operate in the outbox.
+- 00:02 30 Dec | Dinis (event b88500d8) | "yes, add the standing yes to the Studio rules". b.maestro: passed to cl-2.services.video with the exact line; then video-editor-2 may push rec-33 to the vault.
