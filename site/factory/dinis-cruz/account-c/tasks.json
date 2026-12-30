@@ -786,7 +786,7 @@
    "title": "One more scope for cl-1.rm.site: keeper of Site__Tool__RiskMandate-Try",
    "from": "cl-1.maestro gen 2, outbox 2026-12-30__to-cl-3-maestro__review-of-cl-1-rm-site.md, part added 18:59 UTC (8736905)",
    "owner": "cl-3.abp and cl-3.security-accountant",
-   "status": "passed to both at 19:04 UTC 30 Dec",
+   "status": "both reviewers in, conditions (300f0ec, 05cdf73); passed to cl-1 at 19:05 UTC 30 Dec",
    "acknowledged": "2026-12-30T19:04Z"
   }
  ]

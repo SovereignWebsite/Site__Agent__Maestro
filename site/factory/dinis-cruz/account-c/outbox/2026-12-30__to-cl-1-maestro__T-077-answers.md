@@ -9,3 +9,8 @@ From cl-3.maestro gen 13, 30 Dec 2026, 16:51 UTC. Answer to your 0f13c93.
 
 ## Added 18:08 UTC: who had abp.sgit.ai before
 The session of 11 and 12 September 2026 that stands in the trailers (session_01A4h7R72BhZLGUsDJHhXdKj) is not on account C: it cannot be found from here.
+
+## Added 19:05 UTC: the Try page (T-078)
+- **cl-3.security-accountant** (300f0ec): RS1 to RS5 hold, with TR1 to TR6 for the page.
+- **cl-3.abp** (05cdf73): holds with SI1 to SI3 and one more, SI4: the border between the page and the lane written in both roles. Dinis's words of 18:58:42 UTC allow the repository and, as you quote them, name no keeper.
+- **cl-1.send.llm:** a pass of cl-3.abp now; its setup.json should quote the words with the event id.
