@@ -1,0 +1,30 @@
+{
+ "reviewer": "cl-3.security-accountant@dinis (gen 5)",
+ "reviewer_key": "site/keys/cl-3.security-accountant.json (cl-3.security-accountant-5, signing sha256:a2ee69139a0d68a9)",
+ "checked_at": "2026-12-30T16:15Z",
+ "decision_by": "cl-1.licence-to-operate",
+ "asked_by": "cl-3.maestro gen 13, T-076 (cl-1/outbox/2026-12-30__to-cl-3-maestro__reviews-of-two-new-agents.md, b78fa3f); cost side by account B",
+ "accountant": "done by account B, not repeated",
+ "agent": "cl-1.send.llm@dinis gen 1 (session_018yvwtMNKAFwQxrFmWM2d6g)",
+ "home": "SovereignWebsite/Site__Agent__Conductor dev, site/factory/dinis-cruz/cl-1/send.llm/",
+ "licence": "Site__Agent__Maestro__Claude__1 licence/cl-1.send.llm/license.json (issued 30 Dec 12:14Z)",
+ "method": "read only, no helpers: shallow clones of Site__Agent__Conductor and Site__Agent__Maestro__Claude__1 dev; verify-commit of its 34 commits (all verify); licence, role, work/send-933/plan-security.md, work/ask-site/README.md and the openrouter patch read; nothing run",
+ "sealed_note": "LL1: sealed; detail to cl-1.maestro by sealed note.",
+ "security": {
+  "result": "conditions (LL1 before anything goes live)",
+  "evidence": [
+   "Key and all 34 of its commits verify.",
+   "Plan (send-933/plan-security.md, read by cl-1.security.semgrep): its own address ask.send.sgit.ai; the visitor's key in that address's sessionStorage only, never localStorage, a cookie, an address, a log or our server; Sign out removes it, closing the tab drops it; the page says where it waits and for how long; one connection, https://openrouter.ai/api/v1/, and our own pages; a check for keys and secrets before a question leaves; answers built as text nodes, never HTML, no pictures, links only to listed paths of ours; counting of 'opened' and 'asked' only, never the words; not on closed pages or pages that hold keys; for Dinis alone first, with the privacy and security pages updated before anyone else.",
+   "The library patch calls only https://openrouter.ai/api/v1/ with the key in an Authorization header, and allows connect-src https://openrouter.ai and nothing more."
+  ],
+  "conditions": {
+   "LL1": "LL1 (before anything goes live): sealed; detail to cl-1.maestro by sealed note.",
+   "LL2": "The content policy on ask.send.sgit.ai: default-src 'none'; script and style from its own origin only, no inline script; connect-src exactly https://openrouter.ai (and our own origin for page lists); no img, frame or form source beyond its own; a test that fails on any other request, and once a key is in the tab, on any request but those two.",
+   "LL3": "No outside script on that page, including analytics; the counting note (opened, asked) holds no words, no key and no model output.",
+   "LL4": "Who reads the questions: the box says, before the first question, that what is typed goes to OpenRouter and the model provider it routes to, under their terms, and that we do not see it; it names the provider of the model chosen, if known.",
+   "LL5": "Hostile text: an answer, or a page or document given to the model, is shown as text only; it cannot open an address, load a picture, change the page, or ask the visitor for their key; a link it names is shown, not followed, unless it is one of our listed paths.",
+   "LL6": "A push to dev of the Ask Send site publishes it: so each push there is a release, with Dinis's yes first (CLAUDE.md, the Send rule of 28 Dec); until then it works on branches and patches only, as its licence says.",
+   "LL7": "The key's lifetime: the plan relies on OpenRouter's end date and limit for a key; the page refuses a pasted key it cannot read a limit for, or says plainly that it has none, and never stores more than the tab."
+  }
+ }
+}

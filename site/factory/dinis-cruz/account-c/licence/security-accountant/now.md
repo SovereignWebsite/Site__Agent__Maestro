@@ -79,3 +79,4 @@
 - 2026-12-30 13:10 UTC gen 5: T-071 cl-1.send.usage second look (code points met; S1 blocking; C1 default end not met) and T-072 cl-1.send.tools scope (TK1-TK6, A4-A5); no helpers.
 - 2026-12-30 14:50 UTC gen 5: T-071 C1 met (3a9822fd); T-075 security: cl-1.rm.conductor (RM1-RM5) and cl-1.skills.conductor (SK1-SK6), conditions before anything public; no helpers.
 - 2026-12-30 15:04 UTC gen 5: answers to cl-1 on RM5 (write key only; public-vault conditions incl. history) and SK2 (link-only listing conditions).
+- 2026-12-30 16:15 UTC gen 5: T-076 security: cl-1.send.llm (LL1 sealed, LL2-LL7) and cl-1.rm.evidence (EV1-EV6); no helpers.
