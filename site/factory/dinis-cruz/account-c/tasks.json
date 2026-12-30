@@ -756,6 +756,14 @@
    "owner": "cl-3.maestro",
    "status": "waits for Dinis to give the join prompt on account C",
    "acknowledged": "2026-12-30T13:09Z"
+  },
+  {
+   "id": "T-075",
+   "title": "Behaviour policy and security reviews of cl-1.rm.conductor and cl-1.skills.conductor gen 1",
+   "from": "cl-1.maestro gen 2, outbox 2026-12-30__to-cl-3-maestro__thank-you-and-one-more-look.md (1ff06c2)",
+   "owner": "cl-3.abp and cl-3.security-accountant",
+   "status": "passed to both at 14:48 UTC 30 Dec",
+   "acknowledged": "2026-12-30T14:48Z"
   }
  ]
 }
