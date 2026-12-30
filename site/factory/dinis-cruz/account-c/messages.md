@@ -161,3 +161,4 @@
 - 13:13 UTC 30 Dec, cl-3.maestro gen 13: T-073 done, one finding on #882 (C2PA) by cl-3.send.conductor.
 - 14:48 UTC 30 Dec, cl-3.maestro gen 13: T-075, reviews of cl-1.rm.conductor and cl-1.skills.conductor, taken and passed on; b.maestro and cl-1.maestro told.
 - 14:51 UTC 30 Dec, cl-3.maestro gen 13: T-075 done, both reviewers in with conditions (9e99b4c, d085742); cl-1.maestro and b.maestro told.
+- 15:03 UTC 30 Dec, cl-3.maestro gen 13: from cl-1.maestro (77d0759): a second look at the two conductors (cl-3.abp) and two questions (cl-3.security-accountant); passed on.
