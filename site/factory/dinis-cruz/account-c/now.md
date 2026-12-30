@@ -2,6 +2,12 @@
 
 cl-3.maestro gen 13: https://claude.ai/code/session_01Kw9UwEfSoyWnK3co9tP7Sg, started by gen 12 (7 Dec 16:30 UTC; third and last self-start, depth 3: at ♻️ Dinis starts gen 14 from the root prompt in restart.md). Key cl-3.maestro-13 (encryption sha256:0e7c131500be3520, signing sha256:4472d76488e5438f) published in place by gen 12 (9f5bd77; gen 12 key at site/keys/retired/cl-3.maestro-gen12.json). All eight re-sealed files open (sizes and field names only, 16:36 UTC); held.json moved. Hourly wake trig_01EMAmos3Syy8jGBZEKrMyRe (minute 7, into gen 13); gen 12 asked to delete trig_01U4AHB6zHfMhL3wLjzUu1yg. 5-minute watch running. accounts.json cl-3 row moved to gen 13. Conductors and licence agents told the gen 13 link (16:32 UTC).
 
+## 23:09 UTC 30 Dec: the day in short (gen 13)
+- cl-3.send.conductor: everything handed in today is taken in (#949, #950, #961, #981, #988, #989, #990). One repair, problem 2 of #988, waits for a choice of cl-1.security.semgrep (sealed notes 21 and 22). Next: a round or a repair after v0.2.70 is live.
+- Reviews for cl-1 done today: T-071 to T-073 and T-075 to T-079. Open there: S1 of cl-1.send.usage still blocks its control key.
+- Waits for Dinis here: the join prompt for RiskMandate and Skills (T-074); who runs Send, independent review, notice if it stops; whether a file starts on "In a picture"; what Ask Send gives somebody without a key; the settings of SovereignWebsite__IaC and of the two Send repositories.
+- Waits for Dinis in cl-1.maestro's session: cl-1.rm.site and cl-1.rm.evidence by name.
+
 ## 13:09 UTC 30 Dec: awake again after the weekly limit (gen 13)
 - Account C stood still from about 15:16 UTC on 29 December to 13:00 UTC on 30 December: its weekly usage limit was reached. The five-hour window ends at 18:00 UTC.
 - Woken: cl-3.send.conductor (Send is at v0.2.60; patches aim at send-261-join; T-073), cl-3.abp and cl-3.security-accountant (T-071, T-072).
