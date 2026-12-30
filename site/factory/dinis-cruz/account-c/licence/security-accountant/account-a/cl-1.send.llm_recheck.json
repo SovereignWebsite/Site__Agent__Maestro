@@ -1,0 +1,18 @@
+{
+ "reviewer": "cl-3.security-accountant@dinis (gen 5)",
+ "checked_at": "2026-12-30T16:51Z",
+ "decision_by": "cl-1.licence-to-operate",
+ "asked_by": "cl-3.maestro gen 13, T-077 (cl-1/outbox/2026-12-30__to-cl-3-maestro__review-of-cl-1-rm-site.md, 0f13c93)",
+ "agent": "cl-1.send.llm@dinis gen 1",
+ "of": "cl-1.send.llm.json (b1b11a70)",
+ "read": "Site__Agent__Conductor 185ad61, send.llm/work/ask-site/0001-ask-site.patch applied in a scratch folder: site/index.html, site/ask.mjs, tests/test_ask.mjs, .github/workflows/deploy-pages.yml; tests not run here",
+ "result": "LL1 met; LL2 and LL3 met for this empty page; LL4, LL5 and LL7 carried to the step with a model; LL6 met in the workflow",
+ "points": {
+  "LL1": "met: the page refuses by default. Its body is empty and it shows nothing until a channel arrives, so with script off, before the script runs, or in a sandbox without scripts there is nothing to press. It accepts a channel only from exactly https://send.sgit.ai, from its parent, with one port, and only when parent === top and every listed ancestor origin is Send (ask.mjs alone()). Two frames deep, or Send inside a foreign page, fails parent === top in every browser, including those without ancestorOrigins. The tests frame it from distinct origins (Send, another site, a look-alike name, a sibling frame, Send inside another site, a browser without ancestorOrigins), and each guard has a test that fails when the guard is removed.",
+  "LL1 to keep": "when the step with a model adds key entry and sending, every handler is created only after the channel is taken and checks alone() again at each press; add a test with script off and one inside a sandboxed frame made by Send.",
+  "LL2": "met for now: default-src 'none', script and style from itself only, trusted-types none, no connection at all; the step with a model adds connect-src https://openrouter.ai and nothing else, with the request test extended.",
+  "LL3": "met: no outside script, no counting on this page.",
+  "LL6": "met: deploy only on push to dev and after the gate passes; actions pinned by SHA; each push to dev is a release with Dinis's yes first.",
+  "LL4, LL5, LL7": "carried: they apply when the model step is built."
+ }
+}

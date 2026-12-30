@@ -25,5 +25,9 @@
    "EV5": "Names: the public vault's <person>/ folders use made-up personas, or a real person only with consent on record; never a name from the lane.",
    "EV6": "The page that writes to the lane is read by cl-1.security.semgrep before it goes live (as its licence says), and its own address keeps no counting and no outside script."
   }
+ },
+ "answers_30_dec": {
+  "EV4 exception": "acceptable, narrowly: cl-1.maestro and cl-1.licence-to-operate may read one event, by its id, with get_event only (never list_events or the events around it), when the agent has named that event as a decision of Dinis; they use only the decision's words, say in their own record that they read it, and never pass anything else they saw.",
+  "EV1 as stated": "met: three keys, all of its own lane (list, add token handed to Dinis in his set-up picture, and the lane vault's own key for setting the token and deleting for good); none opens or writes the public vault; recorded in its licence."
  }
 }

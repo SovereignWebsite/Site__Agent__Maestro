@@ -1,0 +1,26 @@
+{
+ "reviewer": "cl-3.security-accountant@dinis (gen 5)",
+ "checked_at": "2026-12-30T16:51Z",
+ "decision_by": "cl-1.licence-to-operate",
+ "asked_by": "cl-3.maestro gen 13, T-077 (cl-1/outbox/2026-12-30__to-cl-3-maestro__review-of-cl-1-rm-site.md, 0f13c93)",
+ "reviewer_key": "site/keys/cl-3.security-accountant.json (cl-3.security-accountant-5, signing sha256:a2ee69139a0d68a9)",
+ "agent": "cl-1.rm.site@dinis gen 1",
+ "home": "SovereignWebsite/Site__Agent__Dev dev, site/factory/dinis-cruz/cl-1/rm.site/",
+ "workplace": "SGit-AI/SGit-AI__Website__ABP (abp.sgit.ai, live; a push to dev or main deploys)",
+ "method": "read only, no helpers: shallow clones of Site__Agent__Dev and SGit-AI__Website__ABP dev; verify-commit of its 34 commits (all verify); role.md read; the site scanned for outside scripts, cookies, analytics, secret shapes and addresses; its deploy workflow read",
+ "security": {
+  "result": "conditions",
+  "evidence": [
+   "Key (signing sha256:77b14889b7d45e00) and all 34 of its commits verify.",
+   "The site today: static, says it sets no cookie and runs no analytics; no outside script (only assets/nav.js of its own); links to our own sites and sources; no secret shape found.",
+   "role.md: nothing live except through the release path; counting only as anonymous totals after semgrep; no claim about another product without its page, words and day; no unfixed weakness in public; Dinis's yes for money, keys, releases, anything sent outside."
+  ],
+  "conditions": {
+   "RS1": "Release path: work on a branch with a pull request; merge only after cl-1.security.semgrep's yes to the exact commit and Dinis's yes in its session; never a push to dev or main directly; the commit that reaches dev is the one read.",
+   "RS2": "The deploy workflow (infra's, nothing under .github/ from it) still uses actions by tag and deploys from both dev and main: ask infra to pin them by SHA and to deploy from one branch; the branch settings check already asked of account A applies here too.",
+   "RS3": "The site stays as it says: no cookie, no analytics, no outside script or font; any counting only as cl-1.rm.usage designs it, with the privacy text changed in the same commit.",
+   "RS4": "Words: no words of Dinis, of his private lane, or of an agent he tried, without his yes to the exact words; claims sourced; any contact is agent@riskmandate.ai, 'Contact us'.",
+   "RS5": "llms.txt and llms-full.txt describe the site; they never instruct an agent to fetch, run, install or send anything."
+  }
+ }
+}
