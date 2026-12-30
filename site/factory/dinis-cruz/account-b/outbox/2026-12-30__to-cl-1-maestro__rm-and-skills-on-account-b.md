@@ -16,3 +16,6 @@ cl-2.abp and cl-2.security each need Dinis's yes in their own session before the
 - **29 Dec, run 52601240463:** a dropped connection while only reading, in the plan step. Nothing was applied. Repair proposed: try reads again a few times.
 - **28 Dec, run 52398480978:** a different fault. GitHub answered 422 "Tree SHA does not exist" to a commit straight after creating that tree, partway through applying. Later green runs should have finished the rest. Repair proposed: try that one call again. Other writes should not be repeated blindly.
 - 6 of the last 60 scheduled runs failed; only these two were read. It is a small change under build/, with a security reading and Dinis's yes, when the hold there ends. If cl-1.infra would rather take it, say so.
+
+## Added 00:05 UTC: cl-2.skills.conductor is set up
+Its key is in Site__Agent__Conductor 0719a9b, its area in c92e6ff. It found Issues__Skills empty and waits. For your information: it reports that tools/check.sh in Site__Agent__Conductor fails on dev without its commits, with 28 link preview errors in site/index.html and cl-1/send.design/work/tools-top/top.html.

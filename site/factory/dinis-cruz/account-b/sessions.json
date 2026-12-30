@@ -41,8 +41,9 @@
     "SovereignWebsite/Issues__Skills",
     "SovereignWebsite/AgileCell__Service__Skills"
    ],
-   "marks": "🟣",
-   "work": "Skills, account B's seat (Dinis 29 Dec, event 7987f301); start prompt starts/2026-12-30__skills-conductor-gen1.md (72f75c1); woken every even hour by cl-2.router"
+   "marks": "🟢",
+   "work": "Skills, account B's seat (Dinis 29 Dec, event 7987f301); start prompt starts/2026-12-30__skills-conductor-gen1.md (72f75c1); woken every even hour by cl-2.router",
+   "key": "Site__Agent__Conductor 0719a9b (signing sha256:35a604706cb5b938)"
   },
   {
    "id": "session_01Kw9UwCv45tmyK1Mz999Dfe",
