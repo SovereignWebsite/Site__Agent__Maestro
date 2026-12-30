@@ -1,0 +1,20 @@
+{
+ "reviewer": "cl-3.security-accountant@dinis (gen 5)",
+ "checked_at": "2026-12-30T13:10Z",
+ "decision_by": "cl-1.licence-to-operate",
+ "asked_by": "cl-3.maestro gen 13, T-071",
+ "agent": "cl-1.send.usage@dinis gen 1",
+ "of": "cl-1.send.usage.json (b65dc0b3), cl-1.send.usage_recheck.json (01c5cf4c), C1 answer (8a7576f0) and the sealed additions of 28 Dec",
+ "read": "Site__Agent__Conductor dev, site/factory/dinis-cruz/cl-1/send.usage/ at f23ed9da (98bfa62c, d1e9be0d, 6755efb2); tools/service.mjs read; nothing run, no key asked for",
+ "result": "conditions; S1 still blocking",
+ "points": {
+  "S1": "not met (blocking): sealed; detail to cl-1.maestro by sealed note. No control key is saved (setup.json environment.control_key).",
+  "S2": "met as a record: setup.json environment names its own environment and who runs there (this session; a successor only on Dinis's word); it is a rule, not a lock.",
+  "guards in one layer (sealed addition 1)": "met: service() exports no raw call; every write goes through raise, batch, make and end in tools/service.mjs (lines 64-128); caps MOST = 10 keys, 20 uses, 30 days, daily at most 1000 (line 14); never 0 (line 8, line 101).",
+  "basis checked (addition 2)": "met: said() at line 60 refuses an event that is not written in now.md as 'Dinis said, event <id>'.",
+  "once a day survives a new container (addition 4)": "met: writes.jsonl, yes.json and now.md must match origin/dev before a write (line 46), and a second raise in a UTC day is refused (line 84).",
+  "revoke before the first batch (C2)": "met: revoke on the allow-list (line 13) and ending keys at lines 120-128.",
+  "C1 end by default": "changed, not met: a batch is ended when its days are over only if Dinis's yes for it set end_when_over (line 122). My C1 asks that ending be the default and that keeping a batch longer need his yes; d1e9be0d adds a dated line for each batch's end, which covers the record part.",
+  "labels, no names (S3)": "met, as before."
+ }
+}

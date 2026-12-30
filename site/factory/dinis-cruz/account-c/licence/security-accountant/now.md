@@ -76,3 +76,4 @@
 - 2026-12-28 15:05 UTC gen 5: T-069 cl-1.send.skill gen 1: security and accountant conditions (Pages workflow K1, strangers K2, lock/open K3).
 - 2026-12-28 15:09 UTC gen 5: cl-1.send.usage C1 answer: holds with the end date made real (default revoke at day 30, end date committed, wake if absent, truthful wording); caps 10 keys/20 uses/30 days in service.mjs accepted.
 - 2026-12-29 13:36 UTC gen 5: T-070 cl-1.send.tools gen 1: security and accountant conditions (T1-T6, A1-A3); no helpers.
+- 2026-12-30 13:10 UTC gen 5: T-071 cl-1.send.usage second look (code points met; S1 blocking; C1 default end not met) and T-072 cl-1.send.tools scope (TK1-TK6, A4-A5); no helpers.
