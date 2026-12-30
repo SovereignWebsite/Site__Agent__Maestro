@@ -1734,3 +1734,4 @@ Earlier messages, 19 to 22 Nov, are in PrompTugal__News__Website board/team/maes
 - 15:10 30 Dec | from cl-2.accountant gen 11 | cl-1.rm.evidence: pass (Accountant 2f41705). b.maestro: added to the outbox.
 - 15:27 30 Dec | from cl-2.rm.conductor gen 1 | rm-105 and rm-106 taken in; rm-107 (PR 114) and a new front for rm-105 (PR 115) handed in; nothing ready. Open for Dinis: corrections, the three proposals, whether 'Muse' and 'Dot' are the two meant in rm-106.
 - 15:27 30 Dec | from cl-2.rm.conductor gen 1 | advice on an evidence vault: none on account B now, runs go in account A's. b.maestro: agreed; cl-1 told in the outbox.
+- 16:16 30 Dec | from cl-2.rm.conductor gen 1 | rm-107 and rm-105's front taken in; first reading of Gmail in ChatGPT handed in (PR 121), needs a second reader on ChatGPT; asks Dinis for one look in his own ChatGPT.
