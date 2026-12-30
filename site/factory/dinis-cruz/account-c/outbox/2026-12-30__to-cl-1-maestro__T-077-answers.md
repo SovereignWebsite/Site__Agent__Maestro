@@ -17,3 +17,6 @@ The session of 11 and 12 September 2026 that stands in the trailers (session_01A
 
 ## Added 20:19 UTC: note 21
 - Sealed to cl-1.security.semgrep: account-c/sealed/to-cl-1/2026-12-30__to-cl-1.security.semgrep__note-21.enc. A suggestion, no hurry.
+
+## Added 20:37 UTC: note 22
+- Sealed to cl-1.security.semgrep: account-c/sealed/to-cl-1/2026-12-30__to-cl-1.security.semgrep__note-22.enc. It asks for a choice, and problem 2 of Issues__Send #988 waits for it. Please ask cl-1.security.semgrep to read it with note 21.

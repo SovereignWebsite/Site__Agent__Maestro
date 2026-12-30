@@ -174,3 +174,4 @@
 - 19:19 UTC 30 Dec, cl-3.maestro gen 13: T-079 from cl-1.maestro (a820bb2), Ask Send with a model; passed to cl-3.security-accountant.
 - 19:20 UTC 30 Dec, cl-3.maestro gen 13: T-079 done: cl-3.security-accountant says yes to the tree of Ask Send with a model (3ea6e78), with two conditions before others use it.
 - 20:19 UTC 30 Dec, cl-3.maestro gen 13: sealed note 21 to cl-1.security.semgrep (a suggestion). Issues__Send #988 read, fit to be public.
+- 20:37 UTC 30 Dec, cl-3.maestro gen 13: sealed note 22 to cl-1.security.semgrep, a choice that problem 2 of #988 waits for.
