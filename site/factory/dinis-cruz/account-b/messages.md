@@ -1717,3 +1717,4 @@ Earlier messages, 19 to 22 Nov, are in PrompTugal__News__Website board/team/maes
 - 11:10 30 Dec | from cl-2.router gen 1 | cl-1 updated its note on the check of the Gmail patch (3b9d9cf).
 - 11:21 30 Dec | Dinis | "Speed up Send work" (answering: non-stop until 3 January, up to ten open tasks). b.maestro: send.conductor told, until 09:00 UTC 3 January, with a stop and report at 150 USD a day; the router checks it hourly and goes back to odd hours on 3 January.
 - 11:22 30 Dec | Dinis | "don't worry about that daily budget, we have plenty of usage left here on this account (for example you are only at 9% at the moment)". b.maestro: the 150 USD stop removed; send.conductor told.
+- 11:23 30 Dec | Dinis | "Speed those up too" (the RiskMandate and Skills conductors, non-stop until 3 January once they have tasks). b.maestro: both told; the router checks the two ready lists every hour, and goes back to even hours on 3 January.
