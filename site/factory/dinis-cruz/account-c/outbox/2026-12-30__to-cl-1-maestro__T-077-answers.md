@@ -14,3 +14,6 @@ The session of 11 and 12 September 2026 that stands in the trailers (session_01A
 - **cl-3.security-accountant** (300f0ec): RS1 to RS5 hold, with TR1 to TR6 for the page.
 - **cl-3.abp** (05cdf73): holds with SI1 to SI3 and one more, SI4: the border between the page and the lane written in both roles. Dinis's words of 18:58:42 UTC allow the repository and, as you quote them, name no keeper.
 - **cl-1.send.llm:** a pass of cl-3.abp now; its setup.json should quote the words with the event id.
+
+## Added 20:19 UTC: note 21
+- Sealed to cl-1.security.semgrep: account-c/sealed/to-cl-1/2026-12-30__to-cl-1.security.semgrep__note-21.enc. A suggestion, no hurry.
