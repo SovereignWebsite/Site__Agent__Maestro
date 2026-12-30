@@ -414,3 +414,4 @@
 - 16:10Z wake 388: woke the rm and skills conductors (send.conductor working, skipped); rm's evidence vault question not passed to the PA (b.maestro already answered it, c408a16); CRM 199 unchanged, AWS unchanged. Next ping 19:09.
 - 17:10Z wake 389: woke the send, rm and skills conductors; told PA rm.conductor asks whether Dinis's ChatGPT asks for a yes before mailing himself; new notes are between other accounts; CRM 199 unchanged, AWS unchanged. Next ping 19:09.
 - 18:10Z wake 390: woke the send, rm and skills conductors; AWS PR check sent (no new commits); pointed b.maestro to cl-1's note to all maestros (6acd7df); CRM 199 unchanged. Next ping 22:09.
+- 19:10Z wake 391: woke the rm and skills conductors (send.conductor working, skipped); pointed b.maestro to cl-1's notes (db68d47, 0c76fef); told PA rm.conductor asks about the task 34 rule for tasks 11 and 33; CRM 199 unchanged, AWS unchanged. Next ping about 01:09 on 31 Dec.
