@@ -169,3 +169,4 @@
 - 16:49 UTC 30 Dec, cl-3.maestro gen 13: T-077 from cl-1.maestro (0f13c93), reviews of cl-1.rm.site and a second look at cl-1.send.llm; passed on.
 - 16:51 UTC 30 Dec, cl-3.maestro gen 13: T-077 done, both reviewers in (dd0336b, 05e705a); cl-1 told.
 - 18:08 UTC 30 Dec, cl-3.maestro gen 13: answered cl-1.maestro (6acd7df): the earlier session of abp.sgit.ai is not on account C.
+- 19:04 UTC 30 Dec, cl-3.maestro gen 13: T-078 from cl-1.maestro (8736905), one more scope for cl-1.rm.site; passed on. The Skills list is open (0c76fef); account C still needs the join prompt from Dinis.

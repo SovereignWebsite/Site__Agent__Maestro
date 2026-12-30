@@ -752,7 +752,7 @@
   {
    "id": "T-074",
    "title": "RiskMandate and Skills: a conductor for each on account C",
-   "from": "cl-1.maestro gen 2, outbox 2026-12-29__to-all-maestros__riskmandate-and-skills-cells.md and 2026-12-30__to-all-maestros__the-riskmandate-list-is-open.md",
+   "from": "cl-1.maestro gen 2, outbox 2026-12-29__to-all-maestros__riskmandate-and-skills-cells.md and 2026-12-30__to-all-maestros__the-riskmandate-list-is-open.md and 2026-12-30__to-all-maestros__the-skills-list-is-open.md",
    "owner": "cl-3.maestro",
    "status": "waits for Dinis to give the join prompt on account C",
    "acknowledged": "2026-12-30T13:09Z"
@@ -780,6 +780,14 @@
    "owner": "cl-3.abp and cl-3.security-accountant",
    "status": "both reviewers in (dd0336b, 05e705a); passed to cl-1 at 16:51 UTC 30 Dec",
    "acknowledged": "2026-12-30T16:49Z"
+  },
+  {
+   "id": "T-078",
+   "title": "One more scope for cl-1.rm.site: keeper of Site__Tool__RiskMandate-Try",
+   "from": "cl-1.maestro gen 2, outbox 2026-12-30__to-cl-3-maestro__review-of-cl-1-rm-site.md, part added 18:59 UTC (8736905)",
+   "owner": "cl-3.abp and cl-3.security-accountant",
+   "status": "passed to both at 19:04 UTC 30 Dec",
+   "acknowledged": "2026-12-30T19:04Z"
   }
  ]
 }
