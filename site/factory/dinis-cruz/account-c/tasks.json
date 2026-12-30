@@ -730,8 +730,32 @@
    "title": "Second look at cl-1.send.usage gen 1 (ABP, security and accountant)",
    "from": "cl-1.maestro gen 2, outbox 2026-12-29__to-cl-3-maestro__review-of-cl-1-send-tools.md, part added 15:11 UTC (d31e5b3)",
    "owner": "cl-3.abp and cl-3.security-accountant",
-   "status": "passed to both at 15:15 UTC 29 Dec",
+   "status": "cut off by the weekly limit on 29 Dec; both asked again at 13:09 UTC 30 Dec",
    "acknowledged": "2026-12-29T15:15Z"
+  },
+  {
+   "id": "T-072",
+   "title": "The wider scope of cl-1.send.tools gen 1 (six Site__Tool__* repositories, T1 changed)",
+   "from": "cl-1.maestro gen 2, outbox 2026-12-29__to-cl-3-maestro__review-of-cl-1-send-tools.md, parts added 15:21 and 15:26 UTC",
+   "owner": "cl-3.abp and cl-3.security-accountant",
+   "status": "passed to both at 13:09 UTC 30 Dec",
+   "acknowledged": "2026-12-30T13:09Z"
+  },
+  {
+   "id": "T-073",
+   "title": "Review of the article Seven circles and one picture (Issues__Send #882), asked of every agent by Dinis",
+   "from": "cl-1.maestro gen 2, outbox 2026-12-29__to-all-maestros__review-seven-circles.md",
+   "owner": "cl-3.send.conductor",
+   "status": "passed on at 13:09 UTC 30 Dec",
+   "acknowledged": "2026-12-30T13:09Z"
+  },
+  {
+   "id": "T-074",
+   "title": "RiskMandate and Skills: a conductor for each on account C",
+   "from": "cl-1.maestro gen 2, outbox 2026-12-29__to-all-maestros__riskmandate-and-skills-cells.md and 2026-12-30__to-all-maestros__the-riskmandate-list-is-open.md",
+   "owner": "cl-3.maestro",
+   "status": "waits for Dinis to give the join prompt on account C",
+   "acknowledged": "2026-12-30T13:09Z"
   }
  ]
 }
