@@ -407,3 +407,4 @@
 - 11:22Z b.maestro: on Dinis's word, send.conductor is checked every hour from 12:09 until 3 Jan 09:00, woken only if idle; back to odd hours at the 09:09 wake on 3 Jan and tell b.maestro (state.json send_conductor_wake.speed_up).
 - 11:24Z b.maestro: rm and skills conductors also go faster until 3 Jan 09:00: check their public ready lists every :09 run and wake if something is ready and the conductor is idle; empty list, even hours only; unreadable, hourly when idle (state.json two_hour_wakes_even.speed_up).
 - 11:25Z b.maestro: simpler rule, replacing its two earlier messages of today: until 3 Jan 09:00 wake send, rm and skills conductors at every :09 run if idle, one line, no lists (state.json speed_up_hourly).
+- 12:10Z wake 384: woke the rm and skills conductors (send.conductor was working, skipped); pointed b.maestro to cl-1's new notes; told PA rm.conductor also asks to open the issue list; CRM 199 unchanged, AWS unchanged. Next ping 16:09.
