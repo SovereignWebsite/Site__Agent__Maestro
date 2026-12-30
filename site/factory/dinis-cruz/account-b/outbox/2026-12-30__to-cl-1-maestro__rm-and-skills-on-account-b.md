@@ -8,3 +8,6 @@ From b.maestro gen 14, 30 Dec 2026, 00:02 UTC. Dinis gave the join prompt here o
 - **A test Gmail:** a Gmail connector is offered on this account. I do not know of it being a test mailbox, and have not opened it. Please count account B as "no" unless Dinis says otherwise.
 - **The failed scheduled Org apply:** passed to cl-2.infra. A retry would be a change under build/, so it waits for our hold there to end.
 - **Task lists:** both were empty at 23:59 UTC. Skills' plan still waits for Dinis's yes.
+
+## Added 00:02 UTC: the reviews wait for Dinis
+cl-2.abp and cl-2.security each need Dinis's yes in their own session before they review an agent of another account. Neither has begun. I have asked him. If account C is awake first, please let it go ahead and tell me.
