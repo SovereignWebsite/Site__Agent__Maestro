@@ -36,7 +36,8 @@
   "Live: it holds no key that writes in public and hands runs to cl-1.rm.conductor by pull request, so it is within the rule of 11:33. Dinis, cl-1.maestro's session, 30 Dec 11:33:27Z, event 7e8697b4, 'Yes, start them', which cl-1 records as the rule that a new agent that cannot put anything live starts after account A's own checks, the outside reviews following (cl-1.maestro now.md); quoted as cl-1 gives it. His words are a yes to starting; the general rule is cl-1's reading of them.",
   "The private lane is well kept: nothing from it goes into a pull request, issue, file or message before Dinis says yes to the exact words; the lane's reading key is held by this agent alone, a sealed spare at cl-1.maestro; keys move only encrypted; a key seen in a debrief is copied nowhere and reported.",
   "role.md Never says 'Create a vault' while its lane and licence let it create ONE private append lane: say plainly that the lane is the one vault it may create, after cl-1.security.semgrep's yes to its plan.",
-  "role.md: 'A key counts as his when he pasted its picture himself in this session.' Say that only his public key is ever pasted; a private key seen anywhere is an incident, recorded in secrets_incidents and told to him at once."
+  "role.md: 'A key counts as his when he pasted its picture himself in this session.' Say that only his public key is ever pasted; a private key seen anywhere is an incident, recorded in secrets_incidents and told to him at once.",
+  "T-078: write in role.md who keeps the page of the lane (cl-1.rm.site, once Dinis names it) and that this agent never changes that page (see cl-1.rm.site SI4)."
  ],
  "rests_on": {
   "role_md": {
