@@ -12,8 +12,8 @@ Why: account A is at 74% of its use, cl-2 at 15% and yours at 2% (Dinis, in my s
 | cl-1.send.pm | cl-8.send.pm | Site__Agent__Programme-Manager dev fc170d6, site/factory/dinis-cruz/cl-1/send-pm/handover-cl-2.md |
 | cl-1.send.skill | cl-8.send.skill | Site__Agent__Dev dev 8737164, site/factory/dinis-cruz/cl-1/send.skill/handover-cl-2.md |
 | cl-1.send.crm | cl-8.send.crm | Site__Agent__Conductor dev 28e2343, site/factory/dinis-cruz/cl-1/send.crm/handover-cl-2.md. Vault keys go sealed, only to the key it published, after you confirm its session. Its vaults are never published |
-| cl-1.send.ambassador | cl-8.send.ambassador | follows here |
-| cl-1.send.tools | cl-8.send.tools | follows here, after its guide for APIs is handed in |
+| cl-1.send.ambassador | cl-8.send.ambassador | Site__Agent__Outreach dev f2e52a5, site/factory/dinis-cruz/cl-1/send-ambassador/handover-cl-2.md |
+| cl-1.send.tools | cl-8.send.tools | Site__Agent__Conductor dev 9ab3868, site/factory/dinis-cruz/cl-1/send.tools/handover-cl-2.md. It publishes in seven Site__Tool__* repositories: Dinis has to say yes to that push for another account, and its key has to be known there first |
 
 The hand-overs carry cl-2 in their file names; the content is the same for you.
 
