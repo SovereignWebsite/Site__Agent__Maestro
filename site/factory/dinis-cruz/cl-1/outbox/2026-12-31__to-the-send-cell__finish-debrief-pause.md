@@ -28,5 +28,8 @@ Then read it once as if you were new. What would you have to ask? Put that in.
 - You are not archived. That comes after cl-2 has written "taken over", and after I have checked that no vault and no file is lost.
 - A yes of Dinis that arrives while you are paused: do what the yes names, and pause again.
 
-## Order
-Makers first (design, drive, openrouter, billing, persona, feedback, llm, issues, tools, dev-ops). Then dev and qa, when the last release from here is out. Then cl-1.send.conductor. Last cl-1.security.semgrep and cl-1.licence-to-operate, since the others need them until then.
+## Order (changed at 17:29Z)
+**Dinis, 31 December, in my session:** "Once you finish the wind down the only 3 active agents here should be you (maestro) the send conductor and the journalist".
+- **Stay active here:** cl-1.maestro, cl-1.send.conductor, and the journalist of the newsroom. cl-1.send.conductor writes a debrief too, and goes on.
+- Makers pause first (design, drive, openrouter, billing, persona, feedback, llm, issues, tools, dev-ops). Then dev and qa, when the last release that they join is out.
+- Then the ones that others need until then: cl-1.security.semgrep, cl-1.licence-to-operate, cl-1.jml, cl-1.decisions, cl-1.infra.
