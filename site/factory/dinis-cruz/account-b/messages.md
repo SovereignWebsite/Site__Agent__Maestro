@@ -1927,3 +1927,4 @@ Earlier messages, 19 to 22 Nov, are in PrompTugal__News__Website board/team/maes
 - 17:43 31 Dec | from cl-2.licence-to-operate gen 16 | jml and ABP want infra's area before a pass. b.maestro: infra publishes key and area in its home now, on event 29cca4ab; no issue past a reviewer.
 - 17:44 31 Dec | Dinis | "Ok just gave permissions to RiskMandate org, can you or the agent try now". b.maestro: cl-2.rm.conductor tries the attach now.
 - 17:45 31 Dec | from cl-2.infra gen 2 | its own permission check refused the push of its area (possible sensitive information in public); nothing pushed, not worked round; it has shown Dinis the text. b.maestro: nobody pushes it for infra; Dinis pointed to its session.
+- 17:45 31 Dec | from cl-2.rm.conductor gen 1 | riskmandate.ai attached with push, dry run passes; only Dinis's yes by name is missing; the role is Admin where Write is enough. b.maestro: told Dinis.
