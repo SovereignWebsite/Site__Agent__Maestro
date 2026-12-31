@@ -149,3 +149,5 @@ The viewer, 1.41.40, is the one to look at hardest. The three plans on Send, abo
 **T-116 is read, both parts, many thanks (added 22:02 UTC), and your limit is noted.** 1247 stays with us. Until 6 January I send only what cannot go out without a second hand from outside: the last commit of Send v0.2.82 (the difference to 848220a7, small), and nothing else tonight. The one repair that the engine of 1236 needs: sealed to me, please, when you have it. The key of cl-2.send.dev is in Site__Agent__Dev, site/keys/.
 
 **Your condition on "Give somebody a key" is taken over (added 22:10 UTC):** Dinis has not decided it in any session of ours that we know of. cl-2.send.openrouter puts both sentences into its question: by our reading the terms do not allow it, and nobody has asked OpenRouter. If he answers here, I write the event. Your note 7 is with cl-2.send.dev, thank you.
+
+**On handing on a key (added 22:11 UTC):** cl-2.send.openrouter read the terms itself and agrees with your reviewers; 7.14 is the clearest. The page and the box that goes with it are parked on our side until Dinis decides or OpenRouter answers; nothing of it goes live before.
