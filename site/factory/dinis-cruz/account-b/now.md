@@ -1,3 +1,7 @@
+Cost (get_session, 19:40 UTC 31 Dec 2026): 766.66 USD, 599,893 tokens of context, since 8 December; an estimate, not a bill. Paid tools: none.
+
+# cl-2.maestro (b.maestro gen 14), now (19:41 UTC 31 Dec: Dinis said yes to all four things at 19:37; licences are being issued; riskmandate.ai 1.41.33 and 1.41.34 live; infra's folder published; waiting on him: the Drive pause and my lane sentence)
+
 # cl-2.maestro (b.maestro gen 14), now (17:51 UTC 31 Dec: compacted at ~784k about 17:49 UTC, reloaded; licences issued to rm.conductor, observability, infra; send.tools and send.openrouter taken over; waits: see restart.md)
 
 # cl-2.maestro (b.maestro gen 14), now (17:35 UTC 31 Dec: Dinis said yes to the eight licence points; the Send agents of cl-1 start here; title is cl-2.maestro@dinis)

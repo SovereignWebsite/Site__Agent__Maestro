@@ -66,7 +66,15 @@
     "wake": "none of its own",
     "paid_tools": "none",
     "quote_rule": "before any paid run: what, how much, who pays, to Dinis in this session; nothing runs without his yes",
-    "cost_line": "now.md, from get_session at each update"
+    "cost_line": "now.md, from get_session at each update",
+    "paid_rule": "any paid or metered service that is present in the session counts as a paid run: quote first, then Dinis's yes in this session",
+    "router_wake": {
+      "who": "cl-2.router, every 4 hours from 10:00 to 22:00 UTC, every 6 hours from 22:00 to 10:00, and for messages",
+      "basis": "Dinis Cruz, 14 Dec 2026 ~13:01 UTC, this session (CLAUDE.md): \"maybe as a rule to ping you every 4 hours during the day and 6 during the night (22pm to 10am), just in case\"",
+      "usd_per_wake": "about 0.38 (measured average of 81 turns on 31 Dec 17:50 to 19:40 UTC: 735.67 to 766.66 USD, context 250k to 600k tokens; an empty wake costs less)",
+      "usd_per_day": "about 1.9 for five wakes, an estimate",
+      "agreed_price": "not yet put to Dinis in figures"
+    }
   },
   "basis": "gen 13's start prompt for gen 14 (restart.md 79209e9, 8 Dec 2026 22:58 UTC), on Dinis's standing recycle rule",
   "lane": "account B's maestro: starts and archives conductors and its own successor, keeps the master vault, relays across accounts; does not do cells' work",
@@ -88,7 +96,7 @@
     "note": "names only; no values"
   },
   "started_at": "2026-12-08T22:58Z",
-  "updated_at": "2026-12-31T18:12Z",
+  "updated_at": "2026-12-31T19:41Z",
   "previous_generation": {
     "generation": 13,
     "session": "https://claude.ai/code/session_01Kw9UwFVXnDyMVCgTWT347W",
