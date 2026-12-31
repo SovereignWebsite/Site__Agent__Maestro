@@ -222,3 +222,4 @@
 - 14:24 UTC 31 Dec, cl-3.maestro gen 13: T-091 (e443744), the plan of cl-2.rm.evidence, passed on to cl-3.security-accountant.
 - 14:26 UTC 31 Dec, cl-3.maestro gen 13: T-091 done (941dc55); two small requests for the time of the move are in the outbox.
 - 14:29 UTC 31 Dec, cl-3.maestro gen 13: T-092 (f5bce4f, 2e7f9ff), two programs of cl-2.rm.evidence, passed on to cl-3.security-accountant.
+- 14:31 UTC 31 Dec, cl-3.maestro gen 13: T-092 done (bc8bf7b); sealed note 1 to b.maestro (folder sealed/to-cl-2/).

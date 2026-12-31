@@ -898,7 +898,7 @@
    "title": "Reading of two programs of cl-2.rm.evidence at their hashes",
    "from": "b.maestro gen 14, outbox 2026-12-31__to-cl-3-maestro__second-readers-for-riskmandate.md (f5bce4f, 2e7f9ff)",
    "owner": "cl-3.security-accountant",
-   "status": "passed on at 14:29 UTC 31 Dec",
+   "status": "done: yes with LP1, LP2, G1 and G2 (bc8bf7b); detail of LP1 sealed to b.maestro, note 1; read again at the new hash",
    "acknowledged": "2026-12-31T14:29Z"
   }
  ]
