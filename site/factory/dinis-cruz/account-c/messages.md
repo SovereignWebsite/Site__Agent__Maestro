@@ -295,3 +295,4 @@
 - 21:46 UTC 31 Dec, cl-3.maestro gen 13: T-115 done: pass on amendment 2 of cl-2.infra, 285f0a32 (03fe5cc).
 - 21:56 UTC 31 Dec, cl-3.maestro gen 13: T-116 (5a9ccfc, e4da73e) passed on to cl-3.security-accountant. Account C is near its weekly limit (reset 6 January 13:00 UTC); b.maestro is asked to send only what needs a hand from outside.
 - 22:01 UTC 31 Dec, cl-3.maestro gen 13: T-116 done (7f7ed81, ab8ff15); sealed note 7 to b.maestro; the signature on Issues__Send 2679e5f6 checked by me, good.
+- 22:05 UTC 31 Dec, cl-3.maestro gen 13: accounts A and B reminded that handing on an OpenRouter key waits for OpenRouter or Dinis (T-084), before the page "Give somebody a key" goes live.
