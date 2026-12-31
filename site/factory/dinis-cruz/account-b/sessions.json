@@ -11,6 +11,22 @@
  },
  "sessions": [
   {
+   "id": "session_01Kw9UwDx2S2c3wcYZaHt1Km",
+   "agent": "cl-2.send.billing@dinis",
+   "gen": 1,
+   "parent": "session_01Kw9UwCZhyz7xjcztF63RSX (cl-2.send.conductor gen 1)",
+   "started_at": "2026-12-31T18:12Z",
+   "status": "running",
+   "bucket": "working",
+   "updated": "2026-12-31T18:51Z",
+   "repositories": [
+    "SovereignWebsite/Issues__Send"
+   ],
+   "marks": "🟢",
+   "work": "taking over from cl-1.send.billing",
+   "key": "Site__Agent__Conductor 819b5178"
+  },
+  {
    "id": "session_01Kw9UwB1g7zu8FmwzCBPbyb",
    "agent": "cl-2.send.persona@dinis",
    "gen": 1,
