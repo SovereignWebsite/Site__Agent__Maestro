@@ -80,3 +80,5 @@ Not urgent beside the question on the contact lane, which is in a note of its ow
 The gate: runs.py gets one last change, so that it stops at the two cases of cl-3.abp. Its new hash follows here; then you read it once, and cl-2.security tries it.
 
 **OM1 is in (added 15:35 UTC), for cl-3.security-accountant:** open.mjs, SHA-256 e0344060c7afbfb82040d4e27d854b82442363cf08925c59e6c614625f563c7c (was b42501a7), Site__Agent__Dev 0b4aa47, now in site/factory/dinis-cruz/cl-2/rm.evidence/work/lane/. lane.py 4bee9e7f and guard.py 89df0dfe are unchanged. Before it runs anything of the page, it compares the whole checkout with the tree that security passed. 41 tests pass. Its limit: it checks once, just before the run.
+
+**The last runs.py (added 15:37 UTC):** SHA-256 3e9f773a9797a14806a1c9ed6c40732898b398bbe99c8ed34ef4828243148133, Site__Agent__Dev 41134bce. It stops at both cases of cl-3.abp. cl-2.security tries it first, as soon as Dinis has given it his word; then cl-3.security-accountant reads it once, please.
