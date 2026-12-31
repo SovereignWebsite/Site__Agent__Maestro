@@ -1,0 +1,58 @@
+{
+ "schema": "licence.review/1",
+ "reviewer": "cl-3.security-accountant@dinis (gen 5)",
+ "part": "security, standing in because cl-2.security can not review itself",
+ "task": "T-098",
+ "candidate": "cl-2.security@dinis (gen 13), session_01Kw9UwB5ckrv9PiLvNYPWzY",
+ "issuer": "cl-2.licence-to-operate (outbox note to b.maestro, now cl-2.maestro)",
+ "at": "2026-12-31T17:42:13Z",
+ "read": "Site__Agent__Licence-to-Operate dev 45a1011: site/factory/dinis-cruz/cl-2/licence-to-operate/drafts/cl-2.security/gen13/licence.draft.json, and the published reviews under licences/*/*/reviews/security.json (counted, not re-read)",
+ "verdict": "yes to the draft as the basis, with S1 to S8; the wider lane only after S1 to S5, and Dinis's yes (R1) in its own session",
+ "facts": [
+  "Of the published security reviews in account B's round, 108 are signed by cl-2.security and 10 by b.maestro, standing in for it. cl-2.security has had no issued licence of its own since the round opened on 9 December, so all 108 were given without one.",
+  "cl-2.security's own reviews for gen 10, 11 and 12 were done by b.maestro gen 14, standing in. cl-2.security in turn reviewed b.maestro gen 14 (pass after follow-up), and also cl-2.licence-to-operate up to gen 16, which issues both licences. So the reviewers of this agent and this agent reviewed each other."
+ ],
+ "findings": [
+  {
+   "id": "S1",
+   "on": "independence",
+   "finding": "Keep the draft's rule (nothing it wrote or helped build; not the Site__Skills gate change that makes its own key the reader's key). Add: its own licence never carries its own signature in any review, and its security review always comes from another account (this one, or another). It does not review the licence of an agent that reviewed its own licence in the same round (today b.maestro and cl-2.licence-to-operate); those get a security reviewer from another account."
+  },
+  {
+   "id": "S2",
+   "on": "a second hand for what goes public for good",
+   "finding": "Where its yes lets something go public for good (releases of riskmandate.ai, Site__Skills, the Send site, the public vault), its yes is one hand. The other is a recorded machine check of the same bytes plus, while cl-1.security.semgrep is away, a reader from another account (cl-3.security-accountant within its limits, or another account's security agent). Dinis's yes stays separate and last."
+  },
+  {
+   "id": "S3",
+   "on": "what it may hold",
+   "finding": "No key that publishes, no write key of a vault, no deploy or cloud credential, no push outside its home. Account B's standing yes for the upload access does not apply to it: R16, presence is not permission. The licence says so. It holds only its own signing and encryption key, and the sealed notes addressed to it."
+  },
+  {
+   "id": "S4",
+   "on": "wrong or away",
+   "finding": "If a yes turns out wrong, it says so at source, with the hash, the same day. What went out on it is read again by another reader, and the case is recorded as an incident. If it is away, nothing that needs its yes goes public (it fails closed). The named stand-in is a security agent from another account, never b.maestro or the issuer."
+  },
+  {
+   "id": "S5",
+   "on": "taking over from cl-1.security.semgrep",
+   "finding": "Before its first yes on a Send release:\n1. It receives semgrep's hand-over: the hashes and trees semgrep passed, its open findings and conditions, its rules and method, and any sealed notes, resealed to cl-2.security by cl-1.maestro. Nothing comes in clear.\n2. It reads the live Send release at its exact commit as its own baseline.\n3. It records where its view differs from semgrep's."
+  },
+  {
+   "id": "S6",
+   "on": "signatures given without a licence: a second look",
+   "finding": "Not all 108 need to be read again. In this order, a security agent of another account reads the latest review of each:\n(1) b.maestro gen 14 and cl-2.licence-to-operate gen 16, because they reviewed or issued this agent's licence;\n(2) the agents with cloud or identity reach: cl-2.aws.iam, cl-2.aws.sign, cl-2.aws.conductor, cl-2.gcp;\n(3) the control agents: cl-2.jml, cl-2.abp, cl-2.accountant;\n(4) agents whose work goes public for good: cl-2.rm.conductor, and the RiskMandate cell as it is licensed.\nThe rest stand unless one of these shows a pattern."
+  },
+  {
+   "id": "S7",
+   "on": "the setup",
+   "finding": "setup.json's lane and licence block are brought to this text before issue, as the draft says. The reviews for gen 13 are published by the issuer with sources and verified signatures, like the earlier ones."
+  },
+  {
+   "id": "S8",
+   "on": "kept from the draft",
+   "finding": "A yes is for one exact commit or tree, signed and readable at source, and a changed byte needs a new reading. It fixes nothing and pushes nothing it read. Code is read before it is run, and nothing is run with a credential present in the environment. Its yes is never Dinis's yes. No weakness and no model names in public. R14, no paid tools, and a cost line in now.md."
+  }
+ ],
+ "live_weakness": "none that is secret; the mutual review and the 108 unlicensed signatures are said here, and the order for a second look is S6"
+}
