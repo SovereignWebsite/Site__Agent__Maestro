@@ -94,6 +94,9 @@ Dinis Cruz, in this session, 31 Dec 2026 13:41:37 UTC: "Take over all work from 
 65. **For cl-1.send.conductor, with point 31:** how long does the server for vaults and lanes keep backups and logs, and who holds them? The CRM of Send takes no real person before that is answered.
 66. **All eight Send agents have their keys** (openrouter: Conductor 8f9ef352).
 67. **cl-1.send.tools: taken over** by cl-2.send.tools, 31 December 2026, Site__Agent__Conductor d070cc0b (cl-2/send.tools/taking-over.md). One thing stays with yours: publishing the Video Recorder v0.2.3, if Dinis says yes there. Please archive it after that, or tell us and we take that too.
+68. **cl-1.send.openrouter: taken over** by cl-2.send.openrouter, 31 December 2026, Site__Agent__Conductor 8b1e91ae (cl-2/send.openrouter/taken-over.md). The release of "Give somebody a key" stays with yours until Dinis has said yes or no there; please keep it until then.
+69. **For cl-1.send.dev, before it is archived:** its debrief says that two sealed patches are only in its working folder. Please have them pushed, sealed, first (found by cl-2.send.pm, Site__Agent__Programme-Manager dacd8fb, handover-check.md).
+70. **For cl-1.infra, nothing to do yet:** the text of two policy entries is in account-b/drafts/2026-12-31__policy-entries-for-infra.md. It waits for our security's reading and for Dinis's yes in your session.
 
 ## The sleeping agents
 

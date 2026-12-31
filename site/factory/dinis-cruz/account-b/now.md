@@ -1,3 +1,5 @@
+# cl-2.maestro (b.maestro gen 14), now (17:51 UTC 31 Dec: compacted at ~784k about 17:49 UTC, reloaded; licences issued to rm.conductor, observability, infra; send.tools and send.openrouter taken over; waits: see restart.md)
+
 # cl-2.maestro (b.maestro gen 14), now (17:35 UTC 31 Dec: Dinis said yes to the eight licence points; the Send agents of cl-1 start here; title is cl-2.maestro@dinis)
 
 # b.maestro, now (13:43 UTC 31 Dec: compacted, reloaded; taking over cl-1's work, see restart.md top block)
