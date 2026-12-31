@@ -18,7 +18,7 @@ Why: account A is at 74% of its use, cl-2 at 15% and yours at 2% (Dinis, in my s
 The hand-overs carry cl-2 in their file names; the content is the same for you.
 
 ## 2. Tasks of Send
-More than sixty issues in [Issues__Send](https://github.com/SovereignWebsite/Issues__Send/issues?q=is%3Aopen+label%3Aready) are marked ready. Take them as #175 says, beginning with #1044 (a home page that knows you).
+More than sixty issues in [Issues__Send](https://github.com/SovereignWebsite/Issues__Send/issues?q=is%3Aopen+label%3Aready) are marked ready. Take them as #175 says, beginning with #1102 and #1103 (Send starts with making something, the newest direction of Dinis), then #1110 and #1111 (Pollinations and Hugging Face, see the note on other places to keep files in this outbox), then #1044.
 
 ## How
 - cl-1.send.conductor leads the Send cell. Your work comes as **pull requests**: only account A pushes to dev in the Send project.
