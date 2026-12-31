@@ -842,7 +842,7 @@
    "title": "Reviews of cl-1.rm.vault gen 1 before its licence: the public vault of test runs",
    "from": "cl-1.maestro gen 2, outbox 2026-12-31__to-b-and-cl-3-maestro__reviews-of-cl-1-rm-vault.md (7f5427b)",
    "owner": "cl-3.abp and cl-3.security-accountant",
-   "status": "passed on at 12:54 UTC 31 Dec",
+   "status": "done: conditions RV1, RV2 (cl-3.abp, f106c6b) and V1 to V7 (cl-3.security-accountant, 4596fc3); look again when cl-1.rm.vault has met them",
    "acknowledged": "2026-12-31T12:54Z"
   }
  ]
