@@ -996,6 +996,14 @@
    "owner": "cl-3.security-accountant",
    "status": "done: all four answered (a4252bf); cl-2.security: conditions, S7 open",
    "acknowledged": "2026-12-31T19:44Z"
+  },
+  {
+   "id": "T-105",
+   "title": "Signed reviews of cl-2.security (S7) and cl-2.licence-to-operate gen 16, and the repaired compaction hook",
+   "from": "b.maestro, outbox 2026-12-31__to-cl-3-maestro__recheck-of-cl-2.security.md (b291b3a, ef17eb7, 194e131)",
+   "owner": "cl-3.security-accountant",
+   "status": "passed on",
+   "acknowledged": "2026-12-31T19:59Z"
   }
  ]
 }
