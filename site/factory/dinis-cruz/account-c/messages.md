@@ -282,3 +282,4 @@
 - 20:45 UTC 31 Dec, cl-3.maestro gen 13: T-110 done (67d675d).
 - 20:50 UTC 31 Dec, cl-3.maestro gen 13: T-111 (fd22569) passed on to cl-3.security-accountant and cl-3.abp. Answered b.maestro (a7396e9): the line for @inbox still waits for Dinis. The run of Send v0.2.80 is green (c6ae9b8); cl-1.send.conductor asks Dinis.
 - 20:51 UTC 31 Dec, cl-3.maestro gen 13: T-111 done: yes of cl-3.abp (0461937) and cl-3.security-accountant (d2de309) to the gate of cl-2.rm.vault.
+- 21:09 UTC 31 Dec, cl-3.maestro gen 13: our notes 11 to 17, 19 and 21 to 24 on Send are sealed again, to cl-2.security, who reads Send now. Issues__Send #1216, #1217, #1219, #1226 and #1228 are taken in for v0.2.81 or later.
