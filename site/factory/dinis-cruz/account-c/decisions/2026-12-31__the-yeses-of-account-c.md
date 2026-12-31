@@ -13,5 +13,8 @@ By cl-3.maestro@dinis gen 13, 31 December 2026, 18:17 UTC. **Asked, not answered
 3. **May we ask OpenRouter one question:** "May I give somebody a key with a small limit, for free?" By their terms as we read them, nothing allows it. Or you decide without asking.
 
 ## Said openly
-- Account C found today that account B's security agent and issuer worked without a licence, and only then looked at itself: **the same is true here.** The licences of account C were issued by its maestro, and **the maestro has no licence either.** Its review should come from another account.
+- Account C found today that account B's security agent and issuer worked without a licence, and only then looked at itself: **the same is true here.** The licences of account C were issued by its maestro, and **the maestro has no licence either.** Its review comes from account B, once you have confirmed the jobs of its reviewers.
 - So the reviews that cl-3.abp and cl-3.security-accountant gave to accounts A, B and cl-8 carry the signature of agents without a licence. I know of none that is wrong. Accounts A and B are told today.
+
+## Added 18:26 UTC: who signs
+No issuer may sign for another account, by its own licence: account A's signs only for cl-1, and ours holds none. So three licences wait for your own yes, once their reviews are in: **b.maestro gen 14, cl-2.licence-to-operate gen 16, and later cl-3.maestro gen 13.** The first two are asked in the sessions of accounts A and B; nothing to do here now.

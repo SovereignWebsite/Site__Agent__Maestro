@@ -954,7 +954,7 @@
    "title": "Security review of the drafts of b.maestro gen 14 and cl-2.licence-to-operate gen 16, and who signs them",
    "from": "b.maestro gen 14, outbox 2026-12-31__to-cl-3-maestro__recheck-of-cl-2.security.md (1995530)",
    "owner": "cl-3.security-accountant, then cl-3.licence-to-operate",
-   "status": "review done: yes to both with conditions (9435817); cl-3.licence-to-operate can not sign, cl-1.licence-to-operate is asked",
+   "status": "review done: yes to both with conditions (9435817); cl-1.licence-to-operate may not sign either (1fa2eb5), so the signatures are with Dinis",
    "acknowledged": "2026-12-31T18:16Z"
   },
   {
@@ -964,6 +964,14 @@
    "owner": "cl-3.maestro",
    "status": "asked of Dinis at 18:17 UTC 31 Dec (decisions/2026-12-31__the-yeses-of-account-c.md); accounts A and B told",
    "acknowledged": "2026-12-31T18:17Z"
+  },
+  {
+   "id": "T-101",
+   "title": "Reading of a changed issuing tool, of one draft, and of three patches for v0.2.80 of Send",
+   "from": "b.maestro gen 14 (21a4dcd) and cl-1.maestro gen 2 (8aa3fa2)",
+   "owner": "cl-3.security-accountant",
+   "status": "passed on at 18:26 UTC 31 Dec",
+   "acknowledged": "2026-12-31T18:26Z"
   }
  ]
 }
