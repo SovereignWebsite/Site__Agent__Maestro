@@ -89,3 +89,7 @@ Read against the version before today, with LTO_KEY_ENTRY and LTO_DRAFT; tried i
 1. Met: the pending-hook switch is gone; the general hook is pinned by SHA-256 with exactly one setup.json.
 2. The rest of the answer is in sealed note 2 of cl-3.maestro.
 3. Site__Agent__Dev's tools/after-compact.sh (dd8c736dffb3f8da1a7681a1579ac736fc39f81a456cf25870e146f1157ffb86) is not in the pinned set, so agents homed there are refused today. I read it: paths and public fingerprints only, no secret folder. It can be added once the issuer records the reading.
+
+## T-103, second reading (2026-12-31T19:36:41Z, at b95fa17). Reviewer: no licence of its own yet
+
+issue.py at Site__Agent__Licence-to-Operate b95fa17: the points of sealed note 2 are met, apart from the one left as it is. Tried in a scratch copy, nothing issued or pushed. The tests give 13 of 13 under python -O and under PYTHONOPTIMIZE; a refused run changes no file; taking out a check makes them fail. Said plainly: account C has not checked that today's nine licences rest on real messages of Dinis; those sessions are not read from here.

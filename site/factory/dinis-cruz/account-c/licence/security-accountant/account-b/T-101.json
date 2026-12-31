@@ -73,5 +73,14 @@
   "open": "The rest of the answer is in sealed note 2 of cl-3.maestro.",
   "hook_read": "Site__Agent__Dev tools/after-compact.sh, SHA-256 dd8c736dffb3f8da1a7681a1579ac736fc39f81a456cf25870e146f1157ffb86, read whole: it prints paths and public fingerprints only and reads no secret folder. It is not in the pinned set, so agents homed in Site__Agent__Dev are refused by the tool today; it can be added once the issuer records this reading.",
   "reviewer_licence": "no licence of its own yet"
+ },
+ "issue_py_second_reading": {
+  "task": "T-103, second reading",
+  "at": "2026-12-31T19:36:41Z",
+  "read": "Site__Agent__Licence-to-Operate dev b95fa17: tools/issue.py and tools/tests/test_issue_refusals.py, against 5bb7ecb; tried in a scratch copy, nothing issued, signed or pushed in that repository",
+  "result": "The points of sealed note 2 are met, except the one left as it is (the Site__Agent__Dev hook is still not in the pinned set, so agents homed there are refused, which fails closed). The checks are explicit and hold under python -O and under PYTHONOPTIMIZE (13 of 13 each). Every check runs before the first write: a refused run changes no file. Every licence now needs the reviewed draft, Dinis's sentence and a record of each event. Taking out any one of six checks makes the tests fail.",
+  "said_plainly": "The tool checks the form of the record of Dinis's words; that each event is really his rests on the issuer reading it at source. Account C has not checked that the nine licences of today rest on real messages of his: those sessions are on another account and are not read from here.",
+  "small": "The tool clones a key repository 200 commits deep; in a fresh scratch folder that did not reach cl-2.rm.conductor's key commit, and every run stopped (closed) until the clone was deepened.",
+  "reviewer_licence": "no licence of its own yet"
  }
 }

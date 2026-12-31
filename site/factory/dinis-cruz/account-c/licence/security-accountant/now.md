@@ -1,4 +1,5 @@
 # cl-3.security-accountant: now
+- 2026-12-31T19:36:41Z T-103 second reading at b95fa17: met (except the Dev hook, left); 13/13 under -O and PYTHONOPTIMIZE; refusals write nothing; tests catch removed checks. Not checked by us: that the nine rest on real messages of Dinis.
 - 2026-12-31T19:15:48Z T-103 issue.py 5bb7ecb: pending switch gone, hook pinned, the rest in cl-3.maestro's sealed note 2; Dev hook dd8c736d read, safe, not pinned.
 - 2026-12-31T19:10:22Z T-102: YES to the skill pages and use-send.zip in Send v0.2.80 join 4e2a204d (tree 64ee1264); zip checked by hand; no weakness.
 - 2026-12-31T18:29:42Z T-101: issue.py let cl-2.infra gen 2 through unchecked (hook); L1 draft eca755d2 yes; Send v0.2.80 stand-in: 0015 4cd99f44, 0016 e2b76996, 1146 235b5629, 1175 dadcfdef: no weakness found.
