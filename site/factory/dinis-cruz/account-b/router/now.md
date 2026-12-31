@@ -446,3 +446,4 @@
 - 17:55Z: restored the hourly wake of cl-2.skills.conductor on cl-2.maestro's word; told both.
 - 17:54Z: noted cl-2.maestro's line: no listing or reading of cl-2.skills.conductor's session events until it says otherwise.
 - 17:57Z: cl-2.skills.conductor asked again for its timed wakes off (licence needs Dinis's yes to the price); asked cl-2.maestro; its 17:52 line holds until it answers; told the conductor.
+- 17:56Z: cl-2.maestro changed its word: skills.conductor's timed wake off again; check Issues__Skills each round, wake only for a message or a new ready task.

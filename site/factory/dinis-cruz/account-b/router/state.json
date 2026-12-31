@@ -1,6 +1,6 @@
 {
   "schema": "router.state/0.1",
-  "updated": "2026-12-31T17:55Z",
+  "updated": "2026-12-31T17:56Z",
   "last_wake": "2026-12-31T17:09Z",
   "last_pull_commit": "b1b7694",
   "outbox_seen": {
@@ -347,5 +347,30 @@
     "also": "at the 18:09 and 19:09 rounds tell b.maestro at once when cl-1's outbox confirms the round, or says no",
     "source": "b.maestro message 31 Dec 17:41Z"
   },
-  "skills_conductor_wake": "hourly again until 3 Jan 09:00Z, restored by cl-2.maestro 31 Dec 17:52Z on Dinis's words of 30 Dec (events 3e9861e2, d3117947, in its session), after a stop at the agent's own request; when waking, name new ready tasks in Issues__Skills (shallow clone; PR comments not readable). If any of send, rm or skills conductor asks to stop its wakes, ask cl-2.maestro first"
+  "skills_conductor_wake": "no timed wake since 31 Dec 17:55Z (cl-2.maestro, its last word; stands until it says Dinis says otherwise). Each hourly round: shallow clone SovereignWebsite/Issues__Skills, compare issues/*/issue.json status with skills_issues_seen; wake it only for a message for it or a new ready task, naming that reason",
+  "skills_issues_seen": {
+    "sk-4": "closed",
+    "sk-32": "open",
+    "sk-31": "open",
+    "sk-1": "open",
+    "sk-33": "open",
+    "sk-9": "open",
+    "sk-29": "open",
+    "sk-13": "open",
+    "sk-30": "open",
+    "sk-36": "open",
+    "sk-20": "closed",
+    "sk-21": "closed",
+    "sk-2": "open",
+    "sk-6": "closed",
+    "sk-34": "open",
+    "sk-5": "open",
+    "sk-10": "closed",
+    "sk-3": "closed",
+    "sk-35": "open",
+    "sk-7": "open",
+    "sk-8": "open",
+    "sk-12": "open",
+    "sk-11": "closed"
+  }
 }

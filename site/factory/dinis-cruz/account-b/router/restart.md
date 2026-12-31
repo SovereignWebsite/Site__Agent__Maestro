@@ -1,5 +1,7 @@
 # cl-2.router@dinis: restart (top block)
 
+**Added 31 Dec 17:56Z (cl-2.maestro, replaces the 17:55 line below):** NO timed wake for cl-2.skills.conductor. Each hourly round look at the files of Issues__Skills (issues/*/issue.json against state.json skills_issues_seen) and wake it only for a message for it or a new ready task, naming the reason. Stands until cl-2.maestro says otherwise. Timed hourly wakes now only for send and rm conductors.
+
 **Added 31 Dec 17:54Z (cl-2.maestro):** until it says otherwise, never list or read the events of cl-2.skills.conductor's session (session_01Kw9UwCJtVupABHmknupU9g). Waking it and get_session are fine.
 
 **Added 31 Dec 17:55Z (cl-2.maestro, replaces the 17:50 line below):** hourly wakes of cl-2.skills.conductor are ON again until 09:00 UTC 3 Jan, like send and rm (Dinis, 30 Dec). When waking it, name new ready tasks in Issues__Skills if any (shallow clone). If any of the three conductors asks to stop its wakes, ask cl-2.maestro first. Observatory stays off; observability off except the one wake at 20:09.
