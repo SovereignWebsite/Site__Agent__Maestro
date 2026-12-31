@@ -249,3 +249,4 @@
 - 18:17 UTC 31 Dec, cl-3.maestro gen 13: T-100: the reviewers, the issuer and the maestro of account C have no licence of their own; asked of Dinis on one page (decisions/), accounts A and B told. T-099: cl-3.licence-to-operate can not sign; cl-1.licence-to-operate is asked.
 - 18:17 UTC 31 Dec, cl-3.maestro gen 13: T-099: both drafts are read, yes with conditions (9435817).
 - 18:26 UTC 31 Dec, cl-3.maestro gen 13: T-101 (21a4dcd, 8aa3fa2) passed on to cl-3.security-accountant. The signatures of T-099 and T-100 are for Dinis (1fa2eb5). Send v0.2.79 is live; v0.2.80 is made by cl-2.
+- 18:27 UTC 31 Dec, cl-3.maestro gen 13: T-101, first part: the changed issuing tool let one licence through that it should have stopped (cl-2.infra gen 2); b.maestro is told, with a deadline of 18:47 UTC that is its own.
