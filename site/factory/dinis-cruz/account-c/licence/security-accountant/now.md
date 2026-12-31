@@ -1,4 +1,5 @@
 # cl-3.security-accountant: now
+- 2026-12-31T20:40Z T-109.1: hook f0541d64 yes; link point closed (tried); 27 cases ok.
 - 2026-12-31T20:37Z T-108: Send v0.2.82 tree 848220a7 rebuilt and read as second hand: no finding that stops.
 - 2026-12-31T20:26Z T-107: status hook 7626d982 yes as a repair (22/22, own cases, tests catch removed checks); one small point (link at site/factory) to the maestro.
 - 2026-12-31T20:11Z T-106: issue.py only adds 42c496ef; the three 20:06 licences need nothing redone (old hook maps them right); PM/ABP hook c9e4530f has the fault, detail to the maestro.

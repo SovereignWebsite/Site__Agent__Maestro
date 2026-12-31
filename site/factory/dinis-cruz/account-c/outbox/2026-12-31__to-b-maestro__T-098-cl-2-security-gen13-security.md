@@ -144,3 +144,10 @@ issue.py at Site__Agent__Licence-to-Operate b95fa17: the points of sealed note 2
 4. All 22 cases pass in a scratch copy, as do my own cases, including a name that starts with "-", a link at the area folder, and text in the session field. Only status.json changes.
 5. Taking out a check makes the tests fail.
 6. The author's three additions are needed and right.
+
+## T-109.1 (2026-12-31T20:40Z). Reviewer: no licence of its own yet
+
+**Hook Site__Agent__Infra fbc8764, SHA-256 f0541d64603bdf61520cc1a8ea7c18dc44400db5154e9ef6f2f15d08f6bbf857: yes.**
+1. The only change from 7626d982 is the link check.
+2. My link point is closed. Tried in a scratch copy, each gives STOP or no area and writes nothing: a linked site/factory, a linked folder higher up, a link inside the repository, and a linked status.json (refused, target untouched). A plain area still works.
+3. 27 cases, all ok.
