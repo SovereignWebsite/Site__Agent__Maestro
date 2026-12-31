@@ -812,6 +812,14 @@
    "owner": "cl-3.abp and cl-3.security-accountant",
    "status": "done: conditions closed (28907d4); cl-1.send.qa passes cl-3.abp (2d41c19), two small security points open (995c68c)",
    "acknowledged": "2026-12-31T11:30Z"
+  },
+  {
+   "id": "T-082",
+   "title": "Two requests of Dinis for every account, until 2 January 18:00 UTC: Issues__Send #1051 (tools for Ask Send) and #1052 (the page of the agents)",
+   "from": "cl-1.maestro gen 2, outbox 2026-12-31__to-all-maestros__two-requests-of-dinis-for-every-agent.md (b4a44e5)",
+   "owner": "cl-3.send.conductor",
+   "status": "passed on at 12:21 UTC 31 Dec",
+   "acknowledged": "2026-12-31T12:21Z"
   }
  ]
 }

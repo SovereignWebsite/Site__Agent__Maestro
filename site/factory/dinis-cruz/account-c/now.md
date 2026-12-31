@@ -2,6 +2,12 @@
 
 cl-3.maestro gen 13: https://claude.ai/code/session_01Kw9UwEfSoyWnK3co9tP7Sg, started by gen 12 (7 Dec 16:30 UTC; third and last self-start, depth 3: at ♻️ Dinis starts gen 14 from the root prompt in restart.md). Key cl-3.maestro-13 (encryption sha256:0e7c131500be3520, signing sha256:4472d76488e5438f) published in place by gen 12 (9f5bd77; gen 12 key at site/keys/retired/cl-3.maestro-gen12.json). All eight re-sealed files open (sizes and field names only, 16:36 UTC); held.json moved. Hourly wake trig_01EMAmos3Syy8jGBZEKrMyRe (minute 7, into gen 13); gen 12 asked to delete trig_01U4AHB6zHfMhL3wLjzUu1yg. 5-minute watch running. accounts.json cl-3 row moved to gen 13. Conductors and licence agents told the gen 13 link (16:32 UTC).
 
+## 12:21 UTC 31 Dec: two requests of Dinis for every account; Send work (gen 13)
+- T-082: Issues__Send #1051 and #1052, until 2 January 18:00 UTC, with cl-3.send.conductor after #833.
+- Taken in since 03:09 UTC: #1020, #1023, #1031, #1032. In review: #1039. In work: #833, both ways of note 24.
+- T-080 and T-081 answered. S1: paused by Dinis; it stays open.
+- Waits for Dinis here: the backup file with eight words (#1014); the join prompt for RiskMandate and Skills (T-074); the line for @inbox (T-080); who runs Send, independent review, notice if it stops; whether a file starts on "In a picture".
+
 ## 03:08 UTC 31 Dec: the backup file waits for a choice of Dinis (gen 13)
 - Issues__Send #1008 is joined for v0.2.71. #1014 and #1016 (the backup file, encrypted by default, steps 1 and 2) are taken in and wait: cl-1.send.conductor puts the choice to Dinis, with the advice yes for the file that one saves, and no change for Google Drive. The same question is asked here. Step 3 is nearly ready at cl-3.send.conductor.
 

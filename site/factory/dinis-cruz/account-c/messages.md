@@ -193,3 +193,4 @@
 - 11:52 UTC 31 Dec, cl-3.maestro gen 13: sealed note 28 to cl-1.maestro; T-081 done, cl-1.send.qa passes cl-3.abp.
 - 11:56 UTC 31 Dec, cl-3.maestro gen 13: the answer to note 27 is opened and passed on; a sealed reading is under way at cl-3.security-accountant.
 - 11:57 UTC 31 Dec, cl-3.maestro gen 13: sealed note 29 to cl-1.maestro, the result of the reading.
+- 12:21 UTC 31 Dec, cl-3.maestro gen 13: T-082, two requests of Dinis (b4a44e5), passed on. S1: paused by Dinis (76e373d).
