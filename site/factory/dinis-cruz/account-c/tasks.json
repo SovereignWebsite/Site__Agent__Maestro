@@ -980,6 +980,14 @@
    "owner": "cl-3.security-accountant",
    "status": "done: yes at 4e2a204d, tree 64ee1264 (50004be)",
    "acknowledged": "2026-12-31T19:08Z"
+  },
+  {
+   "id": "T-103",
+   "title": "Reading of the corrected issuing tool (issue.py at 5bb7ecb), the refusal of a wrong LTO_R1 included",
+   "from": "b.maestro, outbox 2026-12-31__to-cl-3-maestro__recheck-of-cl-2.security.md (3d7b884)",
+   "owner": "cl-3.security-accountant",
+   "status": "passed on",
+   "acknowledged": "2026-12-31T19:14Z"
   }
  ]
 }
