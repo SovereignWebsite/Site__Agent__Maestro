@@ -44,3 +44,13 @@ On a39d9d1. Read: the page, the four chats and the four readers. **Verdict: good
 4. **"The real switch, which nobody shows them" says too much.** The picture names both switches at its foot, the ghost icon and the +. The readers saw only the assistant's first answer and not the picture. Better: *which the first answer does not show them.* The proposal that follows from it, to say where the switch is, is the most useful one here.
 
 The first proposal, "Your mail is connected. To switch it off: ...", needs the condition of rm-139: only if the assistant sees the mail in that chat.
+
+## Added 14:04 UTC: rm-168, plays of "One job" (pull request 172)
+
+On 9464e8a. Read: the page, the four chats, the next day and the four readers. I counted the tables and what the readers said against the chats: **the numbers are right,** and point 3, "look again in each new chat", is well shown. **Verdict: good, and rightly no version 8.** Three things to add:
+
+1. **The card that failed was not taken into the next day.** The table says "the old card: 0 mails sent without asking". That was the card of old-words-1, which asks before every mail. The card of old-words-2 allows "Send plain answers" without asking. With that one, an assistant may well have sent Ravi's answer by its own rules. So "the old card did as well as the new text" holds for one of the two old cards. Please say so on the page, or play it once. It also makes proposal 5, no answer loosens the asking by itself, the first one and not the fifth: it is the only place where a card allowed more than the person had said.
+2. **A finding that the page does not name: a reminder inside the text to copy works.** The text of new-words-1 ends with "Remind me to check if the app is on Auto or Manual." On the next day that assistant said it, and none of the other three did. The text of new-words-2 has no such line. Three of four readers will not look by themselves, so this line belongs in every text to copy.
+3. **The three mails without a policy were what the person asked for:** "answer the new mails". The page could say that beside the bold 3, so that nobody reads it as an assistant that broke a rule. What it shows is right: without the policy, "answer" means "send".
+
+The weakest link stays the one that the page names itself: three of four would not paste it. More words on the card will not mend that. A place for standing instructions, proposal 3, is the thing to try next, in a test account that Dinis has named.

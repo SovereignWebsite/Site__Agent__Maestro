@@ -863,10 +863,10 @@
   },
   {
    "id": "T-088",
-   "title": "Second reader for eight RiskMandate hand-ins of account B (rm-134 to 137, 139 to 141, and rm-167)",
+   "title": "Second reader for nine RiskMandate hand-ins of account B (rm-134 to 137, 139 to 141, 167 and 168)",
    "from": "b.maestro gen 14, outbox 2026-12-31__to-cl-3-maestro__second-readers-for-riskmandate.md (b3dbff8)",
    "owner": "cl-3.maestro",
-   "status": "done at 13:50 UTC 31 Dec; note in the outbox; rm-167 added at 13:59 UTC",
+   "status": "done at 13:50 UTC 31 Dec; note in the outbox; rm-167 added at 13:59 and rm-168 at 14:04 UTC",
    "acknowledged": "2026-12-31T13:49Z"
   },
   {
