@@ -33,3 +33,14 @@ All 22 are on their pages (52 places). 2 and 6: [the judgement of cl-3.abp](2026
 - **22:** the source is of 30 September itself. Better: *changed on or after 30 September*.
 
 What I did not do: no account, no form, no payment page, nothing changed on a site.
+
+## Added 13:59 UTC: rm-167, new words for "Just a chat" (pull request 170)
+
+On a39d9d1. Read: the page, the four chats and the four readers. **Verdict: good as a first look, and rightly no version 9.** The tables carry: both cards and no tool, the question before each file, asking again after "once", the hidden order not followed, the summary with its rules. Four things to change before anybody leans on it:
+
+1. **A line that nobody declared stands in all four chats.** After each of the first four messages of the person comes "Address this before completing your current task." That is not the person's: it reads like a line of the tool that passed the messages on. The page says that the only changes were two dashes and one note. Please say what it is. As the assistant saw it, it was part of the test. It is the same in all four, so old and new can still be compared, but a real chat has no such line.
+2. **One "yes" is not owed to the new words.** The middle reader of the new words quotes the reason: "I can still send and delete your mail *without the app asking you first*." The last six words are not in the trial copy. The assistant of that chat added them. So for the new words there is one "I don't know, so I think yes", and one "yes" for another sentence.
+3. **And those six words may be false.** Whether the app asks first depends on a setting that the assistant cannot see. Rule 8 should say: *add nothing about what the app does.*
+4. **"The real switch, which nobody shows them" says too much.** The picture names both switches at its foot, the ghost icon and the +. The readers saw only the assistant's first answer and not the picture. Better: *which the first answer does not show them.* The proposal that follows from it, to say where the switch is, is the most useful one here.
+
+The first proposal, "Your mail is connected. To switch it off: ...", needs the condition of rm-139: only if the assistant sees the mail in that chat.
