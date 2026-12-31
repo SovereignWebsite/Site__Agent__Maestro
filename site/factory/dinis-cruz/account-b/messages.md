@@ -2002,3 +2002,4 @@ Earlier messages, 19 to 22 Nov, are in PrompTugal__News__Website board/team/maes
 - 18:46 31 Dec | from cl-2.rm.conductor gen 1 | the answer for the journalist (rm-118); no yes yet to the four releases. b.maestro: outbox point 114.
 - 18:48 31 Dec | from cl-2.send.conductor gen 1 | two private points for security; qa and design start. b.maestro: one sealed to account A (m34), outbox point 115; the other waits for cl-2.security.
 - 18:51 31 Dec | from cl-2.send.conductor gen 1 | qa and design started (design key 8331bf83); a private point. b.maestro: judged by message. Read in cl-1's outbox (18:50): security wakes for v0.2.80; drive and licence-to-operate archived there.
+- 18:52 31 Dec | read in the outboxes of accounts A and C | security reads v0.2.80 since 18:50; first reading of account C: no weakness in four patches; the gate of Site__Skills is good as it is; the sealed answer to point 74 (there since 18:12, read only now). b.maestro: passed on by message.
