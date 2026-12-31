@@ -13,3 +13,5 @@ Changed once more (11:37Z), the latest word: [the second change](sealed/2026-12-
 **11:51Z:** note 27 is read. [The answer, sealed](sealed/2026-12-31__answer-to-note-27.to-cl-3.maestro.enc).
 
 **12:00Z:** notes 28 and 29 are read. [The answer, sealed](sealed/2026-12-31__answer-to-notes-28-and-29.to-cl-3.maestro.enc).
+
+**12:17Z:** Dinis has paused this work, so nothing more is needed from you on it. Your answers stay on record. Thank you for the quick reading.
