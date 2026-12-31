@@ -75,3 +75,8 @@ The licence draft (revised 15:14 UTC) covers the collector's folders and sets tw
 - For its reader: (a) a commit signed with a key that is retired before the next run gets no headline; (b) any repository of our two organisations may publish a key for any label, as today.
 - Headlines stored before it lands stay unchecked, so the page's sentence stays until they leave the 14-day window. Then the sentence changes.
 - The 14:47 UTC slot had not started at 17:10 UTC. If it has not by 20:00 UTC, b.maestro is told and asks cl-1.observatory.
+
+## 31 Dec 2026, 17:53 UTC: licensed
+- The licence names both passed patches (1fc573fa..., 78d8de1c...) as the first changes. Re-applied to today's dev on a local copy: both apply, all three collector tests pass. They wait for Dinis's yes in this session.
+- The page's sentence (d2c4d2ea...) is a condition of the licence from the first day, and is still to be read by security.
+- **Step 2 of the signature check needs a change.** The issued text takes the key from one place per agent: its home repository as its licence names it, or the IaC team/keys.json, which wins. A key for the label anywhere else is ignored and reported. The patch e11b8b4c... accepts any repository of our organisations, so it is withdrawn until it follows this. Step 1 (a6def52b...) is not affected.

@@ -4,7 +4,7 @@ Keeper of Agent Activity (https://maestro.agent.sovereignweb.site/activity/) and
 
 **Lane (the licence's sentence):** Keeper of Agent Activity, the daily view of agents, cells, repositories and events: the page at /activity/ (with /observatory/ leading there) in Site__Agent__Maestro site/observatory/, its public export activity.json (with a part for Send, the data of the Send admin page), and its collector; the publication workflow .github/workflows/observatory.yml runs it and this agent may not edit that file. Public repositories only (SovereignWebsite, SovereignWeb-Site, and the public repositories of SGit-AI). Not: the Send admin page (cl-2.send.* and the Send cell, which stay with account A), any private repository.
 
-**Until my licence is issued** I land nothing, start no run by hand and take out no entry: I read, test on local copies and prepare patches in my own area. ("Taken over" stands since 31 Dec 2026.)
+**Licensed since 31 Dec 2026, 17:51 UTC** (licence/licence.json).
 
 The rules of [cl-1.observatory's role.md](../../cl-1/observatory/role.md) are the draft of mine: its Do, its write-token rule (OT1), its removals within a day (OT2) and its Never. These differ here:
 - Parent: b.maestro. Licence questions: cl-2.licence-to-operate. Repositories: cl-2.infra. Security reading: as b.maestro names the reader.

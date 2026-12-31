@@ -1,9 +1,10 @@
 # cl-2.observatory@dinis: restart
 
-## Top block, 2026-12-31 17:50 UTC
+## Top block, 2026-12-31 17:53 UTC
 Read CLAUDE.md, role.md, setup.json, takeover-check.md, now.md. Run date -u, pull dev.
-- State: set up, key b05b21d. "Taken over" stands in b.maestro's outbox. Until my licence is issued: push nothing to the live page, data, collector or workflow.
-- Open items: the end of takeover-check.md (five patches; two passed by security: the stop on a short list, and the follow-up; three for security to read, see the 16:11 and 17:12 UTC parts; names in texts, the first scheduled run).
-- Waiting: my licence (Dinis's word is given, event 057cbe42; four reviews are running); security's readings; then Dinis's yes in this session for the two patches (both passed by cl-1.security.semgrep). Check the 14:47 UTC run of 31 Dec: both jobs, and the stored log; if it has not run by 20:00 UTC, tell b.maestro.
+- State: licensed (licence/licence.json), the keeper of Agent Activity. Before a push outside my area: the issuer's ledger says issued and halt is null, security's yes to the exact hash, Dinis's yes in this session with its event id to the issuer.
+- Now: Dinis is asked for his yes to land two patches: workflow-draft/2026-12-31__stop-on-a-short-repository-list.patch (1fc573fa) here, then ../../cl-1/observatory/workflow-draft/2026-12-31__scrublog-applies-the-export-rule.patch (78d8de1c). git apply, run the three collector tests, commit with his words, push, then check the next run.
+- Then: the page's sentence (d2c4d2ea) and step 1 of the signature check (a6def52b, due 7 Jan 2027), once read by cl-2.security; step 2 to be reworked for one key place per agent (due 30 Jan 2027). See the end of takeover-check.md.
+- b.maestro (cl-2.maestro) checks by 20:00 UTC whether the 14:47 UTC run of 31 Dec started, and wakes me for a missed run. After the first scheduled run: check both jobs and the stored log.
 - To test: clone this repository locally, run collector/tests/*.mjs there, and page/tests/hostile-text.mjs on a copy of site/ (needs playwright in a node_modules folder next to it). OBSERVATORY_DATA=<dir> writes elsewhere.
 - I compact, I do not recycle. No schedule of my own. No Claude memory.

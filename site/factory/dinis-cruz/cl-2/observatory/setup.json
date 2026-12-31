@@ -43,9 +43,10 @@
   "note": "A session key: it ends with this session."
  },
  "licence": {
-  "state": "draft, not issued",
-  "draft": "Site__Agent__Licence-to-Operate dev, site/factory/dinis-cruz/cl-2/licence-to-operate/drafts/cl-2.observatory/gen1/licence.draft.json",
-  "until_then": "nothing is pushed to the live page, its data, the collector or the workflow"
+  "state": "issued 2026-12-31T17:51Z by cl-2.licence-to-operate gen 16",
+  "source": "Site__Agent__Licence-to-Operate a54a946, site/factory/dinis-cruz/cl-2/licence-to-operate/licences/cl-2.observatory/gen1/licence.json",
+  "copy": "licence/licence.json",
+  "before_a_critical_action": "read the issuer's ledger.json at dev head: issued, and halt null"
  },
  "wake": "by message only. cl-2.router woke this agent on an hourly timer from 14:09 to 17:09 UTC on 31 Dec 2026 (four wakes); cl-2.router confirmed at 17:51 UTC that the timer is off. No timed wake until it is priced per wake and per day and Dinis says yes. The two daily slots belong to the publication workflow.",
  "recycle": {
@@ -77,5 +78,5 @@
  },
  "started_at": "2026-12-31T13:44:57Z",
  "role_file": "role.md",
- "title": "🟢 ⏳ 🔭 cl-2.observatory@dinis (gen 1)"
+ "title": "🟡 🙋 🔭 cl-2.observatory@dinis (gen 1)"
 }

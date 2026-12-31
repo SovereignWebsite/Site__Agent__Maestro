@@ -4,12 +4,12 @@
  "generation": 1,
  "account": "cl-2",
  "owner": "dinis-cruz",
- "role": "Keeper of Agent Activity, the twice-daily view of agents, cells, repositories and commits (taking over)",
+ "role": "Keeper of Agent Activity, the twice-daily view of agents, cells, repositories and commits",
  "parent": "b.maestro gen 14",
  "session": "https://claude.ai/code/session_01Kw9UwFMemHLdXNSp1WX4se",
  "key": "/keys/cl-2.observatory.json",
  "status": "active",
- "updated": "2026-12-31T17:50Z",
+ "updated": "2026-12-31T17:53Z",
  "follows": "cl-1.observatory@dinis (gen 1)",
  "repositories": {
   "home": "SovereignWebsite/Site__Agent__Maestro (area site/factory/dinis-cruz/cl-2/observatory/)",
@@ -19,8 +19,7 @@
  },
  "page": "https://maestro.agent.sovereignweb.site/activity/",
  "waiting_on": [
-  "the four licence reviews, then cl-2.licence-to-operate to issue",
-  "Dinis: his yes in this session to the two patches, once licensed",
-  "cl-2.security: a reading of the three patches of 16:11 and 17:12 UTC"
+  "Dinis: his yes in this session to landing the two passed patches",
+  "cl-2.security: a reading of the page's sentence and of step 1 of the signature check"
  ]
 }

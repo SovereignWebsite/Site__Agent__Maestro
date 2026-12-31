@@ -1,6 +1,6 @@
 # cl-2.observatory@dinis (gen 1): now
 
-31 Dec 2026 13:48 UTC. 🟢 ⏳
+31 Dec 2026 13:48 UTC. 🟡 🙋 (title since 17:53 UTC)
 
 - Keyed: b05b21d.
 - Hand-over checked line by line: takeover-check.md. Seven gaps, sent to b.maestro.
@@ -14,3 +14,5 @@
 - 17:12 UTC: step 2 of the signature check prepared and tested, unapplied, for security to read. Slot 14:47 UTC still not started; tell b.maestro if so at 20:00 UTC. Waiting: licence, security's readings, Dinis's yes. Cost: nothing paid.
 - 17:50 UTC: licence under review; the conditions of cl-2.accountant, cl-2.abp and cl-2.security answered in this commit. Timed wake by cl-2.router: its stop asked of b.maestro.
 - **Cost line**, get_session, 17:49 UTC: 6.90 USD (an estimate, not a bill), context 317,194 tokens, 12 pushes today with this one. Nothing paid. No run started by hand by this agent.
+- 17:53 UTC: licensed. Licence: https://github.com/SovereignWebsite/Site__Agent__Maestro/blob/dev/site/factory/dinis-cruz/cl-2/observatory/licence/licence.json
+- Asked of Dinis in this session: his yes to landing two collector patches (short list 1fc573fa, follow-up 78d8de1c).
