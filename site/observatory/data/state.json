@@ -1,11 +1,462 @@
 {
  "last_full": "2026-12-28T13:20:35Z",
- "last_run": "2026-12-31T12:28:11Z",
+ "last_run": "2026-12-31T13:32:01Z",
  "orgs": [
   "SovereignWebsite",
-  "SovereignWeb-Site"
+  "SovereignWeb-Site",
+  "SGit-AI"
  ],
  "repos": {
+  "SGit-AI/SGit-AI__API": {
+   "branch": "dev",
+   "head": "be533e48a0770d225ef1d3e10275b7a839853144",
+   "head_time": "2026-10-04T22:19:26Z",
+   "pushed_at": "2026-10-04T22:19:28Z"
+  },
+  "SGit-AI/SGit-AI__CLI": {
+   "branch": "dev",
+   "head": "ada1813776266cb6c74eed9fc39ca8b9c0b11d5a",
+   "head_time": "2026-11-15T23:38:29Z",
+   "pushed_at": "2026-11-15T23:38:31Z"
+  },
+  "SGit-AI/SGit-AI__Demo-Vaults": {
+   "branch": "dev",
+   "head": "8e02b507faebb7b1c688e2f8861fa35a68815b4e",
+   "head_time": "2026-08-17T10:37:50Z",
+   "pushed_at": "2026-08-17T10:37:52Z"
+  },
+  "SGit-AI/SGit-AI__Skill__Send-as-Picture": {
+   "branch": "dev",
+   "head": "141379457c56ab074c52832b10150094bd99176e",
+   "head_time": "2026-12-28T14:59:58Z",
+   "pushed_at": "2026-12-28T15:00:05Z"
+  },
+  "SGit-AI/SGit-AI__Website": {
+   "branch": "dev",
+   "head": "4e004346e77153f544eebc4732feafa9b426ba23",
+   "head_time": "2026-10-13T12:49:46Z",
+   "pushed_at": "2026-10-13T12:50:33Z"
+  },
+  "SGit-AI/SGit-AI__Website__ABP": {
+   "branch": "dev",
+   "head": "416a25f8e5a659c2209bf52207349be01d0ba45b",
+   "head_time": "2026-10-04T22:07:26Z",
+   "pushed_at": "2026-10-04T22:07:52Z"
+  },
+  "SGit-AI/SGit-AI__Website__Book__The-Ultimate-Insider": {
+   "branch": "dev",
+   "head": "1db2b583971bc9c5e04e20ba086067cbed30b83f",
+   "head_time": "2026-12-01T22:17:39Z",
+   "pushed_at": "2026-12-01T22:17:41Z"
+  },
+  "SGit-AI/SGit-AI__Website__Chrome-Extension__Fix-The-Page": {
+   "branch": "dev",
+   "head": "712fe2314753e3e72a60cc8a404e4c76455e58c3",
+   "head_time": "2026-10-25T11:43:55Z",
+   "pushed_at": "2026-10-25T11:45:22Z"
+  },
+  "SGit-AI/SGit-AI__Website__Chrome-Extensions": {
+   "branch": "dev",
+   "head": "4e3e1174277bfb078c0f7d8d62e1522cc50da934",
+   "head_time": "2026-09-09T12:18:08Z",
+   "pushed_at": "2026-09-09T12:18:43Z"
+  },
+  "SGit-AI/SGit-AI__Website__Cli": {
+   "branch": "dev",
+   "head": "fe9f2d5a0fc558afefcaa3b47a2201efb0210396",
+   "head_time": "2026-10-28T22:09:23Z",
+   "pushed_at": "2026-10-28T22:09:47Z"
+  },
+  "SGit-AI/SGit-AI__Website__Coding": {
+   "branch": "dev",
+   "head": "ee151f5680e4a5bcfc07a47ecb532733516f7fe4",
+   "head_time": "2026-08-25T16:04:24Z",
+   "pushed_at": "2026-08-26T13:51:17Z"
+  },
+  "SGit-AI/SGit-AI__Website__Cold-Read__The-Ultimate-Insider": {
+   "branch": "dev",
+   "head": "14d6cfd387671d42b28b00b7abb046853177db98",
+   "head_time": "2026-10-30T10:35:36Z",
+   "pushed_at": "2026-10-30T10:35:38Z"
+  },
+  "SGit-AI/SGit-AI__Website__Demo__Ephemeral-Vaults": {
+   "branch": "dev",
+   "head": "4389d682150fe3ddc8524826b1b21abcaeda1bf2",
+   "head_time": "2026-10-14T21:35:05+01:00",
+   "pushed_at": "2026-10-14T20:35:57Z"
+  },
+  "SGit-AI/SGit-AI__Website__Demo__GitHub-Actions": {
+   "branch": "dev",
+   "head": "d9b1aa02b9891f080ff63d91fc7cefec071f29e5",
+   "head_time": "2026-10-14T21:33:55+01:00",
+   "pushed_at": "2026-10-14T20:35:54Z"
+  },
+  "SGit-AI/SGit-AI__Website__Demos": {
+   "branch": "dev",
+   "head": "6b69a40a732f1263a7e73ef9be1311269a55907e",
+   "head_time": "2026-10-14T21:32:02+01:00",
+   "pushed_at": "2026-10-14T20:35:51Z"
+  },
+  "SGit-AI/SGit-AI__Website__Game__What-Can-It-Do": {
+   "branch": "dev",
+   "head": "e57e5dc4f29d13e41faf29d83027098a9191b67d",
+   "head_time": "2026-09-09T15:23:28Z",
+   "pushed_at": "2026-09-09T15:23:53Z"
+  },
+  "SGit-AI/SGit-AI__Website__Games": {
+   "branch": "dev",
+   "head": "815b0aa575abe4b79595670b17418f93688ce668",
+   "head_time": "2026-09-09T15:19:43Z",
+   "pushed_at": "2026-09-09T15:20:06Z"
+  },
+  "SGit-AI/SGit-AI__Website__Gamma-Ray": {
+   "branch": "dev",
+   "head": "92855ad717a6c422a54693b02213ae6734988aa0",
+   "head_time": "2026-11-13T16:20:12Z",
+   "pushed_at": "2026-11-13T16:20:14Z"
+  },
+  "SGit-AI/SGit-AI__Website__Gen-ZX-Founders": {
+   "branch": "dev",
+   "head": "e10f1d1db6c894bce8f67165e6ce4726b193ee64",
+   "head_time": "2026-10-20T23:06:46Z",
+   "pushed_at": "2026-10-20T23:07:14Z"
+  },
+  "SGit-AI/SGit-AI__Website__Graphs": {
+   "branch": "dev",
+   "head": "d39e71795acba0ca737b865eaadbd585062f9d55",
+   "head_time": "2026-09-20T00:35:02Z",
+   "pushed_at": "2026-09-20T00:35:35Z"
+  },
+  "SGit-AI/SGit-AI__Website__Hook__Tokens": {
+   "branch": "dev",
+   "head": "61910479b1ad71d97a10a84178c2b01ced1f86d7",
+   "head_time": "2026-10-14T21:26:13+01:00",
+   "pushed_at": "2026-10-14T20:26:22Z"
+  },
+  "SGit-AI/SGit-AI__Website__Hooks": {
+   "branch": "dev",
+   "head": "ee1d7c1f392dd563bf913482e72cfffa89b72a01",
+   "head_time": "2026-10-14T21:25:16+01:00",
+   "pushed_at": "2026-10-14T20:25:26Z"
+  },
+  "SGit-AI/SGit-AI__Website__Influences": {
+   "branch": "dev",
+   "head": "4a61325f6c6e4d402fbaa1c13b1ffa92cbbfdbb3",
+   "head_time": "2026-09-08T14:57:33Z",
+   "pushed_at": "2026-09-08T14:58:00Z"
+  },
+  "SGit-AI/SGit-AI__Website__Infographics": {
+   "branch": "dev",
+   "head": "fc633041abb6c58602ed867b4dad20a260e82c38",
+   "head_time": "2026-08-24T10:34:48Z",
+   "pushed_at": "2026-08-24T10:35:21Z"
+  },
+  "SGit-AI/SGit-AI__Website__Investors": {
+   "branch": "dev",
+   "head": "6fee8e0a870c853a4f66b00927ceb25338ed6f78",
+   "head_time": "2026-10-29T03:31:12Z",
+   "pushed_at": "2026-10-29T03:32:04Z"
+  },
+  "SGit-AI/SGit-AI__Website__Issues-FS": {
+   "branch": "dev",
+   "head": "08e6077efecfadc845465a5273e19c42a974c1c5",
+   "head_time": "2026-08-22T22:54:49Z",
+   "pushed_at": "2026-08-22T22:55:05Z"
+  },
+  "SGit-AI/SGit-AI__Website__LLMs": {
+   "branch": "dev",
+   "head": "4440fb3f3a7e391e97054efbe83b3f90fc5ee21c",
+   "head_time": "2026-08-25T13:41:42Z",
+   "pushed_at": "2026-10-20T23:31:38Z"
+  },
+  "SGit-AI/SGit-AI__Website__MyFeeds": {
+   "branch": "dev",
+   "head": "b6ce8b8c26d3d84ac7b228c7766adf2fc8345ca4",
+   "head_time": "2026-09-15T01:49:46Z",
+   "pushed_at": "2026-09-15T01:50:11Z"
+  },
+  "SGit-AI/SGit-AI__Website__Newsroom": {
+   "branch": "dev",
+   "head": "fb36c13c4d269f776316f29fa819f77e262f18d2",
+   "head_time": "2026-12-31T12:34:19Z",
+   "pushed_at": "2026-12-31T12:34:29Z"
+  },
+  "SGit-AI/SGit-AI__Website__Newsroom__2026": {
+   "branch": "dev",
+   "head": "a62c9ce9208d6ebf61c783514a4f979fbae82ece",
+   "head_time": "2026-10-22T15:38:10Z",
+   "pushed_at": "2026-10-22T15:38:12Z"
+  },
+  "SGit-AI/SGit-AI__Website__Newsroom__2026__Oct": {
+   "branch": "dev",
+   "head": "b73e7dd6954e77729ddbe4690a45c504a284aeea",
+   "head_time": "2026-10-22T15:38:11Z",
+   "pushed_at": "2026-10-22T15:38:12Z"
+  },
+  "SGit-AI/SGit-AI__Website__Newsroom__2026__Oct__PHP": {
+   "branch": "dev",
+   "head": "469bc18d700b04bd0f86beb6bab233e5ec2b847c",
+   "head_time": "2026-10-26T00:52:49Z",
+   "pushed_at": "2026-12-21T08:55:19Z"
+  },
+  "SGit-AI/SGit-AI__Website__Newsroom__2026__Oct__PHP__data": {
+   "branch": "dev",
+   "head": "6d500d6390cf9b913ce5ad974847329b086f1d9d",
+   "head_time": "2026-11-04T11:13:16Z",
+   "pushed_at": "2026-11-04T11:13:32Z"
+  },
+  "SGit-AI/SGit-AI__Website__Newsroom__2026__Oct__PHP__press": {
+   "branch": "dev",
+   "head": "1dcdb176755646e7189fa5a928f5e641fd77d926",
+   "head_time": "2026-11-04T06:42:23Z",
+   "pushed_at": "2026-11-04T06:48:35Z"
+  },
+  "SGit-AI/SGit-AI__Website__Newsroom__2026__Oct__PHP__refs": {
+   "branch": "dev",
+   "head": "ac9ca6fc5df74ffb0e513e104101b8a76a85e98f",
+   "head_time": "2026-11-04T06:51:07Z",
+   "pushed_at": "2026-11-04T06:51:13Z"
+  },
+  "SGit-AI/SGit-AI__Website__Newsroom__2026__Oct__PHP__site": {
+   "branch": "dev",
+   "head": "002fa518afb2dce394162c08ded0c89133b04aea",
+   "head_time": "2026-11-13T00:41:30Z",
+   "pushed_at": "2026-11-13T00:41:32Z"
+  },
+  "SGit-AI/SGit-AI__Website__Newsroom__2026__Oct__PHP__team": {
+   "branch": "dev",
+   "head": "776674de0c9900b7be7fb774f4faa0c549c09f56",
+   "head_time": "2026-11-22T15:58:12Z",
+   "pushed_at": "2026-11-22T15:58:14Z"
+  },
+  "SGit-AI/SGit-AI__Website__Newsroom__2026__Oct__PHP__updates": {
+   "branch": "dev",
+   "head": "85758f0210e1c7954396c8c9959fc68e83868ca0",
+   "head_time": "2026-11-04T06:49:37Z",
+   "pushed_at": "2026-11-04T06:49:39Z"
+  },
+  "SGit-AI/SGit-AI__Website__Newsroom__API": {
+   "branch": "dev",
+   "head": "da5f7b1a06467817ff0bfc65db1327ed803faf52",
+   "head_time": "2026-10-17T10:11:46Z",
+   "pushed_at": "2026-10-17T10:42:21Z"
+  },
+  "SGit-AI/SGit-AI__Website__Newsroom__PT": {
+   "branch": "dev",
+   "head": "a21f0acbb05e126c99e239561bd99026f21bf850",
+   "head_time": "2026-10-02T10:53:55Z",
+   "pushed_at": "2026-10-02T10:55:00Z"
+  },
+  "SGit-AI/SGit-AI__Website__Newsroom__SGit": {
+   "branch": "dev",
+   "head": "c34bc43c6bf81a015e63c2e33efb3395c9c466df",
+   "head_time": "2026-09-26T10:22:09Z",
+   "pushed_at": "2026-09-26T10:23:06Z"
+  },
+  "SGit-AI/SGit-AI__Website__NFRs": {
+   "branch": "dev",
+   "head": "10430ada11b78326a0b56127c6e0b20cf4ded904",
+   "head_time": "2026-08-25T13:38:45Z",
+   "pushed_at": "2026-08-25T13:39:02Z"
+  },
+  "SGit-AI/SGit-AI__Website__NHI": {
+   "branch": "dev",
+   "head": "7be970c8717bac6f7ed21ea9460d3f01824b081e",
+   "head_time": "2026-08-19T23:18:46Z",
+   "pushed_at": "2026-08-19T23:20:43Z"
+  },
+  "SGit-AI/SGit-AI__Website__Notebook-LM": {
+   "branch": "dev",
+   "head": "58dce93d680348374c4bdd867609da31a1d513ea",
+   "head_time": "2026-10-20T13:03:34Z",
+   "pushed_at": "2026-10-20T13:04:02Z"
+  },
+  "SGit-AI/SGit-AI__Website__Open-Security-Summit": {
+   "branch": "dev",
+   "head": "46384961e825e98114afb05c1616c567db465f61",
+   "head_time": "2026-10-21T14:01:18+01:00",
+   "pushed_at": "2026-10-23T17:50:06Z"
+  },
+  "SGit-AI/SGit-AI__Website__Open-Source": {
+   "branch": "dev",
+   "head": "fb672b5df5e096770a406c487ca9ddce47c91d48",
+   "head_time": "2026-09-06T16:59:09Z",
+   "pushed_at": "2026-09-08T14:51:36Z"
+  },
+  "SGit-AI/SGit-AI__Website__PKI": {
+   "branch": "dev",
+   "head": "ba96c2d90881e1b97b2b450e1481d38503cded49",
+   "head_time": "2026-11-23T22:49:46Z",
+   "pushed_at": "2026-11-23T22:49:47Z"
+  },
+  "SGit-AI/SGit-AI__Website__Presentation__The-Ultimate-Insider": {
+   "branch": "dev",
+   "head": "424b67a85437d10c04bd35f75eb09f23688ae42a",
+   "head_time": "2026-10-30T01:26:25Z",
+   "pushed_at": "2026-10-30T01:26:26Z"
+  },
+  "SGit-AI/SGit-AI__Website__Provider__ElevenLabs": {
+   "branch": "dev",
+   "head": "96a9a803a7bb4c68fdaddd86148baa531404fa07",
+   "head_time": "2026-09-08T00:55:53Z",
+   "pushed_at": "2026-09-08T00:56:45Z"
+  },
+  "SGit-AI/SGit-AI__Website__Provider__UnGovr": {
+   "branch": "dev",
+   "head": "69ee2773b30904853ad2eba7c17e80f8e22c4856",
+   "head_time": "2026-09-10T00:50:39Z",
+   "pushed_at": "2026-09-10T00:51:17Z"
+  },
+  "SGit-AI/SGit-AI__Website__Providers": {
+   "branch": "dev",
+   "head": "bc5b90567e9cd0bceeb878383bc6a80116f81adf",
+   "head_time": "2026-09-08T15:03:57Z",
+   "pushed_at": "2026-09-08T15:04:29Z"
+  },
+  "SGit-AI/SGit-AI__Website__Risks": {
+   "branch": "dev",
+   "head": "d4027a255f111b8a64cf5439a3ea83fc0777245f",
+   "head_time": "2026-08-27T09:58:50Z",
+   "pushed_at": "2026-08-27T09:59:11Z"
+  },
+  "SGit-AI/SGit-AI__Website__Ruv": {
+   "branch": "dev",
+   "head": "47b447585111b213071fda4e90c21927152071b7",
+   "head_time": "2026-10-21T13:42:53Z",
+   "pushed_at": "2026-10-21T13:42:56Z"
+  },
+  "SGit-AI/SGit-AI__Website__Secrets": {
+   "branch": "dev",
+   "head": "8984f7c21e7b22ecbd8940b0b56b2efed6a6ef5f",
+   "head_time": "2026-10-06T22:23:25Z",
+   "pushed_at": "2026-10-06T22:24:00Z"
+  },
+  "SGit-AI/SGit-AI__Website__Send": {
+   "branch": "dev",
+   "head": "8c0a78d31a1570e69d909aff5c22a1a8f0cfb659",
+   "head_time": "2026-12-31T13:02:20Z",
+   "pushed_at": "2026-12-31T13:31:56Z"
+  },
+  "SGit-AI/SGit-AI__Website__Send__API": {
+   "branch": "dev",
+   "head": "f8f912289a372e027e9c2383f861e66d83492199",
+   "head_time": "2026-12-29T15:06:39Z",
+   "pushed_at": "2026-12-29T15:36:20Z"
+  },
+  "SGit-AI/SGit-AI__Website__Send__Ask": {
+   "branch": "dev",
+   "head": "950e7ba1daa652ef21437cafc4e6f0bc7e1a49f2",
+   "head_time": "2026-12-31T11:58:37Z",
+   "pushed_at": "2026-12-31T13:20:59Z"
+  },
+  "SGit-AI/SGit-AI__Website__SG-Compute": {
+   "branch": "dev",
+   "head": "9e40843ea18a6db63f2852469cf1173ad269a2e5",
+   "head_time": "2026-08-25T02:30:28Z",
+   "pushed_at": "2026-08-25T02:34:42Z"
+  },
+  "SGit-AI/SGit-AI__Website__SG-Sentinel": {
+   "branch": "dev",
+   "head": "be542222759d316d18d2d15552d7fb5f31fc19eb",
+   "head_time": "2026-08-20T14:45:01Z",
+   "pushed_at": "2026-08-20T14:45:30Z"
+  },
+  "SGit-AI/SGit-AI__Website__Skills": {
+   "branch": "dev",
+   "head": "7f4d7fd9a7ef33165c445c457ad67ae577c8bce8",
+   "head_time": "2026-08-26T18:41:52Z",
+   "pushed_at": "2026-08-26T18:42:25Z"
+  },
+  "SGit-AI/SGit-AI__Website__Standards": {
+   "branch": "dev",
+   "head": "779de38bca32d7bde11d26a3e95f90e0d61e1ad3",
+   "head_time": "2026-08-25T11:40:13Z",
+   "pushed_at": "2026-08-25T11:40:41Z"
+  },
+  "SGit-AI/SGit-AI__Website__Startups": {
+   "branch": "dev",
+   "head": "eaf2c485668733572dc40d393958fd9dad9ca20d",
+   "head_time": "2026-10-20T23:09:40Z",
+   "pushed_at": "2026-10-20T23:10:06Z"
+  },
+  "SGit-AI/SGit-AI__Website__Store": {
+   "branch": "dev",
+   "head": "9592f44a1ca011ba0068f51f8984917df53cc503",
+   "head_time": "2026-09-17T12:57:14Z",
+   "pushed_at": "2026-09-17T12:57:56Z"
+  },
+  "SGit-AI/SGit-AI__Website__Storyboards": {
+   "branch": "dev",
+   "head": "015d7741807eb11e2189b748c4693f8dbace1442",
+   "head_time": "2026-10-21T00:14:03Z",
+   "pushed_at": "2026-10-21T00:14:07Z"
+  },
+  "SGit-AI/SGit-AI__Website__Storyboards__API": {
+   "branch": "dev",
+   "head": "0a3012ea01cf1192c9d1e653bc4ddadfcde85dd2",
+   "head_time": "2026-10-20T23:17:08Z",
+   "pushed_at": "2026-10-21T00:10:55Z"
+  },
+  "SGit-AI/SGit-AI__Website__Subscriptions": {
+   "branch": "dev",
+   "head": "cbe2a7c7ab023454f5f666e6ec3667bf13986295",
+   "head_time": "2026-08-25T15:32:40Z",
+   "pushed_at": "2026-08-25T15:33:20Z"
+  },
+  "SGit-AI/SGit-AI__Website__Teams": {
+   "branch": "dev",
+   "head": "80108b8f7ce69b12980612a47faca337e54a373f",
+   "head_time": "2026-09-08T15:35:01Z",
+   "pushed_at": "2026-09-08T15:35:34Z"
+  },
+  "SGit-AI/SGit-AI__Website__Threat-Modeling": {
+   "branch": "dev",
+   "head": "09ddd2754f5e1dca1aedc710bff2174d6071a295",
+   "head_time": "2026-09-08T15:28:17Z",
+   "pushed_at": "2026-10-13T12:31:29Z"
+  },
+  "SGit-AI/SGit-AI__Website__Twin__AWS": {
+   "branch": "dev",
+   "head": "0713115b34039af34da2e3b998573ead57a37982",
+   "head_time": "2026-10-23T10:00:17Z",
+   "pushed_at": "2026-10-23T10:00:50Z"
+  },
+  "SGit-AI/SGit-AI__Website__Twins": {
+   "branch": "dev",
+   "head": "46c5ea2d16d77bebb170c3b6817a23871cd2b936",
+   "head_time": "2026-08-25T13:30:35Z",
+   "pushed_at": "2026-08-25T13:31:18Z"
+  },
+  "SGit-AI/SGit-AI__Website__User": {
+   "branch": "dev",
+   "head": "b88b8f17ce88ee27324ce1237fe4f842861b18b3",
+   "head_time": "2026-10-21T15:44:07Z",
+   "pushed_at": "2026-10-21T15:44:29Z"
+  },
+  "SGit-AI/SGit-AI__Website__UX": {
+   "branch": "dev",
+   "head": "6f54e67597ef9cd6f4217260b91dda11b9c70214",
+   "head_time": "2026-10-25T21:42:26Z",
+   "pushed_at": "2026-10-28T14:26:43Z"
+  },
+  "SGit-AI/SGit-AI__Website__vCISO": {
+   "branch": "dev",
+   "head": "cdc7c8ce53448dc87a58309fc4e5a3dd883a3ffa",
+   "head_time": "2026-09-24T23:21:56Z",
+   "pushed_at": "2026-09-24T23:22:17Z"
+  },
+  "SGit-AI/SGit-AI__Website__Wardley-Maps": {
+   "branch": "dev",
+   "head": "8d0716184e813998c2795269eaabde64c673eb66",
+   "head_time": "2026-12-28T16:30:23Z",
+   "pushed_at": "2026-12-28T16:30:24Z"
+  },
+  "SGit-AI/SGit-AI__Website__Web-Summit": {
+   "branch": "dev",
+   "head": "f91b842c828eaaaa10edd256b6015b947fbbda49",
+   "head_time": "2026-12-11T21:13:54Z",
+   "pushed_at": "2026-12-11T21:13:57Z"
+  },
   "SovereignWeb-Site/Site__Delivery__F-0002__First-Deliveries": {
    "branch": "dev",
    "head": "ab0e15676db8307a72a640b5e4119033c78f4cbf",
@@ -302,9 +753,9 @@
   },
   "SovereignWebsite/AgileCell__Service__Skills": {
    "branch": "dev",
-   "head": "0a01cb38ded0ac56455f777486694fa4ff4f7788",
-   "head_time": "2026-12-31T00:41:58Z",
-   "pushed_at": "2026-12-31T00:43:18Z"
+   "head": "a58dce9b2bb1b6e8ba6e34c6749ada03370d1390",
+   "head_time": "2026-12-31T13:29:07Z",
+   "pushed_at": "2026-12-31T13:30:59Z"
   },
   "SovereignWebsite/AgileCell__Service__Web-Archive": {
    "branch": "dev",
@@ -488,21 +939,21 @@
   },
   "SovereignWebsite/Issues__RiskMandate": {
    "branch": "dev",
-   "head": "10f6367226154e4c562c3a307e3c8d1bb34d538d",
-   "head_time": "2026-12-31T12:25:34Z",
-   "pushed_at": "2026-12-31T12:27:46Z"
+   "head": "24de7caf29fee26e41405c19997cf180336e705e",
+   "head_time": "2026-12-31T13:30:25Z",
+   "pushed_at": "2026-12-31T13:30:57Z"
   },
   "SovereignWebsite/Issues__Send": {
    "branch": "dev",
-   "head": "81bb57f41d38a29be001d65abbba39630f39e878",
-   "head_time": "2026-12-31T12:19:58Z",
-   "pushed_at": "2026-12-31T12:27:37Z"
+   "head": "ecb82ab0669f24d2fc808a79b8658c05aa402999",
+   "head_time": "2026-12-31T13:28:48Z",
+   "pushed_at": "2026-12-31T13:30:16Z"
   },
   "SovereignWebsite/Issues__Skills": {
    "branch": "dev",
-   "head": "56e7c1fa03eb38087ecd1aba2edb42ff8379e667",
-   "head_time": "2026-12-31T10:27:04Z",
-   "pushed_at": "2026-12-31T11:10:49Z"
+   "head": "aae5c353d081631ae4a9f43970b2136ffbcb15e3",
+   "head_time": "2026-12-31T13:28:57Z",
+   "pushed_at": "2026-12-31T13:30:28Z"
   },
   "SovereignWebsite/Redirect__Agent__Infra": {
    "branch": "dev",
@@ -560,9 +1011,9 @@
   },
   "SovereignWebsite/Site__Agent__Accountant": {
    "branch": "dev",
-   "head": "389d6b26434688f81d970daa05b0da54c63e749d",
-   "head_time": "2026-12-31T12:11:00Z",
-   "pushed_at": "2026-12-31T12:12:07Z"
+   "head": "f4e95d3149da7a034f961bd322cbb58ec1ef1360",
+   "head_time": "2026-12-31T13:12:08Z",
+   "pushed_at": "2026-12-31T13:14:14Z"
   },
   "SovereignWebsite/Site__Agent__Acemusic": {
    "branch": "dev",
@@ -572,9 +1023,9 @@
   },
   "SovereignWebsite/Site__Agent__Agile-Cells": {
    "branch": "dev",
-   "head": "9f57bf6624a49fc0e8d7971557bd893612e17e26",
-   "head_time": "2026-12-31T00:58:53Z",
-   "pushed_at": "2026-12-31T00:58:56Z"
+   "head": "5a01a4475451d34c86293b2247efc36d0586eef3",
+   "head_time": "2026-12-31T12:58:39Z",
+   "pushed_at": "2026-12-31T12:58:41Z"
   },
   "SovereignWebsite/Site__Agent__AppSec-Threat-Modeling": {
    "branch": "dev",
@@ -650,9 +1101,9 @@
   },
   "SovereignWebsite/Site__Agent__Conductor": {
    "branch": "dev",
-   "head": "8efff30fec558e544abb441a1306f4f67d18a075",
-   "head_time": "2026-12-31T12:28:08Z",
-   "pushed_at": "2026-12-31T12:28:10Z"
+   "head": "0995f52aa227d091d3b799eae20cec03163ef5a7",
+   "head_time": "2026-12-31T13:31:29Z",
+   "pushed_at": "2026-12-31T13:31:32Z"
   },
   "SovereignWebsite/Site__Agent__Copywriter": {
    "branch": "dev",
@@ -662,9 +1113,9 @@
   },
   "SovereignWebsite/Site__Agent__Counsel": {
    "branch": "dev",
-   "head": "56fa89150b67001b0ad3a196dd3424dcf72b2cf1",
-   "head_time": "2026-12-25T15:21:12Z",
-   "pushed_at": "2026-12-25T15:22:24Z"
+   "head": "3bce56b6c69d5eb4a4c4b968c0dce08def54785f",
+   "head_time": "2026-12-31T13:01:00Z",
+   "pushed_at": "2026-12-31T13:02:26Z"
   },
   "SovereignWebsite/Site__Agent__Creative-Director": {
    "branch": "dev",
@@ -686,9 +1137,9 @@
   },
   "SovereignWebsite/Site__Agent__CRM-ChatGPT": {
    "branch": "dev",
-   "head": "fde6585a514ce9db044be419be7f954397de4baa",
-   "head_time": "2026-12-31T10:35:11Z",
-   "pushed_at": "2026-12-31T10:35:18Z"
+   "head": "41eebec14efa85934a7ab00e76d7d9f6c742ed96",
+   "head_time": "2026-12-31T12:31:12Z",
+   "pushed_at": "2026-12-31T12:31:17Z"
   },
   "SovereignWebsite/Site__Agent__Cyber-Essentials": {
    "branch": "dev",
@@ -710,9 +1161,9 @@
   },
   "SovereignWebsite/Site__Agent__Decisions": {
    "branch": "dev",
-   "head": "0eae29ed044a576b900a095bb0f24f1b8b423018",
-   "head_time": "2026-12-31T12:27:47Z",
-   "pushed_at": "2026-12-31T12:27:53Z"
+   "head": "238a997e034ed17e55bf320329a8d54375797d30",
+   "head_time": "2026-12-31T13:22:23Z",
+   "pushed_at": "2026-12-31T13:23:39Z"
   },
   "SovereignWebsite/Site__Agent__Decisions-CRM": {
    "branch": "dev",
@@ -734,9 +1185,9 @@
   },
   "SovereignWebsite/Site__Agent__Dev": {
    "branch": "dev",
-   "head": "82f75f749d363c41bcdd03664b87f0f119bc5304",
-   "head_time": "2026-12-31T12:28:05Z",
-   "pushed_at": "2026-12-31T12:28:07Z"
+   "head": "5bfbb578b8289c65820f5e137c8eab1e439f8777",
+   "head_time": "2026-12-31T13:30:03Z",
+   "pushed_at": "2026-12-31T13:31:47Z"
   },
   "SovereignWebsite/Site__Agent__Dev-iOS": {
    "branch": "dev",
@@ -806,9 +1257,9 @@
   },
   "SovereignWebsite/Site__Agent__GCP": {
    "branch": "dev",
-   "head": "cfe263e38ab0ea8ceae6d696adff4699676d25d5",
-   "head_time": "2026-12-30T11:49:25Z",
-   "pushed_at": "2026-12-30T11:49:27Z"
+   "head": "acdb3d4b21d237cc68db3cd2e341074203066499",
+   "head_time": "2026-12-31T12:34:39Z",
+   "pushed_at": "2026-12-31T12:34:41Z"
   },
   "SovereignWebsite/Site__Agent__Head-of-Production": {
    "branch": "dev",
@@ -866,9 +1317,9 @@
   },
   "SovereignWebsite/Site__Agent__Infra": {
    "branch": "dev",
-   "head": "013dc46f459276542033c770244b367d23281d9d",
-   "head_time": "2026-12-30T19:17:38Z",
-   "pushed_at": "2026-12-30T19:19:29Z"
+   "head": "188289460a64f5dbc0bc7bf6ac056fc91f2fac1b",
+   "head_time": "2026-12-31T13:26:30Z",
+   "pushed_at": "2026-12-31T13:30:25Z"
   },
   "SovereignWebsite/Site__Agent__Instagram": {
    "branch": "dev",
@@ -878,9 +1329,9 @@
   },
   "SovereignWebsite/Site__Agent__JML": {
    "branch": "dev",
-   "head": "91b0a5a2dec073151c39c277202399551005b3fa",
-   "head_time": "2026-12-31T12:27:28Z",
-   "pushed_at": "2026-12-31T12:27:30Z"
+   "head": "9176d5f7070cfc0c0cf8f81f273ae48349c9f0ad",
+   "head_time": "2026-12-31T13:00:57Z",
+   "pushed_at": "2026-12-31T13:00:59Z"
   },
   "SovereignWebsite/Site__Agent__Journalist": {
    "branch": "dev",
@@ -908,9 +1359,9 @@
   },
   "SovereignWebsite/Site__Agent__Licence-to-Operate": {
    "branch": "dev",
-   "head": "44ba6f70d272ae8a3788033dc8e8222f127d451d",
-   "head_time": "2026-12-31T12:28:22Z",
-   "pushed_at": "2026-12-31T12:28:10Z"
+   "head": "502007cbd35871efdaed762df2e99478651e70ef",
+   "head_time": "2026-12-31T13:32:05Z",
+   "pushed_at": "2026-12-31T13:30:51Z"
   },
   "SovereignWebsite/Site__Agent__LLM": {
    "branch": "dev",
@@ -920,9 +1371,9 @@
   },
   "SovereignWebsite/Site__Agent__Maestro": {
    "branch": "dev",
-   "head": "4673f53af142f6cc60fb9145a584e7f4dd631e62",
-   "head_time": "2026-12-31T12:28:00Z",
-   "pushed_at": "2026-12-31T12:28:03Z"
+   "head": "45f01aab2c3aa938c1dbebfffd20876bf7ed7ee8",
+   "head_time": "2026-12-31T13:31:19Z",
+   "pushed_at": "2026-12-31T13:31:47Z"
   },
   "SovereignWebsite/Site__Agent__Maestro__ChatGPT__1": {
    "branch": "dev",
@@ -932,9 +1383,9 @@
   },
   "SovereignWebsite/Site__Agent__Maestro__Claude__1": {
    "branch": "dev",
-   "head": "7c606749d28916a05b2c199900ee11398a125185",
-   "head_time": "2026-12-31T12:25:26Z",
-   "pushed_at": "2026-12-31T12:25:29Z"
+   "head": "e7cc2df9c2e2438b7bf2d531ec4cf9bd22fd6469",
+   "head_time": "2026-12-31T13:31:38Z",
+   "pushed_at": "2026-12-31T13:31:46Z"
   },
   "SovereignWebsite/Site__Agent__Maestro__Claude__2": {
    "branch": "dev",
@@ -950,9 +1401,9 @@
   },
   "SovereignWebsite/Site__Agent__Maestro__Claude__4": {
    "branch": "dev",
-   "head": "f71cc9ca1aa133fd6f861b13a6d416e3231aef01",
-   "head_time": "2026-12-31T10:48:42Z",
-   "pushed_at": "2026-12-31T10:48:45Z"
+   "head": "85b589065feaa6d9fdda60d3162833bbf64cf278",
+   "head_time": "2026-12-31T12:48:44Z",
+   "pushed_at": "2026-12-31T12:48:46Z"
   },
   "SovereignWebsite/Site__Agent__Maestro__Claude__5": {
    "branch": "dev",
@@ -1136,9 +1587,9 @@
   },
   "SovereignWebsite/Site__Agent__Security": {
    "branch": "dev",
-   "head": "88a5ce1ba6eba7e9ee251e0059bf57b5af42b336",
-   "head_time": "2026-12-31T12:27:43Z",
-   "pushed_at": "2026-12-31T12:27:45Z"
+   "head": "493403b6e29f6b978d9635f2b0ed2818cbc41460",
+   "head_time": "2026-12-31T13:30:39Z",
+   "pushed_at": "2026-12-31T13:30:42Z"
   },
   "SovereignWebsite/Site__Agent__Sherpa": {
    "branch": "dev",
@@ -1508,9 +1959,9 @@
   },
   "SovereignWebsite/Site__Licences-To-Operate": {
    "branch": "dev",
-   "head": "323d7f8a3ab4363592bac3a96cf09d6d8fe54661",
-   "head_time": "2026-12-31T12:27:12Z",
-   "pushed_at": "2026-12-31T12:27:17Z"
+   "head": "610b618c137a7ddaceb57f31553a22019e87a93a",
+   "head_time": "2026-12-31T13:32:28Z",
+   "pushed_at": "2026-12-31T13:31:13Z"
   },
   "SovereignWebsite/Site__Manager__Ben-Fung": {
    "branch": "dev",
@@ -1640,9 +2091,9 @@
   },
   "SovereignWebsite/Site__Platform__Semgrep": {
    "branch": "dev",
-   "head": "0a61ea97e121eee23e26a45349f12c901aed1778",
-   "head_time": "2026-12-31T09:01:19Z",
-   "pushed_at": "2026-12-31T09:02:34Z"
+   "head": "ebb132511fb66890ef125cd8eb5baed6eae4a588",
+   "head_time": "2026-12-31T12:58:05Z",
+   "pushed_at": "2026-12-31T12:59:04Z"
   },
   "SovereignWebsite/Site__Platform__SGit": {
    "branch": "dev",
@@ -1652,9 +2103,9 @@
   },
   "SovereignWebsite/Site__Platform__SoundCloud": {
    "branch": "dev",
-   "head": "24453fcf4bfe35121308113bff4f27e0b391758a",
-   "head_time": "2026-12-31T11:23:51Z",
-   "pushed_at": "2026-12-31T11:25:02Z"
+   "head": "e8aa40e8b81afa93b635537a7b5698b9e9ed8016",
+   "head_time": "2026-12-31T13:00:37Z",
+   "pushed_at": "2026-12-31T13:02:20Z"
   },
   "SovereignWebsite/Site__Platform__Spotify": {
    "branch": "dev",
@@ -1936,7 +2387,7 @@
    "branch": "dev",
    "head": "e58d4ec63099000371ef65dc4c77e3f823029cbf",
    "head_time": "2026-12-30T18:36:43Z",
-   "pushed_at": "2026-12-31T10:24:06Z"
+   "pushed_at": "2026-12-31T12:28:24Z"
   },
   "SovereignWebsite/Site__Tool__Kit": {
    "branch": "dev",
@@ -2018,9 +2469,9 @@
   },
   "SovereignWebsite/SovereignWebsite__IaC": {
    "branch": "dev",
-   "head": "3da6bc7e7b1c5a2e2176c0888026ab53a2172577",
-   "head_time": "2026-12-30T19:02:08Z",
-   "pushed_at": "2026-12-30T19:20:26Z"
+   "head": "6189ab8de89cf8e3b9d9114ebba011e1f66e1f2c",
+   "head_time": "2026-12-31T13:22:21Z",
+   "pushed_at": "2026-12-31T13:22:33Z"
   },
   "SovereignWebsite/SovereignWebsite__Org": {
    "branch": "dev",
