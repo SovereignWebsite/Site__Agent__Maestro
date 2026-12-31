@@ -98,6 +98,13 @@
    "That the record of a stop names the rule and not the words found (V5): rec.json is written but its content is not checked."
   ],
   "cl-3.abp": "Its points are cl-3.abp's to check; I do not speak for them.",
-  "verdict": "The cases cover most of V4 and the hash and list parts of V5. Five cases would close my points; none of them is a fault shown, only a case not tried."
+  "verdict": "The cases cover most of V4 and the hash and list parts of V5. Five cases would close my points; none of them is a fault shown, only a case not tried.",
+  "recheck": {
+   "at": "2026-12-31T20:51Z",
+   "read": "Site__Agent__Dev ea275c6, site/factory/dinis-cruz/cl-2/rm.vault/rehearsal/try-scan.py (SHA-256 8254a2a6f82fd639bded4f83db2fdcca59f206c29e59a9fb3f14d5f2aaaa15ad) with tools/runs.py 3e9f773a9797a14806a1c9ed6c40732898b398bbe99c8ed34ef4828243148133 (unchanged)",
+   "run": "85 of 85 ok in a scratch copy. My five cases are tried: 1 postal addresses (and two forms it does not find, said as such); 2 a session as a link and alone; 3 hidden data in PNG and WebP refused (and drawn words not found, said as such); 4 a group of three with the bad run at each place, nothing copied; 5 the record and the output name the rule and none of the words.",
+   "mutations": "Taking out the postal pattern, the picture refusal, the whole-group stop, or keeping words out of the record each makes the test fail (2, 9, 3 and 3 failures). Taking out the session rule fails nothing: other rules catch every form the test uses. Tried apart: without the rule, a session id in small letters (session_01abc..., cse_01abc...) passes; with it, it stops. So the rule works, but the test does not show it.",
+   "verdict": "yes; one case to add: a session id in small letters, so that the test fails without the session rule."
+  }
  }
 }

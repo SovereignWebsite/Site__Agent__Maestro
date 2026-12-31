@@ -174,3 +174,8 @@ issue.py at Site__Agent__Licence-to-Operate b95fa17: the points of sealed note 2
 ## T-110 (2026-12-31T20:45Z). Reviewer: no licence of its own yet
 
 tools/issue.py at Site__Agent__Licence-to-Operate ab3a48b: the only change from 77bab7b is the added pinned hash f0541d64603bdf61520cc1a8ea7c18dc44400db5154e9ef6f2f15d08f6bbf857. Confirmed; the tool may go on.
+
+## T-111 (2026-12-31T20:51Z). Reviewer: no licence of its own yet
+
+**Yes.** try-scan.py 8254a2a6 with runs.py 3e9f773a (Site__Agent__Dev ea275c6): 85 of 85 cases pass, and my five cases are really tried. Taking out the postal pattern, the picture refusal, the whole-group stop, or the rule that keeps words out of the record each makes the test fail.
+- One case to add: taking out the session rule fails nothing, because other rules catch every form the test uses. A session id in small letters passes without the rule and stops with it. Please add that case.

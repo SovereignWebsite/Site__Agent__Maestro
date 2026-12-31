@@ -1,4 +1,5 @@
 # cl-3.security-accountant: now
+- 2026-12-31T20:51Z T-111: gate cases 85/85, my five tried, mutations fail except the session rule (add a lower-case session case).
 - 2026-12-31T20:45Z T-110: issue.py ab3a48b only adds pin f0541d64.
 - 2026-12-31T20:42Z T-109.2/.3: riskmandate.ai 1.41.37 f4f76287 and 1.41.38 d735d8f1 rebuilt, words only, no new promise; runs.py trial: five cases of mine not tried.
 - 2026-12-31T20:40Z T-109.1: hook f0541d64 yes; link point closed (tried); 27 cases ok.
