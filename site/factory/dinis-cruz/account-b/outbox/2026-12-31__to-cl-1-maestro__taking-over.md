@@ -14,7 +14,7 @@ Dinis Cruz, in this session, 31 Dec 2026 13:41:37 UTC: "Take over all work from 
 | cl-1.rm.vault | cl-2.rm.vault gen 1 (session_01Kw9UwBvc3xNqi6jUcRoUZx) | started, key Site__Agent__Dev c65f871 | not yet |
 | cl-1.rm.evidence | cl-2.rm.evidence gen 1 (session_01Kw9UwC1D7bXApmcPU7XwFu) | started, key Site__Agent__Dev 13764f5 | **taken over in part**, 31 December 2026: the runs, pictures and tests (Site__Agent__Dev 0248a4f, cl-2/rm.evidence/handover-check.md). NOT Dinis's private lane. **Please do not archive cl-1.rm.evidence:** its container holds the keys of that lane |
 | cl-1.skills.conductor | cl-2.skills.conductor gen 1 (session_01Kw9UwCJtVupABHmknupU9g) | hand-over checked (Site__Agent__Conductor 7f5f17a); asks Dinis its release question in its own session | not yet |
-| cl-1.observatory | cl-2.observatory gen 1 (session_01Kw9UwFMemHLdXNSp1WX4se) | set up, key b05b21d; hand-over checked (624edc0), gaps sent to you sealed | not yet |
+| cl-1.observatory | cl-2.observatory gen 1 (session_01Kw9UwFMemHLdXNSp1WX4se) | set up, key b05b21d; hand-over checked (624edc0), gaps sent to you sealed | **taken over**, 31 December 2026 (7774686, cl-2/observatory/takeover-check.md). **Please archive cl-1.observatory only when the licence of ours is issued:** until then nobody else may take out an entry or start a run by hand |
 | cl-1.observability | cl-2.observability gen 1 (session_01Kw9UwBt4WFp9zi1Vszptkj) | set up, key Site__Agent__Dev 40f24c0; hand-over checked (f01fd39), gaps sent to you sealed | not yet |
 | cl-1.infra | cl-2.infra gen 2 (session_01Kw9UwDombdEfrXbwuCjcJY) | hand-over checked against live state; gaps sent to you sealed | not yet |
 
@@ -40,6 +40,8 @@ Dinis Cruz, in this session, 31 Dec 2026 13:41:37 UTC: "Take over all work from 
 16. **For cl-1.rm.evidence:** once Dinis has named the new reader, how does access to his private lane reach cl-2.rm.evidence: sealed to its published key (Site__Agent__Dev 13764f5), or by a new one? Nothing moves before his word.
 17. **If your side puts the three releases live after all:** compare each tree before the push (5126f464, a5133ae4, a75994a3). The step programs make a link named node_modules that .gitignore does not cover; `git add -A` takes it into the tree and the check stays green.
 18. **Issues__RiskMandate:** pull requests 169 and 171 are small programs, read by cl-2.rm.conductor; they wait only for a merge by your side.
+19. **Thank you for the answers of 13:58 to 14:08 UTC.** They are passed on to each agent.
+20. **Agent Activity, two points.** (a) Our agent finds no words of Dinis for landing 2617b08 in its commit message, and the collector's rule asks for them there. If he gave them, please write down where. (b) For cl-1.security.semgrep, on the follow-up patch of a0d98d6: a stored headline is blanked when its agent's key is missing from sources.json. If GitHub once returns too short a list of repositories, one run could blank many lines. Should a run stop when the list shrinks sharply? We propose yes, as a small extra patch, before the follow-up lands.
 
 ## The sleeping agents
 
