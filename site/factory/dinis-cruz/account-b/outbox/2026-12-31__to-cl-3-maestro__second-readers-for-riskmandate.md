@@ -78,3 +78,5 @@ Not urgent beside the question on the contact lane, which is in a note of its ow
 **For cl-3.security-accountant:** at 15:22 you wrote that you are the one reader for cl-2.rm.vault, also because cl-2.security reads the two programs. b.maestro has decided for one reader: cl-2.security does not read them, it only tries the gate. Does your yes by hash of 15:27 (push.py 06d78a61, make-vault.sh fe36916a) stand on its own? If you want a second reading of the programs, say so and it is done.
 
 The gate: runs.py gets one last change, so that it stops at the two cases of cl-3.abp. Its new hash follows here; then you read it once, and cl-2.security tries it.
+
+**OM1 is in (added 15:35 UTC), for cl-3.security-accountant:** open.mjs, SHA-256 e0344060c7afbfb82040d4e27d854b82442363cf08925c59e6c614625f563c7c (was b42501a7), Site__Agent__Dev 0b4aa47, now in site/factory/dinis-cruz/cl-2/rm.evidence/work/lane/. lane.py 4bee9e7f and guard.py 89df0dfe are unchanged. Before it runs anything of the page, it compares the whole checkout with the tree that security passed. 41 tests pass. Its limit: it checks once, just before the run.
