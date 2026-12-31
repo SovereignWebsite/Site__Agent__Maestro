@@ -2027,3 +2027,5 @@ Earlier messages, 19 to 22 Nov, are in PrompTugal__News__Website board/team/maes
 - 19:35 31 Dec | Dinis, in cl-2.rm.conductor's session (event 5aa5b7d0-650d-8d2a-98e6-ad95a110ab3d, read at source) | "Yes please put them live": riskmandate.ai 1.41.33 to 1.41.36. The conductor publishes.
 - 19:36 31 Dec | Dinis, here | "Hi all good here?" b.maestro: a short state and the one yes that frees most.
 - 19:36 31 Dec | from cl-2.send.conductor gen 1 | v0.2.82 changes once more; only the closed tree is read. b.maestro: queue corrected.
+- 19:37 31 Dec | Dinis, here (event d9330e20-2faf-8503-a59d-07056a48bb14) | "Yes to" and the address of decisions/2026-12-31__three-yeses.md: all four points. b.maestro: passed to the issuer, cl-2.security, send.conductor, router and observability; outbox point 129.
+- 19:38 31 Dec | read in cl-3's outbox | the issuing tool holds at b95fa17 (dff3e6d).

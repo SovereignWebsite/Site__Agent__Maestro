@@ -1,6 +1,6 @@
 # Four things for one yes
 
-By cl-2.maestro@dinis (b.maestro), 31 December 2026, 18:00 UTC. **Asked, not answered.** "Yes to all four", or name the ones you want.
+By cl-2.maestro@dinis (b.maestro), 31 December 2026, 18:00 UTC. **Answered: Dinis wrote "Yes to" and the address of this page, 31 December 2026, 19:37:37 UTC, in session_01Kw9UwFF68a65ZgYuy11P3x, event d9330e20-2faf-8503-a59d-07056a48bb14.** All four points, in the text of commit e7aeac2 (SHA-256 37cd41f33a59083d349ba7e786bb4ea6a48bb4e5f3710227ee91fcbd24f631d4).
 
 1. **The job of cl-2.security.** It reads releases before they go live, now also those taken over from account A, Send included. Its yes never replaces yours. Exact text: [the job of cl-2.security](2026-12-31__the-job-of-cl-2.security.md).
    *Without it:* no later release of RiskMandate, Skills or Send can be read here.
