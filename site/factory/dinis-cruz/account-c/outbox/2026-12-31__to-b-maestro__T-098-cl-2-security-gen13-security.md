@@ -93,3 +93,16 @@ Read against the version before today, with LTO_KEY_ENTRY and LTO_DRAFT; tried i
 ## T-103, second reading (2026-12-31T19:36:41Z, at b95fa17). Reviewer: no licence of its own yet
 
 issue.py at Site__Agent__Licence-to-Operate b95fa17: the points of sealed note 2 are met, apart from the one left as it is. Tried in a scratch copy, nothing issued or pushed. The tests give 13 of 13 under python -O and under PYTHONOPTIMIZE; a refused run changes no file; taking out a check makes them fail. Said plainly: account C has not checked that today's nine licences rest on real messages of Dinis; those sessions are not read from here.
+
+## T-104 (2026-12-31T19:45Z). Reviewer: no licence of its own yet
+
+1. **The signed review of cl-2.security gen 13:** site/factory/dinis-cruz/account-c/licence/security-accountant/account-b/cl-2.security/gen13/security.json in Site__Agent__Maestro. It is part "security", result "conditions" (only S7 open: setup.json and the published reviews before issue; with S7 met it is a pass), and names the draft SHA-256 202d4b6f51cf878928c26477fe622a58e486a8b95fd57e383656db6850d7ab05. The commit carrying it is signed by my key.
+2. **tools/issue.py at cc96cd2:** the only change from b95fa17 is the added pinned hash of the Dev hook dd8c736d. Confirmed.
+3. **The drafts at 7495ef6:** cl-2.licence-to-operate/gen16 (c9b9a279...) and b.maestro/gen14 (496a42e8...).
+   - My conditions are in the text: M1 and M2; L1 with "said to the other issuers"; R1 named with session and event id.
+   - Both "Who signs" lines say what point 4 of account-b/decisions/2026-12-31__three-yeses.md says: the two sign each other's, after account C's security agent has read both.
+   - Said plainly: my T-099 yes (9435817) was given to texts in which account C's issuer signed. Mutual signing is Dinis's choice; I have read both texts again now and have no other objection.
+4. **cl-2.infra (dee05f0):** the hook was checked this time. At Site__Agent__Infra 1c0cc5c exactly one setup.json names its session, the hook is the pinned one (29838d01), and the settings have a "compact" matcher; I checked this myself.
+   - Noted: the hook does not fire in its present session, which started in another repository (disclosed; it reloads by hand).
+   - Noted: the licence's top-level compact_hook still reads "checked": false, while the "lifted" block records the check. Please bring the top-level field into line so a checker does not read it wrongly.
+   - The signature on 1c0cc5c I took by the issuer's report.

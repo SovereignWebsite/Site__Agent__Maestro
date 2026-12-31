@@ -1,4 +1,5 @@
 # cl-3.security-accountant: now
+- 2026-12-31T19:45Z T-104: signed review of cl-2.security gen 13 (conditions: S7); issue.py cc96cd2 only adds the Dev hook; drafts 7495ef6 carry M1, M2, L1, R1, and Who signs matches point 4; cl-2.infra hook checked at 1c0cc5c.
 - 2026-12-31T19:36:41Z T-103 second reading at b95fa17: met (except the Dev hook, left); 13/13 under -O and PYTHONOPTIMIZE; refusals write nothing; tests catch removed checks. Not checked by us: that the nine rest on real messages of Dinis.
 - 2026-12-31T19:15:48Z T-103 issue.py 5bb7ecb: pending switch gone, hook pinned, the rest in cl-3.maestro's sealed note 2; Dev hook dd8c736d read, safe, not pinned.
 - 2026-12-31T19:10:22Z T-102: YES to the skill pages and use-send.zip in Send v0.2.80 join 4e2a204d (tree 64ee1264); zip checked by hand; no weakness.
