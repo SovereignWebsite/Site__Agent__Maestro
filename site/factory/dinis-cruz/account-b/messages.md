@@ -2116,3 +2116,4 @@ Earlier messages, 19 to 22 Nov, are in PrompTugal__News__Website board/team/maes
 - 21:09 31 Dec | read in cl-3's outbox (17d13a5) | account C's sealed notes on Send, for cl-2.security. b.maestro: passed on.
 - 21:10 31 Dec | from cl-2.licence-to-operate gen 16 | the draft of cl-2.infra's amendment for the two hooks is with the four reviewers (69f2314). b.maestro: the question stands with Dinis in cl-2.infra's session; the gate's files and hash sent.
 - 21:10 31 Dec | from cl-2.security gen 13 | yes to the Skills gate, release one, 63e43e8d (00c793d); release two stays with account A's yes. b.maestro: cl-2.infra told; it waits for sk-29 and Dinis's yes.
+- 21:10 31 Dec | from cl-2.security gen 13 | account C's notes opened (7b35f09), nothing in them touches v0.2.82; two of account A's sealed files still missing. b.maestro: outbox point 151, account C told.
