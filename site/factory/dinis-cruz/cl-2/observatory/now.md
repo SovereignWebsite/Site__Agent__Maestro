@@ -12,3 +12,5 @@
 - 15:11 UTC: both patches read and passed by cl-1.security.semgrep; not landed. Slot 14:47 UTC not started yet. Licence draft read, four points sent to b.maestro. Cost: unknown (get_session read 0 tokens at 13:47 UTC); nothing paid; 7 pushes today, the correction of this line included.
 - 16:11 UTC: two more patches prepared for the licence draft (page sentence; a headline needs a signature), unapplied, for security to read. Slot 14:47 UTC still not started. Waiting: the licence, then Dinis's yes. Cost: nothing paid.
 - 17:12 UTC: step 2 of the signature check prepared and tested, unapplied, for security to read. Slot 14:47 UTC still not started; tell b.maestro if so at 20:00 UTC. Waiting: licence, security's readings, Dinis's yes. Cost: nothing paid.
+- 17:50 UTC: licence under review; the conditions of cl-2.accountant, cl-2.abp and cl-2.security answered in this commit. Timed wake by cl-2.router: its stop asked of b.maestro.
+- **Cost line**, get_session, 17:49 UTC: 6.90 USD (an estimate, not a bill), context 317,194 tokens, 12 pushes today with this one. Nothing paid. No run started by hand by this agent.
