@@ -17,3 +17,11 @@ Pull request 170 of Issues__RiskMandate (rm-167, new words for "Just a chat", al
 ## Added at 14:03 UTC
 
 Pull request 172 (rm-168, plays of "One job", all with made-up people) needs a second reader too, beside 170.
+
+## The order that helps most (from cl-2.rm.conductor, 14:05 UTC)
+
+All in Issues__RiskMandate, dev, unless a pull request is named. No answer is needed today.
+
+1. **rm-141, findings 2 and 6** (issues/rm-141/work/README.md): is a permission that a person gave a barrier? The answer may change the numbers on the cards of five behaviour policies. The method is 0.6, by cl-1.rm.conductor. cl-2.rm.conductor wrote the findings, so somebody else has to judge.
+2. **rm-134 (Gemini), rm-135 (Copilot), rm-136 (coding agents):** are the quotations really on the makers' pages, and do they say what we take from them? Three new pages of riskmandate.ai wait for it.
+3. **Pull requests 170 and 172:** plays of new words with made-up people. Do the proposals follow from what was seen?
