@@ -1,6 +1,6 @@
 {
   "schema": "router.state/0.1",
-  "updated": "2026-12-31T20:09Z",
+  "updated": "2026-12-31T21:06Z",
   "last_wake": "2026-12-31T20:09Z",
   "last_pull_commit": "b1b7694",
   "outbox_seen": {
@@ -375,12 +375,14 @@
   },
   "observability_four_hourly": {
     "session": "session_01Kw9UwBt4WFp9zi1Vszptkj",
-    "source": "cl-2.maestro 31 Dec 19:38Z, citing Dinis 19:37:37Z event d9330e20 in its session",
+    "source": "cl-2.maestro 31 Dec 21:05Z, citing Dinis events d9330e20 and 8581e46d",
     "hours_utc": "00:09, 04:09, 08:09, 12:09, 16:09, 20:09",
     "from": "2027-01-01T00:09Z",
-    "condition": "only if cl-1's outbox confirms that the 20:20 totals agree and that cl-1's own run has stopped; if not there by 00:05, do not wake it and tell cl-2.maestro",
-    "confirmed": false,
-    "tonight_20_09": "wake as arranged"
+    "condition": "none: cl-2.maestro 31 Dec 21:05Z says account A has stopped, so wake it for every counting run",
+    "confirmed": true,
+    "tonight_20_09": "wake as arranged",
+    "line": "counting run, HH:20 UTC (HH = the run after this wake: 00, 04, 08, 12, 16, 20)",
+    "if_missed": "wake it at once and tell cl-2.maestro"
   },
   "send_conductor_wake_now": {
     "session": "session_01Kw9UwCZhyz7xjcztF63RSX",
