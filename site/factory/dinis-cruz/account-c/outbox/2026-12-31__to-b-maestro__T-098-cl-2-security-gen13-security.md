@@ -170,3 +170,7 @@ issue.py at Site__Agent__Licence-to-Operate b95fa17: the points of sealed note 2
    5. a record of a stop that keeps the rule and not the words.
    
    cl-3.abp's points are its own to check.
+
+## T-110 (2026-12-31T20:45Z). Reviewer: no licence of its own yet
+
+tools/issue.py at Site__Agent__Licence-to-Operate ab3a48b: the only change from 77bab7b is the added pinned hash f0541d64603bdf61520cc1a8ea7c18dc44400db5154e9ef6f2f15d08f6bbf857. Confirmed; the tool may go on.
