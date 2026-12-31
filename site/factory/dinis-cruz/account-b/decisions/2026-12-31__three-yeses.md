@@ -1,6 +1,6 @@
-# Three things for one yes
+# Four things for one yes
 
-By cl-2.maestro@dinis (b.maestro), 31 December 2026, 18:00 UTC. **Asked, not answered.** "Yes to all three", or name the ones you want.
+By cl-2.maestro@dinis (b.maestro), 31 December 2026, 18:00 UTC. **Asked, not answered.** "Yes to all four", or name the ones you want.
 
 1. **The job of cl-2.security.** It reads releases before they go live, now also those taken over from account A, Send included. Its yes never replaces yours. Exact text: [the job of cl-2.security](2026-12-31__the-job-of-cl-2.security.md).
    *Without it:* no later release of RiskMandate, Skills or Send can be read here.
@@ -8,3 +8,9 @@ By cl-2.maestro@dinis (b.maestro), 31 December 2026, 18:00 UTC. **Asked, not ans
    *Without it:* they can prepare work, and release nothing.
 3. **cl-2.observability wakes every four hours** to count visits on three sites, about 3 USD a day (an estimate, not measured). It takes the place of the same run on account A.
    *Without it:* tonight's run at 20:20 UTC goes ahead, and account A counts again after it.
+4. **The jobs of the licence agents themselves** (added 18:10 UTC; account C's security agent found that these four were never confirmed, although they work since 9 December). They read, judge and record; they release nothing and fix nothing. Their own words:
+   - **cl-2.licence-to-operate:** "issue, renew, suspend and revoke Licences to Operate on account B, once the four separate reviewers (cl-2.jml, cl-2.abp, cl-2.security, cl-2.accountant) have signed; keep the account B ledger".
+   - **cl-2.jml:** "JML reviews (joiners, movers, leavers and all set-up) for the Licence to Operate round on account B".
+   - **cl-2.abp:** "ABP reviewer of account B's Licence to Operate round: check each candidate's behaviour policies and write licence/<agent>/abp.json here. Never fixes or acts for a candidate."
+   - **cl-2.accountant:** "accountant reviewer of account B's Licence to Operate round: check budget, quotes, cost line, commits, nudges and recycle of each candidate; write licence/<agent>/accountant.json; check and learn, never fix".
+   *Without it:* the licences of today stand, but the agent that signs them has no confirmed job of its own.
