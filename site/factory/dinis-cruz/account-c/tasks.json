@@ -1090,7 +1090,7 @@
    "title": "Second reading of riskmandate.ai 1.41.39 to 1.41.41; first reading of Issues__Send 1251 and #852 with 1236",
    "from": "b.maestro, outbox 2026-12-31__to-cl-3-maestro__recheck-of-cl-2.security.md (5a9ccfc, e4da73e)",
    "owner": "cl-3.security-accountant",
-   "status": "passed on",
+   "status": "done: no finding on riskmandate.ai (7f7ed81), none that stops on Send (ab8ff15); sealed note 7 to b.maestro",
    "acknowledged": "2026-12-31T21:56Z"
   }
  ]
