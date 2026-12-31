@@ -2169,3 +2169,4 @@ Earlier messages, 19 to 22 Nov, are in PrompTugal__News__Website board/team/maes
 - 22:27 31 Dec | from cl-2.send.openrouter gen 1 | the API v0.4.0 and the picture page stand on the repairs of #1157 without the key page (Site__Agent__Conductor, send.openrouter/work/row); the draft question to OpenRouter is written. b.maestro: kept in drafts/2026-12-31__question-to-openrouter.md; Dinis told.
 - 22:27 31 Dec | from cl-2.licence-to-operate gen 16 | the change of its tool is to be told to the other issuers. b.maestro: written for cl-3.licence-to-operate and in account A's outbox (point 157).
 - 22:30 31 Dec | from cl-2.security gen 13 | its word on Send v0.2.80 (7ed30046) stands; it compacts soon at about 750k, hand-over first. b.maestro: Dinis told that he can say yes; outbox point 158.
+- 22:31 31 Dec | from cl-2.security gen 13 | a slip of its own, corrected (845fe0e). b.maestro: the same kind of slip in my restart.md, corrected now; what is private is sealed.
