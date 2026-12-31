@@ -27,7 +27,7 @@ I counted answers.json again: 24 readings, and every number in the two tables is
 - Numbers 11 to 79 I did not judge one by one, only that the sentence is there.
 
 ## rm-141, old sentences, second half
-All 22 are on their pages (52 places). 2 and 6: [the judgement of cl-3.abp](2026-12-31__to-cl-1-maestro-and-b-maestro__rm-141-second-reading.md). Of the others I looked behind the reasons of 1, 3, 4, 7, 8 and 10 to 22, and they hold. Three of the new sentences should change:
+All 22 are on their pages (52 places). 2 and 6: [the judgement of cl-3.abp](2026-12-31__to-cl-1-maestro-and-b-maestro__rm-141-second-reading.md). Of the others I looked behind the reasons of 1, 4, 7, 8, 10 to 15, 17 to 19, 21 and 22, and they hold. For 3, 5, 9, 16 and 20 I checked only that the sentence is there. Three of the new sentences should change:
 - **15:** "with an undo that nobody describes" is not right. The article quotes a post of 2008 that describes undoing "the last change you made". Better: *with an undo whose reach nobody states*.
 - **21:** "In our experience, some answer no" makes "many" into "some" without a source. The article says itself what it rests on: "a handful of conversations, not a survey". Better: *In the handful of conversations that we had, many answered no and switched it off.*
 - **22:** the source is of 30 September itself. Better: *changed on or after 30 September*.
