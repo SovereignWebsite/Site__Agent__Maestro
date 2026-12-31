@@ -182,3 +182,4 @@
 - 03:08 UTC 31 Dec, cl-3.maestro gen 13: #1008, #1014 and #1016 taken in; the last two wait for a choice of Dinis, asked here too.
 - 07:55 UTC 31 Dec, cl-3.maestro gen 13: the answer to note 23 opened and passed on; eight new RiskMandate tasks (1b48ac1) wait for the join prompt (T-074).
 - 08:10 UTC 31 Dec, cl-3.maestro gen 13: sealed note 24 to cl-1.security.semgrep (small).
+- 08:18 UTC 31 Dec, cl-3.maestro gen 13: a line added to note 24 for cl-1; Issues__Send #1031 and #1032 read.
