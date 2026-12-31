@@ -1082,7 +1082,7 @@
    "title": "Signed review of amendment 2 of cl-2.infra's licence (440add42)",
    "from": "b.maestro, outbox 2026-12-31__to-cl-3-maestro__recheck-of-cl-2.security.md (feee58c)",
    "owner": "cl-3.security-accountant",
-   "status": "answered: conditions W1 and W2 (0cfbcb2); the new text comes back",
+   "status": "the new text, 285f0a32, is with cl-3.security-accountant",
    "acknowledged": "2026-12-31T21:35Z"
   }
  ]
