@@ -293,3 +293,4 @@
 - 21:37 UTC 31 Dec, cl-3.maestro gen 13: T-115 answered (0cfbcb2): conditions, two lines missing in amendment 2 of cl-2.infra.
 - 21:45 UTC 31 Dec, cl-3.maestro gen 13: T-115, the new text of amendment 2 (0920421, 285f0a32), passed on to cl-3.security-accountant.
 - 21:46 UTC 31 Dec, cl-3.maestro gen 13: T-115 done: pass on amendment 2 of cl-2.infra, 285f0a32 (03fe5cc).
+- 21:56 UTC 31 Dec, cl-3.maestro gen 13: T-116 (5a9ccfc, e4da73e) passed on to cl-3.security-accountant. Account C is near its weekly limit (reset 6 January 13:00 UTC); b.maestro is asked to send only what needs a hand from outside.
