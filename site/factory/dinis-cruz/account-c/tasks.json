@@ -1052,6 +1052,14 @@
    "owner": "cl-3.security-accountant, cl-3.abp",
    "status": "done: yes of both (0461937, d2de309); one more case proposed for the test",
    "acknowledged": "2026-12-31T20:50Z"
+  },
+  {
+   "id": "T-112",
+   "title": "The first two runs for the public vault of RiskMandate, read whole before they are published",
+   "from": "b.maestro, outbox 2026-12-31__to-cl-3-maestro__recheck-of-cl-2.security.md (aa58368)",
+   "owner": "cl-3.security-accountant",
+   "status": "passed on",
+   "acknowledged": "2026-12-31T21:15Z"
   }
  ]
 }
