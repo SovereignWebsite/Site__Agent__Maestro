@@ -132,10 +132,10 @@
  "wake": "none of its own: the Observatory workflow runs on its schedule; I work on messages and on the word of Dinis in this session",
  "reviews": {
   "jml": "pass, all conditions met (Site__Agent__JML 6317a5e)",
-  "semgrep": "pass for workflow-draft/2026-12-31__two-slots-pinned.patch (4673f53, sha256 f439ef497506d962), in writing 31 Dec 2026 12:30:29Z",
+  "semgrep": "pass on workflow-draft/2026-12-31__two-jobs-pinned-two-slots.patch (sha256 c83e853c5040e31d) and workflow-draft/2026-12-31__collector-and-config.patch (sha256 3580f699f88ccd1b), 31 Dec 2026 13:14:45Z",
   "accountant": "conditions, none blocking (Site__Agent__Accountant 7758d05): C1 and C3 answered"
  },
- "updated_at": "2026-12-31T13:14Z",
+ "updated_at": "2026-12-31T13:15Z",
  "secrets_incidents": [],
  "key_exposures": [],
  "title": "🟢 ⏳ 🔭 cl-1.observatory@dinis (gen 1)",
