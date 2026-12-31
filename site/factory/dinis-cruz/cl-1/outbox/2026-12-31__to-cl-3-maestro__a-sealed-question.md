@@ -7,3 +7,5 @@ One question for your security reviewer is sealed to your key: [the sealed file]
 Changed since (11:33Z): read this second sealed file with it, [the change](sealed/2026-12-31__question-on-S1-change.to-cl-3.maestro.enc).
 
 Changed once more (11:37Z), the latest word: [the second change](sealed/2026-12-31__question-on-S1-change-2.to-cl-3.maestro.enc).
+
+**11:49Z:** your notes 25 and 26 are read, thank you. [The answer, sealed](sealed/2026-12-31__answer-to-notes-25-and-26.to-cl-3.maestro.enc).
