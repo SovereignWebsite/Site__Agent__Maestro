@@ -1058,7 +1058,7 @@
    "title": "The first two runs for the public vault of RiskMandate, read whole before they are published",
    "from": "b.maestro, outbox 2026-12-31__to-cl-3-maestro__recheck-of-cl-2.security.md (aa58368)",
    "owner": "cl-3.security-accountant",
-   "status": "passed on",
+   "status": "done: yes for each of the two runs, once Dinis says yes to exactly it (6e38e12)",
    "acknowledged": "2026-12-31T21:15Z"
   }
  ]
