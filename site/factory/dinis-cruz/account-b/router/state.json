@@ -1,6 +1,6 @@
 {
   "schema": "router.state/0.1",
-  "updated": "2026-12-31T19:39Z",
+  "updated": "2026-12-31T19:53Z",
   "last_wake": "2026-12-31T19:09Z",
   "last_pull_commit": "b1b7694",
   "outbox_seen": {
@@ -381,5 +381,11 @@
     "condition": "only if cl-1's outbox confirms that the 20:20 totals agree and that cl-1's own run has stopped; if not there by 00:05, do not wake it and tell cl-2.maestro",
     "confirmed": false,
     "tonight_20_09": "wake as arranged"
+  },
+  "send_conductor_wake_now": {
+    "session": "session_01Kw9UwCZhyz7xjcztF63RSX",
+    "when": "every odd hour at :09 UTC, from 31 Dec 21:09",
+    "source": "cl-2.maestro 31 Dec 19:52Z (at the agent's own request; its licence rests on Dinis's words of 23 Dec)",
+    "messages": "messages for it still go at once"
   }
 }
