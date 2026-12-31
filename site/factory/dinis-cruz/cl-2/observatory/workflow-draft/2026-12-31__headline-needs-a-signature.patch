@@ -1,0 +1,91 @@
+diff --git a/site/factory/dinis-cruz/cl-1/observatory/collector/observatory.mjs b/site/factory/dinis-cruz/cl-1/observatory/collector/observatory.mjs
+index 0e5a57d..9381b8b 100644
+--- a/site/factory/dinis-cruz/cl-1/observatory/collector/observatory.mjs
++++ b/site/factory/dinis-cruz/cl-1/observatory/collector/observatory.mjs
+@@ -150,6 +150,22 @@ function loadEvents(sinceIso) {
+ }
+ 
+ // ---------- one repository ----------
++// Which of these commits carry a signature (SSH or GPG): read from the commit objects themselves. Presence only: it is
++// not verified here (OB1a step 1). If the objects cannot be read, none counts as signed.
++function signedShas(shas, dir) {
++  const signed = new Set(); if (!shas.length) return signed;
++  const out = spawnSync('git', ['cat-file', '--batch'], { cwd: dir, input: shas.join('\n') + '\n', maxBuffer: 256 << 20, env: { ...process.env, ...GITENV } }).stdout;
++  let at = 0;
++  while (out && at < out.length) {
++    const nl = out.indexOf(10, at); if (nl < 0) break;
++    const m = out.subarray(at, nl).toString().match(/^([0-9a-f]{40,64}) commit (\d+)$/); at = nl + 1;
++    if (!m) continue;
++    const body = out.subarray(at, at + Number(m[2])).toString('utf8'); at += Number(m[2]) + 1;
++    // Only the header counts (up to the first empty line): a "gpgsig" line in the message is not a signature.
++    if (/^gpgsig(?:-sha256)? -----BEGIN (?:SSH|PGP) SIGNATURE-----$/m.test(body.split('\n\n', 1)[0])) signed.add(m[1]);
++  }
++  return signed;
++}
+ const SEP = '\x1f', REC = '\x1e';
+ async function scanRepo(r, prev, opts, work) {
+   const dir = join(work, r.repo.replace('/', '__'));
+@@ -164,10 +180,13 @@ async function scanRepo(r, prev, opts, work) {
+   const known = prev?.head && tryGit(['cat-file', '-e', `${prev.head}^{commit}`], dir) !== null;
+   const range = known ? [`${prev.head}..HEAD`] : ['HEAD', `--since=${(prev?.head_time ? since : new Date(Date.now() - opts.backfillDays * 864e5)).toISOString()}`];
+   const log = tryGit(['log', '--no-merges', `--format=%H${SEP}%cI${SEP}%s${SEP}%(trailers:key=Agent,valueonly,separator=%x2C)${REC}`, ...range], dir) || '';
+-  const commits = log.split(REC).map((x) => x.trim()).filter(Boolean).map((x) => {
++  const raw = log.split(REC).map((x) => x.trim()).filter(Boolean).map((x) => {
+     const [sha, t, s, agents] = x.split(SEP);
+-    return { title0: s, t: new Date(t).toISOString().replace('.000Z', 'Z'), repo: r.key, sha: sha.slice(0, 10), agent: label((agents || '').split(',')[0]) || null, title: '' };
+-  }).map(({ title0, ...c }) => (c.agent ? { ...c, title: clean(title0) } : c));
++    return { sha0: sha, title0: s, t: new Date(t).toISOString().replace('.000Z', 'Z'), repo: r.key, sha: sha.slice(0, 10), agent: label((agents || '').split(',')[0]) || null, title: '' };
++  });
++  // A headline is taken only from a commit with an Agent: label and a signature; every other commit is a count.
++  const signed = signedShas(raw.filter((c) => c.agent).map((c) => c.sha0), dir);
++  const commits = raw.map(({ title0, sha0, ...c }) => (c.agent && signed.has(sha0) ? { ...c, title: clean(title0) } : c));
+   // Which identity documents to read: a full rescan or a repository we hold no head for reads its whole tree;
+   // otherwise only the paths that changed since the last head (deleted ones drop their source).
+   let paths, deleted = [];
+diff --git a/site/factory/dinis-cruz/cl-1/observatory/collector/tests/removals.mjs b/site/factory/dinis-cruz/cl-1/observatory/collector/tests/removals.mjs
+index 6d8a318..d02949e 100644
+--- a/site/factory/dinis-cruz/cl-1/observatory/collector/tests/removals.mjs
++++ b/site/factory/dinis-cruz/cl-1/observatory/collector/tests/removals.mjs
+@@ -11,25 +11,31 @@ const HERE = dirname(fileURLToPath(import.meta.url)), T = mkdtempSync(join(tmpdi
+ const col = join(T, 'a/b/c/d/e/f/g/collector'), base = join(T, 'base'), data = join(T, 'data');
+ mkdirSync(dirname(col), { recursive: true }); cpSync(join(HERE, '..'), col, { recursive: true });
+ const g = (args, cwd) => execFileSync('git', args, { cwd, encoding: 'utf8', env: { ...process.env, GIT_CONFIG_GLOBAL: '/dev/null', GIT_AUTHOR_NAME: 't', GIT_AUTHOR_EMAIL: 't@example.invalid', GIT_COMMITTER_NAME: 't', GIT_COMMITTER_EMAIL: 't@example.invalid' } });
++// Commits are signed with a throwaway key made here, as our agents' commits are.
++execFileSync('ssh-keygen', ['-q', '-t', 'ed25519', '-N', '', '-f', join(T, 'key')]);
++const SIGN = ['-c', 'gpg.format=ssh', '-c', `user.signingkey=${join(T, 'key')}`, '-c', 'commit.gpgsign=true'];
+ const repos = [];
++const UNSIGNED = new Set(['SovereignWebsite/Unsigned']);
+ const make = (name, agents) => {
+   const w = join(T, 'work', name); mkdirSync(join(w, 'site/keys'), { recursive: true }); g(['init', '-q', '-b', 'dev'], w);
+   for (const a of agents) writeFileSync(join(w, 'site/keys', `${a.split('@')[0]}.json`), JSON.stringify({ agent: a, status: 'active' }));
+   writeFileSync(join(w, 'agent.json'), JSON.stringify({ agent: agents[0], parent: 'cl-9.gone@dinis' }));
+   g(['add', '-A'], w);
+-  for (const a of agents) g(['commit', '-q', '--allow-empty', '-m', `headline of ${a.split('@')[0]}\n\nAgent: ${a}`], w);
++  for (const a of agents) g([...(UNSIGNED.has(name) ? [] : SIGN), 'commit', '-q', '--allow-empty', '-m', `headline of ${a.split('@')[0]}\n\n${UNSIGNED.has(name) ? 'gpgsig -----BEGIN SSH SIGNATURE-----\n\n' : ''}Agent: ${a}`], w);
+   mkdirSync(dirname(join(base, name)), { recursive: true }); g(['clone', '-q', '--bare', w, join(base, `${name}.git`)], T);
+   repos.push({ repo: name, branch: 'dev', pushed_at: '2026-12-31T00:00:00Z' });
+ };
+ make('SovereignWebsite/Kept', ['cl-9.kept@dinis', 'cl-9.gone@dinis']); make('SovereignWebsite/Out', ['cl-9.other@dinis']); make('SGit-AI/Counted', ['cl-9.kept@dinis']);
++make('SovereignWebsite/Unsigned', ['cl-9.kept@dinis']);
+ writeFileSync(join(T, 'repos.json'), JSON.stringify(repos));
+ const run = (...x) => execFileSync('node', [join(col, 'observatory.mjs'), 'run', '--repos-file', join(T, 'repos.json'), '--backfill-days', '3650', ...x], { encoding: 'utf8', env: { ...process.env, OBSERVATORY_DATA: data, OBSERVATORY_GIT_BASE: `file://${base}/`, OBSERVATORY_ACTIVITY: '1', GITHUB_STEP_SUMMARY: '' } });
+ const read = () => Object.fromEntries([...['snapshot.json', 'activity.json', 'sources.json', 'state.json'].map((f) => [f, readFileSync(join(data, f), 'utf8')]), ['log', readdirSync(join(data, 'events')).map((f) => readFileSync(join(data, 'events', f), 'utf8')).join('')]]);
+ const fail = [], ok = (c, m) => { if (!c) fail.push(m); };
+ run(); let f = read(); const rows = () => f.log.trim().split('\n').map((l) => JSON.parse(l));
+-ok(rows().length === 4, `expected 4 commits, got ${rows().length}`);
++ok(rows().length === 5, `expected 5 commits, got ${rows().length}`);
+ ok(rows().find((e) => e.repo === 'SovereignWebsite/Kept' && e.agent === 'cl-9.kept@dinis')?.title === 'headline of cl-9.kept', 'a published agent lost its headline');
+ ok(rows().find((e) => e.repo === 'SGit-AI/Counted')?.title === '', 'a headline outside headline_orgs reached the log');
++ok(rows().find((e) => e.repo === 'SovereignWebsite/Unsigned')?.title === '', 'a commit without a signature got a headline (its message claims one)');
+ ok(f['snapshot.json'].includes('cl-9.gone@dinis') && f['sources.json'].includes('Out'), 'the entries to remove were never there');
+ // A line stored before this rule (the 13:32Z run wrote SGit-AI headlines raw) comes out blank on the next run.
+ { const ev = join(data, 'events'), fl = readdirSync(ev).find((x) => /^\d{4}-\d{2}\.jsonl$/.test(x));
+@@ -42,7 +48,7 @@ writeFileSync(join(col, 'removed.json'), JSON.stringify({ commits: [], labels: [
+ for (const mode of [[], ['--full']]) {
+   run(...mode); f = read(); const m = mode[0] || 'delta';
+   for (const [k, v] of Object.entries(f)) { ok(!/cl-9\.gone@dinis|headline of cl-9\.gone/.test(v), `${m}: ${k} still has the removed label`); ok(!v.includes('SovereignWebsite/Out'), `${m}: ${k} still has the removed repository`); }
+-  ok(rows().length === 3, `${m}: expected 3 commits left (the label's commit stays as a count), got ${rows().length}`);
++  ok(rows().length === 4, `${m}: expected 4 commits left (the label's commit stays as a count), got ${rows().length}`);
+ }
+ rmSync(T, { recursive: true, force: true });
+ if (fail.length) { console.error('removals: FAIL\n- ' + fail.join('\n- ')); process.exit(1); }
