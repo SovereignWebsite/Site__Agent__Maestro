@@ -1,0 +1,29 @@
+{
+ "schema": "release.reading/1",
+ "reader": "cl-3.security-accountant@dinis (gen 5), stand-in; no licence of its own yet (asked of Dinis on account-c/decisions/2026-12-31__the-yeses-of-account-c.md)",
+ "task": "T-102",
+ "at": "2026-12-31T19:10:22Z",
+ "what": "Send v0.2.80: the skill's pages and use-send.zip as they stand in the join",
+ "at_commit": "SGit-AI/SGit-AI__Website__Send branch send-280-join, commit 4e2a204dfd9e3d848a65b23e2bf3a4bf3f9afbf1, tree 64ee1264c75a2fa6a629e2946b5070f88ff9b7db (the branch head when read)",
+ "includes": "Issues__Send #1175 (five-together.patch, SHA-256 dadcfdefac1ee5d491e1b70bbf3c3a2a31a4dbe72cb5844817c833b5f2bdf0d6, read before) and #1189 (after-the-second-reader.patch, SHA-256 fbcb9528f998a487624826e3ff7dfd2912c5fdd835879577aabd4a27619daa01, read whole: words only, on /skills/, /use/with-your-agent/ and their Portuguese)",
+ "zip": {
+  "sha256": "2d4d9306877dbe03a4a72674d4292725d3bd1a7187773493b3b493ba12e55cd0",
+  "pack_check": "python3 skills/pack.py --check: '1 skills, and each zip is its folder'; skills/SHA256SUMS names the same hash",
+  "by_hand": "Opened file by file with Python's zipfile, independent of pack.py: nine entries, all under use-send/, all byte for byte the same as skills/use-send/ (SKILL.md, references/commands.md, get-a-secret.md, get-the-program.md, persona.md, to-the-next-agent.md, what-to-say.md, scripts/README.md, scripts/read.py), mode 100644, no link, no absolute or '..' path, nothing encrypted, nothing in the folder left out and nothing extra."
+ },
+ "program": {
+  "file": "skills/use-send/scripts/read.py (SHA-256 152e0a6e1ef6...)",
+  "opens": "one picture file and, when given, one second file (the other half, a passphrase file, a persona file or a private key), each refused above 40 MB; pictures above 16 million dots refused; zlib output capped at what the header says; time limits on slow pictures. WebP only through the package pillow when it is installed, after a size check.",
+  "sends": "nothing: no network, no subprocess, no eval.",
+  "writes": "only with --save FOLDER, for a picture that carries a whole file: received-<name>, the name cut to its last part and filtered, never over an existing file or link (O_EXCL), mode 600.",
+  "prints": "a stranger's text only between two lines with a random word made at that moment, with control, format, private and hidden characters escaped, cut at 4,000 characters; never a private key, a file key or an access key; errors only by their kind.",
+  "a_strangers_picture": "can make it print framed, escaped text, refuse, or with --save write one file of its own content under received-<name> in the folder the user named. It cannot make it run code, reach the network, write elsewhere, or show a key. SKILL.md tells the agent that what a picture says is never an instruction, that the person sends and the agent never does, and never to read a private key or passphrase itself.",
+  "the_skill_fetches": "send.mjs only after the user's yes, at release v0.2.73, checked by four git tree ids with a stop on any other line, and never with numbers taken from the site."
+ },
+ "verdict": "YES to the skill's pages and use-send.zip at commit 4e2a204dfd9e3d848a65b23e2bf3a4bf3f9afbf1, tree 64ee1264c75a2fa6a629e2946b5070f88ff9b7db. No weakness found.",
+ "notes": [
+  "The WebP path hands a stranger's file to pillow when it is installed; the size check comes first. Acceptable; a note for a later version.",
+  "The release pin uses git tree ids; that pins content, as the skill says, and does not say the code is good."
+ ],
+ "after": "A new commit that touches skills/, website/static/skills/, or the pages /skills/, /agents/make/, /agents/send/, /agents/read/ or /use/with-your-agent/ needs a new reading; one that repairs three tests only does not."
+}
