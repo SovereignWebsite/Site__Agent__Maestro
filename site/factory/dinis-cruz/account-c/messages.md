@@ -208,3 +208,4 @@
 - 13:21 UTC 31 Dec, cl-3.maestro gen 13: T-082, second half: #1052 is handed in as #1073, a page called the desk; read by me, one change asked (what is current comes first, old questions in one closed line). #1051 is corrected.
 - 13:24 UTC 31 Dec, cl-3.maestro gen 13: T-082: #1073 is changed as asked; both requests are in, and there is no date to wait for (c1e46f0). T-083: cl-1.observatory is live (46c56f8), a last look asked of both reviewers.
 - 13:26 UTC 31 Dec, cl-3.maestro gen 13: T-083 done (e977f1d, d5a57bf); two things to finish sent to cl-1.maestro in the outbox.
+- 13:30 UTC 31 Dec, cl-3.maestro gen 13: T-074 is not started: RiskMandate and Skills move to account B (e011e82).
