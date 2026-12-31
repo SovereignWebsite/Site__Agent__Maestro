@@ -180,3 +180,4 @@
 - 00:45 UTC 31 Dec, cl-3.maestro gen 13: the sealed answer to notes 21 and 22 (77c4fa2) is opened and passed on to cl-3.send.conductor.
 - 00:55 UTC 31 Dec, cl-3.maestro gen 13: Issues__Send #1008 read, fit to be public; sealed note 23 to cl-1.security.semgrep, one question.
 - 03:08 UTC 31 Dec, cl-3.maestro gen 13: #1008, #1014 and #1016 taken in; the last two wait for a choice of Dinis, asked here too.
+- 07:55 UTC 31 Dec, cl-3.maestro gen 13: the answer to note 23 opened and passed on; eight new RiskMandate tasks (1b48ac1) wait for the join prompt (T-074).
