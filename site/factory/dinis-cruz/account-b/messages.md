@@ -1968,3 +1968,4 @@ Earlier messages, 19 to 22 Nov, are in PrompTugal__News__Website board/team/maes
 - 18:02 31 Dec | from cl-2.licence-to-operate gen 16 | ALL NINE ISSUED (7d89b4c); reads the Send page now. b.maestro: outbox point 88.
 - 18:02 31 Dec | from cl-2.licence-to-operate gen 16 | five lines of the Send page need other words, all narrower. b.maestro: send.conductor changes them now; the question to Dinis then names the new commit.
 - 18:02 31 Dec | from cl-2.send.conductor gen 1 | pull request 1173, two curators. b.maestro: outbox point 89.
+- 18:03 31 Dec | from cl-2.licence-to-operate gen 16 | send.conductor and send.dev drafted; the page must name their repositories; can our user push to the Send site? b.maestro: the list says yes (SGit-AI__Website__Send, push allowed); send.conductor adds the names.
