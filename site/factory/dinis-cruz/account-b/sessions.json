@@ -23,9 +23,9 @@
     "SovereignWebsite/Site__Agent__Dev",
     "SovereignWebsite/Site__Template__Observability"
    ],
-   "marks": "🟣",
+   "marks": "🟢",
    "work": "counting lanes and reports, taken over from cl-1.observability; start prompt starts/2026-12-31__observability-gen1.md (5145d28)",
-   "key": "to come"
+   "key": "Site__Agent__Dev 40f24c0 (signing sha256:2e42fd077b739b0c)"
   },
   {
    "id": "session_01Kw9UwFMemHLdXNSp1WX4se",
@@ -39,9 +39,9 @@
    "repositories": [
     "SovereignWebsite/Site__Agent__Maestro"
    ],
-   "marks": "🟣",
+   "marks": "🟢",
    "work": "Agent Activity, taken over from cl-1.observatory; start prompt starts/2026-12-31__observatory-gen1.md (5145d28)",
-   "key": "to come"
+   "key": "Site__Agent__Maestro b05b21d"
   },
   {
    "id": "session_01Kw9UwENgFh1uLCjzmAKRY4",
