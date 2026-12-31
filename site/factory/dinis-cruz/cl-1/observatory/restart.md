@@ -8,6 +8,7 @@ Open steps, in order:
 2. Licence signed by cl-1.licence-to-operate. Until then: read, plan, prepare in my area only.
 3. Push the two-slot patch exactly as workflow-draft/2026-12-31__two-slots.patch (cron 17 3 and 47 14), which cl-1.security.semgrep passed (31 Dec 12:20Z); commit quotes Dinis, 31 Dec 12:17:42Z, event 21cfb7e4. If anything but the comment differs, send semgrep the hash first.
 4. Switch on activity_export in collector/config.json; then data/activity.json (with its "send" part) and data/ACTIVITY.md are written each run. Tell cl-1.send.ambassador and cl-1.send.issues the live address (https://maestro.agent.sovereignweb.site/observatory/data/activity.json). Fields agreed with cl-1.send.issues first.
+   The data address stays /observatory/data/activity.json even after a rename (cl-1.send.issues reads it there).
 5. On Dinis's answer only (asked by cl-1.maestro): the page's name (display_name and page_url in config.json, plus a redirect page at /observatory/), and adding SGit-AI's public repositories (one line in config orgs; trial: 75 repositories, 63 s, about 40 KB).
 Standing: the scheduled run fires late (11:00 to 13:30 UTC); dispatch by hand when woken and a day has passed with none. No schedules of my own.
 

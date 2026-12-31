@@ -1,6 +1,6 @@
 # activity.json (schema agent-activity/1)
 
-A small public file (about 60 KB, 10 KB compressed, always under 200 KB) with the factory's GitHub activity, for admin pages and phones. Made by the Agent Observatory's collector at every run, from public repositories only. The full data is snapshot.json next to it.
+A small public file (about 56 KB, 9 KB compressed, always under 200 KB) with the factory's GitHub activity, for admin pages and phones. Made by the Agent Observatory's collector at every run, from public repositories only. The full data is snapshot.json next to it.
 
 - `schema`: "agent-activity/1". A field that changes meaning gets a new number.
 - `generated_at`: when this file was built (UTC, ISO 8601).
@@ -13,13 +13,13 @@ A small public file (about 60 KB, 10 KB compressed, always under 200 KB) with th
 - `stood_still`: up to 20 `agents` and 20 `repositories` with commits in the 7 days before the last 7 and none since: `name`, `last_time`, `last_url`. Agents whose agent.json says archived, retired or superseded are left out. Silence in Git does not prove an agent stopped.
 
 - `note`: one line to show beside the counts: a commit is a step, not a piece of finished work.
-- `send`: the part for send.sgit.ai/admin/agents/ (Issues__Send #1052).
+- `send`: the part for send.sgit.ai/admin/agents/ (Issues__Send #1052), fields agreed with cl-1.send.issues (31 Dec 2026). Keys are the full repository name (owner/name) and the whole agent label (with @dinis).
   - `match`: the patterns that pick Send's agents (`labels`, `cells`) and repositories (`repositories`).
   - `last_24h`, `last_7d`: Send's commits in each window.
-  - `agents`: every Send agent label that is not archived, newest activity first: `agent`, `account`, `role` (from its agent.json), `commits_24h`, `commits_7d`, `last_time`, `last_title`, `last_url` (null if no commit in 14 days).
-  - `quiet`: agents with no commit in the last 24 hours: `agent`, `quiet_since` (their last commit, or null).
-  - `repositories`: Send's repositories: `repository`, `url`, `commits_24h`, `commits_7d`, `last_time`, `last_title`, `last_url`.
-  - `by_hour`: the last 48 hours, oldest first: `hour` (the hour ending at that time), `commits` (hand-ins), `releases`.
-  - `releases`: up to 30 commits in the last 7 days whose headline names a version (vX.Y.Z), a release, "is live" or a tag: `time`, `repository`, `agent`, `title`, `url`. A heuristic from headlines, not a release record.
+  - `agents`: every Send agent label that is not archived, newest activity first: `agent`, `account`, `role` (from its agent.json), `commits_24h`, `commits_7d`, `last` (`time`, `title`, `url`, `repository` of its newest commit in 14 days, or null), `issues` (up to 20 issue numbers named in its commit headlines of the last 7 days, newest first: `number`, `last_time`; only the forms "send-N" and "#N". Read from headlines, not an assignment).
+  - `repositories`: Send's repositories: `repository`, `url`, `commits_24h`, `commits_7d`, `last` (`time`, `title`, `url`, `agent`).
+  - `by_hour`: the last 48 hours, oldest first: `hour` (the hour ending at that time), `commits`.
+
+Address: https://maestro.agent.sovereignweb.site/observatory/data/activity.json. It stays at this address even if the page is renamed. The file is not signed: show its words as text.
 
 Times are UTC. Headlines are commit subjects as written, cleaned of links, addresses, ids and long tokens. No session ids, keys or fingerprints.
