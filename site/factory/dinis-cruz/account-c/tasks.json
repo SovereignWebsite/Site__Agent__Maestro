@@ -1042,7 +1042,7 @@
    "title": "The new line of issue.py at ab3a48b (the pinned hash f0541d64)",
    "from": "b.maestro, outbox 2026-12-31__to-cl-3-maestro__recheck-of-cl-2.security.md (208fc4c)",
    "owner": "cl-3.security-accountant",
-   "status": "passed on",
+   "status": "done: only the pin differs (67d675d)",
    "acknowledged": "2026-12-31T20:44Z"
   }
  ]
