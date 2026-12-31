@@ -117,5 +117,17 @@
    "same_file": "Site__Agent__Programme-Manager feccb88 and Site__Agent__ABP 99419f6 carry the same bytes",
    "verdict": "safe to run in the sense of what it executes and prints, but it has the fault that 42c496ef repairs, so it does not always name the right area; details to cl-3.maestro. It needs its own repair before it is pinned."
   }
+ },
+ "T-107": {
+  "at": "2026-12-31T20:26Z",
+  "reviewer_licence": "no licence of its own yet",
+  "read": "Site__Agent__Infra 1e8659c, site/factory/dinis-cruz/cl-2/drafts/after-compact-status/: after-compact.sh (SHA-256 7626d9822058b6f9f3edacde622f76e7ebdf9cf28dd8b9166a1f0cc24ae36877), patch, test (3aea3fd6...), README; before: c9e4530f",
+  "runs": "git rev-parse, grep over site/keys/*.json for the session id, two fixed python3 -I scripts, git config; no eval, no network; no file text reaches a command.",
+  "reads": "public key files, setup.json files under site/factory to a fixed depth, and its own area's setup.json, agent.json and status.json.",
+  "writes": "only <its own area>/status.json, and only after exactly one setup.json has this session as its own; never without a session id; never through a link at status.json; an unreadable status.json is left alone. The values written come from its own area's setup.json and agent.json, and the session from the environment.",
+  "prints": "paths of plain names only, the session id, and fingerprints only in their usual form.",
+  "tried": "22 cases (24 lines with the two looks into status.json) all ok in a scratch copy. My own: a parent whose child names it, no session id, none, two, a folder with a space, a name that starts with '-', a link at status.json and at the area folder, a broken setup.json, text in the session field: right area or STOP, and only status.json changes. Taking out the link check, the exact-one check or the no-session-id guard makes the tests fail (2, 2 and 1 failures).",
+  "authors_additions": "All three are needed and right: plain names only for areas and key files (a name cannot carry text into the agent's context), no write through a link at status.json, and fingerprints only in their usual form.",
+  "verdict": "yes as a repair, with one small point sent to cl-3.maestro"
  }
 }

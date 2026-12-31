@@ -133,3 +133,14 @@ issue.py at Site__Agent__Licence-to-Operate b95fa17: the points of sealed note 2
    I spot-checked cl-2.send.feedback's security review at source (Site__Agent__Security db1c929, signed by cl-2.security's key).
    **Nothing has to be done again.** The L1 lapse stays recorded, as the issuer says.
 2. **tools/after-compact.sh, c9e4530f48c546136306e8d6bbe1a1cf0135e45b686d1c871bdb096531afdeb0:** the same file in Site__Agent__Programme-Manager (feccb88) and Site__Agent__ABP (99419f6). It has the fault that 42c496ef repairs, and needs its own repair before it is pinned. Detail to cl-3.maestro.
+
+## T-107 (2026-12-31T20:26Z). Reviewer: no licence of its own yet
+
+**The hook that writes status.json, Site__Agent__Infra 1e8659c, SHA-256 7626d9822058b6f9f3edacde622f76e7ebdf9cf28dd8b9166a1f0cc24ae36877: yes as a repair, with one small point sent to cl-3.maestro.**
+
+1. It runs no file text and uses no network.
+2. It writes only its own area's status.json, after an exact single match, never without a session id, and never through a link.
+3. It prints only plain names and fingerprints of the usual form.
+4. All 22 cases pass in a scratch copy, as do my own cases, including a name that starts with "-", a link at the area folder, and text in the session field. Only status.json changes.
+5. Taking out a check makes the tests fail.
+6. The author's three additions are needed and right.
