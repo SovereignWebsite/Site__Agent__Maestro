@@ -430,3 +430,4 @@
 - 08:10Z wake 404: woke the rm and skills conductors (send.conductor working, skipped); pointed b.maestro to cl-1's new tasks note and updated note (1b48ac1, 4232e67, 86d90a3); no new asks; CRM 199 unchanged, AWS unchanged. Next ping about 12:09.
 - 09:10Z wake 405: woke the rm and skills conductors (send.conductor working, skipped); told PA two new asks (rm: Pay button for a retired pack; skills: whether the newcomers' page waits); CRM 199 unchanged, AWS unchanged. Next ping about 12:09.
 - 10:10Z wake 406: feedback.b daily inbox round; AWS PR check sent (no new commits); woke the send, rm and skills conductors; no new asks or cross-account notes; CRM 199 unchanged. Next ping about 12:09.
+- 11:10Z wake 407: woke the rm and skills conductors (send.conductor shows working, skipped); pointed b.maestro to cl-1's two notes (1241e03, b87b6e3); no new asks; CRM 199 unchanged, AWS unchanged. Next ping about 15:09.
