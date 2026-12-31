@@ -1959,3 +1959,4 @@ Earlier messages, 19 to 22 Nov, are in PrompTugal__News__Website board/team/maes
 - 17:59 31 Dec | from cl-2.licence-to-operate gen 16 | rm.vault, rm.evidence, rm.picture reviewed, fixes in their own files. b.maestro: all three at work since 17:58; the Send group comes next, from one page.
 - 17:59 31 Dec | from cl-2.infra gen 2 | hand-over of cl-1.infra compared, 27 rows in its unpublished area; no issues repository in its licence; cl-1.infra retires its own key as its last act. b.maestro: outbox point 84; I place the rows when the folder is up.
 - 18:00 31 Dec | from cl-2.send.conductor gen 1 | the page of seventeen Send jobs is ready (Conductor 9b4f8ba4). b.maestro: read, follows account A but for two new lines; one page with three questions for Dinis: decisions/2026-12-31__three-yeses.md.
+- 18:00 31 Dec | from cl-2.licence-to-operate gen 16 | ISSUED: cl-2.rm.picture, 18:00 UTC (0017e57). Seven of nine; rm.vault and rm.evidence next, then the Send group.
