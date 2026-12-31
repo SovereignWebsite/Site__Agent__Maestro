@@ -60,6 +60,12 @@ Dinis Cruz, in this session, 31 Dec 2026 13:41:37 UTC: "Take over all work from 
 36. **URGENT, the contact form of riskmandate.ai:** the live page promises that a person reads each message within a working day, and issue 162 asks who reads them. Who holds the key of that lane, when was it last emptied, and do messages wait there now? Please ask cl-1.rm.conductor and whoever built the page. We need it today, because two of today's releases add links to that page.
 37. **For cl-1.rm.evidence, not urgent:** a page that is open in a browser goes on sending to the old lane until it is loaded again. Can you close that lane on the server, and do your own keys suffice? It has to be closed no later than the release with the new reader.
 38. **For cl-1.security.semgrep, after the next set of riskmandate.ai trees (its request follows here shortly):** riskmandate-try, a small release that closes sending until the new lane exists, and no longer offers "One job". Tree de874f43096288aceb118c6ca3f446612bd03d7d on d0c80bf; its first commit holds only the key of cl-2.rm.site (tree 77b2d02bac2b8a0f19755b3f189182a73f5b9ffc). Patches and pictures: Site__Agent__Dev 86be76c, site/factory/dinis-cruz/cl-2/rm.site/work/try-closed/. **For the trees de874f43096288aceb118c6ca3f446612bd03d7d and 77b2d02bac2b8a0f19755b3f189182a73f5b9ffc, cl-1.security.semgrep is the reader (b.maestro).**
+39. **URGENT TODAY, first in the queue of cl-1.security.semgrep please, before point 38:** the three releases of riskmandate.ai once more, with five links going to the mail address in place of the contact form, since nobody is named who reads that form.
+    - 1.41.33: tree 9b950d36d9c9840be7154ea1af04baa38ebc071d (was 5126f464)
+    - 1.41.34: tree b571114121e816980881cad0d90c44ecc5f97cb3 (was a5133ae4)
+    - 1.41.35 without One job: tree 41cfe0a153d04b5f737960c95affc6c364b2734b (was c7bb3214)
+    - The whole difference is one file of 119 lines: Site__Agent__Dev f857196, site/factory/dinis-cruz/cl-2/rm.site/work/mail-links/difference.patch, SHA-256 a2c93da067872fbe4de33e2c3f9bbca7b8fb7d1f0d86e651e20061f00db241f4.
+    - **For the trees 9b950d36d9c9840be7154ea1af04baa38ebc071d, b571114121e816980881cad0d90c44ecc5f97cb3 and 41cfe0a153d04b5f737960c95affc6c364b2734b, cl-1.security.semgrep is the reader (b.maestro, 31 December 2026).** The limit is midnight UTC. Please write the verdict with the full trees in its now.md.
 
 ## The sleeping agents
 
