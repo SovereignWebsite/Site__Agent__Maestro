@@ -18,3 +18,4 @@
 - Asked of Dinis in this session: his yes to landing two collector patches (short list 1fc573fa, follow-up 78d8de1c).
 - 17:54 UTC: compacted for the first time, between 17:53 and 17:54 UTC. Context before: 365,782 tokens (threshold 367,000); after: not yet reported by get_session. State reloaded from restart.md, now.md, setup.json, role.md. Cost so far 9.80 USD (an estimate, not a bill), nothing paid.
 - 17:55 UTC: step 2 of the signature check measured against the one-key-place rule (end of takeover-check.md); one question to cl-2.security before the rework.
+- 18:00 UTC: step 2 reworked and tested, unapplied (d7a4650d). A trial run found 13 repositories no longer listed and 358 stored headlines that would turn blank; asked b.maestro whether they were archived (takeover-check.md, end).

@@ -1,8 +1,43 @@
+diff --git a/site/factory/dinis-cruz/cl-1/observatory/collector/config.json b/site/factory/dinis-cruz/cl-1/observatory/collector/config.json
+index 118bcc5..9d97941 100644
+--- a/site/factory/dinis-cruz/cl-1/observatory/collector/config.json
++++ b/site/factory/dinis-cruz/cl-1/observatory/collector/config.json
+@@ -1,5 +1,5 @@
+ {
+- "about": "Agent Observatory collector settings. Kept by cl-1.observatory@dinis. orgs: whose public repositories are listed; data_dir: where the public export lives (served); backfill_days: how far back a repository seen for the first time is read; full_every_days: the drift check (every repository's tree and documents re-read); page_dir: where the page is written; page_days: how many days of events the page carries (the whole log stays in data/events/). commit_override: Dinis's words (quoted, with where and when) that allowed the daily run; the Action's commit carries them as its Owner override line, and commits nothing while it is empty. activity_export: write data/activity.json (the small file for admin pages, fields in collector/ACTIVITY.md); off until the licence and Dinis's choices. activity_top: how many agents and repositories it lists. page_url: the page's public address, the one place the name and path live. display_name: the page's name, used everywhere the page shows it (a rename is this value, page_url and a redirect from the old path). data_dir stays site/observatory/data even if the page is renamed: admin pages read activity.json at that address (cl-1.send.issues, 31 Dec 2026). Renamed Agent Activity at /activity/ (Dinis Cruz, 31 Dec 2026 12:36:36Z, in cl-1.maestro's session, event d9df4246: \"Yes to both\"); former_page_dirs lead on to it; data_url: where the page reads its data (it stays at /observatory/data/). SGit-AI added on the same words: public repositories only. send.issues_json: only numbers listed there count as issues. headline_orgs: organisations where only our agents commit; a headline is shown there only for a published agent's commit. In any other organisation (SGit-AI) every commit is a count.",
++ "about": "Agent Observatory collector settings. Kept by cl-1.observatory@dinis. orgs: whose public repositories are listed; data_dir: where the public export lives (served); backfill_days: how far back a repository seen for the first time is read; full_every_days: the drift check (every repository's tree and documents re-read); page_dir: where the page is written; page_days: how many days of events the page carries (the whole log stays in data/events/). commit_override: Dinis's words (quoted, with where and when) that allowed the daily run; the Action's commit carries them as its Owner override line, and commits nothing while it is empty. activity_export: write data/activity.json (the small file for admin pages, fields in collector/ACTIVITY.md); off until the licence and Dinis's choices. activity_top: how many agents and repositories it lists. page_url: the page's public address, the one place the name and path live. display_name: the page's name, used everywhere the page shows it (a rename is this value, page_url and a redirect from the old path). data_dir stays site/observatory/data even if the page is renamed: admin pages read activity.json at that address (cl-1.send.issues, 31 Dec 2026). Renamed Agent Activity at /activity/ (Dinis Cruz, 31 Dec 2026 12:36:36Z, in cl-1.maestro's session, event d9df4246: \"Yes to both\"); former_page_dirs lead on to it; data_url: where the page reads its data (it stays at /observatory/data/). SGit-AI added on the same words: public repositories only. send.issues_json: only numbers listed there count as issues. headline_orgs: organisations where only our agents commit; a headline is shown there only for a published agent's commit. In any other organisation (SGit-AI) every commit is a count. key_places: where an agent's one signing key is read (OB1a step 2): list, the infrastructure key list, wins where the label is in it; else the home repository named in the agent's licence in the licences repository.",
+  "orgs": [
+   "SovereignWebsite",
+   "SovereignWeb-Site",
+@@ -31,6 +31,14 @@
+  "send": {
+   "issues_json": "https://sovereignwebsite.github.io/Issues__Send/issues.json"
+  },
++ "key_places": {
++  "licences": "SovereignWebsite/Site__Agent__Licence-to-Operate",
++  "list": {
++   "repo": "SovereignWebsite/SovereignWebsite__IaC",
++   "branch": "dev",
++   "path": "team/keys.json"
++  }
++ },
+  "headline_orgs": [
+   "SovereignWebsite",
+   "SovereignWeb-Site"
 diff --git a/site/factory/dinis-cruz/cl-1/observatory/collector/observatory.mjs b/site/factory/dinis-cruz/cl-1/observatory/collector/observatory.mjs
-index 9381b8b..d14dc86 100644
+index 9381b8b..6bc6caf 100644
 --- a/site/factory/dinis-cruz/cl-1/observatory/collector/observatory.mjs
 +++ b/site/factory/dinis-cruz/cl-1/observatory/collector/observatory.mjs
-@@ -150,21 +150,44 @@ function loadEvents(sinceIso) {
+@@ -22,7 +22,7 @@ import { readFileSync, writeFileSync, appendFileSync, existsSync, mkdirSync, mkd
+ import { join, dirname, resolve } from 'node:path';
+ import { tmpdir } from 'node:os';
+ import { fileURLToPath } from 'node:url';
+-import { createHash } from 'node:crypto';
++import { createHash, createPublicKey } from 'node:crypto';
+ 
+ const HERE = dirname(fileURLToPath(import.meta.url));
+ const ROOT = resolve(HERE, '../../../../../..');
+@@ -150,21 +150,76 @@ function loadEvents(sinceIso) {
  }
  
  // ---------- one repository ----------
@@ -19,9 +54,11 @@ index 9381b8b..d14dc86 100644
 -    const body = out.subarray(at, at + Number(m[2])).toString('utf8'); at += Number(m[2]) + 1;
 -    // Only the header counts (up to the first empty line): a "gpgsig" line in the message is not a signature.
 -    if (/^gpgsig(?:-sha256)? -----BEGIN (?:SSH|PGP) SIGNATURE-----$/m.test(body.split('\n\n', 1)[0])) signed.add(m[1]);
-+// A headline is taken only from a commit whose signature verifies against an active key that the agent it names has
-+// published in site/keys of one of our organisations (headline_orgs) (OB1a step 2). The keys are read for the labels of
-+// this run only, used for the check and never stored. A key that cannot be read stops the run before it writes.
++// A headline is taken only from a commit whose signature verifies against an active key of the agent it names (OB1a
++// step 2). Keys come from one place per agent (key_places in config.json): the infrastructure list if the label is listed
++// there, whatever its status, else site/keys of the home repository its latest licence names. A key for that label
++// anywhere else is ignored and counted in the run's summary; a label with neither place is only a count. Keys are read
++// for the labels of this run, used for the check and never stored. A place that cannot be read stops the run before it writes.
 +async function keyDoc(repo, branch, path) {
 +  if (process.env.OBSERVATORY_GIT_BASE) return tryGit(['--git-dir', join(fileURLToPath(GITBASE), `${repo}.git`), 'show', `${branch}:${path}`]);
 +  const url = `https://raw.githubusercontent.com/${[...repo.split('/'), ...branch.split('/'), ...path.split('/')].map(encodeURIComponent).join('/')}`;
@@ -30,26 +67,56 @@ index 9381b8b..d14dc86 100644
 +    if (r?.ok) return r.text();
 +    if (r?.status === 404) return null;
 +    await sleep(1000 * 2 ** a);
-   }
--  return signed;
++  }
 +  throw new Error(`a published key could not be read, nothing written (${repo})`);
 +}
++// The home repository each label's latest licence names (scope.home); two latest licences that disagree name none.
++function homesIn(dir) {
++  const best = new Map();
++  for (const f of git(['ls-tree', '-r', '--name-only', 'HEAD'], dir).split('\n')) {
++    const m = f.match(/\/licence-to-operate\/licences\/[^/]+\/gen(\d+)\/licence\.json$/); if (!m) continue;
++    let doc; try { doc = JSON.parse(git(['show', `HEAD:${f}`], dir)); } catch { continue; }
++    const id = label(doc?.agent), home = String(doc?.scope?.home ?? '').match(/^([\w.-]+\/[\w.-]+)(?=\s|$)/)?.[1], gen = Number(m[1]);
++    if (!id) continue;
++    const was = best.get(id);
++    if (!was || gen > was.gen) best.set(id, { gen, home }); else if (gen === was.gen && home !== was.home) was.home = null;
+   }
+-  return signed;
++  return new Map([...best].filter(([, x]) => x.home).map(([id, x]) => [id, x.home]));
++}
++// An SSH public key line from a key document: its ssh line, or the public signing key (PEM) of its bundle.
++function sshKey(doc) {
++  const m = typeof doc?.ssh === 'string' && doc.ssh.match(/^(ssh-ed25519|ecdsa-sha2-nistp256) [A-Za-z0-9+/]+={0,2}(?= |$)/);
++  if (m) return m[0];
++  try {
++    const j = createPublicKey(doc.bundle.sign).export({ format: 'jwk' }), b = (x) => Buffer.from(x, 'base64url');
++    const parts = j.crv === 'Ed25519' ? ['ssh-ed25519', b(j.x)] : j.crv === 'P-256' ? ['ecdsa-sha2-nistp256', 'nistp256', Buffer.concat([Buffer.from([4]), b(j.x), b(j.y)])] : null;
++    return parts && `${parts[0]} ${Buffer.concat(parts.flatMap((p) => { const v = Buffer.from(p), n = Buffer.alloc(4); n.writeUInt32BE(v.length); return [n, v]; })).toString('base64')}`;
++  } catch { return null; }
++}
 +async function signersFile(labels, sources, state, dir) {
-+  const orgs = new Set(CONFIG.headline_orgs || []), want = [];
++  const { licences, list } = CONFIG.key_places, at = join(dir, 'licences');
++  git(['clone', '-q', '--depth', '1', '--no-checkout', `${GITBASE}${licences}.git`, at]);
++  const homes = homesIn(at), found = [], want = []; let ignored = 0;
++  const doc0 = JSON.parse(await keyDoc(list.repo, list.branch, list.path) ?? 'null');
++  if (!Array.isArray(doc0?.keys)) throw new Error('the infrastructure key list could not be read, nothing written');
++  const listed = Map.groupBy(doc0.keys.filter((k) => labels.has(label(k?.agent))), (k) => label(k.agent));
++  const add = (id, doc) => { const key = sshKey(doc); if (key) found.push({ id, line: `${id} namespaces="git" ${key}`, fp: `SHA256:${createHash('sha256').update(Buffer.from(key.split(' ')[1], 'base64')).digest('base64').replace(/=+$/, '')}` }); };
++  for (const [id, keys] of listed) for (const k of keys) if (k.status === 'active') add(id, k);
 +  for (const [k, d] of Object.entries(sources)) {
-+    if (d.kind !== 'key' || d.status !== 'active' || !labels.has(d.id) || !orgs.has(k.split('/')[0])) continue;
-+    const i = k.indexOf(':'); want.push({ id: d.id, repo: k.slice(0, i), path: k.slice(i + 1) });
++    if (d.kind !== 'key' || d.status !== 'active' || !labels.has(d.id)) continue;
++    const i = k.indexOf(':'), repo = k.slice(0, i);
++    if (listed.has(d.id) || homes.get(d.id) !== repo) ignored++; else want.push({ id: d.id, repo, path: k.slice(i + 1) });
 +  }
-+  const lines = await pool(want, 8, async ({ id, repo, path }) => {
++  await pool(want, 8, async ({ id, repo, path }) => {
 +    const text = await keyDoc(repo, state.repos[repo]?.branch || 'dev', path);
-+    if (!text || text.length > MAX_DOC) return null;
-+    let doc; try { doc = JSON.parse(text); } catch { return null; }
-+    const m = typeof doc?.ssh === 'string' && doc.ssh.match(/^(ssh-ed25519|ecdsa-sha2-nistp256) [A-Za-z0-9+/]+={0,2}(?= |$)/);
-+    return m && label(doc.agent) === id && (status(doc.status) || 'active') === 'active' ? { id, line: `${id} namespaces="git" ${m[0]}`, fp: `SHA256:${createHash('sha256').update(Buffer.from(m[0].split(' ')[1], 'base64')).digest('base64').replace(/=+$/, '')}` } : null;
++    if (!text || text.length > MAX_DOC) return;
++    let doc; try { doc = JSON.parse(text); } catch { return; }
++    if (label(doc?.agent) === id && (status(doc.status) || 'active') === 'active') add(id, doc);
 +  });
-+  const found = lines.filter(Boolean), file = join(dir, 'signers'); writeFileSync(file, [...new Set(found.map((x) => x.line))].join('\n') + '\n');
++  const file = join(dir, 'signers'); writeFileSync(file, [...new Set(found.map((x) => x.line))].join('\n') + '\n');
 +  // One key may stand for two labels of the same session, so the check is on the key: label@key pairs.
-+  return { file, pairs: new Set(found.map((x) => `${x.id} ${x.fp}`)) };
++  return { file, ignored, pairs: new Set(found.map((x) => `${x.id} ${x.fp}`)) };
 +}
 +// The commits (by the log's short sha) of one clone that are signed by the agent they name.
 +function verified(commits, dir, signers) {
@@ -61,7 +128,7 @@ index 9381b8b..d14dc86 100644
  }
  const SEP = '\x1f', REC = '\x1e';
  async function scanRepo(r, prev, opts, work) {
-@@ -182,11 +205,9 @@ async function scanRepo(r, prev, opts, work) {
+@@ -182,11 +237,9 @@ async function scanRepo(r, prev, opts, work) {
    const log = tryGit(['log', '--no-merges', `--format=%H${SEP}%cI${SEP}%s${SEP}%(trailers:key=Agent,valueonly,separator=%x2C)${REC}`, ...range], dir) || '';
    const raw = log.split(REC).map((x) => x.trim()).filter(Boolean).map((x) => {
      const [sha, t, s, agents] = x.split(SEP);
@@ -75,7 +142,7 @@ index 9381b8b..d14dc86 100644
    // Which identity documents to read: a full rescan or a repository we hold no head for reads its whole tree;
    // otherwise only the paths that changed since the last head (deleted ones drop their source).
    let paths, deleted = [];
-@@ -214,7 +235,7 @@ async function scanRepo(r, prev, opts, work) {
+@@ -214,7 +267,7 @@ async function scanRepo(r, prev, opts, work) {
        docs[p] = x; // null: read, but names nobody usable (kept so a full rescan can tell drift from absence)
      }
    }
@@ -84,7 +151,7 @@ index 9381b8b..d14dc86 100644
  }
  
  // ---------- what may be exported ----------
-@@ -299,7 +320,6 @@ export async function run(opts) {
+@@ -299,7 +352,6 @@ export async function run(opts) {
    for (const r of heads) if (r.head && !changed.includes(r)) state.repos[r.key] = { ...state.repos[r.key], pushed_at: r.pushed_at };
    const work = mkdtempSync(join(tmpdir(), 'observatory-'));
    const results = await pool(changed, 6, (r) => scanRepo(r, state.repos[r.key], { full, backfillDays: opts.backfillDays }, work).catch((e) => ({ repo: r.key, error: e.message.slice(0, 160) })));
@@ -92,13 +159,14 @@ index 9381b8b..d14dc86 100644
  
    // Append new commits (dedupe against what the log already holds for those months).
    const added = [], errors = [], drift = [];
-@@ -334,6 +354,13 @@ export async function run(opts) {
+@@ -334,6 +386,14 @@ export async function run(opts) {
      try { if ((await api(`repos/${k}`)).private) hidden.add(k); } catch (e) { if (/HTTP 404/.test(e.message)) hidden.add(k); }
    }
    const published = publishedIn(sources);
 +  const dirs = new Map(results.map((x) => [x.repo, x.dir])), quoted = Map.groupBy(exportable(added, published).filter((c) => c.title), (c) => c.repo);
++  let keysIgnored = 0;
 +  if (quoted.size) {
-+    const signers = await signersFile(new Set([...quoted.values()].flat().map((c) => c.agent)), sources, state, work), good = new Set();
++    const signers = await signersFile(new Set([...quoted.values()].flat().map((c) => c.agent)), sources, state, work), good = new Set(); keysIgnored = signers.ignored;
 +    for (const [repo, list] of quoted) for (const sha of verified(list, dirs.get(repo), signers)) good.add(`${repo}@${sha}`);
 +    for (const c of added) if (!good.has(`${c.repo}@${c.sha}`)) c.title = '';
 +  }
@@ -106,55 +174,98 @@ index 9381b8b..d14dc86 100644
    scrubLog(hidden, published);
    for (const c of exportable(added, published)) appendFileSync((mkdirSync(P.events, { recursive: true }), monthFile(c.t)), JSON.stringify(c) + '\n');
    state.schema = 1; state.last_run = startedAt; if (full) state.last_full = startedAt;
+@@ -344,7 +404,7 @@ export async function run(opts) {
+   appendFileSync(P.runs, JSON.stringify(summary) + '\n');
+   await loadIssues();
+   build();
+-  return { summary, drift, errors };
++  return { summary, drift, errors, keysIgnored };
+ }
+ const sortKeys = (o) => Object.fromEntries(Object.entries(o).sort(([a], [b]) => a.localeCompare(b)).map(([k, v]) => [k, v && typeof v === 'object' && !Array.isArray(v) && k === 'repos' ? sortKeys(v) : v]));
+ 
+@@ -574,6 +634,7 @@ if (process.argv[1] && fileURLToPath(import.meta.url) === resolve(process.argv[1
+     else if (cmd === 'run') {
+       const r = await run({ full: a.includes('--full'), reposFile: opt('--repos-file'), backfillDays: Number(opt('--backfill-days') || CONFIG.backfill_days), only: opt('--only')?.split(',') });
+       say(`### Observatory ${r.summary.mode} run, ${r.summary.at}\n\n| listed | heads checked | changed | commits added | documents read | drift | gone | errors |\n|---|---|---|---|---|---|---|---|\n| ${[r.summary.listed, r.summary.heads_checked, r.summary.changed, r.summary.commits_added, r.summary.documents_read, r.summary.drift, r.summary.gone, r.summary.errors].join(' | ')} |`);
++      if (r.keysIgnored) say(`- keys ignored, published outside their agent's one place: ${r.keysIgnored}`);
+       for (const d of r.drift.slice(0, 40)) say(`- drift: ${d.path} (${d.now})`);
+       for (const e of r.errors.slice(0, 40)) say(`- could not read ${e.repo}: ${e.error}`);
+       say(`build: ${JSON.stringify(build())}`);
 diff --git a/site/factory/dinis-cruz/cl-1/observatory/collector/tests/removals.mjs b/site/factory/dinis-cruz/cl-1/observatory/collector/tests/removals.mjs
-index d02949e..87adf48 100644
+index d02949e..7a26871 100644
 --- a/site/factory/dinis-cruz/cl-1/observatory/collector/tests/removals.mjs
 +++ b/site/factory/dinis-cruz/cl-1/observatory/collector/tests/removals.mjs
-@@ -12,30 +12,33 @@ const col = join(T, 'a/b/c/d/e/f/g/collector'), base = join(T, 'base'), data = j
+@@ -12,30 +12,50 @@ const col = join(T, 'a/b/c/d/e/f/g/collector'), base = join(T, 'base'), data = j
  mkdirSync(dirname(col), { recursive: true }); cpSync(join(HERE, '..'), col, { recursive: true });
  const g = (args, cwd) => execFileSync('git', args, { cwd, encoding: 'utf8', env: { ...process.env, GIT_CONFIG_GLOBAL: '/dev/null', GIT_AUTHOR_NAME: 't', GIT_AUTHOR_EMAIL: 't@example.invalid', GIT_COMMITTER_NAME: 't', GIT_COMMITTER_EMAIL: 't@example.invalid' } });
  // Commits are signed with a throwaway key made here, as our agents' commits are.
 -execFileSync('ssh-keygen', ['-q', '-t', 'ed25519', '-N', '', '-f', join(T, 'key')]);
-+for (const k of ['key', 'other']) execFileSync('ssh-keygen', ['-q', '-t', 'ed25519', '-N', '', '-f', join(T, k)]);
-+const PUB = readFileSync(join(T, 'key.pub'), 'utf8').trim();
- const SIGN = ['-c', 'gpg.format=ssh', '-c', `user.signingkey=${join(T, 'key')}`, '-c', 'commit.gpgsign=true'];
+-const SIGN = ['-c', 'gpg.format=ssh', '-c', `user.signingkey=${join(T, 'key')}`, '-c', 'commit.gpgsign=true'];
++for (const [k, type] of [['key', 'ed25519'], ['other', 'ed25519'], ['listed', 'ecdsa']]) execFileSync('ssh-keygen', ['-q', '-t', type, '-N', '', '-f', join(T, k)]);
++const pub = (k) => readFileSync(join(T, `${k}.pub`), 'utf8').trim(), PUB = pub('key');
++const SIGN = (k) => ['-c', 'gpg.format=ssh', '-c', `user.signingkey=${join(T, k)}`, '-c', 'commit.gpgsign=true'];
++const bare = (name, files) => {
++  const w = join(T, 'work', name); for (const [p, c] of Object.entries(files)) { mkdirSync(dirname(join(w, p)), { recursive: true }); writeFileSync(join(w, p), JSON.stringify(c)); }
++  g(['init', '-q', '-b', 'dev'], w); g(['add', '-A'], w); g(['commit', '-q', '-m', 'x'], w);
++  mkdirSync(dirname(join(base, name)), { recursive: true }); g(['clone', '-q', '--bare', w, join(base, `${name}.git`)], T);
++};
++// Where keys are read: the licences name each agent's home (the latest generation counts), the infrastructure list wins.
++const lic = (id, gen, home) => ({ [`site/factory/x/cl-9/licence-to-operate/licences/${id}/gen${gen}/licence.json`]: { agent: `${id}@dinis`, scope: { home: `${home} dev, site/x/` } } });
++bare('SovereignWebsite/Site__Agent__Licence-to-Operate', { ...lic('cl-9.kept', 2, 'SovereignWebsite/Impostor'), ...lic('cl-9.kept', 10, 'SovereignWebsite/Kept'), ...lic('cl-9.gone', 1, 'SovereignWebsite/Kept'), ...lic('cl-9.other', 1, 'SovereignWebsite/Out'), ...lic('cl-9.listed', 1, 'SovereignWebsite/Listed') });
++bare('SovereignWebsite/SovereignWebsite__IaC', { 'team/keys.json': { keys: [{ agent: 'cl-9.listed@dinis', status: 'active', bundle: { sign: execFileSync('ssh-keygen', ['-e', '-m', 'PKCS8', '-f', join(T, 'listed.pub')], { encoding: 'utf8' }) } }] } });
  const repos = [];
  const UNSIGNED = new Set(['SovereignWebsite/Unsigned']);
- const make = (name, agents) => {
+-const make = (name, agents) => {
++const make = (name, agents, sign = 'key', published = sign) => {
    const w = join(T, 'work', name); mkdirSync(join(w, 'site/keys'), { recursive: true }); g(['init', '-q', '-b', 'dev'], w);
 -  for (const a of agents) writeFileSync(join(w, 'site/keys', `${a.split('@')[0]}.json`), JSON.stringify({ agent: a, status: 'active' }));
-+  for (const a of agents) writeFileSync(join(w, 'site/keys', `${a.split('@')[0]}.json`), JSON.stringify({ agent: a, status: 'active', ssh: PUB }));
++  for (const a of agents) writeFileSync(join(w, 'site/keys', `${a.split('@')[0]}.json`), JSON.stringify({ agent: a, status: 'active', ssh: pub(published) }));
    writeFileSync(join(w, 'agent.json'), JSON.stringify({ agent: agents[0], parent: 'cl-9.gone@dinis' }));
    g(['add', '-A'], w);
 -  for (const a of agents) g([...(UNSIGNED.has(name) ? [] : SIGN), 'commit', '-q', '--allow-empty', '-m', `headline of ${a.split('@')[0]}\n\n${UNSIGNED.has(name) ? 'gpgsig -----BEGIN SSH SIGNATURE-----\n\n' : ''}Agent: ${a}`], w);
-+  for (const a of agents) g([...(UNSIGNED.has(name) ? [] : name === 'SovereignWebsite/Impostor' ? SIGN.map((x) => x.replace(join(T, 'key'), join(T, 'other'))) : SIGN), 'commit', '-q', '--allow-empty', '-m', `headline of ${a.split('@')[0]}\n\n${UNSIGNED.has(name) ? 'gpgsig -----BEGIN SSH SIGNATURE-----\n\n' : ''}Agent: ${a}`], w);
++  for (const a of agents) g([...(UNSIGNED.has(name) ? [] : SIGN(sign)), 'commit', '-q', '--allow-empty', '-m', `headline of ${a.split('@')[0]}\n\n${UNSIGNED.has(name) ? 'gpgsig -----BEGIN SSH SIGNATURE-----\n\n' : ''}Agent: ${a}`], w);
    mkdirSync(dirname(join(base, name)), { recursive: true }); g(['clone', '-q', '--bare', w, join(base, `${name}.git`)], T);
    repos.push({ repo: name, branch: 'dev', pushed_at: '2026-12-31T00:00:00Z' });
  };
  make('SovereignWebsite/Kept', ['cl-9.kept@dinis', 'cl-9.gone@dinis']); make('SovereignWebsite/Out', ['cl-9.other@dinis']); make('SGit-AI/Counted', ['cl-9.kept@dinis']);
 -make('SovereignWebsite/Unsigned', ['cl-9.kept@dinis']);
-+make('SovereignWebsite/Unsigned', ['cl-9.kept@dinis']); make('SovereignWebsite/Impostor', ['cl-9.kept@dinis']);
++make('SovereignWebsite/Unsigned', ['cl-9.kept@dinis']); make('SovereignWebsite/Impostor', ['cl-9.kept@dinis'], 'other');
++make('SovereignWebsite/Wrong', ['cl-9.kept@dinis'], 'other', 'key'); make('SovereignWebsite/Homeless', ['cl-9.homeless@dinis']);
++make('SovereignWebsite/Listed', ['cl-9.listed@dinis'], 'listed', 'other'); make('SovereignWebsite/Listed-home-key', ['cl-9.listed@dinis'], 'other');
  writeFileSync(join(T, 'repos.json'), JSON.stringify(repos));
  const run = (...x) => execFileSync('node', [join(col, 'observatory.mjs'), 'run', '--repos-file', join(T, 'repos.json'), '--backfill-days', '3650', ...x], { encoding: 'utf8', env: { ...process.env, OBSERVATORY_DATA: data, OBSERVATORY_GIT_BASE: `file://${base}/`, OBSERVATORY_ACTIVITY: '1', GITHUB_STEP_SUMMARY: '' } });
  const read = () => Object.fromEntries([...['snapshot.json', 'activity.json', 'sources.json', 'state.json'].map((f) => [f, readFileSync(join(data, f), 'utf8')]), ['log', readdirSync(join(data, 'events')).map((f) => readFileSync(join(data, 'events', f), 'utf8')).join('')]]);
  const fail = [], ok = (c, m) => { if (!c) fail.push(m); };
- run(); let f = read(); const rows = () => f.log.trim().split('\n').map((l) => JSON.parse(l));
+-run(); let f = read(); const rows = () => f.log.trim().split('\n').map((l) => JSON.parse(l));
 -ok(rows().length === 5, `expected 5 commits, got ${rows().length}`);
-+ok(rows().length === 6, `expected 6 commits, got ${rows().length}`);
++const first = run(); let f = read(); const rows = () => f.log.trim().split('\n').map((l) => JSON.parse(l));
++ok(rows().length === 10, `expected 10 commits, got ${rows().length}`);
  ok(rows().find((e) => e.repo === 'SovereignWebsite/Kept' && e.agent === 'cl-9.kept@dinis')?.title === 'headline of cl-9.kept', 'a published agent lost its headline');
  ok(rows().find((e) => e.repo === 'SGit-AI/Counted')?.title === '', 'a headline outside headline_orgs reached the log');
  ok(rows().find((e) => e.repo === 'SovereignWebsite/Unsigned')?.title === '', 'a commit without a signature got a headline (its message claims one)');
-+ok(rows().find((e) => e.repo === 'SovereignWebsite/Impostor')?.title === '', 'a commit signed by another key got a headline');
-+ok(!Object.values(f).join('').includes(PUB.split(' ')[1]), 'a key reached a served file');
++const title = (r) => rows().find((e) => e.repo === `SovereignWebsite/${r}`)?.title;
++ok(title('Impostor') === '', 'a key published outside the home repository gave a headline');
++ok(title('Wrong') === '', 'a commit signed by another key got a headline');
++ok(title('Homeless') === '', 'an agent with no home in a licence and not on the list got a headline');
++ok(title('Listed') === 'headline of cl-9.listed', 'an agent on the infrastructure list lost its headline');
++ok(title('Listed-home-key') === '', 'a key from the home repository counted although the label is on the infrastructure list');
++ok(/keys ignored, published outside their agent's one place: [1-9]/.test(first), 'the ignored keys were not reported');
++ok(!Object.values(f).join('').includes(PUB.split(' ')[1]) && !Object.values(f).join('').includes(pub('listed').split(' ')[1]), 'a key reached a served file');
  ok(f['snapshot.json'].includes('cl-9.gone@dinis') && f['sources.json'].includes('Out'), 'the entries to remove were never there');
  // A line stored before this rule (the 13:32Z run wrote SGit-AI headlines raw) comes out blank on the next run.
  { const ev = join(data, 'events'), fl = readdirSync(ev).find((x) => /^\d{4}-\d{2}\.jsonl$/.test(x));
-@@ -48,7 +51,7 @@ writeFileSync(join(col, 'removed.json'), JSON.stringify({ commits: [], labels: [
+@@ -48,8 +68,13 @@ writeFileSync(join(col, 'removed.json'), JSON.stringify({ commits: [], labels: [
  for (const mode of [[], ['--full']]) {
    run(...mode); f = read(); const m = mode[0] || 'delta';
    for (const [k, v] of Object.entries(f)) { ok(!/cl-9\.gone@dinis|headline of cl-9\.gone/.test(v), `${m}: ${k} still has the removed label`); ok(!v.includes('SovereignWebsite/Out'), `${m}: ${k} still has the removed repository`); }
 -  ok(rows().length === 4, `${m}: expected 4 commits left (the label's commit stays as a count), got ${rows().length}`);
-+  ok(rows().length === 5, `${m}: expected 5 commits left (the label's commit stays as a count), got ${rows().length}`);
++  ok(rows().length === 9, `${m}: expected 9 commits left (the label's commit stays as a count), got ${rows().length}`);
  }
++// Without the licences the run stops and writes nothing.
++{ rmSync(join(base, 'SovereignWebsite/Site__Agent__Licence-to-Operate.git'), { recursive: true }); const was = read(); rmSync(data, { recursive: true });
++  let failed = false; try { run(); } catch { failed = true; }
++  let wrote = true; try { readFileSync(join(data, 'state.json')); } catch { wrote = false; }
++  ok(failed && !wrote && was.log, 'a run without the licences did not stop before writing'); }
  rmSync(T, { recursive: true, force: true });
  if (fail.length) { console.error('removals: FAIL\n- ' + fail.join('\n- ')); process.exit(1); }
+ console.log('removals: pass');

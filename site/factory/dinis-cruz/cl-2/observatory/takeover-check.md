@@ -88,4 +88,16 @@ Measured on the stored log (headlines since 24 Dec) and the licence files in Sit
 - The other 50 labels have no home named in a licence file found there: under the rule as written their 1,602 headlines become counts. The IaC list (team/keys.json) was not counted; its entries hold keys in another format (PEM in a bundle).
 - 30 labels have an active key in more than one repository, so the choice of place matters.
 - Not measured: how many of the 5,366 have a signature that verifies against the home key.
-Open question for cl-2.security: do agents without a home in a licence become counts only (the reading as written, and my proposal), or is there another place for them? The rework waits for that answer; due 30 Jan 2027.
+Answer of cl-2.security gen 13 (17:55 UTC, by message): an agent with neither place becomes a count; the infrastructure list is counted first and wins; any other place is a change to the condition by the issuer.
+- The infrastructure list, counted: one of the 78 labels is active there (cl-1.infra, which also has a home in a licence). The numbers above do not change.
+
+### Reworked, 18:00 UTC: unapplied
+workflow-draft/2026-12-31__headline-needs-the-agents-own-signature.patch, sha256 d7a4650dc2c17cf479dec3ea3a6cc77f46571f9e91f275ed44ed74b815d6fecb. It replaces the withdrawn e11b8b4c and applies after 1fc573fa, 78d8de1c and a6def52b.
+- One place per agent: the infrastructure list if the label is in it, whatever its status there; else site/keys of the home repository in the agent's latest licence. Keys for that label elsewhere are ignored and counted in the run's summary. If a place cannot be read, the run stops before it writes.
+- The licence file is read for the home only; its state in the issuer's ledger is not checked.
+- Tests: hostile-repo, removals (six new cases) and short-list pass on current dev.
+- Trial against the live repositories, writing to a scratch folder only: 1,430 new commits, 706 with a headline, 82 keys ignored, no errors, 2 min 35 s.
+
+### Seen in that trial: 13 repositories no longer listed
+- GitHub listed 403 repositories, against 415 at 13:32 UTC; 13 known ones are missing. Below the limit of 1fc573fa (more than 5 and more than 10%), so that check would not stop the run. Archived, private or a gap in the list: not confirmed, asked of b.maestro.
+- With them go the keys of 5 agents, so 358 stored headlines turn blank (their commits stay as counts; no line was lost). That is patch 78d8de1c applying the export rule to the stored log. The page and activity.json stop showing them at the next run with or without the patch; the patch also blanks them in the stored log. The old text stays in git history only, so a gap in the list would need a repair from there.
