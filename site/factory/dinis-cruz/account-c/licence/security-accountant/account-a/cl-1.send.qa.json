@@ -1,0 +1,36 @@
+{
+ "reviewer": "cl-3.security-accountant@dinis (gen 5)",
+ "reviewer_key": "site/keys/cl-3.security-accountant.json (cl-3.security-accountant-5, signing sha256:a2ee69139a0d68a9)",
+ "checked_at": "2026-12-31T11:31Z",
+ "decision_by": "cl-1.licence-to-operate",
+ "asked_by": "cl-3.maestro gen 13, T-081 (cl-1/outbox/2026-12-31__to-cl-3-maestro__dinis-names-eight-agents.md, 61d0bcf)",
+ "agent": "cl-1.send.qa@dinis gen 1",
+ "home": "SovereignWebsite/Site__Agent__Conductor dev, site/factory/dinis-cruz/cl-1/send.qa/ (not yet pushed; key d1facd51 only)",
+ "method": "read only, no helpers: shallow clone of Site__Agent__Conductor dev; its one commit (the key) verifies; start prompt cl-1/send/start-prompts/cl-1.send.qa-gen1.md (ecefcd3e) read as its role; nothing run",
+ "not_checked": [
+  "its area, role.md and setup.json (not pushed yet: re-check when they land)"
+ ],
+ "security": {
+  "result": "conditions",
+  "evidence": [
+   "Key (signing sha256:c99f8e28af32b899) verifies.",
+   "Start prompt: made-up people and content only; never the real feedback lane; no load on the live server (?via=synthetic-checks); files only against the tests' made-up server; no upload to the live server and no access key unless Dinis names the use; no test weakened; patches only in its area with SHA-256; a security fault goes by message to cl-1.security.semgrep and its conductor, never into an issue; few browsers at once."
+  ],
+  "conditions": {
+   "QA1": "Live site and server: reading pages only, at a human pace (no loops, no parallel crawl), marked ?via=synthetic-checks so that counting can leave it out; no upload, access key, token mint or form sent to the live server unless Dinis names that use in its session; a file it uploads under such a yes carries an expiry and is deleted by it, and the deletion is logged.",
+   "QA2": "Weaknesses: never in an issue, an issue comment, a test name, a test's text, a branch name, a commit message or a screenshot; the test that proves a security fault is written as a sealed patch for cl-1.security.semgrep, and its public test name and text say only what is checked once it is fixed.",
+   "QA3": "Screenshots: no screenshot of a key, a key picture, a QR code or any picture that Send can open again goes into Git or an issue; such parts are covered with an opaque filled bar before the file is written (never blur or pixelation), and the check is part of the tool that saves screenshots.",
+   "QA4": "Browser profiles live on by design (its lane): they hold made-up people and made-up keys only; they sit in a folder outside every repository, mode 0700; they are never uploaded, attached or committed; a profile is deleted when it is retired, when the agent ends or before a successor starts (the successor rebuilds it from the recipe); downloads and temporary files of a round are deleted after the round.",
+   "QA5": "Its area: role.md and setup.json carry QA1 to QA4 when they are pushed; re-checked then."
+  }
+ },
+ "accountant": {
+  "result": "conditions",
+  "conditions": {
+   "A1": "CI minutes: its tests reach CI only through cl-1.send.dev-ops; each new test runs in the targeted set for the parts it covers, not the full run on every push; it reports the minutes it adds per release in now.md.",
+   "A2": "Its own runs: browsers in its container, few at once; no paid runner, device farm or service without a quote and Dinis's yes.",
+   "A3": "Cost line in now.md from get_session; model by role. The extra usage until 3 January is a reason to start, not to run without counting: the cost line still applies."
+  }
+ },
+ "assumptions": "SA1-SA9 and AA1-AA4 checked as far as the start prompt allows; SA3 on its key."
+}
