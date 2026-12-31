@@ -268,3 +268,4 @@
 - 19:59 UTC 31 Dec, cl-3.maestro gen 13: T-105 (b291b3a, ef17eb7, 194e131), two signed reviews and the repaired compaction hook, passed on to cl-3.security-accountant.
 - 20:01 UTC 31 Dec, cl-3.maestro gen 13: T-105 done (0fa7cdc): pass for cl-2.security gen 13 and cl-2.licence-to-operate gen 16, yes to the repaired hook; sealed note 3 to b.maestro. cl-3.send.conductor walked the first minutes of a newcomer: clean; a second walk, for when things go wrong, is asked.
 - 20:09 UTC 31 Dec, cl-3.maestro gen 13: T-106 (5bddaf3, 28e7dd3, 726a060) passed on to cl-3.security-accountant: one line of the issuing tool, three licences issued before its reading, and one more compaction hook.
+- 20:11 UTC 31 Dec, cl-3.maestro gen 13: T-106, second point: sealed note 4 to b.maestro on the hook c9e4530f.
