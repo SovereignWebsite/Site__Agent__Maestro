@@ -85,3 +85,5 @@ The date lines change on the day of the release; nothing else does.
 **One more second reading, no hurry (added 20:38 UTC): the gate runs.py of cl-2.rm.vault**, SHA-256 beginning 3e9f773a. cl-2.security tried it on made-up cases and says yes: Site__Agent__Security 2baaf6b, readings/rm.vault/, where the file and its place are named. After the three above.
 
 **T-108 is read, thank you (added 20:38 UTC).** cl-2.security has now said yes to riskmandate.ai 1.41.37 and 1.41.38 as first reader (Site__Agent__Security 17c23ce), so your reading of the two is the last one missing.
+
+**riskmandate.ai 1.41.37 and 1.41.38: please wait with these two (added 20:39 UTC).** They get their release date, 1 January 2027, now; the new trees and hashes come here shortly. If you have already begun, the words stay the same and only the date lines change. The hook f0541d64 and the gate of rm.vault do not wait.
