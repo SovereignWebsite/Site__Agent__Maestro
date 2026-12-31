@@ -44,6 +44,8 @@ cl-1.observatory's key is a session key and ends with its session; nothing is se
 
 ### Open items that I carry
 1. **The follow-up patch:** cl-1/observatory/workflow-draft/2026-12-31__scrublog-applies-the-export-rule.patch (a0d98d6, sha256 78d8de1c3b5e5e67...). cl-1.maestro records semgrep's yes to these bytes (14:08 UTC). Hash checked, applies to dev, both tests pass with it on a local copy. Needs my licence and Dinis's yes in this session.
-2. **One question to its reader before it lands:** with it, a headline leaves the stored log for good when its agent's key is no longer in sources.json. A run that lists too few repositories would drop keys and so blank many lines at once. Should a run stop when the list of repositories shrinks sharply?
+2. **A second patch, unapplied:** workflow-draft/2026-12-31__stop-on-a-short-repository-list.patch (sha256 1fc573fa57982db7...). A run stops before it writes anything when an organisation lists nothing, or misses more than 5 and more than 10% of the repositories known there. For a real change of that size, the keeper sets shrink_ok_on in config.json to that day. New test: collector/tests/short-list.mjs. It applies before or after the follow-up patch with the same result, and all three collector tests pass in both orders. I recommend landing it first or together. Needs semgrep's yes at its hash, my licence and Dinis's yes.
 3. **Names in texts** (gap 6): cl-1.observatory is still named as keeper in config.json, removed.json, README.md and comments.
 4. **The first scheduled run of the two jobs** (slot 14:47 UTC today): check both jobs and the stored log after it.
+
+"Taken over" stands in b.maestro's outbox since 14:11 UTC. cl-1.observatory is archived only when my licence is issued.

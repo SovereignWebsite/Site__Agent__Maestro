@@ -1,0 +1,82 @@
+diff --git a/site/factory/dinis-cruz/cl-1/observatory/collector/observatory.mjs b/site/factory/dinis-cruz/cl-1/observatory/collector/observatory.mjs
+index bf835c8..c781455 100644
+--- a/site/factory/dinis-cruz/cl-1/observatory/collector/observatory.mjs
++++ b/site/factory/dinis-cruz/cl-1/observatory/collector/observatory.mjs
+@@ -240,6 +240,17 @@ function scrubSources(sources) {
+ }
+ 
+ // ---------- run ----------
++// A short list from GitHub would drop repositories, and with them their keys, from the stored files. So a run stops
++// before it writes anything when an organisation lists nothing, or misses more than 5 and more than 10% of the
++// repositories we know there. A real change of that size: the keeper sets config shrink_ok_on to that day (UTC).
++export function shrunk(names, known, today, okOn = CONFIG.shrink_ok_on) {
++  if (okOn && okOn === today) return [];
++  return CONFIG.orgs.flatMap((org) => {
++    const had = known.filter((k) => k.startsWith(`${org}/`) && !REMOVED.repositories.has(k) && !CONFIG.exclude_repos.includes(k));
++    const missing = had.filter((k) => !names.has(k)).length;
++    return had.length && (missing === had.length || (missing > 5 && missing > had.length * 0.1)) ? [`${org}: ${missing} of ${had.length} known repositories not listed`] : [];
++  });
++}
+ export async function run(opts) {
+   const startedAt = new Date().toISOString().replace(/\.\d+Z$/, 'Z');
+   const state = readJson(P.state, { schema: 1, repos: {} });
+@@ -251,6 +262,10 @@ export async function run(opts) {
+   if (opts.only?.length) listed = listed.filter((r) => opts.only.includes(r.repo));
+   listed = listed.map((r) => ({ ...r, key: r.repo }));
+   const names = new Set(listed.map((r) => r.key));
++  if (!opts.only?.length && !opts.reposFile) {
++    const short = shrunk(names, Object.keys(state.repos), startedAt.slice(0, 10));
++    if (short.length) throw new Error(`the list of repositories shrank sharply, nothing written (${short.join('; ')})`);
++  }
+   const full = opts.full || !state.last_full || Date.now() - Date.parse(state.last_full) > CONFIG.full_every_days * 864e5;
+   // Heads: ls-remote only where pushed_at moved (or for every repository on a full run).
+   const candidates = listed.filter((r) => full || !state.repos[r.key] || state.repos[r.key].pushed_at !== r.pushed_at || state.repos[r.key].branch !== r.branch);
+diff --git a/site/factory/dinis-cruz/cl-1/observatory/collector/tests/short-list.mjs b/site/factory/dinis-cruz/cl-1/observatory/collector/tests/short-list.mjs
+new file mode 100644
+index 0000000..10f6967
+--- /dev/null
++++ b/site/factory/dinis-cruz/cl-1/observatory/collector/tests/short-list.mjs
+@@ -0,0 +1,43 @@
++#!/usr/bin/env node
++// A run stops, and writes nothing, when GitHub lists far fewer repositories than we know; a small change goes on.
++// Run: node site/factory/dinis-cruz/cl-1/observatory/collector/tests/short-list.mjs   (needs git; no network)
++import { spawnSync } from 'node:child_process';
++import { mkdtempSync, mkdirSync, writeFileSync, readFileSync, readdirSync, rmSync } from 'node:fs';
++import { join, dirname } from 'node:path';
++import { tmpdir } from 'node:os';
++import { fileURLToPath } from 'node:url';
++import { shrunk } from '../observatory.mjs';
++const HERE = dirname(fileURLToPath(import.meta.url)), T = mkdtempSync(join(tmpdir(), 'obs-short-')), data = join(T, 'data');
++const fail = [], ok = (c, m) => { if (!c) fail.push(m); };
++const all = Array.from({ length: 100 }, (_, i) => `SovereignWebsite/R${i}`), two = ['SGit-AI/A', 'SGit-AI/B'], known = [...all, ...two], day = '2026-12-31';
++const s = (names, okOn = '') => shrunk(new Set(names), known, day, okOn).length;
++ok(s(known) === 0, 'an unchanged list stopped the run');
++ok(s([...all.slice(10), ...two]) === 0, '10 of 100 missing stopped the run');
++ok(s([...all.slice(11), ...two]) === 1, '11 of 100 missing did not stop the run');
++ok(s([...all, 'SGit-AI/A']) === 0, '1 of 2 missing stopped the run');
++ok(s(all) === 1, 'an organisation that lists nothing did not stop the run');
++ok(s([], day) === 0 && s([], '2026-12-30') === 2, 'shrink_ok_on does not hold for its own day only');
++// End to end: fetch is replaced, so the organisation listing comes from the test; no git remote is reached.
++mkdirSync(join(data, 'events'), { recursive: true });
++const row = (r) => ({ full_name: r, default_branch: 'dev', pushed_at: 'p', private: false, archived: false, size: 1 });
++const now = new Date().toISOString().replace(/\.\d+Z$/, 'Z'), files = {
++  'state.json': JSON.stringify({ schema: 1, last_full: now, repos: Object.fromEntries(known.map((k) => [k, { branch: 'dev', head: 'x', head_time: now, pushed_at: 'p' }])) }),
++  'sources.json': JSON.stringify({ 'SovereignWebsite/R0:site/keys/cl-9.kept.json': { kind: 'key', id: 'cl-9.kept@dinis', status: 'active' } }),
++  'events/2026-12.jsonl': JSON.stringify({ t: '2026-12-30T00:00:00Z', repo: 'SovereignWebsite/R0', sha: '0123456789', agent: 'cl-9.kept@dinis', title: 'kept' }) + '\n' };
++for (const [f, v] of Object.entries(files)) writeFileSync(join(data, f), v);
++const run = (names) => {
++  const by = (org) => names.filter((n) => n.startsWith(`${org}/`)).map(row);
++  writeFileSync(join(T, 'stub.mjs'), `const L = ${JSON.stringify(Object.fromEntries(['SovereignWebsite', 'SovereignWeb-Site', 'SGit-AI'].map((o) => [o, by(o)])))};
++globalThis.fetch = async (u) => { const m = String(u).match(/orgs\\/([^/]+)\\/repos.*[?&]page=(\\d+)/); const all = m ? L[m[1]] : null; return m ? { ok: true, status: 200, json: async () => all.slice((m[2] - 1) * 100, m[2] * 100) } : { ok: false, status: 404, json: async () => ({}), text: async () => '' }; };`);
++  return spawnSync('node', ['--import', join(T, 'stub.mjs'), join(HERE, '..', 'observatory.mjs'), 'run'], { encoding: 'utf8', env: { ...process.env, OBSERVATORY_DATA: data, OBSERVATORY_GIT_BASE: `file://${T}/none/`, GITHUB_STEP_SUMMARY: '' } });
++};
++const short = run([...all.slice(0, 40), ...two]);
++ok(short.status === 1 && /shrank sharply/.test(short.stdout), `a short list did not stop the run: ${short.stdout}${short.stderr}`);
++ok(readdirSync(data).sort().join() === 'events,sources.json,state.json', 'a stopped run wrote a file');
++for (const [f, v] of Object.entries(files)) ok(readFileSync(join(data, f), 'utf8') === v, `a stopped run changed ${f}`);
++const full = run(known);
++ok(full.status === 0, `a full list did not run: ${full.stdout}${full.stderr}`);
++ok(/"title":"kept"/.test(readFileSync(join(data, 'events/2026-12.jsonl'), 'utf8')), 'a full list lost a headline');
++rmSync(T, { recursive: true, force: true });
++if (fail.length) { console.error('short-list: FAIL\n- ' + fail.join('\n- ')); process.exit(1); }
++console.log('short-list: pass');

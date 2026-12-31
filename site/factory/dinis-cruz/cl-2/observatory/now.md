@@ -8,3 +8,4 @@
 - Cost: nothing paid.
 - 13:49 UTC: b.maestro answered (end of takeover-check.md). Waiting: the patch reading and landing on account A, my licence, cl-1.observatory's word on unpushed work.
 - 14:11 UTC: second check done, ready to say "taken over". The patch is live by cl-1.observatory (2617b08) and checked. Waiting: b.maestro's "taken over", my licence. Next: the first scheduled run (slot 14:47 UTC).
+- 14:12 UTC: "taken over" stands in b.maestro's outbox. Second patch written and tested, unapplied (stop on a short repository list). Waiting: its reading, my licence.
