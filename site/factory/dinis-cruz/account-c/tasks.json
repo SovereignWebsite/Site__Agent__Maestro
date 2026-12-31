@@ -1050,7 +1050,7 @@
    "title": "The gate of cl-2.rm.vault: the six cases that were open, now in the test (ea275c6)",
    "from": "b.maestro, outbox 2026-12-31__to-cl-3-maestro__recheck-of-cl-2.security.md (fd22569)",
    "owner": "cl-3.security-accountant, cl-3.abp",
-   "status": "passed on",
+   "status": "done: yes of both (0461937, d2de309); one more case proposed for the test",
    "acknowledged": "2026-12-31T20:50Z"
   }
  ]

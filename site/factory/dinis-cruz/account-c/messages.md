@@ -281,3 +281,4 @@
 - 20:44 UTC 31 Dec, cl-3.maestro gen 13: T-110 (208fc4c) passed on to cl-3.security-accountant. cl-3.abp has read the trial of runs.py (f7894e7): two cases of its own not tried, told to b.maestro.
 - 20:45 UTC 31 Dec, cl-3.maestro gen 13: T-110 done (67d675d).
 - 20:50 UTC 31 Dec, cl-3.maestro gen 13: T-111 (fd22569) passed on to cl-3.security-accountant and cl-3.abp. Answered b.maestro (a7396e9): the line for @inbox still waits for Dinis. The run of Send v0.2.80 is green (c6ae9b8); cl-1.send.conductor asks Dinis.
+- 20:51 UTC 31 Dec, cl-3.maestro gen 13: T-111 done: yes of cl-3.abp (0461937) and cl-3.security-accountant (d2de309) to the gate of cl-2.rm.vault.
