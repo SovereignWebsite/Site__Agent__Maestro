@@ -33,11 +33,11 @@
 {"t":"2026-11-30T23:34:16Z","repo":"SovereignWebsite/SovereignWebsite__Website","sha":"02aed20892","agent":"b.website@SovereignWebsite.dinis","title":"Portuguese home page: the same changes as the English one (no picker, no price card, new hero, five designs, real sites, softened promises,…"}
 {"t":"2026-11-30T23:37:53Z","repo":"SovereignWebsite/SovereignWebsite__Website","sha":"8f750eccb5","agent":"b.website@SovereignWebsite.dinis","title":"Portuguese home page: tone fixes from b.outreach (one form of address, no anglicisms)"}
 {"t":"2026-11-30T23:40:46Z","repo":"SovereignWebsite/SovereignWebsite__Website","sha":"793c090993","agent":"b.website@SovereignWebsite.dinis","title":"Retire the Choose a design picker outside the design review pages; the policy page uses the new share card"}
-{"t":"2026-11-30T23:21:59Z","repo":"SovereignWebsite/Site__Platform__AWS__Roles","sha":"75147f8e95","agent":null,"title":"Initial commit"}
-{"t":"2026-11-30T23:22:19Z","repo":"SovereignWebsite/Site__Platform__AWS__Roles","sha":"fa677550cf","agent":null,"title":"Seed 23 files from SovereignWebsite__IaC (org-apply)"}
-{"t":"2026-11-30T01:00:52Z","repo":"SovereignWebsite/Site__Agent__Design","sha":"7046708a29","agent":"design.b.rounds@SovereignWebsite.dinis","title":"design.b.rounds: handover (protocol v1), sessions/2026-11-30-a/handover.md; restart.md for a fresh session"}
-{"t":"2026-11-30T18:08:53Z","repo":"SovereignWebsite/AgileCell__App__SGit-iOS","sha":"63ac66cf2d","agent":null,"title":"Initial commit"}
-{"t":"2026-11-30T18:09:13Z","repo":"SovereignWebsite/AgileCell__App__SGit-iOS","sha":"a3d2c1b82d","agent":null,"title":"Seed 33 files from SovereignWebsite__IaC (org-apply)"}
+{"t":"2026-11-30T23:21:59Z","repo":"SovereignWebsite/Site__Platform__AWS__Roles","sha":"75147f8e95","agent":null,"title":""}
+{"t":"2026-11-30T23:22:19Z","repo":"SovereignWebsite/Site__Platform__AWS__Roles","sha":"fa677550cf","agent":null,"title":""}
+{"t":"2026-11-30T01:00:52Z","repo":"SovereignWebsite/Site__Agent__Design","sha":"7046708a29","agent":"design.b.rounds@SovereignWebsite.dinis","title":""}
+{"t":"2026-11-30T18:08:53Z","repo":"SovereignWebsite/AgileCell__App__SGit-iOS","sha":"63ac66cf2d","agent":null,"title":""}
+{"t":"2026-11-30T18:09:13Z","repo":"SovereignWebsite/AgileCell__App__SGit-iOS","sha":"a3d2c1b82d","agent":null,"title":""}
 {"t":"2026-11-30T00:51:13Z","repo":"SovereignWebsite/Site__Platform__SoundCloud","sha":"fbe2663e9d","agent":"soundcloud.b@SovereignWebsite.dinis","title":"Published: Two More to Go, public with CC BY"}
 {"t":"2026-11-30T01:26:11Z","repo":"SovereignWebsite/Site__Platform__SoundCloud","sha":"ee9c900a76","agent":"soundcloud.b@SovereignWebsite.dinis","title":"Session tool: playlist command (POST /playlists)"}
 {"t":"2026-11-30T01:29:05Z","repo":"SovereignWebsite/Site__Platform__SoundCloud","sha":"576341b3c3","agent":"soundcloud.b@SovereignWebsite.dinis","title":"Album: Fresh From the Blocks, episodes 1 to 7, on SoundCloud"}
@@ -144,7 +144,7 @@
 {"t":"2026-11-30T10:52:45Z","repo":"SovereignWebsite/Site__Agent__Studio","sha":"d60d8a3f0e","agent":"creative-director@SovereignWebsite.dinis","title":"creative-director: data-centres film 2 headline, name the electricity"}
 {"t":"2026-11-30T10:52:52Z","repo":"SovereignWebsite/Site__Agent__Studio","sha":"71c9e3376a","agent":"c.productions-datacentres@SovereignWebsite.dinis","title":"data-centres: audience panel's film 2 cover test filed; treatment v2.1 (headline with a verb, a way out in the first line)"}
 {"t":"2026-11-30T10:53:32Z","repo":"SovereignWebsite/Site__Agent__Studio","sha":"5a6d66abaa","agent":"c.productions-datacentres@SovereignWebsite.dinis","title":"data-centres film 2: cover headline \"One campus could use Scotland's household electricity.\" (story editor's wording)"}
-{"t":"2026-11-30T10:54:03Z","repo":"SovereignWebsite/Site__Agent__Studio","sha":"87aeb50c73","agent":null,"title":"productions: rebuild after rebase"}
+{"t":"2026-11-30T10:54:03Z","repo":"SovereignWebsite/Site__Agent__Studio","sha":"87aeb50c73","agent":null,"title":""}
 {"t":"2026-11-30T10:54:03Z","repo":"SovereignWebsite/Site__Agent__Studio","sha":"8c0034a8ba","agent":"studio-manager@SovereignWebsite.dinis","title":"pipeline: newsreel No. 1 (v1.0 portrait, v1.1 landscape) to watch and record"}
 {"t":"2026-11-30T10:55:36Z","repo":"SovereignWebsite/Site__Agent__Studio","sha":"b901dfec09","agent":"c.productions-datacentres@SovereignWebsite.dinis","title":"lab/dc-cover v6: headline with a verb (\"One campus could use Scotland's household electricity.\"), all inside the square, legend 28 px"}
 {"t":"2026-11-30T10:56:09Z","repo":"SovereignWebsite/Site__Agent__Studio","sha":"6257c53695","agent":"creative-director@SovereignWebsite.dinis","title":"creative-director: data-centres film 2 frame 0 passes"}
@@ -344,27 +344,27 @@
 {"t":"2026-11-30T23:06:56Z","repo":"SovereignWebsite/Site__Agent__Studio","sha":"208dbc9da3","agent":"c.newsreel@SovereignWebsite.dinis","title":"Higgsfield brief v2.1 and experiment plan, after the media desk's review"}
 {"t":"2026-11-30T08:55:46Z","repo":"SovereignWebsite/Site__Platform__ElevenLabs","sha":"3781ae0c7d","agent":"elevenlabs.b@SovereignWebsite.dinis","title":"Episode 8: spend log entry and vault listing"}
 {"t":"2026-11-30T09:49:57Z","repo":"SovereignWebsite/Site__Agent__Maestro__Claude__4","sha":"e59c4b9e47","agent":"cl-4.maestro@dinis","title":"cl-4.maestro: today.md, d.factory and d.data active again"}
-{"t":"2026-11-30T09:49:33Z","repo":"SovereignWebsite/Site__Platform__Instagram","sha":"890cdec604","agent":"instagram.c@SovereignWebsite.dinis","title":"AWS debrief sends recorded; How we publish v0.4 portrait approved (hand-over and Dinis's yes; one-off size exception)"}
-{"t":"2026-11-30T09:53:40Z","repo":"SovereignWebsite/Site__Platform__Instagram","sha":"6b7324f2af","agent":"instagram.c@SovereignWebsite.dinis","title":"How we publish sent: Instagram, LinkedIn, YouTube (Dinis's channel)"}
-{"t":"2026-11-30T09:55:22Z","repo":"SovereignWebsite/Site__Platform__Instagram","sha":"21b273dd8b","agent":"instagram.c@SovereignWebsite.dinis","title":"Publishing ledger: site/data/ledger.json (every post, every channel, status and link), built by tools/build-ledger.mjs from the records and…"}
-{"t":"2026-11-30T10:01:09Z","repo":"SovereignWebsite/Site__Platform__Instagram","sha":"2951935e3f","agent":"instagram.c@SovereignWebsite.dinis","title":"Ledger: film, cut and version for every studio post"}
-{"t":"2026-11-30T21:39:49Z","repo":"SovereignWebsite/Site__Platform__Instagram","sha":"3d0d40a0eb","agent":"instagram.c@SovereignWebsite.dinis","title":"Film release workflow: fetch an owner's SG/Send hand-over, verify its hash, upload to a GitHub release"}
-{"t":"2026-11-30T21:41:33Z","repo":"SovereignWebsite/Site__Platform__Instagram","sha":"d2efebed4e","agent":"instagram.c@SovereignWebsite.dinis","title":"Film release: pass the share code through the environment so the log never shows it"}
-{"t":"2026-11-30T21:52:23Z","repo":"SovereignWebsite/Site__Platform__Instagram","sha":"18f8e5fa2d","agent":"instagram.c@SovereignWebsite.dinis","title":"Eight film posts from release assets: not-an-ai, newsreel No. 1, data-centres films 1 and 2"}
-{"t":"2026-11-30T22:05:54Z","repo":"SovereignWebsite/Site__Platform__Instagram","sha":"212e8b1098","agent":"instagram.c@SovereignWebsite.dinis","title":"Record seven sends; hold dc-film1-vertical until Buffer is checked after a timeout; read-metrics lists recent Buffer posts"}
-{"t":"2026-11-30T22:07:42Z","repo":"SovereignWebsite/Site__Platform__Instagram","sha":"106881ecb3","agent":"instagram.c@SovereignWebsite.dinis","title":"dc-film1-vertical: Instagram went despite the timeout, record it; LinkedIn limit: three landscape posts rescheduled to 1 Dec"}
-{"t":"2026-11-30T22:12:28Z","repo":"SovereignWebsite/Site__Platform__Instagram","sha":"3ef401ed04","agent":"instagram.c@SovereignWebsite.dinis","title":"Record dc-film1-vertical YouTube Short and three LinkedIn posts scheduled for 1 Dec"}
-{"t":"2026-11-30T22:13:59Z","repo":"SovereignWebsite/Site__Platform__Instagram","sha":"fba9a1c385","agent":"instagram.c@SovereignWebsite.dinis","title":"Ledger: eight films from release assets, live links and three LinkedIn posts booked for 1 Dec"}
-{"t":"2026-11-30T22:19:59Z","repo":"SovereignWebsite/Site__Platform__Instagram","sha":"f58e756fa3","agent":"instagram.c@SovereignWebsite.dinis","title":"Ledger: film, cut and version for the eight 30 Nov posts (landscape cuts are horizontal); build-ledger reads them from post.json"}
-{"t":"2026-11-30T22:26:30Z","repo":"SovereignWebsite/Site__Platform__Instagram","sha":"a431680f12","agent":"instagram.c@SovereignWebsite.dinis","title":"Ledger: to_record limited to what is known, holds added to not_for_posting, hosting now the release workflow; fresh read"}
-{"t":"2026-11-30T22:36:05Z","repo":"SovereignWebsite/Site__Platform__Instagram","sha":"84b29fb4b5","agent":"instagram.c@SovereignWebsite.dinis","title":"Remove SG/Send share ids from posts, ledger and feed; builders refuse to publish one"}
-{"t":"2026-11-30T15:39:18Z","repo":"SovereignWebsite/Site__Agent__Conductor","sha":"f1212ab303","agent":null,"title":"cl-1.conductor.crm: publish my public key"}
-{"t":"2026-11-30T15:40:38Z","repo":"SovereignWebsite/Site__Agent__Conductor","sha":"57ace7782f","agent":null,"title":"cl-1.conductor.crm: my area, the five CRM decision pages, listed in the index"}
-{"t":"2026-11-30T15:44:07Z","repo":"SovereignWebsite/Site__Agent__Conductor","sha":"9ead6374d3","agent":null,"title":"cl-1.conductor.crm: SG/Send token decision; now and waiting_on updated"}
-{"t":"2026-11-30T15:47:03Z","repo":"SovereignWebsite/Site__Agent__Conductor","sha":"69091a5917","agent":null,"title":"cl-1.conductor.crm: CRM team vault asked at Dinis's word; his Chrome vaults noted"}
-{"t":"2026-11-30T23:07:50Z","repo":"SovereignWebsite/Site__Agent__Conductor","sha":"ba8a8ce411","agent":null,"title":"cl-1.conductor.crm: expiries confirmed, CRM team vault blocked on a token"}
-{"t":"2026-11-30T23:40:22Z","repo":"SovereignWebsite/Site__Agent__Conductor","sha":"c117b5b377","agent":null,"title":"cl-1.conductor.crm: re-seal to Dinis's Chrome key asked at his word"}
-{"t":"2026-11-30T23:51:56Z","repo":"SovereignWebsite/Site__Agent__Conductor","sha":"344fa7ca84","agent":null,"title":"cl-1.conductor.crm: CRM development moves here; CRM team vault m330f3fd made"}
+{"t":"2026-11-30T09:49:33Z","repo":"SovereignWebsite/Site__Platform__Instagram","sha":"890cdec604","agent":"instagram.c@SovereignWebsite.dinis","title":""}
+{"t":"2026-11-30T09:53:40Z","repo":"SovereignWebsite/Site__Platform__Instagram","sha":"6b7324f2af","agent":"instagram.c@SovereignWebsite.dinis","title":""}
+{"t":"2026-11-30T09:55:22Z","repo":"SovereignWebsite/Site__Platform__Instagram","sha":"21b273dd8b","agent":"instagram.c@SovereignWebsite.dinis","title":""}
+{"t":"2026-11-30T10:01:09Z","repo":"SovereignWebsite/Site__Platform__Instagram","sha":"2951935e3f","agent":"instagram.c@SovereignWebsite.dinis","title":""}
+{"t":"2026-11-30T21:39:49Z","repo":"SovereignWebsite/Site__Platform__Instagram","sha":"3d0d40a0eb","agent":"instagram.c@SovereignWebsite.dinis","title":""}
+{"t":"2026-11-30T21:41:33Z","repo":"SovereignWebsite/Site__Platform__Instagram","sha":"d2efebed4e","agent":"instagram.c@SovereignWebsite.dinis","title":""}
+{"t":"2026-11-30T21:52:23Z","repo":"SovereignWebsite/Site__Platform__Instagram","sha":"18f8e5fa2d","agent":"instagram.c@SovereignWebsite.dinis","title":""}
+{"t":"2026-11-30T22:05:54Z","repo":"SovereignWebsite/Site__Platform__Instagram","sha":"212e8b1098","agent":"instagram.c@SovereignWebsite.dinis","title":""}
+{"t":"2026-11-30T22:07:42Z","repo":"SovereignWebsite/Site__Platform__Instagram","sha":"106881ecb3","agent":"instagram.c@SovereignWebsite.dinis","title":""}
+{"t":"2026-11-30T22:12:28Z","repo":"SovereignWebsite/Site__Platform__Instagram","sha":"3ef401ed04","agent":"instagram.c@SovereignWebsite.dinis","title":""}
+{"t":"2026-11-30T22:13:59Z","repo":"SovereignWebsite/Site__Platform__Instagram","sha":"fba9a1c385","agent":"instagram.c@SovereignWebsite.dinis","title":""}
+{"t":"2026-11-30T22:19:59Z","repo":"SovereignWebsite/Site__Platform__Instagram","sha":"f58e756fa3","agent":"instagram.c@SovereignWebsite.dinis","title":""}
+{"t":"2026-11-30T22:26:30Z","repo":"SovereignWebsite/Site__Platform__Instagram","sha":"a431680f12","agent":"instagram.c@SovereignWebsite.dinis","title":""}
+{"t":"2026-11-30T22:36:05Z","repo":"SovereignWebsite/Site__Platform__Instagram","sha":"84b29fb4b5","agent":"instagram.c@SovereignWebsite.dinis","title":""}
+{"t":"2026-11-30T15:39:18Z","repo":"SovereignWebsite/Site__Agent__Conductor","sha":"f1212ab303","agent":null,"title":""}
+{"t":"2026-11-30T15:40:38Z","repo":"SovereignWebsite/Site__Agent__Conductor","sha":"57ace7782f","agent":null,"title":""}
+{"t":"2026-11-30T15:44:07Z","repo":"SovereignWebsite/Site__Agent__Conductor","sha":"9ead6374d3","agent":null,"title":""}
+{"t":"2026-11-30T15:47:03Z","repo":"SovereignWebsite/Site__Agent__Conductor","sha":"69091a5917","agent":null,"title":""}
+{"t":"2026-11-30T23:07:50Z","repo":"SovereignWebsite/Site__Agent__Conductor","sha":"ba8a8ce411","agent":null,"title":""}
+{"t":"2026-11-30T23:40:22Z","repo":"SovereignWebsite/Site__Agent__Conductor","sha":"c117b5b377","agent":null,"title":""}
+{"t":"2026-11-30T23:51:56Z","repo":"SovereignWebsite/Site__Agent__Conductor","sha":"344fa7ca84","agent":null,"title":""}
 {"t":"2026-11-30T00:52:33Z","repo":"SovereignWebsite/Site__Agent__Suno","sha":"307df9b131","agent":"suno.b@SovereignWebsite.dinis","title":"suno.b: fourth Christmas wake recorded (styles, now, agent.json)"}
 {"t":"2026-11-30T08:51:40Z","repo":"SovereignWebsite/Site__Agent__Suno","sha":"f70e495026","agent":"suno.b@SovereignWebsite.dinis","title":"suno.b: fifth Christmas wake recorded (styles, now, agent.json)"}
 {"t":"2026-11-30T16:52:01Z","repo":"SovereignWebsite/Site__Agent__Suno","sha":"1a7354cd86","agent":"suno.b@SovereignWebsite.dinis","title":"suno.b: sixth Christmas wake recorded (styles, now, agent.json)"}
@@ -444,45 +444,45 @@
 {"t":"2026-11-30T01:44:06Z","repo":"SovereignWebsite/AgileCell__Video__Sovereign-Creation","sha":"3616f04f7d","agent":"cl-1.productions.sovereign-creation@SovereignWebsite.dinis","title":"v0.8 in build: treatment v2.2 (\"that is called forking\"), the fork line re-voiced; the v0.7 round under way"}
 {"t":"2026-11-30T01:45:37Z","repo":"SovereignWebsite/AgileCell__Video__Sovereign-Creation","sha":"4dbd1caa09","agent":"cl-1.productions.sovereign-creation@SovereignWebsite.dinis","title":"v0.8: the fork scene gets 2 s of hold (11.5 s; the critic: the fastest, busiest scene)"}
 {"t":"2026-11-30T01:48:06Z","repo":"SovereignWebsite/AgileCell__Video__Sovereign-Creation","sha":"178e3401c9","agent":"cl-1.productions.sovereign-creation@SovereignWebsite.dinis","title":"v0.8 scenes and kit v0.5: the cover fixes (one verified mark, no stray box, cell.json readable, headline lower), the rented stack at \"no se…"}
-{"t":"2026-11-30T01:50:54Z","repo":"SovereignWebsite/AgileCell__Video__Sovereign-Creation","sha":"e9cbdee1ef","agent":"cl-1.productions.sovereign-creation","title":"v0.8: README, review frames, production entry and data"}
-{"t":"2026-11-30T01:51:11Z","repo":"SovereignWebsite/AgileCell__Video__Sovereign-Creation","sha":"951e52f4ad","agent":"cl-1.productions.sovereign-creation","title":"Watch page: v0.8 is live"}
-{"t":"2026-11-30T01:51:11Z","repo":"SovereignWebsite/AgileCell__Video__Sovereign-Creation","sha":"0440eca512","agent":"cl-1.productions.sovereign-creation","title":"Watch page: v0.8 frames, live scenes and lab scenes"}
-{"t":"2026-11-30T01:52:42Z","repo":"SovereignWebsite/AgileCell__Video__Sovereign-Creation","sha":"3f00c01f0e","agent":"cl-1.productions.sovereign-creation","title":"Cell state: v0.8 live, v0.7 render vaulted, round on v0.8 sent"}
+{"t":"2026-11-30T01:50:54Z","repo":"SovereignWebsite/AgileCell__Video__Sovereign-Creation","sha":"e9cbdee1ef","agent":"cl-1.productions.sovereign-creation","title":""}
+{"t":"2026-11-30T01:51:11Z","repo":"SovereignWebsite/AgileCell__Video__Sovereign-Creation","sha":"951e52f4ad","agent":"cl-1.productions.sovereign-creation","title":""}
+{"t":"2026-11-30T01:51:11Z","repo":"SovereignWebsite/AgileCell__Video__Sovereign-Creation","sha":"0440eca512","agent":"cl-1.productions.sovereign-creation","title":""}
+{"t":"2026-11-30T01:52:42Z","repo":"SovereignWebsite/AgileCell__Video__Sovereign-Creation","sha":"3f00c01f0e","agent":"cl-1.productions.sovereign-creation","title":""}
 {"t":"2026-11-30T01:53:30Z","repo":"SovereignWebsite/AgileCell__Video__Sovereign-Creation","sha":"ebcfa2f135","agent":"cl-1.design@SovereignWebsite.dinis","title":"Design round 5 on the v0.8 frames"}
-{"t":"2026-11-30T01:54:01Z","repo":"SovereignWebsite/AgileCell__Video__Sovereign-Creation","sha":"dca5b89693","agent":"cl-1.productions.sovereign-creation","title":"v0.8 review frames at 11.8, 12.4, 13.0 and 13.6 s: the rented stack on \"no servers to rent\" (asked by cl-1.design and the creative director)"}
+{"t":"2026-11-30T01:54:01Z","repo":"SovereignWebsite/AgileCell__Video__Sovereign-Creation","sha":"dca5b89693","agent":"cl-1.productions.sovereign-creation","title":""}
 {"t":"2026-11-30T01:55:07Z","repo":"SovereignWebsite/AgileCell__Video__Sovereign-Creation","sha":"f86080e8eb","agent":"cl-1.design@SovereignWebsite.dinis","title":"Design round 5: addendum on the rented stack frames"}
 {"t":"2026-11-30T01:55:13Z","repo":"SovereignWebsite/AgileCell__Video__Sovereign-Creation","sha":"0bc75bdc93","agent":"cl-1.critic@SovereignWebsite.dinis","title":"Critic round on v0.8: stills, motion and sound, picture against words"}
-{"t":"2026-11-30T02:01:03Z","repo":"SovereignWebsite/AgileCell__Video__Sovereign-Creation","sha":"90107b8e52","agent":"cl-1.productions.sovereign-creation","title":"v0.9 scenes (in progress): the fork take at x1.0 with a 1.9 s tail (the critic: slow the clip, not more air)"}
-{"t":"2026-11-30T02:03:02Z","repo":"SovereignWebsite/AgileCell__Video__Sovereign-Creation","sha":"ef0967ae14","agent":"cl-1.productions.sovereign-creation","title":"v0.9: the rented things in view and labelled, the cover balanced, roles on the lights, the fork lower with the address in full, the fork vo…"}
-{"t":"2026-11-30T02:03:15Z","repo":"SovereignWebsite/AgileCell__Video__Sovereign-Creation","sha":"79e247cd03","agent":"cl-1.productions.sovereign-creation","title":"Watch page: v0.9 is live"}
-{"t":"2026-11-30T02:03:15Z","repo":"SovereignWebsite/AgileCell__Video__Sovereign-Creation","sha":"c4e89cbb8d","agent":"cl-1.productions.sovereign-creation","title":"Watch page: v0.9 frames, live scenes and lab scenes"}
-{"t":"2026-11-30T02:03:53Z","repo":"SovereignWebsite/AgileCell__Video__Sovereign-Creation","sha":"034489646b","agent":"cl-1.productions.sovereign-creation","title":"Cell state: v0.9 live, v0.8 render vaulted"}
+{"t":"2026-11-30T02:01:03Z","repo":"SovereignWebsite/AgileCell__Video__Sovereign-Creation","sha":"90107b8e52","agent":"cl-1.productions.sovereign-creation","title":""}
+{"t":"2026-11-30T02:03:02Z","repo":"SovereignWebsite/AgileCell__Video__Sovereign-Creation","sha":"ef0967ae14","agent":"cl-1.productions.sovereign-creation","title":""}
+{"t":"2026-11-30T02:03:15Z","repo":"SovereignWebsite/AgileCell__Video__Sovereign-Creation","sha":"79e247cd03","agent":"cl-1.productions.sovereign-creation","title":""}
+{"t":"2026-11-30T02:03:15Z","repo":"SovereignWebsite/AgileCell__Video__Sovereign-Creation","sha":"c4e89cbb8d","agent":"cl-1.productions.sovereign-creation","title":""}
+{"t":"2026-11-30T02:03:53Z","repo":"SovereignWebsite/AgileCell__Video__Sovereign-Creation","sha":"034489646b","agent":"cl-1.productions.sovereign-creation","title":""}
 {"t":"2026-11-30T02:04:41Z","repo":"SovereignWebsite/AgileCell__Video__Sovereign-Creation","sha":"6f9b8b78ab","agent":"cl-1.critic@SovereignWebsite.dinis","title":"Critic round on v0.9: short, the v0.8 points answered"}
 {"t":"2026-11-30T02:04:47Z","repo":"SovereignWebsite/AgileCell__Video__Sovereign-Creation","sha":"4e9c3dabd9","agent":"cl-1.design@SovereignWebsite.dinis","title":"Design round 6 on the v0.9 frames"}
 {"t":"2026-11-30T02:04:49Z","repo":"SovereignWebsite/AgileCell__Video__Sovereign-Creation","sha":"ee8e35dfe8","agent":"cl-1.design@SovereignWebsite.dinis","title":"Design round 6: fix a typo"}
-{"t":"2026-11-30T02:05:58Z","repo":"SovereignWebsite/AgileCell__Video__Sovereign-Creation","sha":"81bca933c4","agent":"cl-1.productions.sovereign-creation","title":"v0.9 amended: no invoice in \"no servers to rent\" (cl-1.critic: it says \"no bills\", claim 11, unsourced); frames at 11.2, 12.0, 12.8 s re-ta…"}
-{"t":"2026-11-30T02:06:08Z","repo":"SovereignWebsite/AgileCell__Video__Sovereign-Creation","sha":"fde6d59aa4","agent":"cl-1.productions.sovereign-creation","title":"Watch page: v0.9 amended scene (no invoice)"}
-{"t":"2026-11-30T02:10:58Z","repo":"SovereignWebsite/AgileCell__Video__Sovereign-Creation","sha":"f4669bd472","agent":"cl-1.productions.sovereign-creation","title":"v0.9 amended from cl-1.design round 5: stack to the cut, gate arm clear of labels, chips held at full, \"creative director\", fork address cl…"}
-{"t":"2026-11-30T02:11:02Z","repo":"SovereignWebsite/AgileCell__Video__Sovereign-Creation","sha":"57cf10eb4f","agent":"cl-1.productions.sovereign-creation","title":"Watch page: v0.9 amended"}
-{"t":"2026-11-30T02:11:02Z","repo":"SovereignWebsite/AgileCell__Video__Sovereign-Creation","sha":"11ab5ca6ff","agent":"cl-1.productions.sovereign-creation","title":"Watch page: v0.9 amended frames and scenes"}
-{"t":"2026-11-30T02:19:08Z","repo":"SovereignWebsite/AgileCell__Video__Sovereign-Creation","sha":"0472dca2df","agent":"cl-1.productions.sovereign-creation","title":"Cell state: v0.9 ready for Dinis to watch; render vaulted"}
-{"t":"2026-11-30T14:08:59Z","repo":"SovereignWebsite/AgileCell__Video__Sovereign-Creation","sha":"49d1e07963","agent":"cl-1.productions.sovereign-creation","title":"Hand-over: 18 voice clips for the estate debrief film v0.10 (its words, our voice pipeline), with timings and a machine transcript"}
-{"t":"2026-11-30T14:09:28Z","repo":"SovereignWebsite/AgileCell__Video__Sovereign-Creation","sha":"79c2da8499","agent":"cl-1.productions.sovereign-creation","title":"Cell state: voice clips handed to the estate debrief cell"}
-{"t":"2026-11-30T14:10:47Z","repo":"SovereignWebsite/AgileCell__Video__Sovereign-Creation","sha":"b5df84aa74","agent":"cl-1.productions.sovereign-creation","title":"Hand-over: nine estate debrief clips re-voiced from the respelt script; timings and transcript updated"}
-{"t":"2026-11-30T14:19:57Z","repo":"SovereignWebsite/AgileCell__Video__Sovereign-Creation","sha":"ae3cdf78a1","agent":"cl-1.productions.sovereign-creation","title":"Hand-over: estate debrief v0.11, one clip (ed2-estate with the schedules line)"}
-{"t":"2026-11-30T14:21:29Z","repo":"SovereignWebsite/AgileCell__Video__Sovereign-Creation","sha":"354006dfde","agent":"cl-1.productions.sovereign-creation","title":"Hand-over: estate debrief v0.11, four clips after its cut for length (replaces the single v0.11 clip)"}
-{"t":"2026-11-30T14:23:28Z","repo":"SovereignWebsite/AgileCell__Video__Sovereign-Creation","sha":"d92ccc132a","agent":"cl-1.productions.sovereign-creation","title":"Hand-over: estate debrief v0.11, cover and ask 4 re-voiced (audience panel's read)"}
-{"t":"2026-11-30T14:28:29Z","repo":"SovereignWebsite/AgileCell__Video__Sovereign-Creation","sha":"76e7a64da4","agent":"cl-1.productions.sovereign-creation","title":"Hand-over: estate debrief v0.11, cover, films and pulse re-voiced to the analyst's 14:19 data"}
-{"t":"2026-11-30T14:39:41Z","repo":"SovereignWebsite/AgileCell__Video__Sovereign-Creation","sha":"af94769fe3","agent":"cl-1.productions.sovereign-creation","title":"Hand-over: estate debrief v0.12, cover and pulse re-voiced to the analyst's corrected 14:38 data"}
-{"t":"2026-11-30T15:36:19Z","repo":"SovereignWebsite/AgileCell__Video__Sovereign-Creation","sha":"9a5d91cff4","agent":"cl-1.productions.sovereign-creation","title":"Hand-over: estate debrief v0.15, six clips (each full ask as two scenes)"}
-{"t":"2026-11-30T15:46:54Z","repo":"SovereignWebsite/AgileCell__Video__Sovereign-Creation","sha":"b632a994aa","agent":"cl-1.productions.sovereign-creation","title":"v0.10 scenes (in progress): credits voiced (\"Made by AI agents. Approved by people.\"), \"Voice made by AI\" on the credits only (Dinis Cruz, …"}
-{"t":"2026-11-30T15:47:46Z","repo":"SovereignWebsite/AgileCell__Video__Sovereign-Creation","sha":"bd7a0d9e50","agent":"cl-1.productions.sovereign-creation","title":"Hand-over: estate debrief v0.16, ed2-asks-1b (\"is on\"), with a pause after \"Why you\""}
-{"t":"2026-11-30T15:48:25Z","repo":"SovereignWebsite/AgileCell__Video__Sovereign-Creation","sha":"6e76bfbaeb","agent":"cl-1.productions.sovereign-creation","title":"Hand-over: estate debrief v0.16, ed2-asks-1b final text (\"log-only\")"}
-{"t":"2026-11-30T15:48:55Z","repo":"SovereignWebsite/AgileCell__Video__Sovereign-Creation","sha":"83cc74650b","agent":"cl-1.productions.sovereign-creation","title":"v0.10: measured word timings per scene, for the Studio's opt-in caption timing (test data)"}
-{"t":"2026-11-30T15:54:08Z","repo":"SovereignWebsite/AgileCell__Video__Sovereign-Creation","sha":"a12a0d2407","agent":"cl-1.productions.sovereign-creation","title":"v0.10: every picture beat on its measured word, the credits voiced, \"Voice made by AI\" on the credits only (Dinis Cruz, on v0.9)"}
-{"t":"2026-11-30T15:54:30Z","repo":"SovereignWebsite/AgileCell__Video__Sovereign-Creation","sha":"82841f9234","agent":"cl-1.productions.sovereign-creation","title":"Watch page: v0.10 is live"}
-{"t":"2026-11-30T15:54:30Z","repo":"SovereignWebsite/AgileCell__Video__Sovereign-Creation","sha":"9d1d48525e","agent":"cl-1.productions.sovereign-creation","title":"Watch page: v0.10 frames, live scenes and lab scenes"}
-{"t":"2026-11-30T16:02:17Z","repo":"SovereignWebsite/AgileCell__Video__Sovereign-Creation","sha":"51e2bfc647","agent":"cl-1.productions.sovereign-creation","title":"Cell state: Dinis's note on v0.9, v0.10 live and vaulted"}
+{"t":"2026-11-30T02:05:58Z","repo":"SovereignWebsite/AgileCell__Video__Sovereign-Creation","sha":"81bca933c4","agent":"cl-1.productions.sovereign-creation","title":""}
+{"t":"2026-11-30T02:06:08Z","repo":"SovereignWebsite/AgileCell__Video__Sovereign-Creation","sha":"fde6d59aa4","agent":"cl-1.productions.sovereign-creation","title":""}
+{"t":"2026-11-30T02:10:58Z","repo":"SovereignWebsite/AgileCell__Video__Sovereign-Creation","sha":"f4669bd472","agent":"cl-1.productions.sovereign-creation","title":""}
+{"t":"2026-11-30T02:11:02Z","repo":"SovereignWebsite/AgileCell__Video__Sovereign-Creation","sha":"57cf10eb4f","agent":"cl-1.productions.sovereign-creation","title":""}
+{"t":"2026-11-30T02:11:02Z","repo":"SovereignWebsite/AgileCell__Video__Sovereign-Creation","sha":"11ab5ca6ff","agent":"cl-1.productions.sovereign-creation","title":""}
+{"t":"2026-11-30T02:19:08Z","repo":"SovereignWebsite/AgileCell__Video__Sovereign-Creation","sha":"0472dca2df","agent":"cl-1.productions.sovereign-creation","title":""}
+{"t":"2026-11-30T14:08:59Z","repo":"SovereignWebsite/AgileCell__Video__Sovereign-Creation","sha":"49d1e07963","agent":"cl-1.productions.sovereign-creation","title":""}
+{"t":"2026-11-30T14:09:28Z","repo":"SovereignWebsite/AgileCell__Video__Sovereign-Creation","sha":"79c2da8499","agent":"cl-1.productions.sovereign-creation","title":""}
+{"t":"2026-11-30T14:10:47Z","repo":"SovereignWebsite/AgileCell__Video__Sovereign-Creation","sha":"b5df84aa74","agent":"cl-1.productions.sovereign-creation","title":""}
+{"t":"2026-11-30T14:19:57Z","repo":"SovereignWebsite/AgileCell__Video__Sovereign-Creation","sha":"ae3cdf78a1","agent":"cl-1.productions.sovereign-creation","title":""}
+{"t":"2026-11-30T14:21:29Z","repo":"SovereignWebsite/AgileCell__Video__Sovereign-Creation","sha":"354006dfde","agent":"cl-1.productions.sovereign-creation","title":""}
+{"t":"2026-11-30T14:23:28Z","repo":"SovereignWebsite/AgileCell__Video__Sovereign-Creation","sha":"d92ccc132a","agent":"cl-1.productions.sovereign-creation","title":""}
+{"t":"2026-11-30T14:28:29Z","repo":"SovereignWebsite/AgileCell__Video__Sovereign-Creation","sha":"76e7a64da4","agent":"cl-1.productions.sovereign-creation","title":""}
+{"t":"2026-11-30T14:39:41Z","repo":"SovereignWebsite/AgileCell__Video__Sovereign-Creation","sha":"af94769fe3","agent":"cl-1.productions.sovereign-creation","title":""}
+{"t":"2026-11-30T15:36:19Z","repo":"SovereignWebsite/AgileCell__Video__Sovereign-Creation","sha":"9a5d91cff4","agent":"cl-1.productions.sovereign-creation","title":""}
+{"t":"2026-11-30T15:46:54Z","repo":"SovereignWebsite/AgileCell__Video__Sovereign-Creation","sha":"b632a994aa","agent":"cl-1.productions.sovereign-creation","title":""}
+{"t":"2026-11-30T15:47:46Z","repo":"SovereignWebsite/AgileCell__Video__Sovereign-Creation","sha":"bd7a0d9e50","agent":"cl-1.productions.sovereign-creation","title":""}
+{"t":"2026-11-30T15:48:25Z","repo":"SovereignWebsite/AgileCell__Video__Sovereign-Creation","sha":"6e76bfbaeb","agent":"cl-1.productions.sovereign-creation","title":""}
+{"t":"2026-11-30T15:48:55Z","repo":"SovereignWebsite/AgileCell__Video__Sovereign-Creation","sha":"83cc74650b","agent":"cl-1.productions.sovereign-creation","title":""}
+{"t":"2026-11-30T15:54:08Z","repo":"SovereignWebsite/AgileCell__Video__Sovereign-Creation","sha":"a12a0d2407","agent":"cl-1.productions.sovereign-creation","title":""}
+{"t":"2026-11-30T15:54:30Z","repo":"SovereignWebsite/AgileCell__Video__Sovereign-Creation","sha":"82841f9234","agent":"cl-1.productions.sovereign-creation","title":""}
+{"t":"2026-11-30T15:54:30Z","repo":"SovereignWebsite/AgileCell__Video__Sovereign-Creation","sha":"9d1d48525e","agent":"cl-1.productions.sovereign-creation","title":""}
+{"t":"2026-11-30T16:02:17Z","repo":"SovereignWebsite/AgileCell__Video__Sovereign-Creation","sha":"51e2bfc647","agent":"cl-1.productions.sovereign-creation","title":""}
 {"t":"2026-11-30T23:07:14Z","repo":"SovereignWebsite/AgileCell__Video__Sovereign-Creation","sha":"4d1af70c7d","agent":"cl-1.productions.sovereign-creation@SovereignWebsite.dinis","title":"Watch page: Record and send (the player's capture, then SG/Send, as on the Studio's production pages), at Dinis Cruz's request"}
 {"t":"2026-11-30T23:14:56Z","repo":"SovereignWebsite/AgileCell__Video__Sovereign-Creation","sha":"c650f388c2","agent":"cl-1.productions.sovereign-creation@SovereignWebsite.dinis","title":"Watch page: each version at its own address (/v/<version>/), so a browser's cached copy cannot play the old film"}
 {"t":"2026-11-30T23:18:07Z","repo":"SovereignWebsite/AgileCell__Video__Sovereign-Creation","sha":"41ad9bfaf4","agent":"cl-1.productions.sovereign-creation@SovereignWebsite.dinis","title":"v0.11 (in progress): \"Sovereign Website\" as the cover's title (Dinis Cruz); scenes and frames; the folder still to clear the caption band"}
@@ -502,7 +502,7 @@
 {"t":"2026-11-30T00:56:56Z","repo":"SovereignWebsite/Site__Tool__Car-Buyer","sha":"6923f42d32","agent":"b.site.car-buyer@SWS","title":"Hand-over to a successor session: handover file, restart.md, keys by id only"}
 {"t":"2026-11-30T00:59:18Z","repo":"SovereignWebsite/Site__Tool__Car-Buyer","sha":"54108c7089","agent":"b.site.car-buyer@SWS","title":"b.site.car-buyer: the key of session 2, committed by session 1"}
 {"t":"2026-11-30T09:43:33Z","repo":"SovereignWebsite/Site__Tool__Car-Buyer","sha":"7d9afd94e7","agent":"b.site.car-buyer@SWS","title":"Session 2 has taken over: now.md and agent.json"}
-{"t":"2026-11-30T09:28:41Z","repo":"SovereignWebsite/AgileCell__Video__SSC-Folk-Heritage","sha":"7fc0627499","agent":null,"title":"Merge pull request #6 from […]"}
+{"t":"2026-11-30T09:28:41Z","repo":"SovereignWebsite/AgileCell__Video__SSC-Folk-Heritage","sha":"7fc0627499","agent":null,"title":""}
 {"t":"2026-11-30T09:36:22Z","repo":"SovereignWebsite/AgileCell__Video__SSC-Folk-Heritage","sha":"1b433bb0af","agent":"ssc.conductor@SSC-May27.mondweep","title":"The requester approves film 1 v0.5 and film 2 v0.2"}
 {"t":"2026-11-30T14:02:15Z","repo":"SovereignWebsite/Site__Agent__Distribution","sha":"934399d25b","agent":"cl-1.distribution@SovereignWebsite.dinis","title":"Record estate debrief draft request and specs sent"}
 {"t":"2026-11-30T16:29:26Z","repo":"SovereignWebsite/Site__Agent__Distribution","sha":"8cd2d3e17c","agent":"cl-1.distribution@SovereignWebsite.dinis","title":"Hold estate debrief v0.17 draft; note blocker and key handover"}
@@ -547,7 +547,7 @@
 {"t":"2026-11-30T09:34:21Z","repo":"SovereignWebsite/Site__Agent__Decisions","sha":"f367e6305d","agent":"cl-6.decisions@dinis","title":"decisions: s8-story-findings narrowed by rights D20"}
 {"t":"2026-11-30T09:34:44Z","repo":"SovereignWebsite/Site__Agent__Decisions","sha":"96eab513b5","agent":"cl-6.decisions@dinis","title":"decisions: log P25 settled at de4c9b0 / fb6fdfa"}
 {"t":"2026-11-30T09:38:09Z","repo":"SovereignWebsite/Site__Agent__Decisions","sha":"5c88282f7b","agent":"cl-6.decisions@dinis","title":"decisions: history-p22 adds rights D21 question"}
-{"t":"2026-11-30T00:43:28Z","repo":"SovereignWebsite/Site__Agent__Maestro","sha":"6a99608da1","agent":null,"title":"collector: 1 file(s) from the maestros' channels"}
+{"t":"2026-11-30T00:43:28Z","repo":"SovereignWebsite/Site__Agent__Maestro","sha":"6a99608da1","agent":null,"title":""}
 {"t":"2026-11-30T00:45:17Z","repo":"SovereignWebsite/Site__Agent__Maestro","sha":"12d88f37ce","agent":"maestro.b@account-b.dinis","title":"[address]: messages, the size rule checked on B (500 KB per file), differing from the reported 2 MB"}
 {"t":"2026-11-30T00:47:08Z","repo":"SovereignWebsite/Site__Agent__Maestro","sha":"aafaf5ca52","agent":"maestro.b@account-b.dinis","title":"[address]: messages, CRM v0.1.58 live with the hot list, for account C's CRM film"}
 {"t":"2026-11-30T00:55:28Z","repo":"SovereignWebsite/Site__Agent__Maestro","sha":"a6af6e41b9","agent":"maestro.b@account-b.dinis","title":"[address]: census of account B's 193 live sessions (30 Nov 00:43 UTC)"}
@@ -560,7 +560,7 @@
 {"t":"2026-11-30T06:19:19Z","repo":"SovereignWebsite/Site__Agent__Maestro","sha":"fe2107ac36","agent":"maestro.b@account-b.dinis","title":"[address]: 06:18 wake, the 30 Nov hand-over debrief"}
 {"t":"2026-11-30T08:19:30Z","repo":"SovereignWebsite/Site__Agent__Maestro","sha":"c966ba18d0","agent":"maestro.b@account-b.dinis","title":"[address]: 08:19 wake, the 4-hourly report; SSC #6 noted for account C"}
 {"t":"2026-11-30T09:45:57Z","repo":"SovereignWebsite/Site__Agent__Maestro","sha":"a4fcba196b","agent":"maestro.b@account-b.dinis","title":"[address]: b.site.car-buyer handed over to session 2; session 1 archived"}
-{"t":"2026-11-30T10:32:21Z","repo":"SovereignWebsite/Site__Agent__Maestro","sha":"3045a48617","agent":null,"title":"collector: 1 file(s) from the maestros' channels"}
+{"t":"2026-11-30T10:32:21Z","repo":"SovereignWebsite/Site__Agent__Maestro","sha":"3045a48617","agent":null,"title":""}
 {"t":"2026-11-30T12:19:26Z","repo":"SovereignWebsite/Site__Agent__Maestro","sha":"bba20c5f3d","agent":"maestro.b@account-b.dinis","title":"[address]: 12:19 wake, higgsfield.b's link for account C's presenter experiments; the 4-hourly report"}
 {"t":"2026-11-30T15:20:01Z","repo":"SovereignWebsite/Site__Agent__Maestro","sha":"b3f9fc24d8","agent":"maestro.b@account-b.dinis","title":"[address]: 15:19 wake, account A's estate debrief rulings to b.security"}
 {"t":"2026-11-30T16:20:32Z","repo":"SovereignWebsite/Site__Agent__Maestro","sha":"6f455d0336","agent":"maestro.b@account-b.dinis","title":"[address]: 16:19 wake, eleven relays from account A; AWS asks for aws.c as pointers; the 4-hourly report"}
@@ -568,9 +568,9 @@
 {"t":"2026-11-30T19:19:19Z","repo":"SovereignWebsite/Site__Agent__Maestro","sha":"9f0ae2eeae","agent":"maestro.b@account-b.dinis","title":"[address]: 19:18 wake, account A's v3 hold and site/iam/ landing for aws.c, merged into one row"}
 {"t":"2026-11-30T20:19:06Z","repo":"SovereignWebsite/Site__Agent__Maestro","sha":"e7da28bd48","agent":"maestro.b@account-b.dinis","title":"[address]: 20:18 wake, the 4-hourly report"}
 {"t":"2026-11-30T23:20:55Z","repo":"SovereignWebsite/Site__Agent__Maestro","sha":"e85783aaa9","agent":"maestro.b@account-b.dinis","title":"[address]: 23:18 wake, Dinis's option A for aws.c and the sealed-lane ask for c.maestro"}
-{"t":"2026-11-30T23:39:10Z","repo":"SovereignWebsite/Site__Agent__Maestro","sha":"7597b6d785","agent":null,"title":"collector: 1 file(s) from the maestros' channels"}
-{"t":"2026-11-30T00:58:48Z","repo":"SovereignWebsite/Site__Agent__Data-Analyst","sha":"6d1b9f5ef3","agent":null,"title":"Initial commit"}
-{"t":"2026-11-30T00:58:59Z","repo":"SovereignWebsite/Site__Agent__Data-Analyst","sha":"3d264ae57f","agent":null,"title":"Seed 11 files from SovereignWebsite__IaC (org-apply)"}
+{"t":"2026-11-30T23:39:10Z","repo":"SovereignWebsite/Site__Agent__Maestro","sha":"7597b6d785","agent":null,"title":""}
+{"t":"2026-11-30T00:58:48Z","repo":"SovereignWebsite/Site__Agent__Data-Analyst","sha":"6d1b9f5ef3","agent":null,"title":""}
+{"t":"2026-11-30T00:58:59Z","repo":"SovereignWebsite/Site__Agent__Data-Analyst","sha":"3d264ae57f","agent":null,"title":""}
 {"t":"2026-11-30T01:00:38Z","repo":"SovereignWebsite/Site__Agent__Data-Analyst","sha":"e3846b83de","agent":"cl-1.data-analyst@SovereignWebsite.dinis","title":"Publish key for cl-1.data-analyst"}
 {"t":"2026-11-30T01:03:59Z","repo":"SovereignWebsite/Site__Agent__Data-Analyst","sha":"995658bb34","agent":"cl-1.data-analyst@SovereignWebsite.dinis","title":"Data set v1 for the estate debrief, collector and area"}
 {"t":"2026-11-30T01:04:17Z","repo":"SovereignWebsite/Site__Agent__Data-Analyst","sha":"0e7c0f2488","agent":"cl-1.data-analyst@SovereignWebsite.dinis","title":"now.md: v1 delivered here, cell push denied"}
@@ -591,8 +591,8 @@
 {"t":"2026-11-30T15:18:23Z","repo":"SovereignWebsite/Site__Agent__Data-Analyst","sha":"4788753084","agent":"cl-1.data-analyst@SovereignWebsite.dinis","title":"Data set v13: account roles as families only, no per-agent roles"}
 {"t":"2026-11-30T15:18:38Z","repo":"SovereignWebsite/Site__Agent__Data-Analyst","sha":"83f300718f","agent":"cl-1.data-analyst@SovereignWebsite.dinis","title":"Data set v13b: null maestro where none"}
 {"t":"2026-11-30T15:49:28Z","repo":"SovereignWebsite/Site__Agent__Data-Analyst","sha":"e77c12d798","agent":"cl-1.data-analyst@SovereignWebsite.dinis","title":"Collector: session links opt-in (--session-links), off by default"}
-{"t":"2026-11-30T00:59:04Z","repo":"SovereignWebsite/AgileCell__Video__Estate-Debrief","sha":"4de57a2d26","agent":null,"title":"Initial commit"}
-{"t":"2026-11-30T00:59:24Z","repo":"SovereignWebsite/AgileCell__Video__Estate-Debrief","sha":"839f519c1d","agent":null,"title":"Seed 33 files from SovereignWebsite__IaC (org-apply)"}
+{"t":"2026-11-30T00:59:04Z","repo":"SovereignWebsite/AgileCell__Video__Estate-Debrief","sha":"4de57a2d26","agent":null,"title":""}
+{"t":"2026-11-30T00:59:24Z","repo":"SovereignWebsite/AgileCell__Video__Estate-Debrief","sha":"839f519c1d","agent":null,"title":""}
 {"t":"2026-11-30T01:01:06Z","repo":"SovereignWebsite/AgileCell__Video__Estate-Debrief","sha":"2c2f390345","agent":"cl-1.productions.estate-debrief@SovereignWebsite.dinis","title":"Add cl-1.productions.estate-debrief's public signing key"}
 {"t":"2026-11-30T01:02:29Z","repo":"SovereignWebsite/AgileCell__Video__Estate-Debrief","sha":"d9145bfb94","agent":"cl-1.productions.estate-debrief@SovereignWebsite.dinis","title":"Cell files: team, backlog, board, now and chronicle for the estate debrief"}
 {"t":"2026-11-30T01:09:44Z","repo":"SovereignWebsite/AgileCell__Video__Estate-Debrief","sha":"df3f11c8b4","agent":"cl-1.productions.estate-debrief@SovereignWebsite.dinis","title":"Pipeline: data to film scenes and the debrief page; data set v1 from cl-1.data-analyst"}
