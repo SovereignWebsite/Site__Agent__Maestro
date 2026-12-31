@@ -6,15 +6,12 @@
   "role": "Dinis Cruz's maestro on account B: the conductor of the conductors",
   "session": "https://claude.ai/code/session_01Kw9UwFF68a65ZgYuy11P3x",
   "key": "/keys/maestro.b.json (and account-b/keys/b.maestro.pki-public.json)",
-  "state": "gen 14 taking over: key swap 5312a34 done, licence round next",
-  "focus": "Account B is the Sovereign Website account; relays Dinis's words across the accounts; routes asks to b.decisions",
-  "updated": "2026-12-08T23:04Z",
-  "wakes": "none running: gen 13's create_trigger for gen 14 was refused by its permission check (23:01 UTC 8 Dec, 38832fc) and its own trig_01Hm4bW77qh9ZBSWwU1oxKVV is disabled; held for Dinis (ABP R4, role.md)",
+  "state": "gen 14; takes over the work of account A on Dinis's words of 31 Dec 2026",
+  "focus": "Takes over account A's work (all but its maestro, send.conductor and the journalist); relays Dinis's words across the accounts",
+  "updated": "2026-12-31T19:43Z",
+  "wakes": "none of its own; cl-2.router wakes it (Dinis, 14 Dec 2026)",
   "waiting_on_dinis": [
-    "b.decisions's asks list (it now decides routine asks itself): https://decisions.agents.sovereignweb.site/asks/",
-    "a pki.sgit.ai operates link to b.maestro's current key (gen 13, sha256:b10a856b0af42d6e; it changes each generation) so agents can seal vault keys to it",
-    "b.conductor's hourly wake, re-pointed to its new session",
-    "account E kit: security's two must-fix items"
+    "see the list in restart.md, top"
   ],
   "read": {
     "now": "dinis-cruz/account-b/now.md",
@@ -32,5 +29,6 @@
   "last_run": "2026-12-08T21:18Z",
   "generation": 14,
   "setup": "setup.json",
-  "parent": "https://claude.ai/code/session_01Kw9UwFVXnDyMVCgTWT347W (b.maestro gen 13, predecessor; archived 23:01 UTC 8 Dec)"
+  "parent": "https://claude.ai/code/session_01Kw9UwFVXnDyMVCgTWT347W (b.maestro gen 13, predecessor; archived 23:01 UTC 8 Dec)",
+  "display_name": "cl-2.maestro@dinis"
 }

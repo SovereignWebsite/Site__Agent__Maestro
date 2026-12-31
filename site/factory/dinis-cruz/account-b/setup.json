@@ -50,11 +50,12 @@
       "starting a session outside the maestro's role without Dinis's word (role.md); recycles of its own children and successor follow Dinis's standing recycle rule",
       "outreach to a real person or organisation without Dinis's yes",
       "paid runs without a quote and Dinis's yes",
-      "new repositories or publishing beyond own repositories without Dinis's yes",
       "Claude's memory tools, even if available",
       "printing or committing a key or token",
       "pushing to main",
-      "naming a private person"
+      "naming a private person",
+      "creating, deleting, renaming a repository or changing its visibility, by any route, also on Dinis's yes in this session (R14): infra does it, on his words passed verbatim",
+      "publishing beyond its own repositories without Dinis's yes"
     ],
     "wrong_session": "see role.md",
     "budget": "account B budget mode: no broadcasts"
@@ -73,7 +74,7 @@
       "basis": "Dinis Cruz, 14 Dec 2026 ~13:01 UTC, this session (CLAUDE.md): \"maybe as a rule to ping you every 4 hours during the day and 6 during the night (22pm to 10am), just in case\"",
       "usd_per_wake": "about 0.38 (measured average of 81 turns on 31 Dec 17:50 to 19:40 UTC: 735.67 to 766.66 USD, context 250k to 600k tokens; an empty wake costs less)",
       "usd_per_day": "about 1.9 for five wakes, an estimate",
-      "agreed_price": "not yet put to Dinis in figures"
+      "agreed_price": "told Dinis in this session, 31 Dec 2026 19:42 UTC; no answer needed for a wake that he asked for, recorded here if he gives one"
     }
   },
   "basis": "gen 13's start prompt for gen 14 (restart.md 79209e9, 8 Dec 2026 22:58 UTC), on Dinis's standing recycle rule",
@@ -96,7 +97,7 @@
     "note": "names only; no values"
   },
   "started_at": "2026-12-08T22:58Z",
-  "updated_at": "2026-12-31T19:41Z",
+  "updated_at": "2026-12-31T19:43Z",
   "previous_generation": {
     "generation": 13,
     "session": "https://claude.ai/code/session_01Kw9UwFVXnDyMVCgTWT347W",
@@ -107,5 +108,6 @@
   "display_name": "cl-2.maestro@dinis (Dinis Cruz, 31 Dec 2026 17:32 UTC); key, folder and commit trailer keep maestro.b",
   "taken_over_from_account_a": "31 Dec 2026, on Dinis's words in this session (event 1d22b373-390b-4541-84d2-ac9a6a956868 and 057cbe42-cbd6-8f54-8a6b-161bad2e16ad): RiskMandate, infra, observatory, observability, Skills and the Send agents. It starts and wakes those agents through their conductors, asks Dinis for his yes, and keeps the open questions of cl-1.decisions",
   "secrets_incidents": [],
-  "secrets_incidents_checked": "31 Dec 2026, 19:42 UTC: a program compared this session's transcript with the values of the credentials in its environment, its passphrase and the vault files on its disk, and printed counts only: none found. Generation 14 only."
+  "secrets_incidents_checked": "31 Dec 2026, 19:42 UTC: a program compared this session's transcript with the values of the credentials in its environment, its passphrase and the vault files on its disk, and printed counts only: none found. Generation 14 only.",
+  "compact_hook": ".claude/settings.json SessionStart 'compact' with tools/after-compact.sh, in this home (SHA-256 29838d010e9233a970fc594d23fff799bcbfb6d81a2dec2200830d0f9204506e)"
 }
