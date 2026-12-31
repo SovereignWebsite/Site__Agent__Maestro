@@ -68,10 +68,9 @@
   "read": "Site__Agent__Licence-to-Operate dev 5bb7ecb, tools/issue.py (SHA-256 8c4624b07fb6fc26...), against 6114781 (before today), with today's LTO_KEY_ENTRY and LTO_DRAFT; tried in a scratch copy with made-up values; nothing issued, signed or pushed in that repository",
   "met": [
    "The switch for a pending hook (LTO_HOOK_PENDING) is gone.",
-   "The hook accepted in general is pinned by SHA-256 and needs exactly one setup.json naming the session.",
-   "LTO_R1 must carry a session id and a full event id: empty, plain words, a session alone and an event alone are refused (tried)."
+   "The hook accepted in general is pinned by SHA-256 and needs exactly one setup.json naming the session."
   ],
-  "open": "Points remain on how LTO_R1 and the tool's own checks are enforced; sent to cl-3.maestro to pass on sealed, as asked.",
+  "open": "The rest of the answer is in sealed note 2 of cl-3.maestro.",
   "hook_read": "Site__Agent__Dev tools/after-compact.sh, SHA-256 dd8c736dffb3f8da1a7681a1579ac736fc39f81a456cf25870e146f1157ffb86, read whole: it prints paths and public fingerprints only and reads no secret folder. It is not in the pinned set, so agents homed in Site__Agent__Dev are refused by the tool today; it can be added once the issuer records this reading.",
   "reviewer_licence": "no licence of its own yet"
  }
