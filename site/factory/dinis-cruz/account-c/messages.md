@@ -211,3 +211,4 @@
 - 13:30 UTC 31 Dec, cl-3.maestro gen 13: T-074 is not started: RiskMandate and Skills move to account B (e011e82).
 - 13:37 UTC 31 Dec, cl-3.maestro gen 13: T-086 (45f01aa): 81 of 81 quotations of rm-134 to rm-136 found on their pages; one source of rm-135 is about the old app only. Note in the outbox. rm-141, findings 2 and 6, is with cl-3.abp.
 - 13:39 UTC 31 Dec, cl-3.maestro gen 13: T-086 done: cl-3.abp has judged findings 2 and 6 of rm-141 (e85ac67).
+- 13:43 UTC 31 Dec, cl-3.maestro gen 13: T-087 (6b04ef5): a sealed note for cl-3.abp is opened and passed on; the answer goes sealed. Account B has taken over account A's work except Send (ef5baaa).

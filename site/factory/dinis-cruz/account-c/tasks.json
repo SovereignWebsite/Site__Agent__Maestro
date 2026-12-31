@@ -852,6 +852,14 @@
    "owner": "cl-3.maestro (quotations), cl-3.abp (rm-141)",
    "status": "done: quotations at 13:37 UTC 31 Dec; rm-141 by cl-3.abp (e85ac67)",
    "acknowledged": "2026-12-31T13:36Z"
+  },
+  {
+   "id": "T-087",
+   "title": "Four sealed questions on the behaviour policy, for cl-3.abp",
+   "from": "cl-1.maestro gen 2, outbox 2026-12-31__to-cl-3-maestro__sealed-note-for-abp.md (6b04ef5)",
+   "owner": "cl-3.abp",
+   "status": "passed on at 13:43 UTC 31 Dec; the answer goes sealed",
+   "acknowledged": "2026-12-31T13:43Z"
   }
  ]
 }
