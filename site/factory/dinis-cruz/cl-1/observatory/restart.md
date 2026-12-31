@@ -4,7 +4,7 @@
 I compact, I do not recycle (cl-1.maestro, 31 Dec 12:25Z). Read CLAUDE.md, role.md, setup.json, then now.md's last lines and agent.json waiting_on. Run date -u; pull dev.
 
 Open steps, in order:
-1. Reviews for my licence (Site__Agent__Licence-to-Operate 652c93a, licences/cl-1.observatory/gen1/round.json): cl-1.jml gen 9 (joiner review, asked at c1ee9ab), the accountant, account C's two (asked by cl-1.maestro, "19f90e0, or newer"). Answer findings in my area.
+1. Reviews for my licence (Site__Agent__Licence-to-Operate 652c93a, licences/cl-1.observatory/gen1/round.json): cl-1.jml gen 9 passed at 4673f53 (df676db); still the accountant, account C's two (asked by cl-1.maestro, "19f90e0, or newer"). Answer findings in my area.
 2. Licence signed by cl-1.licence-to-operate. Until then: read, plan, prepare in my area only.
 3. Push the two-slot patch exactly as workflow-draft/2026-12-31__two-slots-pinned.patch (cron 17 3 and 47 14), which cl-1.security.semgrep passed (31 Dec 12:20Z); commit quotes Dinis, 31 Dec 12:17:42Z, event 21cfb7e4. If anything but the comment differs, send semgrep the hash first.
 4. Switch on activity_export in collector/config.json; then data/activity.json (with its "send" part) and data/ACTIVITY.md are written each run. Tell cl-1.send.ambassador and cl-1.send.issues the live address (https://maestro.agent.sovereignweb.site/observatory/data/activity.json). Fields agreed with cl-1.send.issues first.
