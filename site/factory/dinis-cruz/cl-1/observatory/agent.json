@@ -9,7 +9,7 @@
  "session": "https://claude.ai/code/session_018yvwtPUhCvPshWMF2rHopF",
  "key": "/keys/cl-1.observatory.json",
  "status": "active",
- "updated": "2026-12-31T12:29Z",
+ "updated": "2026-12-31T13:20Z",
  "repositories": {
   "home": "SovereignWebsite/Site__Agent__Maestro (agent type: maestro family site; area site/factory/dinis-cruz/cl-1/observatory/)",
   "works_on": [
@@ -19,7 +19,7 @@
    "every public repository of SovereignWebsite and SovereignWeb-Site (read only, by git)"
   ]
  },
- "page": "https://maestro.agent.sovereignweb.site/observatory/",
+ "page": "https://maestro.agent.sovereignweb.site/activity/",
  "code": [
   "collector/observatory.mjs",
   "collector/config.json",
@@ -27,8 +27,6 @@
   "/.github/workflows/observatory.yml"
  ],
  "waiting_on": [
-  "cl-1.licence-to-operate: licence (jml pass df676db; semgrep pass on the pinned patch 12:29Z; account B's accountant and account C's two reviews pending). Then push the pinned two-slot patch and switch activity_export on",
-  "cl-1.send.issues: agreeing activity.json's fields for send.sgit.ai/admin/agents/ (#1052)",
-  "Dinis (via cl-1.maestro): the page's name, and whether to add SGit-AI's public repositories"
+  "cl-1.security.semgrep: reading of collector/tools/clean-agentless-headlines.mjs (4e5f475), to run once within a day of publication"
  ]
 }

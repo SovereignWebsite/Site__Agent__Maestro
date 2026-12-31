@@ -22,6 +22,7 @@ import { readFileSync, writeFileSync, appendFileSync, existsSync, mkdirSync, mkd
 import { join, dirname, resolve } from 'node:path';
 import { tmpdir } from 'node:os';
 import { fileURLToPath } from 'node:url';
+import { createHash } from 'node:crypto';
 
 const HERE = dirname(fileURLToPath(import.meta.url));
 const ROOT = resolve(HERE, '../../../../../..');
@@ -101,11 +102,17 @@ export function extract(kind, doc) {
 // ---------- io ----------
 const readJson = (f, d) => { try { return JSON.parse(readFileSync(f, 'utf8')); } catch { return d; } };
 const writeJson = (f, v, pretty = true) => { mkdirSync(dirname(f), { recursive: true }); writeFileSync(f, JSON.stringify(v, null, pretty ? 1 : 0) + '\n'); };
-const git = (args, cwd, opts = {}) => execFileSync('git', args, { cwd, encoding: 'utf8', maxBuffer: 256 << 20, stdio: ['ignore', 'pipe', 'pipe'], env: { ...process.env, GIT_TERMINAL_PROMPT: '0' }, ...opts });
+// The collector never runs anything from a repository it reads (account C, OB4): bare blobless clones (no checkout,
+// no hooks, no submodules, no remote config), no external diff or textconv, https only (file only in tests), and a
+// size cap on every document read. tests/hostile-repo.mjs checks it.
+const GITBASE = process.env.OBSERVATORY_GIT_BASE || GH;
+const GITENV = { GIT_TERMINAL_PROMPT: '0', GIT_ALLOW_PROTOCOL: process.env.OBSERVATORY_GIT_BASE ? 'file' : 'https', GIT_CONFIG_NOSYSTEM: '1', GIT_CONFIG_GLOBAL: '/dev/null' };
+const MAX_DOC = 256 * 1024;
+const git = (args, cwd, opts = {}) => execFileSync('git', args, { cwd, encoding: 'utf8', maxBuffer: 256 << 20, stdio: ['ignore', 'pipe', 'pipe'], env: { ...process.env, ...GITENV }, ...opts });
 const tryGit = (args, cwd) => { try { return git(args, cwd); } catch { return null; } };
 const sleep = (ms) => new Promise((r) => setTimeout(r, ms));
 async function pool(items, n, fn) { const out = []; let i = 0; await Promise.all(Array.from({ length: Math.min(n, items.length) }, async () => { while (i < items.length) { const k = i++; out[k] = await fn(items[k], k); } })); return out; }
-const gitAsync = (args, cwd) => new Promise((ok) => { const p = spawnSync('git', args, { cwd, encoding: 'utf8', maxBuffer: 256 << 20, env: { ...process.env, GIT_TERMINAL_PROMPT: '0' } }); ok(p); });
+const gitAsync = (args, cwd) => new Promise((ok) => { const p = spawnSync('git', args, { cwd, encoding: 'utf8', maxBuffer: 256 << 20, env: { ...process.env, ...GITENV } }); ok(p); });
 
 async function api(path) {
   const headers = { accept: 'application/vnd.github+json', 'user-agent': 'agent-observatory' };
@@ -146,7 +153,7 @@ function loadEvents(sinceIso) {
 const SEP = '\x1f', REC = '\x1e';
 async function scanRepo(r, prev, opts, work) {
   const dir = join(work, r.repo.replace('/', '__'));
-  const url = `${GH}${r.repo}.git`;
+  const url = `${GITBASE}${r.repo}.git`;
   const since = prev?.head_time ? new Date(Date.parse(prev.head_time) - 2 * 864e5) : new Date(Date.now() - opts.backfillDays * 864e5);
   const base = ['clone', '--quiet', '--bare', '--filter=blob:none', '--single-branch', '--branch', r.branch, '--no-tags'];
   let c = await gitAsync([...base, `--shallow-since=${since.toISOString()}`, url, dir]);
@@ -159,22 +166,22 @@ async function scanRepo(r, prev, opts, work) {
   const log = tryGit(['log', '--no-merges', `--format=%H${SEP}%cI${SEP}%s${SEP}%(trailers:key=Agent,valueonly,separator=%x2C)${REC}`, ...range], dir) || '';
   const commits = log.split(REC).map((x) => x.trim()).filter(Boolean).map((x) => {
     const [sha, t, s, agents] = x.split(SEP);
-    return { t: new Date(t).toISOString().replace('.000Z', 'Z'), repo: r.key, sha: sha.slice(0, 10), agent: label((agents || '').split(',')[0]) || null, title: clean(s) };
-  });
+    return { title0: s, t: new Date(t).toISOString().replace('.000Z', 'Z'), repo: r.key, sha: sha.slice(0, 10), agent: label((agents || '').split(',')[0]) || null, title: '' };
+  }).map(({ title0, ...c }) => (c.agent ? { ...c, title: clean(title0) } : c));
   // Which identity documents to read: a full rescan or a repository we hold no head for reads its whole tree;
   // otherwise only the paths that changed since the last head (deleted ones drop their source).
   let paths, deleted = [];
   if (opts.full || !known) {
     paths = (tryGit(['ls-tree', '-r', '--name-only', 'HEAD'], dir) || '').split('\n').filter((p) => p && kindOf(r.repo, p));
   } else {
-    const diff = (tryGit(['diff', '--no-renames', '--name-status', prev.head, 'HEAD'], dir) || '').split('\n').filter(Boolean).map((l) => l.split('\t'));
+    const diff = (tryGit(['diff', '--no-ext-diff', '--no-textconv', '--no-renames', '--name-status', prev.head, 'HEAD'], dir) || '').split('\n').filter(Boolean).map((l) => l.split('\t'));
     paths = diff.filter(([s, p]) => s !== 'D' && kindOf(r.repo, p)).map(([, p]) => p);
     deleted = diff.filter(([s, p]) => s === 'D' && kindOf(r.repo, p)).map(([, p]) => p);
   }
   const docs = {};
   if (paths.length) {
     // One batched blob fetch (diff against the empty tree prefetches every blob it needs), then read them all.
-    tryGit(['diff', '--numstat', '4b825dc642cb6eb9a060e54bf8d69288fbee4904', 'HEAD', '--', ...paths], dir);
+    tryGit(['diff', '--no-ext-diff', '--no-textconv', '--numstat', '4b825dc642cb6eb9a060e54bf8d69288fbee4904', 'HEAD', '--', ...paths], dir);
     const input = paths.map((p) => `HEAD:${p}`).join('\n') + '\n';
     const out = spawnSync('git', ['cat-file', '--batch'], { cwd: dir, input, maxBuffer: 256 << 20 }).stdout;
     let at = 0;
@@ -182,12 +189,29 @@ async function scanRepo(r, prev, opts, work) {
       const nl = out.indexOf(10, at); const header = out.subarray(at, nl).toString(); at = nl + 1;
       const m = header.match(/^\S+ blob (\d+)$/); if (!m) continue;
       const body = out.subarray(at, at + Number(m[1])).toString('utf8'); at += Number(m[1]) + 1;
+      if (Number(m[1]) > MAX_DOC) continue; // too big to be an identity document: not read
       let doc; try { doc = JSON.parse(body); } catch { continue; }
       const k = kindOf(r.repo, p), x = extract(k, doc);
       docs[p] = x; // null: read, but names nobody usable (kept so a full rescan can tell drift from absence)
     }
   }
   return { repo: r.key, head, headTime, commits, docs, deleted, treeRead: opts.full || !known };
+}
+
+// ---------- what may be exported ----------
+// Headlines only from commits with one of our Agent: trailers; other commits stay as counts (account C, OB1 and OB6).
+// collector/removed.json takes an entry out of every export on request (a name, a weakness, a headline that
+// cl-1.security.semgrep flags; ABP OT2): a commit ("owner/name@sha"), an agent label, or a whole repository.
+const REMOVED = (() => { try { const j = JSON.parse(readFileSync(join(HERE, 'removed.json'), 'utf8')); return { commits: new Set(j.commits || []), labels: new Set(j.labels || []), repositories: new Set(j.repositories || []) }; } catch { return { commits: new Set(), labels: new Set(), repositories: new Set() }; } })();
+export function exportable(log, published) {
+  // A headline is shown only when its Agent: label is one of our published agents (an active key in site/keys), and
+  // only in organisations where only our agents commit (config headline_orgs). Elsewhere, such as SGit-AI where
+  // outsiders commit too, every commit is a count until the export can check its signature (account C, OB1).
+  const orgs = new Set(CONFIG.headline_orgs || []);
+  return log.filter((e) => !REMOVED.repositories.has(e.repo) && !REMOVED.commits.has(`${e.repo}@${e.sha}`))
+    .map((e) => { const agent = e.agent && !REMOVED.labels.has(e.agent) ? e.agent : null;
+      const quote = agent && published && published.has(agent) && orgs.has(e.repo.split('/')[0]);
+      return { ...e, agent, title: quote ? e.title : '' }; });
 }
 
 // ---------- run ----------
@@ -206,7 +230,7 @@ export async function run(opts) {
   // Heads: ls-remote only where pushed_at moved (or for every repository on a full run).
   const candidates = listed.filter((r) => full || !state.repos[r.key] || state.repos[r.key].pushed_at !== r.pushed_at || state.repos[r.key].branch !== r.branch);
   const heads = await pool(candidates, 12, async (r) => {
-    const p = await gitAsync(['ls-remote', `${GH}${r.repo}.git`, `refs/heads/${r.branch}`]);
+    const p = await gitAsync(['ls-remote', `${GITBASE}${r.repo}.git`, `refs/heads/${r.branch}`]);
     return { ...r, head: p.status === 0 ? (p.stdout.split('\t')[0] || null) : null };
   });
   const changed = heads.filter((r) => r.head && (full || r.head !== state.repos[r.key]?.head));
@@ -247,6 +271,7 @@ export async function run(opts) {
   writeJson(P.sources, sortKeys(sources));
   const summary = { at: startedAt, mode: full ? 'full' : 'delta', listed: listed.length, heads_checked: candidates.length, changed: changed.length, commits_added: added.length, documents_read: results.reduce((n, x) => n + Object.keys(x.docs || {}).length, 0), drift: drift.length, gone: gone.length, errors: errors.length };
   appendFileSync(P.runs, JSON.stringify(summary) + '\n');
+  await loadIssues();
   build();
   return { summary, drift, errors };
 }
@@ -300,17 +325,18 @@ export function build() {
       if (d.by) agent(d.by);
     }
   }
-  const log = loadEvents(from);
+  const published = new Set([...A.values()].filter((a) => a.key).map((a) => a.id));
+  const log = exportable(loadEvents(from), published);
   const events = [...log.map((e) => ({ time: e.t, kind: 'commit', agent: L(e.agent) || '', title: clean(e.title), source: `${GH}${e.repo}/commit/${e.sha}`, repo: e.repo, origin: 'GitHub' })), ...decisions]
     .filter((e) => e.time <= now).sort((a, b) => b.time.localeCompare(a.time)).map((e, i) => ({ id: String(i), session: '', to: '', ...e }));
   for (const e of events) if (e.agent) agent(e.agent);
   const per = new Map(); for (const e of events) if (e.agent) { if (!per.has(e.agent)) per.set(e.agent, []); per.get(e.agent).push(e); }
   for (const a of A.values()) { const l = per.get(a.id) || []; Object.assign(a, { last: l[0]?.time || '', records: l.length, work: l.find((e) => e.kind === 'commit')?.title || '', cell: a.cells[0] || '' }); }
   const commitsBy = new Map(); for (const e of log) commitsBy.set(e.repo, (commitsBy.get(e.repo) || 0) + 1);
-  const coverage = Object.entries(state.repos).map(([r, x]) => [r, (x.head || '').slice(0, 7), commitsBy.get(r) || 0]).sort((a, b) => b[2] - a[2] || a[0].localeCompare(b[0]));
+  const coverage = Object.entries(state.repos).filter(([r]) => !REMOVED.repositories.has(r)).map(([r, x]) => [r, (x.head || '').slice(0, 7), commitsBy.get(r) || 0]).sort((a, b) => b[2] - a[2] || a[0].localeCompare(b[0]));
   // Compact for the page: events as [time, kind (0 commit, 1 decision), agent index or -1, repository index, ref, title];
   // ref is the commit or the decision's path, empty where there is no public link. The page expands it (page/loader.js).
-  const agents = [...A.values()].sort((a, b) => b.records - a.records || a.id.localeCompare(b.id)).map(({ sessions, ...a }) => a);
+  const agents = [...A.values()].filter((a) => !REMOVED.labels.has(a.id)).sort((a, b) => b.records - a.records || a.id.localeCompare(b.id)).map(({ sessions, ...a }) => a);
   const ai = new Map(agents.map((a, i) => [a.id, i])), repos = coverage.map((c) => c[0]), ri = new Map(repos.map((r, i) => [r, i]));
   const ev = events.map((e) => { const k = e.kind === 'decision' ? 1 : 0, ref = !e.source ? '' : k ? e.source.split('/blob/')[1].split('/').slice(1).join('/') : e.source.split('/commit/')[1]; return [e.time, k, e.agent ? ai.get(e.agent) ?? -1 : -1, ri.get(e.repo) ?? -1, ref, e.title]; });
   const snapshot = { schema: 1, now, from, last_full: state.last_full || '', agents, repos, events: ev, links: [...links.values()], coverage, cells };
@@ -331,7 +357,7 @@ export const ACTIVITY_SCHEMA = 'agent-activity/1';
 export function activity({ state, agents, cells, now }) {
   const t = Date.parse(now), iso = (ms) => new Date(ms).toISOString().replace(/\.\d+Z$/, 'Z');
   const d1 = iso(t - 864e5), d7 = iso(t - 7 * 864e5), d14 = iso(t - 14 * 864e5);
-  const log = loadEvents(d14).filter((e) => e.t <= now);
+  const log = exportable(loadEvents(d14), new Set(agents.filter((a) => a.key).map((a) => a.id))).filter((e) => e.t <= now);
   const runs = existsSync(P.runs) ? readFileSync(P.runs, 'utf8').trim().split('\n').filter(Boolean).map((l) => JSON.parse(l)) : [];
   const last = runs[runs.length - 1] || {};
   const window = (from) => { const w = log.filter((e) => e.t >= from); return { commits: w.length, agents: new Set(w.filter((e) => e.agent).map((e) => e.agent)).size, repositories: new Set(w.map((e) => e.repo)).size, commits_without_agent: w.filter((e) => !e.agent).length }; };
@@ -367,14 +393,20 @@ export function activity({ state, agents, cells, now }) {
 // The Send part: its agents (labels with ".send.", or in a Send cell) and repositories (names matching Send), for
 // send.sgit.ai/admin/agents/ (Issues__Send #1052). Fields agreed with cl-1.send.issues, 31 Dec 2026: issue numbers
 // read from headlines (only "send-N" and "#N"), one shape for the last commit, no quiet or release lists.
-const ISSUE = /\bsend-(\d{1,6})\b|(?:^|[\s(\[])#(\d{1,6})\b/gi;
+const ISSUE = /\bsend-(\d{1,6})(?!\d|-[a-z])|(?:^|[\s(\[])#(\d{1,6})\b/gi;
+// Only numbers that are issues (not pull requests): Send's public issues.json, read once per run (cl-1.send.issues).
+let ISSUES = null;
+export async function loadIssues() {
+  const u = (CONFIG.send || {}).issues_json; if (!u) return null;
+  try { const r = await fetch(u, { headers: { 'user-agent': 'agent-activity' } }); if (!r.ok) return null; const j = await r.json(); ISSUES = new Set((j.issues || []).map((i) => Number(i.number)).filter(Number.isFinite)); return ISSUES.size; } catch { return null; }
+}
 function sendPart({ log, agents, gone, now, d1, d7, link }) {
   const cfg = CONFIG.send || {}, lab = new RegExp(cfg.labels || '\\.send[.-]', 'i'), rep = new RegExp(cfg.repositories || 'Send', 'i'), cell = new RegExp(cfg.cells || 'Send', 'i');
   const ids = new Set(agents.filter((a) => lab.test(a.id) || (a.cells || []).some((c) => cell.test(c))).map((a) => a.id));
   const mine = log.filter((e) => rep.test(e.repo.split('/')[1]) || (e.agent && ids.has(e.agent)));
   const newest = (w) => w.reduce((m, e) => (!m || e.t > m.t ? e : m), null);
   const meta = new Map(agents.map((a) => [a.id, a]));
-  const issuesOf = (w) => { const m = new Map(); for (const e of w) for (const x of e.title.matchAll(ISSUE)) { const n = Number(x[1] || x[2]); if (!m.has(n) || e.t > m.get(n)) m.set(n, e.t); }
+  const issuesOf = (w) => { const m = new Map(); for (const e of w) for (const x of e.title.matchAll(ISSUE)) { const n = Number(x[1] || x[2]); if (ISSUES && !ISSUES.has(n)) continue; if (!m.has(n) || e.t > m.get(n)) m.set(n, e.t); }
     return [...m].sort((a, b) => b[1].localeCompare(a[1])).slice(0, 20).map(([number, last_time]) => ({ number, last_time })); };
   const people = [...ids].filter((id) => !gone.has(id)).map((id) => { const w = mine.filter((x) => x.agent === id), e = newest(w), a = meta.get(id) || {};
     return { agent: id, account: a.account || '', role: a.role || '', commits_24h: w.filter((x) => x.t >= d1).length, commits_7d: w.filter((x) => x.t >= d7).length,
@@ -386,21 +418,30 @@ function sendPart({ log, agents, gone, now, d1, d7, link }) {
   const repos = [...new Set(mine.map((e) => e.repo))].filter((r) => rep.test(r.split('/')[1])).map((r) => { const w = mine.filter((e) => e.repo === r), l = newest(w);
     return { repository: r, url: `${GH}${r}`, commits_24h: w.filter((e) => e.t >= d1).length, commits_7d: w.filter((e) => e.t >= d7).length, last: { time: l.t, title: l.title, url: link(l), agent: l.agent || '' } }; })
     .sort((a, b) => b.last.time.localeCompare(a.last.time));
-  return { match: { labels: lab.source, repositories: rep.source, cells: cell.source }, last_24h: mine.filter((e) => e.t >= d1).length, last_7d: mine.filter((e) => e.t >= d7).length,
+  return { match: { labels: lab.source, repositories: rep.source, cells: cell.source }, issues_checked: !!ISSUES, last_24h: mine.filter((e) => e.t >= d1).length, last_7d: mine.filter((e) => e.t >= d7).length,
     agents: people, repositories: repos, by_hour: hours };
 }
 
 // ---------- page ----------
 // site/observatory/index.html from page/: the shell, every stylesheet inline, the views' code run once the data is in.
 export function page() {
-  const src = join(HERE, '..', 'page'), out = join(ROOT, CONFIG.page_dir, 'index.html');
+  // The page and its script as two files, so the policy can be script-src 'self' with no inline script (account C, OB2).
+  const src = join(HERE, '..', 'page'), dir = resolve(ROOT, process.env.OBSERVATORY_PAGE || CONFIG.page_dir), out = join(dir, 'index.html'), js = join(dir, 'observatory.js');
   const css = readdirSync(src).filter((f) => f.endsWith('.css')).sort().map((f) => readFileSync(join(src, f), 'utf8')).join('\n');
   const code = ['app', 'galaxy', 'network', 'timeline', 'control', 'routes'].map((f) => readFileSync(join(src, `${f}.js`), 'utf8')).join('\n;\n') + ';init()';
-  const loader = readFileSync(join(src, 'loader.js'), 'utf8').replace('/*CODE_HERE*/', () => code);
-  const html = readFileSync(join(src, 'page.html.tpl'), 'utf8').replace(/NAME_HERE/g, () => CONFIG.display_name || 'Agent Observatory').replace('STYLE_HERE', () => css).replace('LOADER_HERE', () => loader.replace(/<\/script/gi, '<\\/script'));
-  if (/claude\.ai\/code|session_[A-Za-z0-9]{6,}/.test(html)) throw new Error('leak guard: the page would carry a session reference');
-  mkdirSync(dirname(out), { recursive: true }); writeFileSync(out, html);
-  return `${out.slice(ROOT.length + 1)}: ${html.length} bytes`;
+  const script = readFileSync(join(src, 'loader.js'), 'utf8').replace('DATA_URL_HERE', () => CONFIG.data_url || 'data/').replace('/*CODE_HERE*/', () => code);
+  const version = createHash('sha256').update(script).digest('hex').slice(0, 10);
+  const html = readFileSync(join(src, 'page.html.tpl'), 'utf8').replace(/NAME_HERE/g, () => CONFIG.display_name || 'Agent Observatory').replace(/PAGE_URL_HERE/g, () => CONFIG.page_url).replace('STYLE_HERE', () => css).replace('VERSION_HERE', version);
+  if (/<script>|claude\.ai\/code|session_[A-Za-z0-9]{6,}/.test(html) || /claude\.ai\/code|session_[A-Za-z0-9]{6,}/.test(script)) throw new Error('leak guard: the page would carry an inline script or a session reference');
+  mkdirSync(dir, { recursive: true }); writeFileSync(out, html); writeFileSync(js, script);
+  // A former address of the page leads on to the new one (its data folder stays where it is: admin pages read it).
+  for (const old of CONFIG.former_page_dirs || []) {
+    const od = resolve(ROOT, process.env.OBSERVATORY_PAGE ? join(process.env.OBSERVATORY_PAGE, '..', old.split('/').pop()) : old);
+    mkdirSync(od, { recursive: true });
+    writeFileSync(join(od, 'index.html'), `<!doctype html><html lang="en-GB"><head><meta charset="utf-8"><title>${CONFIG.display_name}</title><meta name="robots" content="noindex"><link rel="canonical" href="${CONFIG.page_url}"><meta http-equiv="refresh" content="0; url=${CONFIG.page_url}"></head><body><main><p>This page is now <a href="${CONFIG.page_url}">${CONFIG.display_name}</a>.</p></main></body></html>\n`);
+    try { rmSync(join(od, 'observatory.js'), { force: true }); } catch { /* none */ }
+  }
+  return `${out.slice(ROOT.length + 1)}: ${html.length} bytes; observatory.js: ${script.length} bytes`;
 }
 
 // ---------- publish ----------
@@ -415,7 +456,8 @@ export async function publish() {
   if (!CONFIG.commit_override) return `not committed: config.json has no commit_override (Dinis's words allowing the daily run); ${files.length} file(s) left in the working tree`;
   if (!GH_TOKEN || !REPO) return `not committed: no GH_TOKEN or REPO; ${files.length} file(s) left in the working tree`;
   for (const [what, args] of [['build', ['.github/ci/build.mjs']], ['quality', ['.github/ci/quality.mjs', '_site']]]) {
-    const r = spawnSync('node', args, { cwd: ROOT, encoding: 'utf8', env: { ...process.env, SITE_VERSION: 'observatory-check' } });
+    // The site's own checks run without the write token (it is only for the commit and the Pages dispatch below).
+    const r = spawnSync('node', args, { cwd: ROOT, encoding: 'utf8', env: { ...process.env, GH_TOKEN: '', GITHUB_TOKEN: '', SITE_VERSION: 'observatory-check' } });
     if (r.status !== 0) throw new Error(`not committed: the site's ${what} check fails:\n${(r.stdout + r.stderr).trim().split('\n').slice(-12).join('\n')}`);
   }
   rmSync(join(ROOT, '_site'), { recursive: true, force: true });
@@ -447,7 +489,7 @@ if (process.argv[1] && fileURLToPath(import.meta.url) === resolve(process.argv[1
   const a = process.argv.slice(2), cmd = a[0], opt = (f) => { const i = a.indexOf(f); return i >= 0 ? a[i + 1] : undefined; };
   const say = (s) => { console.log(s); if (process.env.GITHUB_STEP_SUMMARY) appendFileSync(process.env.GITHUB_STEP_SUMMARY, s + '\n'); };
   try {
-    if (cmd === 'build') { say(`### Observatory build\n${JSON.stringify(build())}`); }
+    if (cmd === 'build') { await loadIssues(); say(`### Observatory build\n${JSON.stringify(build())}`); }
     else if (cmd === 'page') { say(`### Observatory page\n${page()}`); }
     else if (cmd === 'publish') { say(`### Observatory publish\n${await publish()}`); }
     else if (cmd === 'run') {

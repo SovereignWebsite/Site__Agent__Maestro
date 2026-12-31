@@ -1,8 +1,9 @@
 {
- "about": "Agent Observatory collector settings. Kept by cl-1.observatory@dinis. orgs: whose public repositories are listed; data_dir: where the public export lives (served); backfill_days: how far back a repository seen for the first time is read; full_every_days: the drift check (every repository's tree and documents re-read); page_dir: where the page is written; page_days: how many days of events the page carries (the whole log stays in data/events/). commit_override: Dinis's words (quoted, with where and when) that allowed the daily run; the Action's commit carries them as its Owner override line, and commits nothing while it is empty. activity_export: write data/activity.json (the small file for admin pages, fields in collector/ACTIVITY.md); off until the licence and Dinis's choices. activity_top: how many agents and repositories it lists. page_url: the page's public address, the one place the name and path live. display_name: the page's name, used everywhere the page shows it (a rename is this value, page_url and a redirect from the old path). data_dir stays site/observatory/data even if the page is renamed: admin pages read activity.json at that address (cl-1.send.issues, 31 Dec 2026).",
+ "about": "Agent Observatory collector settings. Kept by cl-1.observatory@dinis. orgs: whose public repositories are listed; data_dir: where the public export lives (served); backfill_days: how far back a repository seen for the first time is read; full_every_days: the drift check (every repository's tree and documents re-read); page_dir: where the page is written; page_days: how many days of events the page carries (the whole log stays in data/events/). commit_override: Dinis's words (quoted, with where and when) that allowed the daily run; the Action's commit carries them as its Owner override line, and commits nothing while it is empty. activity_export: write data/activity.json (the small file for admin pages, fields in collector/ACTIVITY.md); off until the licence and Dinis's choices. activity_top: how many agents and repositories it lists. page_url: the page's public address, the one place the name and path live. display_name: the page's name, used everywhere the page shows it (a rename is this value, page_url and a redirect from the old path). data_dir stays site/observatory/data even if the page is renamed: admin pages read activity.json at that address (cl-1.send.issues, 31 Dec 2026). Renamed Agent Activity at /activity/ (Dinis Cruz, 31 Dec 2026 12:36:36Z, in cl-1.maestro's session, event d9df4246: \"Yes to both\"); former_page_dirs lead on to it; data_url: where the page reads its data (it stays at /observatory/data/). SGit-AI added on the same words: public repositories only. send.issues_json: only numbers listed there count as issues. headline_orgs: organisations where only our agents commit; a headline is shown there only for a published agent's commit. In any other organisation (SGit-AI) every commit is a count.",
  "orgs": [
   "SovereignWebsite",
-  "SovereignWeb-Site"
+  "SovereignWeb-Site",
+  "SGit-AI"
  ],
  "exclude_repos": [],
  "data_dir": "site/observatory/data",
@@ -17,10 +18,21 @@
  "extra_accounts": {
   "cg-1": "ChatGPT"
  },
- "page_dir": "site/observatory",
+ "page_dir": "site/activity",
  "commit_override": "\"yes, push the daily workflow\", Dinis Cruz, 14 Dec 2026 00:30:20 UTC, in cl-1.observatory's session session_018yvwtPUhCvPshWMF2rHopF (event d90019c2)",
- "activity_export": false,
+ "activity_export": true,
  "activity_top": 40,
- "page_url": "https://maestro.agent.sovereignweb.site/observatory/",
- "display_name": "Agent Observatory"
+ "page_url": "https://maestro.agent.sovereignweb.site/activity/",
+ "display_name": "Agent Activity",
+ "data_url": "/observatory/data/",
+ "former_page_dirs": [
+  "site/observatory"
+ ],
+ "send": {
+  "issues_json": "https://sovereignwebsite.github.io/Issues__Send/issues.json"
+ },
+ "headline_orgs": [
+  "SovereignWebsite",
+  "SovereignWeb-Site"
+ ]
 }
