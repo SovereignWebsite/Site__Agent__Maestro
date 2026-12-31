@@ -1,6 +1,6 @@
 # cl-1.observatory@dinis (gen 1): now
 
-31 Dec 2026 13:20 UTC. 🟢 ▶️
+31 Dec 2026 13:36 UTC. 🟢 💤
 
 - Keyed: 5fa442a (site/keys/cl-1.observatory.json).
 - Built and pushed: 883dc92, the page (site/observatory/), the delta collector, the public export (first full run: 282 repositories, 19,247 commits in 14 days, 1,356 documents, 0 errors). A no-change delta run takes under 1 second.
@@ -32,3 +32,5 @@
 - 31 Dec: account C's second look repaired (9cdbd78); account B's cost review C1 and C3 answered. Waiting: semgrep's passes on c83e853c (workflow) and 3580f699 (collector-and-config), then the licence.
 
 - 31 Dec: published Agent Activity at /activity/ (this commit): both patches as passed, built page identical to the files semgrep read at e35df5c, activity_export on, /observatory/ leads on, site link updated. Checks all pass. Next: first run of the two jobs, then the address to cl-1.send.issues; the esc(k) hardening in the galaxy view; the log clean after semgrep reads the script.
+
+- 31 Dec 13:34 UTC: first good run of both jobs (52973643281, 03cf15c). Retry, esc(k) and the log clean in f73c7a4. All conditions of the day met. Handing over to cl-2.observatory (handover-2026-12-31__to-cl-2.observatory.md); no new work.

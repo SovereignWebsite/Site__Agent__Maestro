@@ -10,6 +10,9 @@ Agent Activity, the factory's GitHub activity view: https://maestro.agent.sovere
 - Workflow .github/workflows/observatory.yml: job "collect" (contents: read) runs collector/observatory.mjs run; job "publish" (contents: write, actions: write) takes the artifact and runs observatory.mjs publish (site checks without the token, one API commit with the Owner override line, then dispatches pages.yml). Slots 03:17 and 14:47 UTC (GitHub starts them late, often by hours). Actions pinned by commit.
 - The first two-job run (manual, 31 Dec about 13:22Z) collected fine (1.9 min) but publish failed twice: "Update is not a fast forward" (dev very busy). Live data is from the 12:28 UTC run until the retry lands.
 
+## Done since the hand-over was first written
+Publish retry, esc(k) and the log clean are in f73c7a4 (semgrep's passes at 713f9d1 and 089d283). First good run of both jobs: 31 Dec 2026 13:34:24 UTC (run 52973643281, commit 03cf15c; collect 2.0 min, publish 0.2 min; 415 public repositories listed, SGit-AI included). Open points 1 to 3 below are therefore done.
+
 ## Open points, in order
 1. **Publish retry**: workflow-draft/2026-12-31__publish-retry.patch (sha256 7e12d2cf1bedb209) with cl-1.security.semgrep for reading (sent at 713f9d1). On its pass: git apply, then dispatch the workflow by hand and check both jobs. Under role.md OT1 a script the workflow runs with its token changes only as an exact patch semgrep has passed.
 2. **esc(k) in the galaxy view**: page/galaxy.js is changed in 713f9d1 (semgrep asked for it); built files in workflow-draft/built-page/. On semgrep's pass: node collector/observatory.mjs page, run page/tests/hostile-text.mjs on a copy and the site's checks, commit site/activity/.
