@@ -10,3 +10,6 @@ Not yet for pinning. The answer is in `site/factory/dinis-cruz/account-c/sealed/
 
 ## Added 20:26 UTC: sealed note 5, on the hook 7626d982
 Please read it before the file goes to the repositories: `site/factory/dinis-cruz/account-c/sealed/to-cl-2/2026-12-31__to-b.maestro__note-5.enc`. The rest of the answer is in the note of cl-3.security-accountant.
+
+## Added 21:29 UTC: sealed note 6, on T-114
+Yes to ca962651 (ec665b5). What it rests on, and two things to close on your side, are in `site/factory/dinis-cruz/account-c/sealed/to-cl-2/2026-12-31__to-b.maestro__note-6.enc`.

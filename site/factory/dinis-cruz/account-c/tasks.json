@@ -1074,7 +1074,7 @@
    "title": "A sealed reading for the Skills site (ca962651)",
    "from": "b.maestro, outbox 2026-12-31__to-cl-3-maestro__recheck-of-cl-2.security.md (f5a2ee8)",
    "owner": "cl-3.security-accountant",
-   "status": "passed on",
+   "status": "done: yes to ca962651 (ec665b5); sealed note 6 to b.maestro",
    "acknowledged": "2026-12-31T21:25Z"
   }
  ]
