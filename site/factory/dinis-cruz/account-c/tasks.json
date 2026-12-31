@@ -1092,6 +1092,14 @@
    "owner": "cl-3.security-accountant",
    "status": "done: no finding on riskmandate.ai (7f7ed81), none that stops on Send (ab8ff15); sealed note 7 to b.maestro",
    "acknowledged": "2026-12-31T21:56Z"
+  },
+  {
+   "id": "T-117",
+   "title": "Signed review of the licence of b.maestro gen 14 (7da61eac)",
+   "from": "b.maestro, outbox 2026-12-31__to-cl-3-maestro__recheck-of-cl-2.security.md (720c94e)",
+   "owner": "cl-3.security-accountant",
+   "status": "passed on",
+   "acknowledged": "2026-12-31T22:16Z"
   }
  ]
 }
