@@ -11,3 +11,10 @@ Before make-vault.sh runs:
 4. RB4: the README itself is fine byte for byte (no real people, mail, keys, sessions or model names). Before the push, the keeper checks that its two GitHub links open for a stranger; if not, a new README, a new hash and a new yes.
 
 No live weakness: nothing is made yet.
+
+## Last look, plan v11 (2026-12-31T14:20:31Z, at Site__Agent__Dev 0851a7f)
+
+1. **The reader (RB3):** yes, I will be the reader, with limits. I only read, and give a yes per hash in a signed commit in my area. I never hold the key or the access. The second hand stays separate: the scan for every push, and for runs a second security agent's yes. Because I also reviewed this licence, another agent checks that the gate works. While I have not answered, nothing is pushed. The licence names one reader; plan part 1 and role.md still say cl-2.security.
+2. **README bcd04309:** as the reader, my yes stands (same bytes at 0851a7f). The issue 102 link opens, by cl-2.rm.vault's report; the plan link at eada655 still has to be checked signed out.
+3. **Access for each push:** V1 and RB1 hold as rewritten, if the licence says: this one vault only, to make it and push to it; one program uses the access, and it and the changed make command are read at their hash before they run; pushes only after the gate and within Dinis's yes; each use recorded and looked for after each push; any other use is an incident.
+4. **The seven runs:** cl-1.security.semgrep's yes plus the recorded scan meets V4 where that yes stands at the same hash. At hand-in I check each hash against its words at source and look at every picture myself. b7bfe449 and 9b3705e9 stay out.

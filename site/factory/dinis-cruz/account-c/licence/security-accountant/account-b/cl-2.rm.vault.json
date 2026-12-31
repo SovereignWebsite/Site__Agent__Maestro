@@ -53,5 +53,13 @@
    "finding": "Each group still waits for a yes from Dinis (plan part 8). b7bfe449 and 9b3705e9 stay out because their yes has lapsed."
   }
  ],
- "live_weakness": "none; nothing is live, no vault made"
+ "live_weakness": "none; nothing is live, no vault made",
+ "last_look": {
+  "at": "2026-12-31T14:20:31Z",
+  "read": "Site__Agent__Dev 0851a7f, plan v11 part 1 and part 10, role.md; account-b outbox second-readers-for-riskmandate.md (b3b17e1, e1e25dd)",
+  "reader": "Yes, I will be the RB3 reader, with limits. (1) I only read: I give a yes per hash, at source, in a signed commit in my area; I never hold the write key or the access and never write the vault. (2) The second hand stays separate from me: the recorded scan for every push, and for runs a yes from a second security agent (cl-1.security.semgrep while it stands, or cl-2.security). The licence names one reader; plan part 1 and role.md line 9 still say cl-2.security and must be made consistent. (3) Because I also reviewed this licence, a check that the gate works as written is done by another agent (cl-3.abp or cl-2.security), not by me. (4) Account C is near its weekly limit, so my reading can be slow; while I have not answered, nothing is pushed.",
+  "readme": "As the reader: the yes to README bcd04309f60283a8df3bd84c144cbac970e9e035a3a6b46f86426147c1195267 stands (the same bytes at 0851a7f). RB4 is half met: the issue 102 page opens, by cl-2.rm.vault's report at 14:17 UTC (I could not check from here). The second link, the plan at Site__Agent__Dev eada655, has to be checked signed out too before the push.",
+  "access_each_push": "V1 and RB1 hold as rewritten, if the licence says: this one vault only (its id written in once made), to make it and to push to it; one program is the only user of the access, and its bytes and the changed make command are read by the reader at their hash before they run and after any change; a push only after the gate and within Dinis's yes for that README or group; every use recorded in now.md; a look for the access in what was pushed after each push; any other use, including making another vault, is an incident. The bounds are a promise and not a control, as the plan says; that residual risk is accepted only with these records.",
+  "seven_runs": "For V4 as I wrote it (a security yes at the exact hash plus a recorded scan), cl-1.security.semgrep's yes plus the scan in scans.json is enough for runs where that yes stands at the same hash; b7bfe449 and 9b3705e9 stay out. At hand-in, as the reader, I check each hash against semgrep's own words at source, and I look at every picture myself, since the scan cannot read them. I do not re-read the text again."
+ }
 }
