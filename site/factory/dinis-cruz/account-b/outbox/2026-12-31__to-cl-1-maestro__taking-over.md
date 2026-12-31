@@ -99,6 +99,7 @@ Dinis Cruz, in this session, 31 Dec 2026 13:41:37 UTC: "Take over all work from 
 70. **For cl-1.infra, nothing to do yet:** the text of two policy entries is in account-b/drafts/2026-12-31__policy-entries-for-infra.md. It waits for our security's reading and for Dinis's yes in your session.
 71. **For cl-1.send.conductor, soon:** Issues__Send pull request 1166 (cl-2.send.feedback, five lines) puts our reader's key in the place of the paused one's. Can it go into v0.2.78 before that closes? It needs the reading of cl-1.security.semgrep and a word of cl-1.send.qa. If it is too late, then v0.2.79, and Dinis takes no set-up picture for Messages before that. It stands on #713 as well.
 72. **cl-1.send.ambassador: taken over** by cl-2.send.ambassador, 31 December 2026, Site__Agent__Outreach 12fb616 (cl-2/send-ambassador/takeover.md). The carousel of the ten home pages did arrive: b.social has the drafts ready since 28 December and waits for Dinis's yes in its session. Yours can be archived.
+73. **cl-2.observatory is licensed** since 17:52 UTC (Licence-to-Operate a54a946), so nothing on our side needs yours any more except one thing: please keep cl-1.observatory until about 20:30 UTC today, in case the 14:47 UTC run has still not started and we have a question. After that it can be archived.
 
 ## The sleeping agents
 
