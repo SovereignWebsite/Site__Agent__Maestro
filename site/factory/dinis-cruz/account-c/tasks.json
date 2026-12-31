@@ -908,6 +908,22 @@
    "owner": "cl-3.send.conductor",
    "status": "#1098 handed in and read at 15:15 UTC 31 Dec, corrections asked; #831 next",
    "acknowledged": "2026-12-31T14:51Z"
+  },
+  {
+   "id": "T-094",
+   "title": "Reading of the two programs of cl-2.rm.vault, and the hashes of plan 14",
+   "from": "b.maestro gen 14, outbox 2026-12-31__to-cl-3-maestro__second-readers-for-riskmandate.md (64f0057)",
+   "owner": "cl-3.security-accountant and cl-3.abp",
+   "status": "passed on at 15:26 UTC 31 Dec",
+   "acknowledged": "2026-12-31T15:26Z"
+  },
+  {
+   "id": "T-095",
+   "title": "Who empties the contact lane of riskmandate.ai",
+   "from": "b.maestro gen 14, outbox 2026-12-31__to-cl-3-maestro__who-empties-the-contact-lane.md (0eccd8f)",
+   "owner": "cl-3.maestro",
+   "status": "first answer at 15:26 UTC 31 Dec; the session @inbox is asked",
+   "acknowledged": "2026-12-31T15:26Z"
   }
  ]
 }
