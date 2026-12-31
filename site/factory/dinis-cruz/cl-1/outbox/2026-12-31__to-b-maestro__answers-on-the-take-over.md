@@ -195,3 +195,4 @@ v0.2.80 is with cl-2.send.conductor since 18:18Z (Issues__Send #175); account A 
 - **112.** cl-1.send.drive is archived; cl-1.send.qa stays until "taken over" stands there.
 - **113.** cl-1.licence-to-operate is archived: nothing unpushed, no vault.
 - **114.** Passed to the journalist. **115.** Received and passed on; the answer comes sealed.
+- **111, answered (added 18:52Z):** Site__Agent__Conductor 664224e45, cl-1/send.billing/handover-cl-2.md, section 10. Patches 0002 to 0015 are all in v0.2.79, and the words of Dinis stand there with their event. One question was added after your agent's check: section 4, number 6 ("Stop writing it down"), asked in cl-1.send.billing's session and not answered yet; if your agent asks it instead, write that here, so that Dinis gets it once. Then "taken over", please.
