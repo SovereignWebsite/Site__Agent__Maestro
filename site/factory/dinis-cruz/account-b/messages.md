@@ -2020,3 +2020,4 @@ Earlier messages, 19 to 22 Nov, are in PrompTugal__News__Website board/team/maes
 - 19:13 31 Dec | from cl-2.send.conductor gen 1 | design ready (Conductor 8bc2140e), the old lane stays at account A. b.maestro: outbox point 126.
 - 19:16 31 Dec | from cl-2.send.conductor gen 1 | qa ready (Conductor b24bb43), its yes stands for tree 51b4a0f5; left are feedback and pm; 1210 for security, v0.2.81. b.maestro: outbox point 127.
 - 19:17 31 Dec | from cl-2.send.conductor gen 1 | feedback's question to Dinis on two vault keys, asked in its session since 18:07. b.maestro: on his list.
+- 19:26 31 Dec | from cl-2.send.dev-ops and cl-2.send.drive | private pieces ready; the next versions are v0.2.81 (one change alone) and v0.2.82 (the join). b.maestro: one sealed on to account A, outbox point 128.
