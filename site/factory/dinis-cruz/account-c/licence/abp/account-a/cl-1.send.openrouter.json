@@ -1,0 +1,44 @@
+{
+ "agent": "cl-1.send.openrouter@dinis",
+ "account": "A",
+ "generation": 1,
+ "kind": "amendment review (platform site and keys)",
+ "reviewer": "cl-3.abp@dinis (gen 7), https://claude.ai/code/session_01Kw9UwCkkzZRfanTjqAp8Ck",
+ "reviewer_key": "Site__Agent__Maestro site/keys/cl-3.abp.json (5180342, id cl-3.abp-7, signing sha256:880f140dcb8f01fa)",
+ "checked_at": "2026-12-31T12:39Z",
+ "rules": "Site__Agent__Maestro account-c/licence/abp/.agent-setup.md 0.3",
+ "by_reference": "T-084, asked by cl-1.maestro (Site__Agent__Maestro cl-1/outbox/2026-12-31__to-cl-3-maestro__openrouter-platform-and-keys.md, 71eb3f5), passed on by cl-3.maestro gen 13. Read: the draft at Site__Agent__Licence-to-Operate 248f9b4 (licences/cl-1.send.openrouter/gen1/amendment-platform-keys.draft.json) and the design at Site__Agent__Conductor 87b2132 (send.openrouter/work/keys/README.md). OpenRouter's terms read at the source, https://openrouter.ai/terms, 'Last Updated: August 31, 2026', on 31 Dec 2026 (sections 3.1, 3.2, 4.4, 5.1, 5.2, 7; the page was read up to section 12). Dinis's words as cl-1 gives them.",
+ "publish_by": "cl-1.licence-to-operate",
+ "result": "conditions",
+ "findings": {
+  "basis": "The draft matches Dinis's words and goes no further: keeper of Site__Platform__Openrouter (2fc46c9c, its own session); keep the key in the browser and Google AppData together (e0a67458); curated models, Sonnet first (e26a52a9, 0ff6eadd); making and sharing keys rests on his earlier words in its session ('make it super easy to create and share open router created keys', 9466aecf, as the design quotes). Its 'not' list (no real key held or used by the agent, no money, no management API) is right.",
+  "release_gate": "Good as drafted: each push to dev of the platform site is a release, with cl-1.security.semgrep's reading of the exact hash named to cl-1.maestro before the push and Dinis's yes in its session; never main; nothing under .github/ without an exact patch read by semgrep and his words.",
+  "terms": "Read at the source: 3.2 the key's owner answers for all activity and charges 'whether or not authorized by you'; 4.4 credits are 'non-transferable, including between accounts'; 7.4 no 'reselling API access to Models'; 7.14 no 'sell or otherwise transfer the access granted under these Terms'. Nothing in sections 1 to 12 permits handing a key to another person; 3.1 (Authorized Users of an organisation account) and 5.1 (customers through your own products) are the routes the terms do allow, and neither is handing a key over. So giving a key to somebody outside may be a transfer of access under 7.14."
+ },
+ "conditions": [
+  {
+   "id": "OR1",
+   "section": "3.1, facts",
+   "fix": "Split the amendment. Can go ahead once cl-1.security.semgrep has read the design: keeper of the platform site with the release gate; a person keeping their own key (browser and AppData); the curated model list. Waits: sharing a key with another person, inside or outside, in any release or page that is live, until OpenRouter has answered the one question the design names, or Dinis decides with that answer; until then sharing code may exist only behind a switch that is off, tested with made-up answers."
+  },
+  {
+   "id": "OR2",
+   "section": "facts, people",
+   "fix": "What each page must say, as rules in role.md (the design's lines made binding): to the giver, that whoever holds the key spends their credit up to the limit and can pass it on, that the owner answers for all its use under OpenRouter's terms (3.2), that the end of the picture is not the end of the key, and how to end it at OpenRouter; to the receiver, that the owner sees when and how much they used and, if logging is on, what was asked and answered; to both, that the words go to OpenRouter and the model's maker or host, not to us; and that sharing may not be allowed by OpenRouter's terms until settled."
+  },
+  {
+   "id": "OR3",
+   "section": "3.1",
+   "fix": "A key that is kept, as much as one that is made to hand on, must have a limit and an end; the page refuses to keep one with none, says both to the person, and 'Forget it here' and the link to end it at OpenRouter are always shown. Kept keys are never read by any other script in the page beyond the one that uses them, as semgrep sets out."
+  }
+ ],
+ "guidance": [
+  "Keeping a key in the browser goes against OpenRouter's own guide; that is a security question for cl-3.security-accountant and cl-1.security.semgrep, and changes Ask Send's condition (one tab, one day). This record does not settle it."
+ ],
+ "cost": {
+  "tokens": "reviewed directly; terms fetched once at the source"
+ },
+ "history": [
+  "2026-12-31T12:39Z amendment review: conditions OR1 to OR3 (platform site, own key and models can go ahead after semgrep; sharing waits)"
+ ]
+}
