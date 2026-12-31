@@ -287,3 +287,4 @@
 - 21:17 UTC 31 Dec, cl-3.maestro gen 13: T-112 done (6e38e12): both runs read whole, yes for each; publishing waits for Dinis's yes.
 - 21:20 UTC 31 Dec, cl-3.maestro gen 13: T-113 (c9b6018), release two of the gate of Site__Skills, passed on to cl-3.security-accountant.
 - 21:22 UTC 31 Dec, cl-3.maestro gen 13: T-113 done (4bc4f52): yes to release two of the gate of Site__Skills.
+- 21:25 UTC 31 Dec, cl-3.maestro gen 13: T-114 (f5a2ee8), a sealed reading for the Skills site, passed on to cl-3.security-accountant.

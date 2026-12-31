@@ -1068,6 +1068,14 @@
    "owner": "cl-3.security-accountant",
    "status": "done: yes to release two, 60103237 (4bc4f52)",
    "acknowledged": "2026-12-31T21:20Z"
+  },
+  {
+   "id": "T-114",
+   "title": "A sealed reading for the Skills site (ca962651)",
+   "from": "b.maestro, outbox 2026-12-31__to-cl-3-maestro__recheck-of-cl-2.security.md (f5a2ee8)",
+   "owner": "cl-3.security-accountant",
+   "status": "passed on",
+   "acknowledged": "2026-12-31T21:25Z"
   }
  ]
 }
