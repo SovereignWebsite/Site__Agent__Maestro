@@ -1,0 +1,37 @@
+diff --git a/site/factory/dinis-cruz/cl-1/observatory/collector/observatory.mjs b/site/factory/dinis-cruz/cl-1/observatory/collector/observatory.mjs
+index 1cca26d..9823e1a 100644
+--- a/site/factory/dinis-cruz/cl-1/observatory/collector/observatory.mjs
++++ b/site/factory/dinis-cruz/cl-1/observatory/collector/observatory.mjs
+@@ -466,19 +466,27 @@ export async function publish() {
+     if (!r.ok) throw new Error(`${method} ${path}: HTTP ${r.status} ${(await r.text()).slice(0, 200)}`);
+     return r.status === 204 ? null : r.json();
+   };
+-  const head = git(['rev-parse', 'HEAD'], ROOT).trim();
+-  const base = await call('GET', `/git/commits/${head}`);
+   const entries = [];
+   for (const f of files) {
+     if (!existsSync(join(ROOT, f))) { entries.push({ path: f, mode: '100644', type: 'blob', sha: null }); continue; }
+     const b = await call('POST', '/git/blobs', { content: readFileSync(join(ROOT, f)).toString('base64'), encoding: 'base64' });
+     entries.push({ path: f, mode: '100644', type: 'blob', sha: b.sha });
+   }
+-  const tree = await call('POST', '/git/trees', { base_tree: base.tree.sha, tree: entries });
+   const last = readFileSync(P.runs, 'utf8').trim().split('\n').pop();
+   const message = `observatory: daily ${JSON.parse(last).mode} run, ${files.length} file(s)\n\n${last}\n\nOwner override: ${CONFIG.commit_override}`;
+-  const c = await call('POST', '/git/commits', { message, tree: tree.sha, parents: [head] });
+-  await call('PATCH', '/git/refs/heads/dev', { sha: c.sha, force: false });
++  // dev is busy: if it moved since the checkout, build the same files on its new head and try again (the commit only
++  // ever carries this job's own data files, so a newer head is safe to build on). At most 5 tries, never a force.
++  let c = null, head = git(['rev-parse', 'HEAD'], ROOT).trim();
++  for (let attempt = 1; attempt <= 5 && !c; attempt++) {
++    const base = await call('GET', `/git/commits/${head}`);
++    const tree = await call('POST', '/git/trees', { base_tree: base.tree.sha, tree: entries });
++    const made = await call('POST', '/git/commits', { message, tree: tree.sha, parents: [head] });
++    try { await call('PATCH', '/git/refs/heads/dev', { sha: made.sha, force: false }); c = made; }
++    catch (e) {
++      if (!/HTTP 422/.test(e.message) || attempt === 5) throw e;
++      head = (await call('GET', '/git/ref/heads/dev')).object.sha; await sleep(2000 * attempt);
++    }
++  }
+   let pages = 'Pages started';
+   try { await call('POST', '/actions/workflows/pages.yml/dispatches', { ref: 'dev' }); } catch (e) { pages = `Pages not started: ${e.message}`; }
+   return `committed ${c.sha.slice(0, 7)} on dev (${files.length} file(s)); ${pages}`;

@@ -258,4 +258,4 @@ h1.title{font:inherit;margin:0}
 <section id="tools" aria-label="Search and filters"><input id="q" type="search" aria-label="Search" placeholder="Find an agent, cell or repo"><select id="acct" aria-label="Account"><option value="">All accounts</option></select><div id="range"></div><button id="stamp">◷ Loading</button></section>
 <main><div id="stage"></div><aside hidden></aside></main>
 <footer><button id="play" aria-label="Play or pause">▶</button><div><small>REPLAY · UTC</small><span id="clock"></span></div><label id="rail"><svg viewBox="0 0 600 38" preserveAspectRatio="none"></svg><input id="seek" aria-label="Replay date" type="range" min="0" max="10000" value="10000"></label><button id="now" aria-label="Latest">▶│</button></footer>
-<dialog></dialog><script src="observatory.js?v=62f78a5441" defer></script></body></html>
+<dialog></dialog><script src="observatory.js?v=4fe6c9c96b" defer></script></body></html>

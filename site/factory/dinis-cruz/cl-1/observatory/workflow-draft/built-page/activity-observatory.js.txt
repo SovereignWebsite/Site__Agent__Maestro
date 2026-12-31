@@ -94,7 +94,7 @@ views.galaxy=(el,c)=>{
  for(let j=1;j<=6;j++)star(x,y,R*j*.75,rgb,light?.034:.088);
  for(let j=0;j<Math.min(7400,500+members.length*31);j++){let r=rand()**.75,a=j%3*2.094+r*5+(rand()+rand()-1)*.9;star(...project(r*Math.cos(a),r*.58*Math.sin(a)+(rand()-.5)*.11),(1+rand()**2*3.6)*scale*Math.sqrt(z),rgb,.09+rand()**2*.57)}
  members.forEach((a,i)=>{let l=.12+.88*Math.sqrt((i+.4)/(members.length+1)),angle=i*2.39996+l*4.7+rand()*.43,[px,py]=project(Math.cos(angle)*l,Math.sin(angle)*l*.59+(rand()-.5)*.15),n=counts.get(a.id)||0,s=(1.55+.39*Math.log2(1+n))*scale*Math.sqrt(z);points.push({a,x:px,y:py,n,s,color});if(n)star(px,py,s*8,rgb,.7)});
- const b=document.createElement('button');b.className='cluster';b.style.cssText='--tone:'+color+';left:'+Math.min(w-52,Math.max(52,x))+'px;top:'+Math.max(19,y-R*(.63+Math.abs(Math.sin(t))*.18)-20)+'px';b.hidden=x<0||x>w||y<0||y>h;b.innerHTML=dot(members[0])+k+' <span>'+members.length+'</span>';b.onclick=()=>show('<small>ACCOUNT GROUP</small><h2>'+k+' · '+members.length+'</h2>'+members.map(a=>who(a.id)).join(''));groups.append(b)
+ const b=document.createElement('button');b.className='cluster';b.style.cssText='--tone:'+color+';left:'+Math.min(w-52,Math.max(52,x))+'px;top:'+Math.max(19,y-R*(.63+Math.abs(Math.sin(t))*.18)-20)+'px';b.hidden=x<0||x>w||y<0||y>h;b.innerHTML=dot(members[0])+esc(k)+' <span>'+members.length+'</span>';b.onclick=()=>show('<small>ACCOUNT GROUP</small><h2>'+esc(k)+' · '+members.length+'</h2>'+members.map(a=>who(a.id)).join(''));groups.append(b)
  }
  if(dust)g.drawImage(dust(sky.width,sky.height,arr,light),0,0,w,h);
  for(let {x,y,R,t,color} of centres){
