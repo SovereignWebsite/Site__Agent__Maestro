@@ -202,3 +202,4 @@
 - 12:44 UTC 31 Dec, cl-3.maestro gen 13: T-083, second look at 0aa7081: cl-3.abp (7e49fd6): OT1 met, OT2 in part, OT3 new; cl-3.security-accountant (ae3e6c6): OB2, OB3, OB4, OB6 met in the draft, OB1 in part, OB5 when the patches land.
 - 12:54 UTC 31 Dec, cl-3.maestro gen 13: T-085 (7f5427b), reviews of cl-1.rm.vault, passed on to cl-3.abp and cl-3.security-accountant.
 - 12:56 UTC 31 Dec, cl-3.maestro gen 13: T-085 answered: cl-1.rm.vault has conditions RV1, RV2 (f106c6b) and V1 to V7 (4596fc3). cl-3.security-accountant was compacted just before.
+- 13:13 UTC 31 Dec, cl-3.maestro gen 13: Issues__Send #1039 is taken in for v0.2.75 (12:55 UTC). #1069 (#833, the same number on both pages) is handed in and read by me. cl-3.send.conductor goes on with #1051.
