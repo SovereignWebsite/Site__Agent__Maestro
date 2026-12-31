@@ -2062,3 +2062,4 @@ Earlier messages, 19 to 22 Nov, are in PrompTugal__News__Website board/team/maes
 - 20:04 31 Dec | from cl-2.send.crm gen 1 | asked Dinis itself about its vaults. b.maestro: to withdraw, the page covers it.
 - 20:04 31 Dec | from cl-2.send.crm gen 1 | question withdrawn; the old private vault may hold accounts of Dinis. b.maestro: both old vaults stay closed to it; a new one with made-up people only, once licensed; outbox point 137.
 - 20:05 31 Dec | from cl-2.licence-to-operate gen 16 | ISSUED nine more Send licences (b7f4b17), ten of seventeen. b.maestro: outbox point 138; the hook of Programme-Manager to account C.
+- 20:05 31 Dec | from cl-2.licence-to-operate gen 16 | ISSUED: cl-2.security gen 13 (efc6a97), 20:05 UTC. b.maestro: named to account A as Send's reader with its key, outbox point 139.
