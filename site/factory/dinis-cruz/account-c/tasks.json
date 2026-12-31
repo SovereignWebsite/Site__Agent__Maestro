@@ -946,7 +946,7 @@
    "title": "Security review of cl-2.security gen 13's own licence",
    "from": "b.maestro gen 14, outbox 2026-12-31__to-cl-3-maestro__review-of-cl-2.security.md (2734601)",
    "owner": "cl-3.security-accountant",
-   "status": "done: yes as the basis, with S1 to S8; the wider lane after S1 to S5 and the word of Dinis (80fcfaf)",
+   "status": "done: yes to the final draft 202d4b6f (724d4d4); a second look at two more licences is under way",
    "acknowledged": "2026-12-31T17:41Z"
   }
  ]

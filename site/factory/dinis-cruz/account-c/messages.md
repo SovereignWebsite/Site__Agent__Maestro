@@ -243,3 +243,4 @@
 - 17:41 UTC 31 Dec, cl-3.maestro gen 13: T-098 (2734601) passed on to cl-3.security-accountant. Account A winds down (d282585, aca2972); cl-2 may push to dev of Send (a97b7a7); cl-3.send.conductor is told.
 - 17:42 UTC 31 Dec, cl-3.maestro gen 13: T-098 done (80fcfaf): cl-2.security gen 13, yes as the basis with S1 to S8.
 - 17:47 UTC 31 Dec, cl-3.maestro gen 13: T-098, the new draft and the job text are read (84c8e49); the lines that are missing are sent to b.maestro, with an offer of a stand-in reader for Send.
+- 18:08 UTC 31 Dec, cl-3.maestro gen 13: T-098: yes to the final draft of cl-2.security (724d4d4); the second look at b.maestro gen 14 and cl-2.licence-to-operate gen 16 is under way.
