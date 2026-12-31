@@ -22,9 +22,9 @@
    "repositories": [
     "SovereignWebsite/Issues__Send"
    ],
-   "marks": "🟣",
+   "marks": "🟢",
    "work": "taken over from cl-1.send.feedback",
-   "key": "to come"
+   "key": "Site__Agent__Conductor 4b24243c"
   },
   {
    "id": "session_01Kw9UwBwiWxtnziYod2njit",
@@ -54,9 +54,9 @@
    "repositories": [
     "SovereignWebsite/Issues__Send"
    ],
-   "marks": "🟣",
+   "marks": "🟢",
    "work": "taken over from cl-1.send.tools",
-   "key": "to come"
+   "key": "Site__Agent__Conductor 34135aa0"
   },
   {
    "id": "session_01Kw9UwF2zrYR4Lx7h7Khss5",
@@ -70,9 +70,9 @@
    "repositories": [
     "SovereignWebsite/Issues__Send"
    ],
-   "marks": "🟣",
+   "marks": "🟢",
    "work": "taken over from cl-1.send.crm",
-   "key": "to come"
+   "key": "Site__Agent__Conductor 796bd259"
   },
   {
    "id": "session_01Kw9UwE6eMWCPHSusJUXLtu",
@@ -86,9 +86,9 @@
    "repositories": [
     "SovereignWebsite/Issues__Send"
    ],
-   "marks": "🟣",
+   "marks": "🟢",
    "work": "taken over from cl-1.send.pm",
-   "key": "to come"
+   "key": "Site__Agent__Programme-Manager 8adef84"
   },
   {
    "id": "session_01Kw9UwEuPhvC4PDo1u11pTK",
@@ -102,9 +102,9 @@
    "repositories": [
     "SovereignWebsite/Issues__Send"
    ],
-   "marks": "🟣",
+   "marks": "🟢",
    "work": "taken over from cl-1.send.ambassador",
-   "key": "to come"
+   "key": "Site__Agent__Outreach e5e3f5f"
   },
   {
    "id": "session_01Kw9UwDPSd11WwyWoxaXDRr",
@@ -118,9 +118,9 @@
    "repositories": [
     "SovereignWebsite/Issues__Send"
    ],
-   "marks": "🟣",
+   "marks": "🟢",
    "work": "taken over from cl-1.send.skill",
-   "key": "to come"
+   "key": "Site__Agent__Dev 15df529"
   },
   {
    "id": "session_01Kw9UwFh3qesRS1yWUj8xUd",
@@ -134,9 +134,9 @@
    "repositories": [
     "SovereignWebsite/Issues__Send"
    ],
-   "marks": "🟣",
+   "marks": "🟢",
    "work": "taken over from cl-1.send.issues",
-   "key": "to come"
+   "key": "Site__Agent__Conductor 49fa6c59"
   },
   {
    "id": "session_01Kw9UwC1D7bXApmcPU7XwFu",
