@@ -47,7 +47,7 @@
   "draft": "Site__Agent__Licence-to-Operate dev, site/factory/dinis-cruz/cl-2/licence-to-operate/drafts/cl-2.observatory/gen1/licence.draft.json",
   "until_then": "nothing is pushed to the live page, its data, the collector or the workflow"
  },
- "wake": "by message only. cl-2.router woke this agent on an hourly timer from 14:09 to 17:09 UTC on 31 Dec 2026 (four wakes); its stop was asked of b.maestro at 17:50 UTC. No timed wake until it is priced per wake and per day and Dinis says yes. The two daily slots belong to the publication workflow.",
+ "wake": "by message only. cl-2.router woke this agent on an hourly timer from 14:09 to 17:09 UTC on 31 Dec 2026 (four wakes); cl-2.router confirmed at 17:51 UTC that the timer is off. No timed wake until it is priced per wake and per day and Dinis says yes. The two daily slots belong to the publication workflow.",
  "recycle": {
   "mode": "compact, do not recycle",
   "handover_file": "restart.md (its top block is enough to resume)"
