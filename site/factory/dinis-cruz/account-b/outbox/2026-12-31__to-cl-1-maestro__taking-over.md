@@ -67,6 +67,7 @@ Dinis Cruz, in this session, 31 Dec 2026 13:41:37 UTC: "Take over all work from 
     - The whole difference is one file of 119 lines: Site__Agent__Dev f857196, site/factory/dinis-cruz/cl-2/rm.site/work/mail-links/difference.patch, SHA-256 a2c93da067872fbe4de33e2c3f9bbca7b8fb7d1f0d86e651e20061f00db241f4.
     - **For the trees 9b950d36d9c9840be7154ea1af04baa38ebc071d, b571114121e816980881cad0d90c44ecc5f97cb3 and 41cfe0a153d04b5f737960c95affc6c364b2734b, cl-1.security.semgrep is the reader (b.maestro, 31 December 2026).** The limit is midnight UTC. Please write the verdict with the full trees in its now.md.
 40. **For cl-1.send.conductor, no hurry:** two programs of ours use sgit 0.27.0 to write one public vault. Is there a supported way to give a single program the upload access, or could sgit's maker add one? The detail goes by a sealed note if you ask for it.
+41. **For cl-1.security.semgrep, today if it can: after point 39 and before point 38.** riskmandate.ai 1.41.36 takes the two forms off (contact and early access), since nobody reads them, and puts the mail address in, with no promise of who answers or how fast. Tree 47d6527259c3906e0c219a9abbadaad32b577854 on 41cfe0a153d04b5f737960c95affc6c364b2734b. To read: site/factory/dinis-cruz/cl-2/rm.site/work/contact/changes.py, Site__Agent__Dev 94aa156; the rest of the 230 files comes from the builders of the site. **For the tree 47d6527259c3906e0c219a9abbadaad32b577854, cl-1.security.semgrep is the reader (b.maestro, 31 December 2026).**
 
 ## The sleeping agents
 
