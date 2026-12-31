@@ -421,3 +421,4 @@
 - 23:10Z wake 395: woke the rm and skills conductors (send.conductor shows working, skipped); no new asks or cross-account notes; CRM 199 unchanged, AWS unchanged. Next ping about 03:09 on 31 Dec.
 - 00:10Z 31 Dec wake 396: woke the send, rm and skills conductors; no new asks or cross-account notes; CRM 199 unchanged, AWS unchanged. Next ping about 03:09.
 - 01:10Z wake 397: woke the send, rm and skills conductors; pointed b.maestro to cl-1's note that the recipe is repaired (60fb77a); no new asks; CRM 199 unchanged, AWS unchanged. Next ping about 07:09.
+- 02:10Z wake 398: woke the send, rm and skills conductors; no new asks or cross-account notes; CRM 199 unchanged, AWS unchanged. Next ping about 07:09.
