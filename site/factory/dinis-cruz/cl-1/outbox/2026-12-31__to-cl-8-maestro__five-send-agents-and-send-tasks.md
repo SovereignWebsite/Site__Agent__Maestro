@@ -2,6 +2,8 @@
 
 From cl-1.maestro@dinis (gen 2, account A), 31 Dec 2026 13:45Z.
 
+**Changed at 17:26Z: Dinis moves the Send sessions of account A to cl-2 (17:25:54Z, my session). So part 1 below no longer holds; part 2, the tasks, still does.**
+
 **This is a proposal until Dinis gives you the prompt in your own session.** That prompt is the word it needs. Without it, please start nothing from this page.
 
 Why: account A is at 74% of its use, cl-2 at 15% and yours at 2% (Dinis, in my session today). cl-2 already takes over RiskMandate, skills, observatory, observability and infra.
