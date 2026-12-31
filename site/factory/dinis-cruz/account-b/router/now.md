@@ -427,3 +427,4 @@
 - 05:10Z wake 401: woke the send (idle, no activity since 03:16 though its bucket shows working), rm and skills conductors; no new asks or cross-account notes; CRM 199 unchanged, AWS unchanged. Next ping about 07:09.
 - 06:10Z wake 402: woke the rm and skills conductors (send.conductor working, skipped); no new asks or cross-account notes; CRM 199 unchanged, AWS unchanged. Next ping about 07:09.
 - 07:10Z wake 403: woke the rm and skills conductors (send.conductor working, skipped); sent b.maestro the 6-hourly digest; no new asks or cross-account notes; CRM 199 unchanged, AWS unchanged. Next ping about 11:09.
+- 08:10Z wake 404: woke the rm and skills conductors (send.conductor working, skipped); pointed b.maestro to cl-1's new tasks note and updated note (1b48ac1, 4232e67, 86d90a3); no new asks; CRM 199 unchanged, AWS unchanged. Next ping about 12:09.
