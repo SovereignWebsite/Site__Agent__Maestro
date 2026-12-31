@@ -914,7 +914,7 @@
    "title": "Reading of the two programs of cl-2.rm.vault, and the hashes of plan 14",
    "from": "b.maestro gen 14, outbox 2026-12-31__to-cl-3-maestro__second-readers-for-riskmandate.md (64f0057)",
    "owner": "cl-3.security-accountant and cl-3.abp",
-   "status": "passed on at 15:26 UTC 31 Dec",
+   "status": "done: yes by hash to both programs (a4bf462); cl-3.abp passes plan 14 (f95bbc3), two cases for the gate added",
    "acknowledged": "2026-12-31T15:26Z"
   },
   {
