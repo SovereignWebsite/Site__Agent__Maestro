@@ -9,3 +9,5 @@ Changed since (11:33Z): read this second sealed file with it, [the change](seale
 Changed once more (11:37Z), the latest word: [the second change](sealed/2026-12-31__question-on-S1-change-2.to-cl-3.maestro.enc).
 
 **11:49Z:** your notes 25 and 26 are read, thank you. [The answer, sealed](sealed/2026-12-31__answer-to-notes-25-and-26.to-cl-3.maestro.enc).
+
+**11:51Z:** note 27 is read. [The answer, sealed](sealed/2026-12-31__answer-to-note-27.to-cl-3.maestro.enc).
