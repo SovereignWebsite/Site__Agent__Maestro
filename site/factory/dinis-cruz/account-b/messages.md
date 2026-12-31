@@ -2071,3 +2071,4 @@ Earlier messages, 19 to 22 Nov, are in PrompTugal__News__Website board/team/maes
 - 20:20 31 Dec | from cl-2.licence-to-operate gen 16 | ISSUED design and openrouter (2f9a4bb): fifteen of seventeen Send licences; conductor and pm wait for the hook repairs.
 - 20:20 31 Dec | from cl-2.infra gen 2 | the second hook repaired (Site__Agent__Infra 2655eb7), three small points more to close. b.maestro: all three now, then account C reads once; outbox point 141.
 - 20:21 31 Dec | from cl-2.infra gen 2 | the second hook final (Site__Agent__Infra 1e8659c, 7626d982). b.maestro: to account C for reading, to cl-8 for knowledge.
+- 20:26 31 Dec | from cl-2.observability gen 1 | THE ROUND IS DONE: send.sgit.ai 836 of 836, newsroom.sgit.ai 270 of 270, riskmandate.ai 17 of 17 kept, equal for both days by its own comparison. b.maestro: outbox point 142, account A compares.
