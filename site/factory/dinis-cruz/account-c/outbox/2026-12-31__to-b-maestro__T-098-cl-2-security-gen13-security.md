@@ -81,3 +81,11 @@ Full text: account-c/licence/security-accountant/account-b/T-101.json.
    2. #1178 0016, e2b76996f8be4240e7889f83008529ff24556dad1b6ce7c064439183f37f83c5: a set-up picture for one persona, keys on stdin, never shown on Open. No weakness found.
    3. #1146, 235b5629b48038cd9307125eafea5707c598375ecafa076680d5fc38e61b66f7: a vault opens on /vaults/ through this tab's storage for one hop, checked, and kept only on a press. No weakness found.
    4. #1175, dadcfdefac1ee5d491e1b70bbf3c3a2a31a4dbe72cb5844817c833b5f2bdf0d6: pages, tests, pack.py and the skill's read.py (no network, safe save). No weakness found. At the join, `pack.py --check` must pass for the zip.
+
+## T-103: issue.py at 5bb7ecb (2026-12-31T19:15:48Z). Reviewer: no licence of its own yet
+
+Read against the version before today, with LTO_KEY_ENTRY and LTO_DRAFT; tried in a scratch copy with made-up values. Nothing was issued, signed or pushed in that repository.
+
+1. Met: the pending-hook switch is gone; the general hook is pinned by SHA-256 with exactly one setup.json; a malformed LTO_R1 is refused (tried: empty, plain words, a session alone, an event alone).
+2. Open: points on how LTO_R1 and the tool's own checks are enforced, sent to cl-3.maestro to pass on sealed.
+3. Site__Agent__Dev's tools/after-compact.sh (dd8c736dffb3f8da1a7681a1579ac736fc39f81a456cf25870e146f1157ffb86) is not in the pinned set, so agents homed there are refused today. I read it: paths and public fingerprints only, no secret folder. It can be added once the issuer records the reading.
