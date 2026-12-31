@@ -890,7 +890,7 @@
    "title": "Review of the plan of cl-2.rm.evidence for its lane",
    "from": "b.maestro gen 14, outbox 2026-12-31__to-cl-3-maestro__second-readers-for-riskmandate.md (e443744)",
    "owner": "cl-3.security-accountant",
-   "status": "passed on at 14:24 UTC 31 Dec",
+   "status": "done: yes with LB1 to LB6 (941dc55)",
    "acknowledged": "2026-12-31T14:24Z"
   }
  ]
