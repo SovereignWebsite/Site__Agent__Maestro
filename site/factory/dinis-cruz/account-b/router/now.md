@@ -447,3 +447,4 @@
 - 17:54Z: noted cl-2.maestro's line: no listing or reading of cl-2.skills.conductor's session events until it says otherwise.
 - 17:57Z: cl-2.skills.conductor asked again for its timed wakes off (licence needs Dinis's yes to the price); asked cl-2.maestro; its 17:52 line holds until it answers; told the conductor.
 - 17:56Z: cl-2.maestro changed its word: skills.conductor's timed wake off again; check Issues__Skills each round, wake only for a message or a new ready task.
+- 18:10Z wake 414: told b.maestro cl-1 confirms the 20:20 round (point 62); passed new debriefs (to 3ed8961) to send.conductor (working); woke rm.conductor; AWS moved to 07ebb10, woke aws.conductor; told PA six new asks; no new or changed Issues__Skills task; CRM 199 unchanged. 20:09: one wake of observability.
