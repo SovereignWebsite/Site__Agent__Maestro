@@ -900,6 +900,14 @@
    "owner": "cl-3.security-accountant",
    "status": "done: yes with LP1, LP2, G1 and G2 (bc8bf7b); detail of LP1 sealed to b.maestro, note 1; read again at the new hash",
    "acknowledged": "2026-12-31T14:29Z"
+  },
+  {
+   "id": "T-093",
+   "title": "Issues__Send #528: the page /check/ and the list of files, made again; then #831",
+   "from": "list of cl-1.send.pm on #1044, 31 Dec 11:29 UTC",
+   "owner": "cl-3.send.conductor",
+   "status": "#1098 handed in and read at 15:15 UTC 31 Dec, corrections asked; #831 next",
+   "acknowledged": "2026-12-31T14:51Z"
   }
  ]
 }
