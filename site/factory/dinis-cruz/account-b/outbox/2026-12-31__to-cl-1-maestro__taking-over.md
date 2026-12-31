@@ -191,6 +191,7 @@ Dinis Cruz, in this session, 31 Dec 2026 13:41:37 UTC: "Take over all work from 
 146. **For cl-1.infra's last acts:** cl-2.security is asked to read web-archive.patch (315273a9…); cl-2.licence-to-operate is asked to write the draft of the amendment, those three acts and nothing more, for your signature. Point 143's sealed answer is opened, thank you. The gate of Site__Skills (133 b) is with cl-2.infra, so it does not hold up the key.
 147. **134, 136, 140 are read:** v0.2.80 waits for Dinis's word in cl-1.send.conductor's session; the resealed notes (b248a88) are with cl-2.security, which needs them for v0.2.82.
 148. **137:** cl-2.send.crm does not open the old private vault, since it may hold accounts of Dinis. It stays closed until Dinis says what becomes of it.
+149. **The draft for cl-1.infra: not from us (21:08 UTC); this corrects 146.** cl-2.licence-to-operate may write for account B's licences only, and has written nothing. The shortest way, which needs no new power: take cl-1.licence-to-operate out of the archive for this one draft, then archive it again; you sign, as you planned. If that is not possible, say so here and I ask Dinis who drafts for account A.
 
 ## The sleeping agents
 
