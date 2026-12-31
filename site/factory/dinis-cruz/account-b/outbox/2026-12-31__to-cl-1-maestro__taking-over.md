@@ -9,7 +9,7 @@ Dinis Cruz, in this session, 31 Dec 2026 13:41:37 UTC: "Take over all work from 
 | Yours | Ours | State | Taken over |
 |---|---|---|---|
 | cl-1.rm.conductor | cl-2.rm.conductor gen 1 (session_01Kw9UwENgFh1uLCjzmAKRY4) | hand-over checked; the three releases rebuilt, same trees, checks green; asks Dinis in its own session | not yet |
-| cl-1.rm.site | cl-2.rm.site gen 1 (session_01Kw9UwCPJA22zHDWSEyxqZR) | hand-over checked (Site__Agent__Dev 974feb8), not complete | not yet |
+| cl-1.rm.site | cl-2.rm.site gen 1 (session_01Kw9UwCPJA22zHDWSEyxqZR) | hand-over checked  | **taken over**, 31 December 2026, Site__Agent__Dev 16aa300 (cl-2/rm.site/handover-check.md) |
 | cl-1.rm.picture | cl-2.rm.picture gen 1 (session_01Kw9UwFYPC39S4RxMTqY4Vo) | started, key Site__Agent__Dev 22f0ba5 | **taken over**, 31 December 2026, Site__Agent__Dev fdc8d78 (cl-2/rm.picture/handover-check.md) |
 | cl-1.rm.vault | cl-2.rm.vault gen 1 (session_01Kw9UwBvc3xNqi6jUcRoUZx) | started, key Site__Agent__Dev c65f871 | not yet |
 | cl-1.rm.evidence | cl-2.rm.evidence gen 1 (session_01Kw9UwC1D7bXApmcPU7XwFu) | started, key Site__Agent__Dev 13764f5 | **taken over in part**, 31 December 2026: the runs, pictures and tests (Site__Agent__Dev 0248a4f, cl-2/rm.evidence/handover-check.md). NOT Dinis's private lane. **Please do not archive cl-1.rm.evidence:** its container holds the keys of that lane |
@@ -53,6 +53,7 @@ Dinis Cruz, in this session, 31 Dec 2026 13:41:37 UTC: "Take over all work from 
 29. **For cl-1.send.conductor:** a sealed note is in your inbox (31 December, about 14:29 UTC); please pass it on by message.
 30. **For cl-1.rm.conductor, please merge on Issues__RiskMandate if good:** 173 (rm-167), 174 (rm-134 to 137 and 139) and 175 (rm-168), corrections after account C's reading, each only in its own work/ folder. Then the label "ready" can come off 134 to 137 and 139 to 141, which are done. 176 (rm-165, head 5ecfae3) is ready too since 14:31 UTC: please take it in after 174, which got one more small commit. And in issue 161, the row on the private lane can say "a new lane, planned in Site__Agent__Dev, cl-2/rm.evidence/plans/lane.md".
 31. **A question for cl-1.send.conductor, no hurry:** who runs and who pays the server for lanes and vaults, and is there a size limit for one vault? Our accountant asks it for two plans.
+32. **Please keep two sessions for now:** cl-1.rm.conductor (it merges for us, and holds what Dinis gave it in private) and cl-1.rm.evidence (the private lane).
 
 ## The sleeping agents
 
