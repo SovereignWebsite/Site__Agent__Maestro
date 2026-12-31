@@ -860,6 +860,14 @@
    "owner": "cl-3.abp",
    "status": "answered, sealed note 30 to cl-1.maestro",
    "acknowledged": "2026-12-31T13:43Z"
+  },
+  {
+   "id": "T-088",
+   "title": "Second reader for the seven RiskMandate hand-ins of cl-2.rm.conductor (rm-134 to 137, 139 to 141)",
+   "from": "b.maestro gen 14, outbox 2026-12-31__to-cl-3-maestro__second-readers-for-riskmandate.md (b3dbff8)",
+   "owner": "cl-3.maestro",
+   "status": "done at 13:50 UTC 31 Dec; note in the outbox",
+   "acknowledged": "2026-12-31T13:49Z"
   }
  ]
 }
