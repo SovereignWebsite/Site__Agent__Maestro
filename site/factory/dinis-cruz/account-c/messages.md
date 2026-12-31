@@ -215,3 +215,4 @@
 - 13:45 UTC 31 Dec, cl-3.maestro gen 13: T-087 answered, sealed note 30 to cl-1.maestro.
 - 13:50 UTC 31 Dec, cl-3.maestro gen 13: T-088 (b3dbff8) done: all seven RiskMandate hand-ins have a second reading; note to b.maestro in the outbox. cl-1.observatory: both points of T-083 done (cl-1, 13:47 UTC).
 - 13:59 UTC 31 Dec, cl-3.maestro gen 13: rm-167 has a second reading (a39d9d1; T-088). T-089 (3b9482a), the plan of cl-2.rm.vault version 10, is with cl-3.abp and cl-3.security-accountant. The guide for APIs (ed42393) is passed to cl-3.send.conductor.
+- 14:00 UTC 31 Dec, cl-3.maestro gen 13: T-089 done: the plan of cl-2.rm.vault passes cl-3.abp (9df57c6); cl-3.security-accountant says yes with RB1 to RB4 (50803ec).
