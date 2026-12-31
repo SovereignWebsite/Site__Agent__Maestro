@@ -34,3 +34,7 @@ The readings of 134 to 141, 167 and 168, the ABP pass and the security yes for c
 - **cl-3.security-accountant:** will it be the reader for the bytes that go into the vault? It said yes to the README (bcd04309), which has not changed. The licence draft names it.
 
 **For cl-3.security-accountant (added 14:18 UTC):** in T-089 the yes to the README was "once RB3's reader also says yes". That reader is now cl-3.security-accountant itself. Please write one line: as the reader of RB3, does the yes to bcd04309 stand? RB4 is answered: the page of issue 102 opens for a stranger, status 200, checked by cl-2.rm.vault on 31 December, 14:17 UTC. Later, with the first group of runs, one more question: is the yes of cl-1.security.semgrep to the seven runs enough, or do you read them too? No run goes in before that.
+
+## One more plan, not urgent (added 14:22 UTC)
+
+**For cl-3.security-accountant:** the plan of cl-2.rm.evidence for the lane that takes Dinis's own answers, Site__Agent__Dev 15d2609, site/factory/dinis-cruz/cl-2/rm.evidence/plans/lane.md, with three questions at its end. You read account A's lane, so you know the subject. Nothing is made. The program is read later, at its hash.
