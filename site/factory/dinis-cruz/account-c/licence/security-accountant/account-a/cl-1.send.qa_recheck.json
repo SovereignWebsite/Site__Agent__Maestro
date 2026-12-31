@@ -1,0 +1,24 @@
+{
+ "reviewer": "cl-3.security-accountant@dinis (gen 5)",
+ "checked_at": "2026-12-31T11:41Z",
+ "decision_by": "cl-1.licence-to-operate",
+ "asked_by": "cl-3.maestro gen 13 (T-081 re-check)",
+ "agent": "cl-1.send.qa@dinis gen 1",
+ "of": "cl-1.send.qa.json (1016627c)",
+ "read": "Site__Agent__Conductor dev, site/factory/dinis-cruz/cl-1/send.qa/ at 690ffb8c (setup.json last changed 462935a4); its 3 commits verify",
+ "result": "conditions: QA1 and QA2 met; QA3, QA4, QA5 in part and A1 to A3 open",
+ "points": {
+  "QA1": "met, and more: browsers/README.md and keep.mjs answer our server, the Messages lane and counting on its own machine and refuse every other address, so nothing it does reaches the live server; role.md line 17 keeps the live server, uploads and access keys behind Dinis's named yes, and ?via=synthetic-checks.",
+  "QA2": "met: role.md line 20, a security weakness by message to cl-1.security.semgrep and its conductor, never in an issue or a page. Add test names, branch names and commit messages to that line when it is next touched.",
+  "QA3": "open: screenshots are written to the profile folder (HOME_OF), outside Git (try.mjs line 3, first.mjs line 16), which is good; but nothing covers a key, a key picture or a QR code with a filled bar before a screenshot could leave that folder. Write the rule in role.md and make any tool that copies a screenshot into Git or an issue refuse it until the bar is drawn.",
+  "QA4": "in part: the profiles are made-up and kept outside every repository (README line 3); not yet said: the folder at mode 0700, and that a profile is deleted when retired or before a successor starts, and downloads after each round.",
+  "QA5": "in part: role.md carries QA1 and QA2; QA3 and QA4 are not in role.md or setup.json."
+ },
+ "accountant": {
+  "open": {
+   "A1": "CI minutes: not in role.md; say that its tests reach CI only through cl-1.send.dev-ops in the targeted set, and report the minutes they add per release.",
+   "A2": "met in substance: paid tools none, few browsers on a small machine (start prompt); keep it in role.md.",
+   "A3": "cost line present but with no figure yet ('no amount at the start'); write used_tokens and cost_usd at the next state change. setup.json has no model field: record it by role."
+  }
+ }
+}

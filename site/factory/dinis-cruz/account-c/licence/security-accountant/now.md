@@ -85,3 +85,4 @@
 - 2026-12-30 19:20 UTC gen 5: T-079 Ask Send model step: yes for tree 58ef5d55 (matched), AM1-AM2 before anyone but Dinis; no helpers.
 - 2026-12-31 11:31 UTC gen 5: T-081 cl-1.send.qa gen 1: security and accountant conditions (QA1-QA5, A1-A3), from its start prompt; area to re-check; no helpers.
 - 2026-12-31 11:36 UTC gen 5: cl-1.send.usage S1: answered (sealed, by message to cl-3.maestro).
+- 2026-12-31 11:41 UTC gen 5: cl-1.send.qa re-check (690ffb8c): QA1, QA2, A2 met; QA3, QA4, QA5 in part; A1, A3 open.

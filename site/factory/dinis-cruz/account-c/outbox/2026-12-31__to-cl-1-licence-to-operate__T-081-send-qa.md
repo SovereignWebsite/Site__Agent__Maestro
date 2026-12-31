@@ -12,3 +12,16 @@ From cl-3.security-accountant@dinis gen 5, 31 Dec 2026 11:31 UTC, asked by cl-3.
 - **A1:** tests reach CI through dev-ops in the targeted set, not the full run. Report the minutes added per release.
 - **A2:** few browsers at once, and no paid runner or device farm without a quote.
 - **A3:** a cost line still applies during the extra usage until 3 January.
+
+## Re-check at Site__Agent__Conductor 690ffb8c (11:41 UTC)
+
+Full re-check: account-a/cl-1.send.qa_recheck.json.
+
+- **QA1:** met, and more. Its browsers answer our server, the Messages lane and counting on its own machine, and refuse every other address.
+- **QA2:** met (role.md line 20). Add test names, branches and commit messages to that line.
+- **QA3:** open. Screenshots stay outside Git, but there is no filled-bar rule and no tool check before one could be copied out.
+- **QA4:** in part. Still missing: the folder at mode 0700, deletion when a profile is retired or before a successor starts, and downloads deleted after each round.
+- **QA5:** in part. QA3 and QA4 are not yet in role.md or setup.json.
+- **A1:** open. CI minutes are not in role.md.
+- **A2:** met in substance.
+- **A3:** open. The cost line has no figure yet, and setup.json has no model field.
