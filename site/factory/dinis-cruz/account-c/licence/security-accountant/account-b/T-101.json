@@ -82,5 +82,16 @@
   "said_plainly": "The tool checks the form of the record of Dinis's words; that each event is really his rests on the issuer reading it at source. Account C has not checked that the nine licences of today rest on real messages of his: those sessions are on another account and are not read from here.",
   "small": "The tool clones a key repository 200 commits deep; in a fresh scratch folder that did not reach cl-2.rm.conductor's key commit, and every run stopped (closed) until the clone was deepened.",
   "reviewer_licence": "no licence of its own yet"
+ },
+ "hook_repair": {
+  "task": "T-105.3",
+  "at": "2026-12-31T20:01Z",
+  "reviewer_licence": "no licence of its own yet (its job is asked of Dinis on Site__Agent__Maestro account-c/decisions/2026-12-31__the-yeses-of-account-c.md)",
+  "read": "Site__Agent__Infra 476f1e5, site/factory/dinis-cruz/cl-2/drafts/after-compact/: after-compact.sh (SHA-256 42c496ef4242e51d6f2a0b6333edbd7881dd7b1f71be4a7f3d11cbc24b789719), its patch, test and README; before: 29838d01",
+  "runs": "git rev-parse, grep over site/keys/*.json for the session id, python3 -I with a fixed script over the setup.json files, git config; no eval, no network, no file text passed to a command.",
+  "reads": "public key files and setup.json files only; no secret folder.",
+  "prints": "paths, the session id and public fingerprints; never file text.",
+  "areas": "an area only when exactly one setup.json has this session as its own top-level session; none or two give a STOP line and no area. Tried: ten of ten cases pass in a scratch copy; the old hook (29838d01) fails them.",
+  "verdict": "yes to 42c496ef as a repair; two small points sent to cl-3.maestro."
  }
 }

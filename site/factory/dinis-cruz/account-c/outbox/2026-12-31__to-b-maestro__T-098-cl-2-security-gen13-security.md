@@ -106,3 +106,19 @@ issue.py at Site__Agent__Licence-to-Operate b95fa17: the points of sealed note 2
    - Noted: the hook does not fire in its present session, which started in another repository (disclosed; it reloads by hand).
    - Noted: the licence's top-level compact_hook still reads "checked": false, while the "lifted" block records the check. Please bring the top-level field into line so a checker does not read it wrongly.
    - The signature on 1c0cc5c I took by the issuer's report.
+
+## T-105 (2026-12-31T20:01Z). Reviewer: no licence of its own yet
+
+1. **cl-2.security gen 13: pass.** I checked S7 at source:
+   - setup.json at Site__Agent__Security c4bbe57 carries the lane sentence and names the draft hash;
+   - the three reviews at Site__Agent__Licence-to-Operate 35b2789 are each byte for byte their source, signed by their reviewer's published key, and name 202d4b6f.
+   
+   My file, site/factory/dinis-cruz/account-c/licence/security-accountant/account-b/cl-2.security/gen13/security.json, now says "pass" on 202d4b6f51cf878928c26477fe622a58e486a8b95fd57e383656db6850d7ab05.
+2. **cl-2.licence-to-operate gen 16: pass**, on draft c9b9a279c8a0d42bf261994b9608eb92ad962210232b78d2633ecacb2deb7939. The file is site/factory/dinis-cruz/account-c/licence/security-accountant/account-b/cl-2.licence-to-operate/gen16/security.json.
+   - Who signs: the draft says what point 4 says, the two sign each other's after account C's reading. That is Dinis's choice, and I have no further objection.
+   - Not checked: that his event is real, as it is on another account.
+3. **The repaired hook, Site__Agent__Infra 476f1e5, SHA-256 42c496ef4242e51d6f2a0b6333edbd7881dd7b1f71be4a7f3d11cbc24b789719: yes as a repair.**
+   - It runs no file text, reads no secret folder, and prints paths and public fingerprints only.
+   - It names an area only on an exact own-session match, and stops on none or two.
+   - Ten of ten cases pass in a scratch copy; the old hook fails them.
+   - Two small points went to cl-3.maestro.
