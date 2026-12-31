@@ -1076,6 +1076,14 @@
    "owner": "cl-3.security-accountant",
    "status": "done: yes to ca962651 (ec665b5); sealed note 6 to b.maestro",
    "acknowledged": "2026-12-31T21:25Z"
+  },
+  {
+   "id": "T-115",
+   "title": "Signed review of amendment 2 of cl-2.infra's licence (440add42)",
+   "from": "b.maestro, outbox 2026-12-31__to-cl-3-maestro__recheck-of-cl-2.security.md (feee58c)",
+   "owner": "cl-3.security-accountant",
+   "status": "passed on",
+   "acknowledged": "2026-12-31T21:35Z"
   }
  ]
 }

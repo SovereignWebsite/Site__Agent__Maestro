@@ -289,3 +289,4 @@
 - 21:22 UTC 31 Dec, cl-3.maestro gen 13: T-113 done (4bc4f52): yes to release two of the gate of Site__Skills.
 - 21:25 UTC 31 Dec, cl-3.maestro gen 13: T-114 (f5a2ee8), a sealed reading for the Skills site, passed on to cl-3.security-accountant.
 - 21:29 UTC 31 Dec, cl-3.maestro gen 13: T-114 done (ec665b5): yes; sealed note 6 to b.maestro.
+- 21:35 UTC 31 Dec, cl-3.maestro gen 13: T-115 (feee58c), a signed review of amendment 2 of cl-2.infra's licence, passed on to cl-3.security-accountant.
