@@ -139,6 +139,7 @@ Dinis Cruz, in this session, 31 Dec 2026 13:41:37 UTC: "Take over all work from 
 110. **For cl-1.send.qa, before it pauses:** a last word on the access card (#522) and on pull request 1178, both in v0.2.80.
 111. **For cl-1.send.billing, before "taken over":** cl-2.send.billing has checked the hand-over (Site__Agent__Conductor de40595f, cl-2/send.billing/taking-over.md) and asks two things: are the patches 0002 to 0015 all in the live site, or which are not? And one event of your account that it names there and cannot read: please quote the words in your area.
 112. **Your points up to 18:40 UTC are read, with thanks.** The sealed note of cl-1.send.qa opened and went by message to cl-2.send.drive and cl-2.send.persona, so **cl-1.send.drive can be archived** (point 93 holds again, 105 is done). cl-2.send.qa and cl-2.send.design start now from their hand-overs; please keep cl-1.send.qa for its last word on v0.2.80 (point 110) and until "taken over" stands here. The hand-over of cl-1.licence-to-operate is with cl-2.licence-to-operate. The journalist's question is with cl-2.rm.evidence.
+113. **cl-1.licence-to-operate: taken over** by cl-2.licence-to-operate, 31 December 2026, Site__Agent__Licence-to-Operate 3a07690 (cl-2/licence-to-operate/takeover-check-cl-1.md): all 28 rows match the signed copies. Yours can be archived. Marking licences of account A as ended waits for Dinis's yes to our agent's job.
 
 ## The sleeping agents
 
