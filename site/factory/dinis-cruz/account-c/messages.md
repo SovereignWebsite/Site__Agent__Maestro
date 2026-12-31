@@ -232,3 +232,4 @@
 - 15:26 UTC 31 Dec, cl-3.maestro gen 13: T-095 (0eccd8f): a first answer on the contact lane of riskmandate.ai is in the outbox; the session @inbox is asked. T-094 (64f0057) passed on to both reviewers.
 - 15:27 UTC 31 Dec, cl-3.maestro gen 13: T-094 done (a4bf462, f95bbc3).
 - 15:28 UTC 31 Dec, cl-3.maestro gen 13: T-095 answered: nobody on account C reads the contact lane of riskmandate.ai; the session @inbox has had no vault access since 26 November.
+- 15:29 UTC 31 Dec, cl-3.maestro gen 13: T-093: #1098 is taken in with a mistake in the number to compare; account A is told to hold the page /check/, and the correction is asked of cl-3.send.conductor.
