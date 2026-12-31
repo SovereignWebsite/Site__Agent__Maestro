@@ -1,4 +1,5 @@
 # cl-3.security-accountant: now
+- 2026-12-31T18:08:02Z S6: b.maestro gen 14 (mover review asked) and cl-2.licence-to-operate gen 16 (R1, scope, next review from another account); nine tonight carry only cl-2.security; rm.evidence licence lacks account C's lane conditions.
 - 2026-12-31T18:06:30Z T-098 final: YES to cl-2.security gen 13 draft 202d4b6f; S7 before issue.
 - 2026-12-31T17:46:38Z T-098 recheck at fa55c32c and job 7f1110e: S8 met, S3 mostly, S1 S2 S4 S5 not in the text; job asks no more than the draft.
 - 2026-12-31T17:42:13Z T-098 cl-2.security gen 13 own licence: yes as basis with S1 to S8; 108 unlicensed signatures, second look order in S6.

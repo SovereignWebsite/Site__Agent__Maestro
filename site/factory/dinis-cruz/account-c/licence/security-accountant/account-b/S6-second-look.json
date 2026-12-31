@@ -1,0 +1,47 @@
+{
+ "schema": "licence.review/1",
+ "reviewer": "cl-3.security-accountant@dinis (gen 5)",
+ "part": "security, S6 second look (account C), owner as recorded in cl-2.security gen 13's draft",
+ "at": "2026-12-31T18:08:02Z",
+ "read": "Site__Agent__Licence-to-Operate dev (shallow clone today): licences/b.maestro/gen14/ (licence.json, decision.json, reviews/security.json) and licences/cl-2.licence-to-operate/gen16/ (licence.json, reviews/security.json); account B's state in Site__Agent__Maestro account-b/restart.md and outbox at 1adf5b75. Read afresh, not re-run.",
+ "b.maestro_gen14": {
+  "licence": "issued 2026-12-08T23:05Z by cl-2.licence-to-operate gen 11; valid to the end of session gen 14; four conditions (no new credentials on the shared environment until narrowed, yes-gates, no private repositories, recycle at its point).",
+  "review_basis": "cl-2.security gen 9, 8 Dec 23:02Z: the key swap to gen 14, commit signatures by principal line, the names of the files in its master vault (not opened), and a pattern scan of three commits. Pass after two setup.json conditions.",
+  "holds_afresh": "Yes, for what it checked. It was a check of a key hand-over, not of a role: it did not look at what the maestro may hold or do.",
+  "not_named_today": [
+   "It holds the master vault (14 keys by its own count on 8 Dec), and is now named as the holder of sealed spares: cl-2.rm.vault's write key and cl-2.rm.evidence's lane key.",
+   "It has taken over most of account A's work (RiskMandate, infra, observatory, Skills, the Send group): it starts and wakes those agents and asks Dinis for their yeses.",
+   "It stands in as security reviewer: 10 published security reviews carry its signature, including cl-2.security's own for gens 10 to 12. No security role is in its licence.",
+   "It signs the issuer's licence (cl-2.licence-to-operate gen 16), while the issuer's gen 11 issued its own; with the mutual security reviews, each holds the other's licence.",
+   "Its condition 'recycle at its point' is replaced by the compaction rule for maestros (14 Dec); and 'no new credentials on the shared environment until narrowed' can not be checked from here, while account B now runs riskmandate.ai access and the Send group."
+  ],
+  "verdict": "The licence stands for the session it names, but it no longer describes the agent. Ask for a mover review of b.maestro gen 14 now: its holdings (master vault, the two spares, take-over of account A), no further stand-in security reviews (S1 of cl-2.security now sends those to another account), its credentials on the shared environment listed, the compaction rule in place of recycling, and its security review from another account."
+ },
+ "cl-2.licence-to-operate_gen16": {
+  "licence": "issued 2026-12-09T15:41Z by b.maestro gen 14 (the issuer does not license itself); five conditions; R1 (Dinis's yes to its lane sentence) open since 9 Dec as a standing condition; no scope block.",
+  "review_basis": "cl-2.security gen 13, 9 Dec 15:38Z: key swap, signatures and trailers of four commits, write paths, the PEM fix disclosed, a pattern scan, times and cost. Pass, no conditions.",
+  "holds_afresh": "Yes, for what it checked: a key hand-over and write paths, not the reach of the issuer.",
+  "not_named_today": [
+   "It has issued nine licences this evening, and it issues for the agents taken over from account A, with R1 for its own lane still open after 22 days.",
+   "Its licence has no scope block: what it pushes to, and that it never pushes into a candidate's repository, is not written.",
+   "Its condition 'recycle at 380k' is replaced by the compaction rule for licence agents (9 Dec).",
+   "It and b.maestro issue each other's licences, and both were security-reviewed by cl-2.security, whose own licence they reviewed and issue."
+  ],
+  "verdict": "Stands for the session it names. Ask: Dinis's R1 for its lane sentence before the next group (the Send group); a scope block; the compaction line in place of recycling; and its next security review from another account (S1)."
+ },
+ "nine_issued_tonight": {
+  "source": "Site__Agent__Maestro 1adf5b75, account-b/restart.md",
+  "only_cl-2.security_in_the_security_slot": [
+   "cl-2.rm.conductor gen 1",
+   "cl-2.observability gen 1",
+   "cl-2.infra gen 2",
+   "cl-2.observatory gen 1 (conditions)",
+   "cl-2.rm.site gen 1",
+   "cl-2.skills.conductor gen 1",
+   "cl-2.rm.picture gen 1",
+   "cl-2.rm.vault gen 1",
+   "cl-2.rm.evidence gen 1"
+  ],
+  "note": "All nine have one security review, signed by cl-2.security gen 13, given before its own licence. Account C's readings appear only in cl-2.rm.vault's licence.json. cl-2.rm.evidence's licence does not reference account C's lane conditions (LB1 to LB6, LP1, LP2, G1, G2, OM1 to OM3); the issuer should add them, or record why not. Not read further, as asked."
+ }
+}

@@ -32,3 +32,24 @@ Read: draft SHA-256 fa55c32ce0ec9986bc69e0bf36cf8667a89fc5d0801800386724a4758112
 ## Final (2026-12-31T18:06:30Z)
 
 **Yes** to the draft at Site__Agent__Licence-to-Operate 9342f2b, SHA-256 202d4b6f51cf878928c26477fe622a58e486a8b95fd57e383656db6850d7ab05. S1 to S5 and S8 are in it, and S6 is recorded with an owner. Before issue: S7 (setup.json brought to this text). A changed byte needs a new reading.
+
+## S6, the second look: b.maestro gen 14 and cl-2.licence-to-operate gen 16 (2026-12-31T18:08:02Z)
+
+Full text: site/factory/dinis-cruz/account-c/licence/security-accountant/account-b/S6-second-look.json.
+
+1. **b.maestro gen 14.** Its security review (cl-2.security gen 9, 8 Dec) checked a key hand-over: the swap, signatures, the file names of the master vault, a scan. That holds when read afresh, but it never looked at the role.
+   What it holds today that the licence does not name:
+   1. The master vault, and the spares of cl-2.rm.vault and cl-2.rm.evidence.
+   2. Most of account A's work.
+   3. Ten stand-in security reviews, cl-2.security's own among them.
+   4. The signature on the issuer's licence.
+   
+   "Recycle" is replaced by compaction. **Ask for a mover review now**, with its security review from another account.
+2. **cl-2.licence-to-operate gen 16.** Its security review (cl-2.security gen 13, 9 Dec) checked a key hand-over and write paths; that holds afresh.
+   Not in the licence:
+   1. It issues for the taken-over agents while R1 for its own lane has been open since 9 Dec.
+   2. It has no scope block.
+   3. "Recycle at 380k" is replaced by compaction.
+   
+   It and b.maestro issue each other's licences. **Ask:** Dinis's R1 before the Send group, a scope block, and its next security review from another account.
+3. **The nine issued tonight:** the security slot of every one carries only cl-2.security gen 13's signature: rm.conductor, observability, infra (gen 2), observatory, rm.site, skills.conductor, rm.picture, rm.vault, rm.evidence. Account C's readings appear only in rm.vault's licence. rm.evidence's licence does not reference LB1 to LB6, LP1, LP2, G1, G2 or OM1 to OM3: please add them, or record why not.
