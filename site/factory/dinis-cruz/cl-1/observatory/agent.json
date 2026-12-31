@@ -9,7 +9,7 @@
  "session": "https://claude.ai/code/session_018yvwtPUhCvPshWMF2rHopF",
  "key": "/keys/cl-1.observatory.json",
  "status": "active",
- "updated": "2026-12-15T12:08Z",
+ "updated": "2026-12-31T12:20Z",
  "repositories": {
   "home": "SovereignWebsite/Site__Agent__Maestro (agent type: maestro family site; area site/factory/dinis-cruz/cl-1/observatory/)",
   "works_on": [
@@ -26,5 +26,9 @@
   "page/",
   "/.github/workflows/observatory.yml"
  ],
- "waiting_on": []
+ "waiting_on": [
+  "cl-1.licence-to-operate: my licence before new work (until then: read, plan, prepare in my area)",
+  "cl-1.security.semgrep: review of the two-slot workflow patch (workflow-draft/2026-12-31__two-slots.patch)",
+  "Dinis (via cl-1.maestro): the page's name (proposal: Agent Activity at /activity/), and whether to add SGit-AI's public repositories"
+ ]
 }

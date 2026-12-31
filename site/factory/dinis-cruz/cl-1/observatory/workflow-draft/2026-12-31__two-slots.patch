@@ -1,0 +1,16 @@
+--- .github/workflows/observatory.yml	2026-12-14 01:18:58.774468181 +0000
++++ /tmp/claude-0/s/616117179546/scratchpad/obs.yml	2026-12-31 12:19:43.271461304 +0000
+@@ -8,8 +8,12 @@
+ # Basis: Dinis Cruz, 13 Dec 2026, in cl-1.maestro's session: "go by a delta and then capture the delta ... I really
+ # would like to get almost like a daily view of this"; "Yes to 3 observability questions".
+ on:
++  # Twice a day, off the full and half hour (GitHub starts scheduled runs late, often by hours, and promises
++  # nothing). Dinis Cruz, 31 Dec 2026 12:17:42Z, in cl-1.maestro's session (event 21cfb7e4): "we also need to make
++  # sure that the info collected (a couple times a day) is available on the sgit admin pages".
+   schedule:
+-    - cron: '23 4 * * *'
++    - cron: '17 3 * * *'
++    - cron: '47 14 * * *'
+   workflow_dispatch:
+     inputs:
+       full:

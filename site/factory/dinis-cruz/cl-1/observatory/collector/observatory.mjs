@@ -27,7 +27,7 @@ const HERE = dirname(fileURLToPath(import.meta.url));
 const ROOT = resolve(HERE, '../../../../../..');
 const CONFIG = JSON.parse(readFileSync(join(HERE, 'config.json'), 'utf8'));
 const DATA = resolve(ROOT, process.env.OBSERVATORY_DATA || CONFIG.data_dir);
-const P = { state: join(DATA, 'state.json'), sources: join(DATA, 'sources.json'), runs: join(DATA, 'runs.jsonl'), events: join(DATA, 'events'), snapshot: join(DATA, 'snapshot.json') };
+const P = { state: join(DATA, 'state.json'), sources: join(DATA, 'sources.json'), runs: join(DATA, 'runs.jsonl'), events: join(DATA, 'events'), snapshot: join(DATA, 'snapshot.json'), activity: join(DATA, 'activity.json') };
 const GH = 'https://github.com/';
 
 // ---------- allowlist ----------
@@ -316,10 +316,49 @@ export function build() {
   const snapshot = { schema: 1, now, from, last_full: state.last_full || '', agents, repos, events: ev, links: [...links.values()], coverage, cells };
   const text = JSON.stringify(snapshot);
   // The leak guard: the page data must carry none of these, whatever a source held.
-  const bad = text.match(/session_[A-Za-z0-9]{6,}|claude\.ai\/code|trig_[A-Za-z0-9]{6,}|env_[A-Za-z0-9]{10,}|sha256:[0-9a-f]{8,}|BEGIN [A-Z ]*KEY|[\w.+-]+@[\w-]+\.(?:com|org|net|ai|io|pt|uk)\b/);
+  const bad = text.match(/session_[A-Za-z0-9]{6,}|claude\.ai\/code|trig_[A-Za-z0-9]{6,}|env_[A-Za-z0-9]{10,}|sha256:[0-9a-f]{8,}|BEGIN [A-Z ]*KEY|[\w.+-]+@[\w-]+\.(?:com|org|net|ai|io|pt|uk)(?![\w.-])/);
   if (bad) throw new Error(`leak guard: the snapshot would carry "${bad[0].slice(0, 12)}…"; nothing written`);
   writeJson(P.snapshot, snapshot, false);
-  return { agents: A.size, events: events.length, links: links.size, cells: Object.keys(cells).length, repos: coverage.length };
+  const out = { agents: A.size, events: events.length, links: links.size, cells: Object.keys(cells).length, repos: coverage.length };
+  if (CONFIG.activity_export || process.env.OBSERVATORY_ACTIVITY === '1') out.activity = activity({ state, agents, cells, now });
+  return out;
+}
+
+// ---------- activity: the small file for admin pages ----------
+// data/activity.json, some tens of KB, for pages that show the factory's GitHub activity (a phone cannot load the
+// 1.5 MB snapshot). Fields are described in collector/ACTIVITY.md; bump SCHEMA when one changes meaning.
+export const ACTIVITY_SCHEMA = 'agent-activity/1';
+export function activity({ state, agents, cells, now }) {
+  const t = Date.parse(now), iso = (ms) => new Date(ms).toISOString().replace(/\.\d+Z$/, 'Z');
+  const d1 = iso(t - 864e5), d7 = iso(t - 7 * 864e5), d14 = iso(t - 14 * 864e5);
+  const log = loadEvents(d14).filter((e) => e.t <= now);
+  const runs = existsSync(P.runs) ? readFileSync(P.runs, 'utf8').trim().split('\n').filter(Boolean).map((l) => JSON.parse(l)) : [];
+  const last = runs[runs.length - 1] || {};
+  const window = (from) => { const w = log.filter((e) => e.t >= from); return { commits: w.length, agents: new Set(w.filter((e) => e.agent).map((e) => e.agent)).size, repositories: new Set(w.map((e) => e.repo)).size, commits_without_agent: w.filter((e) => !e.agent).length }; };
+  const link = (e) => `${GH}${e.repo}/commit/${e.sha}`;
+  const roll = (key) => {
+    const m = new Map();
+    for (const e of log) { const k = e[key]; if (!k) continue; if (!m.has(k)) m.set(k, { c1: 0, c7: 0, c14: 0, last: null }); const x = m.get(k); x.c14++; if (e.t >= d7) x.c7++; if (e.t >= d1) x.c1++; if (!x.last || e.t > x.last.t) x.last = e; }
+    return m;
+  };
+  const acct = new Map(agents.map((a) => [a.id, a.account || '']));
+  const byAgent = [...roll('agent')].filter(([, x]) => x.c7).sort((a, b) => b[1].c1 - a[1].c1 || b[1].c7 - a[1].c7).slice(0, CONFIG.activity_top || 40)
+    .map(([id, x]) => ({ agent: id, account: acct.get(id) || '', commits_24h: x.c1, commits_7d: x.c7, last: { time: x.last.t, repository: x.last.repo, title: x.last.title, url: link(x.last) } }));
+  const repoRoll = roll('repo');
+  const byRepo = [...repoRoll].filter(([, x]) => x.c7).sort((a, b) => b[1].c1 - a[1].c1 || b[1].c7 - a[1].c7).slice(0, CONFIG.activity_top || 40)
+    .map(([r, x]) => ({ repository: r, url: `${GH}${r}`, commits_24h: x.c1, commits_7d: x.c7, last: { time: x.last.t, agent: x.last.agent || '', title: x.last.title, url: link(x.last) } }));
+  // Stood still: active in the 7 days before the last 7, silent since (silence is not proof of inactivity).
+  const still = (m, n) => [...m].filter(([, x]) => !x.c7 && x.c14).sort((a, b) => b[1].last.t.localeCompare(a[1].last.t)).slice(0, n).map(([k, x]) => ({ name: k, last_time: x.last.t, last_url: link(x.last) }));
+  const doc = { schema: ACTIVITY_SCHEMA, generated_at: now, collected: { last_run: last.at || now, mode: last.mode || '', last_full: state.last_full || '' },
+    page: CONFIG.page_url, full_data: `${CONFIG.page_url}data/snapshot.json`, fields: `${CONFIG.page_url}data/ACTIVITY.md`,
+    totals: { agent_labels: agents.length, cells: Object.keys(cells).length, repositories: Object.keys(state.repos).length, organisations: CONFIG.orgs },
+    last_24h: window(d1), last_7d: window(d7), by_agent: byAgent, by_repository: byRepo,
+    stood_still: { agents: still(roll('agent'), 20), repositories: still(repoRoll, 20) } };
+  const text = JSON.stringify(doc);
+  if (/session_[A-Za-z0-9]{6,}|claude\.ai\/code|env_[A-Za-z0-9]{10,}|sha256:[0-9a-f]{8,}/.test(text)) throw new Error('leak guard: activity.json would carry an id; nothing written');
+  writeJson(P.activity, doc, false);
+  writeFileSync(join(DATA, 'ACTIVITY.md'), readFileSync(join(HERE, 'ACTIVITY.md'), 'utf8'));
+  return text.length;
 }
 
 // ---------- page ----------
@@ -329,7 +368,7 @@ export function page() {
   const css = readdirSync(src).filter((f) => f.endsWith('.css')).sort().map((f) => readFileSync(join(src, f), 'utf8')).join('\n');
   const code = ['app', 'galaxy', 'network', 'timeline', 'control', 'routes'].map((f) => readFileSync(join(src, `${f}.js`), 'utf8')).join('\n;\n') + ';init()';
   const loader = readFileSync(join(src, 'loader.js'), 'utf8').replace('/*CODE_HERE*/', () => code);
-  const html = readFileSync(join(src, 'page.html.tpl'), 'utf8').replace('STYLE_HERE', () => css).replace('LOADER_HERE', () => loader.replace(/<\/script/gi, '<\\/script'));
+  const html = readFileSync(join(src, 'page.html.tpl'), 'utf8').replace(/NAME_HERE/g, () => CONFIG.display_name || 'Agent Observatory').replace('STYLE_HERE', () => css).replace('LOADER_HERE', () => loader.replace(/<\/script/gi, '<\\/script'));
   if (/claude\.ai\/code|session_[A-Za-z0-9]{6,}/.test(html)) throw new Error('leak guard: the page would carry a session reference');
   mkdirSync(dirname(out), { recursive: true }); writeFileSync(out, html);
   return `${out.slice(ROOT.length + 1)}: ${html.length} bytes`;
