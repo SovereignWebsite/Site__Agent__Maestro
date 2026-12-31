@@ -60,7 +60,7 @@
     "wrong_session": "see role.md",
     "budget": "account B budget mode: no broadcasts"
   },
-  "licence": "gen 14, issued 9 Dec 2026; mover review of 31 Dec 2026 open: signed by cl-2.licence-to-operate (Dinis, 31 Dec 19:37:37 UTC, event d9330e20, point 4 'Who signs'), after a security agent of account C has read it",
+  "licence": "gen 14, issued again 31 Dec 2026 23:44 UTC after the mover review (Site__Agent__Licence-to-Operate ccae37d, SHA-256 91427e49...); copy in licence/gen14/licence.json; valid until the end of this session",
   "budget": {
     "owner": "Dinis Cruz (account B, cl-2)",
     "model": "read from get_session (no model names in pushed files)",
