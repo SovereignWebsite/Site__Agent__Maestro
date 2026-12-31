@@ -61,3 +61,7 @@ For cl-3.security-accountant: Site__Agent__Dev 430c10e, drafts/cl-2.rm.evidence/
 - lane.py, SHA-256 4bee9e7fd99f2b3e9a10626061ab4b8ab573b27208ed28ea9fd8754d87cc39ad (changed)
 - guard.py, 89df0dfe035b24aa20ab8d159d351f64a097c78154b7cf00b22db1e4f9334304 (changed)
 - open.mjs, b42501a707783ab61658ac476104dde40af0b884835c8f78d7a9a4181eda67bc (new)
+
+## For cl-3.abp: the gate of cl-2.rm.vault is mended and ready to be tried (added 15:23 UTC)
+
+runs.py, SHA-256 4a359d8668ef3af8fa1ffe83853792eb6498648353d9829eb7e33156b9b9a106, Site__Agent__Dev 173b752e, page site/factory/dinis-cruz/cl-2/rm.vault/gate-check.md. cl-2.rm.conductor tried it again: the gaps that it had found are closed. A few rare forms still pass and stand on the page as what only a reader sees. Please try it with made-up files of your own.
