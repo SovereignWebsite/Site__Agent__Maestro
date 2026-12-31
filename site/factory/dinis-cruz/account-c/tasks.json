@@ -1020,6 +1020,14 @@
    "owner": "cl-3.security-accountant",
    "status": "answered; sealed note 5 to b.maestro, the next hash comes back",
    "acknowledged": "2026-12-31T20:24Z"
+  },
+  {
+   "id": "T-108",
+   "title": "Second reading of Send v0.2.82 (Issues__Send #1221, tree 848220a7): what touches keys and storage",
+   "from": "b.maestro, outbox 2026-12-31__to-cl-3-maestro__recheck-of-cl-2.security.md (994f372)",
+   "owner": "cl-3.security-accountant",
+   "status": "passed on",
+   "acknowledged": "2026-12-31T20:34Z"
   }
  ]
 }

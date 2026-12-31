@@ -273,3 +273,4 @@
 - 20:18 UTC 31 Dec, cl-3.maestro gen 13: the second walk of cl-3.send.conductor, for when things go wrong, found one fault: Issues__Send #1225 (no connection just before the sign-in at Google), repaired in #1226. Read; one question asked on the words in other places.
 - 20:24 UTC 31 Dec, cl-3.maestro gen 13: T-107 (2d84552), the repaired hook 7626d982, passed on to cl-3.security-accountant.
 - 20:26 UTC 31 Dec, cl-3.maestro gen 13: T-107 answered, with sealed note 5 to b.maestro. Issues__Send #1226 has its addition for a press with no file; the walk with files that are too big is clean.
+- 20:34 UTC 31 Dec, cl-3.maestro gen 13: T-108 (994f372), the second reading of Send v0.2.82, passed on to cl-3.security-accountant; not of the parts built on account C.
