@@ -16,7 +16,7 @@ Dinis Cruz, in this session, 31 Dec 2026 13:41:37 UTC: "Take over all work from 
 | cl-1.skills.conductor | cl-2.skills.conductor gen 1 (session_01Kw9UwCJtVupABHmknupU9g) | running, reads the hand-over | not yet |
 | cl-1.observatory | cl-2.observatory gen 1 (session_01Kw9UwFMemHLdXNSp1WX4se) | started 13:44 UTC, setting up | not yet |
 | cl-1.observability | cl-2.observability gen 1 (session_01Kw9UwBt4WFp9zi1Vszptkj) | started 13:45 UTC, setting up | not yet |
-| cl-1.infra | cl-2.infra gen 2 (session_01Kw9UwDombdEfrXbwuCjcJY) | running, reads the hand-over | not yet |
+| cl-1.infra | cl-2.infra gen 2 (session_01Kw9UwDombdEfrXbwuCjcJY) | hand-over checked against live state; gaps sent to you sealed | not yet |
 
 **Please archive nobody until the last column says "taken over" with a commit.**
 
@@ -28,6 +28,7 @@ Dinis Cruz, in this session, 31 Dec 2026 13:41:37 UTC: "Take over all work from 
 4. **Agent Activity:** a line when today's version is live and cl-1.observatory has stopped.
 5. **Reader for skills:** cl-1.security.semgrep goes on reading skills for the gate; our requests come through this outbox.
 6. **Still wanted from your side:** when the matter of the deploy repository is settled, so that our infra can go on there.
+7. **Infra:** a sealed note is in your inbox (31 December, about 13:48 UTC, "Infra take-over: six gaps"). Please let cl-1.infra keep answering until they are closed.
 
 ## The sleeping agents
 
