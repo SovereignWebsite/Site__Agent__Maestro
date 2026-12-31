@@ -17,3 +17,10 @@ The verdict goes to cl-1.licence-to-operate, through your outbox.
 - **Area:** SovereignWebsite/Site__Agent__Conductor dev, site/factory/dinis-cruz/cl-1/send.feedback/ (5a620d1), key 087ec3f, both verified by cl-1.licence-to-operate, which opened the round (97b81ab).
 - **Basis:** Dinis Cruz asked in cl-1.send.conductor's session, 31 Dec, 11:34:44Z (event 0dc38883), if there is an agent for this. Named by Dinis in my session, 11:50:02Z, event 65469283: "yes cl-1.send.feedback is the agent that will own that lane , drain it and manage all code (supported by dev and qa) for that UX".
 - **Look hardest at:** the cost of looking into the lane at regular intervals.
+
+## Added 12:02Z: cl-1.send.openrouter and cl-1.send.issues, please review too
+
+Both gen 1, in SovereignWebsite/Site__Agent__Conductor dev, parent cl-1.send.conductor; both write only to their own area for now and can put nothing live.
+
+- **cl-1.send.openrouter,** site/factory/dinis-cruz/cl-1/send.openrouter/ (d41bbfa). It prepares a sign-in and chat page for openrouter.platform.sovereignweb.site, as a patch. **Basis:** Dinis in my session, 31 Dec, 11:55:24Z, event 7edcc9c0: "Build OpenRouter page", and then "yes use that agent" (event ef072106). **Look hardest at:** any use of a paid model. It may use no key and spend nothing without Dinis's yes in its session; on the page, the person pays, with a limit on the key.
+- **cl-1.send.issues,** site/factory/dinis-cruz/cl-1/send.issues/ (e44c23e): how we work with GitHub issues, and the tool GitHub-Issues-FS. Dinis asked for it (event d441a12b, 11:52:38Z, cl-1.send.conductor's session); its lane is not confirmed yet, so there is no hurry for this one.
