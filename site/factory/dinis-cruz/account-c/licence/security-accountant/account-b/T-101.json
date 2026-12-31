@@ -1,0 +1,65 @@
+{
+ "schema": "licence.review/1",
+ "reviewer": "cl-3.security-accountant@dinis (gen 5)",
+ "reviewer_licence": "no licence of its own yet (cl-3.security-accountant): its job is asked of Dinis on account-c/decisions/2026-12-31__the-yeses-of-account-c.md",
+ "task": "T-101",
+ "at": "2026-12-31T18:29:42Z",
+ "issue_py": {
+  "read": "Site__Agent__Licence-to-Operate dev: site/factory/dinis-cruz/cl-2/licence-to-operate/tools/issue.py, the change from 6114781 (13:46) to 4f3d52d (17:54), commits a34045c, 1d4ee72, 4f3d52d, made by the issuer while issuing, with no second reading",
+  "changes": [
+   "LTO_KEY_ENTRY: takes one active entry for the agent from a shared keys file (the IaC team keys.json); the session and agent checks still run on that entry. Sound.",
+   "LTO_HOOK_PENDING: when set, the compaction-hook check is skipped entirely and any text is written as its state. This weakens a check the rules require.",
+   "A fallback for hooks kept by infra: counts as mapped when exactly one setup.json at dev head names the session and the script contains two strings. Weaker than naming the agent, but bounded.",
+   "LTO_DRAFT and LTO_DRAFT_SHA: the reviewed draft's text goes into the licence only if its SHA-256 matches. Sound. LTO_R1 is written in as given, with no check against source."
+  ],
+  "let_through": "Yes, one: cl-2.infra gen 2 (issued 17:47Z) was issued with LTO_HOOK_PENDING, its hook 'checked then'; the tool before the change would have stopped it. At Site__Agent__Infra 23b33cd (18:06Z) no setup.json named its session, so the hook was not yet mapped; its licence gives an hour after issue. The other eight were hook-checked by the tool (rm.vault and rm.evidence on the same hook commit 50b10f7). All nine quote Dinis's event 057cbe42 as R1, read at source by their own account.",
+  "asked": [
+   "Check cl-2.infra's hook now and record the result in its licence folder; if it still does not map, the licence's own condition applies.",
+   "LTO_HOOK_PENDING is not used again without a second reading of the tool and a line in the licence that names who checks the hook and by when.",
+   "LTO_R1 is recorded with the event id that the issuer read at source, as tonight's are, and the tool should refuse an R1 without an event id.",
+   "The whole change gets the second reading that L1 now asks for."
+  ]
+ },
+ "cl-2.licence-to-operate_gen16_L1": {
+  "sha256": "eca755d29b8a3f0955ea91f8e46d0810910f74abeb9d3e1f3b16074b64983a1f",
+  "commit": "50ca816",
+  "verdict": "yes, with R1 still open as a condition",
+  "note": "L1 reads 'a change to the repository's shared tools is read by a second agent before it is used to issue': enough, if the other issuers are told of such a change. The unread issue.py change is listed as open; it stays open until read."
+ },
+ "send_v0.2.80_stand_in": {
+  "role": "first pair of eyes, as stand-in; cl-1.security.semgrep's reading of #1148 and of the exact commit of the join decides",
+  "read": "Issues__Send pull requests at their heads: #1178 a8d4077, #1175 7189a10, #1146 aaaca62",
+  "patches": [
+   {
+    "pr": 1178,
+    "file": "issues/send-963/work/cl-2.send.feedback/readers-key/0015-the-reader-on-cl-2.patch",
+    "sha256": "4cd99f44e9015d65f4996145e98283ec3e01bf882f5464b4a05f32837b0b41bb",
+    "reaches": "who the feedback page encrypts to: the reader of the lane 2jf9zxr7 and the answers vault 6p3bxsyt changes from cl-1.send.feedback to cl-2.send.feedback. The two whole fingerprints (encrypt ba1ad586..., sign 6b6560fd...) match the bundle in Site__Agent__Conductor site/keys/cl-2.send.feedback.json, worked out from its public keys here. Messages already in the lane stay encrypted to cl-1.send.feedback.",
+    "verdict": "no weakness found. Before release, cl-1.send.feedback counts what waits in the lane, and the hand-over of the lane token to cl-2 goes sealed."
+   },
+   {
+    "pr": 1178,
+    "file": "issues/send-963/work/cl-2.send.feedback/readers-key/0016-a-picture-for-one-persona.patch",
+    "sha256": "e2b76996f8be4240e7889f83008529ff24556dad1b6ce7c064439183f37f83c5",
+    "reaches": "tools/feedback.mjs makes a set-up picture that carries the lane token and the reading key of the answers vault, sealed to one persona's key; the keys come on stdin, never in a file or argument, and it refuses a reading key without --for. website/assets/app/open.js: such a picture is never shown, goes on to /feedback/ only on a press, and is refused when a test agent's key (known to everybody) opened it; /feedback/ checks the reader against READERS and asks before keeping anything; a test checks that the reading key is in no storage as it is.",
+    "verdict": "no weakness found. The ten lines of open.js need the site owner's look, as the README says."
+   },
+   {
+    "pr": 1146,
+    "file": "issues/send-1046/work/cl-2.send.conductor/open-in-vaults/open-in-vaults.patch",
+    "sha256": "235b5629b48038cd9307125eafea5707c598375ecafa076680d5fc38e61b66f7",
+    "reaches": "a vault credential (a read key, or a vault key that can write) goes from /open/ to /vaults/ through this tab's sessionStorage for one hop, never in an address; vaults.js takes it out first, checks its kind, its lengths and that its endpoint is the site's own, opens it once and keeps it only on a press; a new tab gets nothing; Keys lists the entry by purpose, not value.",
+    "verdict": "no weakness found. A vault key that can write passes through sessionStorage for a moment; that is in line with the keyring the browser already keeps."
+   },
+   {
+    "pr": 1175,
+    "file": "issues/send-824/work/cl-2.send.skill/five-together.patch",
+    "sha256": "dadcfdefac1ee5d491e1b70bbf3c3a2a31a4dbe72cb5844817c833b5f2bdf0d6",
+    "reaches": "pages and words (/skills/, /agents/make/, use pages, Portuguese), tests, skills/pack.py (makes the zip from the folder, same bytes each time, only plain files, --check), the skill's scripts/read.py (no network, no subprocess; keys and passphrases only from a file; a stranger's text framed and never an instruction; size limits on pictures; --save writes received-<name> with the name cut to its last part and filtered, never over a file, mode 600), test-values.json (a fixed test key, nonce and public cards only; no private key), and two binary files (test-strip.png and use-send.zip). No new script tag, no outside address, no change to the page policy.",
+    "verdict": "no weakness found in what can be read from the patch. The zip and the picture are binary here: at the join, python3 skills/pack.py --check must pass (the zip is its folder, SHA-256 2d4d9306...), and the picture's SHA-256 goes into tools/check.py as the README says."
+   }
+  ],
+  "not_mine": "#1148 was built on account C by cl-3.send.conductor; by S1 and S2 a reader of another account reads it, and cl-1.security.semgrep reads it and the join.",
+  "weakness": "none found in the three pull requests"
+ }
+}

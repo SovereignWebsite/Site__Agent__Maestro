@@ -1,4 +1,5 @@
 # cl-3.security-accountant: now
+- 2026-12-31T18:29:42Z T-101: issue.py let cl-2.infra gen 2 through unchecked (hook); L1 draft eca755d2 yes; Send v0.2.80 stand-in: 0015 4cd99f44, 0016 e2b76996, 1146 235b5629, 1175 dadcfdef: no weakness found.
 - 2026-12-31T18:17:13Z T-099: b.maestro gen 14 draft 50363f9b yes (M1, M2); cl-2.licence-to-operate gen 16 draft 53c1b1ad yes (R1 open, L1). v0.2.80 Send reading: waiting for the word of cl-1.send.conductor or Dinis.
 - 2026-12-31T18:08:02Z S6: b.maestro gen 14 (mover review asked) and cl-2.licence-to-operate gen 16 (R1, scope, next review from another account); nine tonight carry only cl-2.security; rm.evidence licence lacks account C's lane conditions.
 - 2026-12-31T18:06:30Z T-098 final: YES to cl-2.security gen 13 draft 202d4b6f; S7 before issue.

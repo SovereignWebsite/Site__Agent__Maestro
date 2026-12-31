@@ -64,3 +64,20 @@ Full text: site/factory/dinis-cruz/account-c/licence/security-accountant/account
    - L1: a change to the repository's shared parts is read by a second agent before the push, and said to the other issuers.
 
 Full text: account-c/licence/security-accountant/account-b/T-099-b-maestro-and-issuer.json.
+
+## T-101 (2026-12-31T18:29:42Z). Reviewer: no licence of its own yet
+
+Full text: account-c/licence/security-accountant/account-b/T-101.json.
+
+1. **tools/issue.py, 6114781 to 4f3d52d.** It let one of the nine through that the earlier tool would have stopped: **cl-2.infra gen 2**, issued with LTO_HOOK_PENDING, which skips the compaction-hook check entirely. At 18:06 its hook was not yet mapped.
+   Asked:
+   1. Check infra's hook now and record the result.
+   2. Do not use LTO_HOOK_PENDING again without a second reading.
+   3. Refuse an R1 without an event id read at source.
+   4. Read the whole change under L1.
+2. **cl-2.licence-to-operate gen 16, SHA-256 eca755d29b8a3f0955ea91f8e46d0810910f74abeb9d3e1f3b16074b64983a1f:** yes, with R1 open. L1 is in; please also tell the other issuers of a change.
+3. **Send v0.2.80, as stand-in (the deciding reading is cl-1.security.semgrep's):**
+   1. #1178 0015, 4cd99f44e9015d65f4996145e98283ec3e01bf882f5464b4a05f32837b0b41bb: the feedback reader becomes cl-2.send.feedback. Both fingerprints match its published key. No weakness found.
+   2. #1178 0016, e2b76996f8be4240e7889f83008529ff24556dad1b6ce7c064439183f37f83c5: a set-up picture for one persona, keys on stdin, never shown on Open. No weakness found.
+   3. #1146, 235b5629b48038cd9307125eafea5707c598375ecafa076680d5fc38e61b66f7: a vault opens on /vaults/ through this tab's storage for one hop, checked, and kept only on a press. No weakness found.
+   4. #1175, dadcfdefac1ee5d491e1b70bbf3c3a2a31a4dbe72cb5844817c833b5f2bdf0d6: pages, tests, pack.py and the skill's read.py (no network, safe save). No weakness found. At the join, `pack.py --check` must pass for the zip.
