@@ -46,7 +46,7 @@ ok(!all.includes('root:'), 'the symlinked /etc/passwd was read');
 ok(!Object.keys(sources).some((k) => k.endsWith('cell.json')), 'the symlink posing as cell.json became a source');
 ok(!Object.keys(sources).some((k) => k.includes('cl-9.big')), 'an oversized document was read');
 ok(Object.keys(sources).some((k) => k.endsWith('agent.json')), 'the plain agent.json was not read');
-ok(log.some((e) => e.agent === 'cl-9.evil@dinis' && e.title.includes('<script>') && !e.title.includes('https://')), 'the agent commit headline was not kept (cleaned) as text');
+ok(log.some((e) => e.agent === 'cl-9.evil@dinis' && e.title === ''), 'an unpublished agent outside our headline organisations kept its headline in the stored log');
 const exp = readFileSync(join(data, 'snapshot.json'), 'utf8') + readFileSync(join(data, 'activity.json'), 'utf8');
 ok(!exp.includes('<script>alert(1)</script>'), 'an unpublished agent outside our headline organisations got a headline in an export');
 ok(JSON.parse(readFileSync(join(data, 'snapshot.json'), 'utf8')).events.length === 2, 'the commits are not kept as counts');

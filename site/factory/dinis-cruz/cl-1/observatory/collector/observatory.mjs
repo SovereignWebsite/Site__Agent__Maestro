@@ -213,6 +213,31 @@ export function exportable(log, published) {
       const quote = agent && published && published.has(agent) && orgs.has(e.repo.split('/')[0]);
       return { ...e, agent, title: quote ? e.title : '' }; });
 }
+// The stored log, sources and state are served too, so they follow the same rules as the exports: a new commit keeps
+// its headline in the log only where exportable() would show it, and what removed.json lists leaves the stored files.
+const publishedIn = (sources) => new Set(Object.values(sources).filter((d) => d.kind === 'key' && d.status === 'active').map((d) => d.id));
+export function scrubLog(drop = new Set()) {
+  let lines = 0;
+  for (const f of existsSync(P.events) ? readdirSync(P.events).filter((x) => /^\d{4}-\d{2}\.jsonl$/.test(x)) : []) {
+    const path = join(P.events, f), was = readFileSync(path, 'utf8');
+    const now = was.split('\n').flatMap((l) => {
+      if (!l) return [l];
+      const e = JSON.parse(l);
+      if (drop.has(e.repo) || REMOVED.repositories.has(e.repo) || REMOVED.commits.has(`${e.repo}@${e.sha}`)) { lines++; return []; }
+      if (e.agent && REMOVED.labels.has(e.agent)) { lines++; return [JSON.stringify({ ...e, agent: null, title: '' })]; }
+      return [l];
+    }).join('\n');
+    if (now !== was) writeFileSync(path, now);
+  }
+  return lines;
+}
+function scrubSources(sources) {
+  for (const [k, d] of Object.entries(sources)) {
+    if (REMOVED.repositories.has(k.slice(0, k.indexOf(':'))) || REMOVED.labels.has(d.id)) { delete sources[k]; continue; }
+    for (const f of ['parent', 'lead', 'by']) if (d[f] && REMOVED.labels.has(d[f])) d[f] = null;
+    if (d.members) d.members = d.members.filter((m) => !REMOVED.labels.has(m));
+  }
+}
 
 // ---------- run ----------
 export async function run(opts) {
@@ -222,7 +247,7 @@ export async function run(opts) {
   let listed = [];
   if (opts.reposFile) listed = JSON.parse(readFileSync(opts.reposFile, 'utf8'));
   else for (const org of CONFIG.orgs) listed.push(...await listRepos(org));
-  listed = listed.filter((r) => !CONFIG.exclude_repos.includes(r.repo));
+  listed = listed.filter((r) => !CONFIG.exclude_repos.includes(r.repo) && !REMOVED.repositories.has(r.repo));
   if (opts.only?.length) listed = listed.filter((r) => opts.only.includes(r.repo));
   listed = listed.map((r) => ({ ...r, key: r.repo }));
   const names = new Set(listed.map((r) => r.key));
@@ -262,9 +287,17 @@ export async function run(opts) {
     state.repos[x.repo] = { branch: r.branch, head: x.head, head_time: x.headTime, pushed_at: r.pushed_at };
   }
   // Repositories no longer listed (deleted, made private or archived): forget their head and sources.
-  const gone = Object.keys(state.repos).filter((k) => !names.has(k) && !opts.only?.length && !opts.reposFile);
+  const gone = Object.keys(state.repos).filter((k) => REMOVED.repositories.has(k) || (!names.has(k) && !opts.only?.length && !opts.reposFile));
   for (const k of gone) { delete state.repos[k]; for (const s of Object.keys(sources)) if (s.startsWith(`${k}:`)) delete sources[s]; }
-  for (const c of added) appendFileSync((mkdirSync(P.events, { recursive: true }), monthFile(c.t)), JSON.stringify(c) + '\n');
+  scrubSources(sources);
+  // A repository in the log that is no longer listed: archived ones stay public and keep their lines; one that GitHub
+  // no longer shows as public (made private or deleted) leaves the log. Any other error keeps it until the next run.
+  const hidden = new Set();
+  if (!opts.only?.length && !opts.reposFile) for (const k of new Set(loadEvents().map((e) => e.repo))) if (!names.has(k)) {
+    try { if ((await api(`repos/${k}`)).private) hidden.add(k); } catch (e) { if (/HTTP 404/.test(e.message)) hidden.add(k); }
+  }
+  scrubLog(hidden);
+  for (const c of exportable(added, publishedIn(sources))) appendFileSync((mkdirSync(P.events, { recursive: true }), monthFile(c.t)), JSON.stringify(c) + '\n');
   state.schema = 1; state.last_run = startedAt; if (full) state.last_full = startedAt;
   state.orgs = CONFIG.orgs;
   writeJson(P.state, sortKeys(state));
