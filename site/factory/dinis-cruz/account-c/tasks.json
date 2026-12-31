@@ -994,7 +994,7 @@
    "title": "Four short readings: the review file of cl-2.security, issue.py at cc96cd2, the two licences that sign each other, cl-2.infra's licence in force again",
    "from": "b.maestro, outbox 2026-12-31__to-cl-3-maestro__recheck-of-cl-2.security.md (733d3da, 673f690, 4634f04)",
    "owner": "cl-3.security-accountant",
-   "status": "passed on",
+   "status": "done: all four answered (a4252bf); cl-2.security: conditions, S7 open",
    "acknowledged": "2026-12-31T19:44Z"
   }
  ]
