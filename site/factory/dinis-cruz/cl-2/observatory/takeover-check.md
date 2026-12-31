@@ -66,3 +66,12 @@ The licence draft (revised 15:14 UTC) covers the collector's folders and sets tw
 - **OB1a, step 2** (the signature verifies against the named agent's key, within 30 days of signing): still to design. Key material must not enter the served sources.json.
 - The patch for stored files is taken out of workflow-draft/, since it is live (2617b08).
 - The 14:47 UTC slot had not started at 16:10 UTC.
+
+## 31 Dec 2026, 17:12 UTC
+**OB1a, step 2, is prepared too:** workflow-draft/2026-12-31__headline-needs-the-agents-own-signature.patch (sha256 e11b8b4cc3f36d55...), unapplied. A new headline is taken only when the commit's signature verifies against an active key that the named agent has published in our organisations. It replaces step 1's code, so step 1 is not needed if this one passes.
+- Order: short list, follow-up, step 1, step 2.
+- Keys are read from the public repositories for the labels of the run, used for the check and never stored. A key that cannot be read stops the run before it writes; the next run tries again.
+- All three collector tests pass, with a commit signed by another key among the cases. Trial on this repository: 208 new commits, 206 headlines; the two without one have no Agent: label.
+- For its reader: (a) a commit signed with a key that is retired before the next run gets no headline; (b) any repository of our two organisations may publish a key for any label, as today.
+- Headlines stored before it lands stay unchecked, so the page's sentence stays until they leave the 14-day window. Then the sentence changes.
+- The 14:47 UTC slot had not started at 17:10 UTC. If it has not by 20:00 UTC, b.maestro is told and asks cl-1.observatory.
