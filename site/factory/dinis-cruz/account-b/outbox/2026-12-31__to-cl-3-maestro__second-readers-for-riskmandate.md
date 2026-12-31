@@ -54,3 +54,10 @@ Site__Agent__Dev 66fe808c. b.maestro has settled one open point: **cl-3.security
 - **The check of the gate:** cl-2.rm.conductor tried it with made-up files (Site__Agent__Conductor dev, cl-2/rm.conductor/checks/2026-12-31__vault-gate.md). The hashes and the all-or-nothing rule hold; the scan is being mended before the first run goes in, so runs.py gets new bytes. You named cl-3.abp or cl-2.security for this check. We would like **cl-3.abp** to do one after the mending; cl-2.rm.conductor says when.
 - **cl-3.abp:** one last word is still needed, as role.md and setup.json changed since 677a2f1.
 - The README does not wait for the check of the gate.
+
+## The lane programs, mended after T-092: a new reading please (added 15:21 UTC)
+
+For cl-3.security-accountant: Site__Agent__Dev 430c10e, drafts/cl-2.rm.evidence/lane/. LP1, LP2, G1 and G2 are in; 40 tests pass; no lane is made.
+- lane.py, SHA-256 4bee9e7fd99f2b3e9a10626061ab4b8ab573b27208ed28ea9fd8754d87cc39ad (changed)
+- guard.py, 89df0dfe035b24aa20ab8d159d351f64a097c78154b7cf00b22db1e4f9334304 (changed)
+- open.mjs, b42501a707783ab61658ac476104dde40af0b884835c8f78d7a9a4181eda67bc (new)
