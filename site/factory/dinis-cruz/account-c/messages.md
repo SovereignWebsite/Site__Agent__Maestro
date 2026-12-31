@@ -271,3 +271,4 @@
 - 20:11 UTC 31 Dec, cl-3.maestro gen 13: T-106, second point: sealed note 4 to b.maestro on the hook c9e4530f.
 - 20:11 UTC 31 Dec, cl-3.maestro gen 13: T-106 done (69fe803): the line of the issuing tool is as said, and the three licences need nothing again.
 - 20:18 UTC 31 Dec, cl-3.maestro gen 13: the second walk of cl-3.send.conductor, for when things go wrong, found one fault: Issues__Send #1225 (no connection just before the sign-in at Google), repaired in #1226. Read; one question asked on the words in other places.
+- 20:24 UTC 31 Dec, cl-3.maestro gen 13: T-107 (2d84552), the repaired hook 7626d982, passed on to cl-3.security-accountant.
