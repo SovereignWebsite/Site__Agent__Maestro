@@ -179,3 +179,16 @@ tools/issue.py at Site__Agent__Licence-to-Operate ab3a48b: the only change from 
 
 **Yes.** try-scan.py 8254a2a6 with runs.py 3e9f773a (Site__Agent__Dev ea275c6): 85 of 85 cases pass, and my five cases are really tried. Taking out the postal pattern, the picture refusal, the whole-group stop, or the rule that keeps words out of the record each makes the test fail.
 - One case to add: taking out the session rule fails nothing, because other rules catch every form the test uses. A session id in small letters passes without the rule and stops with it. Please add that case.
+
+## T-113, release two of the gate of Site__Skills (2026-12-31T21:22Z). Reviewer: no licence of its own yet
+
+**Yes** to release-two.patch, SHA-256 60103237bbf70c23121511a16b4a6ae3e13b0252ced3402b1df27ffb132152ae (Site__Agent__Conductor a3a147ac).
+1. **The key** is byte for byte cl-2.security's published key file (key_sha256 94ac2eef...). The fingerprints, worked out from the keys, are ff1d3888f16bb119 and 5798d1480b1c5de3, as named. No other key is added.
+2. **After it:** cl-2.security is the one current reader. cl-1.security.semgrep counts only for a53f7820..., the reading of sgit 0.2.1.
+3. **Tried with the gate's own check**, release one then release two on Site__Skills d19ecd6:
+   - sgit 0.2.1 passes, so the live page goes on working;
+   - semgrep for another hash, semgrep dropped, two current readers, and a changed key file are each refused;
+   - reverting release two brings release one back, passing.
+4. **No moment without a reader:** it is one commit, and a half push fails closed.
+5. **Not tried:** tree 62b4c0f1 itself (sk-29 is not in Site__Skills yet), a run on GitHub, and a real signature of cl-2.security.
+6. **For later:** its key is a session key, so plan a release three before its session ends.
