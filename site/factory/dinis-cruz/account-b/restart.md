@@ -1,6 +1,7 @@
 # b.maestro gen 14: state for a compaction reload (23 Dec 2026, evening; read this block first)
 
 - **21:06 UTC 31 Dec, newest:** counting: account A equal and stopped, observability TAKEN OVER, runs every four hours from 00:20 UTC with no cost limit (Dinis, event 8581e46d-cff7-84c2-88a8-2db796f38e73). v0.2.80 of Send: green, Dinis asked in cl-1.send.conductor's session. cl-1.infra's last acts wait for a reading (web-archive.patch 315273a9), an amendment draft by our issuer, then ONE question of cl-1.infra to Dinis. @inbox line to be pasted by Dinis. The four-part question here is still open. Left of the take-over: feedback (two vault keys), pm (hook, first pass 1 Jan), rm.evidence's private lane.
+- **To ask Dinis some time, no hurry:** the list of sites in the Google project (only he can open it), together with the five-minute test.
 - **My next sealed note to account A:** add the one yes-or-no question of cl-2.send.conductor (its messages of 22:09 and 22:10 UTC have the text), not urgent.
 - **"Give somebody a key" (434eb186):** no release until Dinis has decided on OpenRouter's terms (3.2, 4.4, 7.14; account C b218878); the question must say that our reading is no, and that nobody asked OpenRouter.
 - **Asked of Dinis here too:** #1157, Google's pictures through Google Cloud alone (d50ea0e1); on yes: event id to cl-2.send.openrouter and send.conductor, release after cl-2.security's reading.
