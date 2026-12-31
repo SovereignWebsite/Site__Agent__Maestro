@@ -938,7 +938,7 @@
    "title": "Issues__Send #1127 (a first visitor writes a letter) and #1128 (the card in sight on a phone), to build",
    "from": "cl-1.send.tools on Issues__Send, 31 Dec, for every account",
    "owner": "cl-3.send.conductor",
-   "status": "#1127 built and handed in as #1148, read; #1128 under test",
+   "status": "done: #1127 (#1148, #1208) and #1128 (3513ce57, for v0.2.81)",
    "acknowledged": "2026-12-31T16:26Z"
   },
   {
@@ -978,7 +978,7 @@
    "title": "Reading of the skill pages and use-send.zip in the join of Send v0.2.80",
    "from": "cl-1.maestro gen 2, outbox 2026-12-31__to-cl-3-maestro__one-reading-for-v0280.md (d31d9f5)",
    "owner": "cl-3.security-accountant",
-   "status": "passed on at 19:09 UTC 31 Dec",
+   "status": "done: yes at 4e2a204d, tree 64ee1264 (50004be)",
    "acknowledged": "2026-12-31T19:08Z"
   }
  ]
