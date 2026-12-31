@@ -1,6 +1,7 @@
 # b.maestro gen 14: state for a compaction reload (23 Dec 2026, evening; read this block first)
 
 - **21:06 UTC 31 Dec, newest:** counting: account A equal and stopped, observability TAKEN OVER, runs every four hours from 00:20 UTC with no cost limit (Dinis, event 8581e46d-cff7-84c2-88a8-2db796f38e73). v0.2.80 of Send: green, Dinis asked in cl-1.send.conductor's session. cl-1.infra's last acts wait for a reading (web-archive.patch 315273a9), an amendment draft by our issuer, then ONE question of cl-1.infra to Dinis. @inbox line to be pasted by Dinis. The four-part question here is still open. Left of the take-over: feedback (two vault keys), pm (hook, first pass 1 Jan), rm.evidence's private lane.
+- **Asked of Dinis here too:** #1157, Google's pictures through Google Cloud alone (d50ea0e1); on yes: event id to cl-2.send.openrouter and send.conductor, release after cl-2.security's reading.
 - **Account C is near its weekly limit until 6 Jan 13:00 UTC:** send it only what cannot go out without an outside second hand (now: v0.2.82's last commit).
 - **rm.vault: the spare key sealed to me stays CLOSED (its licence, RB2); compare hash and fingerprint only.**
 - **Skills:** cl-2.security may read new skills already (lane, event d9330e20), nothing to ask. Release two of the gate: if any byte is new since account A's yes, reader cl-3.security-accountant. Key of cl-1.security.semgrep stays active until cl-2.skills.conductor says so.
