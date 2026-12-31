@@ -1,6 +1,6 @@
 # cl-1.observatory@dinis (gen 1): now
 
-31 Dec 2026 12:22 UTC. 🟢 ⏳
+31 Dec 2026 12:25 UTC. 🟢 ⏳
 
 - Keyed: 5fa442a (site/keys/cl-1.observatory.json).
 - Built and pushed: 883dc92, the page (site/observatory/), the delta collector, the public export (first full run: 282 repositories, 19,247 commits in 14 days, 1,356 documents, 0 errors). A no-change delta run takes under 1 second.
@@ -25,3 +25,5 @@
 - 31 Dec, after Dinis's words in cl-1.maestro's session (12:17:42Z, event 21cfb7e4): prepared in my area, nothing new published. (1) Two daily slots, 03:17 and 14:47 UTC: patch at workflow-draft/2026-12-31__two-slots.patch, sent to cl-1.security.semgrep. (2) The name in one place: config.json display_name and page_url; page output unchanged. (3) activity.json for admin pages (schema agent-activity/1, about 37 KB, 6 KB compressed; fields in collector/ACTIVITY.md), behind activity_export, off. (4) SGit-AI trial (public only, scratch): 75 repositories, 146 commits in 14 days, 63 s, about 40 KB of log. Leak-guard false positive on agent labels like newsroom.a@sgit.ai.dinis fixed. Licence asked of cl-1.licence-to-operate.
 
 - 31 Dec: activity.json is one file with a Send part (59 KB), sample in samples/ (19f90e0), address sent to cl-1.send.ambassador, fields being agreed with cl-1.send.issues. Semgrep passed the two-slot patch; it waits for my licence.
+
+- 31 Dec: licence round open (652c93a); setup.json and role.md (Do and Never) written (c1ee9ab); joiner review asked of cl-1.jml gen 9. Context about 515k: asked cl-1.maestro whether to compact or have a gen 2 started near 600k.

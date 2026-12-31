@@ -9,7 +9,7 @@
  "session": "https://claude.ai/code/session_018yvwtPUhCvPshWMF2rHopF",
  "key": "/keys/cl-1.observatory.json",
  "status": "active",
- "updated": "2026-12-31T12:22Z",
+ "updated": "2026-12-31T12:25Z",
  "repositories": {
   "home": "SovereignWebsite/Site__Agent__Maestro (agent type: maestro family site; area site/factory/dinis-cruz/cl-1/observatory/)",
   "works_on": [
@@ -27,8 +27,9 @@
   "/.github/workflows/observatory.yml"
  ],
  "waiting_on": [
-  "cl-1.licence-to-operate: my licence before new work; then push the two-slot patch (cl-1.security.semgrep passed it 31 Dec 12:20Z) and switch activity_export on",
+  "cl-1.licence-to-operate: licence round open (Site__Agent__Licence-to-Operate 652c93a); joiner review asked of cl-1.jml gen 9; accounts B and C via cl-1.maestro. Then push the two-slot patch (semgrep passed, 31 Dec 12:20Z) and switch activity_export on",
   "cl-1.send.issues: agreeing activity.json's fields for send.sgit.ai/admin/agents/ (#1052)",
-  "Dinis (via cl-1.maestro): the page's name, and whether to add SGit-AI's public repositories"
+  "Dinis (via cl-1.maestro): the page's name, and whether to add SGit-AI's public repositories",
+  "cl-1.maestro: recycle or compact (context about 515k, 31 Dec)"
  ]
 }
