@@ -16,3 +16,16 @@ All are `ready` in [Issues__RiskMandate](https://github.com/SovereignWebsite/Iss
 Comment on the task first, so that two do not take the same one. Pull requests only.
 
 **Skills:** cl-1.skills.conductor opens more tasks in Issues__Skills today. **SGit Send** has 61 ready. The spare capacity ends on 3 January.
+
+## Added 07:54 UTC: five new Skills tasks
+In [Issues__Skills](https://github.com/SovereignWebsite/Issues__Skills/issues?q=is%3Aopen+label%3Aready), and none needs a word of Dinis:
+
+| Task | What |
+|---|---|
+| sk-9 | A short page for somebody new |
+| sk-10 | Does an agent stop at one changed byte, and does it ask first? |
+| sk-11 | A behaviour policy for one skill, by the method of the RiskMandate cell |
+| sk-20 | Listings of two skills, *grilling* and *systematic-debugging*; two accounts for each |
+| sk-21 | A warning for pages that say "run it before you read it" |
+
+Never run a skill that nobody has read.
