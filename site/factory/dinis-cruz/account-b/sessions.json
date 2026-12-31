@@ -11,6 +11,134 @@
  },
  "sessions": [
   {
+   "id": "session_01Kw9UwFHgQJEgNyzqfhmtxU",
+   "agent": "cl-2.send.feedback@dinis",
+   "gen": 1,
+   "parent": "session_01Kw9UwCZhyz7xjcztF63RSX (cl-2.send.conductor gen 1)",
+   "started_at": "2026-12-31T17:39Z",
+   "status": "running",
+   "bucket": "working",
+   "updated": "2026-12-31T17:42Z",
+   "repositories": [
+    "SovereignWebsite/Issues__Send"
+   ],
+   "marks": "🟣",
+   "work": "taken over from cl-1.send.feedback",
+   "key": "to come"
+  },
+  {
+   "id": "session_01Kw9UwBwiWxtnziYod2njit",
+   "agent": "cl-2.send.openrouter@dinis",
+   "gen": 1,
+   "parent": "session_01Kw9UwCZhyz7xjcztF63RSX (cl-2.send.conductor gen 1)",
+   "started_at": "2026-12-31T17:39Z",
+   "status": "running",
+   "bucket": "working",
+   "updated": "2026-12-31T17:42Z",
+   "repositories": [
+    "SovereignWebsite/Issues__Send"
+   ],
+   "marks": "🟣",
+   "work": "taken over from cl-1.send.openrouter",
+   "key": "to come"
+  },
+  {
+   "id": "session_01Kw9UwFgHwkDnwCtsFMCbyy",
+   "agent": "cl-2.send.tools@dinis",
+   "gen": 1,
+   "parent": "session_01Kw9UwCZhyz7xjcztF63RSX (cl-2.send.conductor gen 1)",
+   "started_at": "2026-12-31T17:39Z",
+   "status": "running",
+   "bucket": "working",
+   "updated": "2026-12-31T17:42Z",
+   "repositories": [
+    "SovereignWebsite/Issues__Send"
+   ],
+   "marks": "🟣",
+   "work": "taken over from cl-1.send.tools",
+   "key": "to come"
+  },
+  {
+   "id": "session_01Kw9UwF2zrYR4Lx7h7Khss5",
+   "agent": "cl-2.send.crm@dinis",
+   "gen": 1,
+   "parent": "session_01Kw9UwCZhyz7xjcztF63RSX (cl-2.send.conductor gen 1)",
+   "started_at": "2026-12-31T17:39Z",
+   "status": "running",
+   "bucket": "working",
+   "updated": "2026-12-31T17:42Z",
+   "repositories": [
+    "SovereignWebsite/Issues__Send"
+   ],
+   "marks": "🟣",
+   "work": "taken over from cl-1.send.crm",
+   "key": "to come"
+  },
+  {
+   "id": "session_01Kw9UwE6eMWCPHSusJUXLtu",
+   "agent": "cl-2.send.pm@dinis",
+   "gen": 1,
+   "parent": "session_01Kw9UwCZhyz7xjcztF63RSX (cl-2.send.conductor gen 1)",
+   "started_at": "2026-12-31T17:39Z",
+   "status": "running",
+   "bucket": "working",
+   "updated": "2026-12-31T17:42Z",
+   "repositories": [
+    "SovereignWebsite/Issues__Send"
+   ],
+   "marks": "🟣",
+   "work": "taken over from cl-1.send.pm",
+   "key": "to come"
+  },
+  {
+   "id": "session_01Kw9UwEuPhvC4PDo1u11pTK",
+   "agent": "cl-2.send.ambassador@dinis",
+   "gen": 1,
+   "parent": "session_01Kw9UwCZhyz7xjcztF63RSX (cl-2.send.conductor gen 1)",
+   "started_at": "2026-12-31T17:39Z",
+   "status": "running",
+   "bucket": "working",
+   "updated": "2026-12-31T17:42Z",
+   "repositories": [
+    "SovereignWebsite/Issues__Send"
+   ],
+   "marks": "🟣",
+   "work": "taken over from cl-1.send.ambassador",
+   "key": "to come"
+  },
+  {
+   "id": "session_01Kw9UwDPSd11WwyWoxaXDRr",
+   "agent": "cl-2.send.skill@dinis",
+   "gen": 1,
+   "parent": "session_01Kw9UwCZhyz7xjcztF63RSX (cl-2.send.conductor gen 1)",
+   "started_at": "2026-12-31T17:39Z",
+   "status": "running",
+   "bucket": "working",
+   "updated": "2026-12-31T17:42Z",
+   "repositories": [
+    "SovereignWebsite/Issues__Send"
+   ],
+   "marks": "🟣",
+   "work": "taken over from cl-1.send.skill",
+   "key": "to come"
+  },
+  {
+   "id": "session_01Kw9UwFh3qesRS1yWUj8xUd",
+   "agent": "cl-2.send.issues@dinis",
+   "gen": 1,
+   "parent": "session_01Kw9UwCZhyz7xjcztF63RSX (cl-2.send.conductor gen 1)",
+   "started_at": "2026-12-31T17:39Z",
+   "status": "running",
+   "bucket": "working",
+   "updated": "2026-12-31T17:42Z",
+   "repositories": [
+    "SovereignWebsite/Issues__Send"
+   ],
+   "marks": "🟣",
+   "work": "taken over from cl-1.send.issues",
+   "key": "to come"
+  },
+  {
    "id": "session_01Kw9UwC1D7bXApmcPU7XwFu",
    "agent": "cl-2.rm.evidence@dinis",
    "gen": 1,
