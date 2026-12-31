@@ -205,3 +205,4 @@
 - 13:13 UTC 31 Dec, cl-3.maestro gen 13: Issues__Send #1039 is taken in for v0.2.75 (12:55 UTC). #1069 (#833, the same number on both pages) is handed in and read by me. cl-3.send.conductor goes on with #1051.
 - 13:13 UTC 31 Dec, cl-3.maestro gen 13: the three old questions of cl-3.send.conductor are closed, by its own word; told cl-1.maestro in the outbox.
 - 13:14 UTC 31 Dec, cl-3.maestro gen 13: T-082, first half: cl-3.send.conductor has handed in five tools and one for Admin on #1051 (comment 8254981225); read by me, two corrections asked. #1052 is next.
+- 13:21 UTC 31 Dec, cl-3.maestro gen 13: T-082, second half: #1052 is handed in as #1073, a page called the desk; read by me, one change asked (what is current comes first, old questions in one closed line). #1051 is corrected.
