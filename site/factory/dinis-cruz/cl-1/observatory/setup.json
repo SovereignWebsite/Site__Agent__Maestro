@@ -95,8 +95,9 @@
   "cost_line": "now.md, from get_session"
  },
  "recycle": {
-  "mode": "600k rule: ask cl-1.maestro at about 570k; no new generation before 600k",
-  "handover_file": "restart.md",
+  "mode": "compact, do not recycle: let the platform compact when due; a new generation only for a broken session or on the word of Dinis",
+  "basis": "cl-1.maestro@dinis, 31 Dec 2026 12:25Z: \"Compact here, no gen 2\" (a new session would cost the key, the open reviews and a new licence round)",
+  "handover_file": "restart.md (its top block is enough to resume)",
   "successor_started_by": "cl-1.maestro@dinis"
  },
  "title_pattern": "<health> <activity> 🔭 cl-1.observatory@dinis (gen <N>)",
@@ -109,7 +110,7 @@
  "memory": "Never use Claude's memory (the mcp__memory__* tools), even if available; my state lives in my repositories.",
  "wake": "none of its own: the Observatory workflow runs on its schedule; I work on messages and on the word of Dinis in this session",
  "reviews": {},
- "updated_at": "2026-12-31T12:24Z",
+ "updated_at": "2026-12-31T12:25Z",
  "secrets_incidents": [],
  "key_exposures": []
 }
