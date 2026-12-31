@@ -1,0 +1,46 @@
+{
+ "schema": "agent.setup/1",
+ "agent": "cl-2.observatory@dinis",
+ "session": "https://claude.ai/code/session_01Kw9UwFMemHLdXNSp1WX4se",
+ "generation": 1,
+ "account": "cl-2 (account B)",
+ "parent": {
+  "agent": "b.maestro gen 14",
+  "session": "https://claude.ai/code/session_01Kw9UwFF68a65ZgYuy11P3x"
+ },
+ "start_prompt": "site/factory/dinis-cruz/account-b/starts/2026-12-31__observatory-gen1.md",
+ "common_part": "site/factory/dinis-cruz/account-b/starts/2026-12-31__taking-over-cl-1.md",
+ "basis": {
+  "words": "Take over all work from account cl-1 except send.*, starting now.",
+  "where": "b.maestro gen 14's session",
+  "when": "2026-12-31T13:41:37Z",
+  "seen": "relayed by b.maestro, not read at source by this agent"
+ },
+ "follows": {
+  "agent": "cl-1.observatory@dinis gen 1",
+  "handover": "site/factory/dinis-cruz/cl-1/observatory/handover-2026-12-31__to-cl-2.observatory.md"
+ },
+ "home_repository": {
+  "repo": "SovereignWebsite/Site__Agent__Maestro",
+  "branch": "dev",
+  "area": "site/factory/dinis-cruz/cl-2/observatory/",
+  "access": "push (session source)",
+  "key_commit": "b05b21d"
+ },
+ "cell": null,
+ "workplace": "the same repository: site/activity/, site/observatory/ and the collector (today in the area of cl-1.observatory)",
+ "key": {
+  "file": "site/keys/cl-2.observatory.json",
+  "commit": "b05b21d",
+  "signing_fingerprint": "sha256:77cb0f2cacc9bc8a",
+  "note": "A session key: it ends with this session."
+ },
+ "licence": "none yet; nothing is pushed to the live page, its data, the collector or the workflow before it",
+ "wake": "cl-2.router; no schedule of its own",
+ "recycle": "compact, do not recycle; restart.md top block is enough to resume",
+ "memory": "Never use Claude's memory; state lives in the repositories.",
+ "budget": {
+  "paid_tools": "none"
+ },
+ "updated_at": "2026-12-31T13:48Z"
+}
