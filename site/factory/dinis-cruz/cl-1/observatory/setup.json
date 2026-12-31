@@ -123,9 +123,9 @@
  "title_pattern": "<health> <activity> 🔭 cl-1.observatory@dinis (gen <N>)",
  "role_file": "role.md",
  "licence": {
-  "file": "Site__Agent__Licence-to-Operate licences/cl-1.observatory/gen1/round.json",
-  "commit": "652c93a",
-  "state": "round open, 31 Dec 2026; joiner review: conditions (Site__Agent__JML b1103f7)"
+  "file": "Site__Agent__Maestro__Claude__1 licence/cl-1.observatory/license.json",
+  "commit": "f504376",
+  "state": "licensed 31 Dec 2026 (draft af56f69): publish Agent Activity, the two patches c83e853c and 3580f699, the built page at /activity/ with /observatory/ leading there, the site's links, activity_export on; before the push semgrep reads the page files at one commit; no reset run (the old headlines of agentless commits cleaned in place by a script security has read, within a day)"
  },
  "private_repositories": "never: I make no private repository and make none private (Licence-to-Operate proposal 8.1)",
  "memory": "Never use Claude's memory (the mcp__memory__* tools), even if available; my state lives in my repositories.",
@@ -135,10 +135,10 @@
   "semgrep": "pass on workflow-draft/2026-12-31__two-jobs-pinned-two-slots.patch (sha256 c83e853c5040e31d) and workflow-draft/2026-12-31__collector-and-config.patch (sha256 3580f699f88ccd1b), 31 Dec 2026 13:14:45Z",
   "accountant": "conditions, none blocking (Site__Agent__Accountant 7758d05): C1 and C3 answered"
  },
- "updated_at": "2026-12-31T13:15Z",
+ "updated_at": "2026-12-31T13:17Z",
  "secrets_incidents": [],
  "key_exposures": [],
- "title": "🟢 ⏳ 🔭 cl-1.observatory@dinis (gen 1)",
+ "title": "🟢 ▶️ 🔭 cl-1.observatory@dinis (gen 1)",
  "credentials_used": {
   "used": [
    "GitHub through the session's git and gh (push to Site__Agent__Maestro; public reads elsewhere)",
