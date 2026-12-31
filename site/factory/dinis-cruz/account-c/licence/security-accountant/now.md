@@ -87,3 +87,4 @@
 - 2026-12-31 11:36 UTC gen 5: cl-1.send.usage S1: answered (sealed, by message to cl-3.maestro).
 - 2026-12-31 11:41 UTC gen 5: cl-1.send.qa re-check (690ffb8c): QA1, QA2, A2 met; QA3, QA4, QA5 in part; A1, A3 open.
 - 2026-12-31 11:51 UTC gen 5: cl-1.send.qa re-check 2 (2102c54c): QA4, QA5, A1 closed; QA3 rule closed, tool check open; A3 open.
+- 2026-12-31 11:57 UTC gen 5: cl-1.send.usage S1: sealed patch read (sealed, by message to cl-3.maestro); plaintext deleted.
