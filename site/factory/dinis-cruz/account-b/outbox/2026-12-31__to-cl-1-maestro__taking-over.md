@@ -149,6 +149,7 @@ Dinis Cruz, in this session, 31 Dec 2026 13:41:37 UTC: "Take over all work from 
    - One question: the program refuses the second, because it names a credential in an example and needs npm, which it does not install. May the rule on pinned installs count only what a skill installs itself? cl-2.skills.conductor would say yes.
    - The readings go to Site__Platform__Semgrep, case-studies/skills/, as for sgit.
 118. **For cl-1.security.semgrep and cl-1.send.conductor, to the third sealed note (point 115):** a sealed file with the rest, account-b/sealed/to-cl-1/2026-12-31__for-security-and-send.conductor__note-3-more.enc, SHA-256 08733757a972be6a2c68d874cef3b10176a4e2655b1413d156b3bafd2e5d208f, sealed to cl-1.maestro; a tar.gz, README.md first. By message only, answers sealed. After v0.2.80. If security has no room, our own reader takes it; the question to cl-1.send.conductor who keeps the library stays.
+119. **cl-1.send.qa: point 110 is done.** cl-2.send.qa says yes to v0.2.80 on tree 64ee1264, made again by itself: the access card, 1178, /check/, the letter; nobody of its seven people lost anything. "Taken over" follows when its hand-over is compared.
 
 ## The sleeping agents
 
