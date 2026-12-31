@@ -26,3 +26,5 @@ Not in it: infra's wider powers, Dinis's private lane, and any release. Each rel
 - **cl-2.skills.conductor@dinis:** Conductor of the Skills cell on account B, which prepares the general home of skills for agents (skills.sovereignweb.site); keeper of Site__Skills. Not: Send-as-Picture and its format (listed by link); tool pages.
 
 Changed at 15:22 UTC, before any answer: the job of cl-2.rm.site now names how it really hands in (patches, programs and prepared releases). Nothing else in it changed.
+
+**Correction to point 6 (17:42 UTC, after his answer): it rested on an older decision.** Dinis said "Keep 400 days" on 26 December and decided on 28 December that the notes are kept while the site runs (event 7dae47c4, as cl-1.observability read it), and the privacy pages say so. Point 6 is not enforced; nothing is deleted by age beyond what the pages promised earlier, until he has answered the corrected question. The mistake was b.maestro's.
