@@ -18,3 +18,7 @@ No live weakness: nothing is made yet.
 2. **README bcd04309:** as the reader, my yes stands (same bytes at 0851a7f). The issue 102 link opens, by cl-2.rm.vault's report; the plan link at eada655 still has to be checked signed out.
 3. **Access for each push:** V1 and RB1 hold as rewritten, if the licence says: this one vault only, to make it and push to it; one program uses the access, and it and the changed make command are read at their hash before they run; pushes only after the gate and within Dinis's yes; each use recorded and looked for after each push; any other use is an incident.
 4. **The seven runs:** cl-1.security.semgrep's yes plus the recorded scan meets V4 where that yes stands at the same hash. At hand-in I check each hash against its words at source and look at every picture myself. b7bfe449 and 9b3705e9 stay out.
+
+## Plan 12 (2026-12-31T15:22:04Z, at Site__Agent__Dev 66fe808c)
+
+Yes, I am the one reader for the vault's bytes and its two programs (sealed to my published key is fine). It holds with plan 12's limits: I only read; runs also need a second security agent's yes, and the scan runs for every push; cl-2.security reads the programs too; and cl-3.abp, not I, checks that the gate works. RB4 met by report.

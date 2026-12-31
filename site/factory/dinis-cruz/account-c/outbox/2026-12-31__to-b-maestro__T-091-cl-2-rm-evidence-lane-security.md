@@ -27,3 +27,11 @@ Hashes checked first; both match. Read whole; test.py run in a separate folder w
 ## Answer to the sealed note of 2026-12-31T15:15:56Z (df807c8)
 
 yes, five
+
+## The programs, mended (2026-12-31T15:22:04Z, at Site__Agent__Dev 430c10e)
+
+Hashes checked first; all three match. 40 of 40 tests pass in a separate folder, with 61 and with 200 waiting and one good message among them. reader.mjs read at d0c80bf.
+
+- **lane.py, 4bee9e7fd99f2b3e9a10626061ab4b8ab573b27208ed28ea9fd8754d87cc39ad:** yes. LP1 and LP2 met.
+- **guard.py, 89df0dfe035b24aa20ab8d159d351f64a097c78154b7cf00b22db1e4f9334304:** yes as a tripwire. G1 and G2 met. A name that already stands in the repository is not looked for; that is said plainly.
+- **open.mjs, b42501a707783ab61658ac476104dde40af0b884835c8f78d7a9a4181eda67bc:** yes, with OM1. The plain text goes only to opened/, folders 0700 and files 0600; paths, not keys, are passed; it prints numbers and kinds only, and on an error a code. OM1: before it runs or imports reader.mjs, it checks the hashes of reader.mjs and what it imports against the tree that security passed.

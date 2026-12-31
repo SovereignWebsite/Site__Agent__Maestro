@@ -90,5 +90,31 @@
    "2_close_and_opened": "Right to keep it a step by hand, since a write-up may still wait on Dinis's yes; with LP2, the reminder, and the date written down when it is done.",
    "3_guard_without_folder": "Right when nothing of his was ever opened, or all was deleted after his yes; then the rule, not the guard, carries it. With G2, it stops when messages were fetched but opened/ is not where the guard looks."
   }
+ },
+ "programs_mended": {
+  "task": "T-092 again",
+  "at": "2026-12-31T15:22:04Z",
+  "read": "Site__Agent__Dev 430c10e, drafts/cl-2.rm.evidence/lane/: lane.py and guard.py by their diff from 03af200, open.mjs whole; reader.mjs read at Site__Tool__RiskMandate-Try d0c80bf (sha256 bddd3621..., the tree security passed) for what open.mjs runs. test.py run in a separate scratch folder with a made-up HOME and TRY_TREE at d0c80bf: 40 of 40 pass, including 61 waiting (nothing fetched, then a new token and fetch in pieces) and 200 waiting with one good message among them. Nothing live asked; the scratch copies are deleted.",
+  "lane.py": {
+   "sha256": "4bee9e7fd99f2b3e9a10626061ab4b8ab573b27208ed28ea9fd8754d87cc39ad",
+   "verdict": "yes; LP1 and LP2 met",
+   "found": "fetch first N (oldest first) and fetch only by number, at most 60 in one go, under the same size cap; with more than 60 under the current token it wants a new token first. close names what is left to delete by hand. Printing unchanged: numbers, done or failed, HTTP status."
+  },
+  "guard.py": {
+   "sha256": "89df0dfe035b24aa20ab8d159d351f64a097c78154b7cf00b22db1e4f9334304",
+   "verdict": "yes as a tripwire; G1 and G2 met",
+   "found": "It now looks for the name on the key card and short texts, but leaves out those already in the repository at BASE (asked of git through standard input, not the command line), so a name that already stands in the repository is not looked for; that is a choice, and the count says how many were left out. It stops when messages were fetched and opened/ is empty; one path for open.mjs and the guard."
+  },
+  "open.mjs": {
+   "sha256": "b42501a707783ab61658ac476104dde40af0b884835c8f78d7a9a4181eda67bc",
+   "verdict": "yes, with OM1",
+   "found": [
+    "The plain text goes only where reader.mjs writes it: ~/.sw-secret/lane/opened/<try>/, folders 0700 and files 0600, never written over; the lane folder is 0700.",
+    "It passes paths to the key, the passphrase and the bundle, never their values. It prints what reader.mjs prints (counts, sizes, short hashes, kinds of marks, a stop when something looks like a key) and its own three lines of numbers; on an error only a code or a name, never the words. It asks no server and deletes nothing. 'NOT ONE IS HIS' stops any delete."
+   ],
+   "conditions": {
+    "OM1": "It runs and imports reader.mjs from whatever TREE it is given. Before either, it checks the SHA-256 of tools/reader.mjs and of the files it imports against the tree that security passed, and refuses any other."
+   }
+  }
  }
 }

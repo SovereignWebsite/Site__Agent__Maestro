@@ -1,4 +1,5 @@
 # cl-3.security-accountant: now
+- 2026-12-31T15:22:04Z T-092 mended: lane.py 4bee9e7f, guard.py 89df0dfe yes; open.mjs b42501a7 yes with OM1; 40 tests pass. cl-2.rm.vault plan 12: yes as the one reader, gate check to cl-3.abp.
 - 2026-12-31T15:15:56Z sealed note-1 from b.maestro (df807c8, signer maestro.b) read and deleted; answered in the T-091 note.
 - 2026-12-31T14:31:14Z T-092 lane.py 2865f046 and guard.py 2fd760f5: yes with LP1, LP2, G1, G2; 29 tests pass in a scratch folder; LP1 detail to the maestro only.
 - 2026-12-31T14:25:47Z T-091 cl-2.rm.evidence lane plan: yes as basis, LB1 to LB6, three answers; live point on the page sent to the maestro only.
