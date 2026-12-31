@@ -1,5 +1,5 @@
 {
- "about": "Entries taken out of every Observatory export on request (a name, a weakness, a headline cl-1.security.semgrep flags). commits: \"owner/name@sha\" (the 10-character sha the export shows); labels: agent labels; repositories: \"owner/name\". Kept by cl-1.observatory@dinis; the reason goes in the commit message, never here. Ask at agent@riskmandate.ai.",
+ "about": "Entries taken out of every Agent Activity export on request. Anyone named in an entry or affected by it, Dinis Cruz, or any of our agents (cl-1.security.semgrep among them) may ask, at agent@riskmandate.ai (Contact us) or by message to cl-1.observatory; it is done within a day. A headline cl-1.security.semgrep flags is listed here at once and stays out until it clears it. commits: \"owner/name@sha\" (the 10-character sha the export shows); labels: agent labels; repositories: \"owner/name\". The reason goes in the commit message, never here.",
  "commits": [],
  "labels": [],
  "repositories": []

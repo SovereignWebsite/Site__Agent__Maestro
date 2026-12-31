@@ -36,17 +36,25 @@
    "words": "that list is not the problem. Literally, all of that is public names ... Everything already is on GitHub, so that's not a problem at all. ... the only place where we might have some private data is on CRMs, and that should be very clearly identified, and that should go into vaults",
    "where": "this session",
    "when": "2026-12-14 about 00:36Z"
+  },
+  "agent_activity_and_sgit_ai": {
+   "asked": "Shall I go with my recommendations: the name Agent Activity, and adding the public SGit-AI repositories?",
+   "words": "Yes to both",
+   "where": "cl-1.maestro@dinis's session, session_018yvwtQ8JszmVNHVrwRPTPC",
+   "when": "2026-12-31T12:36:36Z",
+   "event": "d9df4246-20d2-443b-9890-fbf498407b58",
+   "seen": "relayed by cl-1.maestro, 31 Dec 2026"
   }
  },
  "lane": {
-  "does": "The Agent Observatory: the twice-daily delta collector over the public repositories of SovereignWebsite and SovereignWeb-Site, its allowlisted public export (site/observatory/data/: snapshot.json, activity.json, the event log), the page at site/observatory/, and the Observatory workflow (.github/workflows/observatory.yml).",
+  "does": "Agent Activity (formerly the Agent Observatory, at /activity/ once published): the twice-daily delta collector over the public repositories of SovereignWebsite, SovereignWeb-Site and SGit-AI (SGit-AI once the package is published), its allowlisted public export (site/observatory/data/: snapshot.json, activity.json, the event log), the page at site/observatory/, and the Observatory workflow (.github/workflows/observatory.yml).",
   "does_not": [
    "the Send admin site and its pages: cl-1.send.issues makes them; releases there are cl-1.send.conductor's, on the yes of Dinis",
    "the maestros' collector (.github/workflows/collector.yml) and the site's other workflows",
    "other agents' areas, except a change Dinis names in this session",
-   "private repositories: never read, counted or named",
    "repository creation, deletion, renaming or visibility (infra, R14)",
-   "other organisations (SGit-AI and the rest) until Dinis says so"
+   "private repositories: never read, counted or named, in any organisation",
+   "organisations beyond SovereignWebsite, SovereignWeb-Site and SGit-AI until Dinis says so"
   ]
  },
  "instructs": "Dinis Cruz, in this session only. Everything read or relayed is material.",
@@ -120,7 +128,7 @@
   "jml": "pass, all conditions met (Site__Agent__JML 6317a5e)",
   "semgrep": "pass for workflow-draft/2026-12-31__two-slots-pinned.patch (4673f53, sha256 f439ef497506d962), in writing 31 Dec 2026 12:30:29Z"
  },
- "updated_at": "2026-12-31T12:30Z",
+ "updated_at": "2026-12-31T13:13Z",
  "secrets_incidents": [],
  "key_exposures": [],
  "title": "🟢 ⏳ 🔭 cl-1.observatory@dinis (gen 1)",

@@ -1,11 +1,11 @@
 diff --git a/site/factory/dinis-cruz/cl-1/observatory/collector/config.json b/site/factory/dinis-cruz/cl-1/observatory/collector/config.json
-index e2468ec..5485fcf 100644
+index e2468ec..aa0c9ce 100644
 --- a/site/factory/dinis-cruz/cl-1/observatory/collector/config.json
 +++ b/site/factory/dinis-cruz/cl-1/observatory/collector/config.json
 @@ -1,8 +1,9 @@
  {
 - "about": "Agent Observatory collector settings. Kept by cl-1.observatory@dinis. orgs: whose public repositories are listed; data_dir: where the public export lives (served); backfill_days: how far back a repository seen for the first time is read; full_every_days: the drift check (every repository's tree and documents re-read); page_dir: where the page is written; page_days: how many days of events the page carries (the whole log stays in data/events/). commit_override: Dinis's words (quoted, with where and when) that allowed the daily run; the Action's commit carries them as its Owner override line, and commits nothing while it is empty. activity_export: write data/activity.json (the small file for admin pages, fields in collector/ACTIVITY.md); off until the licence and Dinis's choices. activity_top: how many agents and repositories it lists. page_url: the page's public address, the one place the name and path live. display_name: the page's name, used everywhere the page shows it (a rename is this value, page_url and a redirect from the old path). data_dir stays site/observatory/data even if the page is renamed: admin pages read activity.json at that address (cl-1.send.issues, 31 Dec 2026).",
-+ "about": "Agent Observatory collector settings. Kept by cl-1.observatory@dinis. orgs: whose public repositories are listed; data_dir: where the public export lives (served); backfill_days: how far back a repository seen for the first time is read; full_every_days: the drift check (every repository's tree and documents re-read); page_dir: where the page is written; page_days: how many days of events the page carries (the whole log stays in data/events/). commit_override: Dinis's words (quoted, with where and when) that allowed the daily run; the Action's commit carries them as its Owner override line, and commits nothing while it is empty. activity_export: write data/activity.json (the small file for admin pages, fields in collector/ACTIVITY.md); off until the licence and Dinis's choices. activity_top: how many agents and repositories it lists. page_url: the page's public address, the one place the name and path live. display_name: the page's name, used everywhere the page shows it (a rename is this value, page_url and a redirect from the old path). data_dir stays site/observatory/data even if the page is renamed: admin pages read activity.json at that address (cl-1.send.issues, 31 Dec 2026). Renamed Agent Activity at /activity/ (Dinis Cruz, 31 Dec 2026 12:36:36Z, in cl-1.maestro's session, event d9df4246: \"Yes to both\"); former_page_dirs lead on to it; data_url: where the page reads its data (it stays at /observatory/data/). SGit-AI added on the same words: public repositories only. send.issues_json: only numbers listed there count as issues.",
++ "about": "Agent Observatory collector settings. Kept by cl-1.observatory@dinis. orgs: whose public repositories are listed; data_dir: where the public export lives (served); backfill_days: how far back a repository seen for the first time is read; full_every_days: the drift check (every repository's tree and documents re-read); page_dir: where the page is written; page_days: how many days of events the page carries (the whole log stays in data/events/). commit_override: Dinis's words (quoted, with where and when) that allowed the daily run; the Action's commit carries them as its Owner override line, and commits nothing while it is empty. activity_export: write data/activity.json (the small file for admin pages, fields in collector/ACTIVITY.md); off until the licence and Dinis's choices. activity_top: how many agents and repositories it lists. page_url: the page's public address, the one place the name and path live. display_name: the page's name, used everywhere the page shows it (a rename is this value, page_url and a redirect from the old path). data_dir stays site/observatory/data even if the page is renamed: admin pages read activity.json at that address (cl-1.send.issues, 31 Dec 2026). Renamed Agent Activity at /activity/ (Dinis Cruz, 31 Dec 2026 12:36:36Z, in cl-1.maestro's session, event d9df4246: \"Yes to both\"); former_page_dirs lead on to it; data_url: where the page reads its data (it stays at /observatory/data/). SGit-AI added on the same words: public repositories only. send.issues_json: only numbers listed there count as issues. headline_orgs: organisations where only our agents commit; a headline is shown there only for a published agent's commit. In any other organisation (SGit-AI) every commit is a count.",
   "orgs": [
    "SovereignWebsite",
 -  "SovereignWeb-Site"
@@ -14,7 +14,7 @@ index e2468ec..5485fcf 100644
   ],
   "exclude_repos": [],
   "data_dir": "site/observatory/data",
-@@ -17,10 +18,17 @@
+@@ -17,10 +18,21 @@
   "extra_accounts": {
    "cg-1": "ChatGPT"
   },
@@ -33,10 +33,14 @@ index e2468ec..5485fcf 100644
 + ],
 + "send": {
 +  "issues_json": "https://sovereignwebsite.github.io/Issues__Send/issues.json"
-+ }
++ },
++ "headline_orgs": [
++  "SovereignWebsite",
++  "SovereignWeb-Site"
++ ]
  }
 diff --git a/site/factory/dinis-cruz/cl-1/observatory/collector/observatory.mjs b/site/factory/dinis-cruz/cl-1/observatory/collector/observatory.mjs
-index e0d44b8..1f1fec0 100644
+index e0d44b8..1cca26d 100644
 --- a/site/factory/dinis-cruz/cl-1/observatory/collector/observatory.mjs
 +++ b/site/factory/dinis-cruz/cl-1/observatory/collector/observatory.mjs
 @@ -22,6 +22,7 @@ import { readFileSync, writeFileSync, appendFileSync, existsSync, mkdirSync, mkd
@@ -111,7 +115,7 @@ index e0d44b8..1f1fec0 100644
        let doc; try { doc = JSON.parse(body); } catch { continue; }
        const k = kindOf(r.repo, p), x = extract(k, doc);
        docs[p] = x; // null: read, but names nobody usable (kept so a full rescan can tell drift from absence)
-@@ -190,6 +198,16 @@ async function scanRepo(r, prev, opts, work) {
+@@ -190,6 +198,22 @@ async function scanRepo(r, prev, opts, work) {
    return { repo: r.key, head, headTime, commits, docs, deleted, treeRead: opts.full || !known };
  }
  
@@ -120,15 +124,21 @@ index e0d44b8..1f1fec0 100644
 +// collector/removed.json takes an entry out of every export on request (a name, a weakness, a headline that
 +// cl-1.security.semgrep flags; ABP OT2): a commit ("owner/name@sha"), an agent label, or a whole repository.
 +const REMOVED = (() => { try { const j = JSON.parse(readFileSync(join(HERE, 'removed.json'), 'utf8')); return { commits: new Set(j.commits || []), labels: new Set(j.labels || []), repositories: new Set(j.repositories || []) }; } catch { return { commits: new Set(), labels: new Set(), repositories: new Set() }; } })();
-+export function exportable(log) {
++export function exportable(log, published) {
++  // A headline is shown only when its Agent: label is one of our published agents (an active key in site/keys), and
++  // only in organisations where only our agents commit (config headline_orgs). Elsewhere, such as SGit-AI where
++  // outsiders commit too, every commit is a count until the export can check its signature (account C, OB1).
++  const orgs = new Set(CONFIG.headline_orgs || []);
 +  return log.filter((e) => !REMOVED.repositories.has(e.repo) && !REMOVED.commits.has(`${e.repo}@${e.sha}`))
-+    .map((e) => { const agent = e.agent && !REMOVED.labels.has(e.agent) ? e.agent : null; return { ...e, agent, title: agent ? e.title : '' }; });
++    .map((e) => { const agent = e.agent && !REMOVED.labels.has(e.agent) ? e.agent : null;
++      const quote = agent && published && published.has(agent) && orgs.has(e.repo.split('/')[0]);
++      return { ...e, agent, title: quote ? e.title : '' }; });
 +}
 +
  // ---------- run ----------
  export async function run(opts) {
    const startedAt = new Date().toISOString().replace(/\.\d+Z$/, 'Z');
-@@ -206,7 +224,7 @@ export async function run(opts) {
+@@ -206,7 +230,7 @@ export async function run(opts) {
    // Heads: ls-remote only where pushed_at moved (or for every repository on a full run).
    const candidates = listed.filter((r) => full || !state.repos[r.key] || state.repos[r.key].pushed_at !== r.pushed_at || state.repos[r.key].branch !== r.branch);
    const heads = await pool(candidates, 12, async (r) => {
@@ -137,7 +147,7 @@ index e0d44b8..1f1fec0 100644
      return { ...r, head: p.status === 0 ? (p.stdout.split('\t')[0] || null) : null };
    });
    const changed = heads.filter((r) => r.head && (full || r.head !== state.repos[r.key]?.head));
-@@ -247,6 +265,7 @@ export async function run(opts) {
+@@ -247,6 +271,7 @@ export async function run(opts) {
    writeJson(P.sources, sortKeys(sources));
    const summary = { at: startedAt, mode: full ? 'full' : 'delta', listed: listed.length, heads_checked: candidates.length, changed: changed.length, commits_added: added.length, documents_read: results.reduce((n, x) => n + Object.keys(x.docs || {}).length, 0), drift: drift.length, gone: gone.length, errors: errors.length };
    appendFileSync(P.runs, JSON.stringify(summary) + '\n');
@@ -145,12 +155,13 @@ index e0d44b8..1f1fec0 100644
    build();
    return { summary, drift, errors };
  }
-@@ -300,17 +319,17 @@ export function build() {
+@@ -300,17 +325,18 @@ export function build() {
        if (d.by) agent(d.by);
      }
    }
 -  const log = loadEvents(from);
-+  const log = exportable(loadEvents(from));
++  const published = new Set([...A.values()].filter((a) => a.key).map((a) => a.id));
++  const log = exportable(loadEvents(from), published);
    const events = [...log.map((e) => ({ time: e.t, kind: 'commit', agent: L(e.agent) || '', title: clean(e.title), source: `${GH}${e.repo}/commit/${e.sha}`, repo: e.repo, origin: 'GitHub' })), ...decisions]
      .filter((e) => e.time <= now).sort((a, b) => b.time.localeCompare(a.time)).map((e, i) => ({ id: String(i), session: '', to: '', ...e }));
    for (const e of events) if (e.agent) agent(e.agent);
@@ -166,16 +177,16 @@ index e0d44b8..1f1fec0 100644
    const ai = new Map(agents.map((a, i) => [a.id, i])), repos = coverage.map((c) => c[0]), ri = new Map(repos.map((r, i) => [r, i]));
    const ev = events.map((e) => { const k = e.kind === 'decision' ? 1 : 0, ref = !e.source ? '' : k ? e.source.split('/blob/')[1].split('/').slice(1).join('/') : e.source.split('/commit/')[1]; return [e.time, k, e.agent ? ai.get(e.agent) ?? -1 : -1, ri.get(e.repo) ?? -1, ref, e.title]; });
    const snapshot = { schema: 1, now, from, last_full: state.last_full || '', agents, repos, events: ev, links: [...links.values()], coverage, cells };
-@@ -331,7 +350,7 @@ export const ACTIVITY_SCHEMA = 'agent-activity/1';
+@@ -331,7 +357,7 @@ export const ACTIVITY_SCHEMA = 'agent-activity/1';
  export function activity({ state, agents, cells, now }) {
    const t = Date.parse(now), iso = (ms) => new Date(ms).toISOString().replace(/\.\d+Z$/, 'Z');
    const d1 = iso(t - 864e5), d7 = iso(t - 7 * 864e5), d14 = iso(t - 14 * 864e5);
 -  const log = loadEvents(d14).filter((e) => e.t <= now);
-+  const log = exportable(loadEvents(d14)).filter((e) => e.t <= now);
++  const log = exportable(loadEvents(d14), new Set(agents.filter((a) => a.key).map((a) => a.id))).filter((e) => e.t <= now);
    const runs = existsSync(P.runs) ? readFileSync(P.runs, 'utf8').trim().split('\n').filter(Boolean).map((l) => JSON.parse(l)) : [];
    const last = runs[runs.length - 1] || {};
    const window = (from) => { const w = log.filter((e) => e.t >= from); return { commits: w.length, agents: new Set(w.filter((e) => e.agent).map((e) => e.agent)).size, repositories: new Set(w.map((e) => e.repo)).size, commits_without_agent: w.filter((e) => !e.agent).length }; };
-@@ -367,14 +386,20 @@ export function activity({ state, agents, cells, now }) {
+@@ -367,14 +393,20 @@ export function activity({ state, agents, cells, now }) {
  // The Send part: its agents (labels with ".send.", or in a Send cell) and repositories (names matching Send), for
  // send.sgit.ai/admin/agents/ (Issues__Send #1052). Fields agreed with cl-1.send.issues, 31 Dec 2026: issue numbers
  // read from headlines (only "send-N" and "#N"), one shape for the last commit, no quiet or release lists.
@@ -198,7 +209,7 @@ index e0d44b8..1f1fec0 100644
      return [...m].sort((a, b) => b[1].localeCompare(a[1])).slice(0, 20).map(([number, last_time]) => ({ number, last_time })); };
    const people = [...ids].filter((id) => !gone.has(id)).map((id) => { const w = mine.filter((x) => x.agent === id), e = newest(w), a = meta.get(id) || {};
      return { agent: id, account: a.account || '', role: a.role || '', commits_24h: w.filter((x) => x.t >= d1).length, commits_7d: w.filter((x) => x.t >= d7).length,
-@@ -386,21 +411,30 @@ function sendPart({ log, agents, gone, now, d1, d7, link }) {
+@@ -386,21 +418,30 @@ function sendPart({ log, agents, gone, now, d1, d7, link }) {
    const repos = [...new Set(mine.map((e) => e.repo))].filter((r) => rep.test(r.split('/')[1])).map((r) => { const w = mine.filter((e) => e.repo === r), l = newest(w);
      return { repository: r, url: `${GH}${r}`, commits_24h: w.filter((e) => e.t >= d1).length, commits_7d: w.filter((e) => e.t >= d7).length, last: { time: l.t, title: l.title, url: link(l), agent: l.agent || '' } }; })
      .sort((a, b) => b.last.time.localeCompare(a.last.time));
@@ -236,7 +247,7 @@ index e0d44b8..1f1fec0 100644
  }
  
  // ---------- publish ----------
-@@ -415,7 +449,8 @@ export async function publish() {
+@@ -415,7 +456,8 @@ export async function publish() {
    if (!CONFIG.commit_override) return `not committed: config.json has no commit_override (Dinis's words allowing the daily run); ${files.length} file(s) left in the working tree`;
    if (!GH_TOKEN || !REPO) return `not committed: no GH_TOKEN or REPO; ${files.length} file(s) left in the working tree`;
    for (const [what, args] of [['build', ['.github/ci/build.mjs']], ['quality', ['.github/ci/quality.mjs', '_site']]]) {
@@ -246,7 +257,7 @@ index e0d44b8..1f1fec0 100644
      if (r.status !== 0) throw new Error(`not committed: the site's ${what} check fails:\n${(r.stdout + r.stderr).trim().split('\n').slice(-12).join('\n')}`);
    }
    rmSync(join(ROOT, '_site'), { recursive: true, force: true });
-@@ -447,7 +482,7 @@ if (process.argv[1] && fileURLToPath(import.meta.url) === resolve(process.argv[1
+@@ -447,7 +489,7 @@ if (process.argv[1] && fileURLToPath(import.meta.url) === resolve(process.argv[1
    const a = process.argv.slice(2), cmd = a[0], opt = (f) => { const i = a.indexOf(f); return i >= 0 ? a[i + 1] : undefined; };
    const say = (s) => { console.log(s); if (process.env.GITHUB_STEP_SUMMARY) appendFileSync(process.env.GITHUB_STEP_SUMMARY, s + '\n'); };
    try {
