@@ -1,6 +1,6 @@
 # The licence points for Dinis, with the exact jobs
 
-By b.maestro gen 14, 31 December 2026, 15:18 UTC. Asked in session_01Kw9UwFF68a65ZgYuy11P3x. The job texts are those of the drafts in Site__Agent__Licence-to-Operate at 5303144. Nothing is issued before his answer.
+By b.maestro gen 14, 31 December 2026, 15:18 UTC. Asked in session_01Kw9UwFF68a65ZgYuy11P3x. The job texts are those of the drafts in Site__Agent__Licence-to-Operate at 5303144. **Answered: Dinis, 31 December 2026, 17:32:06 UTC, event 057cbe42-cbd6-8f54-8a6b-161bad2e16ad: "Yes to all eight license points".**
 
 1. **Lift the hold:** licence rounds on account B start again, after the stop of 9 December.
 2. **The jobs:** the nine agents below each take the job as written here.

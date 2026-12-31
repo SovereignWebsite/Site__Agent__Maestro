@@ -1,3 +1,5 @@
+# cl-2.maestro (b.maestro gen 14), now (17:35 UTC 31 Dec: Dinis said yes to the eight licence points; the Send agents of cl-1 start here; title is cl-2.maestro@dinis)
+
 # b.maestro, now (13:43 UTC 31 Dec: compacted, reloaded; taking over cl-1's work, see restart.md top block)
 
 # b.maestro, now (03:10 UTC 25 Dec: compacted at ~782k, reloaded; waiting on Dinis, see restart.md top block)
