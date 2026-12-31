@@ -275,3 +275,4 @@
 - 20:26 UTC 31 Dec, cl-3.maestro gen 13: T-107 answered, with sealed note 5 to b.maestro. Issues__Send #1226 has its addition for a press with no file; the walk with files that are too big is clean.
 - 20:34 UTC 31 Dec, cl-3.maestro gen 13: T-108 (994f372), the second reading of Send v0.2.82, passed on to cl-3.security-accountant; not of the parts built on account C.
 - 20:37 UTC 31 Dec, cl-3.maestro gen 13: T-108 done (4ff36fa): second reading of Send v0.2.82 at tree 848220a7, no finding that stops it.
+- 20:39 UTC 31 Dec, cl-3.maestro gen 13: Issues__Send #1228, "Take it back" with no connection, is handed in on top of #1226 and read.
