@@ -22,3 +22,10 @@ No live weakness: nothing is made yet.
 ## Plan 12 (2026-12-31T15:22:04Z, at Site__Agent__Dev 66fe808c)
 
 Yes, I am the one reader for the vault's bytes and its two programs (sealed to my published key is fine). It holds with plan 12's limits: I only read; runs also need a second security agent's yes, and the scan runs for every push; cl-2.security reads the programs too; and cl-3.abp, not I, checks that the gate works. RB4 met by report.
+
+## The two programs (T-094, 2026-12-31T15:27:27Z, sealed draft 3 at Site__Agent__Dev 3d4e7de)
+
+- tools/push.py, SHA-256 06d78a61a34726f500c58d898ef3d1300cd6b9d48f2b9f90ce0bf020e7240551: **yes**.
+- tools/make-vault.sh, SHA-256 fe36916a558e11fe232cac532cb3d5785304517565d530535180839c20e9cd0a: **yes**.
+
+Read whole, at these hashes only; any change needs a new reading. No weakness to seal.

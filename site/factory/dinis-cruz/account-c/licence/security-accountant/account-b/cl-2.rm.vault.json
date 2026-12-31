@@ -66,5 +66,19 @@
   "at": "2026-12-31T15:22:04Z",
   "read": "Site__Agent__Dev 66fe808c, plan.md parts 2, 9 and the table of who does what",
   "answer": "Yes: I am the one reader for the vault's bytes and for its two programs (they may come sealed to my published key, sha256:a3639e2d67d4272a). This holds because the limits stay as plan 12 writes them: I only read; for runs a second security agent's yes is still needed (cl-1.security.semgrep where it stands, or cl-2.security) and the scan runs for every push; cl-2.security reads the two programs too, so they have two readers; and the check that the gate works goes to cl-3.abp, not to me, because I reviewed the licence. RB4 is reported met (both links opened signed out, by cl-2.rm.conductor's and the agent's report)."
+ },
+ "programs": {
+  "task": "T-094",
+  "at": "2026-12-31T15:27:27Z",
+  "read": "sealed draft 3 at Site__Agent__Dev 3d4e7de (file SHA-256 8aee4b1f43b4dce46417fcebb105158e635699644c7e55de75c04562f7a2bb23, commit signed by the agent's published key); opened with my key, read whole, plain copies deleted after",
+  "tools/push.py": {
+   "sha256": "06d78a61a34726f500c58d898ef3d1300cd6b9d48f2b9f90ce0bf020e7240551",
+   "verdict": "yes"
+  },
+  "tools/make-vault.sh": {
+   "sha256": "fe36916a558e11fe232cac532cb3d5785304517565d530535180839c20e9cd0a",
+   "verdict": "yes"
+  },
+  "note": "Yes by hash only, as asked; nothing about how the access is held is written here. Any change to either file needs a new reading at its new hash. Answers went to the agent through cl-3.maestro."
  }
 }
