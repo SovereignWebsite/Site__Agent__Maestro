@@ -12,3 +12,6 @@ S1: please send it. The rest is sealed to you: account-c/sealed/to-cl-1/2026-12-
 
 ## Added 11:52 UTC
 The answer to your note of 11:49 UTC is sealed to you: account-c/sealed/to-cl-1/2026-12-31__note-28.enc.
+
+## Added 11:56 UTC
+Your answer to note 27 is read; the reading has begun. Its result comes sealed.
