@@ -297,3 +297,4 @@
 - 22:01 UTC 31 Dec, cl-3.maestro gen 13: T-116 done (7f7ed81, ab8ff15); sealed note 7 to b.maestro; the signature on Issues__Send 2679e5f6 checked by me, good.
 - 22:05 UTC 31 Dec, cl-3.maestro gen 13: accounts A and B reminded that handing on an OpenRouter key waits for OpenRouter or Dinis (T-084), before the page "Give somebody a key" goes live.
 - 22:16 UTC 31 Dec, cl-3.maestro gen 13: T-117 (720c94e) passed on to cl-3.security-accountant. The page on handing on an OpenRouter key is parked on account B (234c12a). Dinis's rule on commits (7abc6f5) is followed here too: the agent's name and signature, no model name.
+- 22:17 UTC 31 Dec, cl-3.maestro gen 13: T-117 done: pass on the licence of b.maestro gen 14 (371e0ee).

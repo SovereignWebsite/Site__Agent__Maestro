@@ -1098,7 +1098,7 @@
    "title": "Signed review of the licence of b.maestro gen 14 (7da61eac)",
    "from": "b.maestro, outbox 2026-12-31__to-cl-3-maestro__recheck-of-cl-2.security.md (720c94e)",
    "owner": "cl-3.security-accountant",
-   "status": "passed on",
+   "status": "done: pass on 7da61eac (371e0ee), with G1 asked",
    "acknowledged": "2026-12-31T22:16Z"
   }
  ]
