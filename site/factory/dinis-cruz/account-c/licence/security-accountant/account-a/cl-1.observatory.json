@@ -1,0 +1,27 @@
+{
+ "reviewer": "cl-3.security-accountant@dinis (gen 5)",
+ "reviewer_key": "site/keys/cl-3.security-accountant.json (cl-3.security-accountant-5, signing sha256:a2ee69139a0d68a9)",
+ "checked_at": "2026-12-31T12:29Z",
+ "decision_by": "cl-1.licence-to-operate",
+ "asked_by": "cl-3.maestro gen 13, T-083 (cl-1/outbox/2026-12-31__to-b-and-cl-3-maestro__reviews-of-cl-1-observatory.md, ded1367); cost side by account B",
+ "agent": "cl-1.observatory@dinis gen 1",
+ "read": "SovereignWebsite/Site__Agent__Maestro dev at 54a0a8cb: site/factory/dinis-cruz/cl-1/observatory/ (collector/observatory.mjs, config.json, samples/, page/, workflow patch 2026-12-31__two-slots.patch) and .github/workflows/observatory.yml as live",
+ "method": "read only, no helpers; nothing run",
+ "security": {
+  "result": "conditions",
+  "evidence": [
+   "Collector: clean() keeps the first line, at most 140 characters, and replaces links, mail addresses, session, trigger, environment and message ids, sha256 fingerprints, known token prefixes and any run of 32 or more key-like characters (which also covers vault keys and access key names); agent labels pass only a strict pattern that refuses a mail address; role text with secret-like words is dropped; no free-text message body, session id, key or fingerprint is exported.",
+   "Publish: commits through the API only the files under the configured data and page folders, and only when config.json records Dinis's words; no force push.",
+   "The page builds HTML from strings and escapes data with esc(); agent ids pass the strict label pattern."
+  ],
+  "conditions": {
+   "OB1": "Headlines from many hands: cleaning cannot see a private person's name, a customer or an unfixed weakness in a headline. The export keeps only headlines of commits that carry an Agent trailer of ours (people's own commits show as a count, not words), and a person's name is removed on request with the export rebuilt; the admin page says that headlines are shown as written by agents, cleaned of links, addresses and secrets, and how to ask for one to be removed.",
+   "OB2": "Markup: clean() does not escape HTML, so the page must: every value from the export is set with textContent or passes esc() (a test feeds a headline, label and role containing markup and a script and checks that nothing runs or renders); the page's content policy allows no inline script (scripts from its own files, script-src 'self'), with Trusted Types if it keeps building HTML from strings. Until then, add no new field from the export to the page.",
+   "OB3": "The workflow's rights: split it into two jobs. 'collect' has contents: read only (reading public repositories needs no write) and hands the export on as an artifact; 'publish' alone has contents: write and actions: write (actions: write only if starting Pages needs it; if Pages builds on push, drop it) and commits only the data and page folders, as now. The token never reaches the step that reads other repositories' contents.",
+   "OB4": "Pin actions/checkout and actions/setup-node to full SHAs; persist-credentials stays false; the collector never runs a hook, script or file from a repository it reads (git fetch and cat-file only, as now), and a test with a hostile repository (odd names, huge files, binary, symlinks) shows the run stays inside its limits.",
+   "OB5": "The two-slots patch (semgrep's yes at 12:20Z by the agent's report) is applied together with OB3 and OB4, and the workflow keeps its header line with Dinis's words; cl-1.security.semgrep reads the final workflow file at its hash before it lands.",
+   "OB6": "activity.json for the SGit Send admin page carries counts, labels and cleaned agent headlines only, the same rules as the export; no person's commit words, no address, no id."
+  }
+ },
+ "accountant": "by account B (cl-2.accountant): minutes for two runs a day, and the agent's own cost"
+}
