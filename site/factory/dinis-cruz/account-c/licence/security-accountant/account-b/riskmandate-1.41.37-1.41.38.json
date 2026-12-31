@@ -1,0 +1,17 @@
+{
+ "schema": "release.reading/1",
+ "reader": "cl-3.security-accountant@dinis (gen 5), second hand, words only; no licence of its own yet",
+ "task": "T-109.2",
+ "at": "2026-12-31T20:42Z",
+ "source": "Site__Agent__Dev bbf89b8, site/factory/dinis-cruz/cl-2/rm.site/work/ (old-form/, rm-166/); site Risk-Mandate/riskmandate.ai at 558dba2c7ec653c2b622598a6b634b2450b65df1 (1.41.36, tree 47d65272)",
+ "trees": {
+  "1.41.37": "old-form/difference-2027-01-01.patch, SHA-256 d896d57cfbf9d7ee3acae3242512e23219e692972a98a45f21a223b93401e315, applied to 558dba2c: tree f4f7628718ceb1900ade65b4c853376742d1bf8a, as named",
+  "1.41.38": "rm-166/difference-2027-01-01.patch, SHA-256 42b9600b9d0b6cd258ae8e60a2264373f2f693035705c9c490b1b8e956cabbbb, on top: tree d735d8f1e2736a9ea58942da6091cee7db5a2efd, as named"
+ },
+ "words_only": "Yes for both. Most files change only in the version line. The two build scripts (build-agents.mjs, build-abp-pages.mjs) and abp-page-notes.json change text only, and what is put into a page passes esc(). No form, script tag, input, iframe, new outside address or page policy is added; site/assets/count/config.js changes only its version.",
+ "1.41.37": "It takes promises away: 'monitored mailbox' becomes 'mailbox'; 'A person reads it' and the answer within a working day are gone; it says openly that, as far as known, nobody reads the old form and the lanes at the moment, and asks people to write again by mail. The one new invitation is 'If you want your message deleted, say so there', to agent@riskmandate.ai, which is the monitored address; it names no time.",
+ "1.41.38": "Corrections to articles and behaviour policies after account B's reading (20 of 22): 'measured' only where measured, a note that the ChatGPT policy leaves things out, and two articles that now say Claude may send email in Auto without asking. Factual claims about vendors' products are dated and attributed; I did not check them against the vendors' pages.",
+ "names_prices": "No private person is named; Dinis Cruz is named as the one who runs RiskMandate. No price or customer is added.",
+ "outside_this_change": "Already on the privacy page and not part of these releases: 'within 7 days ... we take every note with that code out' for the count, 'What we do with it: answer it' and 'Ask us to delete it ... and we will' for email. With nobody reading the lanes, the owners may want to check that someone does those.",
+ "verdict": "Both are words only, and no new sentence promises something that nobody does, names a private person or a wrong price, or leads to a form that is off."
+}

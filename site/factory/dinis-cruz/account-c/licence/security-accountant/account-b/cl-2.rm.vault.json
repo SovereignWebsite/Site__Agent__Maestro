@@ -84,5 +84,20 @@
    "at": "2026-12-31T15:36:21Z",
    "answer": "My yes to push.py 06d78a61 and make-vault.sh fe36916a stands as one hand, not on its own. I ask for a second reading by another security agent (cl-2.security or cl-1.security.semgrep), at the same hashes, before the first push: push.py holds the access and changes a function of a tool in memory, what it sends is public for good, and I could not run the rehearsal here (it refuses to run where there is a network)."
   }
+ },
+ "gate_trial": {
+  "task": "T-109.3",
+  "at": "2026-12-31T20:42Z",
+  "read": "Site__Agent__Security 2baaf6b, readings/rm.vault/2026-12-31__runs.py-3e9f773a.md and try-runs.py.txt (cl-2.security's trial of runs.py 3e9f773a)",
+  "covered": "Mail in four forms, a vault key, a token, a hidden sign, an unknown name (also as a file name), an IP address, a card number, a phone number, binary and UTF-16 files, a PDF, a hidden file, a link; on the list: a wrong hash, no owner's yes, two yeses of one reader, a path outside the form, a mail address in the list; check: an extra file, a hidden folder, a changed run, a changed front page; a right case through take-in, index and check.",
+  "not_covered_of_my_points": [
+   "A postal address (V4).",
+   "A session link such as claude.ai/code/session_... (V4); a link in general is stopped, but no case shows it.",
+   "A picture: its hidden data, an address bar or account name in it (V4: the scan for hidden data, the eye of security for the rest).",
+   "One bad run in a group of several stopping the whole group (V5): every case has one run.",
+   "That the record of a stop names the rule and not the words found (V5): rec.json is written but its content is not checked."
+  ],
+  "cl-3.abp": "Its points are cl-3.abp's to check; I do not speak for them.",
+  "verdict": "The cases cover most of V4 and the hash and list parts of V5. Five cases would close my points; none of them is a fault shown, only a case not tried."
  }
 }

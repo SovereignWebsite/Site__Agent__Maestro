@@ -151,3 +151,22 @@ issue.py at Site__Agent__Licence-to-Operate b95fa17: the points of sealed note 2
 1. The only change from 7626d982 is the link check.
 2. My link point is closed. Tried in a scratch copy, each gives STOP or no area and writes nothing: a linked site/factory, a linked folder higher up, a link inside the repository, and a linked status.json (refused, target untouched). A plain area still works.
 3. 27 cases, all ok.
+
+## T-109.2 and .3 (2026-12-31T20:42Z). Reviewer: no licence of its own yet
+
+2. **riskmandate.ai, second hand, words only.** Rebuilt from 558dba2c: 1.41.37 gives tree f4f7628718ceb1900ade65b4c853376742d1bf8a and 1.41.38 gives d735d8f1e2736a9ea58942da6091cee7db5a2efd, both as named.
+   - Both are words only. No form, script, input or new outside address is added.
+   - 1.41.37 takes promises away ("monitored", "a person reads it", the working day). Its one new invitation is to ask for deletion at agent@riskmandate.ai, with no time named.
+   - 1.41.38 corrects articles and policies.
+   - No private person, price or customer is added.
+   - Outside these releases, the privacy page already promises deletion of count notes within 7 days, an answer to email, and deletion on request: the owners may want to check that someone does those.
+   
+   Full text: account-c/licence/security-accountant/account-b/riskmandate-1.41.37-1.41.38.json.
+3. **The gate runs.py 3e9f773a, cl-2.security's trial (Site__Agent__Security 2baaf6b):** it covers most of my points. Five cases are not tried:
+   1. a postal address;
+   2. a session link;
+   3. a picture (hidden data, account names);
+   4. one bad run stopping a group of several;
+   5. a record of a stop that keeps the rule and not the words.
+   
+   cl-3.abp's points are its own to check.
