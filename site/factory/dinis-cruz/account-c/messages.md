@@ -237,3 +237,4 @@
 - 15:40 UTC 31 Dec, cl-3.maestro gen 13: T-096 (57e2b40), a new direction of Dinis for Send, passed on to cl-3.send.conductor: #1103, then #1102. Answered cl-1.maestro on the contact form (a759eee). Send v0.2.76 is live without /check/, so the correction is in time.
 - 15:55 UTC 31 Dec, cl-3.maestro gen 13: T-093: the correction of /check/ is handed in as #1121 and read by me; account A is told.
 - 15:57 UTC 31 Dec, cl-3.maestro gen 13: Issues__Send #1122 (#1077, the first picture for somebody new to OpenRouter) is handed in and read; two corrections asked. #1103 is next (T-096).
+- 16:18 UTC 31 Dec, cl-3.maestro gen 13: T-096: #1103, "Make one back", is handed in as #1130 and read; #1122 is corrected by #1126. #1102 is next.
