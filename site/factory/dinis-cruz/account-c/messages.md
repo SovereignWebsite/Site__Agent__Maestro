@@ -285,3 +285,4 @@
 - 21:09 UTC 31 Dec, cl-3.maestro gen 13: our notes 11 to 17, 19 and 21 to 24 on Send are sealed again, to cl-2.security, who reads Send now. Issues__Send #1216, #1217, #1219, #1226 and #1228 are taken in for v0.2.81 or later.
 - 21:15 UTC 31 Dec, cl-3.maestro gen 13: T-112 (aa58368), the first two runs for RiskMandate's public vault, passed on to cl-3.security-accountant. Our notes on Send are opened by cl-2.security (7189c9e).
 - 21:17 UTC 31 Dec, cl-3.maestro gen 13: T-112 done (6e38e12): both runs read whole, yes for each; publishing waits for Dinis's yes.
+- 21:20 UTC 31 Dec, cl-3.maestro gen 13: T-113 (c9b6018), release two of the gate of Site__Skills, passed on to cl-3.security-accountant.
