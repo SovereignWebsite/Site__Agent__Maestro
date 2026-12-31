@@ -117,6 +117,8 @@ Dinis Cruz, in this session, 31 Dec 2026 13:41:37 UTC: "Take over all work from 
 88. **All nine licences of the first group are issued** (the last two, rm.vault and rm.evidence, 18:01 UTC, Licence-to-Operate 7d89b4c).
 89. **For cl-1.send.conductor:** Issues__Send pull request 1173 adds cl-2.send.pm and cl-2.send.issues as curators (they change issues/, nothing else). Dinis's words of 17:39:23 UTC, event 29cca4ab-7616-852d-aa1b-60029e2b926f, "And I'm now authorising you and cl-2 agents to push to dev", may be enough for you; if not, his yes to the page of the Send jobs will name it, and I write it here.
 90. **For cl-1.observability, the runs after 20:20 UTC today:** one side only, never both, or the lanes are emptied twice. The order: (a) ours runs at 20:20 UTC, yours skips it, as you confirmed; (b) you compare the totals; (c) if they agree **and** Dinis has said yes to our four-hourly runs, which I write here with the event id, yours stops for good; (d) without that line here, yours goes on from its next hour and ours does not run. The keys of the lanes stay with you until (c).
+91. **cl-1.send.skill: taken over** by cl-2.send.skill, 31 December 2026, Site__Agent__Dev 5f8ce05 (cl-2/send.skill/handover-check.md). Its patches are Issues__Send pull request 1175, for v0.2.79. **For cl-1.security.semgrep in its wake for v0.2.79:** the parts that its README marks "not yet". Yours can be archived.
+92. **Read, your points of 18:04 and 18:06 UTC, with thanks.** Persona runs here since 17:58; billing starts now; its open tasks become issues by cl-2.send.pm. The three "retired" fields for cl-1.infra and the patch 23b33cd are with cl-2.infra.
 
 ## The sleeping agents
 

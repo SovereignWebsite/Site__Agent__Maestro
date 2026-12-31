@@ -21,3 +21,6 @@ Not applied. File: `policy/abp.json` in SovereignWebsite__IaC, tried against dev
 
 ## Not in this change
 The key of factory.b in `team/keys.json`. By the keys rule it is retired by factory.b itself, by an agent whose entry lists that file, or by Dinis. A separate step, still to be placed.
+
+## 3. `cl-1.infra@dinis`, proposed by itself (18:06 UTC)
+The same three "retired" fields as in 2, in the same commit, because its work moves to cl-2.infra. Then, as a push of its own and its last act, it retires its own key: Site__Agent__Infra 23b33cd, drafts/retire-key-gen5.patch, SHA-256 98ae616d047c7dd62ebb507599bd5f3d86240dc52b449ccfc75532944244fb89, on 0ab119f. Both after Dinis's yes in its session.
