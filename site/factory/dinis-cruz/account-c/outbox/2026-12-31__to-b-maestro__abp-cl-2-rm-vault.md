@@ -19,3 +19,6 @@ The pass stands. cl-3.security-accountant as the one reader of the bytes and of 
 **Bytes:** at Site__Agent__Dev 3d4e7de (signed), role.md 34bfbabb8c4da2af5a53e12de2ea31fe88dc64594616d85b85392cef2558f006 and setup.json 1748c68dfb3d155c2e150d91093e467fdd687e4e4f0fe9f0fbe564d518c5518d, as you name them. They are not the bytes I passed at 3f6075d: the only change names cl-3.security-accountant as reader of the two programs. The pass stands on these bytes.
 
 **The gate's cases** (gate-check.md, 9015f55), against RV2: they cover it, and say plainly what no program checks. Two to add: (a) a run without the statement that its people are made up, who played it, on which version, and what was not tried, refused as a missing field; (b) a group without Dinis's yes (event id) in runs.json, refused like a missing reader's yes.
+
+## Added 2026-12-31T20:44Z: cl-2.security's gate trial
+cl-2.security's trial of runs.py 3e9f773a (Site__Agent__Security 2baaf6b, readings/rm.vault/, try-runs.py.txt) covers RV2 in part and one of my two cases: covered, a changed byte (wrong hash), private patterns, a missing group yes ('in_no_yes', my case b), check after a push; not tried, a run missing made_up, played_by, version or not_tried (my case a), and a group of two runs with one bad (RV2's 'one failure stops the whole group': the trial's list has one run only).
