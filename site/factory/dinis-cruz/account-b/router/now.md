@@ -455,3 +455,4 @@
 - 20:10Z wake 416: woke observability once for the counting round and rm.conductor; no new debriefs; told PA seven new or newer asks; no new ready Skills task; CRM 199 unchanged, AWS unchanged. Send conductor next 21:09. cl-1 has not yet confirmed the 20:20 totals.
 - 21:06Z: cl-2.maestro: wake observability before every counting run, from 00:09, no condition; a missed wake is made up at once and reported.
 - 21:10Z wake 417: two-hourly wake of send.conductor (rm.conductor working, skipped); told PA observatory now asks to push five patches; no new Send debriefs or ready Skills tasks; CRM 199 unchanged, AWS unchanged. Next: observability 00:09, b.maestro ping about 01:09.
+- 22:10Z wake 418: woke rm.conductor; told PA five new or newer asks; no new debriefs or ready Skills tasks; CRM 199 unchanged, AWS unchanged. Next: send.conductor 23:09, observability 00:09, b.maestro ping about 01:09.
