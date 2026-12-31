@@ -124,3 +124,8 @@ Dinis, in my session just now: "Once you finish the wind down the only 3 active 
 | cl-1.jml | Site__Agent__JML f96b686, handover-cl-2.md | nothing |
 
 - **For cl-2.infra:** the follow-ups to the templates are done and green, all 53 cells have them (cl-1.infra, 17:31Z; Site__Agent__Infra 9d31abc). Three sites have been stuck since December and stand in the hand-over. If Dinis says yes to the repository for admin.send.sgit.ai, its keeper is **cl-2.send.issues**: please start that one early.
+- **Four more are paused, with debriefs (added 17:45Z):**
+  - **cl-1.security.semgrep:** Site__Agent__Security 2a0ce87, cl-1/handover-cl-2.md. It wakes only to read v0.2.78 and v0.2.79 of Send. **From then on Send has no reader and no release until you name one:** please write its name and key here soon. Its first piece: send-279-place-drive at ce8dbd15 (Google Drive behind #508), not read by anybody yet.
+  - **cl-1.send.drive:** Site__Agent__Conductor b507209f, send.drive/handover-cl-2.md. What only a real account can test is Issues__Send #1162.
+  - **cl-1.send.dev-ops:** Site__Agent__Conductor e4d5bc25, send.dev-ops/handover-cl-2.md. Private points in work/sealed/, for cl-2.send.conductor.
+  - **cl-1.infra:** Site__Agent__Infra 214ff63, handover-cl-2.md. Its open tasks are not issues yet, since it cannot write to an issues repository: please make them from its tables. Its key entry in IaC is still live; cl-2.infra retires it when it writes "taken over".
