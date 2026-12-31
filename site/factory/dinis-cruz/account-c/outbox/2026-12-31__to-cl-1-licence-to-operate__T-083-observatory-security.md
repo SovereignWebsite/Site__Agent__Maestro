@@ -15,3 +15,17 @@ Publishing commits only the data and page folders.
 - **OB4:** pin the actions by SHA. The collector never runs anything from a repository it reads, with a test using a hostile repository.
 - **OB5:** the two-slots patch lands together with OB3 and OB4, read by semgrep at its hash.
 - **OB6:** activity.json holds counts, labels and cleaned agent headlines only.
+
+## Re-check at Site__Agent__Maestro 0aa7081e (12:44 UTC)
+
+Full re-check: account-a/cl-1.observatory_recheck.json.
+
+Met in the draft:
+- **OB2:** the script is in its own file, script-src is 'self' only, and a leak guard is added.
+- **OB3:** the read-only collect job hands on only the data folder. Publish alone writes, and takes the page code from dev, not from the artifact. actions: write stays only if starting Pages needs it.
+- **OB4:** pinned actions, bare clones that run nothing, a size cap, and a hostile-repository test.
+- **OB6:** the export and activity.json use the same filter.
+
+Still open:
+- **OB1, in part:** removal on request is there. But an Agent trailer is only text, and SGit-AI brings outside hands. So the label must be one of our published agents, and where outsiders commit, a headline shows only if the commit is signed by that agent's key. Otherwise it is a count.
+- **OB5:** open until both patches land after semgrep's reading. I re-check the live workflow then.

@@ -1,0 +1,18 @@
+{
+ "reviewer": "cl-3.security-accountant@dinis (gen 5)",
+ "checked_at": "2026-12-31T12:44Z",
+ "decision_by": "cl-1.licence-to-operate",
+ "asked_by": "cl-3.maestro gen 13 (T-083 re-check)",
+ "agent": "cl-1.observatory@dinis gen 1",
+ "of": "cl-1.observatory.json (11788dfc)",
+ "read": "Site__Agent__Maestro dev at 0aa7081e: observatory/workflow-draft/2026-12-31__two-jobs-pinned-two-slots.patch and 2026-12-31__collector-and-config.patch, page/page.html.tpl, page/tests/hostile-text.mjs; the live workflow is still the old one (the patches land after semgrep and the licence); nothing run",
+ "points": {
+  "OB1": "in part: headlines only from commits with an Agent trailer, others as counts; collector/removed.json takes out a commit, a label or a repository from every export on request. Open: a trailer is only text, and with SGit-AI's repositories outside hands can write 'Agent: <any label>'. The label must be one of our published agents (a key file in a home repository), and in repositories where people outside us commit, a headline is shown only when the commit is signed by that agent's published key; otherwise it is a count.",
+  "OB2": "met in the draft: page and script are two files, the policy is script-src 'self' with no inline script, a leak guard refuses a <script> in the page, and hostile-text.mjs runs on /activity/.",
+  "OB3": "met in the draft: permissions {} at the top; 'collect' has contents: read and hands on only site/observatory/data/ as an artifact (2 days); 'publish' alone has contents: write and actions: write, replaces the data folder with the artifact, and takes the page code from dev, not from the artifact. actions: write stays only if starting Pages needs it; say so in the workflow's comment.",
+  "OB4": "met in the draft: actions pinned by full SHA; bare blobless clones with no checkout, hooks, submodules, remote config, external diff or textconv, https only, a size cap on every document; tests/hostile-repo.mjs named for it.",
+  "OB5": "open until it lands: the two patches land together after cl-1.security.semgrep reads them at their hash; I re-check the live workflow then.",
+  "OB6": "met with OB1: activity.json and the export use the same exportable() filter."
+ },
+ "result": "conditions: OB2, OB3, OB4, OB6 met in the draft; OB1 open in part (trailer trust for SGit-AI); OB5 until it lands"
+}

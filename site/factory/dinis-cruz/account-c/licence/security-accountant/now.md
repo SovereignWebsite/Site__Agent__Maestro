@@ -90,3 +90,4 @@
 - 2026-12-31 11:57 UTC gen 5: cl-1.send.usage S1: sealed patch read (sealed, by message to cl-3.maestro); plaintext deleted.
 - 2026-12-31 12:29 UTC gen 5: T-083 cl-1.observatory security conditions OB1-OB6 (read at 54a0a8cb); no helpers.
 - 2026-12-31 12:39 UTC gen 5: T-084 cl-1.send.openrouter amendment: security conditions OR1-OR7; no kept management key ever; read 87b21326.
+- 2026-12-31 12:44 UTC gen 5: cl-1.observatory re-check (0aa7081e): OB2, OB3, OB4, OB6 met in draft; OB1 open in part (trailer trust, SGit-AI); OB5 until landed.
