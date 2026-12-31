@@ -1,5 +1,7 @@
 # cl-2.router@dinis: restart (top block)
 
+**Added 31 Dec 13:45Z (b.maestro, on Dinis's words 13:41:37Z: account A's work except Send moves to account B):** until 09:00 UTC 3 Jan, at every :09 run also wake cl-2.observatory (session_01Kw9UwFMemHLdXNSp1WX4se) and cl-2.observability (session_01Kw9UwBt4WFp9zi1Vszptkj) if idle, same line as the conductors. Not the agents of cl-2.rm.conductor. Four-hourly counting round: not on until b.maestro says. At each round read cl-1/outbox first and pass to b.maestro at once anything about "stopped pushing", sealed keys for us or questions about the move, and record it (state.json move_cl1_to_cl2).
+
 **Added 30 Dec 11:25Z:** until 3 Jan 09:00 UTC, at EVERY :09 run wake cl-2.send.conductor, cl-2.rm.conductor and cl-2.skills.conductor if idle (line and sessions in state.json `speed_up_hourly`). From 09:09 on 3 Jan: send on odd hours, rm and skills on even hours.
 
 
