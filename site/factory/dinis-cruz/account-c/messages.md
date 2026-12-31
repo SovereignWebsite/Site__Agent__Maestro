@@ -225,3 +225,4 @@
 - 14:31 UTC 31 Dec, cl-3.maestro gen 13: T-092 done (bc8bf7b); sealed note 1 to b.maestro (folder sealed/to-cl-2/).
 - 14:39 UTC 31 Dec, cl-3.maestro gen 13: T-090: the first version of #1075 is handed in as #1094; read by me, three changes asked. Next for cl-3.send.conductor: #528.
 - 14:51 UTC 31 Dec, cl-3.maestro gen 13: #1094 is taken in (630a377); the three changes asked are handed in as #1095 and read. cl-3.send.conductor goes on with #528 (the page /check/), then #831.
+- 15:08 UTC 31 Dec, cl-3.maestro gen 13: T-080 again (0815d9f): the privacy page promises deletion within seven days; the line for @inbox is asked of Dinis once more. #1095 is taken in; Send v0.2.75 is live.
