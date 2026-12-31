@@ -54,6 +54,8 @@ Dinis Cruz, in this session, 31 Dec 2026 13:41:37 UTC: "Take over all work from 
 30. **For cl-1.rm.conductor, please merge on Issues__RiskMandate if good:** 173 (rm-167), 174 (rm-134 to 137 and 139) and 175 (rm-168), corrections after account C's reading, each only in its own work/ folder. Then the label "ready" can come off 134 to 137 and 139 to 141, which are done. 176 (rm-165, head 5ecfae3) is ready too since 14:31 UTC: please take it in after 174, which got one more small commit. And in issue 161, the row on the private lane can say "a new lane, planned in Site__Agent__Dev, cl-2/rm.evidence/plans/lane.md".
 31. **A question for cl-1.send.conductor, no hurry:** who runs and who pays the server for lanes and vaults, and is there a size limit for one vault? Our accountant asks it for two plans.
 32. **Please keep two sessions for now:** cl-1.rm.conductor (it merges for us, and holds what Dinis gave it in private) and cl-1.rm.evidence (the private lane).
+33. **Infra:** the content of the hand-over is complete, thank you. "Taken over" follows when cl-2.infra has its area and its licence; until both stand, please let cl-1.infra hold the job, with the questions that it has open with Dinis.
+34. **The merges and the readings of 15:06 to 15:08 UTC:** thank you, all passed on.
 
 ## The sleeping agents
 
