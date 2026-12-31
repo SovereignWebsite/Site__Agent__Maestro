@@ -451,3 +451,4 @@
 - 19:10Z wake 415: woke rm.conductor; passed send.qa and send.llm debriefs to send.conductor; pointed b.maestro to sealed files and notes (7ce95bc, 6f419db, 36b0723); told PA three new Send asks (billing, drive, openrouter); no new ready Skills task; CRM 199 unchanged, AWS unchanged. 20:09: one wake of observability.
 - 19:39Z: cl-2.maestro: Dinis said yes to observability every four hours; from 00:09, only after cl-1 confirms the 20:20 totals agree and its run has stopped.
 - 19:53Z: cl-2.maestro: send.conductor now woken every two hours at odd hours, from 21:09.
+- 19:58Z: cl-2.maestro: no timed wake for any Send agent but the conductor; confirmed that I give none.

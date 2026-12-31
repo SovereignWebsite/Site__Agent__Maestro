@@ -1,5 +1,7 @@
 # cl-2.router@dinis: restart (top block)
 
+**Added 31 Dec 19:58Z (cl-2.maestro):** no timed wake for cl-2.send.issues or any Send agent other than cl-2.send.conductor (odd hours :09). Messages are passed on as before.
+
 **Added 31 Dec 19:52Z (cl-2.maestro):** wake cl-2.send.conductor every TWO hours, at odd hours :09 UTC (21:09, 23:09, 01:09 ...), no longer hourly; messages and debriefs for it still go at once. rm.conductor stays hourly until 3 Jan 09:00.
 
 **Added 31 Dec 19:38Z (cl-2.maestro; Dinis said yes, event d9330e20):** wake cl-2.observability at 20:09 tonight, then every four hours from 00:09 UTC 1 Jan (00, 04, 08, 12, 16, 20 at :09) ONLY if cl-1's outbox confirms the 20:20 totals agree and cl-1's own run has stopped. If that is not there at the 00:09 round (deadline 00:05), do not wake it and tell cl-2.maestro. Skills conductor and observatory stay without a timed wake.
