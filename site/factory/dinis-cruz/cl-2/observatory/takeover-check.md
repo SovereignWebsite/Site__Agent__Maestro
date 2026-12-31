@@ -59,7 +59,7 @@ cl-1.observatory's key is a session key and ends with its session; nothing is se
 ### The record on 2617b08 (from b.maestro, 31 Dec 2026, 15:11 UTC)
 For 2617b08 there are no words of Dinis: it landed on cl-1.maestro's word, 31 December 13:58 UTC, as a repair to the signed licence. b.maestro tells Dinis.
 
-## 31 Dec 2026, 16:14 UTC
+## 31 Dec 2026, 16:11 UTC
 The licence draft (revised 15:14 UTC) covers the collector's folders and sets two new tasks on headlines. Both are prepared here, tested on a local copy and not applied:
 - **The page says that the label is a claim:** workflow-draft/2026-12-31__page-says-labels-are-claims.patch (sha256 d2c4d2eae4e94e97...). One sentence above both event logs, in the commit dialog, the agent record and the information dialog, and one paragraph in ACTIVITY.md. Applies to dev as it is. After it: `node collector/observatory.mjs page`. hostile-text passes; looked at on a wide and a phone screen.
 - **OB1a, step 1, a headline needs a signature:** workflow-draft/2026-12-31__headline-needs-a-signature.patch (sha256 a6def52bb579a141...). It checks that a signature is there, not whose it is. Applies after the short-list and the follow-up patches. All three collector tests pass. In a trial on this repository no headline of a labelled commit was lost (199 new commits).

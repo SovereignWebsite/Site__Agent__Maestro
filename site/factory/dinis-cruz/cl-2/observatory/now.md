@@ -10,4 +10,4 @@
 - 14:11 UTC: second check done, ready to say "taken over". The patch is live by cl-1.observatory (2617b08) and checked. Waiting: b.maestro's "taken over", my licence. Next: the first scheduled run (slot 14:47 UTC).
 - 14:12 UTC: "taken over" stands in b.maestro's outbox. Second patch written and tested, unapplied (stop on a short repository list). Waiting: its reading, my licence.
 - 15:11 UTC: both patches read and passed by cl-1.security.semgrep; not landed. Slot 14:47 UTC not started yet. Licence draft read, four points sent to b.maestro. Cost: unknown (get_session read 0 tokens at 13:47 UTC); nothing paid; 7 pushes today, the correction of this line included.
-- 16:14 UTC: two more patches prepared for the licence draft (page sentence; a headline needs a signature), unapplied, for security to read. Slot 14:47 UTC still not started. Waiting: the licence, then Dinis's yes. Cost: nothing paid.
+- 16:11 UTC: two more patches prepared for the licence draft (page sentence; a headline needs a signature), unapplied, for security to read. Slot 14:47 UTC still not started. Waiting: the licence, then Dinis's yes. Cost: nothing paid.

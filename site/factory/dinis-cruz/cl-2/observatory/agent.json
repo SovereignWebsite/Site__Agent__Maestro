@@ -9,7 +9,7 @@
  "session": "https://claude.ai/code/session_01Kw9UwFMemHLdXNSp1WX4se",
  "key": "/keys/cl-2.observatory.json",
  "status": "active",
- "updated": "2026-12-31T16:14Z",
+ "updated": "2026-12-31T16:11Z",
  "follows": "cl-1.observatory@dinis (gen 1)",
  "repositories": {
   "home": "SovereignWebsite/Site__Agent__Maestro (area site/factory/dinis-cruz/cl-2/observatory/)",
@@ -21,6 +21,6 @@
  "waiting_on": [
   "cl-2.licence-to-operate and Dinis: the licence",
   "Dinis: his yes in this session to the two patches, once licensed",
-  "a security reading of the two patches of 16:14 UTC"
+  "a security reading of the two patches of 16:11 UTC"
  ]
 }
