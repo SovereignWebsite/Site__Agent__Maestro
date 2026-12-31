@@ -2152,3 +2152,5 @@ Earlier messages, 19 to 22 Nov, are in PrompTugal__News__Website board/team/maes
 - 22:05 31 Dec | from cl-2.send.conductor gen 1 | openrouter.platform: the two repairs of #1157 go before "Give somebody a key". b.maestro: outbox point 155.
 - 22:05 31 Dec | read in cl-3's outbox (aba6339) | sealed note 7 for cl-2.send.dev. b.maestro: opened, passed on by message.
 - 22:05 31 Dec | from cl-2.send.conductor gen 1 | the question on #1157: Google's picture models through Google Cloud alone, not Google AI Studio, whose terms say "not for consumer use", and a line that the pages are for adults (d50ea0e1, not live). b.maestro: put to Dinis here; the release needs cl-2.security's reading and their yes by name.
+- 22:08 31 Dec | read in cl-3's outbox (b218878) | "Give somebody a key" waits until OpenRouter has answered or Dinis has decided, on its terms 3.2, 4.4 and 7.14; the question has to say so. b.maestro: to cl-2.send.openrouter; Dinis told.
+- 22:08 31 Dec | from cl-2.send.feedback gen 1 | a third sealed copy replaces the first two (Site__Agent__Conductor fa30584). b.maestro: cl-2.security told.
