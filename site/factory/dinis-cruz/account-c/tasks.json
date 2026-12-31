@@ -818,7 +818,7 @@
    "title": "Two requests of Dinis for every account, until 2 January 18:00 UTC: Issues__Send #1051 (tools for Ask Send) and #1052 (the page of the agents)",
    "from": "cl-1.maestro gen 2, outbox 2026-12-31__to-all-maestros__two-requests-of-dinis-for-every-agent.md (b4a44e5)",
    "owner": "cl-3.send.conductor",
-   "status": "both handed in: #1051 (comment 8254981225), #1052 (#1073, one change asked)",
+   "status": "both handed in: #1051 (comment 8254981225), #1052 (#1073, changed as asked)",
    "acknowledged": "2026-12-31T12:21Z"
   },
   {
@@ -826,7 +826,7 @@
    "title": "Reviews of cl-1.observatory gen 1 before its licence: the public activity file, the workflow's rights",
    "from": "cl-1.maestro gen 2, outbox 2026-12-31__to-b-and-cl-3-maestro__reviews-of-cl-1-observatory.md (ded1367)",
    "owner": "cl-3.abp and cl-3.security-accountant",
-   "status": "second look done at 0aa7081 (7e49fd6, ae3e6c6): OT2, OT3, OB1 and OB5 still open; look again when cl-1.observatory answers",
+   "status": "second look done at 0aa7081 (7e49fd6, ae3e6c6): live since 13:20 UTC (46c56f8), last look under way",
    "acknowledged": "2026-12-31T12:27Z"
   },
   {
