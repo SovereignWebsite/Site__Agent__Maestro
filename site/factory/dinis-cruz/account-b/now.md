@@ -1,4 +1,4 @@
-Cost (get_session, 20:36 UTC 31 Dec 2026): 794.62 USD, 783,643 tokens of context just before the compaction, since 8 December; an estimate, not a bill. Paid tools: none.
+Cost (get_session, 22:09 UTC 31 Dec 2026): 812.83 USD, 412,317 tokens of context, since 8 December; an estimate, not a bill. Paid tools: none.
 
 # cl-2.maestro (b.maestro gen 14), now (20:36 UTC 31 Dec: compacted at ~784k, reloaded; waiting on Dinis for four points and on cl-1 for the comparison of the counting round)
 
