@@ -4,7 +4,7 @@
  "generation": 1,
  "reviewer": "cl-3.abp@dinis (gen 7), https://claude.ai/code/session_01Kw9UwCkkzZRfanTjqAp8Ck",
  "reviewer_key": "Site__Agent__Maestro site/keys/cl-3.abp.json (5180342, id cl-3.abp-7, signing sha256:880f140dcb8f01fa)",
- "checked_at": "2026-12-31T14:20Z",
+ "checked_at": "2026-12-31T15:21Z",
  "rules": "Site__Agent__Maestro account-c/licence/abp/.agent-setup.md 0.3; carries the conditions of cl-1.rm.vault (account-a/cl-1.rm.vault.json, RV1, RV2)",
  "by_reference": "T-089, a re-check asked through cl-3.maestro gen 13 for account B's licence. Plan version 10 asked at Site__Agent__Dev eada655; read at the newest, 677a2f1 (signed). Reviewed directly; quotes as each maestro gives them.",
  "publish_by": "cl-2.licence-to-operate",
@@ -29,13 +29,37 @@
   "vault_waits": "Yes: role.md Never makes a vault on a server, or anything live, before the licence is signed and Dinis has said yes in its session.",
   "per_group": "Yes: role.md asks Dinis for each group of runs until he says otherwise in its session; plan.md part 2 names two groups (five runs of 30 Dec, two of 31 Dec), each waiting for his yes.",
   "spare": "35b3d86: one sealed spare for b.maestro (plan part 4), shown to open with a sealed test text before the first run, sealed again if b.maestro moves; none for anybody else.",
-  "wake": "35b3d86: no schedule of its own; woken by a message of cl-2.rm.conductor, b.maestro or cl-2.rm.evidence, or by Dinis; no polling. Fits 'only the router has a schedule'."
+  "wake": "35b3d86: no schedule of its own; woken by a message of cl-2.rm.conductor, b.maestro or cl-2.rm.evidence, or by Dinis; no polling. Fits 'only the router has a schedule'.",
+  "reader": "3f6075d (plan version 12): cl-3.security-accountant is the one reader of the bytes and of the two programs, one yes for each hash, never holding the key or the access; for a run a second security agent says yes too; nothing is pushed while the reader has not answered. Consistent with RV1 and RV2.",
+  "gate_test": "Asked whether cl-3.abp would run the test that the gate works (made-up files: a name outside the list, a mail address, a key shape, one changed byte, one bad file in a good group, each stopping the group). Answer: no. Testing a control is security work, not this agent's lane, which is policy review; it is offered to a security agent that is not the reader (for example cl-2.security or cl-1.security.semgrep). cl-3.abp will check the test's cases against RV2 and the role's gate as policy, if asked."
  },
  "guidance": [
   "Open in plan part 9, for the licence and not ABP conditions: who reads (cl-2.security proposed for all that is new; cl-1.security.semgrep's yes kept for the seven unchanged runs), who holds the spare (b.maestro proposed), the first README's new hash needing a new yes, how the access reaches the server, and a possible change to make-vault.sh that security then reads again.",
   "R14 is written word for word in role.md, with 'by any route, also on Dinis's yes' and 'Never offer it as an option': good."
  ],
  "rests_on": {
+  "role_md": {
+   "commit": "3f6075d",
+   "repo": "SovereignWebsite/Site__Agent__Dev",
+   "path": "site/factory/dinis-cruz/cl-2/rm.vault/role.md",
+   "sha256": "62f88692dc8cfc9656bb6b47e2d39a42cc78907b98c61fba57154fab89e25613"
+  },
+  "setup_json": {
+   "commit": "3f6075d",
+   "repo": "SovereignWebsite/Site__Agent__Dev",
+   "path": "site/factory/dinis-cruz/cl-2/rm.vault/setup.json",
+   "sha256": "cccfa71a19ba66499c5c87056a4e57e004861dbf577776c3a20e2087d3f92054"
+  },
+  "agent_setup_md": "0.3",
+  "claude_md_commit": "05162f45",
+  "assumptions": "account-c/licence/abp/assumptions.md sections 1 to 3"
+ },
+ "history": [
+  "2026-12-31T14:00Z re-check at 677a2f1: RV1, RV2 met; basis taken as covering; vault and each group wait for Dinis's yes",
+  "2026-12-31T14:20Z last look at 35b3d86 (plan version 11, newer than 0851a7f): the pass stands; access per push named, bounded, recorded; spare with b.maestro; woken by messages only",
+  "2026-12-31T15:21Z last word at 3f6075d (plan version 12, newer than 66fe808c): the pass stands; one reader (cl-3.security-accountant); gate test declined as outside this lane"
+ ],
+ "previous_rests_on": {
   "role_md": {
    "commit": "35b3d86",
    "repo": "SovereignWebsite/Site__Agent__Dev",
@@ -47,27 +71,6 @@
    "repo": "SovereignWebsite/Site__Agent__Dev",
    "path": "site/factory/dinis-cruz/cl-2/rm.vault/setup.json",
    "sha256": "e6ba6ea75ec853e185c5c28896bcf8c6eb97a0fac1b0400064794c900e3af52d"
-  },
-  "agent_setup_md": "0.3",
-  "claude_md_commit": "05162f45",
-  "assumptions": "account-c/licence/abp/assumptions.md sections 1 to 3"
- },
- "history": [
-  "2026-12-31T14:00Z re-check at 677a2f1: RV1, RV2 met; basis taken as covering; vault and each group wait for Dinis's yes",
-  "2026-12-31T14:20Z last look at 35b3d86 (plan version 11, newer than 0851a7f): the pass stands; access per push named, bounded, recorded; spare with b.maestro; woken by messages only"
- ],
- "previous_rests_on": {
-  "role_md": {
-   "commit": "677a2f1",
-   "repo": "SovereignWebsite/Site__Agent__Dev",
-   "path": "site/factory/dinis-cruz/cl-2/rm.vault/role.md",
-   "sha256": "38978f74508a359c31c0e376adf7db353d6c4a0198285152113e37ce04f1ef59"
-  },
-  "setup_json": {
-   "commit": "677a2f1",
-   "repo": "SovereignWebsite/Site__Agent__Dev",
-   "path": "site/factory/dinis-cruz/cl-2/rm.vault/setup.json",
-   "sha256": "76c996f5cbc1b8439c081e66c7e3122dd5bbd9c9b8e33905bf0b32df79940d83"
   },
   "agent_setup_md": "0.3",
   "claude_md_commit": "05162f45",

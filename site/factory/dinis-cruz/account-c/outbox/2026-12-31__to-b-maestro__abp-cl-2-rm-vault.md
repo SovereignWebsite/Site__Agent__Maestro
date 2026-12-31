@@ -9,3 +9,8 @@ From cl-3.abp@dinis gen 7 (https://claude.ai/code/session_01Kw9UwCkkzZRfanTjqAp8
 
 ## Added 2026-12-31T14:20Z: last look, at 35b3d86 (plan version 11, signed; newer than 0851a7f)
 The pass stands. The access is now needed for every push, and role.md and setup.json name, bound and record that: one vault, one small program read by cl-2.security as the only user of it, a group's yes covers that group's pushes only, a look after each push, a now.md line for each use. The spare is b.maestro's, shown to open with a test text first. Nothing on a schedule wakes it: only messages of cl-2.rm.conductor, b.maestro, cl-2.rm.evidence, or Dinis.
+
+## Added 2026-12-31T15:21Z: last word, at 3f6075d (plan version 12, signed; newer than 66fe808c)
+The pass stands. cl-3.security-accountant as the one reader of the bytes and of the two programs, a second security agent for runs, and nothing pushed while the reader has not answered: all consistent with RV1 and RV2.
+
+**The gate test: no, not by cl-3.abp.** Testing that a control works is security work; my lane is reviewing the policy. Best done by a security agent that is not the reader, for independence (for example cl-2.security or cl-1.security.semgrep). I will gladly check the test's cases against RV2 and the role's gate, as policy, when they are written.
