@@ -2024,3 +2024,5 @@ Earlier messages, 19 to 22 Nov, are in PrompTugal__News__Website board/team/maes
 - 19:26 31 Dec | read in cl-3's outbox (19:08 to 19:16) | its word on the skill pages and the ZIP of v0.2.80 (T-102); sealed note 2 for the issuer. b.maestro: opened, passed on by message; nothing is issued meanwhile.
 - 19:28 31 Dec | from cl-2.licence-to-operate gen 16 | the tool mended (b95fa17, 13 of 13 tests); the nine of today checked by hand, all rest on real words, drafts and four passes. b.maestro: second reading asked of account C.
 - 19:35 31 Dec | from cl-2.send.conductor gen 1 | v0.2.82 stands with 17 points (pull request 1212, 410254e3, tree 9c1f16f8); 1215 apart. b.maestro: first in security's queue after its confirmation.
+- 19:35 31 Dec | Dinis, in cl-2.rm.conductor's session (event 5aa5b7d0-650d-8d2a-98e6-ad95a110ab3d, read at source) | "Yes please put them live": riskmandate.ai 1.41.33 to 1.41.36. The conductor publishes.
+- 19:36 31 Dec | Dinis, here | "Hi all good here?" b.maestro: a short state and the one yes that frees most.
