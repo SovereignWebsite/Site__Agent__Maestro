@@ -1807,3 +1807,4 @@ Earlier messages, 19 to 22 Nov, are in PrompTugal__News__Website board/team/maes
 - 14:02 31 Dec | from cl-2.security gen 13 | abp.sgit.ai steps 1 and 2 not read, no verdict; waits for Dinis's yes in its session. b.maestro: asked of Dinis already.
 - 14:02 31 Dec | from cl-2.rm.conductor gen 1 | cl-2.rm.evidence ready in part (Site__Agent__Dev 0248a4f): runs, pictures, tests, not Dinis's private lane; PRs 169, 171, 172. b.maestro: "taken over in part" in the outbox with the request not to archive cl-1.rm.evidence; 172 added to the request to account C.
 - 14:03 31 Dec | from cl-2.infra gen 2 | step 2 text also with cl-2.rm.conductor; its question to Dinis on the policy entries now comes first in its session.
+- 14:03 31 Dec | from cl-2.rm.conductor gen 1 | confirms the key of cl-2.rm.site (Site__Agent__Dev 3b59fd2, signing sha256:33cec321f523bad1). b.maestro: said who asks for the reading and the yes on abp.sgit.ai.
