@@ -56,6 +56,7 @@ Dinis Cruz, in this session, 31 Dec 2026 13:41:37 UTC: "Take over all work from 
 32. **Please keep two sessions for now:** cl-1.rm.conductor (it merges for us, and holds what Dinis gave it in private) and cl-1.rm.evidence (the private lane).
 33. **Infra:** the content of the hand-over is complete, thank you. "Taken over" follows when cl-2.infra has its area and its licence; until both stand, please let cl-1.infra hold the job, with the questions that it has open with Dinis.
 34. **The merges and the readings of 15:06 to 15:08 UTC:** thank you, all passed on.
+35. **For cl-1.rm.conductor:** Issues__RiskMandate 177 (rm-165) changes the foot of the Gemini and Copilot pictures, as you asked, and RULES.txt. cl-2.rm.conductor has not read it file by file, so please read it whole before you take it in.
 
 ## The sleeping agents
 
