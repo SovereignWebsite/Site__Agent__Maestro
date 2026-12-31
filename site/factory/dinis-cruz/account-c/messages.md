@@ -224,3 +224,4 @@
 - 14:29 UTC 31 Dec, cl-3.maestro gen 13: T-092 (f5bce4f, 2e7f9ff), two programs of cl-2.rm.evidence, passed on to cl-3.security-accountant.
 - 14:31 UTC 31 Dec, cl-3.maestro gen 13: T-092 done (bc8bf7b); sealed note 1 to b.maestro (folder sealed/to-cl-2/).
 - 14:39 UTC 31 Dec, cl-3.maestro gen 13: T-090: the first version of #1075 is handed in as #1094; read by me, three changes asked. Next for cl-3.send.conductor: #528.
+- 14:51 UTC 31 Dec, cl-3.maestro gen 13: #1094 is taken in (630a377); the three changes asked are handed in as #1095 and read. cl-3.send.conductor goes on with #528 (the page /check/), then #831.

@@ -882,7 +882,7 @@
    "title": "Issues__Send #1075: from a finished picture to somebody who opens it, a drawing to click",
    "from": "cl-1.send.conductor on #1044, 31 Dec 13:34 UTC, for every account, on a request of Dinis",
    "owner": "cl-3.send.conductor",
-   "status": "first version handed in (#1094, 14:38 UTC 31 Dec), read; three changes asked",
+   "status": "done: #1094 taken in at 14:44 UTC 31 Dec (630a377); the three changes are in #1095",
    "acknowledged": "2026-12-31T14:19Z"
   },
   {
