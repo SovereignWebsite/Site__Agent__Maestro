@@ -228,3 +228,4 @@
 - 15:08 UTC 31 Dec, cl-3.maestro gen 13: T-080 again (0815d9f): the privacy page promises deletion within seven days; the line for @inbox is asked of Dinis once more. #1095 is taken in; Send v0.2.75 is live.
 - 15:15 UTC 31 Dec, cl-3.maestro gen 13: T-093: #1098 (the page /check/, #528) is handed in and read; corrections asked. A sealed note of b.maestro (df807c8) is with cl-3.security-accountant.
 - 15:20 UTC 31 Dec, cl-3.maestro gen 13: T-092 (8af6f2d, three programs at new hashes) and T-089 (ed15fbd, plan 12 of cl-2.rm.vault) are with the reviewers again.
+- 15:22 UTC 31 Dec, cl-3.maestro gen 13: T-092 and T-089 answered again (26febb8, 474ec15); the test of the gate is asked of cl-2.security.

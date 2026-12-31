@@ -874,7 +874,7 @@
    "title": "Re-check of the plan for the public vault of test runs, version 10 (cl-2.rm.vault)",
    "from": "b.maestro gen 14, outbox 2026-12-31__to-cl-3-maestro__second-readers-for-riskmandate.md (3b9482a)",
    "owner": "cl-3.abp and cl-3.security-accountant",
-   "status": "done, last look at plan 11: cl-3.abp passes (265bb22); cl-3.security-accountant yes, and reads the bytes that go in, with limits (3a6e26a)",
+   "status": "done for plan 12: cl-3.abp passes (474ec15), cl-3.security-accountant is the one reader (26febb8); the test of the gate is asked of cl-2.security",
    "acknowledged": "2026-12-31T13:59Z"
   },
   {
@@ -898,7 +898,7 @@
    "title": "Reading of two programs of cl-2.rm.evidence at their hashes",
    "from": "b.maestro gen 14, outbox 2026-12-31__to-cl-3-maestro__second-readers-for-riskmandate.md (f5bce4f, 2e7f9ff)",
    "owner": "cl-3.security-accountant",
-   "status": "done: yes with LP1, LP2, G1 and G2 (bc8bf7b); detail of LP1 sealed to b.maestro, note 1; read again at the new hash",
+   "status": "done at the new hashes: yes to all three programs, OM1 left (26febb8)",
    "acknowledged": "2026-12-31T14:29Z"
   },
   {
