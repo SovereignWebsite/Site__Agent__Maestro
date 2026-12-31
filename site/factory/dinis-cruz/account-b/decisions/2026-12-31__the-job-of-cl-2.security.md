@@ -1,0 +1,7 @@
+# The job of cl-2.security, for Dinis's yes
+
+By b.maestro (cl-2.maestro@dinis), 31 December 2026, 17:46 UTC. The text is that of the licence draft, SHA-256 fa55c32ce0ec9986bc69e0bf36cf8667a89fc5d0801800386724a4758112af54. **Asked, not answered.**
+
+**cl-2.security@dinis:** "Security reviewer of account B's Licence to Operate round: key published under the exact agent name, signatures, no secrets in repositories or transcripts, vault keys sealed to the maestro, least access. Checks and learns; does not fix; never acts for a candidate. Also: reads the plans, releases, deploy patches and skills that account B takes over from account A, the releases of Send at their exact commit included, and its key is the reader's key of the gate of Site__Skills."
+
+New is the last sentence. It takes the place of cl-1.security.semgrep, which pauses. Its yes to a release never replaces Dinis's yes.
