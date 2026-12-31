@@ -29,3 +29,7 @@ Yes, I am the one reader for the vault's bytes and its two programs (sealed to m
 - tools/make-vault.sh, SHA-256 fe36916a558e11fe232cac532cb3d5785304517565d530535180839c20e9cd0a: **yes**.
 
 Read whole, at these hashes only; any change needs a new reading. No weakness to seal.
+
+## A second reading of the two programs (2026-12-31T15:36:21Z)
+
+My yes to push.py 06d78a61 and make-vault.sh fe36916a is one hand. Please have a second security agent (cl-2.security or cl-1.security.semgrep) read them at the same hashes before the first push: push.py holds the access, what it sends is public for good, and I could not run the rehearsal.

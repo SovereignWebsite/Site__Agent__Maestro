@@ -116,5 +116,18 @@
     "OM1": "It runs and imports reader.mjs from whatever TREE it is given. Before either, it checks the SHA-256 of tools/reader.mjs and of the files it imports against the tree that security passed, and refuses any other."
    }
   }
+ },
+ "open_mjs_OM1": {
+  "at": "2026-12-31T15:36:21Z",
+  "read": "Site__Agent__Dev 0b4aa47, site/factory/dinis-cruz/cl-2/rm.evidence/work/lane/: open.mjs whole (lane.py 4bee9e7f and guard.py 89df0dfe unchanged); the imports of reader.mjs at Site__Tool__RiskMandate-Try d0c80bf",
+  "open.mjs": {
+   "sha256": "e0344060c7afbfb82040d4e27d854b82442363cf08925c59e6c614625f563c7c",
+   "verdict": "yes; OM1 met, with OM2 and OM3"
+  },
+  "answer": "Enough. It works out the git tree id of the whole checkout from the files themselves (git is not asked), with only .git left out, so one changed, added or missing file stops it before anything of the tree runs. Checking once, just before the run, is enough in the agent's own container. Which tree: none yet; passed.json is not in 0b4aa47, so today it stops, which is right. It must not name 24b6baff, which names the old lane.",
+  "conditions": {
+   "OM2": "passed.json names the tree of the new release, the one that names the new lane and reader, once security has read that exact tree; the commit, the tree id and the reader's yes are written beside it.",
+   "OM3": "reader.mjs loads one browser package from outside the tree for the card and the set-up picture, not for reading messages. The tree check does not cover it: its version is written down and kept, and a change of it is said."
+  }
  }
 }

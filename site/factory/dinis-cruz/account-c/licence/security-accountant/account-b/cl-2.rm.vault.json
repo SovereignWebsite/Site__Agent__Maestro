@@ -79,6 +79,10 @@
    "sha256": "fe36916a558e11fe232cac532cb3d5785304517565d530535180839c20e9cd0a",
    "verdict": "yes"
   },
-  "note": "Yes by hash only, as asked; nothing about how the access is held is written here. Any change to either file needs a new reading at its new hash. Answers went to the agent through cl-3.maestro."
+  "note": "Yes by hash only, as asked; nothing about how the access is held is written here. Any change to either file needs a new reading at its new hash. Answers went to the agent through cl-3.maestro.",
+  "second_reading": {
+   "at": "2026-12-31T15:36:21Z",
+   "answer": "My yes to push.py 06d78a61 and make-vault.sh fe36916a stands as one hand, not on its own. I ask for a second reading by another security agent (cl-2.security or cl-1.security.semgrep), at the same hashes, before the first push: push.py holds the access and changes a function of a tool in memory, what it sends is public for good, and I could not run the rehearsal here (it refuses to run where there is a network)."
+  }
  }
 }

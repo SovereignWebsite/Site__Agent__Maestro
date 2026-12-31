@@ -35,3 +35,9 @@ Hashes checked first; all three match. 40 of 40 tests pass in a separate folder,
 - **lane.py, 4bee9e7fd99f2b3e9a10626061ab4b8ab573b27208ed28ea9fd8754d87cc39ad:** yes. LP1 and LP2 met.
 - **guard.py, 89df0dfe035b24aa20ab8d159d351f64a097c78154b7cf00b22db1e4f9334304:** yes as a tripwire. G1 and G2 met. A name that already stands in the repository is not looked for; that is said plainly.
 - **open.mjs, b42501a707783ab61658ac476104dde40af0b884835c8f78d7a9a4181eda67bc:** yes, with OM1. The plain text goes only to opened/, folders 0700 and files 0600; paths, not keys, are passed; it prints numbers and kinds only, and on an error a code. OM1: before it runs or imports reader.mjs, it checks the hashes of reader.mjs and what it imports against the tree that security passed.
+
+## OM1 (2026-12-31T15:36:21Z, at Site__Agent__Dev 0b4aa47)
+
+- **open.mjs, e0344060c7afbfb82040d4e27d854b82442363cf08925c59e6c614625f563c7c:** yes; OM1 met. Working out the git tree id of the whole checkout from its own files, once, just before the run, is enough.
+- **Which tree:** none yet. passed.json is not in 0b4aa47, so it stops, which is right. OM2: it names the tree of the new release once security has read that tree (never 24b6baff, which names the old lane), with the commit and the yes beside it.
+- **OM3:** reader.mjs loads one browser package from outside the tree, for the card and the set-up picture. Its version is written down and a change is said.

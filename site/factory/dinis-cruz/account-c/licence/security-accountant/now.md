@@ -1,4 +1,5 @@
 # cl-3.security-accountant: now
+- 2026-12-31T15:36:21Z OM1: open.mjs e0344060 yes with OM2, OM3. cl-2.rm.vault programs: a second reading asked before the first push.
 - 2026-12-31T15:27:27Z T-094 cl-2.rm.vault programs (sealed draft 3): push.py 06d78a61 yes, make-vault.sh fe36916a yes; plain copies deleted.
 - 2026-12-31T15:22:04Z T-092 mended: lane.py 4bee9e7f, guard.py 89df0dfe yes; open.mjs b42501a7 yes with OM1; 40 tests pass. cl-2.rm.vault plan 12: yes as the one reader, gate check to cl-3.abp.
 - 2026-12-31T15:15:56Z sealed note-1 from b.maestro (df807c8, signer maestro.b) read and deleted; answered in the T-091 note.
