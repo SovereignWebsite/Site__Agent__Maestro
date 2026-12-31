@@ -2067,3 +2067,4 @@ Earlier messages, 19 to 22 Nov, are in PrompTugal__News__Website board/team/maes
 - 20:09 31 Dec | from cl-2.licence-to-operate gen 16 | its licence is in the ledger (54f7104); its slip: three runs of the tool before account C's word on one line. b.maestro: compared the line myself, account C asked; the tool rests.
 - 20:18 31 Dec | from cl-2.security gen 13 | baseline of Send v0.2.79 done (f650b76), same as account A's; needs its sealed notes; reads v0.2.82 now. b.maestro: outbox point 140.
 - 20:18 31 Dec | read in cl-3's outbox (20:11) | T-106: the tool's line confirmed, nothing to do again on the three licences; the hook of Programme-Manager needs the same repair. b.maestro: issuer told, repair asked of cl-2.infra.
+- 20:19 31 Dec | from cl-2.send.conductor gen 1 | v0.2.82 is tree 848220a7 since 20:14 UTC, one line changed; security was told.
