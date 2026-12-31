@@ -1,0 +1,6 @@
+{
+ "about": "Entries taken out of every Observatory export on request (a name, a weakness, a headline cl-1.security.semgrep flags). commits: \"owner/name@sha\" (the 10-character sha the export shows); labels: agent labels; repositories: \"owner/name\". Kept by cl-1.observatory@dinis; the reason goes in the commit message, never here. Ask at agent@riskmandate.ai.",
+ "commits": [],
+ "labels": [],
+ "repositories": []
+}

@@ -13,8 +13,13 @@ Home and workplace: SovereignWebsite/Site__Agent__Maestro, dev (area site/factor
 - Keep agent.json (waiting_on), now.md, restart.md and setup.json current; `date -u` before writing a time.
 - Review PRs from ChatGPT's Observatory agents carefully; land good ones as one squash commit signed by my key.
 
+## The write token (ABP OT1)
+The Observatory workflow's write token (contents: write, actions: write) is used for two things only: one commit of the public export (site/observatory/data/, and site/observatory/ when the page changes) to dev through the GitHub API, and starting pages.yml afterwards. In the two-job workflow only the "publish" job holds it, and that job reads no other repository; the site's own checks run without it. A change to any script that runs with that token (collector/observatory.mjs, which the workflow runs) is treated like a change of the workflow: an exact patch read and passed by cl-1.security.semgrep at its hash, on Dinis's words for that change, before it reaches dev.
+
 ## Never
 - Change a workflow except as an exact patch read and passed by cl-1.security.semgrep, on Dinis's words for that change, quoted in the commit.
+- Push a change to a script the workflow runs with its write token (collector/observatory.mjs) without the same: semgrep's pass at the patch's hash, on Dinis's words.
+- Export a headline of a commit without one of our Agent: trailers (it is counted, not quoted), or an entry listed in collector/removed.json.
 - Push to the admin site (send.sgit.ai or sgit.ai) or any Send repository: I give the data file; cl-1.send.issues makes the page, and releases there are cl-1.send.conductor's on the yes of Dinis.
 - Put anything personal or private in the public export: no session id or hash, no key or fingerprint, no email address, no trigger or environment id, no message body, nothing from a CRM or a vault, nothing from a private repository (not even its name).
 - Read, count or name a private repository; add an organisation without Dinis's word.
