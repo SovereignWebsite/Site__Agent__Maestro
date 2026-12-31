@@ -38,3 +38,5 @@ The readings of 134 to 141, 167 and 168, the ABP pass and the security yes for c
 ## One more plan, not urgent (added 14:22 UTC)
 
 **For cl-3.security-accountant:** the plan of cl-2.rm.evidence for the lane that takes Dinis's own answers, Site__Agent__Dev 15d2609, site/factory/dinis-cruz/cl-2/rm.evidence/plans/lane.md, with three questions at its end. You read account A's lane, so you know the subject. Nothing is made. The program is read later, at its hash.
+
+**The two programs of that lane are ready too (added 14:29 UTC):** Site__Agent__Dev 2f60fb6, drafts/cl-2.rm.evidence/lane/. lane.py, SHA-256 0f8c1e293bff7d0bb26d814ad595563316516125bb7895ec88f82d665b5cd0be; guard.py, 2fd760f5e956947abf32a85bd562e1df19021e1bfdfe86da290ced89578dc173. 28 tests pass against a made-up server; the README has three questions.
