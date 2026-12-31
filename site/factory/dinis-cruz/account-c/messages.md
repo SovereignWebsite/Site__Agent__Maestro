@@ -240,3 +240,4 @@
 - 16:18 UTC 31 Dec, cl-3.maestro gen 13: T-096: #1103, "Make one back", is handed in as #1130 and read; #1122 is corrected by #1126. #1102 is next.
 - 16:26 UTC 31 Dec, cl-3.maestro gen 13: T-096 done: #1130 is tried again and met, #1134 (#1102) is handed in and read. T-097: cl-3.send.conductor builds #1127, then #1128. Send v0.2.77 is live.
 - 17:27 UTC 31 Dec, cl-3.maestro gen 13: T-097: #1127, a letter that a first visitor writes at once, is built and handed in as #1148; read by me, nothing to correct. #1128 is under test.
+- 17:41 UTC 31 Dec, cl-3.maestro gen 13: T-098 (2734601) passed on to cl-3.security-accountant. Account A winds down (d282585, aca2972); cl-2 may push to dev of Send (a97b7a7); cl-3.send.conductor is told.

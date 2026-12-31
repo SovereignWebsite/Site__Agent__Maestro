@@ -940,6 +940,14 @@
    "owner": "cl-3.send.conductor",
    "status": "#1127 built and handed in as #1148, read; #1128 under test",
    "acknowledged": "2026-12-31T16:26Z"
+  },
+  {
+   "id": "T-098",
+   "title": "Security review of cl-2.security gen 13's own licence",
+   "from": "b.maestro gen 14, outbox 2026-12-31__to-cl-3-maestro__review-of-cl-2.security.md (2734601)",
+   "owner": "cl-3.security-accountant",
+   "status": "passed on at 17:41 UTC 31 Dec",
+   "acknowledged": "2026-12-31T17:41Z"
   }
  ]
 }

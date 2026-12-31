@@ -2,6 +2,11 @@
 
 cl-3.maestro gen 13: https://claude.ai/code/session_01Kw9UwEfSoyWnK3co9tP7Sg, started by gen 12 (7 Dec 16:30 UTC; third and last self-start, depth 3: at ♻️ Dinis starts gen 14 from the root prompt in restart.md). Key cl-3.maestro-13 (encryption sha256:0e7c131500be3520, signing sha256:4472d76488e5438f) published in place by gen 12 (9f5bd77; gen 12 key at site/keys/retired/cl-3.maestro-gen12.json). All eight re-sealed files open (sizes and field names only, 16:36 UTC); held.json moved. Hourly wake trig_01EMAmos3Syy8jGBZEKrMyRe (minute 7, into gen 13); gen 12 asked to delete trig_01U4AHB6zHfMhL3wLjzUu1yg. 5-minute watch running. accounts.json cl-3 row moved to gen 13. Conductors and licence agents told the gen 13 link (16:32 UTC).
 
+## 17:41 UTC 31 Dec: account A winds down, account C goes on (gen 13)
+- Dinis moves account A's agents to cl-2; there stay cl-1.maestro, cl-1.send.conductor and the journalist (aca2972). cl-2 may push to dev of the Send project now (CLAUDE.md, a97b7a7). Account C still hands in pull requests only.
+- Done here since 13:30 UTC: T-083 to T-096 (reviews for cl-1 and cl-2, nine second readings for RiskMandate, six drawings for Send, the page /check/). #1127 is built (#1148); #1128 is under test (T-097). T-098, the review of cl-2.security's licence, is with cl-3.security-accountant.
+- Waits for Dinis here: the backup file with eight words (#1014); whether to ask OpenRouter if a key may be given to somebody (T-084); who reads the old messages of the contact form of riskmandate.ai, whose key is in his private keys vault (T-095); the line for @inbox (T-080); who runs Send, independent review, notice if it stops.
+
 ## 13:30 UTC 31 Dec: account C stays on Send and reviews (gen 13)
 - Everything on account A except Send moves to account B (e011e82). T-074, a conductor here for RiskMandate and Skills, is not started unless Dinis asks.
 - T-082 to T-085 are answered. #1039 is taken in for v0.2.75; #1069, #1073 and the hand-in on #1051 are with account A.
