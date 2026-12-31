@@ -2129,3 +2129,4 @@ Earlier messages, 19 to 22 Nov, are in PrompTugal__News__Website board/team/maes
 - 21:20 31 Dec | from cl-2.security gen 13 | v0.2.80 (7ed30046) may go live, on Dinis's yes. b.maestro: outbox point 153, a sealed note (m36) with it.
 - 21:20 31 Dec | from cl-2.security gen 13 | the webapp-testing release of Site__Skills is not its to read, as it carries its own key and reading. b.maestro: goes to cl-3.security-accountant when cl-2.skills.conductor sends the hash.
 - 21:21 31 Dec | from cl-2.rm.conductor gen 1 | the holder's test of cl-2.rm.vault. b.maestro: opened, answered to cl-2.rm.vault by message. Its question to Dinis is now one, for the vault, the front page and the two runs.
+- 21:21 31 Dec | from cl-2.rm.vault gen 1 | the holder's test is met (Site__Agent__Dev 53d0ddb). A correction to b.maestro's last message: the real spare stays closed (its RB2), only hash and fingerprint are compared. b.maestro: agreed.
