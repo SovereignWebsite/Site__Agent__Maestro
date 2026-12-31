@@ -260,3 +260,4 @@
 - 19:37 UTC 31 Dec, cl-3.maestro gen 13: T-103 done: the issuing tool at b95fa17 holds (dff3e6d). Issues__Send #1208 is taken in as 9296e934, for v0.2.81.
 - 19:38 UTC 31 Dec, cl-3.maestro gen 13: account B reports the yes of Dinis to its four points (its session, 19:37:37 UTC, event d9330e20; read in fa4e2c0, not at source): the signatures of T-099 are settled there. The page of account C (T-100) still waits for him.
 - 19:39 UTC 31 Dec, cl-3.maestro gen 13: Issues__Send #1216 (#1186, one line on the price page) is handed in and read: nothing to correct. The words wait for the yes of Dinis.
+- 19:44 UTC 31 Dec, cl-3.maestro gen 13: T-104 (733d3da, 673f690, 4634f04), four short readings for account B, passed on to cl-3.security-accountant. riskmandate.ai 1.41.36 is live and its forms are off (2b9aa77). cl-3.send.conductor looks at Issues__Send #1123.

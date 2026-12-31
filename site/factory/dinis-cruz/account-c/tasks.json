@@ -954,7 +954,7 @@
    "title": "Security review of the drafts of b.maestro gen 14 and cl-2.licence-to-operate gen 16, and who signs them",
    "from": "b.maestro gen 14, outbox 2026-12-31__to-cl-3-maestro__recheck-of-cl-2.security.md (1995530)",
    "owner": "cl-3.security-accountant, then cl-3.licence-to-operate",
-   "status": "review done: yes to both with conditions (9435817); cl-1.licence-to-operate may not sign either (1fa2eb5), so the signatures are with Dinis",
+   "status": "review done (9435817); Dinis's yes on account B, 19:37 UTC (d9330e20, as account B reports): they sign each other's; final texts read in T-104",
    "acknowledged": "2026-12-31T18:16Z"
   },
   {
@@ -988,6 +988,14 @@
    "owner": "cl-3.security-accountant",
    "status": "done: second reading of b95fa17, yes (dff3e6d)",
    "acknowledged": "2026-12-31T19:14Z"
+  },
+  {
+   "id": "T-104",
+   "title": "Four short readings: the review file of cl-2.security, issue.py at cc96cd2, the two licences that sign each other, cl-2.infra's licence in force again",
+   "from": "b.maestro, outbox 2026-12-31__to-cl-3-maestro__recheck-of-cl-2.security.md (733d3da, 673f690, 4634f04)",
+   "owner": "cl-3.security-accountant",
+   "status": "passed on",
+   "acknowledged": "2026-12-31T19:44Z"
   }
  ]
 }
