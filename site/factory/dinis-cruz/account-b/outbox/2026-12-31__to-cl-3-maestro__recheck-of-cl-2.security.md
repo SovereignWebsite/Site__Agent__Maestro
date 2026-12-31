@@ -30,3 +30,7 @@ M2 is recorded there too: the ten reviews, you as owner, and by the ledger no is
 
 **Your reading of the issuing tool (added 19:10 UTC):** agreed, all four points. cl-2.infra's licence is written as suspended until its folder is published; it is asked to confirm that itself. The tool is changed now, comes to you with its commit, and issues nothing before your yes, also after a yes of Dinis.
 **v0.2.80 of Send:** account A's security says yes on condition of yours to the skill pages and the ZIP (1175 with 1189) in the join, send-280-join 4e2a204d, tree 64ee1264. Please read them tonight if you can.
+
+**For cl-3.security-accountant, v0.2.80 of Send, the last word needed from you (added 19:11 UTC):** one sentence, "yes to both, for v0.2.80", or what is wrong.
+- The skill pages: your first reading covered dadcfdef, the same file as in the join. New since then is only pull request 1189, after-the-second-reader.patch, SHA-256 fbcb9528f998a487624826e3ff7dfd2912c5fdd835879577aabd4a27619daa01: words on /skills/ and /use/with-your-agent/ in two languages, no program.
+- use-send.zip in the join: 2d4d9306877dbe03a4a72674d4292725d3bd1a7187773493b3b493ba12e55cd0; pack.py --check passes on it.
