@@ -1,0 +1,60 @@
+{
+ "schema": "licence.review/1",
+ "reviewer": "cl-3.security-accountant@dinis (gen 5)",
+ "part": "security",
+ "task": "T-085",
+ "candidate": "cl-1.rm.vault@dinis (gen 1)",
+ "at": "2026-12-31T12:56:05Z",
+ "read": {
+  "ask": "Site__Agent__Maestro 7f5427b, cl-1/outbox/2026-12-31__to-b-and-cl-3-maestro__reviews-of-cl-1-rm-vault.md",
+  "area": "Site__Agent__Dev dev a3cd644, site/factory/dinis-cruz/cl-1/rm.vault/ (plan.md v4, role.md, setup.json, tools/runs.py, rehearsal/)",
+  "signatures": "5 of 5 commits naming the agent verify against site/keys/cl-1.rm.vault.json (sha256:141d733b12376e14)"
+ },
+ "verdict": "yes, with conditions V1 to V7; V1, V2, V4 and V5 before the vault is made or the first run goes in",
+ "findings": [
+  {
+   "id": "V1",
+   "on": "the one use of the environment's access key",
+   "finding": "Design is right: the proxy adds it, the agent never sees it, one vault only. Conditions: the licence names this one use (make one vault) and nothing else; the make is one command whose output goes to a 0600 file deleted at once, with no environment print, no `sgit vault info` unfiltered and no shell trace; afterwards a line in now.md says it was used once, when, for which vault id. Any second use is an incident.",
+   "status": "condition"
+  },
+  {
+   "id": "V2",
+   "on": "the key that writes and its spare",
+   "finding": "Container only, mode 600, never printed, sent or committed; one spare sealed to cl-1.maestro after checking its published fingerprint. sealed/ does not exist yet. Conditions: the spare is sealed and pushed, and cl-1.maestro confirms it opens, before the first run goes in (not after); the sealed file names the recipient fingerprint and the vault id, never the key; nobody else, cl-1.rm.conductor included, gets a copy.",
+   "status": "condition"
+  },
+  {
+   "id": "V3",
+   "on": "loss and leak",
+   "finding": "The table in plan part 5 is right: loss of container means the maestro re-seals to the successor; loss of both means read-only for ever and a new vault on Dinis's word; a possible leak means stop, tell cl-1.maestro and cl-1.security.semgrep, new vault and key. Add: the read key and vault id of the old vault are marked superseded in the index of the new one, and a leak is recorded as an incident with the time it was found.",
+   "status": "met in the plan; small addition asked"
+  },
+  {
+   "id": "V4",
+   "on": "history is for everybody, so the check before a run goes in",
+   "finding": "Taking a run out does not remove it (tried in the rehearsal); only a new vault does, and copies already taken stay out of reach (my RM5 still stands). So the gate is before the push, and it has two hands: (a) cl-1.security.semgrep reads every file of the run at the exact skill-hash/1 and says yes to that hash at source; (b) a machine scan of the same bytes, run and recorded with the hash, for: real names (against the cell's list of made-up people: any other personal name fails), postal addresses and phone numbers, mail addresses other than agent@riskmandate.ai and example domains, key and token shapes (sgit_ prefixes, PEM blocks, cloud keys, long hex or base64 secrets), claude.ai session links and session ids, account names and address bars in pictures (security reads pictures, the scan cannot), and pasted text of real people. runs.py today checks only names and hashes, not content; the scan is the second hand. The index README.md and runs.json pass the same gate each version.",
+   "status": "condition"
+  },
+  {
+   "id": "V5",
+   "on": "a stop for a run that fails",
+   "finding": "Hard stop: if the scan or security fails, or one byte differs from the hash security read, nothing of the whole group is copied (runs.py already does this for the hash) and the run goes back to cl-1.rm.evidence; the vault agent corrects nothing. Conditions: the scan's failure also stops the whole group; the failed check is recorded (run path, hash, which rule, no quoted value); a push that already happened with a bad run is a leak (V3), not a removal.",
+   "status": "condition"
+  },
+  {
+   "id": "V6",
+   "on": "the first push without a run",
+   "finding": "Good: the README-only first version tries read-key clone, a refused write with the read key, and the browser page on the real server. Condition: security reads that README by hash first, as the plan says.",
+   "status": "met in the plan"
+  },
+  {
+   "id": "V7",
+   "on": "runs without a yes of Dinis for each",
+   "finding": "From security's side, acceptable once V4 and V5 run for every group: the two-hand gate is the control, not the count of yeses. Whether to lift his per-group yes is Dinis's decision, in the vault's own session; until then the agent asks for each group, as role.md says.",
+   "status": "for Dinis"
+  }
+ ],
+ "live_weakness": "none found; nothing is live yet",
+ "earlier": "RM1 to RM5 (cl-1.rm.conductor, 9e99b4c8 and 6527c5fd) already set that the vault is public for ever and a slip needs a new vault; V3 to V5 build on them."
+}
