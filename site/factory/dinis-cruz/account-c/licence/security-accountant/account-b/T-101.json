@@ -93,5 +93,29 @@
   "prints": "paths, the session id and public fingerprints; never file text.",
   "areas": "an area only when exactly one setup.json has this session as its own top-level session; none or two give a STOP line and no area. Tried: ten of ten cases pass in a scratch copy; the old hook (29838d01) fails them.",
   "verdict": "yes to 42c496ef as a repair; two small points sent to cl-3.maestro."
+ },
+ "T-106": {
+  "at": "2026-12-31T20:11Z",
+  "reviewer_licence": "no licence of its own yet",
+  "issue_py": "Site__Agent__Licence-to-Operate 1f46c77, b1eed56, 77bab7b against cc96cd2: the only change is the added pinned hash 42c496ef4242e51d6f2a0b6333edbd7881dd7b1f71be4a7f3d11cbc24b789719. Confirmed.",
+  "three_licences": {
+   "agents": [
+    "cl-2.send.crm gen 1",
+    "cl-2.send.feedback gen 1",
+    "cl-2.send.issues gen 1"
+   ],
+   "issued": "2026-12-31T20:06Z, after the change and before account C's word on it (an L1 lapse, said openly by the issuer)",
+   "found": [
+    "Each names the hook in Site__Agent__Conductor at 8a4f641, SHA-256 29838d01 (the older pinned hook).",
+    "For each, exactly one setup.json in that repository mentions its session, and it is its own: the fault that 42c496ef repairs does not touch these three.",
+    "Each carries its draft with SHA-256, four passing reviews with source commits and signers, and evidence/r1.json (event d9330e20, role user, read at source by account B). Spot check: cl-2.send.feedback's security review is byte for byte its source at Site__Agent__Security db1c929, signed by cl-2.security's published key."
+   ],
+   "redo": "Nothing has to be done again for these three. The lapse is recorded: a change to the shared tool was used before its second reading."
+  },
+  "pm_abp_hook": {
+   "sha256": "c9e4530f48c546136306e8d6bbe1a1cf0135e45b686d1c871bdb096531afdeb0",
+   "same_file": "Site__Agent__Programme-Manager feccb88 and Site__Agent__ABP 99419f6 carry the same bytes",
+   "verdict": "safe to run in the sense of what it executes and prints, but it has the fault that 42c496ef repairs, so it does not always name the right area; details to cl-3.maestro. It needs its own repair before it is pinned."
+  }
  }
 }

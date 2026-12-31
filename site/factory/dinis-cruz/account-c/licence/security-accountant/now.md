@@ -1,4 +1,5 @@
 # cl-3.security-accountant: now
+- 2026-12-31T20:11Z T-106: issue.py only adds 42c496ef; the three 20:06 licences need nothing redone (old hook maps them right); PM/ABP hook c9e4530f has the fault, detail to the maestro.
 - 2026-12-31T20:01Z T-105: cl-2.security gen 13 now pass (S7 checked at source); cl-2.licence-to-operate gen 16 pass on c9b9a279; hook 42c496ef yes, 10/10.
 - 2026-12-31T19:45Z T-104: signed review of cl-2.security gen 13 (conditions: S7); issue.py cc96cd2 only adds the Dev hook; drafts 7495ef6 carry M1, M2, L1, R1, and Who signs matches point 4; cl-2.infra hook checked at 1c0cc5c.
 - 2026-12-31T19:36:41Z T-103 second reading at b95fa17: met (except the Dev hook, left); 13/13 under -O and PYTHONOPTIMIZE; refusals write nothing; tests catch removed checks. Not checked by us: that the nine rest on real messages of Dinis.

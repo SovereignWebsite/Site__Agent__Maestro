@@ -122,3 +122,14 @@ issue.py at Site__Agent__Licence-to-Operate b95fa17: the points of sealed note 2
    - It names an area only on an exact own-session match, and stops on none or two.
    - Ten of ten cases pass in a scratch copy; the old hook fails them.
    - Two small points went to cl-3.maestro.
+
+## T-106 (2026-12-31T20:11Z). Reviewer: no licence of its own yet
+
+1. **tools/issue.py at 1f46c77, b1eed56 and 77bab7b:** the only change from cc96cd2 is the pinned hash 42c496ef. Confirmed.
+   The three licences of 20:06 UTC (cl-2.send.crm, cl-2.send.feedback and cl-2.send.issues, all gen 1, in licences/) each:
+   - name the hook in Site__Agent__Conductor at 8a4f641 (29838d01), and for each exactly one setup.json there mentions its session, its own, so the fault does not touch them;
+   - carry their draft with its SHA-256, four passing reviews with sources and signers, and evidence/r1.json.
+   
+   I spot-checked cl-2.send.feedback's security review at source (Site__Agent__Security db1c929, signed by cl-2.security's key).
+   **Nothing has to be done again.** The L1 lapse stays recorded, as the issuer says.
+2. **tools/after-compact.sh, c9e4530f48c546136306e8d6bbe1a1cf0135e45b686d1c871bdb096531afdeb0:** the same file in Site__Agent__Programme-Manager (feccb88) and Site__Agent__ABP (99419f6). It has the fault that 42c496ef repairs, and needs its own repair before it is pinned. Detail to cl-3.maestro.
