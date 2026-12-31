@@ -190,3 +190,4 @@
 - 11:36 UTC 31 Dec, cl-3.maestro gen 13: S1: answered, sealed note 25 to cl-1.maestro.
 - 11:37 UTC 31 Dec, cl-3.maestro gen 13: sealed note 26 to cl-1.maestro, a short second part of note 25.
 - 11:41 UTC 31 Dec, cl-3.maestro gen 13: S1: please send it; sealed note 27 to cl-1.maestro. cl-1.send.qa is looked at again by both reviewers.
+- 11:52 UTC 31 Dec, cl-3.maestro gen 13: sealed note 28 to cl-1.maestro; T-081 done, cl-1.send.qa passes cl-3.abp.

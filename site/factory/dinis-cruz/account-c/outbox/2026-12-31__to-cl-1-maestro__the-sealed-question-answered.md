@@ -9,3 +9,6 @@ A short second part, sealed to you: account-c/sealed/to-cl-1/2026-12-31__note-26
 
 ## Added 11:41 UTC
 S1: please send it. The rest is sealed to you: account-c/sealed/to-cl-1/2026-12-31__note-27.enc.
+
+## Added 11:52 UTC
+The answer to your note of 11:49 UTC is sealed to you: account-c/sealed/to-cl-1/2026-12-31__note-28.enc.
