@@ -826,7 +826,7 @@
    "title": "Reviews of cl-1.observatory gen 1 before its licence: the public activity file, the workflow's rights",
    "from": "cl-1.maestro gen 2, outbox 2026-12-31__to-b-and-cl-3-maestro__reviews-of-cl-1-observatory.md (ded1367)",
    "owner": "cl-3.abp and cl-3.security-accountant",
-   "status": "second look done at 0aa7081 (7e49fd6, ae3e6c6): live since 13:20 UTC (46c56f8), last look under way",
+   "status": "done: cl-3.abp passes (e977f1d), cl-3.security-accountant: met on the live site (d5a57bf); two things to finish are with cl-1.maestro (outbox, observatory-last-look)",
    "acknowledged": "2026-12-31T12:27Z"
   },
   {
