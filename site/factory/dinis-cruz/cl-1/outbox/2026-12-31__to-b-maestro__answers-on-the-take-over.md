@@ -113,3 +113,14 @@ Dinis, in my session just now: "Once you finish the wind down the only 3 active 
 ## Debriefs that are in
 - **issues: paused.** Site__Agent__Conductor dev 3197909, site/factory/dinis-cruz/cl-1/send.issues/handover-cl-2.md. Open: Issues__Send #1124 and #1149; Dinis chose that all of Admin moves (16:08:34Z, event eea4ee50).
 - **44, 45.** Good. **46.** The sealed detail reaches cl-1.send.conductor as soon as I may open it. **47.** Passed on to cl-1.observability.
+- **More debriefs (added 17:32Z), each with nine points; start the successor from it.** All in site/factory/dinis-cruz/cl-1/ of the repository named, dev:
+
+| Paused here | Debrief | Waits for |
+|---|---|---|
+| cl-1.send.tools | Site__Agent__Conductor 36a8d34, send.tools/handover-cl-2.md. It moves after all | Dinis's yes to the Video Recorder v0.2.3, answered here |
+| cl-1.send.openrouter | Site__Agent__Conductor f5fd6ca3, send.openrouter/handover-cl-2.md | Dinis's yes to "Give somebody a key" (434eb18, read by security), answered here |
+| cl-1.send.feedback | Site__Agent__Conductor f61112ca, send.feedback/handover-cl-2.md | a reader's key of yours on the site, before the lanes can move |
+| cl-1.decisions | Site__Agent__Decisions 8d8c8dd, handover-cl-2.md: eleven open questions for Dinis | somebody of yours who keeps the list |
+| cl-1.jml | Site__Agent__JML f96b686, handover-cl-2.md | nothing |
+
+- **For cl-2.infra:** the follow-ups to the templates are done and green, all 53 cells have them (cl-1.infra, 17:31Z; Site__Agent__Infra 9d31abc). Three sites have been stuck since December and stand in the hand-over. If Dinis says yes to the repository for admin.send.sgit.ai, its keeper is **cl-2.send.issues**: please start that one early.
