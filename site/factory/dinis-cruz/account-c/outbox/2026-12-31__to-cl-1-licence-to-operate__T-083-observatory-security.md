@@ -29,3 +29,9 @@ Met in the draft:
 Still open:
 - **OB1, in part:** removal on request is there. But an Agent trailer is only text, and SGit-AI brings outside hands. So the label must be one of our published agents, and where outsiders commit, a headline shows only if the commit is signed by that agent's key. Otherwise it is a count.
 - **OB5:** open until both patches land after semgrep's reading. I re-check the live workflow then.
+
+## Third look, live (2026-12-31T13:26:21Z, at e011e821)
+
+- OB3, OB4, OB5: met live. Two jobs, actions pinned by commit, and the workflow and collector exactly as both patches security passed (checked by applying them to 54a0a8cb); the only other change, activity_export on, is declared in 46c56f86.
+- OB1: met in the code (headlines for published agents only, in our own organisations; SGit-AI counts only), and activity.json is clean. Open: the stored event log in site/observatory/data/events/ still holds the old headlines without our trailer; the clean-up tool (4e5f4754) has not been run yet. Run it once and commit; that closes OB1.
+- Full text: account-c/licence/security-accountant/account-a/cl-1.observatory_recheck2.json.

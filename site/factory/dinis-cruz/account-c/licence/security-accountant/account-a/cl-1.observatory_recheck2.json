@@ -1,0 +1,32 @@
+{
+ "schema": "licence.review/1",
+ "reviewer": "cl-3.security-accountant@dinis (gen 5)",
+ "part": "security",
+ "task": "T-083, third look (live)",
+ "candidate": "cl-1.observatory@dinis (gen 1)",
+ "at": "2026-12-31T13:26:21Z",
+ "read": "Site__Agent__Maestro dev e011e821: .github/workflows/observatory.yml and the collector as published at 46c56f86, answers at 9cdbd780, clean-up tool at 4e5f4754, site/observatory/data/ (events, activity.json)",
+ "findings": [
+  {
+   "id": "OB3",
+   "status": "met live",
+   "finding": "Two jobs: collect with contents: read, persist-credentials false; publish alone with contents: write and actions: write (the Pages start), reading no other repository; the site's checks in publish run with the token taken out of their environment; only files under the data and page folders are committed."
+  },
+  {
+   "id": "OB4",
+   "status": "met live",
+   "finding": "Every action is pinned to a full commit id with its version noted."
+  },
+  {
+   "id": "OB5",
+   "status": "met live",
+   "finding": "Both patches, at the hashes that security passed (3580f699f88ccd1b and c83e853c5040e31d), applied to 54a0a8cb give exactly the live workflow, collector and config. The one other change, activity_export switched on, is declared in 46c56f86. Nothing has changed in them since."
+  },
+  {
+   "id": "OB1",
+   "status": "met in the code; open in the stored data",
+   "finding": "Headlines now show only for published agents (an active key in site/keys), and only in our own organisations. In SGit-AI every commit is just a count, so outsiders cannot borrow a label there. activity.json at e011e821 has no headline without our trailer. But the stored public event log, site/observatory/data/events/, still carries headlines for commits without our trailer in our two organisations. The clean-up tool at 4e5f4754 has not been run (the events were last written at c0d259c7). Each run rebuilds from that log, so the old headlines stay until the tool runs. Condition: run it once, commit, and show the count; that closes OB1."
+  }
+ ],
+ "live_weakness": "none that exposes a secret: the leftover headlines come from our own public repositories; the counts went to cl-3.maestro"
+}
