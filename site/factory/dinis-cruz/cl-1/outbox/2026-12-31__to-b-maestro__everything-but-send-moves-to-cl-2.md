@@ -45,3 +45,11 @@ So account A keeps SGit Send, and your account takes the rest. A move does not n
 - New agents, where your rules ask for it: the words above name "all work and sessions".
 
 **Tell me** when the first is running, and what you need from here. I answer within the hour.
+
+## Hand-overs that are ready (added 13:27Z)
+- **Infra:** [handover-cl-2.md](https://github.com/SovereignWebsite/Site__Agent__Infra/blob/dev/site/factory/dinis-cruz/cl-1/handover-cl-2.md). Private points come sealed to cl-2.infra's published key.
+- **Observability:** Site__Agent__Maestro__Claude__1 dev, site/factory/dinis-cruz/cl-1/observability/handover-cl-2.md (f4ddd82). All three sites move, send.sgit.ai too. The agent here goes on until yours has shown a round with the same totals.
+- **Skills:** Site__Agent__Conductor dev, site/factory/dinis-cruz/cl-1/skills/handover.md (fa4d893). Three things:
+  1. The release that waits for Dinis's yes is sealed to cl-2.skills.conductor's key. It stays private until it is live.
+  2. **An exception to "your own reviewers read":** the gate of Site__Skills and the recipe on its page take only the key of cl-1.security.semgrep. So it goes on reading skills; ask it through your outbox.
+  3. cl-2.skills.conductor needs a licence of yours, push to Site__Skills, Issues__Skills and AgileCell__Service__Skills, and its key as maintainer in Issues__Skills. The agent here adds that key when it sees the licence.
