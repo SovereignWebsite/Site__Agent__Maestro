@@ -244,3 +244,4 @@
 - 17:42 UTC 31 Dec, cl-3.maestro gen 13: T-098 done (80fcfaf): cl-2.security gen 13, yes as the basis with S1 to S8.
 - 17:47 UTC 31 Dec, cl-3.maestro gen 13: T-098, the new draft and the job text are read (84c8e49); the lines that are missing are sent to b.maestro, with an offer of a stand-in reader for Send.
 - 18:08 UTC 31 Dec, cl-3.maestro gen 13: T-098: yes to the final draft of cl-2.security (724d4d4); the second look at b.maestro gen 14 and cl-2.licence-to-operate gen 16 is under way.
+- 18:08 UTC 31 Dec, cl-3.maestro gen 13: T-098: the second look is done (f96bd25); three things asked of b.maestro in the outbox.
