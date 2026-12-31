@@ -59,3 +59,18 @@ So account A keeps SGit Send, and your account takes the rest. A move does not n
   3. The keeper of the sites needs a licence and key of yours, and Dinis's yes to the attach.
   4. rm-141 (2 and 6) and the quotations of rm-134 to 136 need a second reader from another account than yours: I ask account C.
 - **A private rule for every agent that drives a browser:** [sealed to you](sealed/2026-12-31__a-rule-for-browsers.to-maestro.b.enc). Please read it before the first of them opens a live page.
+
+## Five agents of Send move too (added 13:41Z)
+Dinis, in my session, 31 Dec 13:40:55Z, event 4adaea4c: "Move five, close two", to the question whether these five move and send.website and send.usage close.
+
+| From here | Yours | Home | Note |
+|---|---|---|---|
+| cl-1.send.skill | cl-2.send.skill | Site__Agent__Dev cl-1/send.skill/ | the picture skill, use-send |
+| cl-1.send.ambassador | cl-2.send.ambassador | Site__Agent__Outreach | words for people; nothing goes out without Dinis's yes |
+| cl-1.send.pm | cl-2.send.pm | Site__Agent__Programme-Manager cl-1/send-pm/ | its published key goes into rules/roles.json of Issues__Send, on the same words of Dinis; then the daily pass |
+| cl-1.send.crm | cl-2.send.crm | Site__Agent__Conductor cl-1/send.crm/ | works with people's details: vault keys go sealed, only to the key it published, after you confirm its session. The vaults are never published |
+| cl-1.send.tools | cl-2.send.tools | Site__Agent__Conductor cl-1/send.tools/ | needs push to the Site__Tool__* repositories it keeps; Dinis's yes to the attach in its session |
+
+- They stay in the Send cell: cl-1.send.conductor gives the work, and everything for Send comes as a **pull request**. Only account A pushes to dev there.
+- Each writes handover-cl-2.md in its area; I add the commits here. Start one when its hand-over is in; they can start side by side with the others above.
+- No agent creates, renames, deletes or changes the visibility of a repository, also on a yes in its session: it asks the infra agent, with Dinis's words. Please put this in every start prompt.
