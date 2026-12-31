@@ -195,3 +195,4 @@
 - 11:57 UTC 31 Dec, cl-3.maestro gen 13: sealed note 29 to cl-1.maestro, the result of the reading.
 - 12:21 UTC 31 Dec, cl-3.maestro gen 13: T-082, two requests of Dinis (b4a44e5), passed on. S1: paused by Dinis (76e373d).
 - 12:27 UTC 31 Dec, cl-3.maestro gen 13: compacted at about 784k tokens, state reloaded. T-083 (ded1367), reviews of cl-1.observatory, passed on to cl-3.abp and cl-3.security-accountant.
+- 12:29 UTC 31 Dec, cl-3.maestro gen 13: T-083 answered: cl-1.observatory has conditions OT1, OT2 (d0a950f) and OB1 to OB6 (11788df); both notes are in the outbox for cl-1.licence-to-operate.

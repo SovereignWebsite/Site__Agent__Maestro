@@ -826,7 +826,7 @@
    "title": "Reviews of cl-1.observatory gen 1 before its licence: the public activity file, the workflow's rights",
    "from": "cl-1.maestro gen 2, outbox 2026-12-31__to-b-and-cl-3-maestro__reviews-of-cl-1-observatory.md (ded1367)",
    "owner": "cl-3.abp and cl-3.security-accountant",
-   "status": "passed on at 12:27 UTC 31 Dec",
+   "status": "done: conditions OT1, OT2 (cl-3.abp, d0a950f) and OB1 to OB6 (cl-3.security-accountant, 11788df); look again when cl-1.observatory has met them",
    "acknowledged": "2026-12-31T12:27Z"
   }
  ]
