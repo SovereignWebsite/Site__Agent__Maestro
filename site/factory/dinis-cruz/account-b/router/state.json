@@ -1,6 +1,6 @@
 {
   "schema": "router.state/0.1",
-  "updated": "2026-12-31T17:34Z",
+  "updated": "2026-12-31T17:40Z",
   "last_wake": "2026-12-31T17:09Z",
   "last_pull_commit": "b1b7694",
   "outbox_seen": {
@@ -326,14 +326,14 @@
     "until": "2027-01-03T09:00Z",
     "source": "b.maestro gen 14 by message 31 Dec 13:45Z, citing Dinis in its session 31 Dec 13:41:37Z",
     "wake_when_idle": {
-      "cl-2.observatory": "session_01Kw9UwFMemHLdXNSp1WX4se",
-      "cl-2.observability": "session_01Kw9UwBt4WFp9zi1Vszptkj"
+      "cl-2.observatory": "session_01Kw9UwFMemHLdXNSp1WX4se"
     },
     "line": "Hourly wake: continue your open tasks, then answers and reviews, then the next ready task; if there is nothing, stop.",
     "not_woken_by_me": "the agents of cl-2.rm.conductor (their conductor wakes them)",
     "counting_round_4_hourly": "not switched on; b.maestro says when",
     "each_round_first": "read cl-1/outbox and every to-b or to-cl-2 note (there is no cl-2 inbox; b.maestro corrected it 31 Dec 13:46Z). Sealed take-over files may lie in the homes (e.g. Site__Agent__Conductor cl-1/skills/sealed/, Site__Agent__Infra cl-1/): pass on the pointer only, open nothing. Pass to b.maestro at once anything about stopped pushing, sealed keys for us, or questions about the move; record it here",
-    "new_send_agents": "woken by cl-2.send.conductor, not by me"
+    "new_send_agents": "woken by cl-2.send.conductor, not by me",
+    "observability": "not woken since 31 Dec 17:40Z, at its own request: a licence condition allows no timed wake until Dinis says yes in its session to the cost; a four-hourly wake only on b.maestro's word, or its own once Dinis has said yes"
   },
   "debriefs_passed": {
     "file": "cl-1/outbox/2026-12-31__to-b-maestro__answers-on-the-take-over.md",

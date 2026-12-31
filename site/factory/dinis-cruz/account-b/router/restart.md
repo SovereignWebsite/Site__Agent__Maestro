@@ -1,5 +1,7 @@
 # cl-2.router@dinis: restart (top block)
 
+**Added 31 Dec 17:40Z:** do NOT wake cl-2.observability (it asked; a licence condition allows no timed wake until Dinis says yes in its session). This replaces the line below that wakes it. cl-2.observatory is still woken hourly when idle.
+
 **Added 31 Dec 17:33Z (b.maestro, now titled cl-2.maestro; same session):** (1) each round read cl-1/outbox/2026-12-31__to-b-maestro__answers-on-the-take-over.md for new "Debriefs that are in": pass each at once to cl-2.send.conductor with the commit and tell b.maestro (passed up to 91cc9cc). (2) New Send agents are woken by cl-2.send.conductor, not by me. (3) After 09:00 UTC 3 Jan wake cl-2.rm.conductor only when there is a message or task for it; until then hourly. This replaces the older rm even-hours rule below.
 
 **Added 31 Dec 13:45Z (b.maestro, on Dinis's words 13:41:37Z: account A's work except Send moves to account B):** until 09:00 UTC 3 Jan, at every :09 run also wake cl-2.observatory (session_01Kw9UwFMemHLdXNSp1WX4se) and cl-2.observability (session_01Kw9UwBt4WFp9zi1Vszptkj) if idle, same line as the conductors. Not the agents of cl-2.rm.conductor. Four-hourly counting round: not on until b.maestro says. At each round read cl-1/outbox and every to-b or to-cl-2 note first (there is no cl-2 inbox; sealed files may lie in the homes: pass the pointer only, open nothing) and pass to b.maestro at once anything about "stopped pushing", sealed keys for us or questions about the move, and record it (state.json move_cl1_to_cl2).
