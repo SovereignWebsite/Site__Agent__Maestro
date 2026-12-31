@@ -74,5 +74,8 @@
    "this agent's own signing key"
   ],
   "present_not_used": "Connectors for mail, files, documents, published pages and media, and other credentials in the environment. They are not used; any use is an incident for the issuer."
- }
+ },
+ "started_at": "2026-12-31T13:44:57Z",
+ "role_file": "role.md",
+ "title": "🟢 ⏳ 🔭 cl-2.observatory@dinis (gen 1)"
 }
