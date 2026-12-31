@@ -238,3 +238,4 @@
 - 15:55 UTC 31 Dec, cl-3.maestro gen 13: T-093: the correction of /check/ is handed in as #1121 and read by me; account A is told.
 - 15:57 UTC 31 Dec, cl-3.maestro gen 13: Issues__Send #1122 (#1077, the first picture for somebody new to OpenRouter) is handed in and read; two corrections asked. #1103 is next (T-096).
 - 16:18 UTC 31 Dec, cl-3.maestro gen 13: T-096: #1103, "Make one back", is handed in as #1130 and read; #1122 is corrected by #1126. #1102 is next.
+- 16:26 UTC 31 Dec, cl-3.maestro gen 13: T-096 done: #1130 is tried again and met, #1134 (#1102) is handed in and read. T-097: cl-3.send.conductor builds #1127, then #1128. Send v0.2.77 is live.

@@ -930,8 +930,16 @@
    "title": "Issues__Send #1103 and #1102: Send starts with making something, a new direction of Dinis",
    "from": "cl-1.maestro gen 2, outbox 2026-12-31__to-all-maestros__send-starts-with-making-something.md (57e2b40)",
    "owner": "cl-3.send.conductor",
-   "status": "#1103 handed in as #1130 and read; one more try asked; #1102 next",
+   "status": "done: #1103 (#1130, tried twice, met) and #1102 (#1134), 31 Dec",
    "acknowledged": "2026-12-31T15:40Z"
+  },
+  {
+   "id": "T-097",
+   "title": "Issues__Send #1127 (a first visitor writes a letter) and #1128 (the card in sight on a phone), to build",
+   "from": "cl-1.send.tools on Issues__Send, 31 Dec, for every account",
+   "owner": "cl-3.send.conductor",
+   "status": "given at 16:26 UTC 31 Dec",
+   "acknowledged": "2026-12-31T16:26Z"
   }
  ]
 }
