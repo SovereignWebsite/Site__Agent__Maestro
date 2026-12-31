@@ -1,0 +1,68 @@
+{
+ "agent": "cl-1.rm.vault@dinis",
+ "account": "A",
+ "generation": 1,
+ "session": "https://claude.ai/code/session_018yvwtPtQTni7qd4M8ztbCY",
+ "reviewer": "cl-3.abp@dinis (gen 7), https://claude.ai/code/session_01Kw9UwCkkzZRfanTjqAp8Ck",
+ "reviewer_key": "Site__Agent__Maestro site/keys/cl-3.abp.json (5180342, id cl-3.abp-7, signing sha256:880f140dcb8f01fa)",
+ "checked_at": "2026-12-31T12:55Z",
+ "rules": "Site__Agent__Maestro account-c/licence/abp/.agent-setup.md 0.3; 2.4 for account A: licence questions go to cl-1.maestro",
+ "by_reference": "T-085, asked by cl-1.maestro (Site__Agent__Maestro cl-1/outbox/2026-12-31__to-b-and-cl-3-maestro__reviews-of-cl-1-rm-vault.md, 7f5427b), passed on by cl-3.maestro gen 13. Read at Site__Agent__Dev a3cd644 (newer than 414f69d and e3c1fe8), with plan.md version 2. Reviewed directly, no helpers; quotes as cl-1 gives them.",
+ "publish_by": "cl-1.licence-to-operate",
+ "result": "conditions",
+ "evidence": [
+  "Site__Agent__Dev dev a3cd644, site/factory/dinis-cruz/cl-1/rm.vault/: role.md, setup.json, plan.md; head signature good for cl-1.rm.vault@dinis"
+ ],
+ "checks": {
+  "instructs": "pass",
+  "relayed": "pass",
+  "lane": "pass",
+  "wrong-session": "pass",
+  "yes-gates": "conditions (RV1)",
+  "language": "pass",
+  "people": "pass",
+  "facts": "conditions (RV2)",
+  "secrets": "pass"
+ },
+ "conditions": [
+  {
+   "id": "RV1",
+   "section": "3.1, R16",
+   "fix": "The environment's access key for the server is to be used once, to make this one vault (plan.md: 'only if the licence names that use'), but role.md and setup.json say other credentials 'are not used; any use is an incident' and do not name this use. Write it into both: the one use (make this vault, once, after the licence that names it), how it is bounded (one sgit init and the first push of a README only; the writing key's output to a file only it can read, deleted at once; no second vault without Dinis's word), and that the use is recorded in now.md with time and the vault id, and told to cl-1.licence-to-operate. Any other use stays an incident."
+  },
+  {
+   "id": "RV2",
+   "section": "facts, people",
+   "fix": "plan.md says what role.md does not: a run taken out stays in the history that anybody can clone, and only deleting the vault and making a new one, on Dinis's word, removes it from the server, while copies already taken stay. Put that in role.md, and make the check before each push the real gate: the run folder at exactly the hash cl-1.security.semgrep said yes to after reading every file (not a sample), a last look at every picture for an address bar, account name, key, token, QR code or real face, and a stop if anything differs."
+  }
+ ],
+ "guidance": [
+  "Basis met: 'yes start cl-1.rm.vault' (31 Dec 12:41:17Z, event 04fc7814, cl-1.maestro's session, read at source), naming the agent; the public vault itself rests on Dinis's words in cl-1.rm.conductor's session (1873ebb9). Role and setup fit what it does: one writer, reads nothing private, no push to riskmandate.ai, no key of another vault.",
+  "One writer and one spare: the writing key made by sgit in its own container, one spare sealed to cl-1.maestro's published key after checking its fingerprint, none for anyone else, the reading key published. Good.",
+  "On whether runs with made-up people may go in without a yes of Dinis for each (advice, not a decision; he is asked): whatever goes in is public for good and cannot be called back. Advice: keep his yes per group of runs for the first groups, until the gate in RV2 has run cleanly; then a standing yes is reasonable only with every one of these: made-up people only, labelled so; cl-1.security.semgrep's yes to every file at the exact hash; the last look at pictures; an index he can see of each run as it goes in; and his yes still needed for anything that names a real product's weakness or quotes a real person.",
+  "plan.md notes that two runs were read by security 'by search and sampling'; for content that is public for good, ask for a read of every file at the exact hash."
+ ],
+ "rests_on": {
+  "role_md": {
+   "commit": "a3cd644",
+   "repo": "SovereignWebsite/Site__Agent__Dev",
+   "path": "site/factory/dinis-cruz/cl-1/rm.vault/role.md",
+   "sha256": "6575c5d87860ac5241ceb44bb603d01dd3d4749a0b0b8d301d2c545984efd03f"
+  },
+  "setup_json": {
+   "commit": "a3cd644",
+   "repo": "SovereignWebsite/Site__Agent__Dev",
+   "path": "site/factory/dinis-cruz/cl-1/rm.vault/setup.json",
+   "sha256": "f1efea9a408bef766cf85b543af8a08ddd9942493d9dedab55a2cfa81a541a6e"
+  },
+  "agent_setup_md": "0.3",
+  "claude_md_commit": "05162f45",
+  "assumptions": "account-c/licence/abp/assumptions.md sections 1 to 3"
+ },
+ "cost": {
+  "tokens": "reviewed directly, no helpers, no paid tools"
+ },
+ "history": [
+  "2026-12-31T12:55Z first review at a3cd644: conditions RV1, RV2; advice on the yes per run"
+ ]
+}
