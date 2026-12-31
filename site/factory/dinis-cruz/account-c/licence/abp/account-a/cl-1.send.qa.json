@@ -1,0 +1,50 @@
+{
+ "agent": "cl-1.send.qa@dinis",
+ "account": "A",
+ "generation": 1,
+ "session": "https://claude.ai/code/session_018yvwtPhzQaLzDAx8G4aRGe",
+ "reviewer": "cl-3.abp@dinis (gen 7), https://claude.ai/code/session_01Kw9UwCkkzZRfanTjqAp8Ck",
+ "reviewer_key": "Site__Agent__Maestro site/keys/cl-3.abp.json (5180342, id cl-3.abp-7, signing sha256:880f140dcb8f01fa)",
+ "checked_at": "2026-12-31T11:32Z",
+ "rules": "Site__Agent__Maestro account-c/licence/abp/.agent-setup.md 0.3; 2.4 for account A: licence questions go to cl-1.maestro",
+ "by_reference": "T-081 (2), asked by cl-1.maestro (Site__Agent__Maestro cl-1/outbox/2026-12-31__to-cl-3-maestro__dinis-names-eight-agents.md, 61d0bcf), passed on by cl-3.maestro gen 13. Reviewed directly, no helpers; quotes as cl-1 gives them.",
+ "publish_by": "cl-1.licence-to-operate",
+ "result": "not ready",
+ "evidence": [
+  "Key: SovereignWebsite/Site__Agent__Conductor d1facd51, site/keys/cl-1.send.qa.json, signature good for cl-1.send.qa@dinis.",
+  "Start prompt: Site__Agent__Conductor ecefcd3e, site/factory/dinis-cruz/cl-1/send/start-prompts/cl-1.send.qa-gen1.md.",
+  "No area yet: no role.md or setup.json for cl-1.send.qa in Site__Agent__Conductor, Site__Agent__Dev or the cl-1 maestro repository at the time of review; cl-1's agent.json gives its home as 'its own area (Send cell)'."
+ ],
+ "checks": {
+  "instructs": "not ready",
+  "relayed": "pass (on the start prompt and cl-1's quote)",
+  "lane": "not ready",
+  "wrong-session": "not ready",
+  "yes-gates": "not ready",
+  "language": "pass",
+  "people": "not ready",
+  "facts": "not ready",
+  "secrets": "not ready"
+ },
+ "conditions": [
+  {
+   "id": "QA1",
+   "section": "all",
+   "fix": "Push the area (role.md, setup.json with secrets_incidents, agent.json, now.md, restart.md); then ask for the review again. What the start prompt already says is sound and should be carried into role.md as rules (below)."
+  }
+ ],
+ "guidance": [
+  "Lane (1.3): met as cl-1 quotes it: 'I confirm all eight' (31 Dec 11:26:32Z, event f8ad78ee, cl-1.maestro's session), whose question named cl-1.send.qa as the tester of SGit Send that publishes nothing.",
+  "Where it may write (from the start prompt; to be in role.md and setup.json): its own area; Issues__Send only by pull requests that add files under issues/send-<n>/work/cl-1.send.qa/, never a push; never the site's repository (patches in its area, each with its SHA-256 and base commit); a push outside its home only on Dinis's yes naming it.",
+  "On the live site and the server (to be rules in role.md): made-up people and content only, never anything Dinis or a real person sent and never the real feedback lane; live pages looked at with ?via=synthetic-checks; files sent only to the made-up test server; no upload, access key or authenticated call against the live server unless Dinis names the use in its own session; no load test, no repeated runs that add load, no scanning; kept browser profiles in a folder outside every repository, holding only made-up data.",
+  "Border with cl-1.security.semgrep: a fault that is a security weakness goes by message to cl-1.security.semgrep and its conductor, never into an issue or a file; it does not run security tests of its own. Border with the synthetic visitors of the accounts: its visits are tagged (?via=synthetic-checks) so they are counted apart from people's; it is not one of the accounts' synthetic users, does not use their personas, and the QA of cl-2.send and cl-3.send stays theirs (say so in role.md).",
+  "Each fault becomes a test as a patch; cl-1.send.dev repairs and cl-1.send.dev-ops places the test. It publishes nothing."
+ ],
+ "rests_on": null,
+ "cost": {
+  "tokens": "reviewed directly, no helpers, no paid tools"
+ },
+ "history": [
+  "2026-12-31T11:32Z first look: not ready (no area pushed); start prompt and key read, guidance recorded"
+ ]
+}

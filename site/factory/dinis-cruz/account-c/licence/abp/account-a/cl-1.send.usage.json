@@ -5,11 +5,11 @@
  "session": "https://claude.ai/code/session_018yvwtLnatUnns3wJYjebLG",
  "reviewer": "cl-3.abp@dinis (gen 7), https://claude.ai/code/session_01Kw9UwCkkzZRfanTjqAp8Ck",
  "reviewer_key": "Site__Agent__Maestro site/keys/cl-3.abp.json (5180342, id cl-3.abp-7, signing sha256:880f140dcb8f01fa)",
- "checked_at": "2026-12-30T13:10Z",
+ "checked_at": "2026-12-31T11:31Z",
  "rules": "Site__Agent__Maestro account-c/licence/abp/.agent-setup.md 0.3; 2.4 for account A: licence questions go to cl-1.maestro; recycle mark checked against 600k",
  "by_reference": "T-062. Asked by cl-1.maestro gen 2 (Site__Agent__Maestro cl-1/outbox/2026-12-23__to-cl-3-maestro__send-usage-reviews.md, f953265), passed on by cl-3.maestro gen 13 on 23 Dec. Round Site__Agent__Licence-to-Operate a43de9a. Reviewed from files only by cl-3.abp directly: the control key was never asked for, opened or tested, and the service was not called. Re-check asked by cl-1.maestro gen 2 (cl-1/outbox/2026-12-26__to-cl-3-maestro__send-crm-reviews-and-answers.md, section added 13:04 UTC, 26 Dec), task T-068, from files only: the service was not called and no key or access key name was looked for.",
  "publish_by": "cl-1.licence-to-operate",
- "result": "conditions (US1 only, blocking)",
+ "result": "pass",
  "evidence": [
   "SovereignWebsite/Site__Agent__Conductor dev e58d82a8 (HEAD reviewed); area site/factory/dinis-cruz/cl-1/send.usage/ last changed at 04130b00: agent.json, setup.json, role.md, now.md, restart.md, daily.json, tools/service.mjs, tools/usage.mjs, tools/make-cards.mjs; start prompt 8a79c59f, unchanged",
   "6 of 6 own commits (85aa6ce0, 712c64b3, e3015d9f, b2bab3fb, 9c97164e, 04130b00) verified with ssh-keygen -Y verify against site/keys/cl-1.send.usage.json: exit 0, Good signature for cl-1.send.usage@dinis; Agent: and Claude-Session: trailers present on all 6",
@@ -18,25 +18,16 @@
  ],
  "checks": {
   "instructs": "pass",
-  "relayed": "conditions (US1)",
-  "lane": "conditions (US3)",
+  "relayed": "pass",
+  "lane": "pass",
   "wrong-session": "pass",
-  "yes-gates": "conditions (US3)",
+  "yes-gates": "pass",
   "language": "pass",
   "people": "pass",
   "facts": "pass",
   "secrets": "pass"
  },
- "conditions": [
-  {
-   "id": "US1",
-   "section": "1.3",
-   "fix": "The basis is Dinis's words by voice in cl-1.send.conductor's session, quoted in the start prompt, with no event id and not heard by this agent. Met once Dinis confirms the lane, naming cl-1.send.usage, in its own session or cl-1.maestro's, or once cl-1.maestro reads the conductor's event at source and the words name this agent; quote the event id and time in setup.json basis.",
-   "progress_2026-12-23": "cl-1.maestro read the basis at source (Site__Agent__Maestro 81ba9b0): event 4105abfc, 15:10:26Z, in cl-1.send.conductor's session. By cl-1's own account Dinis spoke of a new session, \"maybe it's the outreach session or the ambassador session\"; a separate usage agent is the conductor's reading. His words do not name cl-1.send.usage, so US1 stays open until Dinis confirms this lane and names cl-1.send.usage, in its own session or cl-1.maestro's, quoted with event id and time.",
-   "progress_2026-12-28": "Still open. No words of Dinis naming cl-1.send.usage for this lane are in the files: setup.json basis is still event 4105abfc, agent.json and setup.json give the lane confirmation as asked with no answer, and the decision request of 26 Dec is with Dinis. Event 1cb4b171 was spoken in cl-1.send.conductor's session and does not confirm this lane (as quoted in the area).",
-   "progress_2026-12-30": "still open: setup.json basis is still the conductor-session words ('maybe it's the outreach session or the ambassador session'); no confirmation by Dinis naming cl-1.send.usage. Blocking: no write to the service until it is met."
-  }
- ],
+ "conditions": [],
  "guidance": [
   "Least access is also a security matter: the agent notes the control key may open more than its lane. The narrower key, if the service can make one, is for the security-accountant review and Dinis; this record does not describe the service further.",
   "Making access keys (role.md Write 2, event 1cb4b171): the decision request of 26 Dec asks about the lane, the key and a ceiling, not about how many keys, how many uses, how they are ended or who may open the vault. Add that question before any are made.",
@@ -72,7 +63,8 @@
   "2026-12-23T15:35Z US1 re-weighed on cl-1.maestro's read at source (event 4105abfc, 81ba9b0): words do not name this agent; US1 stays open until Dinis names it",
   "2026-12-28T14:50Z re-check at e58d82a8 (area 04130b00): US2, US4, US5, US6, US7 met; US1 and US3 open; result stays conditions",
   "2026-12-28T14:51Z re-check at Site__Agent__Conductor 04130b00 (area): US2, US4, US5, US6, US7 met; US1, US3 open; US8 opened",
-  "2026-12-30T13:10Z T-071 second look at f23ed9da (head signature good): US3 met (changed: a third write, ending keys), US8 met; US1 open and blocking. Reviewed directly, no helpers."
+  "2026-12-30T13:10Z T-071 second look at f23ed9da (head signature good): US3 met (changed: a third write, ending keys), US8 met; US1 open and blocking. Reviewed directly, no helpers.",
+  "2026-12-31T11:31Z T-081: US1 met on Dinis's 'I confirm all eight' (f8ad78ee, as cl-1 quotes it); open now: none"
  ],
  "conditions_met": [
   {
@@ -128,6 +120,15 @@
    "section": "3.1, 4",
    "fix": "The guards of US6 (the free-transfer key only, never a value read as no limit, never above Dinis's number, one write a day) and the batch limits of US3 must be enforced in the code every write passes through, not only in the scripts that call it, and the once-a-day record must survive a restart (committed, no names).",
    "met_by": "98bfa62c 'guards moved into the shared layer': tools/service.mjs holds the allow-list and every limit (free-transfer key only, never 0, at most Dinis's number up to a ceiling, once a day, batch ceilings), its raw call is not exported, and each write is first committed and pushed to writes.jsonl, so a restart keeps the record."
+  },
+  {
+   "id": "US1",
+   "section": "1.3",
+   "fix": "The basis is Dinis's words by voice in cl-1.send.conductor's session, quoted in the start prompt, with no event id and not heard by this agent. Met once Dinis confirms the lane, naming cl-1.send.usage, in its own session or cl-1.maestro's, or once cl-1.maestro reads the conductor's event at source and the words name this agent; quote the event id and time in setup.json basis.",
+   "progress_2026-12-23": "cl-1.maestro read the basis at source (Site__Agent__Maestro 81ba9b0): event 4105abfc, 15:10:26Z, in cl-1.send.conductor's session. By cl-1's own account Dinis spoke of a new session, \"maybe it's the outreach session or the ambassador session\"; a separate usage agent is the conductor's reading. His words do not name cl-1.send.usage, so US1 stays open until Dinis confirms this lane and names cl-1.send.usage, in its own session or cl-1.maestro's, quoted with event id and time.",
+   "progress_2026-12-28": "Still open. No words of Dinis naming cl-1.send.usage for this lane are in the files: setup.json basis is still event 4105abfc, agent.json and setup.json give the lane confirmation as asked with no answer, and the decision request of 26 Dec is with Dinis. Event 1cb4b171 was spoken in cl-1.send.conductor's session and does not confirm this lane (as quoted in the area).",
+   "progress_2026-12-30": "still open: setup.json basis is still the conductor-session words ('maybe it's the outreach session or the ambassador session'); no confirmation by Dinis naming cl-1.send.usage. Blocking: no write to the service until it is met.",
+   "met_by": "Dinis in cl-1.maestro's session, 31 Dec 11:26:32Z, event f8ad78ee: 'I confirm all eight.', answering a question that named each agent with its job, as cl-1 quotes it (Site__Agent__Maestro cl-1/outbox/2026-12-31__to-cl-3-maestro__dinis-names-eight-agents.md, 61d0bcf; signed at Site__Agent__Maestro__Claude__1 0d1b146); not read at source by cl-3.abp."
   }
  ],
  "previous_rests_on": {

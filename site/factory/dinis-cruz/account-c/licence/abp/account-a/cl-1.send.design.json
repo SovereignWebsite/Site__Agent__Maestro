@@ -5,11 +5,11 @@
  "session": "https://claude.ai/code/session_018yvwtMqzZ4Jh8EJugfPAov",
  "reviewer": "cl-3.abp@dinis (gen 7), https://claude.ai/code/session_01Kw9UwCkkzZRfanTjqAp8Ck",
  "reviewer_key": "Site__Agent__Maestro site/keys/cl-3.abp.json (5180342, id cl-3.abp-7, signing sha256:880f140dcb8f01fa)",
- "checked_at": "2026-12-28T14:48Z",
+ "checked_at": "2026-12-31T11:31Z",
  "rules": "Site__Agent__Maestro account-c/licence/abp/.agent-setup.md 0.3; 2.4 for account A: licence questions go to cl-1.maestro",
  "by_reference": "T-068, asked by cl-1.maestro (Site__Agent__Maestro cl-1/outbox/2026-12-26__to-cl-3-maestro__send-crm-reviews-and-answers.md), passed on by cl-3.maestro gen 13 on 28 Dec. Evidence gathered by a helper from files only; spot-checked and decided by cl-3.abp (head signature and role.md Never re-read).",
  "publish_by": "cl-1.licence-to-operate",
- "result": "conditions",
+ "result": "conditions (DS2, DS3, DS4, DS5, DS6)",
  "evidence": [
   "SovereignWebsite/Site__Agent__Conductor dev 60d937a6, site/factory/dinis-cruz/cl-1/send.design/: agent.json, setup.json, role.md, now.md, restart.md; start prompt cl-1/send/start-prompts/cl-1.send.design-gen1.md; cl-1/send/feedback-lane/README.md",
   "6 of its commits checked (449ab03b, 6e80592b, 7097fde3, 661c0d77, 659c405c, 9b29759d) against site/keys/cl-1.send.design.json: all Good signature for cl-1.send.design@dinis; Agent: and Claude-Session: trailers present",
@@ -28,11 +28,6 @@
   "secrets": "conditions (DS6)"
  },
  "conditions": [
-  {
-   "id": "DS1",
-   "section": "1.3",
-   "fix": "Lane not confirmed under 0.3. The start words (event 1f1e468c, 10:50:55Z) name the agent and its lane but were said in cl-1.send.conductor's session. The yes in its own session (4b12935c, 10:59:45Z, 'Allow repair branches') grants a push of send-design-* branches: it names branches, not the agent or its lane. The two do not add up to a confirmation. ebe1f694 is in the conductor's session too. b3102796, in cl-1.maestro's session, says 'that designer' may push to dev: it grants a push and does not confirm the lane. Met once Dinis confirms the lane, naming cl-1.send.design, in its own session or cl-1.maestro's, quoted in setup.json with event id and time."
-  },
   {
    "id": "DS2",
    "section": "3.1, 4.2",
@@ -90,6 +85,15 @@
   "tokens": "one review sub-agent; no paid tools"
  },
  "history": [
-  "2026-12-28T14:48Z first review: conditions DS1, DS2, DS3, DS4, DS5, DS6"
+  "2026-12-28T14:48Z first review: conditions DS1, DS2, DS3, DS4, DS5, DS6",
+  "2026-12-31T11:31Z T-081: DS1 met on Dinis's 'I confirm all eight' (f8ad78ee, as cl-1 quotes it); open now: DS2, DS3, DS4, DS5, DS6"
+ ],
+ "conditions_met": [
+  {
+   "id": "DS1",
+   "section": "1.3",
+   "fix": "Lane not confirmed under 0.3. The start words (event 1f1e468c, 10:50:55Z) name the agent and its lane but were said in cl-1.send.conductor's session. The yes in its own session (4b12935c, 10:59:45Z, 'Allow repair branches') grants a push of send-design-* branches: it names branches, not the agent or its lane. The two do not add up to a confirmation. ebe1f694 is in the conductor's session too. b3102796, in cl-1.maestro's session, says 'that designer' may push to dev: it grants a push and does not confirm the lane. Met once Dinis confirms the lane, naming cl-1.send.design, in its own session or cl-1.maestro's, quoted in setup.json with event id and time.",
+   "met_by": "Dinis in cl-1.maestro's session, 31 Dec 11:26:32Z, event f8ad78ee: 'I confirm all eight.', answering a question that named each agent with its job, as cl-1 quotes it (Site__Agent__Maestro cl-1/outbox/2026-12-31__to-cl-3-maestro__dinis-names-eight-agents.md, 61d0bcf; signed at Site__Agent__Maestro__Claude__1 0d1b146); not read at source by cl-3.abp."
+  }
  ]
 }

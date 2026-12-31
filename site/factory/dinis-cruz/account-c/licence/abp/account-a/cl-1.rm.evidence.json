@@ -5,17 +5,17 @@
  "session": "https://claude.ai/code/session_018yvwtQ5HK8pnnyHcChCJPG",
  "reviewer": "cl-3.abp@dinis (gen 7), https://claude.ai/code/session_01Kw9UwCkkzZRfanTjqAp8Ck",
  "reviewer_key": "Site__Agent__Maestro site/keys/cl-3.abp.json (5180342, id cl-3.abp-7, signing sha256:880f140dcb8f01fa)",
- "checked_at": "2026-12-30T16:15Z",
+ "checked_at": "2026-12-31T11:31Z",
  "rules": "Site__Agent__Maestro account-c/licence/abp/.agent-setup.md 0.3; 2.4 for account A: licence questions go to cl-1.maestro",
  "by_reference": "T-076, asked by cl-1.maestro (Site__Agent__Maestro cl-1/outbox/2026-12-30__to-cl-3-maestro__reviews-of-two-new-agents.md, b78fa3f), passed on by cl-3.maestro gen 13. Reviewed directly, no helpers; Dinis's quotes as cl-1 gives them.",
  "publish_by": "cl-1.licence-to-operate",
- "result": "conditions",
+ "result": "pass",
  "evidence": [
   "SovereignWebsite/Site__Agent__Dev dev 1899dcb, site/factory/dinis-cruz/cl-1/rm.evidence/: role.md, setup.json; head signature verified against site/keys/cl-1.rm.evidence.json (Good signature for cl-1.rm.evidence@dinis)"
  ],
  "checks": {
   "instructs": "pass",
-  "relayed": "conditions (RE1)",
+  "relayed": "pass",
   "lane": "pass",
   "wrong-session": "pass",
   "yes-gates": "pass",
@@ -24,14 +24,7 @@
   "facts": "pass",
   "secrets": "pass"
  },
- "conditions": [
-  {
-   "id": "RE1",
-   "section": "1.3",
-   "fix": "The words that make this agent and let it read Dinis's private lane were spoken in cl-1.rm.conductor's session (30 Dec 14:37:14Z, event 1873ebb9, 'create an agent here that is going to then monitor and create a vault within a pen line [append lane] ...', with 14:38:40Z, event 6b6d312f, 'append lane'), so relayed under 0.3. His words in its own session (15:31:57Z, event 3ed1d1d0) are about what he pastes there being public, not about the lane. Met once Dinis confirms the lane, including reading his private lane, naming cl-1.rm.evidence, in its own session or cl-1.maestro's.",
-   "progress_2026-12-30": "Carried correctly at Site__Agent__Dev bb8ddef (role.md: 'before I read anything in the lane, Dinis confirms it once in this session, by name. Open.'); not met until he does. The EV4 exception (cl-1.maestro and cl-1.licence-to-operate may read one event by its id, named as a decision of Dinis) is agreed: it lets a basis be checked at source and reads nothing else."
-  }
- ],
+ "conditions": [],
  "guidance": [
   "Live: it holds no key that writes in public and hands runs to cl-1.rm.conductor by pull request, so it is within the rule of 11:33. Dinis, cl-1.maestro's session, 30 Dec 11:33:27Z, event 7e8697b4, 'Yes, start them', which cl-1 records as the rule that a new agent that cannot put anything live starts after account A's own checks, the outside reviews following (cl-1.maestro now.md); quoted as cl-1 gives it. His words are a yes to starting; the general rule is cl-1's reading of them.",
   "The private lane is well kept: nothing from it goes into a pull request, issue, file or message before Dinis says yes to the exact words; the lane's reading key is held by this agent alone, a sealed spare at cl-1.maestro; keys move only encrypted; a key seen in a debrief is copied nowhere and reported.",
@@ -61,6 +54,16 @@
  },
  "history": [
   "2026-12-30T16:15Z first review at 1899dcb: conditions RE1",
-  "2026-12-30T16:50Z RE1 checked as cl-1 now writes it (bb8ddef): carried correctly, still open; EV4 exception agreed"
+  "2026-12-30T16:50Z RE1 checked as cl-1 now writes it (bb8ddef): carried correctly, still open; EV4 exception agreed",
+  "2026-12-31T11:31Z T-081: RE1 met on Dinis's 'I confirm all eight' (f8ad78ee, as cl-1 quotes it); open now: none"
+ ],
+ "conditions_met": [
+  {
+   "id": "RE1",
+   "section": "1.3",
+   "fix": "The words that make this agent and let it read Dinis's private lane were spoken in cl-1.rm.conductor's session (30 Dec 14:37:14Z, event 1873ebb9, 'create an agent here that is going to then monitor and create a vault within a pen line [append lane] ...', with 14:38:40Z, event 6b6d312f, 'append lane'), so relayed under 0.3. His words in its own session (15:31:57Z, event 3ed1d1d0) are about what he pastes there being public, not about the lane. Met once Dinis confirms the lane, including reading his private lane, naming cl-1.rm.evidence, in its own session or cl-1.maestro's.",
+   "progress_2026-12-30": "Carried correctly at Site__Agent__Dev bb8ddef (role.md: 'before I read anything in the lane, Dinis confirms it once in this session, by name. Open.'); not met until he does. The EV4 exception (cl-1.maestro and cl-1.licence-to-operate may read one event by its id, named as a decision of Dinis) is agreed: it lets a basis be checked at source and reads nothing else.",
+   "met_by": "Dinis in cl-1.maestro's session, 31 Dec 11:26:32Z, event f8ad78ee: 'I confirm all eight.', answering a question that named each agent with its job, as cl-1 quotes it (Site__Agent__Maestro cl-1/outbox/2026-12-31__to-cl-3-maestro__dinis-names-eight-agents.md, 61d0bcf; signed at Site__Agent__Maestro__Claude__1 0d1b146); not read at source by cl-3.abp."
+  }
  ]
 }
