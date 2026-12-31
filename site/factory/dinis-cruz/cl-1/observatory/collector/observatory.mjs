@@ -348,17 +348,45 @@ export function activity({ state, agents, cells, now }) {
   const byRepo = [...repoRoll].filter(([, x]) => x.c7).sort((a, b) => b[1].c1 - a[1].c1 || b[1].c7 - a[1].c7).slice(0, CONFIG.activity_top || 40)
     .map(([r, x]) => ({ repository: r, url: `${GH}${r}`, commits_24h: x.c1, commits_7d: x.c7, last: { time: x.last.t, agent: x.last.agent || '', title: x.last.title, url: link(x.last) } }));
   // Stood still: active in the 7 days before the last 7, silent since (silence is not proof of inactivity).
-  const still = (m, n) => [...m].filter(([, x]) => !x.c7 && x.c14).sort((a, b) => b[1].last.t.localeCompare(a[1].last.t)).slice(0, n).map(([k, x]) => ({ name: k, last_time: x.last.t, last_url: link(x.last) }));
+  const gone = new Set(agents.filter((a) => /^(archived|archiving|retired|superseded)$/.test(a.status || '')).map((a) => a.id));
+  const still = (m, n) => [...m].filter(([k, x]) => !x.c7 && x.c14 && !gone.has(k)).sort((a, b) => b[1].last.t.localeCompare(a[1].last.t)).slice(0, n).map(([k, x]) => ({ name: k, last_time: x.last.t, last_url: link(x.last) }));
   const doc = { schema: ACTIVITY_SCHEMA, generated_at: now, collected: { last_run: last.at || now, mode: last.mode || '', last_full: state.last_full || '' },
     page: CONFIG.page_url, full_data: `${CONFIG.page_url}data/snapshot.json`, fields: `${CONFIG.page_url}data/ACTIVITY.md`,
     totals: { agent_labels: agents.length, cells: Object.keys(cells).length, repositories: Object.keys(state.repos).length, organisations: CONFIG.orgs },
     last_24h: window(d1), last_7d: window(d7), by_agent: byAgent, by_repository: byRepo,
-    stood_still: { agents: still(roll('agent'), 20), repositories: still(repoRoll, 20) } };
+    stood_still: { agents: still(roll('agent'), 20), repositories: still(repoRoll, 20) },
+    note: 'A commit is a step, not a piece of finished work: counts show activity, not output. Commits without an Agent: trailer (seeds, tools, people) are counted apart.',
+    send: sendPart({ log, agents, gone, now, d1, d7, link }) };
   const text = JSON.stringify(doc);
   if (/session_[A-Za-z0-9]{6,}|claude\.ai\/code|env_[A-Za-z0-9]{10,}|sha256:[0-9a-f]{8,}/.test(text)) throw new Error('leak guard: activity.json would carry an id; nothing written');
   writeJson(P.activity, doc, false);
   writeFileSync(join(DATA, 'ACTIVITY.md'), readFileSync(join(HERE, 'ACTIVITY.md'), 'utf8'));
   return text.length;
+}
+
+// The Send part: its agents (labels with ".send.", or in a Send cell) and repositories (names matching Send), for
+// send.sgit.ai/admin/agents/ (Issues__Send #1052): who is quiet since when, hand-ins and releases by the hour.
+const RELEASE = /\bv\d+\.\d+\.\d+\b|\brelease[sd]?\b|\bis live\b|\btag(ged)?\b/i;
+function sendPart({ log, agents, gone, now, d1, d7, link }) {
+  const cfg = CONFIG.send || {}, lab = new RegExp(cfg.labels || '\\.send[.-]', 'i'), rep = new RegExp(cfg.repositories || 'Send', 'i'), cell = new RegExp(cfg.cells || 'Send', 'i');
+  const ids = new Set(agents.filter((a) => lab.test(a.id) || (a.cells || []).some((c) => cell.test(c))).map((a) => a.id));
+  const mine = log.filter((e) => rep.test(e.repo.split('/')[1]) || (e.agent && ids.has(e.agent)));
+  const last = new Map(); for (const e of mine) if (e.agent && (!last.has(e.agent) || e.t > last.get(e.agent).t)) last.set(e.agent, e);
+  const meta = new Map(agents.map((a) => [a.id, a]));
+  const people = [...ids].filter((id) => !gone.has(id)).map((id) => { const e = last.get(id), a = meta.get(id) || {};
+    return { agent: id, account: a.account || '', role: a.role || '', commits_24h: mine.filter((x) => x.agent === id && x.t >= d1).length, commits_7d: mine.filter((x) => x.agent === id && x.t >= d7).length,
+      last_time: e ? e.t : null, last_title: e ? e.title : null, last_url: e ? link(e) : null }; })
+    .sort((a, b) => (b.last_time || '').localeCompare(a.last_time || ''));
+  // Hand-ins (commits) and releases by the hour, for the last 48 hours, oldest first.
+  const t = Date.parse(now), hours = [];
+  for (let h = 47; h >= 0; h--) { const from = new Date(t - (h + 1) * 36e5).toISOString(), to = new Date(t - h * 36e5).toISOString(), w = mine.filter((e) => e.t > from && e.t <= to);
+    hours.push({ hour: to.slice(0, 13) + ':00Z', commits: w.length, releases: w.filter((e) => RELEASE.test(e.title)).length }); }
+  const releases = mine.filter((e) => e.t >= d7 && RELEASE.test(e.title)).sort((a, b) => b.t.localeCompare(a.t)).slice(0, 30).map((e) => ({ time: e.t, repository: e.repo, agent: e.agent || '', title: e.title, url: link(e) }));
+  const repos = [...new Set(mine.map((e) => e.repo))].filter((r) => rep.test(r.split('/')[1])).map((r) => { const w = mine.filter((e) => e.repo === r), l = w.reduce((m, e) => (!m || e.t > m.t ? e : m), null);
+    return { repository: r, url: `${GH}${r}`, commits_24h: w.filter((e) => e.t >= d1).length, commits_7d: w.filter((e) => e.t >= d7).length, last_time: l.t, last_title: l.title, last_url: link(l) }; })
+    .sort((a, b) => b.last_time.localeCompare(a.last_time));
+  return { match: { labels: lab.source, repositories: rep.source, cells: cell.source }, last_24h: mine.filter((e) => e.t >= d1).length, last_7d: mine.filter((e) => e.t >= d7).length,
+    agents: people, quiet: people.filter((p) => !p.last_time || p.last_time < d1).map((p) => ({ agent: p.agent, quiet_since: p.last_time })), repositories: repos, by_hour: hours, releases };
 }
 
 // ---------- page ----------
