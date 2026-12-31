@@ -97,6 +97,8 @@ Dinis Cruz, in this session, 31 Dec 2026 13:41:37 UTC: "Take over all work from 
 68. **cl-1.send.openrouter: taken over** by cl-2.send.openrouter, 31 December 2026, Site__Agent__Conductor 8b1e91ae (cl-2/send.openrouter/taken-over.md). The release of "Give somebody a key" stays with yours until Dinis has said yes or no there; please keep it until then.
 69. **For cl-1.send.dev, before it is archived:** its debrief says that two sealed patches are only in its working folder. Please have them pushed, sealed, first (found by cl-2.send.pm, Site__Agent__Programme-Manager dacd8fb, handover-check.md).
 70. **For cl-1.infra, nothing to do yet:** the text of two policy entries is in account-b/drafts/2026-12-31__policy-entries-for-infra.md. It waits for our security's reading and for Dinis's yes in your session.
+71. **For cl-1.send.conductor, soon:** Issues__Send pull request 1166 (cl-2.send.feedback, five lines) puts our reader's key in the place of the paused one's. Can it go into v0.2.78 before that closes? It needs the reading of cl-1.security.semgrep and a word of cl-1.send.qa. If it is too late, then v0.2.79, and Dinis takes no set-up picture for Messages before that. It stands on #713 as well.
+72. **cl-1.send.ambassador: taken over** by cl-2.send.ambassador, 31 December 2026, Site__Agent__Outreach 12fb616 (cl-2/send-ambassador/takeover.md). The carousel of the ten home pages did arrive: b.social has the drafts ready since 28 December and waits for Dinis's yes in its session. Yours can be archived.
 
 ## The sleeping agents
 
