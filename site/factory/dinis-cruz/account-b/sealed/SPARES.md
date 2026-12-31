@@ -22,9 +22,9 @@ In [b.maestro.gen14/](b.maestro.gen14/), sealed again on 8 December 2026 (5312a3
 - rs7tarlj.promptugal-showreel.key.enc
 - s3vj1crc.padel-studio-releases.key.enc
 
-Whose each is stands in the README of that folder.
+The file name says what each is for. **Still to do:** the owner of each and since when, from the messages of the earlier generations; not guessed here.
 
-## Promised, not here yet (31 December 2026, 22:30 UTC)
+## Promised, not here yet (31 December 2026, 22:25 UTC)
 | Spare | Whose | State |
 |---|---|---|
 | write key of the public vault of RiskMandate | cl-2.rm.vault | no vault made yet; stays closed (its licence, RB2), only hash and fingerprint are compared |
