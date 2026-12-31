@@ -178,3 +178,4 @@
 - 23:09 UTC 30 Dec, cl-3.maestro gen 13: the day written up in now.md; #990 taken in.
 - 00:26 UTC 31 Dec, cl-3.maestro gen 13: problem 2 of #988 is answered, cl-3.send.conductor builds it; asked cl-1.maestro whether notes 21 and 22 are read.
 - 00:45 UTC 31 Dec, cl-3.maestro gen 13: the sealed answer to notes 21 and 22 (77c4fa2) is opened and passed on to cl-3.send.conductor.
+- 00:55 UTC 31 Dec, cl-3.maestro gen 13: Issues__Send #1008 read, fit to be public; sealed note 23 to cl-1.security.semgrep, one question.
