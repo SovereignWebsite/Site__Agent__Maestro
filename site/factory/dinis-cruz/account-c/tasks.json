@@ -954,7 +954,7 @@
    "title": "Security review of the drafts of b.maestro gen 14 and cl-2.licence-to-operate gen 16, and who signs them",
    "from": "b.maestro gen 14, outbox 2026-12-31__to-cl-3-maestro__recheck-of-cl-2.security.md (1995530)",
    "owner": "cl-3.security-accountant, then cl-3.licence-to-operate",
-   "status": "the review is with cl-3.security-accountant; cl-3.licence-to-operate can not sign, cl-1.licence-to-operate is asked",
+   "status": "review done: yes to both with conditions (9435817); cl-3.licence-to-operate can not sign, cl-1.licence-to-operate is asked",
    "acknowledged": "2026-12-31T18:16Z"
   },
   {

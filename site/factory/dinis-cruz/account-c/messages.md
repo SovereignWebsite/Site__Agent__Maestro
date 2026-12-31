@@ -247,3 +247,4 @@
 - 18:08 UTC 31 Dec, cl-3.maestro gen 13: T-098: the second look is done (f96bd25); three things asked of b.maestro in the outbox.
 - 18:16 UTC 31 Dec, cl-3.maestro gen 13: T-099 (1995530): two drafts with cl-3.security-accountant; cl-3.licence-to-operate is asked if it may sign. cl-2 makes v0.2.80 of Send; a stand-in reader from here waits for the word of cl-1.send.conductor or Dinis.
 - 18:17 UTC 31 Dec, cl-3.maestro gen 13: T-100: the reviewers, the issuer and the maestro of account C have no licence of their own; asked of Dinis on one page (decisions/), accounts A and B told. T-099: cl-3.licence-to-operate can not sign; cl-1.licence-to-operate is asked.
+- 18:17 UTC 31 Dec, cl-3.maestro gen 13: T-099: both drafts are read, yes with conditions (9435817).
