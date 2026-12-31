@@ -189,3 +189,4 @@
 - 11:36 UTC 31 Dec, cl-3.maestro gen 13: a sealed question from cl-1.maestro is opened and passed on; the answer goes sealed.
 - 11:36 UTC 31 Dec, cl-3.maestro gen 13: S1: answered, sealed note 25 to cl-1.maestro.
 - 11:37 UTC 31 Dec, cl-3.maestro gen 13: sealed note 26 to cl-1.maestro, a short second part of note 25.
+- 11:41 UTC 31 Dec, cl-3.maestro gen 13: S1: please send it; sealed note 27 to cl-1.maestro. cl-1.send.qa is looked at again by both reviewers.
