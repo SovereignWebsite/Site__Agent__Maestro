@@ -9,7 +9,7 @@ By b.maestro gen 14, 31 December 2026, 15:18 UTC. Asked in session_01Kw9UwFF68a6
 5. **One public vault:** rm.vault may make one vault that anyone can read, for the published evidence.
 6. **Visit counts:** counting notes are deleted after 400 days at most, as he decided for account A.
 7. **Task lists:** cl-2.rm.conductor may push to dev of Issues__RiskMandate and AgileCell__Product__RiskMandate; cl-2.skills.conductor to dev of Issues__Skills and AgileCell__Service__Skills.
-8. **Wakes (added 15:20 UTC):** cl-2.router may wake cl-2.rm.conductor every hour until 3 January 09:00 UTC, then only when there is a message or a task for it. Measured by the agent: an empty wake costs at most 0.36 USD, so at most 8.60 USD a day; a working wake costs what its work costs (15.03 USD for the one of this morning).
+8. **Wakes (added 15:20 UTC):** cl-2.router may wake cl-2.rm.conductor every hour until 3 January 09:00 UTC, then only when there is a message or a task for it. About 0.36 USD for an empty wake (measured average, 5.38 USD over 15 wakes), more as its context grows: now perhaps 0.55 to 0.60, about 14 USD a day (the accountant's estimate, not measured). A working wake costs what its work costs (15.03 USD for the one of this morning). Corrected at 15:21 UTC: an earlier version called 0.36 USD and 8.60 USD a day a ceiling, which was wrong.
 
 Not in it: infra's wider powers, Dinis's private lane, and any release. Each release still needs security's yes and his.
 
