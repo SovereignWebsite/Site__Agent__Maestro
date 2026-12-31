@@ -1,6 +1,6 @@
 # activity.json (schema agent-activity/1)
 
-A small public file (about 56 KB, 9 KB compressed, always under 200 KB) with the factory's GitHub activity, for admin pages and phones. Made by the Agent Observatory's collector at every run, from public repositories only. The full data is snapshot.json next to it.
+A small public file of Agent Activity (https://maestro.agent.sovereignweb.site/activity/) (about 56 KB, 9 KB compressed, always under 200 KB) with the factory's GitHub activity, for admin pages and phones. Made by the Agent Observatory's collector at every run, from public repositories only. The full data is snapshot.json next to it.
 
 - `schema`: "agent-activity/1". A field that changes meaning gets a new number.
 - `generated_at`: when this file was built (UTC, ISO 8601).
@@ -16,7 +16,7 @@ A small public file (about 56 KB, 9 KB compressed, always under 200 KB) with the
 - `send`: the part for send.sgit.ai/admin/agents/ (Issues__Send #1052), fields agreed with cl-1.send.issues (31 Dec 2026). Keys are the full repository name (owner/name) and the whole agent label (with @dinis).
   - `match`: the patterns that pick Send's agents (`labels`, `cells`) and repositories (`repositories`).
   - `last_24h`, `last_7d`: Send's commits in each window.
-  - `agents`: every Send agent label that is not archived, newest activity first: `agent`, `account`, `role` (from its agent.json), `commits_24h`, `commits_7d`, `last` (`time`, `title`, `url`, `repository` of its newest commit in 14 days, or null), `issues` (up to 20 issue numbers named in its commit headlines of the last 7 days, newest first: `number`, `last_time`; only the forms "send-N" and "#N". Read from headlines, not an assignment).
+  - `agents`: every Send agent label that is not archived, newest activity first: `agent`, `account`, `role` (from its agent.json), `commits_24h`, `commits_7d`, `last` (`time`, `title`, `url`, `repository` of its newest commit in 14 days, or null), `issues` (up to 20 issue numbers named in its commit headlines of the last 7 days, newest first: `number`, `last_time`; only "send-N" not followed by "-" and a letter (so a release branch such as send-259-join does not count) and "#N", and only numbers listed in Send's issues.json, so pull requests are left out. Read from headlines, not an assignment). `issues_checked` (in `send`) is false when issues.json could not be read that run.
   - `repositories`: Send's repositories: `repository`, `url`, `commits_24h`, `commits_7d`, `last` (`time`, `title`, `url`, `agent`).
   - `by_hour`: the last 48 hours, oldest first: `hour` (the hour ending at that time), `commits`.
 

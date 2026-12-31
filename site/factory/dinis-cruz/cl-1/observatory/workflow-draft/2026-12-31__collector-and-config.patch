@@ -1,5 +1,42 @@
+diff --git a/site/factory/dinis-cruz/cl-1/observatory/collector/config.json b/site/factory/dinis-cruz/cl-1/observatory/collector/config.json
+index e2468ec..5485fcf 100644
+--- a/site/factory/dinis-cruz/cl-1/observatory/collector/config.json
++++ b/site/factory/dinis-cruz/cl-1/observatory/collector/config.json
+@@ -1,8 +1,9 @@
+ {
+- "about": "Agent Observatory collector settings. Kept by cl-1.observatory@dinis. orgs: whose public repositories are listed; data_dir: where the public export lives (served); backfill_days: how far back a repository seen for the first time is read; full_every_days: the drift check (every repository's tree and documents re-read); page_dir: where the page is written; page_days: how many days of events the page carries (the whole log stays in data/events/). commit_override: Dinis's words (quoted, with where and when) that allowed the daily run; the Action's commit carries them as its Owner override line, and commits nothing while it is empty. activity_export: write data/activity.json (the small file for admin pages, fields in collector/ACTIVITY.md); off until the licence and Dinis's choices. activity_top: how many agents and repositories it lists. page_url: the page's public address, the one place the name and path live. display_name: the page's name, used everywhere the page shows it (a rename is this value, page_url and a redirect from the old path). data_dir stays site/observatory/data even if the page is renamed: admin pages read activity.json at that address (cl-1.send.issues, 31 Dec 2026).",
++ "about": "Agent Observatory collector settings. Kept by cl-1.observatory@dinis. orgs: whose public repositories are listed; data_dir: where the public export lives (served); backfill_days: how far back a repository seen for the first time is read; full_every_days: the drift check (every repository's tree and documents re-read); page_dir: where the page is written; page_days: how many days of events the page carries (the whole log stays in data/events/). commit_override: Dinis's words (quoted, with where and when) that allowed the daily run; the Action's commit carries them as its Owner override line, and commits nothing while it is empty. activity_export: write data/activity.json (the small file for admin pages, fields in collector/ACTIVITY.md); off until the licence and Dinis's choices. activity_top: how many agents and repositories it lists. page_url: the page's public address, the one place the name and path live. display_name: the page's name, used everywhere the page shows it (a rename is this value, page_url and a redirect from the old path). data_dir stays site/observatory/data even if the page is renamed: admin pages read activity.json at that address (cl-1.send.issues, 31 Dec 2026). Renamed Agent Activity at /activity/ (Dinis Cruz, 31 Dec 2026 12:36:36Z, in cl-1.maestro's session, event d9df4246: \"Yes to both\"); former_page_dirs lead on to it; data_url: where the page reads its data (it stays at /observatory/data/). SGit-AI added on the same words: public repositories only. send.issues_json: only numbers listed there count as issues.",
+  "orgs": [
+   "SovereignWebsite",
+-  "SovereignWeb-Site"
++  "SovereignWeb-Site",
++  "SGit-AI"
+  ],
+  "exclude_repos": [],
+  "data_dir": "site/observatory/data",
+@@ -17,10 +18,17 @@
+  "extra_accounts": {
+   "cg-1": "ChatGPT"
+  },
+- "page_dir": "site/observatory",
++ "page_dir": "site/activity",
+  "commit_override": "\"yes, push the daily workflow\", Dinis Cruz, 14 Dec 2026 00:30:20 UTC, in cl-1.observatory's session session_018yvwtPUhCvPshWMF2rHopF (event d90019c2)",
+  "activity_export": false,
+  "activity_top": 40,
+- "page_url": "https://maestro.agent.sovereignweb.site/observatory/",
+- "display_name": "Agent Observatory"
++ "page_url": "https://maestro.agent.sovereignweb.site/activity/",
++ "display_name": "Agent Activity",
++ "data_url": "/observatory/data/",
++ "former_page_dirs": [
++  "site/observatory"
++ ],
++ "send": {
++  "issues_json": "https://sovereignwebsite.github.io/Issues__Send/issues.json"
++ }
+ }
 diff --git a/site/factory/dinis-cruz/cl-1/observatory/collector/observatory.mjs b/site/factory/dinis-cruz/cl-1/observatory/collector/observatory.mjs
-index e0d44b8..2a8ad07 100644
+index e0d44b8..1f1fec0 100644
 --- a/site/factory/dinis-cruz/cl-1/observatory/collector/observatory.mjs
 +++ b/site/factory/dinis-cruz/cl-1/observatory/collector/observatory.mjs
 @@ -22,6 +22,7 @@ import { readFileSync, writeFileSync, appendFileSync, existsSync, mkdirSync, mkd
@@ -100,7 +137,15 @@ index e0d44b8..2a8ad07 100644
      return { ...r, head: p.status === 0 ? (p.stdout.split('\t')[0] || null) : null };
    });
    const changed = heads.filter((r) => r.head && (full || r.head !== state.repos[r.key]?.head));
-@@ -300,17 +318,17 @@ export function build() {
+@@ -247,6 +265,7 @@ export async function run(opts) {
+   writeJson(P.sources, sortKeys(sources));
+   const summary = { at: startedAt, mode: full ? 'full' : 'delta', listed: listed.length, heads_checked: candidates.length, changed: changed.length, commits_added: added.length, documents_read: results.reduce((n, x) => n + Object.keys(x.docs || {}).length, 0), drift: drift.length, gone: gone.length, errors: errors.length };
+   appendFileSync(P.runs, JSON.stringify(summary) + '\n');
++  await loadIssues();
+   build();
+   return { summary, drift, errors };
+ }
+@@ -300,17 +319,17 @@ export function build() {
        if (d.by) agent(d.by);
      }
    }
@@ -121,7 +166,7 @@ index e0d44b8..2a8ad07 100644
    const ai = new Map(agents.map((a, i) => [a.id, i])), repos = coverage.map((c) => c[0]), ri = new Map(repos.map((r, i) => [r, i]));
    const ev = events.map((e) => { const k = e.kind === 'decision' ? 1 : 0, ref = !e.source ? '' : k ? e.source.split('/blob/')[1].split('/').slice(1).join('/') : e.source.split('/commit/')[1]; return [e.time, k, e.agent ? ai.get(e.agent) ?? -1 : -1, ri.get(e.repo) ?? -1, ref, e.title]; });
    const snapshot = { schema: 1, now, from, last_full: state.last_full || '', agents, repos, events: ev, links: [...links.values()], coverage, cells };
-@@ -331,7 +349,7 @@ export const ACTIVITY_SCHEMA = 'agent-activity/1';
+@@ -331,7 +350,7 @@ export const ACTIVITY_SCHEMA = 'agent-activity/1';
  export function activity({ state, agents, cells, now }) {
    const t = Date.parse(now), iso = (ms) => new Date(ms).toISOString().replace(/\.\d+Z$/, 'Z');
    const d1 = iso(t - 864e5), d7 = iso(t - 7 * 864e5), d14 = iso(t - 14 * 864e5);
@@ -130,7 +175,38 @@ index e0d44b8..2a8ad07 100644
    const runs = existsSync(P.runs) ? readFileSync(P.runs, 'utf8').trim().split('\n').filter(Boolean).map((l) => JSON.parse(l)) : [];
    const last = runs[runs.length - 1] || {};
    const window = (from) => { const w = log.filter((e) => e.t >= from); return { commits: w.length, agents: new Set(w.filter((e) => e.agent).map((e) => e.agent)).size, repositories: new Set(w.map((e) => e.repo)).size, commits_without_agent: w.filter((e) => !e.agent).length }; };
-@@ -393,14 +411,16 @@ function sendPart({ log, agents, gone, now, d1, d7, link }) {
+@@ -367,14 +386,20 @@ export function activity({ state, agents, cells, now }) {
+ // The Send part: its agents (labels with ".send.", or in a Send cell) and repositories (names matching Send), for
+ // send.sgit.ai/admin/agents/ (Issues__Send #1052). Fields agreed with cl-1.send.issues, 31 Dec 2026: issue numbers
+ // read from headlines (only "send-N" and "#N"), one shape for the last commit, no quiet or release lists.
+-const ISSUE = /\bsend-(\d{1,6})\b|(?:^|[\s(\[])#(\d{1,6})\b/gi;
++const ISSUE = /\bsend-(\d{1,6})(?!\d|-[a-z])|(?:^|[\s(\[])#(\d{1,6})\b/gi;
++// Only numbers that are issues (not pull requests): Send's public issues.json, read once per run (cl-1.send.issues).
++let ISSUES = null;
++export async function loadIssues() {
++  const u = (CONFIG.send || {}).issues_json; if (!u) return null;
++  try { const r = await fetch(u, { headers: { 'user-agent': 'agent-activity' } }); if (!r.ok) return null; const j = await r.json(); ISSUES = new Set((j.issues || []).map((i) => Number(i.number)).filter(Number.isFinite)); return ISSUES.size; } catch { return null; }
++}
+ function sendPart({ log, agents, gone, now, d1, d7, link }) {
+   const cfg = CONFIG.send || {}, lab = new RegExp(cfg.labels || '\\.send[.-]', 'i'), rep = new RegExp(cfg.repositories || 'Send', 'i'), cell = new RegExp(cfg.cells || 'Send', 'i');
+   const ids = new Set(agents.filter((a) => lab.test(a.id) || (a.cells || []).some((c) => cell.test(c))).map((a) => a.id));
+   const mine = log.filter((e) => rep.test(e.repo.split('/')[1]) || (e.agent && ids.has(e.agent)));
+   const newest = (w) => w.reduce((m, e) => (!m || e.t > m.t ? e : m), null);
+   const meta = new Map(agents.map((a) => [a.id, a]));
+-  const issuesOf = (w) => { const m = new Map(); for (const e of w) for (const x of e.title.matchAll(ISSUE)) { const n = Number(x[1] || x[2]); if (!m.has(n) || e.t > m.get(n)) m.set(n, e.t); }
++  const issuesOf = (w) => { const m = new Map(); for (const e of w) for (const x of e.title.matchAll(ISSUE)) { const n = Number(x[1] || x[2]); if (ISSUES && !ISSUES.has(n)) continue; if (!m.has(n) || e.t > m.get(n)) m.set(n, e.t); }
+     return [...m].sort((a, b) => b[1].localeCompare(a[1])).slice(0, 20).map(([number, last_time]) => ({ number, last_time })); };
+   const people = [...ids].filter((id) => !gone.has(id)).map((id) => { const w = mine.filter((x) => x.agent === id), e = newest(w), a = meta.get(id) || {};
+     return { agent: id, account: a.account || '', role: a.role || '', commits_24h: w.filter((x) => x.t >= d1).length, commits_7d: w.filter((x) => x.t >= d7).length,
+@@ -386,21 +411,30 @@ function sendPart({ log, agents, gone, now, d1, d7, link }) {
+   const repos = [...new Set(mine.map((e) => e.repo))].filter((r) => rep.test(r.split('/')[1])).map((r) => { const w = mine.filter((e) => e.repo === r), l = newest(w);
+     return { repository: r, url: `${GH}${r}`, commits_24h: w.filter((e) => e.t >= d1).length, commits_7d: w.filter((e) => e.t >= d7).length, last: { time: l.t, title: l.title, url: link(l), agent: l.agent || '' } }; })
+     .sort((a, b) => b.last.time.localeCompare(a.last.time));
+-  return { match: { labels: lab.source, repositories: rep.source, cells: cell.source }, last_24h: mine.filter((e) => e.t >= d1).length, last_7d: mine.filter((e) => e.t >= d7).length,
++  return { match: { labels: lab.source, repositories: rep.source, cells: cell.source }, issues_checked: !!ISSUES, last_24h: mine.filter((e) => e.t >= d1).length, last_7d: mine.filter((e) => e.t >= d7).length,
+     agents: people, repositories: repos, by_hour: hours };
+ }
+ 
  // ---------- page ----------
  // site/observatory/index.html from page/: the shell, every stylesheet inline, the views' code run once the data is in.
  export function page() {
@@ -144,16 +220,23 @@ index e0d44b8..2a8ad07 100644
 -  if (/claude\.ai\/code|session_[A-Za-z0-9]{6,}/.test(html)) throw new Error('leak guard: the page would carry a session reference');
 -  mkdirSync(dirname(out), { recursive: true }); writeFileSync(out, html);
 -  return `${out.slice(ROOT.length + 1)}: ${html.length} bytes`;
-+  const script = readFileSync(join(src, 'loader.js'), 'utf8').replace('/*CODE_HERE*/', () => code);
++  const script = readFileSync(join(src, 'loader.js'), 'utf8').replace('DATA_URL_HERE', () => CONFIG.data_url || 'data/').replace('/*CODE_HERE*/', () => code);
 +  const version = createHash('sha256').update(script).digest('hex').slice(0, 10);
-+  const html = readFileSync(join(src, 'page.html.tpl'), 'utf8').replace(/NAME_HERE/g, () => CONFIG.display_name || 'Agent Observatory').replace('STYLE_HERE', () => css).replace('VERSION_HERE', version);
++  const html = readFileSync(join(src, 'page.html.tpl'), 'utf8').replace(/NAME_HERE/g, () => CONFIG.display_name || 'Agent Observatory').replace(/PAGE_URL_HERE/g, () => CONFIG.page_url).replace('STYLE_HERE', () => css).replace('VERSION_HERE', version);
 +  if (/<script>|claude\.ai\/code|session_[A-Za-z0-9]{6,}/.test(html) || /claude\.ai\/code|session_[A-Za-z0-9]{6,}/.test(script)) throw new Error('leak guard: the page would carry an inline script or a session reference');
 +  mkdirSync(dir, { recursive: true }); writeFileSync(out, html); writeFileSync(js, script);
++  // A former address of the page leads on to the new one (its data folder stays where it is: admin pages read it).
++  for (const old of CONFIG.former_page_dirs || []) {
++    const od = resolve(ROOT, process.env.OBSERVATORY_PAGE ? join(process.env.OBSERVATORY_PAGE, '..', old.split('/').pop()) : old);
++    mkdirSync(od, { recursive: true });
++    writeFileSync(join(od, 'index.html'), `<!doctype html><html lang="en-GB"><head><meta charset="utf-8"><title>${CONFIG.display_name}</title><meta name="robots" content="noindex"><link rel="canonical" href="${CONFIG.page_url}"><meta http-equiv="refresh" content="0; url=${CONFIG.page_url}"></head><body><main><p>This page is now <a href="${CONFIG.page_url}">${CONFIG.display_name}</a>.</p></main></body></html>\n`);
++    try { rmSync(join(od, 'observatory.js'), { force: true }); } catch { /* none */ }
++  }
 +  return `${out.slice(ROOT.length + 1)}: ${html.length} bytes; observatory.js: ${script.length} bytes`;
  }
  
  // ---------- publish ----------
-@@ -415,7 +435,8 @@ export async function publish() {
+@@ -415,7 +449,8 @@ export async function publish() {
    if (!CONFIG.commit_override) return `not committed: config.json has no commit_override (Dinis's words allowing the daily run); ${files.length} file(s) left in the working tree`;
    if (!GH_TOKEN || !REPO) return `not committed: no GH_TOKEN or REPO; ${files.length} file(s) left in the working tree`;
    for (const [what, args] of [['build', ['.github/ci/build.mjs']], ['quality', ['.github/ci/quality.mjs', '_site']]]) {
@@ -163,3 +246,12 @@ index e0d44b8..2a8ad07 100644
      if (r.status !== 0) throw new Error(`not committed: the site's ${what} check fails:\n${(r.stdout + r.stderr).trim().split('\n').slice(-12).join('\n')}`);
    }
    rmSync(join(ROOT, '_site'), { recursive: true, force: true });
+@@ -447,7 +482,7 @@ if (process.argv[1] && fileURLToPath(import.meta.url) === resolve(process.argv[1
+   const a = process.argv.slice(2), cmd = a[0], opt = (f) => { const i = a.indexOf(f); return i >= 0 ? a[i + 1] : undefined; };
+   const say = (s) => { console.log(s); if (process.env.GITHUB_STEP_SUMMARY) appendFileSync(process.env.GITHUB_STEP_SUMMARY, s + '\n'); };
+   try {
+-    if (cmd === 'build') { say(`### Observatory build\n${JSON.stringify(build())}`); }
++    if (cmd === 'build') { await loadIssues(); say(`### Observatory build\n${JSON.stringify(build())}`); }
+     else if (cmd === 'page') { say(`### Observatory page\n${page()}`); }
+     else if (cmd === 'publish') { say(`### Observatory publish\n${await publish()}`); }
+     else if (cmd === 'run') {

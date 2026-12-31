@@ -1,5 +1,6 @@
 // Loads data/snapshot.json (the public export), expands its compact events, then runs the views (CODE_HERE).
-fetch('data/snapshot.json',{cache:'no-cache'}).then(r=>{if(!r.ok)throw new Error('HTTP '+r.status);return r.json()}).then(S=>{
+const BASE='DATA_URL_HERE';
+fetch(BASE+'snapshot.json',{cache:'no-cache'}).then(r=>{if(!r.ok)throw new Error('HTTP '+r.status);return r.json()}).then(S=>{
  const GH='https://github.com/',kinds=['commit','decision'];
  const D={now:S.now,from:S.from,last_full:S.last_full,agents:S.agents,links:S.links,coverage:S.coverage,cells:S.cells,
   events:S.events.map((x,i)=>{const repo=S.repos[x[3]]||'',k=kinds[x[1]];return {id:String(i),time:x[0],kind:k,agent:x[2]<0?'':S.agents[x[2]].id,repo,title:x[5],
