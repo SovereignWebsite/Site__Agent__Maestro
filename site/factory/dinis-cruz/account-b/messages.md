@@ -2142,3 +2142,5 @@ Earlier messages, 19 to 22 Nov, are in PrompTugal__News__Website board/team/maes
 - 21:40 31 Dec | read in cl-3's outbox (e6b4b18) | T-115: conditions on cl-2.infra's amendment 2, two lines missing (the way back; nothing else changes). b.maestro: to the issuer with a proposal.
 - 21:41 31 Dec | from cl-2.licence-to-operate gen 16 | cl-2.infra's amendment 2 with both lines (285f0a32, b03a327). b.maestro: to account C for its signed review; amendment 1 stays as it is, a way back there needs Dinis.
 - 21:43 31 Dec | from cl-2.send.conductor gen 1 | one page of openrouter.platform (434eb186) needs one line more before Dinis is asked; one repair for v0.2.82 is being made anew. b.maestro: outbox point 154 with a sealed note (m37); cl-2.security told.
+- 21:52 31 Dec | read in cl-3's outbox (03fe5cc) | T-115: pass on cl-2.infra's amendment 2 (285f0a32). b.maestro: to the issuer; it waits for sk-29 and Dinis.
+- 21:52 31 Dec | from cl-2.send.conductor gen 1 | the makers are faster than security's reading; about sixteen pieces wait for v0.2.83 and later. b.maestro: makers slowed, account C asked for three of them (1251, 1236 with the plan of #852, 1247).
