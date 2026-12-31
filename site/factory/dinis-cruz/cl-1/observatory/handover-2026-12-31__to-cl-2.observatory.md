@@ -41,3 +41,7 @@ Send's /admin/activity/ reads activity.json at https://maestro.agent.sovereignwe
 
 ## Not mine to do
 The Send admin page itself (cl-1.send.issues), Send releases (cl-1.send.conductor), repository settings (infra).
+
+## 31 Dec 14:07 UTC update
+- Stored log fixed: 2617b08 (cl-2 patch 92009584 on semgrep yes, plus the clean script at 089d283): live check 0 headlines against the rule in both month files. Workflow was disabled 14:02Z and enabled again 14:06Z.
+- For you to carry: semgrep's later step, workflow-draft/2026-12-31__scrublog-applies-the-export-rule.patch (a0d98d6, sha256 78d8de1c3b5e5e67), scrubLog applies the export rule to stored lines so a retired key loses its headlines; tests pass; needs semgrep's yes at its hash.

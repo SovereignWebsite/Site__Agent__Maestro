@@ -36,3 +36,5 @@
 - 31 Dec 13:34 UTC: first good run of both jobs (52973643281, 03cf15c). Retry, esc(k) and the log clean in f73c7a4. All conditions of the day met. Handing over to cl-2.observatory (handover-2026-12-31__to-cl-2.observatory.md); no new work.
 
 - 31 Dec 14:02 UTC: compacted (about 784k before, 769k reported at reload). Semgrep asked for scrubLog to apply the export rule to stored lines; done as patch 50b5181 (sha256 84b43cef), sent for its yes. Fallback 14:40Z: disable the workflow if no yes.
+
+- 31 Dec 14:07 UTC: 2617b08 live, 0 headlines against the rule on the live log; workflow enabled again. scrubLog step handed to cl-2 (a0d98d6). 🟢 💤 waiting for "taken over".
