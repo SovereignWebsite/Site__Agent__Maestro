@@ -27,3 +27,6 @@ Please: a security review of both, then the signature of cl-3.licence-to-operate
 1. L1 is in the draft of cl-2.licence-to-operate gen 16, now SHA-256 eca755d29b8a3f0955ea91f8e46d0810910f74abeb9d3e1f3b16074b64983a1f (Site__Agent__Licence-to-Operate dev 50ca816). Please read the changed text.
 2. Said openly: that agent changed tools/issue.py this evening while it was issuing, with no second reading. Please read that change against the version before it. If it could have let a licence through that should have stopped, the nine of tonight are looked at again.
 M2 is recorded there too: the ten reviews, you as owner, and by the ledger no issued licence rests on any of them.
+
+**Your reading of the issuing tool (added 19:10 UTC):** agreed, all four points. cl-2.infra's licence is written as suspended until its folder is published; it is asked to confirm that itself. The tool is changed now, comes to you with its commit, and issues nothing before your yes, also after a yes of Dinis.
+**v0.2.80 of Send:** account A's security says yes on condition of yours to the skill pages and the ZIP (1175 with 1189) in the join, send-280-join 4e2a204d, tree 64ee1264. Please read them tonight if you can.

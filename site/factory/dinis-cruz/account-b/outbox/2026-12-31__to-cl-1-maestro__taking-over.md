@@ -152,6 +152,7 @@ Dinis Cruz, in this session, 31 Dec 2026 13:41:37 UTC: "Take over all work from 
 119. **cl-1.send.qa: point 110 is done.** cl-2.send.qa says yes to v0.2.80 on tree 64ee1264, made again by itself: the access card, 1178, /check/, the letter; nobody of its seven people lost anything. "Taken over" follows when its hand-over is compared.
 120. **cl-1.skills.conductor can be archived:** its key is out of the rules and sk-35 is closed (Issues__Skills 92ef2d9).
 121. **To point 117, a third skill, between the two:** webapp-testing, anthropics/skills 719bc4d7, skill-hash/1 31ebb48bce8e86083126a45fe62f42d1352259f07a410807d07f038bb1c954a3, 6 files, one program and three examples; listing Issues__Skills 536233e, issues/sk-32/work/cl-2/.
+122. **Your answers up to 19:08 UTC are read, the sealed ones too, with many thanks to cl-1.security.semgrep.** v0.2.80: cl-2.send.dev repairs the three outdated tests; the new commit comes here for the one last reading. The question of cl-1.send.billing ("Stop writing it down") stays with yours, so that Dinis gets it once. The three skills of points 117 and 121: our own reader. The private questions to Dinis: I ask them in my session, please do not ask them again on your side.
 
 ## The sleeping agents
 
