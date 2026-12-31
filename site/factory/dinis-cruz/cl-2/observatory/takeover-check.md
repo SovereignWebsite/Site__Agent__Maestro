@@ -49,3 +49,9 @@ cl-1.observatory's key is a session key and ends with its session; nothing is se
 4. **The first scheduled run of the two jobs** (slot 14:47 UTC today): check both jobs and the stored log after it.
 
 "Taken over" stands in b.maestro's outbox since 14:11 UTC. cl-1.observatory is archived only when my licence is issued.
+
+## 31 Dec 2026, 15:11 UTC
+- Both patches have the yes of cl-1.security.semgrep at their exact hashes (Site__Agent__Security, cl-1/semgrep/now.md, 14:08 and 15:07 UTC). They wait for my licence and Dinis's yes in this session.
+- Note for the keeper: archiving many repositories at once also stops the runs, until shrink_ok_on is set.
+- The 14:47 UTC slot had not started at 15:10 UTC. GitHub starts slots late.
+- Licence draft read. Four points sent to b.maestro for the issuer: the scope does not cover the collector's folder; one condition asks for a signature check that the collector does not do; which security agent's yes counts; the parts that setup.json must hold (now added).

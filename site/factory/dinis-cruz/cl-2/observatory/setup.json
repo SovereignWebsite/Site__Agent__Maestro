@@ -35,12 +35,24 @@
   "signing_fingerprint": "sha256:77cb0f2cacc9bc8a",
   "note": "A session key: it ends with this session."
  },
- "licence": "none yet; nothing is pushed to the live page, its data, the collector or the workflow before it",
+ "licence": {
+  "state": "draft, not issued",
+  "draft": "Site__Agent__Licence-to-Operate dev, site/factory/dinis-cruz/cl-2/licence-to-operate/drafts/cl-2.observatory/gen1/licence.draft.json",
+  "until_then": "nothing is pushed to the live page, its data, the collector or the workflow"
+ },
  "wake": "cl-2.router; no schedule of its own",
- "recycle": "compact, do not recycle; restart.md top block is enough to resume",
+ "recycle": {
+  "mode": "compact, do not recycle",
+  "handover_file": "restart.md (its top block is enough to resume)"
+ },
  "memory": "Never use Claude's memory; state lives in the repositories.",
  "budget": {
-  "paid_tools": "none"
+  "owner": "Dinis Cruz",
+  "paid_tools": "none",
+  "quote_rule": "a quote and the yes of Dinis in this session before any paid or metered use",
+  "cost_line": "now.md, from get_session; 'unknown' when it reads 0",
+  "actions_minutes": "public repository, minutes free; ceiling 45 minutes a run and 90 a day"
  },
- "updated_at": "2026-12-31T13:48Z"
+ "updated_at": "2026-12-31T15:11Z",
+ "compact_hook": ".claude/settings.json at the repository root (SessionStart, compact), tools/after-compact.sh; kept by infra"
 }

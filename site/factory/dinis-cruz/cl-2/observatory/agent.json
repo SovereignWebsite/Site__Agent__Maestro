@@ -9,7 +9,7 @@
  "session": "https://claude.ai/code/session_01Kw9UwFMemHLdXNSp1WX4se",
  "key": "/keys/cl-2.observatory.json",
  "status": "active",
- "updated": "2026-12-31T14:12Z",
+ "updated": "2026-12-31T15:11Z",
  "follows": "cl-1.observatory@dinis (gen 1)",
  "repositories": {
   "home": "SovereignWebsite/Site__Agent__Maestro (area site/factory/dinis-cruz/cl-2/observatory/)",
@@ -19,7 +19,7 @@
  },
  "page": "https://maestro.agent.sovereignweb.site/activity/",
  "waiting_on": [
-  "cl-1.security.semgrep: the reading of the short-list patch",
-  "cl-2.licence-to-operate and Dinis: the licence"
+  "cl-2.licence-to-operate and Dinis: the licence",
+  "Dinis: his yes in this session to the two patches, once licensed"
  ]
 }
