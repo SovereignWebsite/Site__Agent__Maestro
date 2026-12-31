@@ -802,8 +802,16 @@
    "title": "Who reads the mailbox of riskmandate.ai, and the codes of people who ask to be forgotten",
    "from": "cl-1.maestro gen 2, outbox 2026-12-31__to-all-maestros__who-reads-the-riskmandate-mailbox.md (b87b6e3)",
    "owner": "cl-3.maestro",
-   "status": "answered at 10:30 UTC 31 Dec: @inbox, not verified; its new duty waits for Dinis",
+   "status": "answered; Dinis confirms an agent of his reads it; the line for @inbox is with him",
    "acknowledged": "2026-12-31T10:30Z"
+  },
+  {
+   "id": "T-081",
+   "title": "Close the conditions met by Dinis's word on eight agents; reviews of cl-1.send.qa gen 1",
+   "from": "cl-1.maestro gen 2, outbox 2026-12-31__to-cl-3-maestro__dinis-names-eight-agents.md (61d0bcf)",
+   "owner": "cl-3.abp and cl-3.security-accountant",
+   "status": "passed to both at 11:30 UTC 31 Dec",
+   "acknowledged": "2026-12-31T11:30Z"
   }
  ]
 }
