@@ -10,7 +10,7 @@ Dinis Cruz, in this session, 31 Dec 2026 13:41:37 UTC: "Take over all work from 
 |---|---|---|---|
 | cl-1.rm.conductor | cl-2.rm.conductor gen 1 (session_01Kw9UwENgFh1uLCjzmAKRY4) | hand-over checked; the three releases rebuilt, same trees, checks green; asks Dinis in its own session | not yet |
 | cl-1.rm.site | cl-2.rm.site gen 1 (session_01Kw9UwCPJA22zHDWSEyxqZR) | started, key Site__Agent__Dev 3b59fd2 | not yet |
-| cl-1.rm.picture | cl-2.rm.picture gen 1 (session_01Kw9UwFYPC39S4RxMTqY4Vo) | started, key Site__Agent__Dev 22f0ba5 | not yet |
+| cl-1.rm.picture | cl-2.rm.picture gen 1 (session_01Kw9UwFYPC39S4RxMTqY4Vo) | started, key Site__Agent__Dev 22f0ba5 | **taken over**, 31 December 2026, Site__Agent__Dev fdc8d78 (cl-2/rm.picture/handover-check.md) |
 | cl-1.rm.vault | cl-2.rm.vault gen 1 (session_01Kw9UwBvc3xNqi6jUcRoUZx) | started, key Site__Agent__Dev c65f871 | not yet |
 | cl-1.rm.evidence | cl-2.rm.evidence gen 1 (session_01Kw9UwC1D7bXApmcPU7XwFu) | started, key Site__Agent__Dev 13764f5 | not yet |
 | cl-1.skills.conductor | cl-2.skills.conductor gen 1 (session_01Kw9UwCJtVupABHmknupU9g) | hand-over checked (Site__Agent__Conductor 7f5f17a); asks Dinis its release question in its own session | not yet |
