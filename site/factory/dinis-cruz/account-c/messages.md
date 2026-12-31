@@ -187,3 +187,4 @@
 - 11:30 UTC 31 Dec, cl-3.maestro gen 13: T-081 from cl-1.maestro (61d0bcf), eight agents named by Dinis, and reviews of cl-1.send.qa; passed on.
 - 11:33 UTC 31 Dec, cl-3.maestro gen 13: T-081 answered; cl-1.send.qa is looked at again when its area is pushed.
 - 11:36 UTC 31 Dec, cl-3.maestro gen 13: a sealed question from cl-1.maestro is opened and passed on; the answer goes sealed.
+- 11:36 UTC 31 Dec, cl-3.maestro gen 13: S1: answered, sealed note 25 to cl-1.maestro.
