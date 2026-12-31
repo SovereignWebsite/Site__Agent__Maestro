@@ -1,0 +1,84 @@
+diff --git a/site/factory/dinis-cruz/cl-1/observatory/collector/observatory.mjs b/site/factory/dinis-cruz/cl-1/observatory/collector/observatory.mjs
+index c781455..8a69aad 100644
+--- a/site/factory/dinis-cruz/cl-1/observatory/collector/observatory.mjs
++++ b/site/factory/dinis-cruz/cl-1/observatory/collector/observatory.mjs
+@@ -133,8 +133,15 @@ async function listRepos(org) {
+     for (let page = 1; page < 50; page++) { const rows = await api(`orgs/${org}/repos?type=public&per_page=100&page=${page}`); rows.forEach(keep); if (rows.length < 100) break; }
+   } catch (e) {
+     // Fallback where the organisation listing is not served (a session token bound to one repository): search.
+-    out.length = 0;
+-    for (let page = 1; page <= 10; page++) { const r = await api(`search/repositories?q=${encodeURIComponent(`org:${org}`)}&per_page=100&page=${page}`); r.items.forEach(keep); if (r.items.length < 100) break; }
++    // Search can leave repositories out (a timeout, or an order that shifts between pages), so its own total is checked.
++    out.length = 0; const seen = new Set(); let total = 0;
++    for (let page = 1; page <= 10; page++) {
++      const r = await api(`search/repositories?q=${encodeURIComponent(`org:${org}`)}&per_page=100&page=${page}`);
++      if (r.incomplete_results) throw new Error(`GitHub's search for ${org} was incomplete, nothing written`);
++      total = r.total_count; for (const x of r.items) if (!seen.has(x.full_name)) { seen.add(x.full_name); keep(x); }
++      if (r.items.length < 100) break;
++    }
++    if (seen.size !== total) throw new Error(`GitHub's search for ${org} gave ${seen.size} of ${total} repositories, nothing written`);
+   }
+   return out;
+ }
+@@ -251,6 +258,15 @@ export function shrunk(names, known, today, okOn = CONFIG.shrink_ok_on) {
+     return had.length && (missing === had.length || (missing > 5 && missing > had.length * 0.1)) ? [`${org}: ${missing} of ${had.length} known repositories not listed`] : [];
+   });
+ }
++// A known repository missing from the list is dropped only if GitHub itself says it is gone: not found, private,
++// archived, empty or renamed. If it is still public, or no answer can be read, the list had a gap: the run stops.
++async function confirmGone(keys) {
++  const kept = (await pool(keys, 6, async (k) => {
++    try { const x = await api(`repos/${k}`); return x.private || x.archived || x.size === 0 || x.full_name !== k ? null : k; }
++    catch (e) { return /HTTP 404/.test(e.message) ? null : k; }
++  })).filter(Boolean);
++  if (kept.length) throw new Error(`${kept.length} known repositories are missing from the list and not confirmed gone, nothing written`);
++}
+ export async function run(opts) {
+   const startedAt = new Date().toISOString().replace(/\.\d+Z$/, 'Z');
+   const state = readJson(P.state, { schema: 1, repos: {} });
+@@ -265,6 +281,7 @@ export async function run(opts) {
+   if (!opts.only?.length && !opts.reposFile) {
+     const short = shrunk(names, Object.keys(state.repos), startedAt.slice(0, 10));
+     if (short.length) throw new Error(`the list of repositories shrank sharply, nothing written (${short.join('; ')})`);
++    await confirmGone(Object.keys(state.repos).filter((k) => !names.has(k) && !REMOVED.repositories.has(k) && !CONFIG.exclude_repos.includes(k)));
+   }
+   const full = opts.full || !state.last_full || Date.now() - Date.parse(state.last_full) > CONFIG.full_every_days * 864e5;
+   // Heads: ls-remote only where pushed_at moved (or for every repository on a full run).
+diff --git a/site/factory/dinis-cruz/cl-1/observatory/collector/tests/short-list.mjs b/site/factory/dinis-cruz/cl-1/observatory/collector/tests/short-list.mjs
+index 10f6967..7fcd907 100644
+--- a/site/factory/dinis-cruz/cl-1/observatory/collector/tests/short-list.mjs
++++ b/site/factory/dinis-cruz/cl-1/observatory/collector/tests/short-list.mjs
+@@ -25,19 +25,31 @@ const now = new Date().toISOString().replace(/\.\d+Z$/, 'Z'), files = {
+   'sources.json': JSON.stringify({ 'SovereignWebsite/R0:site/keys/cl-9.kept.json': { kind: 'key', id: 'cl-9.kept@dinis', status: 'active' } }),
+   'events/2026-12.jsonl': JSON.stringify({ t: '2026-12-30T00:00:00Z', repo: 'SovereignWebsite/R0', sha: '0123456789', agent: 'cl-9.kept@dinis', title: 'kept' }) + '\n' };
+ for (const [f, v] of Object.entries(files)) writeFileSync(join(data, f), v);
+-const run = (names) => {
++const run = (names, repo = {}, search = null) => {
+   const by = (org) => names.filter((n) => n.startsWith(`${org}/`)).map(row);
+   writeFileSync(join(T, 'stub.mjs'), `const L = ${JSON.stringify(Object.fromEntries(['SovereignWebsite', 'SovereignWeb-Site', 'SGit-AI'].map((o) => [o, by(o)])))};
+-globalThis.fetch = async (u) => { const m = String(u).match(/orgs\\/([^/]+)\\/repos.*[?&]page=(\\d+)/); const all = m ? L[m[1]] : null; return m ? { ok: true, status: 200, json: async () => all.slice((m[2] - 1) * 100, m[2] * 100) } : { ok: false, status: 404, json: async () => ({}), text: async () => '' }; };`);
++const R = ${JSON.stringify(repo)}, S = ${JSON.stringify(search)};
++const reply = (body) => ({ ok: true, status: 200, json: async () => body });
++globalThis.fetch = async (u) => { const one = String(u).match(/api\\.github\\.com\\/repos\\/([^/]+\\/[^/?]+)$/)?.[1]; if (one && R[one]) return reply({ full_name: one, private: false, archived: false, size: 1, ...R[one] });
++  const q = S && String(u).match(/search.*org%3A([^&]+)&.*[?&]page=(\\d+)/); if (q) return reply({ total_count: L[q[1]].length + S.extra, incomplete_results: S.incomplete, items: L[q[1]].slice((q[2] - 1) * 100, q[2] * 100) });
++  if (S && /\\/orgs\\//.test(u)) return { ok: false, status: 404 };
++  const m = String(u).match(/orgs\\/([^/]+)\\/repos.*[?&]page=(\\d+)/); const all = m ? L[m[1]] : null; return m ? { ok: true, status: 200, json: async () => all.slice((m[2] - 1) * 100, m[2] * 100) } : { ok: false, status: 404, json: async () => ({}), text: async () => '' }; };`);
+   return spawnSync('node', ['--import', join(T, 'stub.mjs'), join(HERE, '..', 'observatory.mjs'), 'run'], { encoding: 'utf8', env: { ...process.env, OBSERVATORY_DATA: data, OBSERVATORY_GIT_BASE: `file://${T}/none/`, GITHUB_STEP_SUMMARY: '' } });
+ };
+ const short = run([...all.slice(0, 40), ...two]);
+ ok(short.status === 1 && /shrank sharply/.test(short.stdout), `a short list did not stop the run: ${short.stdout}${short.stderr}`);
+ ok(readdirSync(data).sort().join() === 'events,sources.json,state.json', 'a stopped run wrote a file');
+ for (const [f, v] of Object.entries(files)) ok(readFileSync(join(data, f), 'utf8') === v, `a stopped run changed ${f}`);
++const intact = () => Object.entries(files).every(([f, v]) => readFileSync(join(data, f), 'utf8') === v) && readdirSync(data).length === 3;
++const gap = run([...all.slice(1), ...two], { 'SovereignWebsite/R0': {} });
++ok(gap.status === 1 && /not confirmed gone/.test(gap.stdout) && intact(), `one repository left out of the list, still public, did not stop the run: ${gap.stdout}${gap.stderr}`);
++for (const [why, x] of [['incomplete', { extra: 0, incomplete: true }], ['short of its total', { extra: 1, incomplete: false }]]) { const r = run(known, {}, x); ok(r.status === 1 && /GitHub's search/.test(r.stdout) && intact(), `a search ${why} did not stop the run: ${r.stdout}${r.stderr}`); }
+ const full = run(known);
+ ok(full.status === 0, `a full list did not run: ${full.stdout}${full.stderr}`);
+ ok(/"title":"kept"/.test(readFileSync(join(data, 'events/2026-12.jsonl'), 'utf8')), 'a full list lost a headline');
++const bySearch = run(known, {}, { extra: 0, incomplete: false }); ok(bySearch.status === 0, `a whole search did not run: ${bySearch.stdout}${bySearch.stderr}`);
++const archived = run([...all.slice(0, 99), ...two], { 'SovereignWebsite/R99': { archived: true } });
++ok(archived.status === 0 && !JSON.parse(readFileSync(join(data, 'state.json'), 'utf8')).repos['SovereignWebsite/R99'], `an archived repository was not dropped: ${archived.stdout}${archived.stderr}`);
+ rmSync(T, { recursive: true, force: true });
+ if (fail.length) { console.error('short-list: FAIL\n- ' + fail.join('\n- ')); process.exit(1); }
+ console.log('short-list: pass');
