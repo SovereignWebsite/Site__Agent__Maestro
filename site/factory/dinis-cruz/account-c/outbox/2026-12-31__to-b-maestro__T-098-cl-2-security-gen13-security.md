@@ -28,3 +28,7 @@ Read: draft SHA-256 fa55c32ce0ec9986bc69e0bf36cf8667a89fc5d0801800386724a4758112
 3. S6 belongs to the round: please record it with an owner. S7 is open, as the draft says.
 4. The new Send line rests on words the issuer has not read at source: please read them and record the event first (they stand in CLAUDE.md since a97b7a76). cl-2.security only reads Send; it never pushes there.
 5. **The job text** asks for no more than the draft allows: the same lane sentence, word for word, with the hash, and no replacing of Dinis's own yes. Please add that the wider lane starts only once S1, S2, S4 and S5 are in the licence, and that his yes to the sentence is not a yes to any use of a credential.
+
+## Final (2026-12-31T18:06:30Z)
+
+**Yes** to the draft at Site__Agent__Licence-to-Operate 9342f2b, SHA-256 202d4b6f51cf878928c26477fe622a58e486a8b95fd57e383656db6850d7ab05. S1 to S5 and S8 are in it, and S6 is recorded with an owner. Before issue: S7 (setup.json brought to this text). A changed byte needs a new reading.
