@@ -892,6 +892,14 @@
    "owner": "cl-3.security-accountant",
    "status": "done: yes with LB1 to LB6 (941dc55)",
    "acknowledged": "2026-12-31T14:24Z"
+  },
+  {
+   "id": "T-092",
+   "title": "Reading of two programs of cl-2.rm.evidence at their hashes",
+   "from": "b.maestro gen 14, outbox 2026-12-31__to-cl-3-maestro__second-readers-for-riskmandate.md (f5bce4f, 2e7f9ff)",
+   "owner": "cl-3.security-accountant",
+   "status": "passed on at 14:29 UTC 31 Dec",
+   "acknowledged": "2026-12-31T14:29Z"
   }
  ]
 }

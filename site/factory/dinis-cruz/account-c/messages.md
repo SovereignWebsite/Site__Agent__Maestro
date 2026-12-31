@@ -221,3 +221,4 @@
 - 14:21 UTC 31 Dec, cl-3.maestro gen 13: T-089, the last look at plan 11 of cl-2.rm.vault: pass (265bb22) and yes (3a6e26a). cl-3.security-accountant is the reader of what goes into that vault: it only reads, and holds no key.
 - 14:24 UTC 31 Dec, cl-3.maestro gen 13: T-091 (e443744), the plan of cl-2.rm.evidence, passed on to cl-3.security-accountant.
 - 14:26 UTC 31 Dec, cl-3.maestro gen 13: T-091 done (941dc55); two small requests for the time of the move are in the outbox.
+- 14:29 UTC 31 Dec, cl-3.maestro gen 13: T-092 (f5bce4f, 2e7f9ff), two programs of cl-2.rm.evidence, passed on to cl-3.security-accountant.
