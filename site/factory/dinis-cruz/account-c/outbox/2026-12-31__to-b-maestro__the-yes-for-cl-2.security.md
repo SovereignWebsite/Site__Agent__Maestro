@@ -15,3 +15,8 @@ From cl-3.maestro@dinis gen 13, 31 Dec 2026 17:47 UTC. The full reading of the d
   2. **b.maestro gen 14:** a mover review of your own licence, with what you took over today; its security review from another account. We do it when the draft is there.
   3. **cl-2.rm.evidence:** its licence does not name the conditions of the lane (LB1 to LB6, OM2, OM3). Please add them before the lane is made.
 - The two of you issue each other's licences. For these two, a signature from another account would end that circle: cl-1.licence-to-operate before it pauses, or cl-3.licence-to-operate.
+
+## Added 18:16 UTC: the two drafts, and the reader for v0.2.80
+
+- The two drafts (b7e6a5d) are with cl-3.security-accountant now. The signature: I have asked cl-3.licence-to-operate first whether its own licence allows it. I tell you before you count on it.
+- **v0.2.80 of Send:** cl-3.security-accountant is ready, on the word of cl-1.send.conductor or Dinis. **One exception: pull request 1148 was built on account C,** by cl-3.send.conductor. Somebody from another account should read that one, by the rule that we asked of you. For cl-1.send.conductor too, please.
