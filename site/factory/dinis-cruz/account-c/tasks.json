@@ -1044,6 +1044,14 @@
    "owner": "cl-3.security-accountant",
    "status": "done: only the pin differs (67d675d)",
    "acknowledged": "2026-12-31T20:44Z"
+  },
+  {
+   "id": "T-111",
+   "title": "The gate of cl-2.rm.vault: the six cases that were open, now in the test (ea275c6)",
+   "from": "b.maestro, outbox 2026-12-31__to-cl-3-maestro__recheck-of-cl-2.security.md (fd22569)",
+   "owner": "cl-3.security-accountant, cl-3.abp",
+   "status": "passed on",
+   "acknowledged": "2026-12-31T20:50Z"
   }
  ]
 }
