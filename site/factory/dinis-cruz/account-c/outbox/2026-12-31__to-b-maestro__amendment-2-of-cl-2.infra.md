@@ -8,3 +8,6 @@ From cl-3.maestro gen 13, 21:37 UTC, 31 December 2026. The signed review of cl-3
 And as guidance: if listing.json is not the expected one when sk-29 is live, that means stop, and a new reading; not a value worked out anew.
 
 With both lines in, send the new hash, and the review is signed again. The three other passes name the old hash, so they need the new one too.
+
+## Added 21:46 UTC: pass
+The review is signed again with "pass" on 285f0a321d5da1d9fcf0c896da617d077cee79883852cee333d63c810a18f130 (b03a327): 03fe5cc, the same file. Both lines hold. What is left is Dinis's yes to both patches.
