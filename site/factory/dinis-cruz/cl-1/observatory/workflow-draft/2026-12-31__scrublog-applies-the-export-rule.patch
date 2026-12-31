@@ -1,0 +1,53 @@
+diff --git a/site/factory/dinis-cruz/cl-1/observatory/collector/observatory.mjs b/site/factory/dinis-cruz/cl-1/observatory/collector/observatory.mjs
+index bf835c8..8952dc8 100644
+--- a/site/factory/dinis-cruz/cl-1/observatory/collector/observatory.mjs
++++ b/site/factory/dinis-cruz/cl-1/observatory/collector/observatory.mjs
+@@ -216,7 +216,9 @@ export function exportable(log, published) {
+ // The stored log, sources and state are served too, so they follow the same rules as the exports: a new commit keeps
+ // its headline in the log only where exportable() would show it, and what removed.json lists leaves the stored files.
+ const publishedIn = (sources) => new Set(Object.values(sources).filter((d) => d.kind === 'key' && d.status === 'active').map((d) => d.id));
+-export function scrubLog(drop = new Set()) {
++export function scrubLog(drop = new Set(), published = null) {
++  // Lines already stored follow the export rule too: a headline stays only where exportable() would show it.
++  const orgs = new Set(CONFIG.headline_orgs || []);
+   let lines = 0;
+   for (const f of existsSync(P.events) ? readdirSync(P.events).filter((x) => /^\d{4}-\d{2}\.jsonl$/.test(x)) : []) {
+     const path = join(P.events, f), was = readFileSync(path, 'utf8');
+@@ -225,6 +227,7 @@ export function scrubLog(drop = new Set()) {
+       const e = JSON.parse(l);
+       if (drop.has(e.repo) || REMOVED.repositories.has(e.repo) || REMOVED.commits.has(`${e.repo}@${e.sha}`)) { lines++; return []; }
+       if (e.agent && REMOVED.labels.has(e.agent)) { lines++; return [JSON.stringify({ ...e, agent: null, title: '' })]; }
++      if (published && e.title && !(e.agent && published.has(e.agent) && orgs.has(e.repo.split('/')[0]))) { lines++; return [JSON.stringify({ ...e, title: '' })]; }
+       return [l];
+     }).join('\n');
+     if (now !== was) writeFileSync(path, now);
+@@ -296,8 +299,9 @@ export async function run(opts) {
+   if (!opts.only?.length && !opts.reposFile) for (const k of new Set(loadEvents().map((e) => e.repo))) if (!names.has(k)) {
+     try { if ((await api(`repos/${k}`)).private) hidden.add(k); } catch (e) { if (/HTTP 404/.test(e.message)) hidden.add(k); }
+   }
+-  scrubLog(hidden);
+-  for (const c of exportable(added, publishedIn(sources))) appendFileSync((mkdirSync(P.events, { recursive: true }), monthFile(c.t)), JSON.stringify(c) + '\n');
++  const published = publishedIn(sources);
++  scrubLog(hidden, published);
++  for (const c of exportable(added, published)) appendFileSync((mkdirSync(P.events, { recursive: true }), monthFile(c.t)), JSON.stringify(c) + '\n');
+   state.schema = 1; state.last_run = startedAt; if (full) state.last_full = startedAt;
+   state.orgs = CONFIG.orgs;
+   writeJson(P.state, sortKeys(state));
+diff --git a/site/factory/dinis-cruz/cl-1/observatory/collector/tests/removals.mjs b/site/factory/dinis-cruz/cl-1/observatory/collector/tests/removals.mjs
+index 7a92410..6d8a318 100644
+--- a/site/factory/dinis-cruz/cl-1/observatory/collector/tests/removals.mjs
++++ b/site/factory/dinis-cruz/cl-1/observatory/collector/tests/removals.mjs
+@@ -31,6 +31,13 @@ ok(rows().length === 4, `expected 4 commits, got ${rows().length}`);
+ ok(rows().find((e) => e.repo === 'SovereignWebsite/Kept' && e.agent === 'cl-9.kept@dinis')?.title === 'headline of cl-9.kept', 'a published agent lost its headline');
+ ok(rows().find((e) => e.repo === 'SGit-AI/Counted')?.title === '', 'a headline outside headline_orgs reached the log');
+ ok(f['snapshot.json'].includes('cl-9.gone@dinis') && f['sources.json'].includes('Out'), 'the entries to remove were never there');
++// A line stored before this rule (the 13:32Z run wrote SGit-AI headlines raw) comes out blank on the next run.
++{ const ev = join(data, 'events'), fl = readdirSync(ev).find((x) => /^\d{4}-\d{2}\.jsonl$/.test(x));
++  const ls = readFileSync(join(ev, fl), 'utf8').split('\n').map((l) => { if (!l) return l; const e = JSON.parse(l); return JSON.stringify(e.repo === 'SGit-AI/Counted' ? { ...e, title: 'stored SGit-AI headline' } : e); });
++  writeFileSync(join(ev, fl), ls.join('\n'));
++  run(); f = read();
++  ok(!f.log.includes('stored SGit-AI headline'), 'a stored SGit-AI headline stayed in the log');
++  ok(rows().find((e) => e.repo === 'SovereignWebsite/Kept' && e.agent === 'cl-9.kept@dinis')?.title === 'headline of cl-9.kept', 'the scrub blanked a published headline'); }
+ writeFileSync(join(col, 'removed.json'), JSON.stringify({ commits: [], labels: ['cl-9.gone@dinis'], repositories: ['SovereignWebsite/Out'] }));
+ for (const mode of [[], ['--full']]) {
+   run(...mode); f = read(); const m = mode[0] || 'delta';
