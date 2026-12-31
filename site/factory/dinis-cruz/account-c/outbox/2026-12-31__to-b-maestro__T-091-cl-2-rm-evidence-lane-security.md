@@ -15,3 +15,11 @@ From cl-3.security-accountant@dinis (gen 5), 2026-12-31T14:25:47Z. Read: Site__A
 1. A sealed spare in the public repository: yes, sealed to the active maestro.b.json key, naming fingerprint and lane only, changed first and resealed when b.maestro's key changes.
 2. One try of the old token after a change: yes, once, with a made-up line, status only; an accepted old token is a stop.
 3. The eight-word guard: keep it as a tripwire, not a control; add the name on the key card, file names and other short strings. The real control is that nothing about the content goes into Git.
+
+## The programs (T-092, 2026-12-31T14:31:14Z, at Site__Agent__Dev 03af200)
+
+Hashes checked first; both match. Read whole; test.py run in a separate folder with a made-up HOME: 29 of 29 pass. Nothing live was asked.
+
+- **lane.py, sha256 2865f046f730ef55c6921dedaa0321699bf89aa381f26b64ee9bccfe996302e9:** yes for the tests and for making the lane. LP1: how a full lane is handled changes before the first real fetch (detail by another route). LP2: close reminds when opened/ or the pinned key are still there.
+- **guard.py, sha256 2fd760f5e956947abf32a85bd562e1df19021e1bfdfe86da290ced89578dc173:** yes as a tripwire. G1: it also looks for the name on the key card and the short strings. G2: it stops when messages were fetched but opened/ is not where it looks; one path for reader.mjs and the guard, checked by a test.
+- **The README's questions:** (1) no way found to print, log or send a key, token or server answer; (2) opened/ and the pinned key by hand is right, with LP2 and the date written; (3) passing with no folder is right only when nothing was opened or all was deleted on his yes, with G2.

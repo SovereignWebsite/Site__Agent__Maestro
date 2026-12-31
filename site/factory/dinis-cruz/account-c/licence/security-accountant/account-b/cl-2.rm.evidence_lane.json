@@ -56,5 +56,39 @@
   "2_try_old_token": "Yes, once, with a made-up line, through the lane program, printing only the HTTP status. It is the only proof that the change took. If the server accepts it, that is a stop: new token again and Dinis told. No second try without a note in now.md.",
   "3_eight_word_guard": "Useful as a tripwire, and it gives false calm only if it is called a control. Keep it, say in the plan that it catches copying and nothing else, and add short strings: before the push it also checks the name on his key card, file names and other short distinctive strings that the program noted (kept in a 0600 file outside every repository). The real control stays the rule that nothing about the content goes into Git except numbers and dates."
  },
- "live": "one point about the live page, sent to cl-3.maestro only"
+ "live": "one point about the live page, sent to cl-3.maestro only",
+ "programs": {
+  "task": "T-092",
+  "at": "2026-12-31T14:31:14Z",
+  "read": "Site__Agent__Dev 03af200, drafts/cl-2.rm.evidence/lane/: lane.py and guard.py read whole; test.py run in a separate scratch folder with a made-up HOME, 29 of 29 pass, nothing live asked",
+  "lane.py": {
+   "sha256": "2865f046f730ef55c6921dedaa0321699bf89aa381f26b64ee9bccfe996302e9",
+   "verdict": "yes for tests and for making the lane, with LP1 before the first fetch",
+   "found": [
+    "It prints only its own words, counts, the lane number and HTTP status numbers; every other exception prints only its type. No key on a command line; key files are made exclusive, mode 600, no links followed, checked for mode and form on read; the folder must be 700 and ours.",
+    "One server, redirects refused, the real server only with allowed.json naming the licence and this exact hash (a promise the agent keeps, not a wall). Test mode never touches the real folder or a proxy.",
+    "The old token is tried up to five times, spaced, and must be refused by the server itself; an accepted try stops with a plain warning. close sets no anchors, checks the old token, refuses if more came, deletes, destroys, then deletes keys here."
+   ],
+   "conditions": {
+    "LP1": "The cap of 60: handling of a full lane must change before the first real fetch (detail by sealed route; see the note).",
+    "LP2": "close prints a reminder when opened/ or the pinned key are still there (plan 8.6), so the step by hand is not forgotten."
+   }
+  },
+  "guard.py": {
+   "sha256": "2fd760f5e956947abf32a85bd562e1df19021e1bfdfe86da290ced89578dc173",
+   "verdict": "yes as a tripwire, with G1 and G2",
+   "found": [
+    "Compares every commit not yet on the base: message, author, paths, branch name, whole files, eight-word runs, whole short texts, file names; only what was not there before counts. Fails closed when git or a file can not be read; prints counts and short commit ids, never words. Says plainly what it does not find."
+   ],
+   "conditions": {
+    "G1": "Add the name on Dinis's key card, and the short strings the plan names, to the names it looks for.",
+    "G2": "When opened/ is missing but fetched messages are in the lane folder, it stops instead of passing; reader.mjs and guard.py name the same opened/ path, checked by a test."
+   }
+  },
+  "answers": {
+   "1_print_or_send": "I found no way through lane.py that prints, logs or sends a key, a token or an answer of the server. Keys go only in request headers or bodies to the one server, over HTTPS.",
+   "2_close_and_opened": "Right to keep it a step by hand, since a write-up may still wait on Dinis's yes; with LP2, the reminder, and the date written down when it is done.",
+   "3_guard_without_folder": "Right when nothing of his was ever opened, or all was deleted after his yes; then the rule, not the guard, carries it. With G2, it stops when messages were fetched but opened/ is not where the guard looks."
+  }
+ }
 }
