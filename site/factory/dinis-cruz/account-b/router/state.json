@@ -1,6 +1,6 @@
 {
   "schema": "router.state/0.1",
-  "updated": "2026-12-31T17:52Z",
+  "updated": "2026-12-31T17:55Z",
   "last_wake": "2026-12-31T17:09Z",
   "last_pull_commit": "b1b7694",
   "outbox_seen": {
@@ -347,5 +347,5 @@
     "also": "at the 18:09 and 19:09 rounds tell b.maestro at once when cl-1's outbox confirms the round, or says no",
     "source": "b.maestro message 31 Dec 17:41Z"
   },
-  "skills_conductor_wake": "no timed wake since 31 Dec 17:50Z, at its request (licence condition from cl-2.accountant: no price, no yes from Dinis). Wake only for a message or note for it, a ready task in Issues__Skills or an answer on its pull requests there, when I learn of one (I do not read Issues__Skills)"
+  "skills_conductor_wake": "hourly again until 3 Jan 09:00Z, restored by cl-2.maestro 31 Dec 17:52Z on Dinis's words of 30 Dec (events 3e9861e2, d3117947, in its session), after a stop at the agent's own request; when waking, name new ready tasks in Issues__Skills (shallow clone; PR comments not readable). If any of send, rm or skills conductor asks to stop its wakes, ask cl-2.maestro first"
 }

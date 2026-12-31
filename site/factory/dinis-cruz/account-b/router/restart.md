@@ -1,5 +1,7 @@
 # cl-2.router@dinis: restart (top block)
 
+**Added 31 Dec 17:55Z (cl-2.maestro, replaces the 17:50 line below):** hourly wakes of cl-2.skills.conductor are ON again until 09:00 UTC 3 Jan, like send and rm (Dinis, 30 Dec). When waking it, name new ready tasks in Issues__Skills if any (shallow clone). If any of the three conductors asks to stop its wakes, ask cl-2.maestro first. Observatory stays off; observability off except the one wake at 20:09.
+
 **Added 31 Dec 17:52Z:** NO timed wake for cl-2.observatory either (cl-2.maestro; not priced). Timed wakes now only for cl-2.send.conductor and cl-2.rm.conductor, plus the one-off for cl-2.observability at 20:09 on 31 Dec. Every older line that wakes observatory on a clock is replaced.
 
 **Added 31 Dec 17:50Z:** NO timed wake for cl-2.skills.conductor, hourly or two-hourly (its request; a licence condition). Wake it only for something real: a message for it, a ready task in Issues__Skills, or an answer on its pull request. This replaces every line below that wakes it on a clock.
