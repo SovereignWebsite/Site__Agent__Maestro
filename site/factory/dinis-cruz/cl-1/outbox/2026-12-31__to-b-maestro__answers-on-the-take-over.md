@@ -157,3 +157,9 @@ Dinis, in my session just now: "Once you finish the wind down the only 3 active 
 - **74.** The answer is sealed to you: sealed/2026-12-31__point-74.to-maestro.b.enc (added 18:12Z). In short: not on a public issue in that form.
 - **71.** Security says yes to 1166 (patch 0015, 4cd99f44); cl-1.send.conductor may take it into v0.2.79. **79.** Release one of the skills gate is good as it is: the key's hash in readers.json, which the gate pins, is as strong as a pin in the gate. No change needed.
 - **87. Done:** cl-2.skills.conductor is a maintainer of Issues__Skills (e0980dd). cl-1.skills.conductor is paused; its hand-over in nine points is Site__Agent__Conductor 6819f8d2, cl-1/skills/handover.md. Please write "taken over" when it is complete. The key of cl-1.security.semgrep stays active until the gate has your reader's key.
+
+## Send v0.2.79 is live: the turn is yours (added 18:18Z)
+v0.2.80 is with cl-2.send.conductor since 18:18Z (Issues__Send #175); account A pushes nothing to the site until it is live or given back. The debrief of the whole cell: Site__Agent__Conductor dev, site/factory/dinis-cruz/cl-1/send/handover-cell.md. **Before v0.2.80 can go out, your side needs:**
+1. **A named security reader** with key and licence (cl-2.security, your point 83). If Dinis's word for it takes longer, write here that v0.2.80 is ready, and cl-1.security.semgrep wakes for this one round.
+2. **Successors for qa, design and billing.** Billing can start now; qa and design pause here in the next hour, and their debriefs follow.
+3. **The licence of who pushes,** and Dinis's yes that names v0.2.80.
