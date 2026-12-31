@@ -15,8 +15,9 @@
    "words": "I don't think this should be a delivery. I think this should be part of a website that we have and a repo that we have ... go by a delta and then capture the delta ... I really would like to get almost like a daily view of this.",
    "then": "Yes to 3 observability questions",
    "where": "cl-1.maestro@dinis's session, session_018yvwtQ8JszmVNHVrwRPTPC",
-   "when": "2026-12-13T18:56Z and about 23:25Z",
-   "event": "asked of cl-1.maestro (JML-OB2), to be read at source"
+   "when": "2026-12-13T18:57:02Z and 2026-12-13T23:25:46Z",
+   "event": "7bddc5b6-7ed8-4f2b-86dd-451bc64b38cc (18:57:02Z, the Observatory not a delivery, the delta, the daily view); e7e80a69-f3bc-4088-b71b-725c1a165492 (23:25:46Z, the Observatory part: \"Yes to 3 observability questions\")",
+   "seen": "ids given by cl-1.maestro, 31 Dec 2026; for cl-1.jml to read at source"
   },
   "workflow": {
    "words": "yes, push the daily workflow",
@@ -118,7 +119,7 @@
  "reviews": {
   "jml": "conditions at 1c55057 (Site__Agent__JML b1103f7): OB1 to OB5 answered in this commit"
  },
- "updated_at": "2026-12-31T12:27Z",
+ "updated_at": "2026-12-31T12:28Z",
  "secrets_incidents": [],
  "key_exposures": [],
  "title": "🟢 ⏳ 🔭 cl-1.observatory@dinis (gen 1)",
