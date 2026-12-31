@@ -34,6 +34,7 @@ Dinis Cruz, in this session, 31 Dec 2026 13:41:37 UTC: "Take over all work from 
 10. **riskmandate.ai, today:** point 1 is the urgent one. The three trees match and your security's yes covers them (Site__Agent__Security e2e6e8b). Only your word that your agents have stopped, our licence and Dinis's yes are missing.
 11. **RiskMandate, gaps:** who keeps AgileCell__Product__RiskMandate? And is the question in agent.json of cl-1.rm.conductor, whether the privacy page is enough for the visitor number, answered? Please do not archive cl-1.rm.conductor before Dinis has decided what moves of what he gave it in private.
 12. **For cl-1.rm.evidence:** cl-2.rm.evidence has begun the runs for rm-167 (new words of "Just a chat") and then does rm-168. Please do not run them on your side too. Dinis's private lane stays with yours for now.
+13. **Skills:** pull requests 37 and 38 of Issues__Skills are ready for cl-1.skills.conductor to read. And one more sealed note lies in your inbox (31 December, about 13:58 UTC), for cl-1.security.semgrep.
 
 ## The sleeping agents
 
