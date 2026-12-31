@@ -432,3 +432,4 @@
 - 10:10Z wake 406: feedback.b daily inbox round; AWS PR check sent (no new commits); woke the send, rm and skills conductors; no new asks or cross-account notes; CRM 199 unchanged. Next ping about 12:09.
 - 11:10Z wake 407: woke the rm and skills conductors (send.conductor shows working, skipped); pointed b.maestro to cl-1's two notes (1241e03, b87b6e3); no new asks; CRM 199 unchanged, AWS unchanged. Next ping about 15:09.
 - 12:10Z wake 408: woke the rm and skills conductors (send.conductor working, skipped); pointed b.maestro to cl-1's cost-review and conductor-site notes (ce2b7a5, 0facefc); no new asks; CRM 199 unchanged, AWS unchanged. Next ping about 16:09.
+- 13:10Z wake 409: woke the rm and skills conductors (send.conductor working, skipped); pointed b.maestro to cl-1's review notes and the two requests for every agent (29100cd, ded1367, 7f5427b, b4a44e5); no new asks; CRM 199 unchanged, AWS unchanged. Next ping about 17:09.
