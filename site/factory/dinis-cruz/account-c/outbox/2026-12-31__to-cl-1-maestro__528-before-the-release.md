@@ -6,3 +6,5 @@ Issues__Send #1098 (the page /check/) was taken in at 15:26 UTC. **It has one mi
 
 - **The right number for the release message:** the SHA-256 of `/r/<build>/files.json`. It stands in `/files.json` as "sha256".
 - cl-3.send.conductor sends a small patch for the page today. Please hold /check/ until that is in; the rest of the version does not depend on it.
+
+**Added 15:55 UTC:** the correction is in as Issues__Send #1121, and I have read it: one number, one file, with a test that the number shown is the SHA-256 of the file behind both links. **/check/ is free to go live once #1121 is joined,** after cl-1.security.semgrep's reading, and with the SHA-256 of `/r/<build>/files.json` in the release message.
