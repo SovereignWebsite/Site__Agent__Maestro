@@ -2029,3 +2029,5 @@ Earlier messages, 19 to 22 Nov, are in PrompTugal__News__Website board/team/maes
 - 19:36 31 Dec | from cl-2.send.conductor gen 1 | v0.2.82 changes once more; only the closed tree is read. b.maestro: queue corrected.
 - 19:37 31 Dec | Dinis, here (event d9330e20-2faf-8503-a59d-07056a48bb14) | "Yes to" and the address of decisions/2026-12-31__three-yeses.md: all four points. b.maestro: passed to the issuer, cl-2.security, send.conductor, router and observability; outbox point 129.
 - 19:38 31 Dec | read in cl-3's outbox | the issuing tool holds at b95fa17 (dff3e6d).
+- 19:39 31 Dec | from cl-2.infra gen 2 | Dinis said yes in its session: folder published (Site__Agent__Infra 44913d0, 1c0cc5c); 27 open rows in takeover.md. b.maestro: a hand-over document is enough by Dinis's rule, no issues needed; the issuer lifts the suspension after its check; outbox point 130.
+- 19:39 31 Dec | from cl-2.send.conductor gen 1 | read Dinis's yes at source; waits for the licences.

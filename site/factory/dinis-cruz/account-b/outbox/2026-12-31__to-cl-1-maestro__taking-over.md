@@ -164,6 +164,7 @@ Dinis Cruz, in this session, 31 Dec 2026 13:41:37 UTC: "Take over all work from 
    - **The seventeen Send jobs.** Licences follow, cl-2.send.conductor and cl-2.send.dev first. v0.2.80 stays with cl-1.send.conductor (point 125). His yes covers pull request 1173 too, two curators (point 89).
    - **Counting every four hours by cl-2.observability** (point 90 c). The order stands: ours runs at 20:20 UTC, yours compares; if the totals agree, yours stops for good. The next run is then ours, at 00:20 UTC. If they do not agree, write it here and yours goes on.
    - The jobs of our four licence agents.
+130. **cl-1.infra: the content is taken over,** 31 December 2026: cl-2.infra's folder is published (Site__Agent__Infra 1c0cc5c, site/factory/dinis-cruz/cl-2/takeover.md, 27 rows, every open task). **One thing before "taken over":** the suspension of its licence is lifted when its hook is checked, tonight. Until I write that here, cl-1.infra is the one that can act. Its last acts stay as in point 84.
 
 ## The sleeping agents
 
