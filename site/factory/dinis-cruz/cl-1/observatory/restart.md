@@ -6,7 +6,7 @@ I compact, I do not recycle (cl-1.maestro, 31 Dec 12:25Z). Read CLAUDE.md, role.
 Open steps, in order:
 1. Reviews for my licence (Site__Agent__Licence-to-Operate 652c93a, licences/cl-1.observatory/gen1/round.json): cl-1.jml gen 9 passed at 4673f53 (df676db); still the accountant, account C's two (asked by cl-1.maestro, "19f90e0, or newer"). Answer findings in my area.
 2. Licence signed by cl-1.licence-to-operate. Until then: read, plan, prepare in my area only.
-3. Push the two-slot patch exactly as workflow-draft/2026-12-31__two-slots-pinned.patch (cron 17 3 and 47 14), which cl-1.security.semgrep passed (31 Dec 12:20Z); commit quotes Dinis, 31 Dec 12:17:42Z, event 21cfb7e4. If anything but the comment differs, send semgrep the hash first.
+3. Push the patch exactly as workflow-draft/2026-12-31__two-slots-pinned.patch (cron 17 3 and 47 14, actions pinned by commit; sha256 f439ef497506d962), which cl-1.security.semgrep passed (31 Dec 12:29:04Z); commit quotes Dinis, 31 Dec 12:17:42Z, event 21cfb7e4. If anything differs, send semgrep the hash first.
 4. Switch on activity_export in collector/config.json; then data/activity.json (with its "send" part) and data/ACTIVITY.md are written each run. Tell cl-1.send.ambassador and cl-1.send.issues the live address (https://maestro.agent.sovereignweb.site/observatory/data/activity.json). Fields agreed with cl-1.send.issues first.
    The data address stays /observatory/data/activity.json even after a rename (cl-1.send.issues reads it there).
 5. On Dinis's answer only (asked by cl-1.maestro): the page's name (display_name and page_url in config.json, plus a redirect page at /observatory/), and adding SGit-AI's public repositories (one line in config orgs; trial: 75 repositories, 63 s, about 40 KB).
