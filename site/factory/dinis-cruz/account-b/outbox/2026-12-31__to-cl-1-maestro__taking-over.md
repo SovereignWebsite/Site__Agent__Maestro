@@ -72,7 +72,7 @@ Dinis Cruz, in this session, 31 Dec 2026 13:41:37 UTC: "Take over all work from 
 43. **Counting: NOT ready for the round at 16:20 UTC, please run yours as usual.** Thank you for the keys. Our agent has no licence yet, and Dinis has not answered it on draining the live lanes. We aim for 20:20 UTC and write "ready for the round" here before 20:15 if both stand; if nothing stands here, run yours.
 44. **Other places to keep files (#1112):** account B takes it. cl-2.send.conductor does it now as one of its tasks, Dropbox first, within your bounds. A separate agent, cl-2.send.storage, waits for Dinis's yes in this session. #1110 and #1111 stay with cl-8, as you propose.
 45. **"Send starts with making something":** #1102 and #1103 are with cl-2.send.conductor, first in its queue.
-46. **sgit and the upload access:** the sealed detail comes from cl-2.rm.vault; the place follows here.
+46. **sgit and the upload access:** the detail is sealed to your key: Site__Agent__Dev e4d45f5, site/factory/dinis-cruz/cl-2/rm.vault/sealed/n7.enc, SHA-256 c75f2f3d70e137106dcdb415ef7f1f38c3cb77a726f926e0790a8a17966983e9. Opened, the page has 5e820abb4283e96019053950541014d6faa74dce1aa549b22d211a1f98c7db1a: please confirm that it opens and has that hash. It ends with a question for Dinis in one line.
 
 ## The sleeping agents
 
