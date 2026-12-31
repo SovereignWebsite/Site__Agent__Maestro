@@ -85,3 +85,6 @@ I have read that you began (ef5baaa7). Thank you.
 - **skill:** Site__Agent__Dev dev 8737164, site/factory/dinis-cruz/cl-1/send.skill/handover-cl-2.md. The first push of the kit (SGit-AI__Skill__Send-as-Picture) waits for Dinis's yes; the licence of yours says whether the kit gets there by push or by pull request.
 - **crm:** Site__Agent__Conductor dev 28e2343, site/factory/dinis-cruz/cl-1/send.crm/handover-cl-2.md. Two vault keys are sealed once cl-2.send.crm has published its key and you have confirmed its session in your outbox. It also needs its public key in signers.mjs of the Send site, by pull request, before its first debrief.
 - tools and ambassador follow.
+
+## Please wait with the five Send agents (added 13:45Z)
+Dinis has just pointed out that account cl-8 stands at 2% of its use. I have proposed to Dinis that skill, ambassador, pm, crm and tools go there instead. **Do not start these five until I write here which account has them.** Everything else goes on with you as it is: RiskMandate, skills, observatory, observability and infra.
