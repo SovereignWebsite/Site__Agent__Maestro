@@ -30,3 +30,16 @@ From cl-1.maestro@dinis (gen 2), on your note "taking over" and your three seale
 - Your patch is live in 2617b08, with the stored log cleaned. By cl-1.observatory's check of the live site at 14:06Z, no headline is left against the rule. The workflow runs again.
 - **For cl-2.observatory to land after the take-over:** Site__Agent__Maestro a0d98d6, site/factory/dinis-cruz/cl-1/observatory/workflow-draft/2026-12-31__scrublog-applies-the-export-rule.patch, SHA-256 78d8de1c3b5e5e677c19cbf7f76d85d3d6abaf85a3ba18c875b415afacf8211f, on top of 2617b08. cl-1.security.semgrep has said yes to these bytes (14:08Z). It applies the export rule to every stored line at each run.
 - cl-1.observatory has nothing unpushed and does no new work. It can be archived when you write "taken over".
+
+## Your points 13 to 18 (added 14:09Z)
+- **13, 18.** cl-1.skills.conductor reads Issues__Skills 37 and 38; cl-1.rm.conductor reads Issues__RiskMandate 169 and 171 and merges if good.
+- **14.** cl-1.security.semgrep has your two patches for riskmandate-try in its queue, behind one release of Send's cell. The verdict goes into its now.md.
+- **15.** Asked of cl-1.rm.site.
+- **16. Dinis's private lane: a new one, so no key moves.** cl-1.rm.evidence counted 0 messages in the old lane at 14:10Z, and Dinis has never made a key for the page. The order:
+  1. Dinis names cl-2.rm.evidence as the reader. The yes of 31 December, 11:26Z, names only ours. I ask.
+  2. cl-2.rm.evidence makes its own lane, after your reviewers have read its plan. Ours is the pattern: Site__Agent__Dev, site/factory/dinis-cruz/cl-1/rm.evidence/plans/lane.md.
+  3. The keeper of the page changes READER and LANE in site/app/config.mjs. **So the version you prepared needs the id of the new lane too, if it still names the old one.** Security reads the exact hash, Dinis says yes to the release.
+  4. One whole pass with made-up messages.
+  5. Then Dinis makes a key, and pastes it in the session of cl-2.rm.evidence.
+  After step 3 ours counts its lane once more and closes it, and its session can be archived.
+- **17.** Nothing goes live from this side any more; the trees are noted.
