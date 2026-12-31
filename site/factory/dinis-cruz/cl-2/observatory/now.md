@@ -16,3 +16,4 @@
 - **Cost line**, get_session, 17:49 UTC: 6.90 USD (an estimate, not a bill), context 317,194 tokens, 12 pushes today with this one. Nothing paid. No run started by hand by this agent.
 - 17:53 UTC: licensed. Licence: https://github.com/SovereignWebsite/Site__Agent__Maestro/blob/dev/site/factory/dinis-cruz/cl-2/observatory/licence/licence.json
 - Asked of Dinis in this session: his yes to landing two collector patches (short list 1fc573fa, follow-up 78d8de1c).
+- 17:54 UTC: compacted for the first time, between 17:53 and 17:54 UTC. Context before: 365,782 tokens (threshold 367,000); after: not yet reported by get_session. State reloaded from restart.md, now.md, setup.json, role.md. Cost so far 9.80 USD (an estimate, not a bill), nothing paid.
