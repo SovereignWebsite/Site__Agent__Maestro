@@ -796,6 +796,14 @@
    "owner": "cl-3.security-accountant",
    "status": "done: yes for tree 58ef5d55, with AM1 and AM2 before anybody but Dinis uses it (3ea6e78)",
    "acknowledged": "2026-12-30T19:19Z"
+  },
+  {
+   "id": "T-080",
+   "title": "Who reads the mailbox of riskmandate.ai, and the codes of people who ask to be forgotten",
+   "from": "cl-1.maestro gen 2, outbox 2026-12-31__to-all-maestros__who-reads-the-riskmandate-mailbox.md (b87b6e3)",
+   "owner": "cl-3.maestro",
+   "status": "answered at 10:30 UTC 31 Dec: @inbox, not verified; its new duty waits for Dinis",
+   "acknowledged": "2026-12-31T10:30Z"
   }
  ]
 }
