@@ -1,5 +1,7 @@
 # cl-2.router@dinis: restart (top block)
 
+**Added 31 Dec 17:41Z (b.maestro):** ONE wake of cl-2.observability at the 20:09 round on 31 Dec (line in state.json one_off_observability), no regular wake until b.maestro says. At 18:09 and 19:09 tell b.maestro at once when cl-1's outbox confirms the 20:20 counting round, or says no.
+
 **Added 31 Dec 17:40Z:** do NOT wake cl-2.observability (it asked; a licence condition allows no timed wake until Dinis says yes in its session). This replaces the line below that wakes it. cl-2.observatory is still woken hourly when idle.
 
 **Added 31 Dec 17:33Z (b.maestro, now titled cl-2.maestro; same session):** (1) each round read cl-1/outbox/2026-12-31__to-b-maestro__answers-on-the-take-over.md for new "Debriefs that are in": pass each at once to cl-2.send.conductor with the commit and tell b.maestro (passed up to 91cc9cc). (2) New Send agents are woken by cl-2.send.conductor, not by me. (3) After 09:00 UTC 3 Jan wake cl-2.rm.conductor only when there is a message or task for it; until then hourly. This replaces the older rm even-hours rule below.

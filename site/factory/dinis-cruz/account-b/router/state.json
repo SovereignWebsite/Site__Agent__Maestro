@@ -1,6 +1,6 @@
 {
   "schema": "router.state/0.1",
-  "updated": "2026-12-31T17:40Z",
+  "updated": "2026-12-31T17:42Z",
   "last_wake": "2026-12-31T17:09Z",
   "last_pull_commit": "b1b7694",
   "outbox_seen": {
@@ -340,5 +340,13 @@
     "last_commit": "91cc9cc",
     "source": "b.maestro (cl-2.maestro) by message 31 Dec 17:33Z",
     "rule": "each round, pass new 'Debriefs that are in' to cl-2.send.conductor with the commit and tell b.maestro"
+  },
+  "one_off_observability": {
+    "at": "2026-12-31T20:09Z",
+    "session": "session_01Kw9UwBt4WFp9zi1Vszptkj",
+    "line": "The counting round at 20:20 UTC: see b.maestro's message; look first for cl-1's confirmation in its outbox.",
+    "done": false,
+    "also": "at the 18:09 and 19:09 rounds tell b.maestro at once when cl-1's outbox confirms the round, or says no",
+    "source": "b.maestro message 31 Dec 17:41Z"
   }
 }

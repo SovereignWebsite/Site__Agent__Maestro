@@ -440,3 +440,4 @@
 - 17:10Z wake 413: woke rm, skills conductors, observatory and observability (send.conductor working, skipped); pointed b.maestro to cl-1's update (6a54733); no new asks; CRM 199 unchanged, AWS unchanged. Next ping about 21:09.
 - 17:34Z: took cl-2.maestro's change (debriefs to send.conductor each round; new Send agents woken by it; rm.conductor only on a message or task after 3 Jan 09:00); passed the debriefs at 91cc9cc to send.conductor.
 - 17:40Z: stopped the hourly wake of cl-2.observability at its request (no timed wake until Dinis's yes to the cost); told b.maestro.
+- 17:42Z: b.maestro asked for one wake of cl-2.observability at 20:09, and to report cl-1's answer on the 20:20 counting round at the 18:09 and 19:09 rounds.
