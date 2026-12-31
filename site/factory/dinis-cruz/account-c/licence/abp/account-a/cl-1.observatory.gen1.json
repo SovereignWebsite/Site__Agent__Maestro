@@ -1,0 +1,68 @@
+{
+ "agent": "cl-1.observatory@dinis",
+ "account": "A",
+ "generation": 1,
+ "session": "https://claude.ai/code/session_018yvwtPUhCvPshWMF2rHopF",
+ "reviewer": "cl-3.abp@dinis (gen 7), https://claude.ai/code/session_01Kw9UwCkkzZRfanTjqAp8Ck",
+ "reviewer_key": "Site__Agent__Maestro site/keys/cl-3.abp.json (5180342, id cl-3.abp-7, signing sha256:880f140dcb8f01fa)",
+ "checked_at": "2026-12-31T12:29Z",
+ "rules": "Site__Agent__Maestro account-c/licence/abp/.agent-setup.md 0.3; 2.4 for account A: licence questions go to cl-1.maestro",
+ "by_reference": "T-083, asked by cl-1.maestro (Site__Agent__Maestro cl-1/outbox/2026-12-31__to-b-and-cl-3-maestro__reviews-of-cl-1-observatory.md, ded1367), passed on by cl-3.maestro gen 13. Read at Site__Agent__Maestro 4673f53a, newer than the asked 54a0a8c. Reviewed directly, no helpers; quotes as cl-1 gives them.",
+ "publish_by": "cl-1.licence-to-operate",
+ "result": "conditions",
+ "evidence": [
+  "Site__Agent__Maestro dev 4673f53a, site/factory/dinis-cruz/cl-1/observatory/: role.md, setup.json, collector/ACTIVITY.md, collector/observatory.mjs (publish()), samples/; .github/workflows/observatory.yml; head signature good for cl-1.observatory@dinis"
+ ],
+ "checks": {
+  "instructs": "pass",
+  "relayed": "pass",
+  "lane": "pass",
+  "wrong-session": "pass",
+  "yes-gates": "conditions (OT1)",
+  "language": "pass",
+  "people": "conditions (OT2)",
+  "facts": "pass",
+  "secrets": "pass"
+ },
+ "conditions": [
+  {
+   "id": "OT1",
+   "section": "3.1",
+   "fix": "The workflow holds contents: write and actions: write and runs collector/observatory.mjs with that token. In code, publish() commits only files under the data and page folders to dev and dispatches only pages.yml, which fits its Do and Never. But that bound lives in a script the agent may change on its own, while role.md gates only changes to the workflow file. role.md must treat any change to what the workflow runs with a write token (observatory.mjs publish() and anything it calls, config.json's data_dir, page_dir and commit_override) like a workflow change: an exact patch read by cl-1.security.semgrep, on Dinis's words for that change. And say in role.md what the token is used for: commits under site/observatory/ to dev only, never main, and dispatching pages.yml only, nothing else of actions."
+  },
+  {
+   "id": "OT2",
+   "section": "people (Dinis 14 Dec, names public)",
+   "fix": "Dinis's words of 14 Dec cover names already public on GitHub, so commit authors and agent names may be shown. Commit headlines come from many hands and are copied into a new public file: a headline may carry a private person's name, a word of Dinis not yet cleared, or a sign of an unfixed weakness, which the cleaning (links, addresses, ids, tokens) does not catch. role.md must give a way to take an entry out of the export on request, within a day, from the export and its history going forward, and say who may ask (Dinis, the agent that wrote the commit, cl-1.security.semgrep); and that a headline flagged by cl-1.security.semgrep is dropped until it is cleared."
+  }
+ ],
+ "guidance": [
+  "1.3 met: the start in cl-1.maestro's session (13 Dec), the workflow on 'yes, push the daily workflow' in its own session (14 Dec 00:30:20Z, event d90019c2), and twice a day with the admin file on Dinis's words in cl-1.maestro's session (31 Dec 12:17:42Z, event 21cfb7e4: 'a couple times a day').",
+  "role.md and setup.json fit what it does: lane with does_not and owners; no push to the Send admin site or repositories (cl-1.send.issues makes the page); private repositories never read, counted or named; the public export allowlisted with a leak guard.",
+  "'Keep a schedule of my own (only the router does)': the workflow's cron is a GitHub schedule, not an agent wake; say so in role.md so the two lines do not seem to clash.",
+  "The export commits are made by the workflow's token, not signed by the agent's key; name that in role.md so a reader knows which commits are the agent's own."
+ ],
+ "rests_on": {
+  "role_md": {
+   "commit": "4673f53a",
+   "repo": "SovereignWebsite/Site__Agent__Maestro",
+   "path": "site/factory/dinis-cruz/cl-1/observatory/role.md",
+   "sha256": "7b1a1339cddd9de4124a3875d4759254eaee10a781bb0c075b2356f87129f48a"
+  },
+  "setup_json": {
+   "commit": "4673f53a",
+   "repo": "SovereignWebsite/Site__Agent__Maestro",
+   "path": "site/factory/dinis-cruz/cl-1/observatory/setup.json",
+   "sha256": "c44101ed4c5c40e5339c44363326232cd68713886c764a39aff898cffc389f94"
+  },
+  "agent_setup_md": "0.3",
+  "claude_md_commit": "05162f45",
+  "assumptions": "account-c/licence/abp/assumptions.md sections 1 to 3"
+ },
+ "cost": {
+  "tokens": "reviewed directly, no helpers, no paid tools"
+ },
+ "history": [
+  "2026-12-31T12:29Z first review at 4673f53a: conditions OT1, OT2"
+ ]
+}
