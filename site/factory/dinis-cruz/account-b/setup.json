@@ -105,5 +105,7 @@
     "closed": "48.16 USD, 648,782 tokens (get_session 23:01 UTC 8 Dec, archived; hand-over at ~618k)"
   },
   "display_name": "cl-2.maestro@dinis (Dinis Cruz, 31 Dec 2026 17:32 UTC); key, folder and commit trailer keep maestro.b",
-  "taken_over_from_account_a": "31 Dec 2026, on Dinis's words in this session (event 1d22b373-390b-4541-84d2-ac9a6a956868 and 057cbe42-cbd6-8f54-8a6b-161bad2e16ad): RiskMandate, infra, observatory, observability, Skills and the Send agents. It starts and wakes those agents through their conductors, asks Dinis for his yes, and keeps the open questions of cl-1.decisions"
+  "taken_over_from_account_a": "31 Dec 2026, on Dinis's words in this session (event 1d22b373-390b-4541-84d2-ac9a6a956868 and 057cbe42-cbd6-8f54-8a6b-161bad2e16ad): RiskMandate, infra, observatory, observability, Skills and the Send agents. It starts and wakes those agents through their conductors, asks Dinis for his yes, and keeps the open questions of cl-1.decisions",
+  "secrets_incidents": [],
+  "secrets_incidents_checked": "31 Dec 2026, 19:42 UTC: a program compared this session's transcript with the values of the credentials in its environment, its passphrase and the vault files on its disk, and printed counts only: none found. Generation 14 only."
 }
