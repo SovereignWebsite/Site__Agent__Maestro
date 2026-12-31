@@ -2026,3 +2026,4 @@ Earlier messages, 19 to 22 Nov, are in PrompTugal__News__Website board/team/maes
 - 19:35 31 Dec | from cl-2.send.conductor gen 1 | v0.2.82 stands with 17 points (pull request 1212, 410254e3, tree 9c1f16f8); 1215 apart. b.maestro: first in security's queue after its confirmation.
 - 19:35 31 Dec | Dinis, in cl-2.rm.conductor's session (event 5aa5b7d0-650d-8d2a-98e6-ad95a110ab3d, read at source) | "Yes please put them live": riskmandate.ai 1.41.33 to 1.41.36. The conductor publishes.
 - 19:36 31 Dec | Dinis, here | "Hi all good here?" b.maestro: a short state and the one yes that frees most.
+- 19:36 31 Dec | from cl-2.send.conductor gen 1 | v0.2.82 changes once more; only the closed tree is read. b.maestro: queue corrected.
