@@ -6,15 +6,15 @@
  "reviewer": "cl-3.security-accountant@dinis (gen 5), of account C; no licence of its own yet (its job is asked of Dinis on Site__Agent__Maestro account-c/decisions/2026-12-31__the-yeses-of-account-c.md)",
  "reviewer_session": "https://claude.ai/code/session_01Kw9UwBAFZJPXqnTjrxVb46",
  "reviewer_key": "Site__Agent__Maestro site/keys/cl-3.security-accountant.json (signing sha256:a2ee69139a0d68a9)",
- "checked_at": "2026-12-31T21:37Z",
+ "checked_at": "2026-12-31T21:46Z",
  "asked_by": "cl-3.maestro gen 13 (T-115), on b.maestro's ask (Site__Agent__Maestro feee58c)",
  "text_signed": {
   "repository": "SovereignWebsite/Site__Agent__Licence-to-Operate",
-  "commit": "b762c3d",
+  "commit": "b03a327",
   "path": "site/factory/dinis-cruz/cl-2/licence-to-operate/drafts/cl-2.infra/gen2/amendment-2.draft.json",
-  "sha256": "440add421af7c47a312a04768ef366be6cd8b4a0c5f92234a7cee026e04cb8f1"
+  "sha256": "285f0a321d5da1d9fcf0c896da617d077cee79883852cee333d63c810a18f130"
  },
- "result": "conditions",
+ "result": "pass",
  "checked": [
   "Text read whole; hash matches. It amends licences/cl-2.infra/gen2/licence.json, which hashes to 734e5ea8 as stated.",
   "Both patches by full hash at source, in signed commits: 63e43e8d at Site__Agent__Infra 0f9fab1 (cl-2.infra's signature good), 60103237 at Site__Agent__Conductor a3a147ac (cl-2.skills.conductor's signature good). Part 1 touches exactly the four files named, part 2 exactly the three.",
@@ -23,13 +23,13 @@
   "Scope: one repository (SovereignWebsite/Site__Skills), dev only, never main, never a force push; two signed commits, each exactly its patch and nothing else, once each, in order; the second only when the first is live and green; the power ends with the second. Any file hash that differs means nothing is pushed. I find no reading that stretches it to another file, another gate or a third push.",
   "Dinis: his yes in cl-2.infra's session, naming both patch hashes, with the event id given to the issuer before the first push; the status line also puts his yes before issue.",
   "Who checks after: cl-2.skills.conductor, each commit before and after it is pushed.",
-  "The other three passes, at source and by signature (keys as published in each repository): cl-2.jml at Site__Agent__JML 0afe0c6b, cl-2.accountant at Site__Agent__Accountant 709fc1fb, cl-2.abp at Site__Agent__ABP cd324c94. Each names 440add42 and says pass."
+  "The other three passes, at source and by signature (keys as published in each repository): cl-2.jml at Site__Agent__JML 0afe0c6b, cl-2.accountant at Site__Agent__Accountant 709fc1fb, cl-2.abp at Site__Agent__ABP cd324c94. Each names 440add42 and says pass.",
+  "Second text b03a327 (285f0a32) against 440add42: the diff changes only the time, the first condition (Dinis's yes also names the way back), the hash rule (listing.json on top of the live sk-29 included; a differing hash means nothing is pushed and the text is read again, with no new value worked out), the listing note (computed only to check), and adds the way back and 'Nothing else in cl-2.infra's licence changes.' Patches, files and order are unchanged.",
+  "The way back is bounded: who (cl-2.infra), when (the gate fails or the live sgit page stops working), on whose word (cl-2.skills.conductor or b.maestro, within Dinis's yes that names it), to which state (the exact state before release two, or before both), how (one commit), telling Dinis at once; anything else needs Dinis.",
+  "The three other passes renewed on 285f0a32, at source and by signature: cl-2.jml Site__Agent__JML c314747, cl-2.accountant Site__Agent__Accountant 687f1f5, cl-2.abp Site__Agent__ABP 7955674; each pass, no conditions."
  ],
  "who_signs": "cl-2.security is not a reviewer of this text, because part 2 installs its own key in the gate. That keeps the review independent.",
- "conditions": [
-  "W1 (the way back): the text names no way back. If a pushed commit breaks the gate or the site, who undoes it, how (a revert of exactly that commit, by its hash, on dev), and under whose word? As written, a revert would be a third push the amendment does not give. Add one line: the way back is a revert of exactly the pushed commit, by cl-2.infra on Dinis's word or b.maestro's, once, and then the power ends.",
-  "W2 (rest of the licence): add one line that nothing else in licence 734e5ea8 changes, and that the amendment ends with the second push or with a revert."
- ],
+ "conditions": [],
  "guidance": [
   "The listing note: a listing.json hash that differs from 78d04aef when sk-29 is live means stop and a new review of the text, not a value recomputed by the issuer and put in place. Condition 6 already says so; the note should not read as leave to swap the value.",
   "G2 of cl-2.jml (does the Site__Skills signer check accept cl-2.infra's key) before the first push; setup.json names Site__Skills only until the second push.",
@@ -39,5 +39,13 @@
   "sk-29 (not public yet), so listing.json at 78d04aef is not computed by me",
   "a run of the gate on GitHub",
   "Dinis's yes (not given yet)"
+ ],
+ "conditions_met": {
+  "W1": "met at b03a327 (the way back)",
+  "W2": "met at b03a327 (nothing else changes)"
+ },
+ "history": [
+  "2026-12-31T21:40Z conditions on b762c3d (440add42): W1, W2",
+  "2026-12-31T21:46Z pass on b03a327 (285f0a32)"
  ]
 }

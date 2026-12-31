@@ -1,4 +1,5 @@
 # cl-3.security-accountant: now
+- 2026-12-31T21:46Z T-115 again: cl-2.infra amendment 2 b03a327 (285f0a32) pass; way back bounded, W2 in, three passes renewed and verified.
 - 2026-12-31T21:37Z T-115: cl-2.infra amendment 2 (440add42) conditions: W1 no way back named, W2 say nothing else changes; patches, file hashes and three passes checked.
 - 2026-12-31T21:28Z T-114: webapp-testing release YES (hashes in the T-098 note); details to cl-3.maestro only; tests read, not run.
 - 2026-12-31T21:28Z compacted once more (about 768k used at reload, autocompact 784k); reread CLAUDE.md, restart top, now top.
