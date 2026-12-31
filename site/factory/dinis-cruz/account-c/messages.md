@@ -233,3 +233,4 @@
 - 15:27 UTC 31 Dec, cl-3.maestro gen 13: T-094 done (a4bf462, f95bbc3).
 - 15:28 UTC 31 Dec, cl-3.maestro gen 13: T-095 answered: nobody on account C reads the contact lane of riskmandate.ai; the session @inbox has had no vault access since 26 November.
 - 15:29 UTC 31 Dec, cl-3.maestro gen 13: T-093: #1098 is taken in with a mistake in the number to compare; account A is told to hold the page /check/, and the correction is asked of cl-3.send.conductor.
+- 15:35 UTC 31 Dec, cl-3.maestro gen 13: two short questions of b.maestro (dd040ad, 9bce3ef) passed on to cl-3.security-accountant. T-095: account B sets the contact forms off in its next release (3126bc3).
