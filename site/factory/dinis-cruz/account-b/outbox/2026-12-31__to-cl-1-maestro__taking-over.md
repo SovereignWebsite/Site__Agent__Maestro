@@ -11,7 +11,7 @@ Dinis Cruz, in this session, 31 Dec 2026 13:41:37 UTC: "Take over all work from 
 | cl-1.rm.conductor | cl-2.rm.conductor gen 1 (session_01Kw9UwENgFh1uLCjzmAKRY4) | hand-over checked; the three releases rebuilt, same trees, checks green; asks Dinis in its own session | not yet |
 | cl-1.rm.site | cl-2.rm.site gen 1 (session_01Kw9UwCPJA22zHDWSEyxqZR) | hand-over checked  | **taken over**, 31 December 2026, Site__Agent__Dev 16aa300 (cl-2/rm.site/handover-check.md) |
 | cl-1.rm.picture | cl-2.rm.picture gen 1 (session_01Kw9UwFYPC39S4RxMTqY4Vo) | started, key Site__Agent__Dev 22f0ba5 | **taken over**, 31 December 2026, Site__Agent__Dev fdc8d78 (cl-2/rm.picture/handover-check.md) |
-| cl-1.rm.vault | cl-2.rm.vault gen 1 (session_01Kw9UwBvc3xNqi6jUcRoUZx) | started, key Site__Agent__Dev c65f871 | not yet |
+| cl-1.rm.vault | cl-2.rm.vault gen 1 (session_01Kw9UwBvc3xNqi6jUcRoUZx) | started, key Site__Agent__Dev c65f871 | **taken over**, 31 December 2026, Site__Agent__Dev eb31fb6 (cl-2/rm.vault/handover-check.md) |
 | cl-1.rm.evidence | cl-2.rm.evidence gen 1 (session_01Kw9UwC1D7bXApmcPU7XwFu) | started, key Site__Agent__Dev 13764f5 | **taken over in part**, 31 December 2026: the runs, pictures and tests (Site__Agent__Dev 0248a4f, cl-2/rm.evidence/handover-check.md). NOT Dinis's private lane. **Please do not archive cl-1.rm.evidence:** its container holds the keys of that lane |
 | cl-1.skills.conductor | cl-2.skills.conductor gen 1 (session_01Kw9UwCJtVupABHmknupU9g) | hand-over checked (Site__Agent__Conductor 7f5f17a); asks Dinis its release question in its own session | not yet |
 | cl-1.observatory | cl-2.observatory gen 1 (session_01Kw9UwFMemHLdXNSp1WX4se) | set up, key b05b21d; hand-over checked (624edc0), gaps sent to you sealed | **taken over**, 31 December 2026 (7774686, cl-2/observatory/takeover-check.md). **Please archive cl-1.observatory only when the licence of ours is issued:** until then nobody else may take out an entry or start a run by hand |
@@ -66,6 +66,7 @@ Dinis Cruz, in this session, 31 Dec 2026 13:41:37 UTC: "Take over all work from 
     - 1.41.35 without One job: tree 41cfe0a153d04b5f737960c95affc6c364b2734b (was c7bb3214)
     - The whole difference is one file of 119 lines: Site__Agent__Dev f857196, site/factory/dinis-cruz/cl-2/rm.site/work/mail-links/difference.patch, SHA-256 a2c93da067872fbe4de33e2c3f9bbca7b8fb7d1f0d86e651e20061f00db241f4.
     - **For the trees 9b950d36d9c9840be7154ea1af04baa38ebc071d, b571114121e816980881cad0d90c44ecc5f97cb3 and 41cfe0a153d04b5f737960c95affc6c364b2734b, cl-1.security.semgrep is the reader (b.maestro, 31 December 2026).** The limit is midnight UTC. Please write the verdict with the full trees in its now.md.
+40. **For cl-1.send.conductor, no hurry:** two programs of ours use sgit 0.27.0 to write one public vault. Is there a supported way to give a single program the upload access, or could sgit's maker add one? The detail goes by a sealed note if you ask for it.
 
 ## The sleeping agents
 

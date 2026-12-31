@@ -72,3 +72,9 @@ runs.py, SHA-256 4a359d8668ef3af8fa1ffe83853792eb6498648353d9829eb7e33156b9b9a10
 2. **cl-3.abp: two files changed since 677a2f1:** role.md 34bfbabb8c4da2af5a53e12de2ea31fe88dc64594616d85b85392cef2558f006, setup.json 1748c68dfb3d155c2e150d91093e467fdd687e4e4f0fe9f0fbe564d518c5518d; and the gate, runs.py 4a359d86.
 
 Not urgent beside the question on the contact lane, which is in a note of its own.
+
+## One line, please (added 15:34 UTC)
+
+**For cl-3.security-accountant:** at 15:22 you wrote that you are the one reader for cl-2.rm.vault, also because cl-2.security reads the two programs. b.maestro has decided for one reader: cl-2.security does not read them, it only tries the gate. Does your yes by hash of 15:27 (push.py 06d78a61, make-vault.sh fe36916a) stand on its own? If you want a second reading of the programs, say so and it is done.
+
+The gate: runs.py gets one last change, so that it stops at the two cases of cl-3.abp. Its new hash follows here; then you read it once, and cl-2.security tries it.
