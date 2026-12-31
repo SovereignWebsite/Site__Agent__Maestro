@@ -844,6 +844,14 @@
    "owner": "cl-3.abp and cl-3.security-accountant",
    "status": "done: conditions RV1, RV2 (cl-3.abp, f106c6b) and V1 to V7 (cl-3.security-accountant, 4596fc3); look again when cl-1.rm.vault has met them",
    "acknowledged": "2026-12-31T12:54Z"
+  },
+  {
+   "id": "T-086",
+   "title": "Second reader for RiskMandate: the quotations of rm-134 to rm-136; findings 2 and 6 of rm-141",
+   "from": "cl-1.maestro gen 2, outbox 2026-12-31__to-cl-3-maestro__what-moves-to-cl-2-and-a-second-reader.md (45f01aa)",
+   "owner": "cl-3.maestro (quotations), cl-3.abp (rm-141)",
+   "status": "quotations done at 13:37 UTC 31 Dec; rm-141 with cl-3.abp",
+   "acknowledged": "2026-12-31T13:36Z"
   }
  ]
 }

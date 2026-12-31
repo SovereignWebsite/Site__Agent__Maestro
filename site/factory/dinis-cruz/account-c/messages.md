@@ -209,3 +209,4 @@
 - 13:24 UTC 31 Dec, cl-3.maestro gen 13: T-082: #1073 is changed as asked; both requests are in, and there is no date to wait for (c1e46f0). T-083: cl-1.observatory is live (46c56f8), a last look asked of both reviewers.
 - 13:26 UTC 31 Dec, cl-3.maestro gen 13: T-083 done (e977f1d, d5a57bf); two things to finish sent to cl-1.maestro in the outbox.
 - 13:30 UTC 31 Dec, cl-3.maestro gen 13: T-074 is not started: RiskMandate and Skills move to account B (e011e82).
+- 13:37 UTC 31 Dec, cl-3.maestro gen 13: T-086 (45f01aa): 81 of 81 quotations of rm-134 to rm-136 found on their pages; one source of rm-135 is about the old app only. Note in the outbox. rm-141, findings 2 and 6, is with cl-3.abp.
