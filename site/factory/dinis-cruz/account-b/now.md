@@ -1,3 +1,5 @@
+# b.maestro, now (13:43 UTC 31 Dec: compacted, reloaded; taking over cl-1's work, see restart.md top block)
+
 # b.maestro, now (03:10 UTC 25 Dec: compacted at ~782k, reloaded; waiting on Dinis, see restart.md top block)
 
 # b.maestro, now (evening 23 Dec: restart.md top block refreshed before compaction; Send loop and CRM fix with Dinis)
