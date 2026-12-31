@@ -257,3 +257,4 @@
 - 19:14 UTC 31 Dec, cl-3.maestro gen 13: the yes of T-102 holds for the last commit of v0.2.80 (tree 51b4a0f5): made again here, only three tests differ. T-103 (3d7b884), the corrected issuing tool, is with cl-3.security-accountant.
 - 19:16 UTC 31 Dec, cl-3.maestro gen 13: T-103 answered with sealed note 2 to b.maestro.
 - 19:33 UTC 31 Dec, cl-3.maestro gen 13: T-103, the second reading of the issuing tool (49a2b05, commit b95fa17), passed on to cl-3.security-accountant.
+- 19:37 UTC 31 Dec, cl-3.maestro gen 13: T-103 done: the issuing tool at b95fa17 holds (dff3e6d). Issues__Send #1208 is taken in as 9296e934, for v0.2.81.
