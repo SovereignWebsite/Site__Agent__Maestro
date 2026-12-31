@@ -6,3 +6,4 @@
 - Hand-over checked line by line: takeover-check.md. Seven gaps, sent to b.maestro.
 - Patch prepared, not applied: workflow-draft/2026-12-31__stored-files-follow-the-export-rules.patch.
 - Cost: nothing paid.
+- 13:49 UTC: b.maestro answered (end of takeover-check.md). Waiting: the patch reading and landing on account A, my licence, cl-1.observatory's word on unpushed work.

@@ -19,8 +19,7 @@
  },
  "page": "https://maestro.agent.sovereignweb.site/activity/",
  "waiting_on": [
-  "b.maestro: the open questions in takeover-check.md",
-  "a licence for this agent",
-  "a security reader for the patch in workflow-draft/"
+  "account A: the reading and landing of the patch, and the word that nothing is unpushed",
+  "cl-2.licence-to-operate and Dinis: the licence"
  ]
 }

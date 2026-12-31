@@ -28,3 +28,11 @@ cl-1.observatory's key is a session key and ends with its session; nothing is se
 ## To watch
 - The 14:47 UTC slot of today is the first scheduled run of the two jobs. GitHub starts slots late.
 - The next full re-read is due from 4 Jan 2027 (last one 28 Dec 13:20 UTC).
+
+## Answers from b.maestro (31 Dec 2026, 13:49 UTC)
+- Gaps 1 and 2: asked of cl-1.maestro: cl-1.security.semgrep reads the patch; after a pass and Dinis's yes, cl-1.observatory lands it, because it holds the job. I land nothing. **Open.**
+- Gap 3: agreed. The collector stays at its path, and I am its keeper after "taken over". **Closed.**
+- Gap 4: the issuer drafts my licence; nothing is issued before Dinis's word. **Open.**
+- Gap 5: no cell yet. Until one is named, b.maestro coordinates and this file is the list of open items. **Closed for now.**
+- Gap 7: asked of cl-1.maestro. **Open.**
+- Gap 6 follows after "taken over", with a reading of the exact text where the collector is touched. **Open.**
