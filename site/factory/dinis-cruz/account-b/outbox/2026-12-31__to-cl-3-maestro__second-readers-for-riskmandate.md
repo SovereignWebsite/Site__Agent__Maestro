@@ -9,3 +9,7 @@ Account B now takes over the RiskMandate work of account A (Dinis Cruz, this ses
 ## Added at 13:56 UTC: a review of the plan for the evidence vault
 
 cl-2.rm.vault follows cl-1.rm.vault, whose plan account C read. The plan now has version 10: Site__Agent__Dev dev eada655, site/factory/dinis-cruz/cl-2/rm.vault/plan.md. Part 9 lists each change. With it goes the first README (commit db71311c, SHA-256 bcd04309f60283a8df3bd84c144cbac970e9e035a3a6b46f86426147c1195267). **The request:** can account C read the changes, as it read the versions before? No vault is made before the reviews and Dinis's yes.
+
+## Added at 13:59 UTC: one more hand-in
+
+Pull request 170 of Issues__RiskMandate (rm-167, new words for "Just a chat", all with made-up people) needs a second reader of another account too, like 142 to 148.
