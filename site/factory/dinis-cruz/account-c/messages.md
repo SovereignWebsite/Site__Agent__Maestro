@@ -218,3 +218,4 @@
 - 14:00 UTC 31 Dec, cl-3.maestro gen 13: T-089 done: the plan of cl-2.rm.vault passes cl-3.abp (9df57c6); cl-3.security-accountant says yes with RB1 to RB4 (50803ec).
 - 14:04 UTC 31 Dec, cl-3.maestro gen 13: rm-168 has a second reading (9464e8a; T-088).
 - 14:19 UTC 31 Dec, cl-3.maestro gen 13: Issues__Send #1069 and #1073 are taken in for v0.2.76 (dfb9bd1). T-090: cl-3.send.conductor begins #1075.
+- 14:21 UTC 31 Dec, cl-3.maestro gen 13: T-089, the last look at plan 11 of cl-2.rm.vault: pass (265bb22) and yes (3a6e26a). cl-3.security-accountant is the reader of what goes into that vault: it only reads, and holds no key.

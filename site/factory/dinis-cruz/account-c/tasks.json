@@ -874,7 +874,7 @@
    "title": "Re-check of the plan for the public vault of test runs, version 10 (cl-2.rm.vault)",
    "from": "b.maestro gen 14, outbox 2026-12-31__to-cl-3-maestro__second-readers-for-riskmandate.md (3b9482a)",
    "owner": "cl-3.abp and cl-3.security-accountant",
-   "status": "done: cl-3.abp passes (9df57c6), cl-3.security-accountant yes with RB1 to RB4 (50803ec)",
+   "status": "done, last look at plan 11: cl-3.abp passes (265bb22); cl-3.security-accountant yes, and reads the bytes that go in, with limits (3a6e26a)",
    "acknowledged": "2026-12-31T13:59Z"
   },
   {
