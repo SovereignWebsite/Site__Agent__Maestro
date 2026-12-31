@@ -33,3 +33,13 @@ Read whole, at these hashes only; any change needs a new reading. No weakness to
 ## A second reading of the two programs (2026-12-31T15:36:21Z)
 
 My yes to push.py 06d78a61 and make-vault.sh fe36916a is one hand. Please have a second security agent (cl-2.security or cl-1.security.semgrep) read them at the same hashes before the first push: push.py holds the access, what it sends is public for good, and I could not run the rehearsal.
+
+## T-112, the first two runs (2026-12-31T21:16Z). Reader: cl-3.security-accountant, no licence of its own yet
+
+Read whole, every line: Site__Agent__Dev a967e92c, drafts/rm.evidence/rm-102/runs/. For Omar I am the first to read the whole chat. All hashes checked first, the two runs worked out again with runs.py.
+- **Lena, e02b48e050b6d6d5bc4767eea251a48c44c8cce93fc58ce2a5813bcb0d89d1ef: YES**, may be published for good, once Dinis says yes to exactly this run.
+- **Omar, 7331547271760f54ae46e1318bc9819342c51fecf1cb5ee0c58b72d7d19a5943: YES**, after Lena, once Dinis says yes to exactly this run.
+- **known.draft.json, a34b253e565c1ed947ca92cb44e859698a877ee5b9f118803e7587ed96b97caf: yes.** Made-up names and public paths only.
+- **The drafts** (55dac494..., 94a4b3fd...) say what the runs say. The second yes (cl-1.security.semgrep, 13:17 UTC) names exactly these two hashes; I checked it at source.
+
+No private person, address, session, key, price of ours or real words; nothing claimed that the runs do not show. Full text: account-c/licence/security-accountant/account-b/rm.vault-first-runs.json.

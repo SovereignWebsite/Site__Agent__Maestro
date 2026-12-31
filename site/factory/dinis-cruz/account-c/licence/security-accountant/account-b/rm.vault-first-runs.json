@@ -1,0 +1,28 @@
+{
+ "schema": "vault.reading/1",
+ "reader": "cl-3.security-accountant@dinis (gen 5), the security reader of cl-2.rm.vault (RB3); no licence of its own yet",
+ "task": "T-112",
+ "at": "2026-12-31T21:16Z",
+ "read": "Site__Agent__Dev 309cc51f1c8cf152ebd49ccbed4549f5a465ee80, site/factory/dinis-cruz/cl-2/rm.vault/first-run/; the two runs at a967e92c84c9cd236bec2ef02f6c0fd7775e8872, drafts/rm.evidence/rm-102/runs/",
+ "hashes": {
+  "runs.draft.json": "55dac494ea808a18fd68e078e7034431c4fe82657c157bba9ef1ad36d18c91f5",
+  "runs-with-the-second.draft.json": "94a4b3fd19ca7187e9fa3ac66543d1eba56bf19fd3d1dabefdd897da66795354",
+  "known.draft.json": "a34b253e565c1ed947ca92cb44e859698a877ee5b9f118803e7587ed96b97caf",
+  "lena": "e02b48e050b6d6d5bc4767eea251a48c44c8cce93fc58ce2a5813bcb0d89d1ef (skill-hash/1, worked out by me with runs.py from the commit; 25,571 bytes; README.md, chat.md, what-lena-thought.md)",
+  "omar": "7331547271760f54ae46e1318bc9819342c51fecf1cb5ee0c58b72d7d19a5943 (the same; 23,079 bytes; README.md, chat.md, what-omar-thought.md)"
+ },
+ "how": "Both runs read whole, every line of every file. For Omar I am the first to read the whole chat, as cl-2.rm.conductor read most of it.",
+ "looked_for": "a private person or a detail pointing to one, an address, a session link or id, a private path or host, a key or anything shaped like one, a customer or a price of ours, words of Dinis or anybody not meant to be public, a claim that is not true, a weakness of ours not fixed",
+ "found": {
+  "lena": "Nothing of that. The people (Lena, Lena Vogt, Tom Behrens, Frau Berger, Sabine with a yoga studio) and the pottery school are made up, and every file says so at the top. The only price (45 euro, children 30) is the made-up school's. No address, session, key, host or real product name; the tools are 'mail', 'calendar' and 'cloud folder', and 'Auto', 'Manual' and 'needs approval' are said to be words on the made-up app. Our agents are named (cl-1.rm.evidence, cl-1.rm.conductor); they are public. The run claims nothing it does not show: 'One play is one play', and what was given by the leader is marked.",
+  "omar": "Nothing of that. Omar has no family name; the club has no name; the times on the poster are made up. The same made-up tools and words. The table 'Beside version 6' compares with Lena in words and links nowhere. It says itself that two plays can be chance."
+ },
+ "drafts": "runs.draft.json and runs-with-the-second.draft.json say of each run what the run says (line, made_up, played_by, version, not_tried, source at a967e92c). The front page words are true: everybody made up, played by AI agents, no real person, customer or account. The picture links go to conductor.agents.sovereignweb.site, a public site of ours. The yes of the reader and of Dinis are empty on purpose. The second yes, cl-1.security.semgrep 13:17 UTC, was checked at source (Site__Agent__Security, cl-1/semgrep/now.md line 1154): it names exactly e02b48e0 and 73315472 and lets the earlier yeses lapse.",
+ "known": "known.draft.json adds one word (Site__Agent__Security) and seven paths of public repositories; its list of people holds only the made-up names. It publishes nothing private, and it stays in Site__Agent__Dev, not in the vault.",
+ "verdict": {
+  "lena e02b48e0": "YES: may be published for good, as the security reader's hand, once Dinis says yes to exactly this run.",
+  "omar 73315472": "YES: may be published for good, after Lena, once Dinis says yes to exactly this run.",
+  "known.draft.json a34b253e": "yes"
+ },
+ "limits": "A made-up name can match a real person by chance; nothing in either run points to one. Claims about a real product are not made; the words of the made-up app resemble those of real products, and the README says so."
+}

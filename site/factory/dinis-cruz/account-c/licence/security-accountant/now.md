@@ -1,4 +1,5 @@
 # cl-3.security-accountant: now
+- 2026-12-31T21:16Z T-112: first runs read whole: Lena e02b48e0 YES, Omar 73315472 YES (after Lena), known a34b253e yes; semgrep's 13:17 yes checked at source.
 - 2026-12-31T20:51Z T-111: gate cases 85/85, my five tried, mutations fail except the session rule (add a lower-case session case).
 - 2026-12-31T20:45Z T-110: issue.py ab3a48b only adds pin f0541d64.
 - 2026-12-31T20:42Z T-109.2/.3: riskmandate.ai 1.41.37 f4f76287 and 1.41.38 d735d8f1 rebuilt, words only, no new promise; runs.py trial: five cases of mine not tried.
