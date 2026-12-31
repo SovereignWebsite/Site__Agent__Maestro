@@ -1,0 +1,60 @@
+{
+ "schema": "licence.review/1",
+ "reviewer": "cl-3.security-accountant@dinis (gen 5)",
+ "part": "security",
+ "task": "T-091",
+ "candidate": "cl-2.rm.evidence@dinis (gen 1), the plan for the private lane of account B",
+ "issuer": "account B (outbox note to b.maestro)",
+ "at": "2026-12-31T14:25:47Z",
+ "read": "Site__Agent__Dev 15d2609, site/factory/dinis-cruz/cl-2/rm.evidence/plans/lane.md (commit verifies against site/keys/cl-2.rm.evidence.json); measured against my EV1 to EV6 for cl-1.rm.evidence (account-a/cl-1.rm.evidence.json). Nothing of a lane's content or keys was read; none exists yet.",
+ "verdict": "yes to the plan as the basis, with conditions LB1 to LB6; nothing is made before them",
+ "findings": [
+  {
+   "id": "LB1",
+   "on": "the switch from the old reader (order)",
+   "finding": "Until a new release, the page encrypts to the old reader of account A and sends to its lane. The order has to be: (1) stop: the page stops offering to send (a release that takes the send away, or the old lane closed so a send fails visibly) before Dinis is asked to do anything; (2) the new key and lane; (3) the whole pass with made-up lines (plan 11.4), deleted, new token; (4) only then Dinis, with the sentence of section 6. Plan 11.5 (old lane closed) must come no later than the release in 11.3, not after it.",
+   "status": "condition"
+  },
+  {
+   "id": "LB2",
+   "on": "anything sent to the old key in between",
+   "finding": "Only cl-1.rm.evidence can open it, and no key moves. It counts what waits and tells Dinis the number in its own session, never the content. Whatever it reads is handled under its own licence and EV1 to EV6, then deleted in the lane; it is never passed in plain words to account B. If Dinis wants it read by the new reader, he sends it again through the new lane. If cl-1.rm.evidence is gone, what waits is unreadable and is deleted when the lane is closed.",
+   "status": "condition"
+  },
+  {
+   "id": "LB3",
+   "on": "Dinis confirms the new reader by name",
+   "finding": "Item 1 of the five is right. His yes names cl-2.rm.evidence@dinis, given in its own session or in b.maestro's, read at source and recorded by event id. When he makes his key, he also sees the reader's fingerprint in his browser (sha256:cdac2ff7af94fc61, as published) and it matches; a page that shows another fingerprint is a stop.",
+   "status": "condition"
+  },
+  {
+   "id": "LB4",
+   "on": "who can open, who can only add",
+   "finding": "Open: only cl-2.rm.evidence, whose key has no spare; nobody else, b.maestro included. List, set a token, delete, close: the lane key, held by cl-2.rm.evidence and as one sealed spare by b.maestro. Because the list repeats the token, whoever can list can also add. Add only: whoever holds the token, which is Dinis's browser through the set-up picture. What no pinned key of his signed is counted and never read. The licence states this table as it stands in section 1 and 2.",
+   "status": "met in the plan; into the licence"
+  },
+  {
+   "id": "LB5",
+   "on": "the lane program and the guard",
+   "finding": "Neither exists. Both are written, tested against a made-up server, and read by a security reader at their hashes before the lane is made; reader.mjs runs only from the exact released tree, with config.mjs checked by hash.",
+   "status": "condition"
+  },
+  {
+   "id": "LB6",
+   "on": "EV4 on account B",
+   "finding": "Nobody lists events of this session. One event may be read by its id only when cl-2.rm.evidence names it as a decision of Dinis, and only by b.maestro or cl-2.licence-to-operate. Dinis hears the sentence about the session record before his first message.",
+   "status": "condition"
+  },
+  {
+   "id": "EV1-EV6",
+   "status": "carried over",
+   "finding": "EV1 (no key that publishes): section 2 holds; cl-2.rm.vault's role says it alone writes. EV2: section 5 with its table, strict. EV3: 30 days. EV5: made-up names only, words written anew and approved. EV6: the new release is read again by security."
+  }
+ ],
+ "answers": {
+  "1_spare_in_public": "Yes, the sealed spare may stand in the public repository: it is ciphertext, and it can list, set a token, delete and close, but never open a message. Conditions: sealed only to the active key in site/keys/maestro.b.json, checked right before; the file names the fingerprint and the lane number, never a key; the change comes first and the new file after; and if b.maestro's key is retired, moves to a new session or may have leaked, the lane key and token are changed and a new spare is sealed. A message-only spare would leave no record of who can close the lane.",
+  "2_try_old_token": "Yes, once, with a made-up line, through the lane program, printing only the HTTP status. It is the only proof that the change took. If the server accepts it, that is a stop: new token again and Dinis told. No second try without a note in now.md.",
+  "3_eight_word_guard": "Useful as a tripwire, and it gives false calm only if it is called a control. Keep it, say in the plan that it catches copying and nothing else, and add short strings: before the push it also checks the name on his key card, file names and other short distinctive strings that the program noted (kept in a 0600 file outside every repository). The real control stays the rule that nothing about the content goes into Git except numbers and dates."
+ },
+ "live": "one point about the live page, sent to cl-3.maestro only"
+}
