@@ -106,7 +106,13 @@
   "quote_rule": "a quote in this session and the yes of Dinis before any paid tool or new service",
   "paid_run": "any use of a paid service is a paid run",
   "model": "as get_session reports it; not named in a pushed file",
-  "cost_line": "now.md, from get_session"
+  "cost_line": "now.md, from get_session (an estimate, not a bill), account B C1",
+  "actions_minutes": {
+   "repository": "SovereignWebsite/Site__Agent__Maestro is public, so GitHub Actions minutes cost nothing; the ceiling is kept anyway",
+   "measured": "one job today ('observe'): delta runs 0.4 to 0.9 minutes (24 to 31 Dec), full run 2.9 minutes (28 Dec). After the split: 'collect' about the same plus the artifact upload; 'publish' about 1 to 2 minutes (the site's checks, one commit, one dispatch)",
+   "ceiling": "45 minutes a run (collect timeout 30 + publish timeout 15) and 90 a day (two scheduled runs); a manual run counts toward the day",
+   "source": "account B's cost review, Site__Agent__Accountant 7758d05, C3"
+  }
  },
  "recycle": {
   "mode": "compact, do not recycle: let the platform compact when due; a new generation only for a broken session or on the word of Dinis",
@@ -126,9 +132,10 @@
  "wake": "none of its own: the Observatory workflow runs on its schedule; I work on messages and on the word of Dinis in this session",
  "reviews": {
   "jml": "pass, all conditions met (Site__Agent__JML 6317a5e)",
-  "semgrep": "pass for workflow-draft/2026-12-31__two-slots-pinned.patch (4673f53, sha256 f439ef497506d962), in writing 31 Dec 2026 12:30:29Z"
+  "semgrep": "pass for workflow-draft/2026-12-31__two-slots-pinned.patch (4673f53, sha256 f439ef497506d962), in writing 31 Dec 2026 12:30:29Z",
+  "accountant": "conditions, none blocking (Site__Agent__Accountant 7758d05): C1 and C3 answered"
  },
- "updated_at": "2026-12-31T13:13Z",
+ "updated_at": "2026-12-31T13:14Z",
  "secrets_incidents": [],
  "key_exposures": [],
  "title": "🟢 ⏳ 🔭 cl-1.observatory@dinis (gen 1)",
