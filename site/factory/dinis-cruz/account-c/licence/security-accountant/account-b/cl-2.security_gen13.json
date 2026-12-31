@@ -54,5 +54,19 @@
    "finding": "A yes is for one exact commit or tree, signed and readable at source, and a changed byte needs a new reading. It fixes nothing and pushes nothing it read. Code is read before it is run, and nothing is run with a credential present in the environment. Its yes is never Dinis's yes. No weakness and no model names in public. R14, no paid tools, and a cost line in now.md."
   }
  ],
- "live_weakness": "none that is secret; the mutual review and the 108 unlicensed signatures are said here, and the order for a second look is S6"
+ "live_weakness": "none that is secret; the mutual review and the 108 unlicensed signatures are said here, and the order for a second look is S6",
+ "recheck": {
+  "at": "2026-12-31T17:46:38Z",
+  "read": "draft SHA-256 fa55c32ce0ec9986bc69e0bf36cf8667a89fc5d0801800386724a4758112af54 (Site__Agent__Licence-to-Operate dev, drafts/cl-2.security/gen13/licence.draft.json, revised 17:42Z), and the job text at Site__Agent__Maestro 7f1110e (account-b/decisions/2026-12-31__the-job-of-cl-2.security.md)",
+  "S1": "not met. 'Nothing it wrote itself' is kept, but the text does not say that its own licence never carries its own signature, that its security review comes from another account, or that it does not review those who reviewed it. 'Who reviews this licence' is still under open.",
+  "S2": "not met. Only 'never Dinis's yes' is there. A second hand for what goes public for good, while semgrep is away, is not written; 'whether a second reader is wanted for Send' is still open. It should be closed as S2 says.",
+  "S3": "mostly met. Scope: push only to its own area and key file, never to what it read, never main or .github; credentials it does not need are not used unless Dinis's yes in its session names the use, and any other use is an incident. Add one line: it holds no key that publishes and no write key of a vault.",
+  "S4": "not met: nothing on a wrong yes, or on who reads when it is away.",
+  "S5": "not met: only the Site__Skills gate reading by semgrep is named; the hand-over of semgrep's Send knowledge and its own baseline reading are not.",
+  "S6": "not in the text; it belongs to the round rather than the licence, but should be recorded by the issuer with an owner.",
+  "S7": "open, as the draft says (setup.json; reviews to be published with verified signatures).",
+  "S8": "met.",
+  "new_send_line": "The Send condition rests on Dinis's words that cl-2 may push to dev, which the draft says the issuer has not read at source. The issuer reads them at source and records the event before the licence is issued. The words also stand in this repository's CLAUDE.md since a97b7a76. cl-2.security itself only reads Send releases; it never pushes there (its scope says so).",
+  "job_text": "It asks for no more than the draft allows. The job text quotes the lane sentence word for word, as the draft's r1 asks, names the draft hash, and says that its yes never replaces Dinis's. Two points for the issuer: Dinis's yes to that sentence is not a yes to the conditions or to any use of a credential (that still needs his yes naming the use); and the job should say that the wider lane starts only once S1, S2, S4 and S5 are in the licence."
+ }
 }
