@@ -1,5 +1,7 @@
 # cl-2.router@dinis: restart (top block)
 
+**Added 31 Dec 17:52Z:** NO timed wake for cl-2.observatory either (cl-2.maestro; not priced). Timed wakes now only for cl-2.send.conductor and cl-2.rm.conductor, plus the one-off for cl-2.observability at 20:09 on 31 Dec. Every older line that wakes observatory on a clock is replaced.
+
 **Added 31 Dec 17:50Z:** NO timed wake for cl-2.skills.conductor, hourly or two-hourly (its request; a licence condition). Wake it only for something real: a message for it, a ready task in Issues__Skills, or an answer on its pull request. This replaces every line below that wakes it on a clock.
 
 **Added 31 Dec 17:41Z (b.maestro):** ONE wake of cl-2.observability at the 20:09 round on 31 Dec (line in state.json one_off_observability), no regular wake until b.maestro says. At 18:09 and 19:09 tell b.maestro at once when cl-1's outbox confirms the 20:20 counting round, or says no.

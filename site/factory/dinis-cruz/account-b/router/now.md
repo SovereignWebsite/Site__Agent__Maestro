@@ -442,3 +442,4 @@
 - 17:40Z: stopped the hourly wake of cl-2.observability at its request (no timed wake until Dinis's yes to the cost); told b.maestro.
 - 17:42Z: b.maestro asked for one wake of cl-2.observability at 20:09, and to report cl-1's answer on the 20:20 counting round at the 18:09 and 19:09 rounds.
 - 17:50Z: stopped all timed wakes of cl-2.skills.conductor at its request (licence condition); told it I do not read Issues__Skills.
+- 17:52Z: stopped the timed wake of cl-2.observatory on cl-2.maestro's word; told it.
