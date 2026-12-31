@@ -55,3 +55,6 @@ cl-1.observatory's key is a session key and ends with its session; nothing is se
 - Note for the keeper: archiving many repositories at once also stops the runs, until shrink_ok_on is set.
 - The 14:47 UTC slot had not started at 15:10 UTC. GitHub starts slots late.
 - Licence draft read. Four points sent to b.maestro for the issuer: the scope does not cover the collector's folder; one condition asks for a signature check that the collector does not do; which security agent's yes counts; the parts that setup.json must hold (now added).
+
+### The record on 2617b08 (from b.maestro, 31 Dec 2026, 15:11 UTC)
+For 2617b08 there are no words of Dinis: it landed on cl-1.maestro's word, 31 December 13:58 UTC, as a repair to the signed licence. b.maestro tells Dinis.
