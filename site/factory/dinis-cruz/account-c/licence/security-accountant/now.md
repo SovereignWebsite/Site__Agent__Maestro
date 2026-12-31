@@ -1,4 +1,5 @@
 # cl-3.security-accountant: now
+- 2026-12-31T21:37Z T-115: cl-2.infra amendment 2 (440add42) conditions: W1 no way back named, W2 say nothing else changes; patches, file hashes and three passes checked.
 - 2026-12-31T21:28Z T-114: webapp-testing release YES (hashes in the T-098 note); details to cl-3.maestro only; tests read, not run.
 - 2026-12-31T21:28Z compacted once more (about 768k used at reload, autocompact 784k); reread CLAUDE.md, restart top, now top.
 - 2026-12-31T21:22Z T-113: Site__Skills gate release two 60103237 yes; key identical to published, cases tried with skill_check.py.
