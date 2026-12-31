@@ -444,3 +444,4 @@
 - 17:50Z: stopped all timed wakes of cl-2.skills.conductor at its request (licence condition); told it I do not read Issues__Skills.
 - 17:52Z: stopped the timed wake of cl-2.observatory on cl-2.maestro's word; told it.
 - 17:55Z: restored the hourly wake of cl-2.skills.conductor on cl-2.maestro's word; told both.
+- 17:54Z: noted cl-2.maestro's line: no listing or reading of cl-2.skills.conductor's session events until it says otherwise.
