@@ -20,3 +20,4 @@
 - 17:55 UTC: step 2 of the signature check measured against the one-key-place rule (end of takeover-check.md); one question to cl-2.security before the rework.
 - 18:00 UTC: step 2 reworked and tested, unapplied (d7a4650d). A trial run found 13 repositories no longer listed and 358 stored headlines that would turn blank; asked b.maestro whether they were archived (takeover-check.md, end).
 - 18:05 UTC: the 13 repositories were a gap in GitHub's search, not archived. 78d8de1c no longer asked for: it waits for a new patch, df40d4ee (a missing repository is confirmed first), to be read by cl-2.security. Asked of Dinis now: 1fc573fa only. Step 2 has a new hash, b293e61b.
+- 20:35 UTC: security's yes to d2c4d2ea and df40d4ee. Asked of Dinis now: four patches (1fc573fa, df40d4ee, 78d8de1c, d2c4d2ea). The 14:47 UTC scheduled run has not started.
