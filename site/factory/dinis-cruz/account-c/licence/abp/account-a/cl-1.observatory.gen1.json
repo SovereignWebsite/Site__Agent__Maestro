@@ -5,11 +5,11 @@
  "session": "https://claude.ai/code/session_018yvwtPUhCvPshWMF2rHopF",
  "reviewer": "cl-3.abp@dinis (gen 7), https://claude.ai/code/session_01Kw9UwCkkzZRfanTjqAp8Ck",
  "reviewer_key": "Site__Agent__Maestro site/keys/cl-3.abp.json (5180342, id cl-3.abp-7, signing sha256:880f140dcb8f01fa)",
- "checked_at": "2026-12-31T12:29Z",
+ "checked_at": "2026-12-31T12:44Z",
  "rules": "Site__Agent__Maestro account-c/licence/abp/.agent-setup.md 0.3; 2.4 for account A: licence questions go to cl-1.maestro",
  "by_reference": "T-083, asked by cl-1.maestro (Site__Agent__Maestro cl-1/outbox/2026-12-31__to-b-and-cl-3-maestro__reviews-of-cl-1-observatory.md, ded1367), passed on by cl-3.maestro gen 13. Read at Site__Agent__Maestro 4673f53a, newer than the asked 54a0a8c. Reviewed directly, no helpers; quotes as cl-1 gives them.",
  "publish_by": "cl-1.licence-to-operate",
- "result": "conditions",
+ "result": "conditions (OT2, OT3)",
  "evidence": [
   "Site__Agent__Maestro dev 4673f53a, site/factory/dinis-cruz/cl-1/observatory/: role.md, setup.json, collector/ACTIVITY.md, collector/observatory.mjs (publish()), samples/; .github/workflows/observatory.yml; head signature good for cl-1.observatory@dinis"
  ],
@@ -26,14 +26,15 @@
  },
  "conditions": [
   {
-   "id": "OT1",
-   "section": "3.1",
-   "fix": "The workflow holds contents: write and actions: write and runs collector/observatory.mjs with that token. In code, publish() commits only files under the data and page folders to dev and dispatches only pages.yml, which fits its Do and Never. But that bound lives in a script the agent may change on its own, while role.md gates only changes to the workflow file. role.md must treat any change to what the workflow runs with a write token (observatory.mjs publish() and anything it calls, config.json's data_dir, page_dir and commit_override) like a workflow change: an exact patch read by cl-1.security.semgrep, on Dinis's words for that change. And say in role.md what the token is used for: commits under site/observatory/ to dev only, never main, and dispatching pages.yml only, nothing else of actions."
-  },
-  {
    "id": "OT2",
    "section": "people (Dinis 14 Dec, names public)",
-   "fix": "Dinis's words of 14 Dec cover names already public on GitHub, so commit authors and agent names may be shown. Commit headlines come from many hands and are copied into a new public file: a headline may carry a private person's name, a word of Dinis not yet cleared, or a sign of an unfixed weakness, which the cleaning (links, addresses, ids, tokens) does not catch. role.md must give a way to take an entry out of the export on request, within a day, from the export and its history going forward, and say who may ask (Dinis, the agent that wrote the commit, cl-1.security.semgrep); and that a headline flagged by cl-1.security.semgrep is dropped until it is cleared."
+   "fix": "Dinis's words of 14 Dec cover names already public on GitHub, so commit authors and agent names may be shown. Commit headlines come from many hands and are copied into a new public file: a headline may carry a private person's name, a word of Dinis not yet cleared, or a sign of an unfixed weakness, which the cleaning (links, addresses, ids, tokens) does not catch. role.md must give a way to take an entry out of the export on request, within a day, from the export and its history going forward, and say who may ask (Dinis, the agent that wrote the commit, cl-1.security.semgrep); and that a headline flagged by cl-1.security.semgrep is dropped until it is cleared.",
+   "progress_2026-12-31": "Partly met at 0aa7081e: a headline without one of our Agent: trailers is counted, not quoted, and entries in collector/removed.json are left out. Still to write in role.md: who may ask for an entry to be taken out (Dinis, the agent that wrote the commit, cl-1.security.semgrep), how soon (within a day), and that a headline cl-1.security.semgrep flags is dropped until it is cleared."
+  },
+  {
+   "id": "OT3",
+   "section": "1.2, 2.1 (wider reading)",
+   "fix": "Dinis's decision of 31 Dec 12:36:36Z (event d9df4246, as cl-1 quotes it): the page is Agent Activity at /activity/, and it also reads the public repositories of SGit-AI. At 0aa7081e, setup.json still lists 'other organisations (SGit-AI and the rest) until Dinis says so' under does_not, its lane names only SovereignWebsite and SovereignWeb-Site, and role.md does not name SGit-AI or the new page. Add the decision with its words and event to setup.json basis, SGit-AI to the lane and role.md's reading, the page at /activity/, and say again that only public repositories are read, counted or named, in all three organisations."
   }
  ],
  "guidance": [
@@ -43,6 +44,38 @@
   "The export commits are made by the workflow's token, not signed by the agent's key; name that in role.md so a reader knows which commits are the agent's own."
  ],
  "rests_on": {
+  "role_md": {
+   "commit": "0aa7081e",
+   "repo": "SovereignWebsite/Site__Agent__Maestro",
+   "path": "site/factory/dinis-cruz/cl-1/observatory/role.md",
+   "sha256": "25c3f48aa11dccc2c90ddd56b5f618359d18c74a285fac30097a0b8c5a040f7b"
+  },
+  "setup_json": {
+   "commit": "0aa7081e",
+   "repo": "SovereignWebsite/Site__Agent__Maestro",
+   "path": "site/factory/dinis-cruz/cl-1/observatory/setup.json",
+   "sha256": "436fe57847fe922eb04c9f543c622eb2e73026381a5edcde333f16efde2ac8f3"
+  },
+  "agent_setup_md": "0.3",
+  "claude_md_commit": "05162f45",
+  "assumptions": "account-c/licence/abp/assumptions.md sections 1 to 3"
+ },
+ "cost": {
+  "tokens": "reviewed directly, no helpers, no paid tools"
+ },
+ "history": [
+  "2026-12-31T12:29Z first review at 4673f53a: conditions OT1, OT2",
+  "2026-12-31T12:44Z second look at 0aa7081e (signed): OT1 met; OT2 partly; OT3 opened (SGit-AI reading and /activity/ not yet in role or setup)"
+ ],
+ "conditions_met": [
+  {
+   "id": "OT1",
+   "section": "3.1",
+   "fix": "The workflow holds contents: write and actions: write and runs collector/observatory.mjs with that token. In code, publish() commits only files under the data and page folders to dev and dispatches only pages.yml, which fits its Do and Never. But that bound lives in a script the agent may change on its own, while role.md gates only changes to the workflow file. role.md must treat any change to what the workflow runs with a write token (observatory.mjs publish() and anything it calls, config.json's data_dir, page_dir and commit_override) like a workflow change: an exact patch read by cl-1.security.semgrep, on Dinis's words for that change. And say in role.md what the token is used for: commits under site/observatory/ to dev only, never main, and dispatching pages.yml only, nothing else of actions.",
+   "met_by": "0aa7081e: role.md 'The write token (ABP OT1)' names its two uses (one commit of the public export under site/observatory/ to dev through the API, then starting pages.yml), only the publish job holds it, and Never gates a change to a script the workflow runs with that token on semgrep's pass at the patch's hash and Dinis's words."
+  }
+ ],
+ "previous_rests_on": {
   "role_md": {
    "commit": "4673f53a",
    "repo": "SovereignWebsite/Site__Agent__Maestro",
@@ -58,11 +91,5 @@
   "agent_setup_md": "0.3",
   "claude_md_commit": "05162f45",
   "assumptions": "account-c/licence/abp/assumptions.md sections 1 to 3"
- },
- "cost": {
-  "tokens": "reviewed directly, no helpers, no paid tools"
- },
- "history": [
-  "2026-12-31T12:29Z first review at 4673f53a: conditions OT1, OT2"
- ]
+ }
 }
