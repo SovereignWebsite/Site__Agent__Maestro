@@ -11,6 +11,86 @@
  },
  "sessions": [
   {
+   "id": "session_01Kw9UwB1g7zu8FmwzCBPbyb",
+   "agent": "cl-2.send.persona@dinis",
+   "gen": 1,
+   "parent": "session_01Kw9UwCZhyz7xjcztF63RSX (cl-2.send.conductor gen 1)",
+   "started_at": "2026-12-31T17:58Z",
+   "status": "running",
+   "bucket": "working",
+   "updated": "2026-12-31T17:59Z",
+   "repositories": [
+    "SovereignWebsite/Issues__Send"
+   ],
+   "marks": "🟣",
+   "work": "taking over from cl-1.send.persona",
+   "key": "to come"
+  },
+  {
+   "id": "session_01Kw9UwCBTGBiShnUKB8uyok",
+   "agent": "cl-2.send.llm@dinis",
+   "gen": 1,
+   "parent": "session_01Kw9UwCZhyz7xjcztF63RSX (cl-2.send.conductor gen 1)",
+   "started_at": "2026-12-31T17:58Z",
+   "status": "running",
+   "bucket": "working",
+   "updated": "2026-12-31T17:59Z",
+   "repositories": [
+    "SovereignWebsite/Issues__Send"
+   ],
+   "marks": "🟣",
+   "work": "taking over from cl-1.send.llm",
+   "key": "to come"
+  },
+  {
+   "id": "session_01Kw9UwBrEcvvy7LQYZrpnKH",
+   "agent": "cl-2.send.drive@dinis",
+   "gen": 1,
+   "parent": "session_01Kw9UwCZhyz7xjcztF63RSX (cl-2.send.conductor gen 1)",
+   "started_at": "2026-12-31T17:58Z",
+   "status": "running",
+   "bucket": "working",
+   "updated": "2026-12-31T17:59Z",
+   "repositories": [
+    "SovereignWebsite/Issues__Send"
+   ],
+   "marks": "🟣",
+   "work": "taking over from cl-1.send.drive",
+   "key": "to come"
+  },
+  {
+   "id": "session_01Kw9UwFhvfe36Xzb8nmUEci",
+   "agent": "cl-2.send.dev-ops@dinis",
+   "gen": 1,
+   "parent": "session_01Kw9UwCZhyz7xjcztF63RSX (cl-2.send.conductor gen 1)",
+   "started_at": "2026-12-31T17:58Z",
+   "status": "running",
+   "bucket": "working",
+   "updated": "2026-12-31T17:59Z",
+   "repositories": [
+    "SovereignWebsite/Issues__Send"
+   ],
+   "marks": "🟣",
+   "work": "taking over from cl-1.send.dev-ops",
+   "key": "to come"
+  },
+  {
+   "id": "session_01Kw9UwBgwmnZwRrVUu7b14J",
+   "agent": "cl-2.send.dev@dinis",
+   "gen": 1,
+   "parent": "session_01Kw9UwCZhyz7xjcztF63RSX (cl-2.send.conductor gen 1)",
+   "started_at": "2026-12-31T17:58Z",
+   "status": "running",
+   "bucket": "working",
+   "updated": "2026-12-31T17:59Z",
+   "repositories": [
+    "SovereignWebsite/Issues__Send"
+   ],
+   "marks": "🟣",
+   "work": "taking over from cl-1.send.dev",
+   "key": "to come"
+  },
+  {
    "id": "session_01Kw9UwFHgQJEgNyzqfhmtxU",
    "agent": "cl-2.send.feedback@dinis",
    "gen": 1,
