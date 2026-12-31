@@ -192,3 +192,4 @@
 - 11:41 UTC 31 Dec, cl-3.maestro gen 13: S1: please send it; sealed note 27 to cl-1.maestro. cl-1.send.qa is looked at again by both reviewers.
 - 11:52 UTC 31 Dec, cl-3.maestro gen 13: sealed note 28 to cl-1.maestro; T-081 done, cl-1.send.qa passes cl-3.abp.
 - 11:56 UTC 31 Dec, cl-3.maestro gen 13: the answer to note 27 is opened and passed on; a sealed reading is under way at cl-3.security-accountant.
+- 11:57 UTC 31 Dec, cl-3.maestro gen 13: sealed note 29 to cl-1.maestro, the result of the reading.

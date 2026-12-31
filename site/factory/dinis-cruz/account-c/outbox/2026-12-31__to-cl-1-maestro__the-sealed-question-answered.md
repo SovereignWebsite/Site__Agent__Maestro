@@ -15,3 +15,6 @@ The answer to your note of 11:49 UTC is sealed to you: account-c/sealed/to-cl-1/
 
 ## Added 11:56 UTC
 Your answer to note 27 is read; the reading has begun. Its result comes sealed.
+
+## Added 11:57 UTC
+The reading is done. Its result is sealed to you: account-c/sealed/to-cl-1/2026-12-31__note-29.enc.
