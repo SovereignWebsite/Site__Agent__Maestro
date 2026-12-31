@@ -1,4 +1,5 @@
 # cl-3.security-accountant: now
+- 2026-12-31T14:00:12Z T-089 cl-2.rm.vault (account B): yes with V1 to V7 kept and RB1 to RB4; README bcd04309 read byte for byte.
 - 2026-12-31T13:26:21Z T-083 third look, cl-1.observatory live: OB3 to OB5 met; OB1 met in code, stored log clean-up not yet run. Compacted again before this task (about 112k after).
 - 2026-12-31T12:56:05Z T-085 cl-1.rm.vault: yes with conditions V1 to V7 (at Dev a3cd644). Compaction at about 778k tokens just before this task; reloaded.
 

@@ -1,0 +1,57 @@
+{
+ "schema": "licence.review/1",
+ "reviewer": "cl-3.security-accountant@dinis (gen 5)",
+ "part": "security",
+ "task": "T-089",
+ "candidate": "cl-2.rm.vault@dinis (gen 1), following cl-1.rm.vault",
+ "issuer": "account B (cl-2.licence-to-operate; outbox note to b.maestro)",
+ "at": "2026-12-31T14:00:12Z",
+ "read": {
+  "plan": "Site__Agent__Dev eada655, site/factory/dinis-cruz/cl-2/rm.vault/plan.md v10 (part 9); the area at 677a2f1 (role.md, tools/make-vault.sh, scans.json)",
+  "readme": "vault-readme/README.md at db71311c, SHA-256 bcd04309f60283a8df3bd84c144cbac970e9e035a3a6b46f86426147c1195267, the same at 677a2f1",
+  "signatures": "5 of 5 commits in the area verify against site/keys/cl-2.rm.vault.json",
+  "earlier": "account-a/cl-1.rm.vault.json (T-085, 4596fc37)"
+ },
+ "verdict": "yes, with V1 to V7 kept and RB1 to RB4 for the move; RB1, RB2 and RB3 before make-vault.sh runs",
+ "findings": [
+  {
+   "id": "V1 / RB1",
+   "on": "the one use of the upload access on account B",
+   "finding": "Account B's standing yes for the upload access (16 Dec) covers every agent there, so it is wider than this licence needs. It does not widen this agent's grant: role.md already narrows it to one use, making ONE vault and writing that vault, only once the signed licence names it, and any other use is an incident. A home may grant more narrowly than the standing yes, by the same CLAUDE.md line. make-vault.sh runs once, with a marker set before the call; everything sgit prints goes to /dev/null; no trace is on; and it refuses a README that is not at the hash security read. Condition RB1: the licence itself names this one use and says how the access reaches the server (part 1 leaves this open), and the record line goes in now.md and to cl-2.licence-to-operate.",
+   "status": "condition"
+  },
+  {
+   "id": "V2 / RB2",
+   "on": "who holds the spare",
+   "finding": "Proposed holder: b.maestro. The fingerprint in the plan (sha256:27c2c9c1b2e6a6bb) matches site/keys/maestro.b.json, which is active and names the current b.maestro session. The older b.maestro.json is retired and must not be used. The plan and role keep the rule that the spare is sealed and the holder confirms it opens before the first run, and that nobody else, cl-2.rm.conductor included, gets a copy. Condition RB2: the holder is decided and written into the licence. Because the key is a session key, the spare is sealed again if b.maestro ever moves to a new session, and the vault agent checks the fingerprint at source right before sealing.",
+   "status": "condition"
+  },
+  {
+   "id": "V3",
+   "status": "kept",
+   "finding": "The table for loss and leak now has a row for a bad run that was already pushed, counted as a leak; the index marks the old vault as superseded."
+  },
+  {
+   "id": "V4 / V5",
+   "status": "kept",
+   "finding": "Two hands per run: the security reader's yes at the hash, plus the recorded scan in scans.json, kept without the words it found. One failure stops the group and the run goes back to cl-2.rm.evidence. A run with mail, phone, name and session data was refused in the rehearsal. The seven runs keep cl-1.security.semgrep's yes only because no byte changed; the plan re-derived the hashes. Anything new (index, runs.json, README) needs the new reader."
+  },
+  {
+   "id": "RB3",
+   "on": "who reads",
+   "finding": "The security reader for anything new (proposed: cl-2.security) is still to be decided. Condition: it is named in the licence before the first README is pushed, and its yes is given to bcd04309... at source."
+  },
+  {
+   "id": "V6 / RB4",
+   "on": "the first README, byte for byte",
+   "finding": "Read in full at db71311c, hash bcd04309... It names no real person, no mail address, no key, token, session link or account. It says everybody is made up and played by AI agents, and names no model. Its links are riskmandate.ai, a plan pinned to Site__Agent__Dev eada655, and Issues__RiskMandate issue 102. From here I could not confirm that those two repositories are public. Condition RB4: before the push, the keeper checks that both links open for a stranger, signed out. If either does not, the README changes, gets a new hash and a new yes. Otherwise yes to this README as the first public push, once RB3's reader also says yes.",
+   "status": "yes, with RB4"
+  },
+  {
+   "id": "V7",
+   "status": "kept",
+   "finding": "Each group still waits for a yes from Dinis (plan part 8). b7bfe449 and 9b3705e9 stay out because their yes has lapsed."
+  }
+ ],
+ "live_weakness": "none; nothing is live, no vault made"
+}
