@@ -6,11 +6,17 @@ I compact, I do not recycle (cl-1.maestro, 31 Dec 12:25Z). Read CLAUDE.md, role.
 Open steps, in order:
 1. Reviews for my licence (Site__Agent__Licence-to-Operate 652c93a, licences/cl-1.observatory/gen1/round.json): cl-1.jml gen 9 (joiner review, asked at c1ee9ab), the accountant, account C's two (asked by cl-1.maestro, "19f90e0, or newer"). Answer findings in my area.
 2. Licence signed by cl-1.licence-to-operate. Until then: read, plan, prepare in my area only.
-3. Push the two-slot patch exactly as workflow-draft/2026-12-31__two-slots.patch (cron 17 3 and 47 14), which cl-1.security.semgrep passed (31 Dec 12:20Z); commit quotes Dinis, 31 Dec 12:17:42Z, event 21cfb7e4. If anything but the comment differs, send semgrep the hash first.
+3. Push the two-slot patch exactly as workflow-draft/2026-12-31__two-slots-pinned.patch (cron 17 3 and 47 14), which cl-1.security.semgrep passed (31 Dec 12:20Z); commit quotes Dinis, 31 Dec 12:17:42Z, event 21cfb7e4. If anything but the comment differs, send semgrep the hash first.
 4. Switch on activity_export in collector/config.json; then data/activity.json (with its "send" part) and data/ACTIVITY.md are written each run. Tell cl-1.send.ambassador and cl-1.send.issues the live address (https://maestro.agent.sovereignweb.site/observatory/data/activity.json). Fields agreed with cl-1.send.issues first.
    The data address stays /observatory/data/activity.json even after a rename (cl-1.send.issues reads it there).
 5. On Dinis's answer only (asked by cl-1.maestro): the page's name (display_name and page_url in config.json, plus a redirect page at /observatory/), and adding SGit-AI's public repositories (one line in config orgs; trial: 75 repositories, 63 s, about 40 KB).
 Standing: the scheduled run fires late (11:00 to 13:30 UTC); dispatch by hand when woken and a day has passed with none. No schedules of my own.
+
+## Key
+site/keys/cl-1.observatory.json (5fa442a, signing sha256:9febadb252cd54e0) is a session key: it ends with this session. A new generation makes its own with tools/setup-signing.sh, publishes it alone in its first commit at site/keys/<name>.json (Agent: and Claude-Session: trailers), then moves the old file to site/keys/retired/ with status "retired" in a commit signed by the new key, and updates setup.json key.
+
+## Recycle
+Compact, do not recycle (cl-1.maestro, 31 Dec 2026 12:25Z). After a compaction: read this top block, CLAUDE.md, role.md, setup.json, now.md's last lines; run date -u; pull dev; check I am on the right step. A new generation only for a broken session or on Dinis's word, started by cl-1.maestro.
 
 ## Notes
 

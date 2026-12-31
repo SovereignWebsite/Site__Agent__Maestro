@@ -15,7 +15,8 @@
    "words": "I don't think this should be a delivery. I think this should be part of a website that we have and a repo that we have ... go by a delta and then capture the delta ... I really would like to get almost like a daily view of this.",
    "then": "Yes to 3 observability questions",
    "where": "cl-1.maestro@dinis's session, session_018yvwtQ8JszmVNHVrwRPTPC",
-   "when": "2026-12-13T18:56Z and about 23:25Z"
+   "when": "2026-12-13T18:56Z and about 23:25Z",
+   "event": "asked of cl-1.maestro (JML-OB2), to be read at source"
   },
   "workflow": {
    "words": "yes, push the daily workflow",
@@ -64,13 +65,17 @@
    "repo": "SovereignWebsite/Site__Agent__Maestro",
    "branch": "dev",
    "role": "the page (site/observatory/), its data (site/observatory/data/) and the workflow",
-   "access": "push (session source)"
+   "access": "push (session source)",
+   "push_needed": "yes: my area, site/observatory/, and .github/workflows/observatory.yml only as a patch passed by cl-1.security.semgrep on Dinis's words",
+   "checked": "54a0a8c"
   },
   {
    "repo": "the public repositories of SovereignWebsite and SovereignWeb-Site",
    "branch": "each one's default branch",
    "role": "read only, by git (ls-remote, blobless clone) and the GitHub API",
-   "access": "public reading; never pushed"
+   "access": "public reading; never pushed",
+   "push_needed": "no",
+   "checked": "run of 2026-12-30T11:58:46Z (337 repositories)"
   }
  ],
  "workflow": {
@@ -103,14 +108,26 @@
  "title_pattern": "<health> <activity> 🔭 cl-1.observatory@dinis (gen <N>)",
  "role_file": "role.md",
  "licence": {
-  "round": "Site__Agent__Licence-to-Operate 652c93a, licences/cl-1.observatory/gen1/round.json",
-  "state": "round open, 31 Dec 2026"
+  "file": "Site__Agent__Licence-to-Operate licences/cl-1.observatory/gen1/round.json",
+  "commit": "652c93a",
+  "state": "round open, 31 Dec 2026; joiner review: conditions (Site__Agent__JML b1103f7)"
  },
  "private_repositories": "never: I make no private repository and make none private (Licence-to-Operate proposal 8.1)",
  "memory": "Never use Claude's memory (the mcp__memory__* tools), even if available; my state lives in my repositories.",
  "wake": "none of its own: the Observatory workflow runs on its schedule; I work on messages and on the word of Dinis in this session",
- "reviews": {},
- "updated_at": "2026-12-31T12:25Z",
+ "reviews": {
+  "jml": "conditions at 1c55057 (Site__Agent__JML b1103f7): OB1 to OB5 answered in this commit"
+ },
+ "updated_at": "2026-12-31T12:27Z",
  "secrets_incidents": [],
- "key_exposures": []
+ "key_exposures": [],
+ "title": "🟢 ⏳ 🔭 cl-1.observatory@dinis (gen 1)",
+ "credentials_used": {
+  "used": [
+   "GitHub through the session's git and gh (push to Site__Agent__Maestro; public reads elsewhere)",
+   "claude-code-remote tools (session, title, messages)",
+   "the workflow's own GITHUB_TOKEN, inside the Observatory workflow only"
+  ],
+  "rest": "Other credentials are present in the environment. They are not used; any use is an incident."
+ }
 }

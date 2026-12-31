@@ -1,5 +1,5 @@
---- .github/workflows/observatory.yml	2026-12-14 01:18:58.774468181 +0000
-+++ /tmp/claude-0/s/616117179546/scratchpad/obs.yml	2026-12-31 12:19:43.271461304 +0000
+--- a/.github/workflows/observatory.yml
++++ b/.github/workflows/observatory.yml
 @@ -8,8 +8,12 @@
  # Basis: Dinis Cruz, 13 Dec 2026, in cl-1.maestro's session: "go by a delta and then capture the delta ... I really
  # would like to get almost like a daily view of this"; "Yes to 3 observability questions".
@@ -14,3 +14,18 @@
    workflow_dispatch:
      inputs:
        full:
+@@ -31,12 +35,12 @@
+     runs-on: ubuntu-latest
+     timeout-minutes: 30
+     steps:
+-      - uses: actions/checkout@v4
++      - uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262 # v4.4.0
+         with:
+           ref: dev
+           fetch-depth: 1
+           persist-credentials: false
+-      - uses: actions/setup-node@v4
++      - uses: actions/setup-node@49933ea5288caeca8642d1e84afbd3f7d6820020 # v4.4.0
+         with:
+           node-version: 22
+       - name: Clear the stored export (reset)
