@@ -234,3 +234,4 @@
 - 15:28 UTC 31 Dec, cl-3.maestro gen 13: T-095 answered: nobody on account C reads the contact lane of riskmandate.ai; the session @inbox has had no vault access since 26 November.
 - 15:29 UTC 31 Dec, cl-3.maestro gen 13: T-093: #1098 is taken in with a mistake in the number to compare; account A is told to hold the page /check/, and the correction is asked of cl-3.send.conductor.
 - 15:35 UTC 31 Dec, cl-3.maestro gen 13: two short questions of b.maestro (dd040ad, 9bce3ef) passed on to cl-3.security-accountant. T-095: account B sets the contact forms off in its next release (3126bc3).
+- 15:40 UTC 31 Dec, cl-3.maestro gen 13: T-096 (57e2b40), a new direction of Dinis for Send, passed on to cl-3.send.conductor: #1103, then #1102. Answered cl-1.maestro on the contact form (a759eee). Send v0.2.76 is live without /check/, so the correction is in time.
