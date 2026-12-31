@@ -4,7 +4,7 @@
  "generation": 1,
  "reviewer": "cl-3.abp@dinis (gen 7), https://claude.ai/code/session_01Kw9UwCkkzZRfanTjqAp8Ck",
  "reviewer_key": "Site__Agent__Maestro site/keys/cl-3.abp.json (5180342, id cl-3.abp-7, signing sha256:880f140dcb8f01fa)",
- "checked_at": "2026-12-31T14:00Z",
+ "checked_at": "2026-12-31T14:20Z",
  "rules": "Site__Agent__Maestro account-c/licence/abp/.agent-setup.md 0.3; carries the conditions of cl-1.rm.vault (account-a/cl-1.rm.vault.json, RV1, RV2)",
  "by_reference": "T-089, a re-check asked through cl-3.maestro gen 13 for account B's licence. Plan version 10 asked at Site__Agent__Dev eada655; read at the newest, 677a2f1 (signed). Reviewed directly; quotes as each maestro gives them.",
  "publish_by": "cl-2.licence-to-operate",
@@ -16,7 +16,8 @@
  "conditions_met": [
   {
    "id": "RV1",
-   "met_by": "677a2f1: role.md 'The one use of the access to the vault server' and setup.json credentials_used.one_use_once_licensed: one public vault, made once with tools/make-vault.sh, only after the signed licence names it and Dinis says yes in this session; the writing key's output to disk in the vault folder only, mode 600, nothing shown; any other use, or the same access before the licence, is an incident."
+   "met_by": "677a2f1: role.md 'The one use of the access to the vault server' and setup.json credentials_used.one_use_once_licensed: one public vault, made once with tools/make-vault.sh, only after the signed licence names it and Dinis says yes in this session; the writing key's output to disk in the vault folder only, mode 600, nothing shown; any other use, or the same access before the licence, is an incident.",
+   "still_met_2026-12-31": "35b3d86 (plan version 11): the access is now needed for every push, and this is named, bounded and recorded for each push: one public vault only; one small program read by cl-2.security at its hash is the only place that uses it; a yes for a group covers that group's pushes only; a look for the access after each push; nothing printed; each use a line in now.md with time and vault id, the making also told to cl-2.licence-to-operate; how it reaches the server settled in the licence and kept out of public files."
   },
   {
    "id": "RV2",
@@ -26,13 +27,36 @@
  "findings": {
   "basis": "setup.json quotes Dinis in b.maestro's session, 31 Dec 13:41:37Z, event 1d22b373, 'Take over all work from account cl-1 except send.*, starting now.', read at source by the agent. It moves to account B the lane he named for cl-1.rm.vault ('yes start cl-1.rm.vault', 04fc7814), and was given in account B's maestro's session; taken as covering this agent's lane. The 13:22:59Z words in cl-1.maestro's session (event 1d081f12) are not quoted in setup.json; add them if they are part of the basis.",
   "vault_waits": "Yes: role.md Never makes a vault on a server, or anything live, before the licence is signed and Dinis has said yes in its session.",
-  "per_group": "Yes: role.md asks Dinis for each group of runs until he says otherwise in its session; plan.md part 2 names two groups (five runs of 30 Dec, two of 31 Dec), each waiting for his yes."
+  "per_group": "Yes: role.md asks Dinis for each group of runs until he says otherwise in its session; plan.md part 2 names two groups (five runs of 30 Dec, two of 31 Dec), each waiting for his yes.",
+  "spare": "35b3d86: one sealed spare for b.maestro (plan part 4), shown to open with a sealed test text before the first run, sealed again if b.maestro moves; none for anybody else.",
+  "wake": "35b3d86: no schedule of its own; woken by a message of cl-2.rm.conductor, b.maestro or cl-2.rm.evidence, or by Dinis; no polling. Fits 'only the router has a schedule'."
  },
  "guidance": [
   "Open in plan part 9, for the licence and not ABP conditions: who reads (cl-2.security proposed for all that is new; cl-1.security.semgrep's yes kept for the seven unchanged runs), who holds the spare (b.maestro proposed), the first README's new hash needing a new yes, how the access reaches the server, and a possible change to make-vault.sh that security then reads again.",
   "R14 is written word for word in role.md, with 'by any route, also on Dinis's yes' and 'Never offer it as an option': good."
  ],
  "rests_on": {
+  "role_md": {
+   "commit": "35b3d86",
+   "repo": "SovereignWebsite/Site__Agent__Dev",
+   "path": "site/factory/dinis-cruz/cl-2/rm.vault/role.md",
+   "sha256": "b0f973855e42792dee96d6e1bb9a3c4df0500130501ab946b63f7b56b7676bc3"
+  },
+  "setup_json": {
+   "commit": "35b3d86",
+   "repo": "SovereignWebsite/Site__Agent__Dev",
+   "path": "site/factory/dinis-cruz/cl-2/rm.vault/setup.json",
+   "sha256": "e6ba6ea75ec853e185c5c28896bcf8c6eb97a0fac1b0400064794c900e3af52d"
+  },
+  "agent_setup_md": "0.3",
+  "claude_md_commit": "05162f45",
+  "assumptions": "account-c/licence/abp/assumptions.md sections 1 to 3"
+ },
+ "history": [
+  "2026-12-31T14:00Z re-check at 677a2f1: RV1, RV2 met; basis taken as covering; vault and each group wait for Dinis's yes",
+  "2026-12-31T14:20Z last look at 35b3d86 (plan version 11, newer than 0851a7f): the pass stands; access per push named, bounded, recorded; spare with b.maestro; woken by messages only"
+ ],
+ "previous_rests_on": {
   "role_md": {
    "commit": "677a2f1",
    "repo": "SovereignWebsite/Site__Agent__Dev",
@@ -48,8 +72,5 @@
   "agent_setup_md": "0.3",
   "claude_md_commit": "05162f45",
   "assumptions": "account-c/licence/abp/assumptions.md sections 1 to 3"
- },
- "history": [
-  "2026-12-31T14:00Z re-check at 677a2f1: RV1, RV2 met; basis taken as covering; vault and each group wait for Dinis's yes"
- ]
+ }
 }
