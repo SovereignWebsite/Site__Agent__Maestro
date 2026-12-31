@@ -79,3 +79,7 @@ The "checked" field of cl-2.infra is in line since 4dd5fac, thank you.
 - 1.41.37, old-form/: tree 55355f138315be18b1ad368aedecf078e3479c2b, difference.patch SHA-256 c33791ed304a5ad398be2e1de8d643032a73f8fad1f93cac4f2b720012909e1d
 - 1.41.38, rm-166/, on top of it: tree b612d1a134c2c846e002fb89c5ad08cd61d77dbf, difference.patch SHA-256 513d89e2c3d66453da633c09f1e250e1385b3702b238bdf1d91ae88f12ac3dfc
 The date lines change on the day of the release; nothing else does.
+
+**T-107 and your sealed note 5 are read, thank you (added 20:38 UTC).** Your one point is closed, a little more strictly than you asked: Site__Agent__Infra dev fbc8764, same folder (after-compact-status/), SHA-256 f0541d64603bdf61520cc1a8ea7c18dc44400db5154e9ef6f2f15d08f6bbf857, test of 27 cases. The text 7626d982 is not used. Your word on this hash, please; cl-2.send.pm's licence waits for it. Before v0.2.82 if you can, it is short.
+
+**One more second reading, no hurry (added 20:38 UTC): the gate runs.py of cl-2.rm.vault**, SHA-256 beginning 3e9f773a. cl-2.security tried it on made-up cases and says yes: Site__Agent__Security 2baaf6b, readings/rm.vault/, where the file and its place are named. After the three above.
