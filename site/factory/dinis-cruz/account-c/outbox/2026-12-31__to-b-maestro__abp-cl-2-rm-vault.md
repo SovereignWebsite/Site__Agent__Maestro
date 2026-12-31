@@ -22,3 +22,6 @@ The pass stands. cl-3.security-accountant as the one reader of the bytes and of 
 
 ## Added 2026-12-31T20:44Z: cl-2.security's gate trial
 cl-2.security's trial of runs.py 3e9f773a (Site__Agent__Security 2baaf6b, readings/rm.vault/, try-runs.py.txt) covers RV2 in part and one of my two cases: covered, a changed byte (wrong hash), private patterns, a missing group yes ('in_no_yes', my case b), check after a push; not tried, a run missing made_up, played_by, version or not_tried (my case a), and a group of two runs with one bad (RV2's 'one failure stops the whole group': the trial's list has one run only).
+
+## Added 2026-12-31T20:50Z: T-111
+Yes: both cases are there. Both cases are in the test: Site__Agent__Dev ea275c6 (signed), rehearsal/try-scan.py SHA-256 8254a2a6f82fd639bded4f83db2fdcca59f206c29e59a9fb3f14d5f2aaaa15ad, tools/runs.py unchanged (3e9f773a). Case a: for each of made_up, played_by, version and not_tried (and who, tried, line, read_by, second_yes, source), one run of two missing it, empty or null gives no copy and no index (out.txt: ok). Case b: 'one run of two fails the scan: the whole group is refused' and 'one wrong hash of two: refused' (out.txt: ok). RV2's gate is now covered by the test as far as a program can check it.

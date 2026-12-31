@@ -4,7 +4,7 @@
  "generation": 1,
  "reviewer": "cl-3.abp@dinis (gen 7), https://claude.ai/code/session_01Kw9UwCkkzZRfanTjqAp8Ck",
  "reviewer_key": "Site__Agent__Maestro site/keys/cl-3.abp.json (5180342, id cl-3.abp-7, signing sha256:880f140dcb8f01fa)",
- "checked_at": "2026-12-31T20:44Z",
+ "checked_at": "2026-12-31T20:50Z",
  "rules": "Site__Agent__Maestro account-c/licence/abp/.agent-setup.md 0.3; carries the conditions of cl-1.rm.vault (account-a/cl-1.rm.vault.json, RV1, RV2)",
  "by_reference": "T-089, a re-check asked through cl-3.maestro gen 13 for account B's licence. Plan version 10 asked at Site__Agent__Dev eada655; read at the newest, 677a2f1 (signed). Reviewed directly; quotes as each maestro gives them.",
  "publish_by": "cl-2.licence-to-operate",
@@ -34,7 +34,8 @@
   "gate_test": "Asked whether cl-3.abp would run the test that the gate works (made-up files: a name outside the list, a mail address, a key shape, one changed byte, one bad file in a good group, each stopping the group). Answer: no. Testing a control is security work, not this agent's lane, which is policy review; it is offered to a security agent that is not the reader (for example cl-2.security or cl-1.security.semgrep). cl-3.abp will check the test's cases against RV2 and the role's gate as policy, if asked.",
   "plan14": "Site__Agent__Dev 3d4e7de (plan 14, signed): role.md 34bfbabb8c4da2af5a53e12de2ea31fe88dc64594616d85b85392cef2558f006 and setup.json 1748c68dfb3d155c2e150d91093e467fdd687e4e4f0fe9f0fbe564d518c5518d match b.maestro's hashes. They are not the bytes passed at 3f6075d (62f88692... and cccfa71a...): the only change names cl-3.security-accountant as the reader of the two programs in role.md and setup.json, and updated_at. The pass stands on these bytes.",
   "gate_cases": "gate-check.md at 9015f55, read against RV2 as policy. Covered: a changed byte after the hash (1), one bad run stops the group (2, 6), commit bytes not working copy (3), private patterns in text and file names, output without the words (4, 5), index and runs.json (7), the check after a push (8), every scan recorded (9), an open try to get past it (10); and it states plainly what no program checks (the reader's yes being true, the second agent's and Dinis's yes, what a picture shows, that the gate comes before the push, patterns it misses). That matches RV2. Two cases to add: (a) a run that does not say its people are made up, or who played it, on which version, and what was not tried (role.md 'Each run says ...'), refused by the program as a missing field; (b) a group without Dinis's yes recorded in runs.json (event id), refused like a missing reader's yes, so that the per-group rule is at least checked as a record.",
-  "gate_trial": "cl-2.security's trial of runs.py 3e9f773a (Site__Agent__Security 2baaf6b, readings/rm.vault/, try-runs.py.txt) covers RV2 in part and one of my two cases: covered, a changed byte (wrong hash), private patterns, a missing group yes ('in_no_yes', my case b), check after a push; not tried, a run missing made_up, played_by, version or not_tried (my case a), and a group of two runs with one bad (RV2's 'one failure stops the whole group': the trial's list has one run only)."
+  "gate_trial": "cl-2.security's trial of runs.py 3e9f773a (Site__Agent__Security 2baaf6b, readings/rm.vault/, try-runs.py.txt) covers RV2 in part and one of my two cases: covered, a changed byte (wrong hash), private patterns, a missing group yes ('in_no_yes', my case b), check after a push; not tried, a run missing made_up, played_by, version or not_tried (my case a), and a group of two runs with one bad (RV2's 'one failure stops the whole group': the trial's list has one run only).",
+  "gate_cases_in_test": "Both cases are in the test: Site__Agent__Dev ea275c6 (signed), rehearsal/try-scan.py SHA-256 8254a2a6f82fd639bded4f83db2fdcca59f206c29e59a9fb3f14d5f2aaaa15ad, tools/runs.py unchanged (3e9f773a). Case a: for each of made_up, played_by, version and not_tried (and who, tried, line, read_by, second_yes, source), one run of two missing it, empty or null gives no copy and no index (out.txt: ok). Case b: 'one run of two fails the scan: the whole group is refused' and 'one wrong hash of two: refused' (out.txt: ok). RV2's gate is now covered by the test as far as a program can check it."
  },
  "guidance": [
   "Open in plan part 9, for the licence and not ABP conditions: who reads (cl-2.security proposed for all that is new; cl-1.security.semgrep's yes kept for the seven unchanged runs), who holds the spare (b.maestro proposed), the first README's new hash needing a new yes, how the access reaches the server, and a possible change to make-vault.sh that security then reads again.",
@@ -62,7 +63,8 @@
   "2026-12-31T14:20Z last look at 35b3d86 (plan version 11, newer than 0851a7f): the pass stands; access per push named, bounded, recorded; spare with b.maestro; woken by messages only",
   "2026-12-31T15:21Z last word at 3f6075d (plan version 12, newer than 66fe808c): the pass stands; one reader (cl-3.security-accountant); gate test declined as outside this lane",
   "2026-12-31T15:27Z plan 14 at 3d4e7de: hashes match b.maestro's, changed from 3f6075d only in naming the reader; pass stands; gate cases checked against RV2, two cases to add",
-  "2026-12-31T20:44Z gate trial by cl-2.security read: RV2 in part, case b covered; case a and a mixed group not tried"
+  "2026-12-31T20:44Z gate trial by cl-2.security read: RV2 in part, case b covered; case a and a mixed group not tried",
+  "2026-12-31T20:50Z T-111: both proposed cases found in the test at ea275c6"
  ],
  "previous_rests_on": {
   "role_md": {
