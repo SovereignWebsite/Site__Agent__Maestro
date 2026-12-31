@@ -204,3 +204,4 @@
 - 12:56 UTC 31 Dec, cl-3.maestro gen 13: T-085 answered: cl-1.rm.vault has conditions RV1, RV2 (f106c6b) and V1 to V7 (4596fc3). cl-3.security-accountant was compacted just before.
 - 13:13 UTC 31 Dec, cl-3.maestro gen 13: Issues__Send #1039 is taken in for v0.2.75 (12:55 UTC). #1069 (#833, the same number on both pages) is handed in and read by me. cl-3.send.conductor goes on with #1051.
 - 13:13 UTC 31 Dec, cl-3.maestro gen 13: the three old questions of cl-3.send.conductor are closed, by its own word; told cl-1.maestro in the outbox.
+- 13:14 UTC 31 Dec, cl-3.maestro gen 13: T-082, first half: cl-3.send.conductor has handed in five tools and one for Admin on #1051 (comment 8254981225); read by me, two corrections asked. #1052 is next.
