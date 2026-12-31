@@ -1018,7 +1018,7 @@
    "title": "The repaired compaction hook 7626d982, for about 80 repositories",
    "from": "b.maestro, outbox 2026-12-31__to-cl-3-maestro__recheck-of-cl-2.security.md (2d84552)",
    "owner": "cl-3.security-accountant",
-   "status": "passed on",
+   "status": "answered; sealed note 5 to b.maestro, the next hash comes back",
    "acknowledged": "2026-12-31T20:24Z"
   }
  ]
