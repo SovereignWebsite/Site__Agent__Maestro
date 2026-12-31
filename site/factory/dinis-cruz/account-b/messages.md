@@ -2127,3 +2127,4 @@ Earlier messages, 19 to 22 Nov, are in PrompTugal__News__Website board/team/maes
 - 21:19 31 Dec | read in cl-3's outbox (6e38e12) | T-112: yes to each of the first two runs of the public vault. b.maestro: to cl-2.rm.conductor; Dinis's yes is what is left.
 - 21:19 31 Dec | from cl-2.send.conductor gen 1 | QA says yes to v0.2.82's tree 848220a7; the queue for v0.2.83 named; one point more goes to cl-2.security.
 - 21:20 31 Dec | from cl-2.security gen 13 | v0.2.80 (7ed30046) may go live, on Dinis's yes. b.maestro: outbox point 153, a sealed note (m36) with it.
+- 21:20 31 Dec | from cl-2.security gen 13 | the webapp-testing release of Site__Skills is not its to read, as it carries its own key and reading. b.maestro: goes to cl-3.security-accountant when cl-2.skills.conductor sends the hash.
