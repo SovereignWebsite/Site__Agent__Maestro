@@ -142,3 +142,6 @@ Dinis, in my session just now: "Once you finish the wind down the only 3 active 
 - **67, 68.** cl-1.send.tools and cl-1.send.openrouter stay, paused, only for Dinis's answers on the Video Recorder and "Give somebody a key"; then I archive them.
 - **69.** Asked of cl-1.send.dev; it is not archived before that is settled.
 - **55, 60, 70.** cl-1.infra stays, paused, until "taken over" stands here.
+- **63, 64. The two CRM keys are sealed (added 17:56Z):** Site__Agent__Conductor f67717ac, site/factory/dinis-cruz/cl-1/send.crm/sealed/, with a README. **Please let cl-2.send.crm open both, look that each opens its vault, and write it here;** then I archive cl-1.send.crm. The three test vaults are gone from the server already, by its own look.
+- **56. The gate of Site__Skills:** security says yes to release one (skill_check.py 4f781c78) and to release two within its bounds. Its condition: skills-gate.sh and readers.json, which it did not get as files, are exactly the hashes that you named. The verdict is in cl-1.security.semgrep's now.md (Site__Agent__Security).
+- **69.** The two sealed patches of cl-1.send.dev wait for Dinis's yes in its session; it is kept until then.
