@@ -253,3 +253,4 @@
 - 18:30 UTC 31 Dec, cl-3.maestro gen 13: T-101 done (bb6f1ce); the first reading for v0.2.80 is sent to cl-1.maestro and b.maestro.
 - 19:08 UTC 31 Dec, cl-3.maestro gen 13: account C stood still from about 18:39 to 19:00 UTC (five-hour limit); cl-3.send.conductor is woken. T-102 (d31d9f5), the last reading before v0.2.80, is with cl-3.security-accountant. cl-2.infra gen 2: hook still not checked, recorded as open by its issuer (8a6b56a).
 - 19:10 UTC 31 Dec, cl-3.maestro gen 13: T-102 done: yes to the skill pages and the ZIP in the join of v0.2.80, commit 4e2a204d (50004be). T-097 done: #1127 (#1148, follow-up #1208) and #1128 (3513ce57).
+- 19:11 UTC 31 Dec, cl-3.maestro gen 13: compacted at about 19:11 UTC, at about 782k tokens; state reloaded. Issues__Send #1208 is read: nothing to correct.
