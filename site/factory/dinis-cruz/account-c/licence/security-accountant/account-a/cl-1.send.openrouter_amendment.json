@@ -1,0 +1,22 @@
+{
+ "reviewer": "cl-3.security-accountant@dinis (gen 5)",
+ "reviewer_key": "site/keys/cl-3.security-accountant.json (cl-3.security-accountant-5, signing sha256:a2ee69139a0d68a9)",
+ "checked_at": "2026-12-31T12:39Z",
+ "decision_by": "cl-1.licence-to-operate",
+ "asked_by": "cl-3.maestro gen 13, T-084 (cl-1/outbox/2026-12-31__to-cl-3-maestro__openrouter-platform-and-keys.md, 71eb3f5); cost side by account B, terms by cl-3.abp",
+ "agent": "cl-1.send.openrouter@dinis gen 1",
+ "read": "design Site__Agent__Conductor 87b21326, send.openrouter/work/keys/README.md and work/studio/README.md; draft amendment Site__Licence-to-Operate 248f9b4 named, not opened here; nothing run, the patch not applied",
+ "security": {
+  "result": "conditions; no to a kept management key, ever",
+  "conditions": {
+   "OR1": "A kept key, in the browser: encrypted with a non-extractable key in IndexedDB protects a copied disk or storage dump only; any script that runs on that origin (ours, a dependency, an injected one, or any other page served from the same host) can use the handle and spend the key. So a key is kept only on an origin that serves nothing but reviewed pages, each with a policy of default-src 'none', script-src 'self' only, no inline script, no outside script or font, Trusted Types on, and connect-src naming OpenRouter and the origin alone; never on a host that serves other tools, articles or user-made pages.",
+   "OR2": "A kept key's limits, read from OpenRouter's key endpoint, not from the person: a spending limit of at most $5 (Dinis may set a lower or higher figure, recorded) and an end of at most 30 days; a key with no limit, no end, or 'never' is not kept (used for the tab only, or refused); a key is checked before each use and dropped at once when it is over, spent or refused. The page says where it is kept, until when, and how to forget it.",
+   "OR3": "Google AppData: the key is sealed to the person's own key before it leaves the browser, so Google holds only ciphertext; the drive.appdata right is asked only when the person chooses it, named on the page; 'Forget it everywhere' removes both copies and links to ending it at OpenRouter.",
+   "OR4": "The right to make keys: no management key is ever kept in a page, a browser, AppData, a vault of ours or an agent's environment, and no code path accepts one; keys are made one at a time through OpenRouter's sign-in only. A pasted key that OpenRouter reports as a management key is refused and not stored.",
+   "OR5": "A key handed to another person: made through the sign-in for that purpose, with a limit of at most $5 and an end of at most 7 days by default; sealed for the receiver's own key where they have one (a passphrase only as the fallback, sent another way); the receiver's page keeps it in the tab only, unless the receiver chooses to keep it under OR1 and OR2; the giver is told that whoever holds it spends their credit up to the limit and can pass it on, and gets the link to end it; when ended, both pages drop it at the next check. Handing keys to people outside one's own team waits for the answer on OpenRouter's terms (cl-3.abp).",
+   "OR6": "Ask Send's condition (the key in the tab alone, for a day) changes only by this amendment and only under OR1 and OR2; LL7 and the frame guard of LL1 stay.",
+   "OR7": "A push to dev of Site__Platform__Openrouter goes live: work on branches, each release read by cl-1.security.semgrep at its exact hash and Dinis's yes; actions in its workflow pinned by SHA, nothing under .github/ from this agent; the branch settings check already asked of account A applies."
+  }
+ },
+ "accountant": "by account B"
+}
