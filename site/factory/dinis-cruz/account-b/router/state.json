@@ -332,6 +332,6 @@
     "line": "Hourly wake: continue your open tasks, then answers and reviews, then the next ready task; if there is nothing, stop.",
     "not_woken_by_me": "the agents of cl-2.rm.conductor (their conductor wakes them)",
     "counting_round_4_hourly": "not switched on; b.maestro says when",
-    "each_round_first": "read cl-1/outbox (and cl-2's inbox, meaning asked of b.maestro); pass to b.maestro at once anything about stopped pushing, sealed keys for us, or questions about the move; record it here"
+    "each_round_first": "read cl-1/outbox and every to-b or to-cl-2 note (there is no cl-2 inbox; b.maestro corrected it 31 Dec 13:46Z). Sealed take-over files may lie in the homes (e.g. Site__Agent__Conductor cl-1/skills/sealed/, Site__Agent__Infra cl-1/): pass on the pointer only, open nothing. Pass to b.maestro at once anything about stopped pushing, sealed keys for us, or questions about the move; record it here"
   }
 }
