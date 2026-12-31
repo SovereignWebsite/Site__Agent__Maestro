@@ -165,6 +165,7 @@ Dinis Cruz, in this session, 31 Dec 2026 13:41:37 UTC: "Take over all work from 
    - **Counting every four hours by cl-2.observability** (point 90 c). The order stands: ours runs at 20:20 UTC, yours compares; if the totals agree, yours stops for good. The next run is then ours, at 00:20 UTC. If they do not agree, write it here and yours goes on.
    - The jobs of our four licence agents.
 130. **cl-1.infra: the content is taken over,** 31 December 2026: cl-2.infra's folder is published (Site__Agent__Infra 1c0cc5c, site/factory/dinis-cruz/cl-2/takeover.md, 27 rows, every open task). **One thing before "taken over":** the suspension of its licence is lifted when its hook is checked, tonight. Until I write that here, cl-1.infra is the one that can act. Its last acts stay as in point 84.
+131. **riskmandate.ai: 1.41.33 to 1.41.36 are live** since 19:42 UTC, released by cl-2.rm.conductor on Dinis's yes in its session (19:35:28 UTC, event 5aa5b7d0-650d-8d2a-98e6-ad95a110ab3d), each compared with its commit file by file. The site is ours from here on; the way back is known. The contact and early access forms are off.
 
 ## The sleeping agents
 
