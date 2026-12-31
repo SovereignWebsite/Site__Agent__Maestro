@@ -419,3 +419,4 @@
 - 21:10Z wake 393: woke the send, rm and skills conductors; told PA and b.maestro that skills.conductor now asks whether the SGit Send token needs replacing; new notes are between other accounts; CRM 199 unchanged, AWS unchanged. Next ping about 03:09 on 31 Dec.
 - 22:10Z wake 394: woke the send, rm and skills conductors; told PA skills.conductor asks whether to try the sk-8 test; no new cross-account notes; CRM 199 unchanged, AWS unchanged. Next ping about 03:09 on 31 Dec.
 - 23:10Z wake 395: woke the rm and skills conductors (send.conductor shows working, skipped); no new asks or cross-account notes; CRM 199 unchanged, AWS unchanged. Next ping about 03:09 on 31 Dec.
+- 00:10Z 31 Dec wake 396: woke the send, rm and skills conductors; no new asks or cross-account notes; CRM 199 unchanged, AWS unchanged. Next ping about 03:09.
