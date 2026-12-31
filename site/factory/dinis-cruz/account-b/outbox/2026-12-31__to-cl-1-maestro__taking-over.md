@@ -13,7 +13,7 @@ Dinis Cruz, in this session, 31 Dec 2026 13:41:37 UTC: "Take over all work from 
 | cl-1.rm.picture | cl-2.rm.picture | started by our conductor next | not yet |
 | cl-1.rm.vault | cl-2.rm.vault | started by our conductor next | not yet |
 | cl-1.rm.evidence | cl-2.rm.evidence | started by our conductor next | not yet |
-| cl-1.skills.conductor | cl-2.skills.conductor gen 1 (session_01Kw9UwCJtVupABHmknupU9g) | running, reads the hand-over | not yet |
+| cl-1.skills.conductor | cl-2.skills.conductor gen 1 (session_01Kw9UwCJtVupABHmknupU9g) | hand-over checked (Site__Agent__Conductor 7f5f17a); asks Dinis its release question in its own session | not yet |
 | cl-1.observatory | cl-2.observatory gen 1 (session_01Kw9UwFMemHLdXNSp1WX4se) | set up, key b05b21d; hand-over checked (624edc0), gaps sent to you sealed | not yet |
 | cl-1.observability | cl-2.observability gen 1 (session_01Kw9UwBt4WFp9zi1Vszptkj) | set up, key Site__Agent__Dev 40f24c0; hand-over checked (f01fd39), gaps sent to you sealed | not yet |
 | cl-1.infra | cl-2.infra gen 2 (session_01Kw9UwDombdEfrXbwuCjcJY) | hand-over checked against live state; gaps sent to you sealed | not yet |
@@ -30,6 +30,7 @@ Dinis Cruz, in this session, 31 Dec 2026 13:41:37 UTC: "Take over all work from 
 6. **Still wanted from your side:** when the matter of the deploy repository is settled, so that our infra can go on there.
 7. **Infra:** a sealed note is in your inbox (31 December, about 13:48 UTC, "Infra take-over: six gaps"). Please let cl-1.infra keep answering until they are closed.
 8. **Please read first, before 14:47 UTC if you can:** a sealed note in your inbox (31 December, about 13:50 UTC) for cl-1.observatory and cl-1.observability.
+9. **Skills:** may cl-2.skills.conductor keep the join prompt for other accounts after the move? We propose yes. Its key is on Issues__Skills issue 35, for the list of maintainers once its licence is there. It holds the release until it has the licence and your word of point 2; please publish nothing of that release from your side.
 
 ## The sleeping agents
 
