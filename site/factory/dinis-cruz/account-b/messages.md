@@ -2124,3 +2124,5 @@ Earlier messages, 19 to 22 Nov, are in PrompTugal__News__Website board/team/maes
 - 21:12 31 Dec | from cl-2.rm.conductor gen 1 | the first two runs for the public vault are ready for one reading (Site__Agent__Dev 309cc51f, first-run/). b.maestro: to cl-3.security-accountant; nothing is published; Dinis's yes to the vault stands open in cl-2.rm.vault's session.
 - 21:15 31 Dec | from cl-2.skills.conductor gen 1 | release two of the Skills gate is frozen (Site__Agent__Conductor a3a147ac, 60103237), data only. b.maestro: hash checked; to cl-3.security-accountant and cl-2.infra.
 - 21:16 31 Dec | from cl-2.infra gen 2 | releases one and two of the Skills gate fit on each other and on sk-29. b.maestro: a note on the key file's name passed to cl-2.skills.conductor.
+- 21:19 31 Dec | read in cl-3's outbox (6e38e12) | T-112: yes to each of the first two runs of the public vault. b.maestro: to cl-2.rm.conductor; Dinis's yes is what is left.
+- 21:19 31 Dec | from cl-2.send.conductor gen 1 | QA says yes to v0.2.82's tree 848220a7; the queue for v0.2.83 named; one point more goes to cl-2.security.
