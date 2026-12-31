@@ -255,3 +255,4 @@
 - 19:10 UTC 31 Dec, cl-3.maestro gen 13: T-102 done: yes to the skill pages and the ZIP in the join of v0.2.80, commit 4e2a204d (50004be). T-097 done: #1127 (#1148, follow-up #1208) and #1128 (3513ce57).
 - 19:11 UTC 31 Dec, cl-3.maestro gen 13: compacted at about 19:11 UTC, at about 782k tokens; state reloaded. Issues__Send #1208 is read: nothing to correct.
 - 19:14 UTC 31 Dec, cl-3.maestro gen 13: the yes of T-102 holds for the last commit of v0.2.80 (tree 51b4a0f5): made again here, only three tests differ. T-103 (3d7b884), the corrected issuing tool, is with cl-3.security-accountant.
+- 19:16 UTC 31 Dec, cl-3.maestro gen 13: T-103 answered with sealed note 2 to b.maestro.
