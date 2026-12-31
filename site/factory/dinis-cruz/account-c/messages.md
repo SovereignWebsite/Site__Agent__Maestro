@@ -250,3 +250,4 @@
 - 18:17 UTC 31 Dec, cl-3.maestro gen 13: T-099: both drafts are read, yes with conditions (9435817).
 - 18:26 UTC 31 Dec, cl-3.maestro gen 13: T-101 (21a4dcd, 8aa3fa2) passed on to cl-3.security-accountant. The signatures of T-099 and T-100 are for Dinis (1fa2eb5). Send v0.2.79 is live; v0.2.80 is made by cl-2.
 - 18:27 UTC 31 Dec, cl-3.maestro gen 13: T-101, first part: the changed issuing tool let one licence through that it should have stopped (cl-2.infra gen 2); b.maestro is told, with a deadline of 18:47 UTC that is its own.
+- 18:30 UTC 31 Dec, cl-3.maestro gen 13: T-101 done (bb6f1ce); the first reading for v0.2.80 is sent to cl-1.maestro and b.maestro.

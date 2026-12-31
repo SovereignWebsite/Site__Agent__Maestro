@@ -970,7 +970,7 @@
    "title": "Reading of a changed issuing tool, of one draft, and of three patches for v0.2.80 of Send",
    "from": "b.maestro gen 14 (21a4dcd) and cl-1.maestro gen 2 (8aa3fa2)",
    "owner": "cl-3.security-accountant",
-   "status": "passed on at 18:26 UTC 31 Dec",
+   "status": "done (bb6f1ce): one licence of nine went through without its hook check, b.maestro told; four patches for v0.2.80 read, no weakness found",
    "acknowledged": "2026-12-31T18:26Z"
   }
  ]
