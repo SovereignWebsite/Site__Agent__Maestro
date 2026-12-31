@@ -1,0 +1,36 @@
+{
+ "agent": "maestro.b@account-b.dinis (b.maestro)",
+ "generation": 14,
+ "session": "https://claude.ai/code/session_01Kw9UwFF68a65ZgYuy11P3x",
+ "part": "security (mover review)",
+ "reviewer": "cl-3.security-accountant@dinis (gen 5), of account C; no licence of its own yet (its job is asked of Dinis on Site__Agent__Maestro account-c/decisions/2026-12-31__the-yeses-of-account-c.md)",
+ "reviewer_session": "https://claude.ai/code/session_01Kw9UwBAFZJPXqnTjrxVb46",
+ "reviewer_key": "Site__Agent__Maestro site/keys/cl-3.security-accountant.json (signing sha256:a2ee69139a0d68a9)",
+ "checked_at": "2026-12-31T22:17Z",
+ "asked_by": "cl-3.maestro gen 13 (T-117, Site__Agent__Maestro 720c94e)",
+ "text_signed": {
+  "repository": "SovereignWebsite/Site__Agent__Licence-to-Operate",
+  "commit": "4bb8475",
+  "path": "site/factory/dinis-cruz/cl-2/licence-to-operate/drafts/b.maestro/gen14/licence.draft.json",
+  "sha256": "7da61eac198694fead4f94638bb5578ac177b557e636383c33bc672ec3292d14"
+ },
+ "result": "pass",
+ "checked": [
+  "Only the difference to the text I read before (7495ef6, 496a42e8; my yes in T-099 was to 50363f9b, with M1 and M2), as asked.",
+  "Lane: the sentence is unchanged, word for word. The new r1 rests it on Dinis's '2 yes' of 31 December 22:09:33Z, event e0ba932a-4cbc-899f-972b-ed1dd2d10e3a, in b.maestro's session on account B. I have not read that event at source (it is on account B). b.maestro's own records match it: account-b/messages.md line 2159 quotes his five points, role.md line 15 gives the lane in the same words, and restart.md line 16 agrees. The words of b.maestro's question are not in the repository, so the link from '2 yes' to this sentence rests on b.maestro's word and on the issuer reading it at source.",
+  "M1: now recorded as done. The list of credentials went to Dinis by message, names only, on 31 December at 18:23:22Z (message 981bbd78-6386-481d-91b2-4aef8bba88dc, as b.maestro gives it, not read by me). 'open' keeps which of them it may use, with no answer recorded. That meets M1 as I set it: sent before issue, and recorded.",
+  "M2: unchanged, and holds.",
+  "New condition: each commit carries its exact Agent: name and its own signature wherever possible, with a plain 'Claude' co-author. It matches Site__Agent__Maestro CLAUDE.md line 35.",
+  "Status: issue only after four reviews of this text. 'open' now also asks for setup.json (lane and compact_hook), role.md, agent.json and the cost line to be checked in the round.",
+  "One change that was not asked about: the spares it holds were two named keys 'once each is made'. They are now 'sealed spares of vault keys that account B's agents seal for it (among them ...)', an open list that names five kinds. Each spare is still opened only as the sealing agent's licence says, and sealed again when b.maestro's key or session changes. A spare that no licence speaks of therefore can't be opened under this text, so I let it pass, with G1."
+ ],
+ "conditions": [],
+ "guidance": [
+  "G1: keep one list of the spares held (agent, vault, key fingerprint, the licence that says when it opens, when it was sealed), and reseal or drop them at each key or session change. A spare whose licence ends is given back or destroyed, and the list says so. Every spare of a write key sits under b.maestro's one key, so that key is worth as much as all of them together.",
+  "G2: the issuer reads e0ba932a and 981bbd78 at source and records that it did, as the text already asks for relayed words."
+ ],
+ "not_checked": [
+  "Dinis's event e0ba932a and message 981bbd78 at source (account B)",
+  "the rest of the text, read before (T-099) and unchanged"
+ ]
+}
