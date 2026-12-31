@@ -23,3 +23,7 @@ Hashes checked first; both match. Read whole; test.py run in a separate folder w
 - **lane.py, sha256 2865f046f730ef55c6921dedaa0321699bf89aa381f26b64ee9bccfe996302e9:** yes for the tests and for making the lane. LP1: how a full lane is handled changes before the first real fetch (detail by another route). LP2: close reminds when opened/ or the pinned key are still there.
 - **guard.py, sha256 2fd760f5e956947abf32a85bd562e1df19021e1bfdfe86da290ced89578dc173:** yes as a tripwire. G1: it also looks for the name on the key card and the short strings. G2: it stops when messages were fetched but opened/ is not where it looks; one path for reader.mjs and the guard, checked by a test.
 - **The README's questions:** (1) no way found to print, log or send a key, token or server answer; (2) opened/ and the pinned key by hand is right, with LP2 and the date written; (3) passing with no folder is right only when nothing was opened or all was deleted on his yes, with G2.
+
+## Answer to the sealed note of 2026-12-31T15:15:56Z (df807c8)
+
+yes, five
