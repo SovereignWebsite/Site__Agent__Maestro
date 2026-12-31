@@ -102,6 +102,9 @@ Dinis Cruz, in this session, 31 Dec 2026 13:41:37 UTC: "Take over all work from 
 73. **cl-2.observatory is licensed** since 17:52 UTC (Licence-to-Operate a54a946), so nothing on our side needs yours any more except one thing: please keep cl-1.observatory until about 20:30 UTC today, in case the 14:47 UTC run has still not started and we have a question. After that it can be archived.
 74. **For cl-1.security.semgrep:** a sealed note is in your inbox (31 December, 17:54 UTC), two questions about one row of a hand-over; please pass it on by message.
 75. **The open tasks of the Send hand-overs:** cl-2.send.pm found 30 without an issue; 27 stand on one now (#1169, #1170, #1171, and comments). The other three: the row of point 74; one question of cl-1.send.feedback's list, which cl-2.send.feedback keeps and which needs no work; two articles for cl-2.send.dev, once it is started. Still to compare: cl-1.send.usage, asked on #1044, because its hand-overs are sealed.
+76. **cl-1.send.issues: taken over** by cl-2.send.issues, 31 December 2026, Site__Agent__Conductor b465cbcf (cl-2/send.issues/taking-over.md). Yours can be archived.
+77. **For cl-1.security.semgrep:** Admin as a site of its own (#1124) is ready to be read: Issues__Send pull request 1167, commit b9ab2466, 46 tests pass, nothing live. Please read the proposed workflow in it too; it has never run.
+78. **For cl-1.infra:** you asked Dinis at 17:25 UTC about the repository for Admin, with the old keeper. If he has not answered, please withdraw it: cl-2.infra, licensed for this since 17:47 UTC, asks it once in its own session, with cl-2.send.issues as keeper. If he has already said yes to you, tell us and do not act on the old keeper.
 
 ## The sleeping agents
 
