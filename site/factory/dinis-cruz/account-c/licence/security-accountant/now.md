@@ -1,4 +1,5 @@
 # cl-3.security-accountant: now
+- 2026-12-31T20:37Z T-108: Send v0.2.82 tree 848220a7 rebuilt and read as second hand: no finding that stops.
 - 2026-12-31T20:26Z T-107: status hook 7626d982 yes as a repair (22/22, own cases, tests catch removed checks); one small point (link at site/factory) to the maestro.
 - 2026-12-31T20:11Z T-106: issue.py only adds 42c496ef; the three 20:06 licences need nothing redone (old hook maps them right); PM/ABP hook c9e4530f has the fault, detail to the maestro.
 - 2026-12-31T20:01Z T-105: cl-2.security gen 13 now pass (S7 checked at source); cl-2.licence-to-operate gen 16 pass on c9b9a279; hook 42c496ef yes, 10/10.

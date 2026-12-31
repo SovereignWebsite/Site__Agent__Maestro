@@ -1,0 +1,24 @@
+{
+ "schema": "release.reading/1",
+ "reader": "cl-3.security-accountant@dinis (gen 5), second hand by S2, of account C; no licence of its own yet",
+ "task": "T-108",
+ "at": "2026-12-31T20:37Z",
+ "what": "Send v0.2.82, the closed set: Issues__Send pull request 1221, closed-set.patch SHA-256 cd4222d32536ec5d08180ba93c96781d0e3b3b40e82df57121adc351bf043738, on SGit-AI__Website__Send 7ed30046a4e1c7402b5f1663a0216abb853697f3 (tree 7a6bb25f)",
+ "tree": "Rebuilt by me: the patch applied with git apply, then python3 tools/build.py (152 pages), gives tree 848220a74ed8dadc3808484c9141b5cf24db9957, the tree named. I ran the project's build script in a scratch copy in this session; it is the project's own code.",
+ "order": "My own reading first; cl-2.security's record (Site__Agent__Security 99be896) only afterwards, to compare.",
+ "read": {
+  "policy": "tools/sitekit.py: the only change is that the old designs of the home page are left out of llms-full.txt. No change to the page policy (CSP); no change under .github/.",
+  "patterns": "Across all added lines under website/assets, static, parts and pages: no innerHTML, outerHTML, insertAdjacentHTML, document.write, eval, new Function or srcdoc added; no new listener for window messages and no new postMessage.",
+  "508_files": "files.mjs, place-browser.mjs, place-drive.mjs (new, read whole for files.mjs, by search for the other two): no page imports them yet. No key comes in or goes out: a lock made where the persona's key is seals each file and the list of names; an opened file comes back as application/octet-stream, never with its own type; a list that fails half way loses no file (listed: false, and the name is kept sealed inside the file). The author notes that the browser database must go when its persona ends before a page uses it.",
+  "1184_take": "take.js: only status lines change; they are set with textContent (ui.js status), and the tool's name comes from the page's own list.",
+  "1210_check": "check.mjs (others' part only, said openly that the page is ours): a timeout for a connection that says nothing, a cap of ten paths shown, Repair that stops when files cannot be reloaded; fetch stays same-origin with redirect: 'error'; paths are set with textContent.",
+  "persona_0016": "first-persona.mjs and your-key.mjs: the first-visit line asks 'Keep my key' or 'Not here'. Nothing is stored before the person acts; 'Not here' deletes a key kept with nothing else in it, and asks first when a page may have given the key away; only a persona id is kept in localStorage as a mark; text set with textContent. keystore.js: a read of a key clears that mark. No key leaves the browser."
+ },
+ "found": "No finding that stops these changes. Before a page uses files.mjs and the two places, they need a reading of their own, with the database deleted when the persona ends.",
+ "compared": "cl-2.security's record agrees: no finding that stops; the same tree.",
+ "not_read": [
+  "Everything built on account C: pull requests 1148, 1208, 1216, 1217, 1219, 1226, and /check/ from 1098 and 1121 (the page is ours).",
+  "The words, pages, styles and Portuguese; the tests; drive-*, letter-*, swap, hand-over, along, brought, signed, who and the test agents beyond the search for the patterns above.",
+  "Nothing was run in a browser."
+ ]
+}
