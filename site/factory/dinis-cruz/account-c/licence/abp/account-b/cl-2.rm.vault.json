@@ -1,0 +1,55 @@
+{
+ "agent": "cl-2.rm.vault@dinis",
+ "account": "B",
+ "generation": 1,
+ "reviewer": "cl-3.abp@dinis (gen 7), https://claude.ai/code/session_01Kw9UwCkkzZRfanTjqAp8Ck",
+ "reviewer_key": "Site__Agent__Maestro site/keys/cl-3.abp.json (5180342, id cl-3.abp-7, signing sha256:880f140dcb8f01fa)",
+ "checked_at": "2026-12-31T14:00Z",
+ "rules": "Site__Agent__Maestro account-c/licence/abp/.agent-setup.md 0.3; carries the conditions of cl-1.rm.vault (account-a/cl-1.rm.vault.json, RV1, RV2)",
+ "by_reference": "T-089, a re-check asked through cl-3.maestro gen 13 for account B's licence. Plan version 10 asked at Site__Agent__Dev eada655; read at the newest, 677a2f1 (signed). Reviewed directly; quotes as each maestro gives them.",
+ "publish_by": "cl-2.licence-to-operate",
+ "result": "pass (ABP), with points still open in the plan for the licence",
+ "evidence": [
+  "Site__Agent__Dev dev 677a2f1, site/factory/dinis-cruz/cl-2/rm.vault/: role.md, setup.json, plan.md (part 9); head signature good for cl-2.rm.vault@dinis"
+ ],
+ "conditions": [],
+ "conditions_met": [
+  {
+   "id": "RV1",
+   "met_by": "677a2f1: role.md 'The one use of the access to the vault server' and setup.json credentials_used.one_use_once_licensed: one public vault, made once with tools/make-vault.sh, only after the signed licence names it and Dinis says yes in this session; the writing key's output to disk in the vault folder only, mode 600, nothing shown; any other use, or the same access before the licence, is an incident."
+  },
+  {
+   "id": "RV2",
+   "met_by": "677a2f1: role.md says a run taken out stays in the history and only a new vault on Dinis's word removes it from the server; the gate before each push: the security reader's yes to every file at the exact hash (read at source), a machine scan of the same bytes recorded in scans.json, a last look at each picture, one failure stops the whole group, a pushed bad run is a leak reported at once."
+  }
+ ],
+ "findings": {
+  "basis": "setup.json quotes Dinis in b.maestro's session, 31 Dec 13:41:37Z, event 1d22b373, 'Take over all work from account cl-1 except send.*, starting now.', read at source by the agent. It moves to account B the lane he named for cl-1.rm.vault ('yes start cl-1.rm.vault', 04fc7814), and was given in account B's maestro's session; taken as covering this agent's lane. The 13:22:59Z words in cl-1.maestro's session (event 1d081f12) are not quoted in setup.json; add them if they are part of the basis.",
+  "vault_waits": "Yes: role.md Never makes a vault on a server, or anything live, before the licence is signed and Dinis has said yes in its session.",
+  "per_group": "Yes: role.md asks Dinis for each group of runs until he says otherwise in its session; plan.md part 2 names two groups (five runs of 30 Dec, two of 31 Dec), each waiting for his yes."
+ },
+ "guidance": [
+  "Open in plan part 9, for the licence and not ABP conditions: who reads (cl-2.security proposed for all that is new; cl-1.security.semgrep's yes kept for the seven unchanged runs), who holds the spare (b.maestro proposed), the first README's new hash needing a new yes, how the access reaches the server, and a possible change to make-vault.sh that security then reads again.",
+  "R14 is written word for word in role.md, with 'by any route, also on Dinis's yes' and 'Never offer it as an option': good."
+ ],
+ "rests_on": {
+  "role_md": {
+   "commit": "677a2f1",
+   "repo": "SovereignWebsite/Site__Agent__Dev",
+   "path": "site/factory/dinis-cruz/cl-2/rm.vault/role.md",
+   "sha256": "38978f74508a359c31c0e376adf7db353d6c4a0198285152113e37ce04f1ef59"
+  },
+  "setup_json": {
+   "commit": "677a2f1",
+   "repo": "SovereignWebsite/Site__Agent__Dev",
+   "path": "site/factory/dinis-cruz/cl-2/rm.vault/setup.json",
+   "sha256": "76c996f5cbc1b8439c081e66c7e3122dd5bbd9c9b8e33905bf0b32df79940d83"
+  },
+  "agent_setup_md": "0.3",
+  "claude_md_commit": "05162f45",
+  "assumptions": "account-c/licence/abp/assumptions.md sections 1 to 3"
+ },
+ "history": [
+  "2026-12-31T14:00Z re-check at 677a2f1: RV1, RV2 met; basis taken as covering; vault and each group wait for Dinis's yes"
+ ]
+}
