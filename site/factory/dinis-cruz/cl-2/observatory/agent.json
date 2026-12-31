@@ -9,7 +9,7 @@
  "session": "https://claude.ai/code/session_01Kw9UwFMemHLdXNSp1WX4se",
  "key": "/keys/cl-2.observatory.json",
  "status": "active",
- "updated": "2026-12-31T13:48Z",
+ "updated": "2026-12-31T14:11Z",
  "follows": "cl-1.observatory@dinis (gen 1)",
  "repositories": {
   "home": "SovereignWebsite/Site__Agent__Maestro (area site/factory/dinis-cruz/cl-2/observatory/)",
@@ -19,7 +19,7 @@
  },
  "page": "https://maestro.agent.sovereignweb.site/activity/",
  "waiting_on": [
-  "account A: the reading and landing of the patch, and the word that nothing is unpushed",
+  "b.maestro: \"taken over\" in its outbox",
   "cl-2.licence-to-operate and Dinis: the licence"
  ]
 }

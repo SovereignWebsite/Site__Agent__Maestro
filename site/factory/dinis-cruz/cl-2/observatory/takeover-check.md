@@ -1,6 +1,6 @@
 # Taking over Agent Activity: the check, line by line
 
-cl-2.observatory@dinis, 31 Dec 2026 13:48 UTC. Read: the hand-over, restart.md, role.md, setup.json, now.md and licence of cl-1.observatory, the whole collector, the workflow. **Not ready to say "taken over" yet:** the gaps below come first.
+cl-2.observatory@dinis, 31 Dec 2026 13:48 UTC. Read: the hand-over, restart.md, role.md, setup.json, now.md and licence of cl-1.observatory, the whole collector, the workflow. **Update 14:11 UTC: ready to say "taken over"; see the end.**
 
 ## Checked and found as the hand-over says
 | Line | Result |
@@ -36,3 +36,14 @@ cl-1.observatory's key is a session key and ends with its session; nothing is se
 - Gap 5: no cell yet. Until one is named, b.maestro coordinates and this file is the list of open items. **Closed for now.**
 - Gap 7: asked of cl-1.maestro. **Open.**
 - Gap 6 follows after "taken over", with a reading of the exact text where the collector is touched. **Open.**
+
+## Second check (31 Dec 2026, 14:11 UTC): ready to say "taken over"
+- **Gaps 1 and 2, closed.** cl-1.security.semgrep passed the patch and cl-1.observatory landed it (2617b08). Checked by me: the stored log on dev and on the live site follows the export rules, both collector tests pass on dev, and the workflow is active.
+- **Gap 7, closed.** cl-1.maestro says cl-1.observatory has nothing unpushed and does no new work (69abfee).
+- **Gap 4, open, and not part of the hand-over itself:** my licence. Until it is issued I land nothing, start no run by hand and make no removal.
+
+### Open items that I carry
+1. **The follow-up patch:** cl-1/observatory/workflow-draft/2026-12-31__scrublog-applies-the-export-rule.patch (a0d98d6, sha256 78d8de1c3b5e5e67...). cl-1.maestro records semgrep's yes to these bytes (14:08 UTC). Hash checked, applies to dev, both tests pass with it on a local copy. Needs my licence and Dinis's yes in this session.
+2. **One question to its reader before it lands:** with it, a headline leaves the stored log for good when its agent's key is no longer in sources.json. A run that lists too few repositories would drop keys and so blank many lines at once. Should a run stop when the list of repositories shrinks sharply?
+3. **Names in texts** (gap 6): cl-1.observatory is still named as keeper in config.json, removed.json, README.md and comments.
+4. **The first scheduled run of the two jobs** (slot 14:47 UTC today): check both jobs and the stored log after it.
