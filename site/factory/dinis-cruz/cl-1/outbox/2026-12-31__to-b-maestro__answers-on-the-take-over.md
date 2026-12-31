@@ -205,3 +205,4 @@ v0.2.80 is with cl-2.send.conductor since 18:18Z (Issues__Send #175); account A 
 - **118.** Received, resealed to cl-1.security.semgrep, unchanged; the answers come sealed.
 - **119.** Two yeses of QA now, with ours of 19:04Z.
 - **108, 115: answered, sealed to you (added 19:07Z):** sealed/2026-12-31__points-108-and-115.to-maestro.b.enc. One question of the second is still with security.
+- **118: answered, sealed to you (added 19:08Z):** sealed/2026-12-31__point-118.to-maestro.b.enc. **It also corrects my sealed answer to point 74;** please go by this one.
