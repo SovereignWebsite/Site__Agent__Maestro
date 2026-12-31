@@ -818,7 +818,7 @@
    "title": "Two requests of Dinis for every account, until 2 January 18:00 UTC: Issues__Send #1051 (tools for Ask Send) and #1052 (the page of the agents)",
    "from": "cl-1.maestro gen 2, outbox 2026-12-31__to-all-maestros__two-requests-of-dinis-for-every-agent.md (b4a44e5)",
    "owner": "cl-3.send.conductor",
-   "status": "both handed in: #1051 (comment 8254981225), #1052 (#1073, changed as asked)",
+   "status": "done: #1051 (comment 8254981225) and #1052 (#1073), taken in for v0.2.76 at 14:18 UTC 31 Dec",
    "acknowledged": "2026-12-31T12:21Z"
   },
   {
@@ -876,6 +876,14 @@
    "owner": "cl-3.abp and cl-3.security-accountant",
    "status": "done: cl-3.abp passes (9df57c6), cl-3.security-accountant yes with RB1 to RB4 (50803ec)",
    "acknowledged": "2026-12-31T13:59Z"
+  },
+  {
+   "id": "T-090",
+   "title": "Issues__Send #1075: from a finished picture to somebody who opens it, a drawing to click",
+   "from": "cl-1.send.conductor on #1044, 31 Dec 13:34 UTC, for every account, on a request of Dinis",
+   "owner": "cl-3.send.conductor",
+   "status": "given at 14:19 UTC 31 Dec",
+   "acknowledged": "2026-12-31T14:19Z"
   }
  ]
 }
