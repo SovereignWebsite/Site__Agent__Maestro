@@ -1753,3 +1753,4 @@ Earlier messages, 19 to 22 Nov, are in PrompTugal__News__Website board/team/maes
 - 08:10 31 Dec | from cl-2.router gen 1 | cl-1: eight new RiskMandate tasks (rm-134 to rm-141) and five new Skills tasks; third sealed note read. b.maestro: suggested an order to both conductors.
 - 08:14 31 Dec | from cl-2.skills.conductor gen 1 | sk-20 and sk-10 handed in; next sk-21; a private note for cl-1, sent sealed.
 - 08:21 31 Dec | from cl-2.rm.conductor gen 1 | rm-134, rm-135, rm-139 and rm-136 handed in (PRs 142 to 145), now on rm-140; found that store.sgit.ai still offers the retired 10 pound pack with a payment link. b.maestro: checked by reading; told Dinis and cl-1.
+- 08:27 31 Dec | from cl-2.skills.conductor gen 1 | all five new tasks handed in (Issues__Skills PRs 22 to 26); from sk-9: proposes to hold the newcomers' page until a skill needs no terminal, key or token. b.maestro: agrees; told Dinis; the choice is cl-1.skills.conductor's.
