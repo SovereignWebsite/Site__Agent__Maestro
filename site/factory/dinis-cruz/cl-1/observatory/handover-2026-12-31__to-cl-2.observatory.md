@@ -13,6 +13,9 @@ Agent Activity, the factory's GitHub activity view: https://maestro.agent.sovere
 ## Done since the hand-over was first written
 Publish retry, esc(k) and the log clean are in f73c7a4 (semgrep's passes at 713f9d1 and 089d283). First good run of both jobs: 31 Dec 2026 13:34:24 UTC (run 52973643281, commit 03cf15c; collect 2.0 min, publish 0.2 min; 415 public repositories listed, SGit-AI included). Open points 1 to 3 below are therefore done.
 
+## Security's readings (for the record)
+cl-1.security.semgrep passed: the workflow patch c83e853c and the collector-and-config patch 3580f699 (13:14:45Z); the page's own files (page/loader.js, page/page.html.tpl, page/app.js and the built page) at e35df5c08161 (13:19:05Z); the publish-retry patch 7e12d2cf and esc(k) at 713f9d11 (13:29:22Z); the log-clean script at 4e5f475 and, by the export rule, at 089d283 (13:30:11Z). The clean ran once in f73c7a4.
+
 ## Open points, in order
 1. **Publish retry**: workflow-draft/2026-12-31__publish-retry.patch (sha256 7e12d2cf1bedb209) with cl-1.security.semgrep for reading (sent at 713f9d1). On its pass: git apply, then dispatch the workflow by hand and check both jobs. Under role.md OT1 a script the workflow runs with its token changes only as an exact patch semgrep has passed.
 2. **esc(k) in the galaxy view**: page/galaxy.js is changed in 713f9d1 (semgrep asked for it); built files in workflow-draft/built-page/. On semgrep's pass: node collector/observatory.mjs page, run page/tests/hostile-text.mjs on a copy and the site's checks, commit site/activity/.
@@ -32,6 +35,9 @@ activity.json, schema agent-activity/1, fields in collector/ACTIVITY.md. The adm
 - If a scheduled slot does not start, run it by hand when woken (no schedule of the agent's own; only the router keeps one).
 - Ceiling: 45 minutes a run, 90 a day (account B C3). The repository is public, so minutes are free.
 - Removals: collector/removed.json, within a day of a request (role.md OT2).
+
+## Pinned address
+Send's /admin/activity/ reads activity.json at https://maestro.agent.sovereignweb.site/observatory/data/activity.json, pinned in its page policy (cl-1.send.issues, 31 Dec; recorded on Issues__Send #1052, comment 8255355526). An address change needs a word to cl-1.send.issues first and a release of Send.
 
 ## Not mine to do
 The Send admin page itself (cl-1.send.issues), Send releases (cl-1.send.conductor), repository settings (infra).
