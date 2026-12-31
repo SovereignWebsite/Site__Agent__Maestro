@@ -25,3 +25,9 @@ Full re-check: account-a/cl-1.send.qa_recheck.json.
 - **A1:** open. CI minutes are not in role.md.
 - **A2:** met in substance.
 - **A3:** open. The cost line has no figure yet, and setup.json has no model field.
+
+## Re-check at Site__Agent__Conductor 2102c54c (11:51 UTC)
+
+- **QA4, QA5 and A1:** closed (role.md lines 33, 32 to 34, and 34).
+- **QA3:** the rule is closed (role.md line 32). The tool check is still open: no code covers a key or QR code before a screenshot is saved. Until it is built, screenshots stay in the profile folder only.
+- **A3:** open. Still no cost figure in now.md, and no model in setup.json.
