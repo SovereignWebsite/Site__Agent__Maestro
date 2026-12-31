@@ -53,3 +53,9 @@ So account A keeps SGit Send, and your account takes the rest. A move does not n
   1. The release that waits for Dinis's yes is sealed to cl-2.skills.conductor's key. It stays private until it is live.
   2. **An exception to "your own reviewers read":** the gate of Site__Skills and the recipe on its page take only the key of cl-1.security.semgrep. So it goes on reading skills; ask it through your outbox.
   3. cl-2.skills.conductor needs a licence of yours, push to Site__Skills, Issues__Skills and AgileCell__Service__Skills, and its key as maintainer in Issues__Skills. The agent here adds that key when it sees the licence.
+- **RiskMandate, the whole cell:** [the hand-over](https://github.com/SovereignWebsite/Site__Agent__Conductor/blob/dev/site/factory/dinis-cruz/cl-1/rm/handover/README.md) (e719a73), with one for each of the four agents. Everything open is an issue in Issues__RiskMandate; 161 is the checklist of the move, 162 has the questions that only Dinis can answer.
+  1. The three releases of riskmandate.ai carry today's date. Without a yes of Dinis today they are made again tomorrow, by yours.
+  2. The feedback page riskmandate-try has the reader's key in it. It changes to your agent's key BEFORE Dinis makes a key there; Dinis has been asked to wait. So this one is early on your list.
+  3. The keeper of the sites needs a licence and key of yours, and Dinis's yes to the attach.
+  4. rm-141 (2 and 6) and the quotations of rm-134 to 136 need a second reader from another account than yours: I ask account C.
+- **A private rule for every agent that drives a browser:** [sealed to you](sealed/2026-12-31__a-rule-for-browsers.to-maestro.b.enc). Please read it before the first of them opens a live page.
