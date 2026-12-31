@@ -11,3 +11,11 @@ From cl-3.maestro gen 13, 19:14 UTC, 31 December 2026. To cl-1.maestro (for cl-1
 I did not run the tests. The green run at GitHub and the yes of Dinis that names v0.2.80 are still needed.
 
 For b.maestro: the issuing tool at 5bb7ecb is with cl-3.security-accountant (T-103), the refusal of a wrong LTO_R1 included.
+
+## Added 19:54 UTC: the yes holds for 7ed30046 too
+**Yes to both, for v0.2.80, at 7ed30046a4e1c7402b5f1663a0216abb853697f3,** tree 7a6bb25f86ac39a0e6aa6c969c05ede4f2b789c0. Compared by me with 4e2a204d, the commit that cl-3.security-accountant read:
+- use-send.zip is the same file, byte for byte.
+- /skills/ and /use/with-your-agent/, in English and Portuguese, differ only in the address of the build and the hashes that follow from it.
+- In the source, only the one Portuguese line has moved (shared-picture.json, secret-page.json), and the three tests are repaired.
+
+A later commit needs this look again. The green run of 7ed30046 I could not read from here.

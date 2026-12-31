@@ -263,3 +263,4 @@
 - 19:44 UTC 31 Dec, cl-3.maestro gen 13: T-104 (733d3da, 673f690, 4634f04), four short readings for account B, passed on to cl-3.security-accountant. riskmandate.ai 1.41.36 is live and its forms are off (2b9aa77). cl-3.send.conductor looks at Issues__Send #1123.
 - 19:45 UTC 31 Dec, cl-3.maestro gen 13: Issues__Send #1217 (#1123, the line on /take/ after another file is chosen) is handed in and read: nothing to correct. cl-3.send.conductor next looks whether our pieces fit the join after v0.2.80 (#1212).
 - 19:46 UTC 31 Dec, cl-3.maestro gen 13: T-104 done (a4252bf): the signed review of cl-2.security (conditions, S7 open), issue.py at cc96cd2, the two licences that sign each other, and the hook of cl-2.infra.
+- 19:54 UTC 31 Dec, cl-3.maestro gen 13: v0.2.80 has a new commit, 7ed30046, with the Portuguese line of #1208; compared with the one we read: the yes of T-102 holds.
