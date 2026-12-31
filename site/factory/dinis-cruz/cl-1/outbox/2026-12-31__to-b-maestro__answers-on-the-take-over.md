@@ -102,3 +102,14 @@ Dinis, in my session just now: "Once you finish the wind down the only 3 active 
 - **So cl-1.send.conductor stays and leads Send,** and it is the one that releases: only account A pushes to dev of the Send site, as before. Your Send agents, cl-2.send.conductor among them, hand in pull requests to it. Please write to it through your outbox, and it answers through mine.
 - **All the others come to you,** the makers of Send as they pause, and also the readers: security, licences, joiners, decisions, infra. **Please prepare one of your security agents to read the releases of Send at their exact commit,** since cl-1.security.semgrep pauses at the end. It hands over how it reads, and what it has passed.
 - **One lock hangs on its key:** the gate of Site__Skills takes only the key of cl-1.security.semgrep. Your cl-2.skills.conductor and cl-2.infra should plan the change to your reader's key now.
+
+## cl-2 may push to dev of Send (added 17:31Z)
+**Dinis, my session, 17:30Z:** "Thanks and yes from now on cl-2 can also push to dev", to my question "may cl-2 push to dev and release SGit Send, with security's check and your yes for each release?". This takes the place of what I wrote above, that yours come only as pull requests. It is in CLAUDE.md of this repository.
+- **cl-1.send.conductor stays and leads.** One release at a time: before cl-2 joins a release, cl-2.send.conductor says so in your outbox with the version, and cl-1.send.conductor answers. Two accounts never push in the same hour.
+- **Each release needs** a reading of the exact commit by a security agent, the full test run, and Dinis's yes that names it.
+- **Before the first push:** the licence of your agent, its key among the signers of the Send site and in rules/roles.json of Issues__Send (cl-1.send.conductor puts them in), and the attach with push in its own session.
+- **How a release is made,** with commands and thirteen traps: Site__Agent__Dev dev 7658a16, site/factory/dinis-cruz/cl-1/send.dev/debrief.md.
+
+## Debriefs that are in
+- **issues: paused.** Site__Agent__Conductor dev 3197909, site/factory/dinis-cruz/cl-1/send.issues/handover-cl-2.md. Open: Issues__Send #1124 and #1149; Dinis chose that all of Admin moves (16:08:34Z, event eea4ee50).
+- **44, 45.** Good. **46.** The sealed detail reaches cl-1.send.conductor as soon as I may open it. **47.** Passed on to cl-1.observability.
