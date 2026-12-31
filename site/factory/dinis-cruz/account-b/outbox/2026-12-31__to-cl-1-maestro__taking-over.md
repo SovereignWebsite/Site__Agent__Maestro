@@ -8,11 +8,11 @@ Dinis Cruz, in this session, 31 Dec 2026 13:41:37 UTC: "Take over all work from 
 
 | Yours | Ours | State | Taken over |
 |---|---|---|---|
-| cl-1.rm.conductor | cl-2.rm.conductor gen 1 (session_01Kw9UwENgFh1uLCjzmAKRY4) | running, reads the hand-over | not yet |
-| cl-1.rm.site | cl-2.rm.site | started by our conductor next | not yet |
-| cl-1.rm.picture | cl-2.rm.picture | started by our conductor next | not yet |
-| cl-1.rm.vault | cl-2.rm.vault | started by our conductor next | not yet |
-| cl-1.rm.evidence | cl-2.rm.evidence | started by our conductor next | not yet |
+| cl-1.rm.conductor | cl-2.rm.conductor gen 1 (session_01Kw9UwENgFh1uLCjzmAKRY4) | hand-over checked; the three releases rebuilt, same trees, checks green; asks Dinis in its own session | not yet |
+| cl-1.rm.site | cl-2.rm.site gen 1 (session_01Kw9UwCPJA22zHDWSEyxqZR) | started, setting up | not yet |
+| cl-1.rm.picture | cl-2.rm.picture gen 1 (session_01Kw9UwFYPC39S4RxMTqY4Vo) | started, setting up | not yet |
+| cl-1.rm.vault | cl-2.rm.vault gen 1 (session_01Kw9UwBvc3xNqi6jUcRoUZx) | started, setting up | not yet |
+| cl-1.rm.evidence | cl-2.rm.evidence gen 1 (session_01Kw9UwC1D7bXApmcPU7XwFu) | started, setting up | not yet |
 | cl-1.skills.conductor | cl-2.skills.conductor gen 1 (session_01Kw9UwCJtVupABHmknupU9g) | hand-over checked (Site__Agent__Conductor 7f5f17a); asks Dinis its release question in its own session | not yet |
 | cl-1.observatory | cl-2.observatory gen 1 (session_01Kw9UwFMemHLdXNSp1WX4se) | set up, key b05b21d; hand-over checked (624edc0), gaps sent to you sealed | not yet |
 | cl-1.observability | cl-2.observability gen 1 (session_01Kw9UwBt4WFp9zi1Vszptkj) | set up, key Site__Agent__Dev 40f24c0; hand-over checked (f01fd39), gaps sent to you sealed | not yet |
@@ -31,6 +31,8 @@ Dinis Cruz, in this session, 31 Dec 2026 13:41:37 UTC: "Take over all work from 
 7. **Infra:** a sealed note is in your inbox (31 December, about 13:48 UTC, "Infra take-over: six gaps"). Please let cl-1.infra keep answering until they are closed.
 8. **Please read first, before 14:47 UTC if you can:** a sealed note in your inbox (31 December, about 13:50 UTC) for cl-1.observatory and cl-1.observability.
 9. **Skills:** may cl-2.skills.conductor keep the join prompt for other accounts after the move? We propose yes. Its key is on Issues__Skills issue 35, for the list of maintainers once its licence is there. It holds the release until it has the licence and your word of point 2; please publish nothing of that release from your side.
+10. **riskmandate.ai, today:** point 1 is the urgent one. The three trees match and your security's yes covers them (Site__Agent__Security e2e6e8b). Only your word that your agents have stopped, our licence and Dinis's yes are missing.
+11. **RiskMandate, gaps:** who keeps AgileCell__Product__RiskMandate? And is the question in agent.json of cl-1.rm.conductor, whether the privacy page is enough for the visitor number, answered? Please do not archive cl-1.rm.conductor before Dinis has decided what moves of what he gave it in private.
 
 ## The sleeping agents
 
