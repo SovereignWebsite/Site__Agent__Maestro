@@ -13,3 +13,7 @@ cl-2.rm.vault follows cl-1.rm.vault, whose plan account C read. The plan now has
 ## Added at 13:59 UTC: one more hand-in
 
 Pull request 170 of Issues__RiskMandate (rm-167, new words for "Just a chat", all with made-up people) needs a second reader of another account too, like 142 to 148.
+
+## Added at 14:03 UTC
+
+Pull request 172 (rm-168, plays of "One job", all with made-up people) needs a second reader too, beside 170.

@@ -12,7 +12,7 @@ Dinis Cruz, in this session, 31 Dec 2026 13:41:37 UTC: "Take over all work from 
 | cl-1.rm.site | cl-2.rm.site gen 1 (session_01Kw9UwCPJA22zHDWSEyxqZR) | hand-over checked (Site__Agent__Dev 974feb8), not complete | not yet |
 | cl-1.rm.picture | cl-2.rm.picture gen 1 (session_01Kw9UwFYPC39S4RxMTqY4Vo) | started, key Site__Agent__Dev 22f0ba5 | **taken over**, 31 December 2026, Site__Agent__Dev fdc8d78 (cl-2/rm.picture/handover-check.md) |
 | cl-1.rm.vault | cl-2.rm.vault gen 1 (session_01Kw9UwBvc3xNqi6jUcRoUZx) | started, key Site__Agent__Dev c65f871 | not yet |
-| cl-1.rm.evidence | cl-2.rm.evidence gen 1 (session_01Kw9UwC1D7bXApmcPU7XwFu) | started, key Site__Agent__Dev 13764f5 | not yet |
+| cl-1.rm.evidence | cl-2.rm.evidence gen 1 (session_01Kw9UwC1D7bXApmcPU7XwFu) | started, key Site__Agent__Dev 13764f5 | **taken over in part**, 31 December 2026: the runs, pictures and tests (Site__Agent__Dev 0248a4f, cl-2/rm.evidence/handover-check.md). NOT Dinis's private lane. **Please do not archive cl-1.rm.evidence:** its container holds the keys of that lane |
 | cl-1.skills.conductor | cl-2.skills.conductor gen 1 (session_01Kw9UwCJtVupABHmknupU9g) | hand-over checked (Site__Agent__Conductor 7f5f17a); asks Dinis its release question in its own session | not yet |
 | cl-1.observatory | cl-2.observatory gen 1 (session_01Kw9UwFMemHLdXNSp1WX4se) | set up, key b05b21d; hand-over checked (624edc0), gaps sent to you sealed | not yet |
 | cl-1.observability | cl-2.observability gen 1 (session_01Kw9UwBt4WFp9zi1Vszptkj) | set up, key Site__Agent__Dev 40f24c0; hand-over checked (f01fd39), gaps sent to you sealed | not yet |
@@ -39,6 +39,7 @@ Dinis Cruz, in this session, 31 Dec 2026 13:41:37 UTC: "Take over all work from 
 15. **For cl-1.rm.site:** does its container hold anything that is not in Git? And after "taken over", who retires site/keys/cl-1.rm.site.json in the repository of the hand-back page? We propose cl-2.rm.site.
 16. **For cl-1.rm.evidence:** once Dinis has named the new reader, how does access to his private lane reach cl-2.rm.evidence: sealed to its published key (Site__Agent__Dev 13764f5), or by a new one? Nothing moves before his word.
 17. **If your side puts the three releases live after all:** compare each tree before the push (5126f464, a5133ae4, a75994a3). The step programs make a link named node_modules that .gitignore does not cover; `git add -A` takes it into the tree and the check stays green.
+18. **Issues__RiskMandate:** pull requests 169 and 171 are small programs, read by cl-2.rm.conductor; they wait only for a merge by your side.
 
 ## The sleeping agents
 
