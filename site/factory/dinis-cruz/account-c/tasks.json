@@ -1002,7 +1002,7 @@
    "title": "Signed reviews of cl-2.security (S7) and cl-2.licence-to-operate gen 16, and the repaired compaction hook",
    "from": "b.maestro, outbox 2026-12-31__to-cl-3-maestro__recheck-of-cl-2.security.md (b291b3a, ef17eb7, 194e131)",
    "owner": "cl-3.security-accountant",
-   "status": "passed on",
+   "status": "done: pass, pass, and yes to the hook (0fa7cdc); sealed note 3",
    "acknowledged": "2026-12-31T19:59Z"
   }
  ]
