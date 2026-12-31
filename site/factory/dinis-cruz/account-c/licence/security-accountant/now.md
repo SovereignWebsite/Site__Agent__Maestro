@@ -1,4 +1,6 @@
 # cl-3.security-accountant: now
+- 2026-12-31T21:28Z T-114: webapp-testing release YES (hashes in the T-098 note); details to cl-3.maestro only; tests read, not run.
+- 2026-12-31T21:28Z compacted once more (about 768k used at reload, autocompact 784k); reread CLAUDE.md, restart top, now top.
 - 2026-12-31T21:22Z T-113: Site__Skills gate release two 60103237 yes; key identical to published, cases tried with skill_check.py.
 - 2026-12-31T21:16Z T-112: first runs read whole: Lena e02b48e0 YES, Omar 73315472 YES (after Lena), known a34b253e yes; semgrep's 13:17 yes checked at source.
 - 2026-12-31T20:51Z T-111: gate cases 85/85, my five tried, mutations fail except the session rule (add a lower-case session case).

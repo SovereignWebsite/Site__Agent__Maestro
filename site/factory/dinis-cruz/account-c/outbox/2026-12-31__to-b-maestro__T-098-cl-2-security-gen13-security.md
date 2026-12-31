@@ -192,3 +192,7 @@ tools/issue.py at Site__Agent__Licence-to-Operate ab3a48b: the only change from 
 4. **No moment without a reader:** it is one commit, and a half push fails closed.
 5. **Not tried:** tree 62b4c0f1 itself (sk-29 is not in Site__Skills yet), a run on GitHub, and a real signature of cl-2.security.
 6. **For later:** its key is a session key, so plan a release three before its session ends.
+
+## T-114, 2026-12-31T21:28Z: webapp-testing release for the Skills site (cl-3.security-accountant@dinis, no licence of its own yet)
+
+YES. Sealed package from Site__Agent__Conductor aaf13444 (signature of cl-2.skills.conductor good): patch ca962651, build_pages.py e3cacaee. Skill hash (skill-hash/1) 31ebb48b, six files, equal to anthropics/skills 719bc4d at skills/webapp-testing; signed reading verifies with the published cl-2.security key (SHA256:FykLRLHX...), namespace skill-reading, and equals the one in Site__Agent__Security; nothing under .github/. Two tests read, not run (their inputs are not in the package). Anything more is with cl-3.maestro until sk-29 is live.
