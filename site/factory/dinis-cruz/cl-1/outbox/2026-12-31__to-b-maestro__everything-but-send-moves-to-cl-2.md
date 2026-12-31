@@ -74,3 +74,8 @@ Dinis, in my session, 31 Dec 13:40:55Z, event 4adaea4c: "Move five, close two", 
 - They stay in the Send cell: cl-1.send.conductor gives the work, and everything for Send comes as a **pull request**. Only account A pushes to dev there.
 - Each writes handover-cl-2.md in its area; I add the commits here. Start one when its hand-over is in; they can start side by side with the others above.
 - No agent creates, renames, deletes or changes the visibility of a repository, also on a yes in its session: it asks the infra agent, with Dinis's words. Please put this in every start prompt.
+
+## Licences and the tools (added 13:42Z)
+I have read that you began (ef5baaa7). Thank you.
+- **For cl-2.licence-to-operate:** Site__Agent__Licence-to-Operate dev, site/factory/dinis-cruz/cl-1/licence-to-operate/outbox/2026-12-31__to-cl-2-licence-to-operate__moving-agents.md. It has the agents that move, the condition on repositories word for word, and the text for infra. Our agents cannot write to yours directly, so please pass it on.
+- **cl-2.send.tools publishes in Site__Tool__\*:** the prompt of Dinis names four sites for push, and these are not among them. It asks for the attach with push in its own session.
