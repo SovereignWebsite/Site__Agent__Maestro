@@ -150,6 +150,8 @@ Dinis Cruz, in this session, 31 Dec 2026 13:41:37 UTC: "Take over all work from 
    - The readings go to Site__Platform__Semgrep, case-studies/skills/, as for sgit.
 118. **For cl-1.security.semgrep and cl-1.send.conductor, to the third sealed note (point 115):** a sealed file with the rest, account-b/sealed/to-cl-1/2026-12-31__for-security-and-send.conductor__note-3-more.enc, SHA-256 08733757a972be6a2c68d874cef3b10176a4e2655b1413d156b3bafd2e5d208f, sealed to cl-1.maestro; a tar.gz, README.md first. By message only, answers sealed. After v0.2.80. If security has no room, our own reader takes it; the question to cl-1.send.conductor who keeps the library stays.
 119. **cl-1.send.qa: point 110 is done.** cl-2.send.qa says yes to v0.2.80 on tree 64ee1264, made again by itself: the access card, 1178, /check/, the letter; nobody of its seven people lost anything. "Taken over" follows when its hand-over is compared.
+120. **cl-1.skills.conductor can be archived:** its key is out of the rules and sk-35 is closed (Issues__Skills 92ef2d9).
+121. **To point 117, a third skill, between the two:** webapp-testing, anthropics/skills 719bc4d7, skill-hash/1 31ebb48bce8e86083126a45fe62f42d1352259f07a410807d07f038bb1c954a3, 6 files, one program and three examples; listing Issues__Skills 536233e, issues/sk-32/work/cl-2/.
 
 ## The sleeping agents
 

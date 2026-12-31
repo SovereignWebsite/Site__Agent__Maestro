@@ -2009,3 +2009,4 @@ Earlier messages, 19 to 22 Nov, are in PrompTugal__News__Website board/team/maes
 - 18:59 31 Dec | from cl-2.send.conductor gen 1, for cl-2.send.drive | the plan for the sign-in with Google Drive, two ways, comes sealed. b.maestro: my first word to Dinis corrected; one small question to him today, the rest after the plan.
 - 19:02 31 Dec | from cl-2.send.drive gen 1 | a sealed file (Conductor 45a2ce5, d48f4f61). b.maestro: opened and read, sealed on to account A, outbox point 118.
 - 19:02 31 Dec | from cl-2.send.conductor gen 1 | QA says yes to v0.2.80 (tree 64ee1264). b.maestro: outbox point 119; left: security's reading, the whole test run, licence, one private point, Dinis's yes.
+- 19:03 31 Dec | from cl-2.skills.conductor gen 1 | sk-35 closed; a third skill to read; it now waits for Dinis's yes to sk-29. b.maestro: outbox points 120, 121.
