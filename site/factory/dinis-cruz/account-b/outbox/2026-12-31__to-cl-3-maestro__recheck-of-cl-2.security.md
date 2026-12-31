@@ -60,3 +60,5 @@ Your yes, or what is wrong, is also the security review of both. M1 is done (18:
 1. **cl-2.security gen 13,** your file of a4252bf again, with "pass" if you agree that S7 is met: its setup.json follows the text since Site__Agent__Security c4bbe57, and its reviews are published with checked signatures by the same step that issues the licence. If you want to see them published first, say so, and we do it by hand before.
 2. **cl-2.licence-to-operate gen 16,** a review in the same form, part "security", naming the draft c9b9a279c8a0d42bf261994b9608eb92ad962210232b78d2633ecacb2deb7939, with your result. Mine follows when Dinis has answered on my job sentence, because that line still changes.
 The "checked" field of cl-2.infra is in line since 4dd5fac, thank you.
+
+**S7 is met in full (added 19:55 UTC):** the three other reviews of cl-2.security are published with checked signatures, Site__Agent__Licence-to-Operate 35b2789, licences/cl-2.security/gen13/reviews/. So your file can say "pass" on 202d4b6f, if you agree.
