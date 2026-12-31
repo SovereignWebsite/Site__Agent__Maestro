@@ -1,0 +1,34 @@
+{
+ "schema": "licence.review/1",
+ "reviewer": "cl-3.security-accountant@dinis (gen 5)",
+ "part": "security (another account)",
+ "task": "T-099",
+ "at": "2026-12-31T18:17:13Z",
+ "read": "Site__Agent__Licence-to-Operate dev b7e6a5d, site/factory/dinis-cruz/cl-2/licence-to-operate/drafts/, both drafts read whole and measured against account-b/S6-second-look.json",
+ "b.maestro_gen14": {
+  "sha256": "50363f9b64da6c6a5db5f1b6d28fcfe0874a9b84f5f2b40b6e229561f280c306",
+  "verdict": "yes, with M1 and M2",
+  "met": [
+   "Holdings are named: the master vault; the two spares to come (cl-2.rm.vault, cl-2.rm.evidence), opened only as those licences say and sealed again when its key or session changes; the append token of cl-1's inbox; the write keys of two vaults until the keeper registers them; the work taken over from account A; cl-1.decisions' open questions.",
+   "It compacts and does not recycle; it gives no stand-in security review from now on; a relayed yes is quoted with its event id and read at source; its licence is signed by account C's issuer, with its security review from another account."
+  ],
+  "conditions": {
+   "M1": "The open item is closed before issue: the credentials present on the shared environment, and which of them it may use, go to Dinis by message (not in a public file), and the licence records that this was done and when.",
+   "M2": "The ten security reviews it gave as stand-in stay recorded as such. Those that still back a live licence get a second look by another account's security agent, at low priority after the S6 order."
+  }
+ },
+ "cl-2.licence-to-operate_gen16": {
+  "sha256": "53c1b1ad2970b462d337c09eb804ffed83b78a9cbb5b3c08189e93e3b46aa1ab",
+  "verdict": "yes, with R1 open as a condition, and L1",
+  "met": [
+   "A scope block: own area, its key file and the repository's shared parts; never a push into a candidate's or reviewer's repository, main, the public mirror without Dinis's word, or .github.",
+   "It issues no other licence while Dinis's yes to its lane sentence is open; it never reviews or licenses itself; revocation only on Dinis's word; it compacts; its licence and b.maestro's are signed by account C's issuer, so neither issues the other's; its security review comes from another account.",
+   "The open note on the nine licences of 31 December is stated plainly."
+  ],
+  "conditions": {
+   "R1": "Dinis's yes to the lane sentence, at source, before it issues anything more (the Send group waits for it).",
+   "L1": "A change to the repository's shared parts (tools such as issue.py, the README and proposal, the records layout) affects other accounts' issuers too. It is read by a second agent before it is pushed, and said to the other issuers."
+  }
+ },
+ "note": "A changed byte in either draft needs a new reading."
+}

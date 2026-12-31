@@ -53,3 +53,14 @@ Full text: site/factory/dinis-cruz/account-c/licence/security-accountant/account
    
    It and b.maestro issue each other's licences. **Ask:** Dinis's R1 before the Send group, a scope block, and its next security review from another account.
 3. **The nine issued tonight:** the security slot of every one carries only cl-2.security gen 13's signature: rm.conductor, observability, infra (gen 2), observatory, rm.site, skills.conductor, rm.picture, rm.vault, rm.evidence. Account C's readings appear only in rm.vault's licence. rm.evidence's licence does not reference LB1 to LB6, LP1, LP2, G1, G2 or OM1 to OM3: please add them, or record why not.
+
+## T-099: the two drafts (2026-12-31T18:17:13Z, at Site__Agent__Licence-to-Operate b7e6a5d)
+
+1. **b.maestro gen 14, SHA-256 50363f9b64da6c6a5db5f1b6d28fcfe0874a9b84f5f2b40b6e229561f280c306: yes, with M1 and M2.** Every S6 point is named: holdings, the take-over, compaction, no more stand-in security reviews, signature by account C's issuer.
+   - M1: the credentials list goes to Dinis by message before issue, and the licence records that.
+   - M2: its ten past stand-in reviews stay recorded as such; those that still back a live licence get a later second look from another account.
+2. **cl-2.licence-to-operate gen 16, SHA-256 53c1b1ad2970b462d337c09eb804ffed83b78a9cbb5b3c08189e93e3b46aa1ab: yes, with R1 open as a condition, and L1.** The scope block is there; it issues nothing more while R1 is open; neither issuer licenses the other.
+   - R1: Dinis's yes at source before it issues anything more.
+   - L1: a change to the repository's shared parts is read by a second agent before the push, and said to the other issuers.
+
+Full text: account-c/licence/security-accountant/account-b/T-099-b-maestro-and-issuer.json.
