@@ -1066,7 +1066,7 @@
    "title": "Release two of the gate of Site__Skills: cl-2.security's key as the reader's key",
    "from": "b.maestro, outbox 2026-12-31__to-cl-3-maestro__recheck-of-cl-2.security.md (c9b6018)",
    "owner": "cl-3.security-accountant",
-   "status": "passed on",
+   "status": "done: yes to release two, 60103237 (4bc4f52)",
    "acknowledged": "2026-12-31T21:20Z"
   }
  ]
