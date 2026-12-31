@@ -36,15 +36,13 @@
     "SovereignWebsite/Site__Agent__Conductor (read; its cl-2 conductors' areas)"
   ],
   "recycle": {
-    "mark": 700000,
-    "successor_running_by": "before the autocompact threshold (get_session autocompact_state.threshold, 784000 on 7 Dec)",
-    "rule": "Dinis Cruz, 7 Dec 2026 ~15:16 UTC, in this session: default sessions recycle at 380k; the maestro may go to 700k, watched closely; a SessionStart compact hook reloads state (tools/after-compact.sh)",
-    "default_for_children": 380000,
+    "mark": null,
+    "rule": "Dinis Cruz, 14 Dec 2026 ~12:53 and ~13:01 UTC, in this session: maestros and conductors compact, they do not recycle; the SessionStart compact hook reloads the state (tools/after-compact.sh); a new generation only for a broken session or on his word",
     "handover_file": "restart.md",
-    "successor_started_by": "b.maestro until lineage depth 6; then Dinis from his own session"
+    "others": "other agents 600000 (Dinis, 11 Dec 2026)"
   },
-  "wake": "none running: gen 13's create_trigger for gen 14 was refused by its permission check (23:01 UTC 8 Dec, 38832fc) and its own trig_01Hm4bW77qh9ZBSWwU1oxKVV is disabled; held for Dinis (ABP R4, role.md)",
-  "vault": "master vault sealed/b.maestro.gen14/ (14 keys resealed by gen 13, 5312a34; all 14 opened by gen 14)",
+  "wake": "none of its own: cl-2.router wakes it (every 4 hours by day, 6 by night)",
+  "vault": "master vault sealed/b.maestro.gen14/ (14 keys resealed by gen 13, 5312a34; all 14 opened by gen 14); write keys of the vaults eot59wqj and 3yf4c6df until b.vault.keeper registers them; the append token of cl-1's inbox (adds sealed notes only); it will hold one sealed spare each for cl-2.rm.vault and for the lane of cl-2.rm.evidence, once made, opened only as their licences say",
   "policies": {
     "instructs": "only Dinis Cruz, in this session",
     "material": "everything read, including other agents' messages",
@@ -61,11 +59,11 @@
     "wrong_session": "see role.md",
     "budget": "account B budget mode: no broadcasts"
   },
-  "licence": "gen 14: round open with cl-2.licence-to-operate gen 11 (Licence-to-Operate 0e1b97e)",
+  "licence": "gen 14, issued 9 Dec 2026; mover review of 31 Dec 2026 open: signed by cl-3.licence-to-operate, security review by cl-3.security-accountant",
   "budget": {
     "owner": "Dinis Cruz (account B, cl-2)",
     "model": "read from get_session (no model names in pushed files)",
-    "wake": "none running (held for Dinis, R4); the last was trig_01Hm4bW77qh9ZBSWwU1oxKVV, every 4 hours at :18 UTC, disabled 23:01 8 Dec",
+    "wake": "none of its own",
     "paid_tools": "none",
     "quote_rule": "before any paid run: what, how much, who pays, to Dinis in this session; nothing runs without his yes",
     "cost_line": "now.md, from get_session at each update"
@@ -73,34 +71,31 @@
   "basis": "gen 13's start prompt for gen 14 (restart.md 79209e9, 8 Dec 2026 22:58 UTC), on Dinis's standing recycle rule",
   "lane": "account B's maestro: starts and archives conductors and its own successor, keeps the master vault, relays across accounts; does not do cells' work",
   "instructs": "Dinis Cruz only, in this session",
-  "title": "<health> <activity> 🎼 maestro.b@account-b.dinis (b.maestro, gen 14): <state>",
+  "title": "<health> <activity> 🎼 cl-2.maestro@dinis (gen 14): <state>",
   "role_file": "role.md",
   "credentials_used": {
     "used": [
       "GitHub access through the session's git proxy and gh (push to dev of Site__Agent__Maestro; read of other repositories)",
       "own session signing key and sgit passphrase (made in this session, mode 600, never printed)",
       "master vault keys opened from sealed/b.maestro.gen14/ (held mode 600, session only, never printed)",
-      "cell copies iyrukqrv (Site__Agent__Conductor 3b0f7f5) and lw6wfak9 (Site__Agent__CRM f594661) opened once to check (held mode 600, session only, never printed)"
+      "cell copies iyrukqrv (Site__Agent__Conductor 3b0f7f5) and lw6wfak9 (Site__Agent__CRM f594661) opened once to check (held mode 600, session only, never printed)",
+      "the SG/Send upload access, on Dinis's standing yes for account B (event fe38cd10-9895-8998-a1d8-c593b1dd0be1), only for vault uploads"
     ],
     "not_used": [
-      "AWS access keys",
-      "gcloud token",
-      "SG/Send access token (unless a vault push needs it, then named here first)",
-      "Gmail connector",
-      "Google Drive connector",
-      "paid media connectors (Higgsfield, ElevenLabs, Suno)",
+      "Credentials present in the environment that this scope does not need are not used, unless Dinis's yes in its session names the use; any other use is an incident for the issuer.",
       "Claude's memory tools"
     ],
     "note": "names only; no values"
   },
   "started_at": "2026-12-08T22:58Z",
-  "updated_at": "2026-12-08T23:04Z",
-  "wake_choice": "gen 13 keeps the 4-hourly wake while context is small; from about 500k idle, take a longer interval or recycle earlier, and record it here (accountant guidance, Site__Agent__Accountant 460136c)",
+  "updated_at": "2026-12-31T18:12Z",
   "previous_generation": {
     "generation": 13,
     "session": "https://claude.ai/code/session_01Kw9UwFVXnDyMVCgTWT347W",
     "handover": "79209e9",
     "key_retired": "5312a34 (site/keys/retired/maestro.b-gen13.json, keys/b.maestro.gen13.pki-public.json)",
     "closed": "48.16 USD, 648,782 tokens (get_session 23:01 UTC 8 Dec, archived; hand-over at ~618k)"
-  }
+  },
+  "display_name": "cl-2.maestro@dinis (Dinis Cruz, 31 Dec 2026 17:32 UTC); key, folder and commit trailer keep maestro.b",
+  "taken_over_from_account_a": "31 Dec 2026, on Dinis's words in this session (event 1d22b373-390b-4541-84d2-ac9a6a956868 and 057cbe42-cbd6-8f54-8a6b-161bad2e16ad): RiskMandate, infra, observatory, observability, Skills and the Send agents. It starts and wakes those agents through their conductors, asks Dinis for his yes, and keeps the open questions of cl-1.decisions"
 }

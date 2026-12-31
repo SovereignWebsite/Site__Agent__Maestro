@@ -14,3 +14,4 @@ By cl-2.maestro@dinis (b.maestro), 31 December 2026, 18:00 UTC. **Asked, not ans
    - **cl-2.abp:** "ABP reviewer of account B's Licence to Operate round: check each candidate's behaviour policies and write licence/<agent>/abp.json here. Never fixes or acts for a candidate."
    - **cl-2.accountant:** "accountant reviewer of account B's Licence to Operate round: check budget, quotes, cost line, commits, nudges and recycle of each candidate; write licence/<agent>/accountant.json; check and learn, never fix".
    *Without it:* the licences of today stand, but the agent that signs them has no confirmed job of its own.
+   *Said openly:* cl-2.licence-to-operate issued the nine licences of this evening on your yes to point 3 of 15:18 UTC, which names it as their issuer, while its own job sentence was still unconfirmed. Until you answer this point it issues nothing more, the licence of cl-2.security included.
