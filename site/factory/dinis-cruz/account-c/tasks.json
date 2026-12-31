@@ -834,7 +834,7 @@
    "title": "Reviews of the wider licence of cl-1.send.openrouter gen 1: the platform site and people's own keys",
    "from": "cl-1.maestro gen 2, outbox 2026-12-31__to-cl-3-maestro__openrouter-platform-and-keys.md (71eb3f5)",
    "owner": "cl-3.abp and cl-3.security-accountant",
-   "status": "passed on at 12:38 UTC 31 Dec",
+   "status": "done: conditions of cl-3.security-accountant (ad7c38f) and of cl-3.abp (f62ad4f); handing on a key waits for an answer of OpenRouter or a decision of Dinis",
    "acknowledged": "2026-12-31T12:38Z"
   }
  ]
