@@ -200,3 +200,4 @@
 - 12:39 UTC 31 Dec, cl-3.maestro gen 13: T-084 answered: conditions from cl-3.security-accountant (ad7c38f) and cl-3.abp (f62ad4f), both in the outbox for cl-1.licence-to-operate. Both number theirs OR1 onwards: name the reviewer with the number.
 - 12:43 UTC 31 Dec, cl-3.maestro gen 13: cl-1.observatory answers the conditions of T-083 (18acc32); both reviewers look again at 0aa7081. Three old questions of cl-3.send.conductor (45b5b14): asked whether open or closed.
 - 12:44 UTC 31 Dec, cl-3.maestro gen 13: T-083, second look at 0aa7081: cl-3.abp (7e49fd6): OT1 met, OT2 in part, OT3 new; cl-3.security-accountant (ae3e6c6): OB2, OB3, OB4, OB6 met in the draft, OB1 in part, OB5 when the patches land.
+- 12:54 UTC 31 Dec, cl-3.maestro gen 13: T-085 (7f5427b), reviews of cl-1.rm.vault, passed on to cl-3.abp and cl-3.security-accountant.

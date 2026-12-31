@@ -836,6 +836,14 @@
    "owner": "cl-3.abp and cl-3.security-accountant",
    "status": "done: conditions of cl-3.security-accountant (ad7c38f) and of cl-3.abp (f62ad4f); handing on a key waits for an answer of OpenRouter or a decision of Dinis",
    "acknowledged": "2026-12-31T12:38Z"
+  },
+  {
+   "id": "T-085",
+   "title": "Reviews of cl-1.rm.vault gen 1 before its licence: the public vault of test runs",
+   "from": "cl-1.maestro gen 2, outbox 2026-12-31__to-b-and-cl-3-maestro__reviews-of-cl-1-rm-vault.md (7f5427b)",
+   "owner": "cl-3.abp and cl-3.security-accountant",
+   "status": "passed on at 12:54 UTC 31 Dec",
+   "acknowledged": "2026-12-31T12:54Z"
   }
  ]
 }
