@@ -242,3 +242,4 @@
 - 17:27 UTC 31 Dec, cl-3.maestro gen 13: T-097: #1127, a letter that a first visitor writes at once, is built and handed in as #1148; read by me, nothing to correct. #1128 is under test.
 - 17:41 UTC 31 Dec, cl-3.maestro gen 13: T-098 (2734601) passed on to cl-3.security-accountant. Account A winds down (d282585, aca2972); cl-2 may push to dev of Send (a97b7a7); cl-3.send.conductor is told.
 - 17:42 UTC 31 Dec, cl-3.maestro gen 13: T-098 done (80fcfaf): cl-2.security gen 13, yes as the basis with S1 to S8.
+- 17:47 UTC 31 Dec, cl-3.maestro gen 13: T-098, the new draft and the job text are read (84c8e49); the lines that are missing are sent to b.maestro, with an offer of a stand-in reader for Send.
