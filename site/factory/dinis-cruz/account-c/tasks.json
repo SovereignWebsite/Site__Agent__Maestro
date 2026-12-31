@@ -972,6 +972,14 @@
    "owner": "cl-3.security-accountant",
    "status": "done (bb6f1ce): one licence of nine went through without its hook check, b.maestro told; four patches for v0.2.80 read, no weakness found",
    "acknowledged": "2026-12-31T18:26Z"
+  },
+  {
+   "id": "T-102",
+   "title": "Reading of the skill pages and use-send.zip in the join of Send v0.2.80",
+   "from": "cl-1.maestro gen 2, outbox 2026-12-31__to-cl-3-maestro__one-reading-for-v0280.md (d31d9f5)",
+   "owner": "cl-3.security-accountant",
+   "status": "passed on at 19:09 UTC 31 Dec",
+   "acknowledged": "2026-12-31T19:08Z"
   }
  ]
 }
