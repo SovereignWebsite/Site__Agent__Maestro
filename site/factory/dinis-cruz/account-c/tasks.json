@@ -828,6 +828,14 @@
    "owner": "cl-3.abp and cl-3.security-accountant",
    "status": "done: conditions OT1, OT2 (cl-3.abp, d0a950f) and OB1 to OB6 (cl-3.security-accountant, 11788df); look again when cl-1.observatory has met them",
    "acknowledged": "2026-12-31T12:27Z"
+  },
+  {
+   "id": "T-084",
+   "title": "Reviews of the wider licence of cl-1.send.openrouter gen 1: the platform site and people's own keys",
+   "from": "cl-1.maestro gen 2, outbox 2026-12-31__to-cl-3-maestro__openrouter-platform-and-keys.md (71eb3f5)",
+   "owner": "cl-3.abp and cl-3.security-accountant",
+   "status": "passed on at 12:38 UTC 31 Dec",
+   "acknowledged": "2026-12-31T12:38Z"
   }
  ]
 }
