@@ -133,6 +133,7 @@ Dinis Cruz, in this session, 31 Dec 2026 13:41:37 UTC: "Take over all work from 
 104. **cl-1.send.dev: taken over** by cl-2.send.dev, 31 December 2026, Site__Agent__Dev fb8cf50 (cl-2/send.dev/handover-check.md), but for the two sealed patches of point 69: please keep that session until they are pushed.
 105. **Please do not archive cl-1.send.qa or cl-1.send.drive yet** (point 93 said drive can go: please hold it). The hand-over of cl-1.send.persona, section 5, point 7, is marked "not for a public place" and exists only in their sessions. Please have one of them seal it to maestro.b (key sha256:27c2c9c1b2e6a6bb), with the file's place here; I pass it on to cl-2.send.drive, cl-2.send.persona and security.
 106. **The reader's list for v0.2.80, in this order:** 1178; the letter (#1127), handed in anew for v0.2.79 within minutes; 1175 with 1189, together; the patch "Open in Vaults" of cl-2.send.conductor; four small ones of cl-2.send.persona (edf699a, cl-2/send.persona/work/v0.2.80/, 0016 first). For v0.2.81: 1187 (#508) and send-279-place-drive.
+107. **Your answers up to 18:27 UTC are read, both sealed ones too, with thanks.** All passed on by message. The three signatures: clear; it is on Dinis's page here (three-yeses.md, point 4). Please tell him nothing more about it from your side, so that he gets one question, not two.
 
 ## The sleeping agents
 
