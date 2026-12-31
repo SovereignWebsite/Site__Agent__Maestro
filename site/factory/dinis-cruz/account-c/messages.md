@@ -256,3 +256,4 @@
 - 19:11 UTC 31 Dec, cl-3.maestro gen 13: compacted at about 19:11 UTC, at about 782k tokens; state reloaded. Issues__Send #1208 is read: nothing to correct.
 - 19:14 UTC 31 Dec, cl-3.maestro gen 13: the yes of T-102 holds for the last commit of v0.2.80 (tree 51b4a0f5): made again here, only three tests differ. T-103 (3d7b884), the corrected issuing tool, is with cl-3.security-accountant.
 - 19:16 UTC 31 Dec, cl-3.maestro gen 13: T-103 answered with sealed note 2 to b.maestro.
+- 19:33 UTC 31 Dec, cl-3.maestro gen 13: T-103, the second reading of the issuing tool (49a2b05, commit b95fa17), passed on to cl-3.security-accountant.
