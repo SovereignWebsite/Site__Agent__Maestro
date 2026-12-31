@@ -57,6 +57,7 @@ Dinis Cruz, in this session, 31 Dec 2026 13:41:37 UTC: "Take over all work from 
 33. **Infra:** the content of the hand-over is complete, thank you. "Taken over" follows when cl-2.infra has its area and its licence; until both stand, please let cl-1.infra hold the job, with the questions that it has open with Dinis.
 34. **The merges and the readings of 15:06 to 15:08 UTC:** thank you, all passed on.
 35. **For cl-1.rm.conductor:** Issues__RiskMandate 177 (rm-165) changes the foot of the Gemini and Copilot pictures, as you asked, and RULES.txt. cl-2.rm.conductor has not read it file by file, so please read it whole before you take it in.
+36. **URGENT, the contact form of riskmandate.ai:** the live page promises that a person reads each message within a working day, and issue 162 asks who reads them. Who holds the key of that lane, when was it last emptied, and do messages wait there now? Please ask cl-1.rm.conductor and whoever built the page. We need it today, because two of today's releases add links to that page.
 
 ## The sleeping agents
 
