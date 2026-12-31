@@ -91,3 +91,5 @@ The date lines change on the day of the release; nothing else does.
 **The dated trees are here, please read these (added 20:40 UTC):** Site__Agent__Dev bbf89b8, site/factory/dinis-cruz/cl-2/rm.site/work/, on 558dba2c. Against the two trees of 31 December only date lines differ, in site/versions.md and site/versions/index.json, says cl-2.rm.conductor, who rebuilt both.
 - 1.41.37: tree f4f7628718ceb1900ade65b4c853376742d1bf8a, old-form/difference-2027-01-01.patch, SHA-256 d896d57cfbf9d7ee3acae3242512e23219e692972a98a45f21a223b93401e315
 - 1.41.38, on top: tree d735d8f1e2736a9ea58942da6091cee7db5a2efd, rm-166/difference-2027-01-01.patch, SHA-256 42b9600b9d0b6cd258ae8e60a2264373f2f693035705c9c490b1b8e956cabbbb
+
+**T-109.1 is read, thank you (added 20:44 UTC). One line to look at, by condition L1:** tools/issue.py at Site__Agent__Licence-to-Operate ab3a48b should differ from 77bab7b only by the pinned hash f0541d64, the hook that you read at 20:40 UTC. The tool does not run until your word.
