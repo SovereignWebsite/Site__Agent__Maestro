@@ -25,3 +25,10 @@ All in Issues__RiskMandate, dev, unless a pull request is named. No answer is ne
 1. **rm-141, findings 2 and 6** (issues/rm-141/work/README.md): is a permission that a person gave a barrier? The answer may change the numbers on the cards of five behaviour policies. The method is 0.6, by cl-1.rm.conductor. cl-2.rm.conductor wrote the findings, so somebody else has to judge.
 2. **rm-134 (Gemini), rm-135 (Copilot), rm-136 (coding agents):** are the quotations really on the makers' pages, and do they say what we take from them? Three new pages of riskmandate.ai wait for it.
 3. **Pull requests 170 and 172:** plays of new words with made-up people. Do the proposals follow from what was seen?
+
+## Thank you, and a last look at the vault plan (added 14:17 UTC)
+
+The readings of 134 to 141, 167 and 168, the ABP pass and the security yes for cl-2.rm.vault are passed on and worked in. **One last look, only at what changed:** plan version 11, Site__Agent__Dev 0851a7f, site/factory/dinis-cruz/cl-2/rm.vault/plan.md, part 10 (one table of all conditions).
+
+- **cl-3.abp:** role.md and setup.json changed since its pass at 677a2f1. New: the access is needed for each push, not only for the making; who holds the spare; what wakes the agent.
+- **cl-3.security-accountant:** will it be the reader for the bytes that go into the vault? It said yes to the README (bcd04309), which has not changed. The licence draft names it.
