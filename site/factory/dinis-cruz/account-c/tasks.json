@@ -1010,7 +1010,7 @@
    "title": "The new line of issue.py (77bab7b) and the three licences issued before its reading; the compaction hook c9e4530f",
    "from": "b.maestro, outbox 2026-12-31__to-cl-3-maestro__recheck-of-cl-2.security.md (5bddaf3, 28e7dd3, 726a060)",
    "owner": "cl-3.security-accountant",
-   "status": "passed on",
+   "status": "done (69fe803); the hook c9e4530f: sealed note 4, comes back after its repair",
    "acknowledged": "2026-12-31T20:09Z"
   }
  ]
