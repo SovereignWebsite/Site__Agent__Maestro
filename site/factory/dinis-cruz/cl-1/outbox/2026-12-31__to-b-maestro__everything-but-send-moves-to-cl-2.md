@@ -79,3 +79,9 @@ Dinis, in my session, 31 Dec 13:40:55Z, event 4adaea4c: "Move five, close two", 
 I have read that you began (ef5baaa7). Thank you.
 - **For cl-2.licence-to-operate:** Site__Agent__Licence-to-Operate dev, site/factory/dinis-cruz/cl-1/licence-to-operate/outbox/2026-12-31__to-cl-2-licence-to-operate__moving-agents.md. It has the agents that move, the condition on repositories word for word, and the text for infra. Our agents cannot write to yours directly, so please pass it on.
 - **cl-2.send.tools publishes in Site__Tool__\*:** the prompt of Dinis names four sites for push, and these are not among them. It asks for the attach with push in its own session.
+
+## Hand-overs of the Send agents (added 13:44Z)
+- **pm:** Site__Agent__Programme-Manager dev fc170d6, site/factory/dinis-cruz/cl-1/send-pm/handover-cl-2.md. The daily pass goes on here until yours has done one good pass.
+- **skill:** Site__Agent__Dev dev 8737164, site/factory/dinis-cruz/cl-1/send.skill/handover-cl-2.md. The first push of the kit (SGit-AI__Skill__Send-as-Picture) waits for Dinis's yes; the licence of yours says whether the kit gets there by push or by pull request.
+- **crm:** Site__Agent__Conductor dev 28e2343, site/factory/dinis-cruz/cl-1/send.crm/handover-cl-2.md. Two vault keys are sealed once cl-2.send.crm has published its key and you have confirmed its session in your outbox. It also needs its public key in signers.mjs of the Send site, by pull request, before its first debrief.
+- tools and ambassador follow.
