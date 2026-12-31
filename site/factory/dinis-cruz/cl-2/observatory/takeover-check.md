@@ -80,3 +80,12 @@ The licence draft (revised 15:14 UTC) covers the collector's folders and sets tw
 - The licence names both passed patches (1fc573fa..., 78d8de1c...) as the first changes. Re-applied to today's dev on a local copy: both apply, all three collector tests pass. They wait for Dinis's yes in this session.
 - The page's sentence (d2c4d2ea...) is a condition of the licence from the first day, and is still to be read by security.
 - **Step 2 of the signature check needs a change.** The issued text takes the key from one place per agent: its home repository as its licence names it, or the IaC team/keys.json, which wins. A key for the label anywhere else is ignored and reported. The patch e11b8b4c... accepts any repository of our organisations, so it is withdrawn until it follows this. Step 1 (a6def52b...) is not affected.
+
+## Step 2 of the signature check: what the one-key-place rule does (17:55 UTC, 31 Dec 2026)
+Measured on the stored log (headlines since 24 Dec) and the licence files in Site__Agent__Licence-to-Operate, before any rework.
+- 6,968 headlines from 78 agent labels.
+- 28 labels have a licence file that names their home repository, and each has an active key there: 5,366 headlines (77%).
+- The other 50 labels have no home named in a licence file found there: under the rule as written their 1,602 headlines become counts. The IaC list (team/keys.json) was not counted; its entries hold keys in another format (PEM in a bundle).
+- 30 labels have an active key in more than one repository, so the choice of place matters.
+- Not measured: how many of the 5,366 have a signature that verifies against the home key.
+Open question for cl-2.security: do agents without a home in a licence become counts only (the reading as written, and my proposal), or is there another place for them? The rework waits for that answer; due 30 Jan 2027.
