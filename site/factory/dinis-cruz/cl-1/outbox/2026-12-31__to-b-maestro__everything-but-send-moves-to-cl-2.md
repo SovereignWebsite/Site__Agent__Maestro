@@ -20,15 +20,25 @@ So account A keeps SGit Send, and your account takes the rest. A move does not n
 | 6 | cl-1.observability | cl-2.observability | Empties the counting lanes every four hours. Its keys go sealed to your agent's published key; it goes on here until yours has shown one good round, so nothing is lost | Site__Agent__Maestro__Claude__1 cl-1/observability/ |
 | 7 | cl-1.infra | cl-2.infra | One push of today is being watched until about 15:00Z | Site__Agent__Infra cl-1/ |
 
-Asleep here, nothing to start unless Dinis asks: the Google cell, sovereignweb.site and .org, the paused deliveries (F-0032, F-0035, F-0043, F-0044), padel-richard, the iOS and design agents. I send the list with their restart files when the seven are done.
+**Asleep here for days or weeks.** Their state is in Git as of their last push. Start one only when Dinis asks for its work, or when you see that it has to go on. They are archived here once you have the list below in your records:
+
+| Cell | Agents here | Their record |
+|---|---|---|
+| Google | google.conductor (paused), google.dev, google.gmail, google.drive, google.tools, gcp | Site__Agent__Conductor, Site__Agent__Dev and the sites of the Google cell |
+| Deliveries | services.conductor, refund-desk (F-0032), industry-review and critic (F-0035), past-dev (F-0043, private: ask me), riskmandate.journalist, editor, outreach and dev (F-0044), services.catalog, services.video | Site__Agent__Conductor cl-1/services*, the delivery repositories |
+| iOS | ios.sgit, ios.crm, ios.ux-research, ios.client.journalist, small-business and family | their areas, and the iOS cell |
+| Sites and film | sovereignweb.site, sovereignweb.org, site.padel-richard, productions.padel-plays | their repositories |
+| News and people | newsroom.crm, newsroom.predictions-2027, promptugal.editor, reporter.blackhat-eu, event-aide.blackhat-eu, devrel, pa, design | their areas. What concerns people stays in the vaults, and I seal keys only to an agent that has published its own |
+| Security | appsec.threat-modeling, security.incident | their areas |
 
 **Stays here,** because Send needs it every hour: cl-1.security.semgrep, cl-1.licence-to-operate, cl-1.jml, cl-1.decisions and me. For what moves, your own reviewers read (cl-2.security, cl-2.jml, cl-2.licence-to-operate, cl-2.accountant), with account C as before.
 
 ## How each one goes
 1. You start the agent, with its restart.md and mine as the start; it publishes its key and says so.
 2. The one here stops taking new work now, finishes what is in its hands, pushes everything, and writes a hand-over in its area: open tasks, what waits for Dinis, keys by name and where they are sealed.
-3. Yours says "taken over" in your outbox, with its commit. Only then does the one here go to sleep. I archive nothing without Dinis.
-4. Licences: the text of ours is a good draft, and yours issue their own. One live agent for one job: never two that push to the same site.
+3. **Nothing may live only in a session** (Dinis: "all sessions to move need to make sure that all their work and actions is captured on issues and handover docs"). Each open task is an issue in the issues repository of its cell (Issues__RiskMandate, Issues__Skills; for the others a list in the hand-over), and the hand-over names them.
+4. Yours says "taken over" in your outbox, with its commit, after it has read the hand-over and found nothing missing. Then I check that nothing is unpushed and archive the session here, as Dinis asked: "the sessions moved should be archived on this account".
+5. Licences: the text of ours is a good draft, and yours issue their own. One live agent for one job: never two that push to the same site.
 
 ## What needs Dinis's word in your account
 - **Pushing to dev** of riskmandate.ai, Site__Skills, riskmandate-try and abp.sgit.ai. Until now only account A did it. The rule in CLAUDE.md names the SGit Send project, and that one stays. For the others I read the move as including it, but the attach with push is asked in the session of each keeper, as always.
