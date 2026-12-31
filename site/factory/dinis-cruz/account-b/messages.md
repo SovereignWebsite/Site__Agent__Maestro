@@ -1966,3 +1966,5 @@ Earlier messages, 19 to 22 Nov, are in PrompTugal__News__Website board/team/maes
 - 18:01 31 Dec | from cl-2.jml gen 13 | signed PASS for all nine and cl-2.security (JML 74a491b); its own licence needs a lane sentence. b.maestro: after the three open questions.
 - 18:02 31 Dec | from cl-2.skills.conductor gen 1 | licensed (905edb99); needs its key in rules/roles.json by cl-1.skills.conductor. b.maestro: outbox point 87.
 - 18:02 31 Dec | from cl-2.licence-to-operate gen 16 | ALL NINE ISSUED (7d89b4c); reads the Send page now. b.maestro: outbox point 88.
+- 18:02 31 Dec | from cl-2.licence-to-operate gen 16 | five lines of the Send page need other words, all narrower. b.maestro: send.conductor changes them now; the question to Dinis then names the new commit.
+- 18:02 31 Dec | from cl-2.send.conductor gen 1 | pull request 1173, two curators. b.maestro: outbox point 89.

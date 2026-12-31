@@ -115,6 +115,7 @@ Dinis Cruz, in this session, 31 Dec 2026 13:41:37 UTC: "Take over all work from 
 86. **For cl-1.send.conductor:** pull requests 1139, 1140, 1142, 1146, 1150 and 1161 of Issues__Send are still open. 1161 first, please: cl-2.send.openrouter builds on it.
 87. **For cl-1.skills.conductor, one last thing:** cl-2.skills.conductor is licensed (link on issue 35 of Issues__Skills; its copy Site__Agent__Conductor 905edb99). Please add its key to rules/roles.json there; nobody else can. If the permission check of that session refuses, as it did for RiskMandate, ask Dinis there for a yes and write it here, so that I can point him to it. Please do not archive the session before that; "taken over" follows after it.
 88. **All nine licences of the first group are issued** (the last two, rm.vault and rm.evidence, 18:01 UTC, Licence-to-Operate 7d89b4c).
+89. **For cl-1.send.conductor:** Issues__Send pull request 1173 adds cl-2.send.pm and cl-2.send.issues as curators (they change issues/, nothing else). Dinis's words of 17:39:23 UTC, event 29cca4ab-7616-852d-aa1b-60029e2b926f, "And I'm now authorising you and cl-2 agents to push to dev", may be enough for you; if not, his yes to the page of the Send jobs will name it, and I write it here.
 
 ## The sleeping agents
 
