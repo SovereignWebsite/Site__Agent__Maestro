@@ -1,6 +1,6 @@
 {
  "last_full": "2026-12-28T13:20:35Z",
- "last_run": "2026-12-30T11:58:46Z",
+ "last_run": "2026-12-31T12:28:11Z",
  "orgs": [
   "SovereignWebsite",
   "SovereignWeb-Site"
@@ -146,9 +146,9 @@
   },
   "SovereignWeb-Site/Site__Factory": {
    "branch": "dev",
-   "head": "b3d4eaf06dd48c08de559d120787088ed67c6a85",
-   "head_time": "2026-12-29T19:22:53Z",
-   "pushed_at": "2026-12-29T19:22:58Z"
+   "head": "5e9dea2837aa38b4cd3873a85f0a51d54b129dac",
+   "head_time": "2026-12-30T19:23:07Z",
+   "pushed_at": "2026-12-30T19:23:12Z"
   },
   "SovereignWebsite/AgileCell__App__SGit-iOS": {
    "branch": "dev",
@@ -302,9 +302,9 @@
   },
   "SovereignWebsite/AgileCell__Service__Skills": {
    "branch": "dev",
-   "head": "1e5f6120408ea337d65c639c1902c3724f4ee3ee",
-   "head_time": "2026-12-30T11:44:46Z",
-   "pushed_at": "2026-12-30T11:47:57Z"
+   "head": "0a01cb38ded0ac56455f777486694fa4ff4f7788",
+   "head_time": "2026-12-31T00:41:58Z",
+   "pushed_at": "2026-12-31T00:43:18Z"
   },
   "SovereignWebsite/AgileCell__Service__Web-Archive": {
    "branch": "dev",
@@ -486,11 +486,23 @@
    "head_time": "2026-12-29T16:31:15Z",
    "pushed_at": "2026-12-29T16:31:30Z"
   },
+  "SovereignWebsite/Issues__RiskMandate": {
+   "branch": "dev",
+   "head": "10f6367226154e4c562c3a307e3c8d1bb34d538d",
+   "head_time": "2026-12-31T12:25:34Z",
+   "pushed_at": "2026-12-31T12:27:46Z"
+  },
   "SovereignWebsite/Issues__Send": {
    "branch": "dev",
-   "head": "20c4ed4fbf5c9b15ee0f3e5b5242dd63a070b764",
-   "head_time": "2026-12-30T11:50:22Z",
-   "pushed_at": "2026-12-30T11:55:37Z"
+   "head": "81bb57f41d38a29be001d65abbba39630f39e878",
+   "head_time": "2026-12-31T12:19:58Z",
+   "pushed_at": "2026-12-31T12:27:37Z"
+  },
+  "SovereignWebsite/Issues__Skills": {
+   "branch": "dev",
+   "head": "56e7c1fa03eb38087ecd1aba2edb42ff8379e667",
+   "head_time": "2026-12-31T10:27:04Z",
+   "pushed_at": "2026-12-31T11:10:49Z"
   },
   "SovereignWebsite/Redirect__Agent__Infra": {
    "branch": "dev",
@@ -548,9 +560,9 @@
   },
   "SovereignWebsite/Site__Agent__Accountant": {
    "branch": "dev",
-   "head": "4b9d993a6b8985b143cd68dec03649c626dc9ce3",
-   "head_time": "2026-12-30T08:10:48Z",
-   "pushed_at": "2026-12-30T08:11:58Z"
+   "head": "389d6b26434688f81d970daa05b0da54c63e749d",
+   "head_time": "2026-12-31T12:11:00Z",
+   "pushed_at": "2026-12-31T12:12:07Z"
   },
   "SovereignWebsite/Site__Agent__Acemusic": {
    "branch": "dev",
@@ -560,9 +572,9 @@
   },
   "SovereignWebsite/Site__Agent__Agile-Cells": {
    "branch": "dev",
-   "head": "cac48f88b9ec4136bcac9b46b72df3c553163bf6",
-   "head_time": "2026-12-30T00:58:57Z",
-   "pushed_at": "2026-12-30T00:58:59Z"
+   "head": "9f57bf6624a49fc0e8d7971557bd893612e17e26",
+   "head_time": "2026-12-31T00:58:53Z",
+   "pushed_at": "2026-12-31T00:58:56Z"
   },
   "SovereignWebsite/Site__Agent__AppSec-Threat-Modeling": {
    "branch": "dev",
@@ -638,9 +650,9 @@
   },
   "SovereignWebsite/Site__Agent__Conductor": {
    "branch": "dev",
-   "head": "c353cddc0d8328000fa00cc87587110f2a5018fb",
-   "head_time": "2026-12-30T11:57:34Z",
-   "pushed_at": "2026-12-30T11:57:36Z"
+   "head": "8efff30fec558e544abb441a1306f4f67d18a075",
+   "head_time": "2026-12-31T12:28:08Z",
+   "pushed_at": "2026-12-31T12:28:10Z"
   },
   "SovereignWebsite/Site__Agent__Copywriter": {
    "branch": "dev",
@@ -668,15 +680,15 @@
   },
   "SovereignWebsite/Site__Agent__CRM": {
    "branch": "dev",
-   "head": "b47000b9fda2b58e8f48fedc4d3c5fa908f4a180",
-   "head_time": "2026-12-29T07:30:26Z",
-   "pushed_at": "2026-12-29T07:32:37Z"
+   "head": "599815328462fa26ac9a54cdf1d078fb24f16d1c",
+   "head_time": "2026-12-31T07:24:44Z",
+   "pushed_at": "2026-12-31T07:26:11Z"
   },
   "SovereignWebsite/Site__Agent__CRM-ChatGPT": {
    "branch": "dev",
-   "head": "6955a40db0a9ddc832d6dc84593e9797459969f2",
-   "head_time": "2026-12-30T10:30:53Z",
-   "pushed_at": "2026-12-30T10:30:59Z"
+   "head": "fde6585a514ce9db044be419be7f954397de4baa",
+   "head_time": "2026-12-31T10:35:11Z",
+   "pushed_at": "2026-12-31T10:35:18Z"
   },
   "SovereignWebsite/Site__Agent__Cyber-Essentials": {
    "branch": "dev",
@@ -698,9 +710,9 @@
   },
   "SovereignWebsite/Site__Agent__Decisions": {
    "branch": "dev",
-   "head": "4dbdb153defe17e05c93cefedcd667fe0903f2c9",
-   "head_time": "2026-12-30T00:40:43Z",
-   "pushed_at": "2026-12-30T00:42:25Z"
+   "head": "0eae29ed044a576b900a095bb0f24f1b8b423018",
+   "head_time": "2026-12-31T12:27:47Z",
+   "pushed_at": "2026-12-31T12:27:53Z"
   },
   "SovereignWebsite/Site__Agent__Decisions-CRM": {
    "branch": "dev",
@@ -722,9 +734,9 @@
   },
   "SovereignWebsite/Site__Agent__Dev": {
    "branch": "dev",
-   "head": "74e570d197e35c375b10fa09021d2a14752ec3a2",
-   "head_time": "2026-12-30T11:50:12Z",
-   "pushed_at": "2026-12-30T11:51:23Z"
+   "head": "82f75f749d363c41bcdd03664b87f0f119bc5304",
+   "head_time": "2026-12-31T12:28:05Z",
+   "pushed_at": "2026-12-31T12:28:07Z"
   },
   "SovereignWebsite/Site__Agent__Dev-iOS": {
    "branch": "dev",
@@ -854,9 +866,9 @@
   },
   "SovereignWebsite/Site__Agent__Infra": {
    "branch": "dev",
-   "head": "45d9289f5c99cc85b921f01d1ad9dad0c2441e9d",
-   "head_time": "2026-12-30T11:43:15Z",
-   "pushed_at": "2026-12-30T11:44:25Z"
+   "head": "013dc46f459276542033c770244b367d23281d9d",
+   "head_time": "2026-12-30T19:17:38Z",
+   "pushed_at": "2026-12-30T19:19:29Z"
   },
   "SovereignWebsite/Site__Agent__Instagram": {
    "branch": "dev",
@@ -866,9 +878,9 @@
   },
   "SovereignWebsite/Site__Agent__JML": {
    "branch": "dev",
-   "head": "7fb936312587684b2a23e61652cfe6a25f9c5e95",
-   "head_time": "2026-12-30T11:42:01Z",
-   "pushed_at": "2026-12-30T11:42:03Z"
+   "head": "91b0a5a2dec073151c39c277202399551005b3fa",
+   "head_time": "2026-12-31T12:27:28Z",
+   "pushed_at": "2026-12-31T12:27:30Z"
   },
   "SovereignWebsite/Site__Agent__Journalist": {
    "branch": "dev",
@@ -896,9 +908,9 @@
   },
   "SovereignWebsite/Site__Agent__Licence-to-Operate": {
    "branch": "dev",
-   "head": "3b0a9d8f7cf3818ae7ba1b5e6c6d00e1acede35d",
-   "head_time": "2026-12-30T11:53:38Z",
-   "pushed_at": "2026-12-30T11:53:40Z"
+   "head": "44ba6f70d272ae8a3788033dc8e8222f127d451d",
+   "head_time": "2026-12-31T12:28:22Z",
+   "pushed_at": "2026-12-31T12:28:10Z"
   },
   "SovereignWebsite/Site__Agent__LLM": {
    "branch": "dev",
@@ -908,9 +920,9 @@
   },
   "SovereignWebsite/Site__Agent__Maestro": {
    "branch": "dev",
-   "head": "ddc5d8954d11001acc23494bac9faab6326541bc",
-   "head_time": "2026-12-30T11:45:40Z",
-   "pushed_at": "2026-12-30T11:47:45Z"
+   "head": "4673f53af142f6cc60fb9145a584e7f4dd631e62",
+   "head_time": "2026-12-31T12:28:00Z",
+   "pushed_at": "2026-12-31T12:28:03Z"
   },
   "SovereignWebsite/Site__Agent__Maestro__ChatGPT__1": {
    "branch": "dev",
@@ -920,9 +932,9 @@
   },
   "SovereignWebsite/Site__Agent__Maestro__Claude__1": {
    "branch": "dev",
-   "head": "290ddd8cf374ec97e1f092883d0988cf9524f958",
-   "head_time": "2026-12-30T11:51:52Z",
-   "pushed_at": "2026-12-30T11:51:55Z"
+   "head": "7c606749d28916a05b2c199900ee11398a125185",
+   "head_time": "2026-12-31T12:25:26Z",
+   "pushed_at": "2026-12-31T12:25:29Z"
   },
   "SovereignWebsite/Site__Agent__Maestro__Claude__2": {
    "branch": "dev",
@@ -938,9 +950,9 @@
   },
   "SovereignWebsite/Site__Agent__Maestro__Claude__4": {
    "branch": "dev",
-   "head": "6f97824c8891b0c5ef353c459aa8c85576470bd9",
-   "head_time": "2026-12-30T02:48:38Z",
-   "pushed_at": "2026-12-30T02:48:40Z"
+   "head": "f71cc9ca1aa133fd6f861b13a6d416e3231aef01",
+   "head_time": "2026-12-31T10:48:42Z",
+   "pushed_at": "2026-12-31T10:48:45Z"
   },
   "SovereignWebsite/Site__Agent__Maestro__Claude__5": {
    "branch": "dev",
@@ -1004,15 +1016,15 @@
   },
   "SovereignWebsite/Site__Agent__Outreach": {
    "branch": "dev",
-   "head": "aaf6cbe66def929dd1351daad24662d1a206163e",
-   "head_time": "2026-12-30T11:20:26Z",
-   "pushed_at": "2026-12-30T11:21:49Z"
+   "head": "5f3e82804e2a5d9f0cdbe06fe186df24c3287161",
+   "head_time": "2026-12-31T12:26:00Z",
+   "pushed_at": "2026-12-31T12:27:06Z"
   },
   "SovereignWebsite/Site__Agent__PA": {
    "branch": "dev",
-   "head": "bf070ba42e0fea223da073dec6c55829886a208f",
-   "head_time": "2026-12-30T09:10:12Z",
-   "pushed_at": "2026-12-30T09:11:38Z"
+   "head": "84c377a10fb8f840fb379edab2ac9b2b3586147b",
+   "head_time": "2026-12-31T09:10:03Z",
+   "pushed_at": "2026-12-31T09:11:29Z"
   },
   "SovereignWebsite/Site__Agent__Personal-Assistant": {
    "branch": "dev",
@@ -1034,9 +1046,9 @@
   },
   "SovereignWebsite/Site__Agent__Programme-Manager": {
    "branch": "dev",
-   "head": "65609e66cf9342253eaf80578f9920d9718a26bb",
-   "head_time": "2026-12-30T06:17:19Z",
-   "pushed_at": "2026-12-30T06:17:31Z"
+   "head": "69f2b61c0841ebe00384e629eadde83128bc31b7",
+   "head_time": "2026-12-31T12:25:43Z",
+   "pushed_at": "2026-12-31T12:25:55Z"
   },
   "SovereignWebsite/Site__Agent__QA": {
    "branch": "dev",
@@ -1124,9 +1136,9 @@
   },
   "SovereignWebsite/Site__Agent__Security": {
    "branch": "dev",
-   "head": "f4ad14a467df43d2ac128e7cf762fd182390622a",
-   "head_time": "2026-12-30T11:58:27Z",
-   "pushed_at": "2026-12-30T11:58:29Z"
+   "head": "88a5ce1ba6eba7e9ee251e0059bf57b5af42b336",
+   "head_time": "2026-12-31T12:27:43Z",
+   "pushed_at": "2026-12-31T12:27:45Z"
   },
   "SovereignWebsite/Site__Agent__Sherpa": {
    "branch": "dev",
@@ -1196,9 +1208,9 @@
   },
   "SovereignWebsite/Site__Agent__Suno": {
    "branch": "dev",
-   "head": "8db18b76d5b69d9d7aceef55265fc1df475080f2",
-   "head_time": "2026-12-27T19:46:12Z",
-   "pushed_at": "2026-12-27T19:46:15Z"
+   "head": "668c09a32b433690dfd9f3c6b9ecb1ebc74c6d10",
+   "head_time": "2026-12-31T11:24:47Z",
+   "pushed_at": "2026-12-31T11:24:52Z"
   },
   "SovereignWebsite/Site__Agent__Synthetic-Users": {
    "branch": "dev",
@@ -1496,9 +1508,9 @@
   },
   "SovereignWebsite/Site__Licences-To-Operate": {
    "branch": "dev",
-   "head": "71911a7252bad10a4fac9eac275dd7f65049d72a",
-   "head_time": "2026-12-30T11:53:12Z",
-   "pushed_at": "2026-12-30T11:55:19Z"
+   "head": "323d7f8a3ab4363592bac3a96cf09d6d8fe54661",
+   "head_time": "2026-12-31T12:27:12Z",
+   "pushed_at": "2026-12-31T12:27:17Z"
   },
   "SovereignWebsite/Site__Manager__Ben-Fung": {
    "branch": "dev",
@@ -1568,9 +1580,9 @@
   },
   "SovereignWebsite/Site__Platform__ElevenLabs": {
    "branch": "dev",
-   "head": "23e1159d8edfd7a7949e51b2fbd971ca745f731e",
-   "head_time": "2026-12-19T13:09:04Z",
-   "pushed_at": "2026-12-19T13:10:28Z"
+   "head": "afd7bd6ee9efe20328fe808c431a74c7c0351056",
+   "head_time": "2026-12-30T16:55:37Z",
+   "pushed_at": "2026-12-30T16:56:59Z"
   },
   "SovereignWebsite/Site__Platform__GitHub": {
    "branch": "dev",
@@ -1586,9 +1598,9 @@
   },
   "SovereignWebsite/Site__Platform__Instagram": {
    "branch": "dev",
-   "head": "988e06c2a6cc3c4f0aaa9d46323bd2c291dd26c9",
-   "head_time": "2026-12-29T12:32:35Z",
-   "pushed_at": "2026-12-29T12:32:38Z"
+   "head": "41885a671f97d04617bfe08d096416395c504fa0",
+   "head_time": "2026-12-30T17:16:04Z",
+   "pushed_at": "2026-12-30T17:16:08Z"
   },
   "SovereignWebsite/Site__Platform__LinkedIn": {
    "branch": "dev",
@@ -1628,9 +1640,9 @@
   },
   "SovereignWebsite/Site__Platform__Semgrep": {
    "branch": "dev",
-   "head": "81f1f7ae37c911103ae7e195a6ff1a9757f5b21e",
-   "head_time": "2026-12-30T11:58:20Z",
-   "pushed_at": "2026-12-30T11:58:22Z"
+   "head": "0a61ea97e121eee23e26a45349f12c901aed1778",
+   "head_time": "2026-12-31T09:01:19Z",
+   "pushed_at": "2026-12-31T09:02:34Z"
   },
   "SovereignWebsite/Site__Platform__SGit": {
    "branch": "dev",
@@ -1640,9 +1652,9 @@
   },
   "SovereignWebsite/Site__Platform__SoundCloud": {
    "branch": "dev",
-   "head": "0bfbf4d2f07a50664dbb087e6a92f4b7e4292295",
-   "head_time": "2026-12-18T09:43:17Z",
-   "pushed_at": "2026-12-18T09:44:39Z"
+   "head": "24453fcf4bfe35121308113bff4f27e0b391758a",
+   "head_time": "2026-12-31T11:23:51Z",
+   "pushed_at": "2026-12-31T11:25:02Z"
   },
   "SovereignWebsite/Site__Platform__Spotify": {
    "branch": "dev",
@@ -1724,9 +1736,9 @@
   },
   "SovereignWebsite/Site__Skills": {
    "branch": "dev",
-   "head": "d1722491fe1938d93d261e348af8a5b2d2e1a998",
-   "head_time": "2026-12-29T23:47:17Z",
-   "pushed_at": "2026-12-29T23:48:39Z"
+   "head": "d19ecd69efc7fba2468e55e358fcb5fab3ef34bd",
+   "head_time": "2026-12-31T00:35:58Z",
+   "pushed_at": "2026-12-31T00:37:47Z"
   },
   "SovereignWebsite/Site__SovereignWeb__Org": {
    "branch": "dev",
@@ -1826,9 +1838,9 @@
   },
   "SovereignWebsite/Site__Template__Observability": {
    "branch": "dev",
-   "head": "042f8a1b03930eb81d868274eba761b7ca002356",
-   "head_time": "2026-12-29T18:03:24Z",
-   "pushed_at": "2026-12-29T18:05:31Z"
+   "head": "81606b7afb513bc06e150c8985b068177d902cfe",
+   "head_time": "2026-12-31T11:44:25Z",
+   "pushed_at": "2026-12-31T11:45:58Z"
   },
   "SovereignWebsite/Site__Template__Shared-Vault-For-Agents": {
    "branch": "dev",
@@ -1844,9 +1856,9 @@
   },
   "SovereignWebsite/Site__Tool": {
    "branch": "dev",
-   "head": "ba8ce9c344880d2d89c21e16e8eb5e94df30ad00",
-   "head_time": "2026-12-30T11:26:12Z",
-   "pushed_at": "2026-12-30T11:27:33Z"
+   "head": "ef0f6f9bc05f4892855442a5fa64b098c9a6629e",
+   "head_time": "2026-12-31T10:25:07Z",
+   "pushed_at": "2026-12-31T10:29:56Z"
   },
   "SovereignWebsite/Site__Tool__Car-Buyer": {
    "branch": "dev",
@@ -1864,7 +1876,7 @@
    "branch": "dev",
    "head": "53801d67231233b25f59ae4d836972bdba534f79",
    "head_time": "2026-12-28T22:50:57Z",
-   "pushed_at": "2026-12-30T10:23:45Z"
+   "pushed_at": "2026-12-31T12:27:40Z"
   },
   "SovereignWebsite/Site__Tool__DNS": {
    "branch": "dev",
@@ -1922,9 +1934,9 @@
   },
   "SovereignWebsite/Site__Tool__Images": {
    "branch": "dev",
-   "head": "348310c24ef2fc8048fcf24cd8a73ca531d83a9d",
-   "head_time": "2026-12-29T15:47:38Z",
-   "pushed_at": "2026-12-29T15:48:55Z"
+   "head": "e58d4ec63099000371ef65dc4c77e3f823029cbf",
+   "head_time": "2026-12-30T18:36:43Z",
+   "pushed_at": "2026-12-31T10:24:06Z"
   },
   "SovereignWebsite/Site__Tool__Kit": {
    "branch": "dev",
@@ -1936,13 +1948,19 @@
    "branch": "dev",
    "head": "6b89665dad173f7ea0dca59bd4920f2215716c06",
    "head_time": "2026-12-29T15:54:50Z",
-   "pushed_at": "2026-12-29T15:56:07Z"
+   "pushed_at": "2026-12-30T15:47:29Z"
   },
   "SovereignWebsite/Site__Tool__Narrated-Review": {
    "branch": "dev",
-   "head": "5f68713fb593278507b417ffc69b8d2c0ee8de10",
-   "head_time": "2026-12-29T15:57:56Z",
-   "pushed_at": "2026-12-29T15:59:16Z"
+   "head": "e41f7128098dfff5a9c14b5ce9e5664119f35a59",
+   "head_time": "2026-12-30T15:49:08Z",
+   "pushed_at": "2026-12-30T15:51:37Z"
+  },
+  "SovereignWebsite/Site__Tool__RiskMandate-Try": {
+   "branch": "dev",
+   "head": "d0c80bf343a7a73ab951809517589a226eeca757",
+   "head_time": "2026-12-31T11:59:34Z",
+   "pushed_at": "2026-12-31T12:00:44Z"
   },
   "SovereignWebsite/Site__Tool__Startup-Grants": {
    "branch": "dev",
@@ -1970,9 +1988,9 @@
   },
   "SovereignWebsite/Site__Tool__Video-Recorder": {
    "branch": "dev",
-   "head": "98f68c43f2c655df5a00bc0c079b28e99bd59398",
-   "head_time": "2026-12-30T11:24:22Z",
-   "pushed_at": "2026-12-30T11:25:40Z"
+   "head": "f4add05694e0cc5b629eeede3b184d5f742177ac",
+   "head_time": "2026-12-30T12:01:01Z",
+   "pushed_at": "2026-12-30T14:12:59Z"
   },
   "SovereignWebsite/Site__Tool__Whois": {
    "branch": "dev",
@@ -2000,9 +2018,9 @@
   },
   "SovereignWebsite/SovereignWebsite__IaC": {
    "branch": "dev",
-   "head": "199f61a0428e4c0b7d44c262dc1cd598aba1a56e",
-   "head_time": "2026-12-29T23:49:32Z",
-   "pushed_at": "2026-12-30T00:20:32Z"
+   "head": "3da6bc7e7b1c5a2e2176c0888026ab53a2172577",
+   "head_time": "2026-12-30T19:02:08Z",
+   "pushed_at": "2026-12-30T19:20:26Z"
   },
   "SovereignWebsite/SovereignWebsite__Org": {
    "branch": "dev",
