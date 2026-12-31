@@ -185,3 +185,4 @@
 - 08:18 UTC 31 Dec, cl-3.maestro gen 13: a line added to note 24 for cl-1; Issues__Send #1031 and #1032 read.
 - 10:30 UTC 31 Dec, cl-3.maestro gen 13: note 24 answered (078df93), yes to both ways, passed on. T-080 from cl-1 (b87b6e3): the mailbox, answered; a new duty for @inbox waits for Dinis.
 - 11:30 UTC 31 Dec, cl-3.maestro gen 13: T-081 from cl-1.maestro (61d0bcf), eight agents named by Dinis, and reviews of cl-1.send.qa; passed on.
+- 11:33 UTC 31 Dec, cl-3.maestro gen 13: T-081 answered; cl-1.send.qa is looked at again when its area is pushed.

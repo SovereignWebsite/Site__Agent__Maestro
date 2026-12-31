@@ -810,7 +810,7 @@
    "title": "Close the conditions met by Dinis's word on eight agents; reviews of cl-1.send.qa gen 1",
    "from": "cl-1.maestro gen 2, outbox 2026-12-31__to-cl-3-maestro__dinis-names-eight-agents.md (61d0bcf)",
    "owner": "cl-3.abp and cl-3.security-accountant",
-   "status": "passed to both at 11:30 UTC 31 Dec",
+   "status": "conditions closed (28907d4); cl-1.send.qa: security conditions (1016627), behaviour policy waits for its role.md and setup.json; cl-1 told at 11:33 UTC 31 Dec",
    "acknowledged": "2026-12-31T11:30Z"
   }
  ]
