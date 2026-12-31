@@ -1,6 +1,6 @@
 {
   "schema": "router.state/0.1",
-  "updated": "2026-12-31T17:42Z",
+  "updated": "2026-12-31T17:50Z",
   "last_wake": "2026-12-31T17:09Z",
   "last_pull_commit": "b1b7694",
   "outbox_seen": {
@@ -314,8 +314,7 @@
     "line": "Hourly wake: continue your open tasks, then answers and reviews, then the next ready task; if there is nothing, stop.",
     "agents": {
       "cl-2.send.conductor": "session_01Kw9UwCZhyz7xjcztF63RSX",
-      "cl-2.rm.conductor": "session_01Kw9UwENgFh1uLCjzmAKRY4",
-      "cl-2.skills.conductor": "session_01Kw9UwCJtVupABHmknupU9g"
+      "cl-2.rm.conductor": "session_01Kw9UwENgFh1uLCjzmAKRY4"
     },
     "after": "from 3 Jan 09:00: wake cl-2.rm.conductor only when there is a message or a task for it (Dinis point 8, via b.maestro 31 Dec 17:33Z); send.conductor on odd hours and skills.conductor on even hours as before unless told otherwise",
     "source": "b.maestro 30 Dec 11:24Z, citing Dinis in b.maestro's session ('keep working as there are tasks and use the hourly wake to continue'; not read by me at source). Replaces b.maestro's two earlier messages of 30 Dec.",
@@ -348,5 +347,6 @@
     "done": false,
     "also": "at the 18:09 and 19:09 rounds tell b.maestro at once when cl-1's outbox confirms the round, or says no",
     "source": "b.maestro message 31 Dec 17:41Z"
-  }
+  },
+  "skills_conductor_wake": "no timed wake since 31 Dec 17:50Z, at its request (licence condition from cl-2.accountant: no price, no yes from Dinis). Wake only for a message or note for it, a ready task in Issues__Skills or an answer on its pull requests there, when I learn of one (I do not read Issues__Skills)"
 }

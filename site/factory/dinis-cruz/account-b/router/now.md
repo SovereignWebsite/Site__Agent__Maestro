@@ -441,3 +441,4 @@
 - 17:34Z: took cl-2.maestro's change (debriefs to send.conductor each round; new Send agents woken by it; rm.conductor only on a message or task after 3 Jan 09:00); passed the debriefs at 91cc9cc to send.conductor.
 - 17:40Z: stopped the hourly wake of cl-2.observability at its request (no timed wake until Dinis's yes to the cost); told b.maestro.
 - 17:42Z: b.maestro asked for one wake of cl-2.observability at 20:09, and to report cl-1's answer on the 20:20 counting round at the 18:09 and 19:09 rounds.
+- 17:50Z: stopped all timed wakes of cl-2.skills.conductor at its request (licence condition); told it I do not read Issues__Skills.
