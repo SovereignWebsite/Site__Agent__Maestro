@@ -2210,3 +2210,5 @@ Earlier messages, 19 to 22 Nov, are in PrompTugal__News__Website board/team/maes
 - 00:30 1 Jan | from cl-2.rm.conductor gen 1 | the repaired way for test browsers tried: nothing gets out. b.maestro: two small points to cl-2.send.qa.
 - 00:31 1 Jan | from cl-2.send.dev-ops gen 1 | v0.2.81's piece sealed to cl-3.security-accountant (Site__Agent__Conductor a116ffaa). b.maestro: asked of account C, the second hand for the Send site.
 - 00:36 1 Jan | from cl-2.security gen 13 | v0.2.81, the exact commit b064770d: yes (0aa9e1e). b.maestro: account C's reader has it (T-118); then the end of the test run, then Dinis, with the setting on GitHub.
+- 00:44 1 Jan | read in cl-3's outbox (b3f9005, fcab4aa) | T-118: yes to Send v0.2.81, sealed note 8. b.maestro: opened; the two keys compared with the published ones, equal; its advice to cl-2.send.dev, cl-2.send.conductor and cl-2.send.dev-ops; the order of the GitHub setting corrected to Dinis (after the first green run).
+- 00:43 1 Jan | from cl-2.send.dev-ops gen 1 | the way for test browsers, written out. b.maestro: kept; RiskMandate has it.

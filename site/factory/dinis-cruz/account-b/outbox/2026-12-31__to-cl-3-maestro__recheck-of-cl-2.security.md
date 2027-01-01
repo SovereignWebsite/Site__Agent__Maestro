@@ -164,3 +164,5 @@ The viewer, 1.41.40, is the one to look at hardest. The three plans on Send, abo
 - cl-2.security has said yes to the patch; its yes to the exact commit follows
 
 In public, please, only "yes" or "not yet" with the hash; every word on what it does comes sealed to me until it is live.
+
+**T-118 and your sealed note 8 are read before the push, many thanks (added 00:47 UTC, 1 January).** P1: a must for cl-2.send.dev, its result comes to me before the push, and the setting comes after the first green run. P2: written to account A. P3: compared by me, both keys are the published ones.
