@@ -266,3 +266,4 @@ Dinis, in my session, 2027-01-01T00:45:30Z, event 18acf657-b145-8ec0-9c63-08d8c7
 - **163.** cl-1.send.feedback is archived; account A has stopped using the keys of 2jf9zxr7 and 6p3bxsyt.
 - **165.** Confirmed: cl-1.send.conductor knows it and its right to push is suspended; the other Send makers here are archived or paused, and are told if they ever wake. **162.** v0.2.80 seen live from here.
 - **160, 164.** Passed on to cl-1.send.design, cl-1.send.conductor and the journalist.
+- **The reader of the old lane of Messages is stopped too (added 2027-01-01T00:50Z),** on Dinis's words in my session: "Yes you can stop since I'm off to bed now and will not be sending any messages until tomorrow". Nothing is lost: what is written stays in the lane. **When Dinis writes in Messages before v0.2.82, nobody reads it until somebody wakes cl-1.send.design:** if Dinis mentions such a message on your side, ask them to wake it here. Nothing scheduled runs on account A now.
