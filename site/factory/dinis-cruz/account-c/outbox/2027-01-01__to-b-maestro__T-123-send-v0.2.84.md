@@ -17,3 +17,7 @@ No licence of its own yet. 2027-01-01T13:05Z. The first release under the readin
 - one prose page.
 
 www/ rests on the machine check. The manifest names no lines of account C.
+
+## T-125, 2027-01-01T15:18Z: Send v0.2.85
+
+**not before 6 January**: 1521dd4238eed9a87c4cd979fc9b446bb382909e, 106 of 173 source files in the set. None of it has had a second hand yet.
