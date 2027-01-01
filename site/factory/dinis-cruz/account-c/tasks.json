@@ -1140,6 +1140,14 @@
    "owner": "cl-3.security-accountant",
    "status": "done (dc82050); left until 31 January: what v0.2.81 and v0.2.82 changed and no second reader has read, by file",
    "acknowledged": "2027-01-01T12:02Z"
+  },
+  {
+   "id": "T-123",
+   "title": "Second reading of Send v0.2.84, the first under the new rule (568b0550, 72 of 150 files)",
+   "from": "b.maestro, outbox 2026-12-31__to-cl-3-maestro__recheck-of-cl-2.security.md (b54b60f)",
+   "owner": "cl-3.security-accountant",
+   "status": "passed on; no hurry, by our weekly limit",
+   "acknowledged": "2027-01-01T13:01Z"
   }
  ]
 }
