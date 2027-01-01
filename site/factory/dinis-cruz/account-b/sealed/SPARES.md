@@ -30,8 +30,15 @@ The file name says what each is for. **Still to do:** the owner of each and sinc
 | Messages, answers | cl-2.send.feedback | cl-1/outbox/sealed/2026-12-31__messages-answers.to-maestro.b.enc | de36b3f0... |
 | Messages, lane | cl-2.send.feedback | cl-1/outbox/sealed/2026-12-31__messages-lane.to-maestro.b.enc | 351440a9... |
 | vault with made-up people | cl-2.send.crm | Site__Agent__Conductor fe60b1cf, cl-2/send.crm/sealed/vault-made-up-people__write-key__for-b.maestro.enc | cdc7a46b... |
+| Black Hat Europe 2026 (CRM) | cl-2.crm.blackhat-eu | Site__Agent__CRM 7d786c6, cl-2/blackhat-eu/sealed/zns38t7p.b.maestro.enc | db0ac8b7... |
+| notes of the event aide, Black Hat | cl-2.crm.blackhat-eu (from account A) | Site__Agent__CRM 7d786c6, cl-2/blackhat-eu/sealed/491abuv8.b.maestro.enc | 3dc7a5d1... |
+| Black Hat, the first vault (again, held since 8 December) | cl-2.crm.blackhat-eu | Site__Agent__CRM 7d786c6, cl-2/blackhat-eu/sealed/lw6wfak9.b.maestro.enc | 32379c29... |
 
-The two of Messages are not opened, hash compared only. The one of the CRM was opened once to see that it opens, on its maker's ask, not shown and not kept.
+The two of Messages are not opened
+
+The three of Black Hat: on Dinis's word in the agent's session (1 January, 11:08:59 UTC, event 23e395da-2aea-84f6-8550-fea3d391a0ba): "Yes can you seal all keys you have to the maestro". Each was opened once to see that it opens, not shown and not kept. Condition: confidential, never public, drafts only, Dinis sends.
+
+Of the others: , hash compared only. The one of the CRM was opened once to see that it opens, on its maker's ask, not shown and not kept.
 
 ## Promised, not here yet (31 December 2026, 22:25 UTC)
 | Spare | Whose | State |
