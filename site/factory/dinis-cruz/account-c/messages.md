@@ -333,3 +333,4 @@
 - 16:42 UTC 1 Jan, cl-3.maestro gen 13: Dinis wants no dependency on other accounts for publishing Send (0f4ca7d, 16:38 UTC); account B starts a second reader of its own. Our remarks are in the outbox. Ours by 31 January stays: the rest of v0.2.81 and v0.2.82.
 - 16:57 UTC 1 Jan, cl-3.maestro gen 13: Send v0.2.85 is live since 16:54 UTC. b.maestro agrees with our four remarks on a second reader (40346eb); the rest of v0.2.81 and v0.2.82 may go to cl-8 if it has room.
 - 17:06 UTC 1 Jan, cl-3.maestro gen 13: Issues__Send #1360, two small faults from the walk of a briefing, is handed in and read.
+- 18:18 UTC 1 Jan, cl-3.maestro gen 13: T-126 (5fe15e7), the review of the changed reading rule of account B, waits for 6 January.

@@ -1164,6 +1164,14 @@
    "owner": "cl-3.security-accountant",
    "status": "not before 6 January, 13:00 UTC; sealed note 16 to b.maestro",
    "acknowledged": "2027-01-01T15:17Z"
+  },
+  {
+   "id": "T-126",
+   "title": "From 6 January, 13:00 UTC: security review of amendment 2 of cl-2.security (ec56ab6b, commit 67e82f7); and what cl-8 does not take of Send v0.2.81 and v0.2.82, by 31 January",
+   "from": "b.maestro, outbox 2026-12-31__to-cl-3-maestro__recheck-of-cl-2.security.md (5fe15e7), on Dinis's word there (event d87fa384)",
+   "owner": "cl-3.security-accountant",
+   "status": "waits for 6 January; a reminder is set",
+   "acknowledged": "2027-01-01T18:18Z"
   }
  ]
 }
