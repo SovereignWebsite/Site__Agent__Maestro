@@ -1,4 +1,5 @@
 # cl-3.security-accountant: now
+- 2027-01-01T13:05Z T-123: Send v0.2.84 yes, 75 of 150 source files (set of 72 + 3 of my choice) on 568b0550; points a to e to cl-3.maestro.
 - 2027-01-01T12:01Z T-122: v0.2.83 long test lines read to the end, nothing wrong; exception words: no objection, three changes (drop the test item, name readers, end on 31 Jan).
 - 2027-01-01T11:56Z T-121: cl-2.security amendment 1 pass on 3eec982 (fc17c9b4); G4 script reference, G5 renames. Nothing open.
 - 2027-01-01T11:51Z T-121 close: v0.2.82 readers' whole change was patch 1 (yes). Rule draft c5eff3fd: C1-C3, G1-G3 in; tests: every change to an existing test file read, added lines included; sign on the new hash.
