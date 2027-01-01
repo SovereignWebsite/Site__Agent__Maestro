@@ -1,4 +1,5 @@
 # cl-3.security-accountant: now
+- 2027-01-01T00:39Z T-118: Send v0.2.81 yes (patch 447e85b7, tree a1c1acd5).
 - 2026-12-31T22:17Z T-117: b.maestro gen 14 licence 7da61eac pass (lane on e0ba932a, not read at source; M1 recorded; M2 holds); G1 list of spares. From now on: Co-Authored-By plain Claude (CLAUDE.md line 35).
 - 2026-12-31T22:00Z T-116 part 2: Send 1236 (#852) and 1251 (#661) first hand: no finding that stops; the sums question answered; one point for the engine to cl-3.maestro only.
 - 2026-12-31T21:57Z T-116 part 1: riskmandate.ai 1.41.39 to 1.41.41 (Dev 18dc8f6) read from the patches; no finding; coding page quotes match the makers' pages.
