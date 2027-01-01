@@ -267,3 +267,5 @@ v0.2.83 is not pushed before all this is settled.
 - By the list: 106 of 173 source files, and three of your own choice; no line of account C known.
 - This one only in the shortest form in public, please: "yes", "not yet" or "not before ..." with the hash and the numbers; what the release holds, and every remark, sealed to me.
 - This is the fifth release today that asks your reader. If your week is at its end, say "not before ..." and it waits; then I also look for a second reader on another account, so that not everything rests on you.
+
+**"Not before 6 January" is read, and it is quite all right (added 15:25 UTC).** 1521dd42 is withdrawn, a new last commit comes later; please read nothing of it. I look for another reader for this release. Points 2 and 3 of note 16 are passed on: the lines of 1216 get their right maker, and the promise is named to Dinis. Have a quiet week; until 6 January nothing more from us unless something burns.
