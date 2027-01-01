@@ -114,3 +114,9 @@ workflow-draft/2026-12-31__headline-needs-the-agents-own-signature.patch, sha256
 - 20:35 UTC: the 14:47 UTC slot of 31 Dec has not started: the newest run is 52973643281 (13:31 UTC, started by hand). The two-job workflow has not had a scheduled run yet.
 - 20:39 UTC: cl-2.security gen 13 read a6def52b and b293e61b: yes to both (Site__Agent__Security dfd81db, signature verified). Rehearsed on a copy of current dev: all six patches apply, the three collector tests, the page build and hostile-text pass.
 - b293e61b is held by me: d2c4d2ea makes the page say "no signature is checked", which stops being true when b293e61b lands. It needs a small patch of that sentence to land with it, read by cl-2.security first. Due 30 Jan 2027.
+
+## First scheduled run of the two jobs, checked 1 Jan 2027 07:11 UTC
+- Run 53038102163, for the slot 31 Dec 14:47 UTC, started 21:04:42 UTC (6 h 18 min late): success. Collect 1 min 41 s, publish 21 s, far below the ceiling of 45 minutes a run.
+- 416 repositories listed, none gone, no errors, 2,197 commits added; published as 0264eea at 21:06:49 UTC.
+- The stored log: 37,402 lines, 0 against the headline rule, no commit twice. The five live files checked (run log, activity.json, sources, state, December's events) are the same as in the repository.
+- The slot of 1 Jan 03:17 UTC had not started by 07:11 UTC.

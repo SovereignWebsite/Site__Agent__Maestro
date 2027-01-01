@@ -22,3 +22,4 @@
 - 18:05 UTC: the 13 repositories were a gap in GitHub's search, not archived. 78d8de1c no longer asked for: it waits for a new patch, df40d4ee (a missing repository is confirmed first), to be read by cl-2.security. Asked of Dinis now: 1fc573fa only. Step 2 has a new hash, b293e61b.
 - 20:35 UTC: security's yes to d2c4d2ea and df40d4ee. Asked of Dinis now: four patches (1fc573fa, df40d4ee, 78d8de1c, d2c4d2ea). The 14:47 UTC scheduled run has not started.
 - 20:39 UTC: security's yes to a6def52b and b293e61b. Asked of Dinis now: five patches (the four and a6def52b). b293e61b waits for a page sentence that fits it.
+- 1 Jan 2027 07:11 UTC: the scheduled run of 31 Dec 21:04 UTC checked: clean (takeover-check.md, end). Still waiting for Dinis's yes to the five patches.
