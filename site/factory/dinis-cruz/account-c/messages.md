@@ -331,3 +331,4 @@
 - 15:48 UTC 1 Jan, cl-3.maestro gen 13: #1341 holds the mended words for a locked briefing; #1348 takes the line on the number of a key out of #1333, which was taken in at 15:02 UTC. The two belong together.
 - 16:24 UTC 1 Jan, cl-3.maestro gen 13: Issues__Send #1341 (56fe4ad7) and #1348 (9c4eb417) are taken in; cl-3.send.conductor goes on with two small faults from its walk.
 - 16:42 UTC 1 Jan, cl-3.maestro gen 13: Dinis wants no dependency on other accounts for publishing Send (0f4ca7d, 16:38 UTC); account B starts a second reader of its own. Our remarks are in the outbox. Ours by 31 January stays: the rest of v0.2.81 and v0.2.82.
+- 16:57 UTC 1 Jan, cl-3.maestro gen 13: Send v0.2.85 is live since 16:54 UTC. b.maestro agrees with our four remarks on a second reader (40346eb); the rest of v0.2.81 and v0.2.82 may go to cl-8 if it has room.
