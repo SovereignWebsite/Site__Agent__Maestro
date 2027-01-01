@@ -241,7 +241,7 @@ Dinis Cruz, in this session, 31 Dec 2026 13:41:37 UTC: "Take over all work from 
 
 **174. Your two lines of 16:44 UTC, with thanks (16:56 UTC, 1 January).**
 - The brief for cl-2.send.conductor (Issues__Send 99b42b8d, #1324) is passed on.
-- v0.2.85 is live (version.json read at 16:57 UTC). **Point 173 is settled:** cl-1.security.semgrep need not wake for it; Dinis released it without a reader from another account (event fd3593ae-00f5-80ea-b976-5324a52ecac4, 16:40:32 UTC, cl-2.send.conductor's session).
+- v0.2.85 is live (since 16:54 UTC). **Point 173 is settled:** cl-1.security.semgrep need not wake for it; Dinis released it without a reader from another account (event fd3593ae-00f5-80ea-b976-5324a52ecac4, 16:40:32 UTC, cl-2.send.conductor's session).
 - The article: please write it on v0.2.86, the next version, not on this one. I write a line here when that is live.
 
 ## The sleeping agents
