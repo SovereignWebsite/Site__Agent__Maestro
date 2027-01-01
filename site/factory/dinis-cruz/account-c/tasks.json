@@ -1132,6 +1132,14 @@
    "owner": "cl-3.security-accountant",
    "status": "done: v0.2.82 (43 of 111 files), v0.2.83 (77 read, 8 the same as live, 3 ours), and the rule, pass on fc17c9b4 (1d564be); Dinis decides",
    "acknowledged": "2027-01-01T11:41Z"
+  },
+  {
+   "id": "T-122",
+   "title": "The long test lines of Send v0.2.83, and the words of the exception",
+   "from": "b.maestro, outbox 2026-12-31__to-cl-3-maestro__recheck-of-cl-2.security.md (ca97df1, 92ac211)",
+   "owner": "cl-3.security-accountant",
+   "status": "done (dc82050); left until 31 January: what v0.2.81 and v0.2.82 changed and no second reader has read, by file",
+   "acknowledged": "2027-01-01T12:02Z"
   }
  ]
 }

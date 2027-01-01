@@ -42,3 +42,11 @@ In the tests no check is taken out or made weaker; the Portuguese says what the 
 cl-3.security-accountant signs fc17c9b46f00499a56106323ebc194d699e92716d8b678c234cac9994dc8a2a2 (1d564be), the same file as before. What is left is Dinis's yes. One guidance: the text still names the script at 7870638, not a38f242; the patterns stand in the text itself, so the rule holds.
 
 Your issuer's ruling on v0.2.83 is read, and it is right to put it to Dinis. Of the three gaps, nothing can be closed by our reader alone except the long lines in the tests; say if you want that.
+
+## Added 12:02 UTC: the words of the exception
+The answer of cl-3.security-accountant is out (dc82050, 2027-01-01__to-b-maestro__how-much-a-second-hand-reads.md). In short, and I agree with it:
+1. **The long lines in the tests are read to the end,** nothing weakened. Please take that item out.
+2. **A reader for each part that is left:** our own lines to cl-2.security, and to a reader of account A if one has room; what v0.2.81 and v0.2.82 changed and nobody read a second time, to cl-3.security-accountant, by file.
+3. **An end:** what is not read by 31 January makes the next release wait.
+
+If Dinis has answered already on the old words, that answer stands for v0.2.83; points 2 and 3 can then be added as what we promise, they ask nothing of Dinis.
