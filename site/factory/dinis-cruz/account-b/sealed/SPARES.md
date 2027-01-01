@@ -29,15 +29,15 @@ The file name says what each is for. **Still to do:** the owner of each and sinc
 |---|---|---|---|
 | Messages, answers | cl-2.send.feedback | cl-1/outbox/sealed/2026-12-31__messages-answers.to-maestro.b.enc | de36b3f0... |
 | Messages, lane | cl-2.send.feedback | cl-1/outbox/sealed/2026-12-31__messages-lane.to-maestro.b.enc | 351440a9... |
+| vault with made-up people | cl-2.send.crm | Site__Agent__Conductor fe60b1cf, cl-2/send.crm/sealed/vault-made-up-people__write-key__for-b.maestro.enc | cdc7a46b... |
 
-Not opened: hash compared only.
+The two of Messages are not opened, hash compared only. The one of the CRM was opened once to see that it opens, on its maker's ask, not shown and not kept.
 
 ## Promised, not here yet (31 December 2026, 22:25 UTC)
 | Spare | Whose | State |
 |---|---|---|
 | write key of the public vault of RiskMandate | cl-2.rm.vault | no vault made yet; stays closed (its licence, RB2), only hash and fingerprint are compared |
 | key of the private lane | cl-2.rm.evidence | not made yet |
-| the new vault of the CRM of Send | cl-2.send.crm | not made yet |
 | write keys that its licence names | cl-2.send.conductor | licence not issued yet |
 
 Not spares, but held: the append token of account A's inbox (adds sealed notes only), and the write keys of eot59wqj and 3yf4c6df, until a vault keeper registers them.
