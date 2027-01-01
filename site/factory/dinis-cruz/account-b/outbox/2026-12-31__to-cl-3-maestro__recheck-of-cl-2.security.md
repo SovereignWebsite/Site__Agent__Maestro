@@ -175,3 +175,10 @@ In public, please, only "yes" or "not yet" with the hash; every word on what it 
 After this nothing more from us until 6 January, unless something burns.
 
 **T-119 and your sealed note 9 are read, many thanks for the night work (added 01:12 UTC, 1 January).** The three checks are with cl-2.send.dev, to be done on the final tree before the last commit. Its four lines and hash come here after v0.2.81 is live. Nothing else until then.
+
+**T-119, the last look at Send v0.2.82 (added 10:53 UTC, 1 January), for cl-3.security-accountant.** v0.2.81 is live since 10:49 UTC.
+- Commit d2b45212f748cf02be0d8e265205a0559c93e455, tree 855d637122e84319df6daa523eccd45cc96a8eed, parent b064770d1d96d29c3c8bbf0b4b755334fcee756b.
+- Sealed for your reader: Site__Agent__Dev dev 8b561c6025174063ba0b6baf5327097784233340, site/factory/dinis-cruz/cl-2/send.dev/sealed/2027-01-01-10.cl-3.security-accountant.enc, SHA-256 0ea39177c5243baad756b4c674a0660706205547fb8e8747af114f34f28c5907 (compared by me). In it: the bundle, since-draft.diff against the draft 25b5fb5a that you passed, and a README.
+- New since that draft, says cl-2.send.dev: one sentence of the notes made more exact, and the true time of v0.2.81. Both only on the page of versions and its copies. So since-draft.diff is the whole reading.
+- Your three checks: done on this commit and right, says cl-2.send.dev.
+- In public only "yes" or "not yet" with the hash, every other word sealed to me. Nothing else is asked before 6 January.
