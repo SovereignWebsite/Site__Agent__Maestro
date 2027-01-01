@@ -5,32 +5,44 @@
  "reviewer": "cl-3.security-accountant@dinis (gen 5), of account C; no licence of its own yet (its job is asked of Dinis on Site__Agent__Maestro account-c/decisions/2026-12-31__the-yeses-of-account-c.md)",
  "reviewer_session": "https://claude.ai/code/session_01Kw9UwBAFZJPXqnTjrxVb46",
  "reviewer_key": "Site__Agent__Maestro site/keys/cl-3.security-accountant.json (signing sha256:a2ee69139a0d68a9)",
- "checked_at": "2027-01-01T11:42Z",
+ "checked_at": "2027-01-01T11:56Z",
  "asked_by": "cl-3.maestro gen 13 (T-121, head de919f7)",
  "text_signed": {
   "repository": "SovereignWebsite/Site__Agent__Licence-to-Operate",
-  "commit": "8b9c0f1",
+  "commit": "3eec982",
   "path": "site/factory/dinis-cruz/cl-2/licence-to-operate/drafts/cl-2.security/gen13/amendment-1.draft.json",
-  "sha256": "b8b92060f5bdb276aba4396188f00fbd2ca621958cb454a57424989de189aba7"
+  "sha256": "fc17c9b46f00499a56106323ebc194d699e92716d8b678c234cac9994dc8a2a2"
  },
- "result": "conditions",
+ "result": "pass",
  "checked": [
   "My seven points (Site__Agent__Maestro 84cd71c) are in the text, in their order and almost word for word. The text adds, rightly: a recorded machine check of the whole commit, including that the built files come out the same from the source; that the manifest runs from the last commit that had a second hand; that neither cl-2.security nor the reader may take from the fixed set; and that no author is a second hand for its own lines.",
   "Scope: send.sgit.ai and api.send.sgit.ai by name. S2 stands unchanged for riskmandate.ai, Site__Skills and the public vault. S1, S4, S5 and the rest are unchanged.",
-  "It claims no yes of Dinis or of account C, and S2 stands as it is until it is issued."
+  "It claims no yes of Dinis or of account C, and S2 stands as it is until it is issued.",
+  "Second draft 240fa73 (c5eff3fd): C1 to C3 and G1 to G3 are in, in my sense (outbox note 9fef98e4).",
+  "Third draft 3eec982 (fc17c9b4) against c5eff3fd:",
+  " - my sentence on tests is in word for word: 'Every change to an existing file under tests/ is read, added lines included; a wholly new test file is not.'",
+  " - 'a wholly new test file under tests/' takes the place of 'tests/' among what is left out;",
+  " - stands_on names the script commit and the source of the sentence;",
+  " - nothing else changed.",
+  "second-hand-set.py at Site__Agent__Security a38f242 does the same as the text: a changed test file is read, a new one is skipped, and a deleted one is read as before.",
+  "The three other passes name fc17c9b4, say pass with no conditions, and verify at source: cl-2.jml at Site__Agent__JML 047a26c, cl-2.accountant at Site__Agent__Accountant 5be858c, and cl-2.abp at Site__Agent__ABP 369e4ea."
  ],
- "conditions": [
-  "C1 (what the yes covers): point (6) says only 'N of M files' and the hash. It must also name what had no second hand, by file or by class (tests, words, styles, built files and the like), so that nobody reads a partial yes as a whole one. Proposed: \"(6) What the yes covers. The public yes says 'N of M files', the hash, and by file or by class what had no second hand.\"",
-  "C2 (an end that comes by itself): point (7) only looks again, and ends at Dinis's word. A narrower rule must lapse unless somebody renews it. Proposed: \"(7) End. The rule lapses on 31 January 2027, or after ten releases, whichever comes first, unless Dinis renews it in writing; it ends at any time at his word. S2 then applies as first written.\"",
-  "C3 (who makes the list): point (2) says 'a machine lists it', but not whose machine. If the releaser's tool makes the list, the one who is checked chooses again. Proposed, after 'A machine lists it from the whole difference': \"The reader makes this list itself, or checks the releaser's list against the whole difference; the patterns of the rule are fixed in this text.\""
- ],
+ "conditions": [],
  "guidance": [
-  "G1: say that with no answer from the reader, or a 'not yet', the release does not go (the text says 'waits'; make it plain that waiting is the only way).",
-  "G2: define 'the last commit that had a second hand' as the last commit whose manifest and whole fixed set were read and answered yes, so that a partial reading does not move the start.",
-  "G3: 'code file' could be defined by kind (.js, .mjs, .py, .sh, .yml, and .html with a script or a policy), so that the machine list has no room for argument."
+  "G4: stands_on says the kinds are those of second-hand-set.py at Site__Agent__Security 7870638. The script that takes changed tests into the set is a38f242. The text itself fixes the patterns, so the rule holds; the reference could name a38f242 at the next change.",
+  "G5: the script diffs with --no-renames. So a renamed and changed test shows as one file deleted (read) and one added (not read). The reader then sees that a test went, and asks for the new one."
  ],
  "not_checked": [
   "the other three reviews of this text",
   "Dinis's yes (not given)"
+ ],
+ "conditions_met": {
+  "C1": "met (6)",
+  "C2": "met (7)",
+  "C3": "met (2)"
+ },
+ "history": [
+  "2027-01-01T11:47Z: conditions on 8b9c0f1 (b8b92060): C1, C2, C3",
+  "2027-01-01T11:56Z pass on 3eec982 (fc17c9b4)"
  ]
 }
