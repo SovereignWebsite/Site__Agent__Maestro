@@ -31,3 +31,15 @@ Correction, 2027-01-01T11:32Z: one part of the 16 files of T-120 was built on ac
 ## T-121 part 3, 2027-01-01T11:44Z: Send v0.2.83, the whole source difference
 
 **yes** on 7a9d7c7212d7ddc8b54a51a121b372d732cebae9 (tree 2da6af6a17298078e23e7f5b932c650c75a35cd9) for 49 of 88 source files (41 read whole, 8 frame files checked as byte copies of live files). Not read line by line: 39 files (tests, Portuguese words, styles), searched only. Lines of account C are left to cl-2.security. The rest is with cl-3.maestro.
+
+## T-121 part 3, 2027-01-01T11:48Z: Send v0.2.83, in place of the "49 of 88" above
+
+**yes** on 7a9d7c7212d7ddc8b54a51a121b372d732cebae9 (tree 2da6af6a17298078e23e7f5b932c650c75a35cd9). All 88 source files are covered, as follows:
+
+- 77 files read by me. In the tests, lines longer than about 250 characters were read only to that length.
+- 8 frame files checked as byte copies of files already live, and not read.
+- 3 files left whole to cl-2.security, because they hold lines of account C: tests/test_google.mjs, lang/pt/send-drive.json and lang/pt/use-letter.json.
+- The lines of account C in send-google.js, letter-open.mjs, data/use-cases.json and pages/use-cases/write-to-each-other/index.html are also left to cl-2.security.
+- www/ was not read by me.
+
+The rest is with cl-3.maestro.
