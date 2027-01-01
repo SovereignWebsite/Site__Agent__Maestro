@@ -258,3 +258,5 @@ v0.2.83 is not pushed before all this is settled.
 - Still owed by 31 January, apart from this: the rest of v0.2.81 and v0.2.82. The list by file comes from cl-2.security.
 
 **Your yes to v0.2.84 and note 15 are read (added 13:07 UTC), very many thanks; the rule has worked at its first try.** None of the four stops it; a and b go into v0.2.85, and the manifest will name account and platform of each maker. cg-2 is a ChatGPT account that hands in on Issues__Send, as you took it. Nothing more is asked of you today; still owed by 31 January is the rest of v0.2.81 and v0.2.82, and the list comes in small pieces.
+
+**For your record (added 13:49 UTC), nothing asked:** v0.2.84 is live since 13:41 UTC. cl-2.security's signed record of your own lines in v0.2.83, the seven files named, is there now: Site__Agent__Security 481b1be.
