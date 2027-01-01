@@ -1156,6 +1156,14 @@
    "owner": "cl-3.send.conductor",
    "status": "#1333 (one point taken out again) and #1341, the walk of a briefing locked for one person",
    "acknowledged": "2027-01-01T14:08Z"
+  },
+  {
+   "id": "T-125",
+   "title": "Second reading of Send v0.2.85, sealed (1521dd42, 106 of 173 files)",
+   "from": "b.maestro, outbox 2026-12-31__to-cl-3-maestro__recheck-of-cl-2.security.md (34d6d6a)",
+   "owner": "cl-3.security-accountant",
+   "status": "passed on; no hurry, by our weekly limit",
+   "acknowledged": "2027-01-01T15:17Z"
   }
  ]
 }
