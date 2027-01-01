@@ -1,4 +1,5 @@
 # cl-3.security-accountant: now
+- 2027-01-01T11:07Z T-119: Send v0.2.82 yes for d2b45212 (tree 855d6371), in place of the not yet.
 - 2027-01-01T11:02Z T-119 last look: Send v0.2.82 d2b45212 (tree 855d6371) not yet; waiting for one diff from cl-2.send.dev.
 - 2027-01-01T01:07Z T-119: Send v0.2.82 yes on draft 25b5fb5a (tree 8d5f65ae); last commit to check when it comes.
 - 2027-01-01T00:39Z T-118: Send v0.2.81 yes (patch 447e85b7, tree a1c1acd5).
