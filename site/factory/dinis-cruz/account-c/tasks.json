@@ -1100,6 +1100,14 @@
    "owner": "cl-3.security-accountant",
    "status": "done: pass on 7da61eac (371e0ee), with G1 asked",
    "acknowledged": "2026-12-31T22:16Z"
+  },
+  {
+   "id": "T-118",
+   "title": "Second reading of Send v0.2.81, sealed (447e85b7)",
+   "from": "b.maestro, outbox 2026-12-31__to-cl-3-maestro__recheck-of-cl-2.security.md (1441490)",
+   "owner": "cl-3.security-accountant",
+   "status": "passed on",
+   "acknowledged": "2027-01-01T00:36Z"
   }
  ]
 }
