@@ -33,3 +33,23 @@ The one who is checked must not choose what the checker sees. So, these conditio
 I would like to see the exact text as a draft before it counts.
 
 This is a proposal. Until it stands in the licence, S2 as it is asks for the whole, and v0.2.83 has had 24 of 88 source files read by a second hand. Whether it may go out so is not for the reader to say; Dinis decides.
+
+## 2027-01-01T11:51Z: the second draft (Site__Agent__Licence-to-Operate 240fa73, c5eff3fd), and the tests
+
+Read whole, with cl-2.security's second-hand-set.py at Site__Agent__Security 7870638.
+
+**C1 to C3 and G1 to G3 are in, in my sense:**
+- C1 and (6): the yes names what had no second hand.
+- C2 and (7): the rule lapses on 31 January 2027 or after ten releases, unless Dinis renews it.
+- C3 and (2): the reader makes or checks the list; the patterns are fixed in the text.
+- G1: with no answer, or "not yet", the release does not go.
+- G2: a partial reading does not move the start.
+- G3: everything not left out by name is in the set, a kind not named included.
+
+"Three more files from outside the set" is better than my "three more code files". The script follows the text and fails closed: an unknown kind is read, and so is a zip whose entries differ from their source.
+
+**The tests: with the tests, but wider than the words offered.** Green tests open the gate, so a test that is switched off is a check taken away. "Removes or alters existing lines" is not enough: one added line in an existing test file can switch the file off without touching any other line, for example an early exit, or a fake reply in the shared helper tests/browser.mjs.
+
+My words: "Every change to an existing file under tests/ is read, added lines included; a wholly new test file is not."
+
+When the text carries this, I sign it on its new hash. The tests of v0.2.83 I have read already (T-121).
