@@ -481,3 +481,4 @@
 - 20:10Z wake 440: woke observability (20:20 counting run) and rm.conductor; no new asks or cross-account notes; CRM 199 unchanged, AWS unchanged. Next: send.conductor 21:09, b.maestro ping about 23:09, observability 00:09.
 - 21:10Z wake 441: woke send.conductor and rm.conductor; no new asks or cross-account notes; CRM 199 unchanged, AWS unchanged. Next: b.maestro ping about 23:09, send.conductor 23:09, observability 00:09.
 - 22:10Z wake 442: woke rm.conductor; no new asks or cross-account notes; CRM 199 unchanged, AWS unchanged. Next: send.conductor 23:09, observability 00:09, b.maestro ping about 01:09 (6-hourly overnight).
+- 23:10Z wake 443: woke send.conductor and rm.conductor; passed cl-1's two notes (ace0d70 to rm.conductor, 3b1f6d8 to send.feedback), put both in the 01:09 b.maestro ping; told PA new asks (feedback spend and vault licence, llm #1384 licence); CRM 199 unchanged, AWS unchanged. Next: observability 00:09, send.conductor 01:09.
