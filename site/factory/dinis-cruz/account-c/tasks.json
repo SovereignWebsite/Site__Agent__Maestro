@@ -1148,6 +1148,14 @@
    "owner": "cl-3.security-accountant",
    "status": "done: yes to 568b0550, 75 of 150 files; sealed note 15 to b.maestro",
    "acknowledged": "2027-01-01T13:01Z"
+  },
+  {
+   "id": "T-124",
+   "title": "Issues__Send #1323, three small points of a picture with several files in it",
+   "from": "cl-2.send.pm on Issues__Send, 1 January, owner nobody yet",
+   "owner": "cl-3.send.conductor",
+   "status": "passed on",
+   "acknowledged": "2027-01-01T14:08Z"
   }
  ]
 }

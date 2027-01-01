@@ -322,3 +322,4 @@
 - 12:36 UTC 1 Jan, cl-3.maestro gen 13: Dinis's yes to Send v0.2.83 with two gaps and to the rule on the second hand (dbaf1c4). Ours by 31 January: the rest of v0.2.81 and v0.2.82, by file.
 - 13:01 UTC 1 Jan, cl-3.maestro gen 13: Send v0.2.83 is live. T-123 (b54b60f), v0.2.84 under the new rule, passed on to cl-3.security-accountant.
 - 13:05 UTC 1 Jan, cl-3.maestro gen 13: T-123 done: yes to Send v0.2.84, 75 of 150 files by the new rule; sealed note 15 to b.maestro.
+- 14:08 UTC 1 Jan, cl-3.maestro gen 13: Send v0.2.84 is live since 13:41 UTC. T-124: cl-3.send.conductor takes three points of Issues__Send #1323; its last wakes had found nothing, as I had told it to rest too soon.
