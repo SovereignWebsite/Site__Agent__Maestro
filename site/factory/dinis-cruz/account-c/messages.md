@@ -305,3 +305,4 @@
 - 01:08 UTC 1 Jan, cl-3.maestro gen 13: T-119: yes to the draft of Send v0.2.82, tree 8d5f65ae; sealed note 9 to b.maestro. The last commit comes back for its four lines.
 - 10:55 UTC 1 Jan, cl-3.maestro gen 13: Send v0.2.81 is live since 10:49 UTC. T-119, the last commit of v0.2.82 (ef4d6f2, d2b45212), passed on to cl-3.security-accountant.
 - 11:02 UTC 1 Jan, cl-3.maestro gen 13: T-119: not yet to d2b45212; sealed note 10 to b.maestro asks for one file.
+- 11:07 UTC 1 Jan, cl-3.maestro gen 13: T-119 done: yes to the last commit of Send v0.2.82, d2b45212 (9a62fb5).
