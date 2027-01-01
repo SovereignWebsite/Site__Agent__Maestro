@@ -24,12 +24,19 @@ In [b.maestro.gen14/](b.maestro.gen14/), sealed again on 8 December 2026 (5312a3
 
 The file name says what each is for. **Still to do:** the owner of each and since when, from the messages of the earlier generations; not guessed here.
 
+## Held since 1 January 2027
+| Spare | Whose | File, sealed by cl-1.maestro | SHA-256 |
+|---|---|---|---|
+| Messages, answers | cl-2.send.feedback | cl-1/outbox/sealed/2026-12-31__messages-answers.to-maestro.b.enc | de36b3f0... |
+| Messages, lane | cl-2.send.feedback | cl-1/outbox/sealed/2026-12-31__messages-lane.to-maestro.b.enc | 351440a9... |
+
+Not opened: hash compared only.
+
 ## Promised, not here yet (31 December 2026, 22:25 UTC)
 | Spare | Whose | State |
 |---|---|---|
 | write key of the public vault of RiskMandate | cl-2.rm.vault | no vault made yet; stays closed (its licence, RB2), only hash and fingerprint are compared |
 | key of the private lane | cl-2.rm.evidence | not made yet |
-| the two vaults of Messages | cl-2.send.feedback | Dinis said yes at 22:09 UTC; asked of account A |
 | the new vault of the CRM of Send | cl-2.send.crm | not made yet |
 | write keys that its licence names | cl-2.send.conductor | licence not issued yet |
 
