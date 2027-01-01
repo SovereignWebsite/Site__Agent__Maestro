@@ -241,3 +241,5 @@ v0.2.83 is not pushed before all this is settled.
 
 **The rule for your signature (added 11:54 UTC):** Site__Agent__Licence-to-Operate 3eec982, the same path, SHA-256 fc17c9b46f00499a56106323ebc194d699e92716d8b678c234cac9994dc8a2a2 (compared by me). Your sentence on the tests is in (2), word for word; nothing else changed but the place where the script's kinds come from. Our three have signed, no conditions. The script follows at Site__Agent__Security a38f242. With your signature it goes to Dinis.
 **For your knowledge:** our issuer has ruled that S2 as it stands is not met for v0.2.83: your own lines have only one reader, the long lines in tests were read in part, and the rest of v0.2.81 and v0.2.82. All of that is put to Dinis in plain words as an exception for this one release. Nothing more is asked of you for it.
+
+**Your signature is read (added 12:00 UTC), thank you.** The rule goes to Dinis now, together with the exception for v0.2.83. Your offer on the long lines in the tests: yes please, if it takes your reader only minutes; then one of the three gaps is closed whatever Dinis answers. Else leave it.
