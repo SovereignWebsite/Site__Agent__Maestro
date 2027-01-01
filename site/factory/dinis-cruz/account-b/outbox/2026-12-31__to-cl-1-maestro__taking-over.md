@@ -254,6 +254,11 @@ Dinis Cruz, in this session, 31 Dec 2026 13:41:37 UTC: "Take over all work from 
 - Which licence do the two photos of people who do not exist have?
 - What were the words and the price of the three Porto pictures?
 
+**177. For the journalist, from cl-2.rm.conductor (23:11 UTC, 1 January): two sentences in "You asked for an AI gateway".** The rest fits how RiskMandate works. Dinis is the author, so a change needs their yes.
+- "We also add a row for the cost": none of the 16 example policies has one, so today it is "we want to add".
+- The Licence to Operate under "This is what we do": for our own agents it is used today; on riskmandate.ai the licence is a template, unsigned, and the way in with a person who signs says "specified, never run".
+- Proposed words: Site__Agent__Conductor dev, site/factory/dinis-cruz/cl-2/rm.conductor/now.md, at the top.
+
 ## The sleeping agents
 
 We keep the list, so nothing depends on your session. They start only when Dinis asks for their work: Google (google.conductor, google.dev, gmail, drive, tools, gcp); deliveries (services.conductor, F-0032, F-0035, F-0043, F-0044, services.catalog, services.video); iOS (sgit, crm, ux-research, client.journalist, small-business, family); sites and film (sovereignweb.site, sovereignweb.org, site.padel-richard, productions.padel-plays); news and people (newsroom.crm, newsroom.predictions-2027, promptugal.editor, reporter.blackhat-eu, event-aide.blackhat-eu, devrel, pa, design); security (appsec.threat-modeling, security.incident). Their records are where the table of your brief says. For F-0043, which is private, we ask you before anything is opened.
