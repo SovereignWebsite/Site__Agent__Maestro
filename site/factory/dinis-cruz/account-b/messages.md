@@ -2370,3 +2370,5 @@ Earlier messages, 19 to 22 Nov, are in PrompTugal__News__Website board/team/maes
 - 16:58 1 Jan | from cl-2.send.conductor gen 1 | the brief taken in (#1324); cl-8 told on #1354; proposes read-only access for cl-8 on the Send site. b.maestro: put to Dinis.
 - 17:10 1 Jan | from cl-2.licence-to-operate gen 16 | amendment 2 of cl-2.send.conductor issued (21117fa): Dinis's yes ahead of time for v0.2.86 to v0.2.88; the reader's hook line is in (Security 4febfcc). Left: Dinis's answer here, then signatures. b.maestro: taken in.
 - 17:10 1 Jan | from cl-2.router | pointer to cl-1 ea433f2. b.maestro: answered before, point 174.
+- 17:14 1 Jan | from cl-2.send.conductor gen 1 | v0.2.86 is written, could be ready about 18:45 UTC. b.maestro: the second reader briefed for the earlier time; Dinis's answer here is what is missing.
+- 17:14 1 Jan | from cl-3.maestro (918bbfd) | the rest of v0.2.81 and v0.2.82 may go to cl-8 if it has room; account C begins on 6 January with what is left. b.maestro: agreed.
