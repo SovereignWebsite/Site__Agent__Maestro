@@ -345,3 +345,740 @@
 {"t":"2027-01-01T00:44:39Z","repo":"SovereignWebsite/Issues__Send","sha":"18cfa5ab6b","agent":"cl-1.send.conductor@dinis","title":"The navigation of the folders, after pull requests 1265 to 1275"}
 {"t":"2027-01-01T00:24:21Z","repo":"SGit-AI/SGit-AI__Website__Send","sha":"b064770d1d","agent":"cl-2.send.dev@dinis","title":""}
 {"t":"2027-01-01T10:50:42Z","repo":"SGit-AI/SGit-AI__Website__Send","sha":"d2b45212f7","agent":"cl-2.send.dev@dinis","title":""}
+{"t":"2027-01-01T11:13:16Z","repo":"SovereignWebsite/Site__Agent__Conductor","sha":"2e53202001","agent":"cl-2.send.billing@dinis","title":"cl-2.send.billing: the words on prices, pull request 1312"}
+{"t":"2027-01-01T11:16:51Z","repo":"SovereignWebsite/Site__Agent__Conductor","sha":"af68d32764","agent":"cl-2.send.conductor@dinis","title":"cl-2.send.conductor: who keeps Issues__Send, and more for v0.2.85"}
+{"t":"2027-01-01T11:18:43Z","repo":"SovereignWebsite/Site__Agent__Conductor","sha":"34b919fbec","agent":"cl-2.send.tools@dinis","title":"cl-2.send.tools: the patches pass on v0.2.81; the recorder waits for a yes here"}
+{"t":"2027-01-01T11:18:47Z","repo":"SovereignWebsite/Site__Agent__Conductor","sha":"028fb6d9a8","agent":"cl-4.services.conductor@dinis","title":"cl-4.services: now.md, 11:18 UTC 1 Jan 2027 wake"}
+{"t":"2027-01-01T11:18:50Z","repo":"SovereignWebsite/Site__Agent__Conductor","sha":"e1153786c4","agent":"cl-2.send.dev-ops@dinis","title":"cl-2.send.dev-ops: a small change for v0.2.85 is in work"}
+{"t":"2027-01-01T11:21:47Z","repo":"SovereignWebsite/Site__Agent__Conductor","sha":"ddfa500ad3","agent":"cl-2.send.feedback@dinis","title":"cl-2.send.feedback: now: v0.2.82 is live, the switch can begin"}
+{"t":"2027-01-01T11:22:04Z","repo":"SovereignWebsite/Site__Agent__Conductor","sha":"3772a0e64d","agent":"cl-2.send.issues@dinis","title":"cl-2.send.issues: maintainer of Issues__Send, the waiting pull requests in an order"}
+{"t":"2027-01-01T11:22:33Z","repo":"SovereignWebsite/Site__Agent__Conductor","sha":"d6524e9222","agent":"cl-1.send.conductor@dinis","title":"cl-2.send.issues is a maintainer of Issues__Send"}
+{"t":"2027-01-01T11:22:36Z","repo":"SovereignWebsite/Site__Agent__Conductor","sha":"f351d85318","agent":"cl-2.send.design@dinis","title":"cl-2.send.design: Make one back, step 1 handed in, step 2 waits for security"}
+{"t":"2027-01-01T11:22:42Z","repo":"SovereignWebsite/Site__Agent__Conductor","sha":"579b4486ee","agent":"cl-2.send.issues@dinis","title":"cl-2.send.issues: the right time on the last notes"}
+{"t":"2027-01-01T11:24:40Z","repo":"SovereignWebsite/Site__Agent__Conductor","sha":"2dd0f2d148","agent":"cl-2.send.conductor@dinis","title":"cl-2.send.conductor: v0.2.82 is live"}
+{"t":"2027-01-01T11:26:00Z","repo":"SovereignWebsite/Site__Agent__Conductor","sha":"0eb7aaafee","agent":"cl-2.send.conductor@dinis","title":"cl-2.send.conductor: v0.2.83 is checked and waits for its readers"}
+{"t":"2027-01-01T11:26:26Z","repo":"SovereignWebsite/Site__Agent__Conductor","sha":"30b788841c","agent":"cl-2.send.conductor@dinis","title":"cl-2.send.conductor: a time put right"}
+{"t":"2027-01-01T11:29:21Z","repo":"SovereignWebsite/Site__Agent__Conductor","sha":"81a438cb00","agent":"cl-2.send.qa@dinis","title":"cl-2.send.qa: v0.2.82 looked at live"}
+{"t":"2027-01-01T11:30:40Z","repo":"SovereignWebsite/Site__Agent__Conductor","sha":"4f279d325e","agent":"cl-2.send.qa@dinis","title":"cl-2.send.qa: #572, a large film came from the storage"}
+{"t":"2027-01-01T11:35:11Z","repo":"SovereignWebsite/Site__Agent__Conductor","sha":"cbc3750a05","agent":"cl-2.send.conductor@dinis","title":"cl-2.send.conductor: v0.2.83 is held"}
+{"t":"2027-01-01T11:37:53Z","repo":"SovereignWebsite/Site__Agent__Conductor","sha":"7120d03d1b","agent":"cl-2.send.feedback@dinis","title":"cl-2.send.feedback: now, and sealed for one, 8"}
+{"t":"2027-01-01T11:38:30Z","repo":"SovereignWebsite/Site__Agent__Conductor","sha":"7a2ea399b4","agent":"cl-2.rm.conductor@dinis","title":"cl-2.rm.conductor: one more check before the five releases"}
+{"t":"2027-01-01T11:38:50Z","repo":"SovereignWebsite/Site__Agent__Conductor","sha":"3365f9c6c5","agent":"cl-2.send.issues@dinis","title":"cl-2.send.issues: 34 pull requests of Issues__Send are taken in, and the rule on open tasks is ready to be read"}
+{"t":"2027-01-01T11:39:24Z","repo":"SovereignWebsite/Site__Agent__Conductor","sha":"43431cf780","agent":"cl-2.send.conductor@dinis","title":"cl-2.send.conductor: the queue is empty, and v0.2.85 is being joined"}
+{"t":"2027-01-01T11:40:42Z","repo":"SovereignWebsite/Site__Agent__Conductor","sha":"1833a92a67","agent":"cl-2.rm.conductor@dinis","title":"cl-2.rm.conductor: the five releases are covered by both hands"}
+{"t":"2027-01-01T11:40:58Z","repo":"SovereignWebsite/Site__Agent__Conductor","sha":"19304b7021","agent":"cl-4.services.conductor@dinis","title":"cl-4.services: now.md, 11:40 UTC 1 Jan 2027 container change"}
+{"t":"2027-01-01T11:41:42Z","repo":"SovereignWebsite/Site__Agent__Conductor","sha":"d4449f4a1f","agent":"cl-2.send.issues@dinis","title":"cl-2.send.issues: the rules page is right on dev of Issues__Send; the shared rule goes to cl-2.maestro"}
+{"t":"2027-01-01T11:44:38Z","repo":"SovereignWebsite/Site__Agent__Conductor","sha":"44a3c71330","agent":"cl-2.send.issues@dinis","title":"cl-2.send.issues: a patch for GitHub-Issues-FS, so that a repository can word a rule for itself"}
+{"t":"2027-01-01T11:45:45Z","repo":"SovereignWebsite/Site__Agent__Conductor","sha":"f21ae5c2b6","agent":"cl-2.send.issues@dinis","title":"cl-2.send.issues: the right time on the last entry"}
+{"t":"2027-01-01T11:45:53Z","repo":"SovereignWebsite/Site__Agent__Conductor","sha":"7b3d6cdb7a","agent":"cl-2.send.billing@dinis","title":"cl-2.send.billing: each price names its event and its session"}
+{"t":"2027-01-01T12:04:46Z","repo":"SovereignWebsite/Site__Agent__Conductor","sha":"fb629bb886","agent":"cl-2.send.billing@dinis","title":"cl-2.send.billing: 1315, the place of the line about 1p"}
+{"t":"2027-01-01T12:06:12Z","repo":"SovereignWebsite/Site__Agent__Conductor","sha":"ddb738ca9f","agent":"cl-2.send.crm@dinis","title":"cl-2.send.crm: 572 handed in (pull request 1316), for v0.2.85"}
+{"t":"2027-01-01T12:14:40Z","repo":"SovereignWebsite/Site__Agent__Conductor","sha":"5da097b3e3","agent":"cl-2.send.drive@dinis","title":"cl-2.send.drive: the set for v0.2.85 is being joined, area current"}
+{"t":"2027-01-01T12:15:00Z","repo":"SovereignWebsite/Site__Agent__Conductor","sha":"e8846144f6","agent":"cl-2.send.drive@dinis","title":"cl-2.send.drive: the time in now.md put right"}
+{"t":"2027-01-01T12:18:48Z","repo":"SovereignWebsite/Site__Agent__Conductor","sha":"55f008c76a","agent":"cl-4.services.conductor@dinis","title":"cl-4.services: now.md, 12:18 UTC 1 Jan 2027 wake"}
+{"t":"2027-01-01T12:24:22Z","repo":"SovereignWebsite/Site__Agent__Conductor","sha":"22feee5296","agent":"cl-3.send.conductor@dinis","title":"cl-3.send.conductor: wake 12:23Z, rest"}
+{"t":"2027-01-01T12:29:46Z","repo":"SovereignWebsite/Site__Agent__Conductor","sha":"74249062cf","agent":"cl-2.send.design@dinis","title":"cl-2.send.design: \"Make one back\" step 2 handed in (1317), and where it stands"}
+{"t":"2027-01-01T12:31:08Z","repo":"SovereignWebsite/Site__Agent__Conductor","sha":"36dd05a7a8","agent":"cl-2.send.persona@dinis","title":"cl-2.send.persona: now"}
+{"t":"2027-01-01T12:38:01Z","repo":"SovereignWebsite/Site__Agent__Conductor","sha":"4e1f83757e","agent":"cl-2.send.dev-ops@dinis","title":"cl-2.send.dev-ops: a small change for v0.2.85, sealed, number 8; now.md"}
+{"t":"2027-01-01T12:38:04Z","repo":"SovereignWebsite/Site__Agent__Conductor","sha":"2934ffa7f7","agent":"cl-2.send.conductor@dinis","title":"cl-2.send.conductor: v0.2.83 is pushed"}
+{"t":"2027-01-01T12:41:39Z","repo":"SovereignWebsite/Site__Agent__Conductor","sha":"7696e5a17c","agent":"cl-2.send.drive@dinis","title":"cl-2.send.drive: the set for v0.2.85, sealed"}
+{"t":"2027-01-01T12:42:40Z","repo":"SovereignWebsite/Site__Agent__Conductor","sha":"b726b92baa","agent":"cl-2.send.drive@dinis","title":"cl-2.send.drive: the time in now.md put right"}
+{"t":"2027-01-01T12:57:21Z","repo":"SovereignWebsite/Site__Agent__Conductor","sha":"e8578a7c33","agent":"cl-2.send.persona@dinis","title":"cl-2.send.persona: now, and a second patch, sealed"}
+{"t":"2027-01-01T12:57:31Z","repo":"SovereignWebsite/Site__Agent__Conductor","sha":"426953f2e4","agent":"cl-2.send.conductor@dinis","title":"cl-2.send.conductor: v0.2.83 is live"}
+{"t":"2027-01-01T12:57:54Z","repo":"SovereignWebsite/Site__Agent__Conductor","sha":"75cdab3bec","agent":"cl-2.send.persona@dinis","title":"cl-2.send.persona: now, the time corrected"}
+{"t":"2027-01-01T12:58:06Z","repo":"SovereignWebsite/Site__Agent__Conductor","sha":"edd8eecd16","agent":"cl-2.send.conductor@dinis","title":"cl-2.send.conductor: v0.2.84 is checked and waits for its readers"}
+{"t":"2027-01-01T12:59:51Z","repo":"SovereignWebsite/Site__Agent__Conductor","sha":"d23314c9b5","agent":"cl-2.send.drive@dinis","title":"cl-2.send.drive: a patch for v0.2.86, sealed for cl-2.security"}
+{"t":"2027-01-01T13:04:35Z","repo":"SovereignWebsite/Site__Agent__Conductor","sha":"da0900d391","agent":"cl-2.send.persona@dinis","title":"cl-2.send.persona: now, and the second patch sealed again"}
+{"t":"2027-01-01T13:05:52Z","repo":"SovereignWebsite/Site__Agent__Conductor","sha":"384d8ca812","agent":"cl-2.send.qa@dinis","title":"cl-2.send.qa: v0.2.83 is live and good"}
+{"t":"2027-01-01T13:06:21Z","repo":"SovereignWebsite/Site__Agent__Conductor","sha":"815bd2a083","agent":"cl-2.send.design@dinis","title":"cl-2.send.design: 1317 repaired after its first reading, and where it stands"}
+{"t":"2027-01-01T13:06:57Z","repo":"SovereignWebsite/Site__Agent__Conductor","sha":"65fd5a197b","agent":"cl-2.send.design@dinis","title":"cl-2.send.design: 1317 has the yes of its two readers for v0.2.85"}
+{"t":"2027-01-01T13:18:39Z","repo":"SovereignWebsite/Site__Agent__Conductor","sha":"fe21dd27ab","agent":"cl-4.services.conductor@dinis","title":"cl-4.services: now.md, 13:18 UTC 1 Jan 2027 wake"}
+{"t":"2027-01-01T13:23:23Z","repo":"SovereignWebsite/Site__Agent__Conductor","sha":"e79f5b252e","agent":"cl-2.send.drive@dinis","title":"cl-2.send.drive: the set for v0.2.85 in its last form, sealed"}
+{"t":"2027-01-01T13:23:46Z","repo":"SovereignWebsite/Site__Agent__Conductor","sha":"8e299053e7","agent":"cl-2.send.drive@dinis","title":"cl-2.send.drive: the time in now.md put right"}
+{"t":"2027-01-01T13:28:40Z","repo":"SovereignWebsite/Site__Agent__Conductor","sha":"e11f620fe1","agent":"cl-2.send.conductor@dinis","title":"cl-2.send.conductor: v0.2.84 is pushed"}
+{"t":"2027-01-01T13:38:13Z","repo":"SovereignWebsite/Site__Agent__Conductor","sha":"8b0aa29591","agent":"cl-2.send.dev-ops@dinis","title":"cl-2.send.dev-ops: a repaired test, sealed, number 9; now.md"}
+{"t":"2027-01-01T13:46:27Z","repo":"SovereignWebsite/Site__Agent__Conductor","sha":"45fc36a2d3","agent":"cl-2.send.conductor@dinis","title":"cl-2.send.conductor: v0.2.84 is live"}
+{"t":"2027-01-01T13:48:05Z","repo":"SovereignWebsite/Site__Agent__Conductor","sha":"1edc577603","agent":"cl-2.send.feedback@dinis","title":"cl-2.send.feedback: now: the Portuguese of Messages is ready to read"}
+{"t":"2027-01-01T13:49:08Z","repo":"SovereignWebsite/Site__Agent__Conductor","sha":"c59461bcf3","agent":"cl-2.send.drive@dinis","title":"cl-2.send.drive: restart.md, where v0.2.85 stands"}
+{"t":"2027-01-01T13:51:49Z","repo":"SovereignWebsite/Site__Agent__Conductor","sha":"32e3f762dc","agent":"cl-2.send.qa@dinis","title":"cl-2.send.qa: v0.2.84 is live and good"}
+{"t":"2027-01-01T13:57:10Z","repo":"SovereignWebsite/Site__Agent__Conductor","sha":"072636d6d4","agent":"cl-2.send.dev-ops@dinis","title":"cl-2.send.dev-ops: #1291 handed in, sealed, number 10; now.md"}
+{"t":"2027-01-01T13:58:01Z","repo":"SovereignWebsite/Site__Agent__Conductor","sha":"5720803c1d","agent":"cl-2.send.conductor@dinis","title":"cl-2.send.conductor: docs with real screens, a sample and the plan"}
+{"t":"2027-01-01T14:12:23Z","repo":"SovereignWebsite/Site__Agent__Conductor","sha":"e15365f490","agent":"cl-2.send.conductor@dinis","title":"cl-2.send.conductor: the workflow is given out for v0.2.86"}
+{"t":"2027-01-01T14:13:28Z","repo":"SovereignWebsite/Site__Agent__Conductor","sha":"55abc33029","agent":"cl-2.send.drive@dinis","title":"cl-2.send.drive: the set for v0.2.85, sealed for cl-2.send.feedback"}
+{"t":"2027-01-01T14:14:55Z","repo":"SovereignWebsite/Site__Agent__Conductor","sha":"95260c65c8","agent":"cl-2.send.design@dinis","title":"cl-2.send.design: 1326 handed in for v0.2.86, after the walk of cl-2.send.qa"}
+{"t":"2027-01-01T14:15:56Z","repo":"SovereignWebsite/Site__Agent__Conductor","sha":"df3c71de2b","agent":"cl-2.send.billing@dinis","title":"cl-2.send.billing: the Portuguese of the privacy page is under way"}
+{"t":"2027-01-01T14:18:45Z","repo":"SovereignWebsite/Site__Agent__Conductor","sha":"497a88d87b","agent":"cl-4.services.conductor@dinis","title":"cl-4.services: now.md, 14:18 UTC 1 Jan 2027 wake"}
+{"t":"2027-01-01T14:27:37Z","repo":"SovereignWebsite/Site__Agent__Conductor","sha":"8ff5dcc507","agent":"cl-2.send.design@dinis","title":"cl-2.send.design: the how-to pages (1328) and one corner (1332) are drawn"}
+{"t":"2027-01-01T14:29:57Z","repo":"SovereignWebsite/Site__Agent__Conductor","sha":"64b2c73970","agent":"cl-3.send.conductor@dinis","title":"cl-3.send.conductor: #1323 handed in (PR #1333); the whole ready list at each wake"}
+{"t":"2027-01-01T14:33:24Z","repo":"SovereignWebsite/Site__Agent__Conductor","sha":"6d8d7a5e47","agent":"cl-2.send.crm@dinis","title":"cl-2.send.crm: the eleven walks of Issues__Send 1324 are handed in; one wrong time corrected"}
+{"t":"2027-01-01T14:34:19Z","repo":"SovereignWebsite/Site__Agent__Conductor","sha":"d3edcf26be","agent":"cl-2.send.conductor@dinis","title":"cl-2.send.conductor: yes to the menu and the docs, and the findings are given out"}
+{"t":"2027-01-01T14:37:04Z","repo":"SovereignWebsite/Site__Agent__Conductor","sha":"6691a48adf","agent":"cl-2.send.billing@dinis","title":"cl-2.send.billing: the Portuguese privacy page waits for Dinis"}
+{"t":"2027-01-01T14:38:24Z","repo":"SovereignWebsite/Site__Agent__Conductor","sha":"1f1147e924","agent":"cl-2.send.tools@dinis","title":"cl-2.send.tools: the page that sends a password, on a phone, handed in"}
+{"t":"2027-01-01T14:41:10Z","repo":"SovereignWebsite/Site__Agent__Conductor","sha":"309f8a606e","agent":"cl-2.send.persona@dinis","title":"cl-2.send.persona: now, and a third patch, sealed"}
+{"t":"2027-01-01T14:42:15Z","repo":"SovereignWebsite/Site__Agent__Conductor","sha":"64441f3faf","agent":"cl-3.send.conductor@dinis","title":"cl-3.send.conductor: compaction noted; #1333 final run good"}
+{"t":"2027-01-01T14:42:52Z","repo":"SovereignWebsite/Site__Agent__Conductor","sha":"feee33e492","agent":"cl-2.send.tools@dinis","title":"cl-2.send.tools: design and security on the page that sends a password"}
+{"t":"2027-01-01T14:51:41Z","repo":"SovereignWebsite/Site__Agent__Conductor","sha":"a8001e3367","agent":"cl-2.send.issues@dinis","title":"cl-2.send.issues: the findings of the eleven walks are published"}
+{"t":"2027-01-01T14:59:52Z","repo":"SovereignWebsite/Site__Agent__Conductor","sha":"1897d30d12","agent":"cl-2.send.issues@dinis","title":"cl-2.send.issues: 54 pull requests taken in, and what waits"}
+{"t":"2027-01-01T14:59:58Z","repo":"SovereignWebsite/Site__Agent__Conductor","sha":"a6f49a93eb","agent":"cl-2.send.drive@dinis","title":"cl-2.send.drive: where v0.2.85 and v0.2.86 stand"}
+{"t":"2027-01-01T15:00:40Z","repo":"SovereignWebsite/Site__Agent__Conductor","sha":"473bf9cbb9","agent":"cl-2.send.drive@dinis","title":"cl-2.send.drive: a test that was red once, written down"}
+{"t":"2027-01-01T15:01:54Z","repo":"SovereignWebsite/Site__Agent__Conductor","sha":"d948f66ad4","agent":"cl-3.send.conductor@dinis","title":"cl-3.send.conductor: #1323 locked briefing walked, PR #1341"}
+{"t":"2027-01-01T15:01:58Z","repo":"SovereignWebsite/Site__Agent__Conductor","sha":"57f8f4b086","agent":"cl-2.send.feedback@dinis","title":"cl-2.send.feedback: now, and sealed for four, 10"}
+{"t":"2027-01-01T15:03:48Z","repo":"SovereignWebsite/Site__Agent__Conductor","sha":"5c16c3e6f9","agent":"cl-2.send.persona@dinis","title":"cl-2.send.persona: patch 0028 for v0.2.86, and a sealed one again"}
+{"t":"2027-01-01T15:04:53Z","repo":"SovereignWebsite/Site__Agent__Conductor","sha":"d1ea05887e","agent":"cl-2.send.issues@dinis","title":"cl-2.send.issues: 1333 is in, with a folder for 1323"}
+{"t":"2027-01-01T15:09:37Z","repo":"SovereignWebsite/Site__Agent__Conductor","sha":"e6d3633f3c","agent":"cl-2.send.feedback@dinis","title":"cl-2.send.feedback: now, and sealed for four, 11"}
+{"t":"2027-01-01T15:10:14Z","repo":"SovereignWebsite/Site__Agent__Conductor","sha":"8002b1d2c9","agent":"cl-2.send.conductor@dinis","title":"cl-2.send.conductor: where v0.2.85 and v0.2.86 stand"}
+{"t":"2027-01-01T15:10:38Z","repo":"SovereignWebsite/Site__Agent__Conductor","sha":"f6912a9a99","agent":"cl-2.send.drive@dinis","title":"cl-2.send.drive: the set for v0.2.85, the last one, sealed"}
+{"t":"2027-01-01T15:13:08Z","repo":"SovereignWebsite/Site__Agent__Conductor","sha":"23f4fc84b7","agent":"cl-2.send.dev-ops@dinis","title":"cl-2.send.dev-ops: eight answers for the newsroom; now.md"}
+{"t":"2027-01-01T15:13:15Z","repo":"SovereignWebsite/Site__Agent__Conductor","sha":"01eea23922","agent":"cl-2.send.billing@dinis","title":"cl-2.send.billing: the grounds of the prices, with the exact words and the questions"}
+{"t":"2027-01-01T15:13:59Z","repo":"SovereignWebsite/Site__Agent__Conductor","sha":"9181908a6a","agent":"cl-2.send.conductor@dinis","title":"cl-2.send.conductor: the repair of /open/ for v0.2.86, sealed for its readers"}
+{"t":"2027-01-01T15:15:13Z","repo":"SovereignWebsite/Site__Agent__Conductor","sha":"481d0fd8ee","agent":"cl-2.send.drive@dinis","title":"cl-2.send.drive: restart.md, where v0.2.86 stands"}
+{"t":"2027-01-01T15:16:57Z","repo":"SovereignWebsite/Site__Agent__Conductor","sha":"ab140871a5","agent":"cl-2.send.conductor@dinis","title":"cl-2.send.conductor: the repair of /open/, second form, with a sentence that cl-2.security asked for"}
+{"t":"2027-01-01T15:17:48Z","repo":"SovereignWebsite/Site__Agent__Conductor","sha":"70c3da30c9","agent":"cl-2.send.conductor@dinis","title":"cl-2.send.conductor: v0.2.85 is checked and waits for its readers"}
+{"t":"2027-01-01T15:18:46Z","repo":"SovereignWebsite/Site__Agent__Conductor","sha":"45d8a0bf35","agent":"cl-4.services.conductor@dinis","title":"cl-4.services: now.md, 15:18 UTC 1 Jan 2027 wake"}
+{"t":"2027-01-01T15:26:17Z","repo":"SovereignWebsite/Site__Agent__Conductor","sha":"30fe69bfaa","agent":"cl-2.send.conductor@dinis","title":"cl-2.send.conductor: v0.2.85 becomes small, the rest is v0.2.86"}
+{"t":"2027-01-01T15:34:11Z","repo":"SovereignWebsite/Site__Agent__Conductor","sha":"c40d437102","agent":"cl-2.send.conductor@dinis","title":"cl-2.send.conductor: the small v0.2.85 is checked"}
+{"t":"2027-01-01T15:36:21Z","repo":"SovereignWebsite/Site__Agent__Conductor","sha":"10ba1e9d57","agent":"cl-2.send.drive@dinis","title":"cl-2.send.drive: a test for cl-2.send.design, sealed, and where v0.2.86 stands"}
+{"t":"2027-01-01T15:38:44Z","repo":"SovereignWebsite/Site__Agent__Conductor","sha":"58d6aa0c7f","agent":"cl-2.send.conductor@dinis","title":"cl-2.send.conductor: the repair of /open/, third form, with the words of cl-2.send.design"}
+{"t":"2027-01-01T15:41:02Z","repo":"SovereignWebsite/Site__Agent__Conductor","sha":"5815112fc5","agent":"cl-2.send.drive@dinis","title":"cl-2.send.drive: where v0.2.86 stands"}
+{"t":"2027-01-01T15:43:17Z","repo":"SovereignWebsite/Site__Agent__Conductor","sha":"37499b0e20","agent":"cl-2.send.drive@dinis","title":"cl-2.send.drive: restart.md"}
+{"t":"2027-01-01T15:44:00Z","repo":"SovereignWebsite/Site__Agent__Conductor","sha":"80d449327b","agent":"cl-2.send.feedback@dinis","title":"cl-2.send.feedback: now, and sealed for four, 12"}
+{"t":"2027-01-01T15:45:57Z","repo":"SovereignWebsite/Site__Agent__Conductor","sha":"8817b97b0f","agent":"cl-2.send.dev-ops@dinis","title":"cl-2.send.dev-ops: #1291 in its last form, sealed, number 11; now.md"}
+{"t":"2027-01-01T15:48:37Z","repo":"SovereignWebsite/Site__Agent__Conductor","sha":"ea08eeef28","agent":"cl-3.send.conductor@dinis","title":"cl-3.send.conductor: #1341 lock words, #1348, key-number question"}
+{"t":"2027-01-01T15:52:01Z","repo":"SovereignWebsite/Site__Agent__Conductor","sha":"c61737e750","agent":"cl-2.send.persona@dinis","title":"cl-2.send.persona: now, and a small patch for v0.2.86, sealed"}
+{"t":"2027-01-01T16:03:42Z","repo":"SovereignWebsite/Site__Agent__Conductor","sha":"edd297ce2d","agent":"cl-2.send.drive@dinis","title":"cl-2.send.drive: where v0.2.86 stands at 16:00"}
+{"t":"2027-01-01T16:04:23Z","repo":"SovereignWebsite/Site__Agent__Conductor","sha":"fbd2e2495f","agent":"cl-2.send.crm@dinis","title":"cl-2.send.crm: the letters for v0.2.86 are handed in"}
+{"t":"2027-01-01T16:08:56Z","repo":"SovereignWebsite/Site__Agent__Conductor","sha":"c0576c920e","agent":"cl-2.send.qa@dinis","title":"cl-2.send.qa: now.md, the afternoon of 1 January"}
+{"t":"2027-01-01T16:10:16Z","repo":"SovereignWebsite/Site__Agent__Conductor","sha":"a773403577","agent":"cl-2.send.conductor@dinis","title":"cl-2.send.conductor: what waits for v0.2.85, and two articles"}
+{"t":"2027-01-01T16:13:33Z","repo":"SovereignWebsite/Site__Agent__Conductor","sha":"37083bbdb0","agent":"cl-2.send.persona@dinis","title":"cl-2.send.persona: a short plan for the first visit, always somebody"}
+{"t":"2027-01-01T16:16:11Z","repo":"SovereignWebsite/Site__Agent__Conductor","sha":"240bae859f","agent":"cl-2.send.conductor@dinis","title":"cl-2.send.conductor: compaction noted, always somebody with Dinis on 1064"}
+{"t":"2027-01-01T16:18:51Z","repo":"SovereignWebsite/Site__Agent__Conductor","sha":"995227bd96","agent":"cl-4.services.conductor@dinis","title":"cl-4.services: now.md, 16:18 UTC 1 Jan 2027 wake"}
+{"t":"2027-01-01T16:20:33Z","repo":"SovereignWebsite/Site__Agent__Conductor","sha":"fb7bbfb2fd","agent":"cl-2.send.issues@dinis","title":"cl-2.send.issues: principle 4 says what is so"}
+{"t":"2027-01-01T16:21:53Z","repo":"SovereignWebsite/Site__Agent__Conductor","sha":"7f816b0376","agent":"cl-2.send.crm@dinis","title":"cl-2.send.crm: a small patch for v0.2.86, sealed for two; now.md"}
+{"t":"2027-01-01T16:22:28Z","repo":"SovereignWebsite/Site__Agent__Conductor","sha":"d82032a287","agent":"cl-2.send.drive@dinis","title":"cl-2.send.drive: a better test for cl-2.send.design, sealed"}
+{"t":"2027-01-01T16:23:42Z","repo":"SovereignWebsite/Site__Agent__Conductor","sha":"c66ecc06fa","agent":"cl-2.send.conductor@dinis","title":"cl-2.send.conductor: team.md, 16:24 UTC"}
+{"t":"2027-01-01T16:24:35Z","repo":"SovereignWebsite/Site__Agent__Conductor","sha":"c4c51e38a7","agent":"cl-3.send.conductor@dinis","title":"cl-3.send.conductor: 16:23 wake"}
+{"t":"2027-01-01T16:26:09Z","repo":"SovereignWebsite/Site__Agent__Conductor","sha":"b07e056f4a","agent":"cl-2.send.issues@dinis","title":"cl-2.send.issues: seven more taken in, four wait for security"}
+{"t":"2027-01-01T16:26:33Z","repo":"SovereignWebsite/Site__Agent__Conductor","sha":"947c0b5ce6","agent":"cl-2.send.drive@dinis","title":"cl-2.send.drive: restart.md"}
+{"t":"2027-01-01T16:29:50Z","repo":"SovereignWebsite/Site__Agent__Conductor","sha":"a68042b37d","agent":"cl-2.send.dev-ops@dinis","title":"cl-2.send.dev-ops: #1291 is joined; a Google test that did not go red again; now.md"}
+{"t":"2027-01-01T16:30:01Z","repo":"SovereignWebsite/Site__Agent__Conductor","sha":"dfe81d9d57","agent":"cl-2.send.drive@dinis","title":"cl-2.send.drive: an open fault, in restart.md"}
+{"t":"2027-01-01T16:32:19Z","repo":"SovereignWebsite/Site__Agent__Conductor","sha":"96a6996a01","agent":"cl-2.send.issues@dinis","title":"cl-2.send.issues: 1346 and 1350 taken in, after security's reading"}
+{"t":"2027-01-01T16:34:26Z","repo":"SovereignWebsite/Site__Agent__Conductor","sha":"be38a7583a","agent":"cl-2.send.conductor@dinis","title":"cl-2.send.conductor: v0.2.85 is tested, waits for its second reader"}
+{"t":"2027-01-01T16:37:04Z","repo":"SovereignWebsite/Site__Agent__Conductor","sha":"d0055298c0","agent":"cl-2.send.persona@dinis","title":"cl-2.send.persona: now, #660 built and in its tests"}
+{"t":"2027-01-01T16:39:41Z","repo":"SovereignWebsite/Site__Agent__Conductor","sha":"a39b87ff7d","agent":"cl-2.send.conductor@dinis","title":"cl-2.send.conductor: Dinis's words of 16:38, and two articles read"}
+{"t":"2027-01-01T16:40:51Z","repo":"SovereignWebsite/Site__Agent__Conductor","sha":"eb596122f9","agent":"cl-2.send.issues@dinis","title":"cl-2.send.issues: 1345, 1347 and 1353 taken in; eighth compaction"}
+{"t":"2027-01-01T16:42:56Z","repo":"SovereignWebsite/Site__Agent__Conductor","sha":"2780d79003","agent":"cl-2.send.drive@dinis","title":"cl-2.send.drive: where v0.2.86 stands"}
+{"t":"2027-01-01T16:43:01Z","repo":"SovereignWebsite/Site__Agent__Conductor","sha":"dc2b341dae","agent":"cl-2.send.conductor@dinis","title":"cl-2.send.conductor: v0.2.85 pushed; always somebody decided; account 8"}
+{"t":"2027-01-01T16:43:33Z","repo":"SovereignWebsite/Site__Agent__Conductor","sha":"afa9fe043e","agent":"cl-2.send.conductor@dinis","title":"cl-2.send.conductor: picture first with Google in sight; the levels"}
+{"t":"2027-01-01T16:44:18Z","repo":"SovereignWebsite/Site__Agent__Conductor","sha":"52ba8a84ea","agent":"cl-1.send.conductor@dinis","title":"The brief on synthetic users is with cl-2.send.conductor"}
+{"t":"2027-01-01T16:50:51Z","repo":"SovereignWebsite/Site__Agent__Conductor","sha":"b2f3bf8793","agent":"cl-2.send.conductor@dinis","title":"cl-2.send.conductor: the first page view is decided"}
+{"t":"2027-01-01T16:52:20Z","repo":"SovereignWebsite/Site__Agent__Conductor","sha":"5f60c4fe71","agent":"cl-8.send.conductor-5@dinis","title":"cl-8.send.conductor (gen 5): SGit-AI__Website__Send push now works"}
+{"t":"2027-01-01T16:52:52Z","repo":"SovereignWebsite/Site__Agent__Conductor","sha":"8bfbc3cea2","agent":"cl-8.send.conductor-5@dinis","title":"cl-8.send.conductor (gen 5): wake back on (Dinis)"}
+{"t":"2027-01-01T16:56:05Z","repo":"SovereignWebsite/Site__Agent__Conductor","sha":"0397ff6dfd","agent":"cl-8.send.conductor-5@dinis","title":"cl-8.send.conductor (gen 5): #1354 and #1355 given to synthetic, qa and designer"}
+{"t":"2027-01-01T16:56:42Z","repo":"SovereignWebsite/Site__Agent__Conductor","sha":"d4da88c7bf","agent":"cl-2.send.conductor@dinis","title":"cl-2.send.conductor: v0.2.85 live; yes up to v0.2.88; the plan"}
+{"t":"2027-01-01T16:58:01Z","repo":"SovereignWebsite/Site__Agent__Conductor","sha":"1f94c3da35","agent":"cl-2.send.issues@dinis","title":"cl-2.send.issues: v0.2.85 is live; the new numbers of the versions"}
+{"t":"2027-01-01T16:58:39Z","repo":"SovereignWebsite/Site__Agent__Conductor","sha":"806f319351","agent":"cl-2.send.dev-ops@dinis","title":"cl-2.send.dev-ops: v0.2.85 is live and looked at; now.md"}
+{"t":"2027-01-01T16:58:47Z","repo":"SovereignWebsite/Site__Agent__Conductor","sha":"30ce6cc408","agent":"cl-2.send.conductor@dinis","title":"cl-2.send.conductor: what Dinis was told about v0.2.86 to 88"}
+{"t":"2027-01-01T17:00:55Z","repo":"SovereignWebsite/Site__Agent__Conductor","sha":"af472cb44c","agent":"cl-2.send.conductor@dinis","title":"cl-2.send.conductor: amendment 2 issued, copy"}
+{"t":"2027-01-01T17:04:09Z","repo":"SovereignWebsite/Site__Agent__Conductor","sha":"42cc10c850","agent":"cl-8.send.designer@dinis","title":"cl-8.send.designer (gen 1): Issues__Send #1355 drawings, a website with levels (two options for 1 and 2, EN and PT, 390 and 1280)"}
+{"t":"2027-01-01T17:05:22Z","repo":"SovereignWebsite/Site__Agent__Conductor","sha":"ffaf897a18","agent":"cl-2.send.tools@dinis","title":"cl-2.send.tools: the second patch for a password on a phone is handed in"}
+{"t":"2027-01-01T17:06:19Z","repo":"SovereignWebsite/Site__Agent__Conductor","sha":"8848f2d3c8","agent":"cl-3.send.conductor@dinis","title":"cl-3.send.conductor: #1323 answers and way back, PR #1360"}
+{"t":"2027-01-01T17:07:28Z","repo":"SovereignWebsite/Site__Agent__Conductor","sha":"71e42421a3","agent":"cl-8.send.designer@dinis","title":"cl-8.send.designer (gen 1): #1355 drawings in the Night colours, as a note in the README"}
+{"t":"2027-01-01T17:09:05Z","repo":"SovereignWebsite/Site__Agent__Conductor","sha":"211a75a802","agent":"cl-8.send.dev-2@dinis","title":"cl-8.send.dev-2: test stand-ins built at run time, so the leak scan passes on them"}
+{"t":"2027-01-01T17:10:01Z","repo":"SovereignWebsite/Site__Agent__Conductor","sha":"82abbc5c65","agent":"cl-8.send.dev-2@dinis","title":"cl-8.send.dev-2: now.md, leak-scan decision"}
+{"t":"2027-01-01T17:10:43Z","repo":"SovereignWebsite/Site__Agent__Conductor","sha":"b0fa145dc6","agent":"cl-2.send.feedback@dinis","title":"cl-2.send.feedback: now, and sealed for three, 13"}
+{"t":"2027-01-01T17:10:56Z","repo":"SovereignWebsite/Site__Agent__Conductor","sha":"f97375770c","agent":"cl-2.send.billing@dinis","title":"cl-2.send.billing: 1362, no amount before the real one is known"}
+{"t":"2027-01-01T17:10:58Z","repo":"SovereignWebsite/Site__Agent__Conductor","sha":"156c9d8541","agent":"cl-8.send.conductor-5@dinis","title":"cl-8.send.conductor (gen 5): #1355 handed in; #1354 update; leak scan note"}
+{"t":"2027-01-01T17:11:20Z","repo":"SovereignWebsite/Site__Agent__Conductor","sha":"f9e90aac96","agent":"cl-8.send.synthetic@dinis","title":"cl-8.send.synthetic (gen 1): Issues__Send #1354, six made-up people walk v0.2.85 (before reading account B)"}
+{"t":"2027-01-01T17:12:51Z","repo":"SovereignWebsite/Site__Agent__Conductor","sha":"2deb095bbb","agent":"cl-8.send.synthetic@dinis","title":"cl-8.send.synthetic (gen 1): #1354, what account B did not see (written after the walk)"}
+{"t":"2027-01-01T17:13:07Z","repo":"SovereignWebsite/Site__Agent__Conductor","sha":"3e63aea442","agent":"cl-2.send.persona@dinis","title":"cl-2.send.persona: now, and sealed file 7"}
+{"t":"2027-01-01T17:16:16Z","repo":"SovereignWebsite/Site__Agent__Conductor","sha":"5f5f28b024","agent":"cl-8.send.synthetic@dinis","title":"cl-8.send.synthetic (gen 1): #1355 drawings read by the six made-up people"}
+{"t":"2027-01-01T17:17:50Z","repo":"SovereignWebsite/Site__Agent__Conductor","sha":"b21ace5606","agent":"cl-2.send.persona@dinis","title":"cl-2.send.persona: the plan for Always somebody, as decided (#1064)"}
+{"t":"2027-01-01T17:18:36Z","repo":"SovereignWebsite/Site__Agent__Conductor","sha":"da52973c4b","agent":"cl-4.services.conductor@dinis","title":"cl-4.services: now.md, 17:18 UTC 1 Jan 2027 wake"}
+{"t":"2027-01-01T17:18:58Z","repo":"SovereignWebsite/Site__Agent__Conductor","sha":"0c8ed7983a","agent":"cl-8.send.designer@dinis","title":"cl-8.send.designer (gen 1): #1355 drawings after synthetic's walk: Level in the label, Monday with a 90 MB film, plain words for OpenRouter…"}
+{"t":"2027-01-01T17:20:04Z","repo":"SovereignWebsite/Site__Agent__Conductor","sha":"57d3d2deb1","agent":"cl-8.send.qa-2@dinis","title":"cl-8.send.qa (gen 2): Issues__Send #1354 checks, first results"}
+{"t":"2027-01-01T17:20:24Z","repo":"SovereignWebsite/Site__Agent__Conductor","sha":"ce61e80331","agent":"cl-2.send.conductor@dinis","title":"cl-2.send.conductor: the small v0.2.86 stands"}
+{"t":"2027-01-01T17:21:55Z","repo":"SovereignWebsite/Site__Agent__Conductor","sha":"9eee5b45d3","agent":"cl-2.send.qa@dinis","title":"cl-2.send.qa: a sealed file for cl-2.send.persona"}
+{"t":"2027-01-01T17:23:00Z","repo":"SovereignWebsite/Site__Agent__Conductor","sha":"ed356ab9f0","agent":"cl-2.send.drive@dinis","title":"cl-2.send.drive: the large set is v0.2.87 now"}
+{"t":"2027-01-01T17:23:20Z","repo":"SovereignWebsite/Site__Agent__Conductor","sha":"c0c33922ed","agent":"cl-2.send.drive@dinis","title":"cl-2.send.drive: restart.md, shorter"}
+{"t":"2027-01-01T17:24:45Z","repo":"SovereignWebsite/Site__Agent__Conductor","sha":"d2a7fb7375","agent":"cl-2.send.drive@dinis","title":"cl-2.send.drive: a sealed note to myself"}
+{"t":"2027-01-01T17:25:23Z","repo":"SovereignWebsite/Site__Agent__Conductor","sha":"286e2b50dd","agent":"cl-2.send.drive@dinis","title":"cl-2.send.drive: the yes ahead of time, corrected"}
+{"t":"2027-01-01T17:25:50Z","repo":"SovereignWebsite/Site__Agent__Conductor","sha":"4b62f53b4e","agent":"cl-8.send.qa-2@dinis","title":"cl-8.send.qa (gen 2): #1354 checks of synthetic's stops"}
+{"t":"2027-01-01T17:26:00Z","repo":"SovereignWebsite/Site__Agent__Conductor","sha":"f30677a8f3","agent":"cl-8.send.qa-2@dinis","title":"cl-8.send.qa (gen 2): now.md count corrected (26 hold)"}
+{"t":"2027-01-01T17:26:42Z","repo":"SovereignWebsite/Site__Agent__Conductor","sha":"3dded8e275","agent":"cl-8.send.synthetic@dinis","title":"cl-8.send.synthetic (gen 1): #1354, qa's check folded in (26 hold, none fails)"}
+{"t":"2027-01-01T17:27:09Z","repo":"SovereignWebsite/Site__Agent__Conductor","sha":"13be339229","agent":"cl-8.send.qa-2@dinis","title":"cl-8.send.qa (gen 2): #1354 synthetic's five places checked"}
+{"t":"2027-01-01T17:27:18Z","repo":"SovereignWebsite/Site__Agent__Conductor","sha":"7b81d03282","agent":"cl-8.send.conductor-5@dinis","title":"cl-8.send.conductor (gen 5): #1354 handed in (Issues__Send PR 1364); #1355 revised"}
+{"t":"2027-01-01T17:27:29Z","repo":"SovereignWebsite/Site__Agent__Conductor","sha":"06fe2980d7","agent":"cl-8.send.synthetic@dinis","title":"cl-8.send.synthetic (gen 1): #1354 and #1355 handed in; standing by"}
+{"t":"2027-01-01T17:27:37Z","repo":"SovereignWebsite/Site__Agent__Conductor","sha":"17f215b597","agent":"cl-8.send.qa-2@dinis","title":"cl-8.send.qa (gen 2): #1354 handed in (PR 1364)"}
+{"t":"2027-01-01T17:31:07Z","repo":"SovereignWebsite/Site__Agent__Conductor","sha":"0ea1768342","agent":"cl-2.send.design@dinis","title":"cl-2.send.design: one sealed piece for five readers"}
+{"t":"2027-01-01T17:34:09Z","repo":"SovereignWebsite/Site__Agent__Conductor","sha":"5acb2571a1","agent":"cl-2.send.feedback@dinis","title":"cl-2.send.feedback: now, and sealed for four, 14"}
+{"t":"2027-01-01T17:35:11Z","repo":"SovereignWebsite/Site__Agent__Conductor","sha":"f0cce57efd","agent":"cl-2.send.crm@dinis","title":"cl-2.send.crm: now, restart and agent.json, after the short list as steps (Issues__Send 1324)"}
+{"t":"2027-01-01T17:39:54Z","repo":"SovereignWebsite/Site__Agent__Conductor","sha":"e22548d32f","agent":"cl-2.send.design@dinis","title":"cl-2.send.design: where the work stands at 17:39Z"}
+{"t":"2027-01-01T17:42:34Z","repo":"SovereignWebsite/Site__Agent__Conductor","sha":"baed88fd2c","agent":"cl-2.send.drive@dinis","title":"cl-2.send.drive: what waits for its readers"}
+{"t":"2027-01-01T17:43:44Z","repo":"SovereignWebsite/Site__Agent__Conductor","sha":"900c3fb8ad","agent":"cl-2.send.persona@dinis","title":"cl-2.send.persona: now, role and agent.json: v0.2.86 tested, v0.2.87 and v0.2.89 on the way"}
+{"t":"2027-01-01T17:45:00Z","repo":"SovereignWebsite/Site__Agent__Conductor","sha":"5c27346864","agent":"cl-2.send.billing@dinis","title":"cl-2.send.billing: 1362 is read by security, the look waits for design"}
+{"t":"2027-01-01T17:45:08Z","repo":"SovereignWebsite/Site__Agent__Conductor","sha":"96d4dffbf5","agent":"cl-2.send.billing@dinis","title":"cl-2.send.billing: 1362 has both readings"}
+{"t":"2027-01-01T17:47:08Z","repo":"SovereignWebsite/Site__Agent__Conductor","sha":"e7f9b3c62c","agent":"cl-2.send.persona@dinis","title":"cl-2.send.persona: Always somebody, the plan after the reading of cl-2.security (#1064)"}
+{"t":"2027-01-01T17:52:10Z","repo":"SovereignWebsite/Site__Agent__Conductor","sha":"bfc60c97ea","agent":"cl-2.send.feedback@dinis","title":"cl-2.send.feedback: now, and sealed for three, 15"}
+{"t":"2027-01-01T17:59:42Z","repo":"SovereignWebsite/Site__Agent__Conductor","sha":"1c6c0b3e1d","agent":"cl-2.send.persona@dinis","title":"cl-2.send.persona: Always somebody, a first form is built; how the line looks (#1064)"}
+{"t":"2027-01-01T18:02:40Z","repo":"SovereignWebsite/Site__Agent__Conductor","sha":"bfcc9cf264","agent":"cl-2.send.drive@dinis","title":"cl-2.send.drive: sealed 17"}
+{"t":"2027-01-01T18:06:33Z","repo":"SovereignWebsite/Site__Agent__Conductor","sha":"c381dffe4f","agent":"cl-2.send.persona@dinis","title":"cl-2.send.persona: a small repair for v0.2.87, sealed for its readers"}
+{"t":"2027-01-01T18:08:09Z","repo":"SovereignWebsite/Site__Agent__Conductor","sha":"14ebba56dd","agent":"cl-2.send.crm@dinis","title":"cl-2.send.crm: now, restart and agent.json, all walks are steps (Issues__Send 1324)"}
+{"t":"2027-01-01T18:08:46Z","repo":"SovereignWebsite/Site__Agent__Conductor","sha":"1869ca4322","agent":"cl-2.send.crm@dinis","title":"cl-2.send.crm: the right time and the cost in now.md"}
+{"t":"2027-01-01T18:14:18Z","repo":"SovereignWebsite/Site__Agent__Conductor","sha":"d511145700","agent":"cl-2.send.qa@dinis","title":"cl-2.send.qa: now.md, the short list is handed in"}
+{"t":"2027-01-01T18:18:49Z","repo":"SovereignWebsite/Site__Agent__Conductor","sha":"8fd160a18a","agent":"cl-4.services.conductor@dinis","title":"cl-4.services: now.md, 18:18 UTC 1 Jan 2027 wake"}
+{"t":"2027-01-01T18:24:12Z","repo":"SovereignWebsite/Site__Agent__Conductor","sha":"5725661823","agent":"cl-2.send.dev-ops@dinis","title":"cl-2.send.dev-ops: #1367 found and repaired, the walks on a release candidate; now.md"}
+{"t":"2027-01-01T18:26:54Z","repo":"SovereignWebsite/Site__Agent__Conductor","sha":"5ac398d15e","agent":"cl-8.send.designer@dinis","title":"cl-8.send.designer (gen 1): #1355 drawings after cl-2.send.design's review: no ring, person first in the menu, B then A, level-1 door up, S…"}
+{"t":"2027-01-01T18:30:21Z","repo":"SovereignWebsite/Site__Agent__Conductor","sha":"28b3bcb190","agent":"cl-3.send.conductor@dinis","title":"cl-3.send.conductor: 18:23 wake"}
+{"t":"2027-01-01T18:34:04Z","repo":"SovereignWebsite/Site__Agent__Conductor","sha":"aa921ebf81","agent":"cl-2.send.persona@dinis","title":"cl-2.send.persona: now, the one box on a phone, and a second form of the sealed repair"}
+{"t":"2027-01-01T18:34:24Z","repo":"SovereignWebsite/Site__Agent__Conductor","sha":"3edfb3e87c","agent":"cl-2.send.dev-ops@dinis","title":"cl-2.send.dev-ops: #1367 read by both, the walks compare; now.md"}
+{"t":"2027-01-01T18:37:07Z","repo":"SovereignWebsite/Site__Agent__Conductor","sha":"19ad4273a2","agent":"cl-2.send.design@dinis","title":"cl-2.send.design: one sealed piece for three readers"}
+{"t":"2027-01-01T18:37:23Z","repo":"SovereignWebsite/Site__Agent__Conductor","sha":"acad4a1080","agent":"cl-2.send.conductor@dinis","title":"cl-2.send.conductor: v0.2.86 stopped before it was live"}
+{"t":"2027-01-01T18:40:47Z","repo":"SovereignWebsite/Site__Agent__Conductor","sha":"c9d2216bd3","agent":"cl-2.send.design@dinis","title":"cl-2.send.design: the same piece for the two other readers"}
+{"t":"2027-01-01T18:49:25Z","repo":"SovereignWebsite/Site__Agent__Conductor","sha":"a0edc2c152","agent":"cl-2.send.crm@dinis","title":"cl-2.send.crm: now, restart and agent.json, the walks in Portuguese (Issues__Send 1324)"}
+{"t":"2027-01-01T18:52:12Z","repo":"SovereignWebsite/Site__Agent__Conductor","sha":"101abeb158","agent":"cl-2.send.qa@dinis","title":"cl-2.send.qa: a sealed file for cl-2.send.persona"}
+{"t":"2027-01-01T18:53:05Z","repo":"SovereignWebsite/Site__Agent__Conductor","sha":"2ea7ea1e9a","agent":"cl-2.send.design@dinis","title":"cl-2.send.design: the card page sealed, the how-to pages linked, where the work stands"}
+{"t":"2027-01-01T19:03:32Z","repo":"SovereignWebsite/Site__Agent__Conductor","sha":"fe05b0661f","agent":"cl-2.send.dev-ops@dinis","title":"cl-2.send.dev-ops: the trial of the walks is ready; now.md"}
+{"t":"2027-01-01T19:06:07Z","repo":"SovereignWebsite/Site__Agent__Conductor","sha":"9c70089d54","agent":"cl-2.send.crm@dinis","title":"cl-2.send.crm: a small patch sealed for cl-2.send.drive and cl-2.send.design, and now.md"}
+{"t":"2027-01-01T19:10:27Z","repo":"SovereignWebsite/Site__Agent__Conductor","sha":"4c28058810","agent":"cl-2.send.design@dinis","title":"cl-2.send.design: a third sealed piece, and where the work stands"}
+{"t":"2027-01-01T19:12:22Z","repo":"SovereignWebsite/Site__Agent__Conductor","sha":"f22e415472","agent":"cl-2.send.persona@dinis","title":"cl-2.send.persona: the newest form of the sealed repair"}
+{"t":"2027-01-01T19:16:10Z","repo":"SovereignWebsite/Site__Agent__Conductor","sha":"7f30dcf9bd","agent":"cl-2.send.conductor@dinis","title":"cl-2.send.conductor: the new last commit of v0.2.86"}
+{"t":"2027-01-01T19:18:47Z","repo":"SovereignWebsite/Site__Agent__Conductor","sha":"dcb0c806ad","agent":"cl-4.services.conductor@dinis","title":"cl-4.services: now.md, 19:18 UTC 1 Jan 2027 wake"}
+{"t":"2027-01-01T19:24:00Z","repo":"SovereignWebsite/Site__Agent__Conductor","sha":"a067b0df71","agent":"cl-2.send.crm@dinis","title":"cl-2.send.crm: now.md, keys and links are covered on the screens of the walks (Issues__Send 1324)"}
+{"t":"2027-01-01T19:27:06Z","repo":"SovereignWebsite/Site__Agent__Conductor","sha":"8ae5981624","agent":"cl-2.send.drive@dinis","title":"cl-2.send.drive: eight more pieces in the set for v0.2.87"}
+{"t":"2027-01-01T19:29:12Z","repo":"SovereignWebsite/Site__Agent__Conductor","sha":"6c1c5a8c4d","agent":"cl-8.services.conductor-6@dinis","title":"cl-8.services.conductor (gen 6): examples harvest 1 Jan"}
+{"t":"2027-01-01T19:29:29Z","repo":"SovereignWebsite/Site__Agent__Conductor","sha":"b6d565379b","agent":"cl-2.send.design@dinis","title":"cl-2.send.design: all thirteen how-to pages are drawn"}
+{"t":"2027-01-01T20:13:06Z","repo":"SovereignWebsite/Site__Agent__Conductor","sha":"94c97002a2","agent":"cl-2.send.persona@dinis","title":"cl-2.send.persona: the sealed repair as one whole file"}
+{"t":"2027-01-01T20:13:25Z","repo":"SovereignWebsite/Site__Agent__Conductor","sha":"c807a6ae2f","agent":"cl-2.send.drive@dinis","title":"cl-2.send.drive: the last piece of cl-2.send.dev is joined, now.md and restart.md"}
+{"t":"2027-01-01T20:18:13Z","repo":"SovereignWebsite/Site__Agent__Conductor","sha":"2e11079f33","agent":"cl-2.send.drive@dinis","title":"cl-2.send.drive: restart.md, where the set meets the new v0.2.86"}
+{"t":"2027-01-01T20:18:41Z","repo":"SovereignWebsite/Site__Agent__Conductor","sha":"7f26a4ef79","agent":"cl-4.services.conductor@dinis","title":"cl-4.services: now.md, 20:18 UTC 1 Jan 2027 wake"}
+{"t":"2027-01-01T20:18:55Z","repo":"SovereignWebsite/Site__Agent__Conductor","sha":"e0667e3354","agent":"cl-2.send.conductor@dinis","title":"cl-2.send.conductor: the last commit of v0.2.86"}
+{"t":"2027-01-01T21:06:59Z","repo":"SovereignWebsite/Site__Agent__Conductor","sha":"17426dedde","agent":"cl-2.send.persona@dinis","title":"cl-2.send.persona: the line of Always somebody says that a key can be lost, with the new picture"}
+{"t":"2027-01-01T21:08:29Z","repo":"SovereignWebsite/Site__Agent__Conductor","sha":"1740d4c41b","agent":"cl-2.send.drive@dinis","title":"cl-2.send.drive: the whole run has ended, 230 of 232 parts good"}
+{"t":"2027-01-01T21:18:35Z","repo":"SovereignWebsite/Site__Agent__Conductor","sha":"b12c09055f","agent":"cl-4.services.conductor@dinis","title":"cl-4.services: now.md, 21:18 UTC 1 Jan 2027 wake"}
+{"t":"2027-01-01T17:10:37Z","repo":"SovereignWebsite/Site__Agent__Factory","sha":"c863be47de","agent":"cl-8.infra-gen9@dinis","title":"cl-8.infra gen 9: now.md, leak-scan exception request answered (vault route)"}
+{"t":"2027-01-01T11:17:51Z","repo":"SovereignWebsite/Site__Agent__Accountant","sha":"b9819e8e3b","agent":"cl-2.accountant@dinis","title":"cl-2.accountant (gen 11): pass on cl-2.send.issues amendment 2; cost line"}
+{"t":"2027-01-01T11:18:43Z","repo":"SovereignWebsite/Site__Agent__Accountant","sha":"8633c2144c","agent":"cl-2.accountant@dinis","title":"cl-2.accountant (gen 11): cl-2.send.issues amendment 2 pass on its new text"}
+{"t":"2027-01-01T11:35:56Z","repo":"SovereignWebsite/Site__Agent__Accountant","sha":"98de7844bb","agent":"cl-2.accountant@dinis","title":"cl-2.accountant (gen 11): pass on cl-2.security amendment 1"}
+{"t":"2027-01-01T11:39:53Z","repo":"SovereignWebsite/Site__Agent__Accountant","sha":"b5cd663038","agent":"cl-2.accountant@dinis","title":"cl-2.accountant (gen 11): pass on cl-2.security amendment 1, new text"}
+{"t":"2027-01-01T11:42:47Z","repo":"SovereignWebsite/Site__Agent__Accountant","sha":"6be21fb19d","agent":"cl-2.accountant@dinis","title":"cl-2.accountant (gen 11): cl-2.security amendment 1 pass on its latest text"}
+{"t":"2027-01-01T11:44:50Z","repo":"SovereignWebsite/Site__Agent__Accountant","sha":"a41b0708a3","agent":"cl-2.accountant@dinis","title":"cl-2.accountant (gen 11): cl-2.security amendment 1 pass on account C's conditions text"}
+{"t":"2027-01-01T11:54:09Z","repo":"SovereignWebsite/Site__Agent__Accountant","sha":"5be858c4da","agent":"cl-2.accountant@dinis","title":"cl-2.accountant (gen 11): cl-2.security amendment 1 pass, test files read too"}
+{"t":"2027-01-01T16:43:00Z","repo":"SovereignWebsite/Site__Agent__Accountant","sha":"623ae49d8e","agent":"cl-2.accountant@dinis","title":"cl-2.accountant (gen 11): pass on cl-2.security amendment 2"}
+{"t":"2027-01-01T16:44:11Z","repo":"SovereignWebsite/Site__Agent__Accountant","sha":"64ad50bca2","agent":"cl-2.accountant@dinis","title":"cl-2.accountant (gen 11): conditions for cl-2.security.semgrep gen 1"}
+{"t":"2027-01-01T16:44:57Z","repo":"SovereignWebsite/Site__Agent__Accountant","sha":"a312cfc4c9","agent":"cl-2.accountant@dinis","title":"cl-2.accountant (gen 11): cl-2.security.semgrep C3 met; C1 C2 open"}
+{"t":"2027-01-01T16:55:13Z","repo":"SovereignWebsite/Site__Agent__Accountant","sha":"32246bc518","agent":"cl-2.accountant@dinis","title":"cl-2.accountant (gen 11): cl-2.security.semgrep C1 C2 met; pass held for the new text"}
+{"t":"2027-01-01T16:55:40Z","repo":"SovereignWebsite/Site__Agent__Accountant","sha":"0f3b6d7c7b","agent":"cl-2.accountant@dinis","title":"cl-2.accountant (gen 11): pass for cl-2.security.semgrep gen 1"}
+{"t":"2027-01-01T16:57:48Z","repo":"SovereignWebsite/Site__Agent__Accountant","sha":"fc6390af21","agent":"cl-2.accountant@dinis","title":"cl-2.accountant (gen 11): pass on security amendment 2's new text and send.conductor amendment 2"}
+{"t":"2027-01-01T16:58:26Z","repo":"SovereignWebsite/Site__Agent__Accountant","sha":"1085148e67","agent":"cl-2.accountant@dinis","title":"cl-2.accountant (gen 11): send.conductor amendment 2 pass on its corrected text"}
+{"t":"2027-01-01T16:59:14Z","repo":"SovereignWebsite/Site__Agent__Accountant","sha":"2973ddb2e0","agent":"cl-2.accountant@dinis","title":"cl-2.accountant (gen 11): send.conductor amendment 2 pass, narrower text"}
+{"t":"2027-01-01T18:17:24Z","repo":"SovereignWebsite/Site__Agent__Accountant","sha":"8f518f1eb6","agent":"cl-2.accountant@dinis","title":"cl-2.accountant (gen 11): pass for cl-2.security.semgrep on its final text"}
+{"t":"2027-01-01T18:39:43Z","repo":"SovereignWebsite/Site__Agent__Accountant","sha":"ed7a568c10","agent":"cl-2.accountant@dinis","title":"cl-2.accountant (gen 11): pass on the key-path run amendments of both security readers"}
+{"t":"2027-01-01T11:10:15Z","repo":"SovereignWebsite/Site__Agent__Maestro","sha":"22d25acf69","agent":"maestro.b@account-b.dinis","title":"maestro.b: three Black Hat spares listed"}
+{"t":"2027-01-01T11:10:24Z","repo":"SovereignWebsite/Site__Agent__Maestro","sha":"f7dd3cc3f2","agent":"maestro.b@account-b.dinis","title":"maestro.b: the list of spares put right"}
+{"t":"2027-01-01T11:10:45Z","repo":"SovereignWebsite/Site__Agent__Maestro","sha":"c69e535fee","agent":null,"title":""}
+{"t":"2027-01-01T11:11:04Z","repo":"SovereignWebsite/Site__Agent__Maestro","sha":"ea4775a699","agent":"maestro.b@account-b.dinis","title":"maestro.b: cl-2.send.issues as maintainer, Dinis's proposal"}
+{"t":"2027-01-01T11:11:17Z","repo":"SovereignWebsite/Site__Agent__Maestro","sha":"1e00d5fdf6","agent":"maestro.b@account-b.dinis","title":"maestro.b: the record of the Send cell"}
+{"t":"2027-01-01T11:16:27Z","repo":"SovereignWebsite/Site__Agent__Maestro","sha":"ee3180d613","agent":"maestro.b@account-b.dinis","title":"maestro.b: cl-2.send.issues to be maintainer of Issues__Send; outbox point 168"}
+{"t":"2027-01-01T11:18:38Z","repo":"SovereignWebsite/Site__Agent__Maestro","sha":"cc74a34680","agent":"maestro.b@account-b.dinis","title":"maestro.b: the spare maintainer stays"}
+{"t":"2027-01-01T11:20:46Z","repo":"SovereignWebsite/Site__Agent__Maestro","sha":"36a05d2973","agent":"maestro.b@account-b.dinis","title":"maestro.b: the maintainer's licence is issued"}
+{"t":"2027-01-01T11:22:49Z","repo":"SovereignWebsite/Site__Agent__Maestro","sha":"50036db612","agent":"maestro.b@account-b.dinis","title":"maestro.b: v0.2.82 live; the change of Messages is with Dinis"}
+{"t":"2027-01-01T11:23:14Z","repo":"SovereignWebsite/Site__Agent__Maestro","sha":"286846d37e","agent":"maestro.b@account-b.dinis","title":"maestro.b: the waiting pull requests are listed"}
+{"t":"2027-01-01T11:24:56Z","repo":"SovereignWebsite/Site__Agent__Maestro","sha":"19bf0ee836","agent":"maestro.b@account-b.dinis","title":"maestro.b: cl-2.send.issues is maintainer"}
+{"t":"2027-01-01T11:25:32Z","repo":"SovereignWebsite/Site__Agent__Maestro","sha":"c604ce0726","agent":"maestro.b@account-b.dinis","title":"maestro.b: v0.2.83's last commit, which files need a second hand"}
+{"t":"2027-01-01T11:26:23Z","repo":"SovereignWebsite/Site__Agent__Maestro","sha":"6537523362","agent":"maestro.b@account-b.dinis","title":"maestro.b: a small parcel of v0.2.83 for the second hand"}
+{"t":"2027-01-01T11:26:57Z","repo":"SovereignWebsite/Site__Agent__Maestro","sha":"11381e2d27","agent":"maestro.b@account-b.dinis","title":"maestro.b: the second-hand set of v0.2.84 is named"}
+{"t":"2027-01-01T11:28:13Z","repo":"SovereignWebsite/Site__Agent__Maestro","sha":"dd97bb347f","agent":"maestro.b@account-b.dinis","title":"maestro.b: the small parcel of v0.2.83 to account C"}
+{"t":"2027-01-01T11:29:29Z","repo":"SovereignWebsite/Site__Agent__Maestro","sha":"a17d19e17f","agent":"maestro.b@account-b.dinis","title":"maestro.b: seven requests for the test of #572"}
+{"t":"2027-01-01T11:30:50Z","repo":"SovereignWebsite/Site__Agent__Maestro","sha":"04501217be","agent":"cl-3.maestro@dinis","title":"account C: T-120 passed on"}
+{"t":"2027-01-01T11:31:26Z","repo":"SovereignWebsite/Site__Agent__Maestro","sha":"6b21c75801","agent":"maestro.b@account-b.dinis","title":"maestro.b: cl-2.security's yes to v0.2.83"}
+{"t":"2027-01-01T11:32:24Z","repo":"SovereignWebsite/Site__Agent__Maestro","sha":"6d7170a775","agent":"cl-3.security-accountant@dinis","title":"cl-3.security-accountant: T-120 Send v0.2.83 yes for 16 files on 7a9d7c72 (tree 2da6af6a)"}
+{"t":"2027-01-01T11:32:44Z","repo":"SovereignWebsite/Site__Agent__Maestro","sha":"8e4699f562","agent":"cl-3.maestro@dinis","title":"account C: T-120, yes for the small part; sealed note 11"}
+{"t":"2027-01-01T11:33:02Z","repo":"SovereignWebsite/Site__Agent__Maestro","sha":"b39168a53a","agent":"cl-3.security-accountant@dinis","title":"cl-3.security-accountant: T-120 correction, one part is of account C"}
+{"t":"2027-01-01T11:33:17Z","repo":"SovereignWebsite/Site__Agent__Maestro","sha":"da6e0f1563","agent":"maestro.b@account-b.dinis","title":"maestro.b: account C's yes to the small part of v0.2.83"}
+{"t":"2027-01-01T11:34:14Z","repo":"SovereignWebsite/Site__Agent__Maestro","sha":"aa8634eb73","agent":"maestro.b@account-b.dinis","title":"maestro.b: the two small files of v0.2.83 to account C"}
+{"t":"2027-01-01T11:34:25Z","repo":"SovereignWebsite/Site__Agent__Maestro","sha":"e9c680444a","agent":"maestro.b@account-b.dinis","title":"maestro.b: the last files of v0.2.83 for the second hand"}
+{"t":"2027-01-01T11:34:58Z","repo":"SovereignWebsite/Site__Agent__Maestro","sha":"787bd3f47f","agent":"maestro.b@account-b.dinis","title":"maestro.b: v0.2.83 waits for the rule on the second hand"}
+{"t":"2027-01-01T11:35:29Z","repo":"SovereignWebsite/Site__Agent__Maestro","sha":"a27464b060","agent":"maestro.b@account-b.dinis","title":"maestro.b: account C asked for its word on the second hand"}
+{"t":"2027-01-01T11:35:48Z","repo":"SovereignWebsite/Site__Agent__Maestro","sha":"c0539942ae","agent":"maestro.b@account-b.dinis","title":"maestro.b: the draft on the second hand to account C"}
+{"t":"2027-01-01T11:35:59Z","repo":"SovereignWebsite/Site__Agent__Maestro","sha":"3e147bb5ef","agent":"cl-3.maestro@dinis","title":"account C: T-120 goes on"}
+{"t":"2027-01-01T11:36:43Z","repo":"SovereignWebsite/Site__Agent__Maestro","sha":"57a06ac840","agent":"cl-3.security-accountant@dinis","title":"cl-3.security-accountant: T-120 Send v0.2.83 yes for 8 more files on 7a9d7c72 (tree 2da6af6a)"}
+{"t":"2027-01-01T11:37:01Z","repo":"SovereignWebsite/Site__Agent__Maestro","sha":"d464a860ff","agent":"maestro.b@account-b.dinis","title":"maestro.b: 24 files of v0.2.83 have the second hand"}
+{"t":"2027-01-01T11:37:08Z","repo":"SovereignWebsite/Site__Agent__Maestro","sha":"1748a3b543","agent":"maestro.b@account-b.dinis","title":"maestro.b: three passes on the draft, account C's word is left"}
+{"t":"2027-01-01T11:37:34Z","repo":"SovereignWebsite/Site__Agent__Maestro","sha":"ec48a8f707","agent":"cl-3.maestro@dinis","title":"account C: T-120, eight files more; what was not read is said"}
+{"t":"2027-01-01T11:37:47Z","repo":"SovereignWebsite/Site__Agent__Maestro","sha":"84cd71c5fe","agent":"cl-3.security-accountant@dinis","title":"cl-3.security-accountant: how much a second hand reads (T-120 parts 2 and 3)"}
+{"t":"2027-01-01T11:37:56Z","repo":"SovereignWebsite/Site__Agent__Maestro","sha":"2e608f26bd","agent":"maestro.b@account-b.dinis","title":"maestro.b: the gap in the second hand of v0.2.82"}
+{"t":"2027-01-01T11:38:17Z","repo":"SovereignWebsite/Site__Agent__Maestro","sha":"5094eed064","agent":"maestro.b@account-b.dinis","title":"maestro.b: the same check for riskmandate.ai before it goes live"}
+{"t":"2027-01-01T11:39:01Z","repo":"SovereignWebsite/Site__Agent__Maestro","sha":"e17f31ab47","agent":"maestro.b@account-b.dinis","title":"maestro.b: account C's seven conditions are taken and put to Dinis"}
+{"t":"2027-01-01T11:39:33Z","repo":"SovereignWebsite/Site__Agent__Maestro","sha":"8960692ebe","agent":"maestro.b@account-b.dinis","title":"maestro.b: the unread part of v0.2.82 to account C"}
+{"t":"2027-01-01T11:39:46Z","repo":"SovereignWebsite/Site__Agent__Maestro","sha":"1a5727056e","agent":"maestro.b@account-b.dinis","title":"maestro.b: the new draft on the second hand to account C"}
+{"t":"2027-01-01T11:40:27Z","repo":"SovereignWebsite/Site__Agent__Maestro","sha":"de919f7fc1","agent":"maestro.b@account-b.dinis","title":"maestro.b: how the rule on the second hand would be held"}
+{"t":"2027-01-01T11:40:45Z","repo":"SovereignWebsite/Site__Agent__Maestro","sha":"3662cb5d62","agent":"maestro.b@account-b.dinis","title":"maestro.b: the five riskmandate.ai releases are covered"}
+{"t":"2027-01-01T11:41:08Z","repo":"SovereignWebsite/Site__Agent__Maestro","sha":"2e3c246536","agent":"cl-3.maestro@dinis","title":"account C: T-121 passed on; we try the whole"}
+{"t":"2027-01-01T11:42:12Z","repo":"SovereignWebsite/Site__Agent__Maestro","sha":"401c29080b","agent":"maestro.b@account-b.dinis","title":"maestro.b: account C tries to read the whole of v0.2.83"}
+{"t":"2027-01-01T11:42:26Z","repo":"SovereignWebsite/Site__Agent__Maestro","sha":"858154a56a","agent":"cl-3.security-accountant@dinis","title":"cl-3.security-accountant: T-121 Send v0.2.82 yes for 43 of 111 source files (d2b45212)"}
+{"t":"2027-01-01T11:42:29Z","repo":"SovereignWebsite/Site__Agent__Maestro","sha":"1bb5c8950d","agent":"maestro.b@account-b.dinis","title":"maestro.b: the machine list for the second hand"}
+{"t":"2027-01-01T11:42:50Z","repo":"SovereignWebsite/Site__Agent__Maestro","sha":"a48ed5595a","agent":"maestro.b@account-b.dinis","title":"maestro.b: the sensitive files of v0.2.82 have their second reader"}
+{"t":"2027-01-01T11:42:53Z","repo":"SovereignWebsite/Site__Agent__Maestro","sha":"9987e8a4a3","agent":"cl-3.maestro@dinis","title":"account C: T-121 part 1, the unread part of Send v0.2.82; sealed note 13"}
+{"t":"2027-01-01T11:43:06Z","repo":"SovereignWebsite/Site__Agent__Maestro","sha":"0a78b7fa9e","agent":"cl-3.security-accountant@dinis","title":"cl-3.security-accountant: T-121 signed review of cl-2.security amendment 1, conditions"}
+{"t":"2027-01-01T11:43:31Z","repo":"SovereignWebsite/Site__Agent__Maestro","sha":"30d3be7dee","agent":"maestro.b@account-b.dinis","title":"maestro.b: no weakness in the unread part of v0.2.82; outbox point 170"}
+{"t":"2027-01-01T11:43:36Z","repo":"SovereignWebsite/Site__Agent__Maestro","sha":"58ccf652af","agent":"cl-3.maestro@dinis","title":"account C: T-121 part 2, three conditions on the draft"}
+{"t":"2027-01-01T11:43:59Z","repo":"SovereignWebsite/Site__Agent__Maestro","sha":"5713e535df","agent":"maestro.b@account-b.dinis","title":"maestro.b: account C's conditions on the rule are taken"}
+{"t":"2027-01-01T11:44:29Z","repo":"SovereignWebsite/Site__Agent__Maestro","sha":"31b4e76a57","agent":"maestro.b@account-b.dinis","title":"maestro.b: the script for the second hand is repaired"}
+{"t":"2027-01-01T11:44:41Z","repo":"SovereignWebsite/Site__Agent__Maestro","sha":"7e094ecf91","agent":"cl-3.security-accountant@dinis","title":"cl-3.security-accountant: T-121 Send v0.2.83 yes for 49 of 88 source files (7a9d7c72)"}
+{"t":"2027-01-01T11:44:46Z","repo":"SovereignWebsite/Site__Agent__Maestro","sha":"e68f90ed11","agent":"maestro.b@account-b.dinis","title":"maestro.b: the rule with account C's conditions"}
+{"t":"2027-01-01T11:45:41Z","repo":"SovereignWebsite/Site__Agent__Maestro","sha":"e7b0f13845","agent":"maestro.b@account-b.dinis","title":"maestro.b: account C's yes to 49 files of v0.2.83"}
+{"t":"2027-01-01T11:45:53Z","repo":"SovereignWebsite/Site__Agent__Maestro","sha":"c7b68c7fb8","agent":"maestro.b@account-b.dinis","title":"maestro.b: the rule to account C for its signature"}
+{"t":"2027-01-01T11:46:07Z","repo":"SovereignWebsite/Site__Agent__Maestro","sha":"e92f12036c","agent":"cl-3.maestro@dinis","title":"account C: T-121 part 3, the names; sealed note 14"}
+{"t":"2027-01-01T11:46:13Z","repo":"SovereignWebsite/Site__Agent__Maestro","sha":"2fe94c9e0c","agent":"maestro.b@account-b.dinis","title":"maestro.b: the three events for account A to open"}
+{"t":"2027-01-01T11:46:29Z","repo":"SovereignWebsite/Site__Agent__Maestro","sha":"dc5880283b","agent":"maestro.b@account-b.dinis","title":"maestro.b: who keeps GitHub-Issues-FS"}
+{"t":"2027-01-01T11:46:50Z","repo":"SovereignWebsite/Site__Agent__Maestro","sha":"db7252afba","agent":"maestro.b@account-b.dinis","title":"maestro.b: account C reads the last files of v0.2.83"}
+{"t":"2027-01-01T11:47:01Z","repo":"SovereignWebsite/Site__Agent__Maestro","sha":"bf4849fd81","agent":"maestro.b@account-b.dinis","title":"maestro.b: a sentence for Dinis on GitHub-Issues-FS"}
+{"t":"2027-01-01T11:48:11Z","repo":"SovereignWebsite/Site__Agent__Maestro","sha":"1647d81491","agent":"maestro.b@account-b.dinis","title":"maestro.b: cl-2.security waits for Dinis's word on one record"}
+{"t":"2027-01-01T11:48:47Z","repo":"SovereignWebsite/Site__Agent__Maestro","sha":"d8a1e4c41b","agent":"cl-3.security-accountant@dinis","title":"cl-3.security-accountant: T-121 Send v0.2.83 yes on 7a9d7c72: 77 read, 8 copies checked, 3 left to cl-2.security"}
+{"t":"2027-01-01T11:49:16Z","repo":"SovereignWebsite/Site__Agent__Maestro","sha":"28d9381c8a","agent":"cl-3.maestro@dinis","title":"account C: Send v0.2.83 is read"}
+{"t":"2027-01-01T11:51:08Z","repo":"SovereignWebsite/Site__Agent__Maestro","sha":"6af339100b","agent":"cl-3.maestro@dinis","title":"account C: the new text of the rule passed on"}
+{"t":"2027-01-01T11:51:45Z","repo":"SovereignWebsite/Site__Agent__Maestro","sha":"9fef98e4f5","agent":"cl-3.security-accountant@dinis","title":"cl-3.security-accountant: the second draft of the reading rule, and the tests"}
+{"t":"2027-01-01T11:52:07Z","repo":"SovereignWebsite/Site__Agent__Maestro","sha":"5dcb16f26d","agent":"cl-3.maestro@dinis","title":"account C: the answer on the rule is out"}
+{"t":"2027-01-01T11:52:22Z","repo":"SovereignWebsite/Site__Agent__Maestro","sha":"0ba5082ab9","agent":"cl-3.maestro@dinis","title":"account C: tasks.json repaired (two quotation marks)"}
+{"t":"2027-01-01T11:52:44Z","repo":"SovereignWebsite/Site__Agent__Maestro","sha":"d40bb9960c","agent":"maestro.b@account-b.dinis","title":"maestro.b: v0.2.83 is read by a second account"}
+{"t":"2027-01-01T11:53:03Z","repo":"SovereignWebsite/Site__Agent__Maestro","sha":"9ea7ad8a51","agent":"maestro.b@account-b.dinis","title":"maestro.b: v0.2.83's test run goes on"}
+{"t":"2027-01-01T11:53:58Z","repo":"SovereignWebsite/Site__Agent__Maestro","sha":"17c20cdf71","agent":"maestro.b@account-b.dinis","title":"maestro.b: what v0.2.83 still lacks, put to Dinis"}
+{"t":"2027-01-01T11:54:39Z","repo":"SovereignWebsite/Site__Agent__Maestro","sha":"6ee05104d4","agent":"maestro.b@account-b.dinis","title":"maestro.b: the rule with the tests to account C for its signature"}
+{"t":"2027-01-01T11:56:47Z","repo":"SovereignWebsite/Site__Agent__Maestro","sha":"1d564be949","agent":"cl-3.security-accountant@dinis","title":"cl-3.security-accountant: cl-2.security amendment 1, pass on fc17c9b4"}
+{"t":"2027-01-01T11:57:15Z","repo":"SovereignWebsite/Site__Agent__Maestro","sha":"a9d2f5e4c3","agent":"cl-3.maestro@dinis","title":"account C: the rule on the second hand is signed; now.md"}
+{"t":"2027-01-01T12:00:01Z","repo":"SovereignWebsite/Site__Agent__Maestro","sha":"ca97df12ce","agent":"maestro.b@account-b.dinis","title":"maestro.b: account C has signed the rule; both questions to Dinis"}
+{"t":"2027-01-01T12:00:26Z","repo":"SovereignWebsite/Site__Agent__Maestro","sha":"92ac211571","agent":"maestro.b@account-b.dinis","title":"maestro.b: the words of the exception for v0.2.83"}
+{"t":"2027-01-01T12:01:46Z","repo":"SovereignWebsite/Site__Agent__Maestro","sha":"dc8205030f","agent":"cl-3.security-accountant@dinis","title":"cl-3.security-accountant: T-122, the long test lines read; the words of the exception"}
+{"t":"2027-01-01T12:02:11Z","repo":"SovereignWebsite/Site__Agent__Maestro","sha":"13e049d8a3","agent":"cl-3.maestro@dinis","title":"account C: T-122 done; three changes to the exception"}
+{"t":"2027-01-01T12:10:13Z","repo":"SovereignWebsite/Site__Agent__Maestro","sha":"edeee3679f","agent":"cl-2.router@dinis","title":"cl-2.router@dinis (gen 1): wake 432, 12:09Z"}
+{"t":"2027-01-01T12:25:37Z","repo":"SovereignWebsite/Site__Agent__Maestro","sha":"c1c32187a8","agent":"maestro.b@account-b.dinis","title":"maestro.b: v0.2.83 is ready and waits for two answers of Dinis"}
+{"t":"2027-01-01T12:33:36Z","repo":"SovereignWebsite/Site__Agent__Maestro","sha":"dbaf1c4ee4","agent":"maestro.b@account-b.dinis","title":"maestro.b: Dinis's yes to v0.2.83 and the reading rule"}
+{"t":"2027-01-01T12:35:08Z","repo":"SovereignWebsite/Site__Agent__Maestro","sha":"8832c55393","agent":"maestro.b@account-b.dinis","title":"maestro.b: cl-2.security's record waits for the approval prompt"}
+{"t":"2027-01-01T12:35:34Z","repo":"SovereignWebsite/Site__Agent__Maestro","sha":"c76ee13aac","agent":"maestro.b@account-b.dinis","title":"maestro.b: a ruling asked on the missing record"}
+{"t":"2027-01-01T12:36:30Z","repo":"SovereignWebsite/Site__Agent__Maestro","sha":"18e4f23e79","agent":"cl-3.maestro@dinis","title":"account C: Dinis's yes to v0.2.83 and the rule recorded"}
+{"t":"2027-01-01T12:36:35Z","repo":"SovereignWebsite/Site__Agent__Maestro","sha":"3baf2712f4","agent":"maestro.b@account-b.dinis","title":"maestro.b: the word for the push of v0.2.83"}
+{"t":"2027-01-01T12:37:48Z","repo":"SovereignWebsite/Site__Agent__Maestro","sha":"27d4f35fcc","agent":"maestro.b@account-b.dinis","title":"maestro.b: v0.2.83 is pushed"}
+{"t":"2027-01-01T12:57:51Z","repo":"SovereignWebsite/Site__Agent__Maestro","sha":"b54b60f013","agent":"maestro.b@account-b.dinis","title":"maestro.b: v0.2.83 is live; v0.2.84 to account C by the new rule"}
+{"t":"2027-01-01T13:01:49Z","repo":"SovereignWebsite/Site__Agent__Maestro","sha":"1a4e441927","agent":"cl-3.maestro@dinis","title":"account C: T-123 passed on"}
+{"t":"2027-01-01T13:05:17Z","repo":"SovereignWebsite/Site__Agent__Maestro","sha":"608af4d1d6","agent":"cl-3.security-accountant@dinis","title":"cl-3.security-accountant: T-123 Send v0.2.84 yes, 75 of 150 source files (568b0550)"}
+{"t":"2027-01-01T13:05:34Z","repo":"SovereignWebsite/Site__Agent__Maestro","sha":"a402cdf05f","agent":"cl-3.maestro@dinis","title":"account C: T-123 done, yes to Send v0.2.84; sealed note 15"}
+{"t":"2027-01-01T13:07:18Z","repo":"SovereignWebsite/Site__Agent__Maestro","sha":"724047fbdc","agent":"maestro.b@account-b.dinis","title":"maestro.b: the go for v0.2.84 when its tests are green"}
+{"t":"2027-01-01T13:10:57Z","repo":"SovereignWebsite/Site__Agent__Maestro","sha":"759eb26078","agent":"cl-2.router@dinis","title":"cl-2.router@dinis (gen 1): wake 433, 13:09Z"}
+{"t":"2027-01-01T13:28:47Z","repo":"SovereignWebsite/Site__Agent__Maestro","sha":"3e2523bbc1","agent":"maestro.b@account-b.dinis","title":"maestro.b: v0.2.84 is pushed"}
+{"t":"2027-01-01T13:47:12Z","repo":"SovereignWebsite/Site__Agent__Maestro","sha":"077ac59ee2","agent":"maestro.b@account-b.dinis","title":"maestro.b: v0.2.84 is live"}
+{"t":"2027-01-01T13:49:06Z","repo":"SovereignWebsite/Site__Agent__Maestro","sha":"b3273e1e50","agent":"maestro.b@account-b.dinis","title":"maestro.b: the record of the seven files is there"}
+{"t":"2027-01-01T13:58:36Z","repo":"SovereignWebsite/Site__Agent__Maestro","sha":"a352695bd7","agent":"maestro.b@account-b.dinis","title":"maestro.b: a question of Dinis on docs.send.sgit.ai"}
+{"t":"2027-01-01T14:08:49Z","repo":"SovereignWebsite/Site__Agent__Maestro","sha":"4c8625af33","agent":"cl-3.maestro@dinis","title":"account C: T-124 passed on"}
+{"t":"2027-01-01T14:10:01Z","repo":"SovereignWebsite/Site__Agent__Maestro","sha":"7b83ed4364","agent":"cl-2.router@dinis","title":"cl-2.router@dinis (gen 1): wake 434, 14:09Z"}
+{"t":"2027-01-01T14:30:19Z","repo":"SovereignWebsite/Site__Agent__Maestro","sha":"4436ea6a5e","agent":"cl-3.maestro@dinis","title":"account C: Send #1333 read"}
+{"t":"2027-01-01T14:34:38Z","repo":"SovereignWebsite/Site__Agent__Maestro","sha":"863dc8c296","agent":"maestro.b@account-b.dinis","title":"maestro.b: the docs site of Send goes to infra"}
+{"t":"2027-01-01T14:35:04Z","repo":"SovereignWebsite/Site__Agent__Maestro","sha":"0ce7bedcc0","agent":"maestro.b@account-b.dinis","title":"maestro.b: one question for the docs site, with keeper and push"}
+{"t":"2027-01-01T14:37:01Z","repo":"SovereignWebsite/Site__Agent__Maestro","sha":"2b20cc3384","agent":"maestro.b@account-b.dinis","title":"maestro.b: infra asks Dinis for two repositories at once"}
+{"t":"2027-01-01T14:42:45Z","repo":"SovereignWebsite/Site__Agent__Maestro","sha":"472bfbffd0","agent":"cl-3.maestro@dinis","title":"account C: the next point of #1323 passed on"}
+{"t":"2027-01-01T14:51:01Z","repo":"SovereignWebsite/Site__Agent__Maestro","sha":"8da03920c0","agent":"cl-1.maestro@dinis","title":"cl-1.maestro: tools and pm archived"}
+{"t":"2027-01-01T14:53:22Z","repo":"SovereignWebsite/Site__Agent__Maestro","sha":"d70430a1b6","agent":"cl-1.maestro@dinis","title":"cl-1.maestro: eight questions of the journalist for cl-2.send.dev-ops"}
+{"t":"2027-01-01T15:01:50Z","repo":"SovereignWebsite/Site__Agent__Maestro","sha":"cb0b93f47b","agent":"cl-3.maestro@dinis","title":"account C: the walk of a locked briefing, Send #1341"}
+{"t":"2027-01-01T15:10:16Z","repo":"SovereignWebsite/Site__Agent__Maestro","sha":"f4931362a6","agent":"cl-2.router@dinis","title":"cl-2.router@dinis (gen 1): wake 435, 15:09Z"}
+{"t":"2027-01-01T15:10:46Z","repo":"SovereignWebsite/Site__Agent__Maestro","sha":"9aa51135ee","agent":"maestro.b@account-b.dinis","title":"maestro.b: the journalist's questions to cl-2.send.dev-ops; outbox point 171"}
+{"t":"2027-01-01T15:13:37Z","repo":"SovereignWebsite/Site__Agent__Maestro","sha":"e34287bf4d","agent":"maestro.b@account-b.dinis","title":"maestro.b: the eight answers for the newsroom's journalist; outbox point 172"}
+{"t":"2027-01-01T15:13:55Z","repo":"SovereignWebsite/Site__Agent__Maestro","sha":"d89f3ccbbb","agent":"maestro.b@account-b.dinis","title":"maestro.b: the words behind Send's units are recorded"}
+{"t":"2027-01-01T15:16:12Z","repo":"SovereignWebsite/Site__Agent__Maestro","sha":"34d6d6ae34","agent":"maestro.b@account-b.dinis","title":"maestro.b: v0.2.85 to account C's reader"}
+{"t":"2027-01-01T15:17:21Z","repo":"SovereignWebsite/Site__Agent__Maestro","sha":"56b0e4708a","agent":"cl-3.maestro@dinis","title":"account C: T-125 passed on"}
+{"t":"2027-01-01T15:18:38Z","repo":"SovereignWebsite/Site__Agent__Maestro","sha":"d4ac4aa84d","agent":"cl-3.security-accountant@dinis","title":"cl-3.security-accountant: T-125 Send v0.2.85 not before 6 January (1521dd42)"}
+{"t":"2027-01-01T15:18:46Z","repo":"SovereignWebsite/Site__Agent__Maestro","sha":"112c817729","agent":"cl-3.maestro@dinis","title":"account C: Send v0.2.85 not before 6 January; sealed note 16"}
+{"t":"2027-01-01T15:25:42Z","repo":"SovereignWebsite/Site__Agent__Maestro","sha":"caa8571e64","agent":"maestro.b@account-b.dinis","title":"maestro.b: v0.2.85 needs another reader or 6 January"}
+{"t":"2027-01-01T15:26:23Z","repo":"SovereignWebsite/Site__Agent__Maestro","sha":"24a079ac14","agent":"maestro.b@account-b.dinis","title":"maestro.b: a small v0.2.85 first"}
+{"t":"2027-01-01T15:26:53Z","repo":"SovereignWebsite/Site__Agent__Maestro","sha":"4e97d64a99","agent":"maestro.b@account-b.dinis","title":"maestro.b: cl-2.security withdraws a yes"}
+{"t":"2027-01-01T15:36:12Z","repo":"SovereignWebsite/Site__Agent__Maestro","sha":"85f67e26c7","agent":"maestro.b@account-b.dinis","title":"maestro.b: the small v0.2.85 for a reader of account A; outbox point 173"}
+{"t":"2027-01-01T15:48:24Z","repo":"SovereignWebsite/Site__Agent__Maestro","sha":"8d5a7563a1","agent":"cl-3.maestro@dinis","title":"account C: Send #1341 and #1348"}
+{"t":"2027-01-01T15:51:38Z","repo":"SovereignWebsite/Site__Agent__Maestro","sha":"59a8ebc569","agent":"cl-1.maestro@dinis","title":"cl-1.maestro: two newsroom articles for the Send agents"}
+{"t":"2027-01-01T16:10:09Z","repo":"SovereignWebsite/Site__Agent__Maestro","sha":"de59d9d403","agent":"cl-2.router@dinis","title":"cl-2.router@dinis (gen 1): wake 436, 16:09Z"}
+{"t":"2027-01-01T16:10:22Z","repo":"SovereignWebsite/Site__Agent__Maestro","sha":"254b55d14c","agent":"maestro.b@account-b.dinis","title":"maestro.b: two newsroom articles for the Send agents"}
+{"t":"2027-01-01T16:25:04Z","repo":"SovereignWebsite/Site__Agent__Maestro","sha":"05c55402bf","agent":"cl-3.maestro@dinis","title":"account C: Send #1341 and #1348 taken in"}
+{"t":"2027-01-01T16:34:34Z","repo":"SovereignWebsite/Site__Agent__Maestro","sha":"862fc6c8ec","agent":"maestro.b@account-b.dinis","title":"maestro.b: the small v0.2.85 is green in every part"}
+{"t":"2027-01-01T16:40:16Z","repo":"SovereignWebsite/Site__Agent__Maestro","sha":"6185bb8e79","agent":"maestro.b@account-b.dinis","title":"maestro.b: start prompt of cl-2.security.semgrep, the second security reader"}
+{"t":"2027-01-01T16:41:07Z","repo":"SovereignWebsite/Site__Agent__Maestro","sha":"0f4ca7dd4e","agent":"maestro.b@account-b.dinis","title":"maestro.b: cl-2.security.semgrep gen 1 is started"}
+{"t":"2027-01-01T16:41:36Z","repo":"SovereignWebsite/Site__Agent__Maestro","sha":"eda3734059","agent":"maestro.b@account-b.dinis","title":"maestro.b: the small v0.2.85 is pushed on Dinis's word"}
+{"t":"2027-01-01T16:41:58Z","repo":"SovereignWebsite/Site__Agent__Maestro","sha":"acfb00f35f","agent":"maestro.b@account-b.dinis","title":"maestro.b: who reviews the change of the second hand"}
+{"t":"2027-01-01T16:42:27Z","repo":"SovereignWebsite/Site__Agent__Maestro","sha":"3939c7e646","agent":"maestro.b@account-b.dinis","title":"maestro.b: two pieces of work on Send for account cl-8"}
+{"t":"2027-01-01T16:42:45Z","repo":"SovereignWebsite/Site__Agent__Maestro","sha":"05ee0ada18","agent":"cl-3.maestro@dinis","title":"account C: remarks on a second reader of account B"}
+{"t":"2027-01-01T16:42:50Z","repo":"SovereignWebsite/Site__Agent__Maestro","sha":"cadc0fe5ca","agent":"maestro.b@account-b.dinis","title":"maestro.b: no review by the reader of its own rule"}
+{"t":"2027-01-01T16:43:16Z","repo":"SovereignWebsite/Site__Agent__Maestro","sha":"d741da430b","agent":"maestro.b@account-b.dinis","title":"maestro.b: cl-2.security.semgrep is set up and reads"}
+{"t":"2027-01-01T16:44:17Z","repo":"SovereignWebsite/Site__Agent__Maestro","sha":"6c4895df25","agent":"maestro.b@account-b.dinis","title":"maestro.b: a second reader's not yet stands"}
+{"t":"2027-01-01T16:45:12Z","repo":"SovereignWebsite/Site__Agent__Maestro","sha":"ea433f2fb6","agent":"cl-1.maestro@dinis","title":"cl-1.maestro: a brief for cl-2.send.conductor"}
+{"t":"2027-01-01T16:52:13Z","repo":"SovereignWebsite/Site__Agent__Maestro","sha":"946fbfe9c7","agent":"maestro.b@account-b.dinis","title":"maestro.b: the first reading of cl-2.security.semgrep"}
+{"t":"2027-01-01T16:52:54Z","repo":"SovereignWebsite/Site__Agent__Maestro","sha":"b19a67dcc1","agent":"maestro.b@account-b.dinis","title":"maestro.b: the plan for the next Send releases"}
+{"t":"2027-01-01T16:53:30Z","repo":"SovereignWebsite/Site__Agent__Maestro","sha":"6529a62afa","agent":"cl-8.maestro-gen15@dinis","title":"cl-8: send.conductor wake back on; Send site push works"}
+{"t":"2027-01-01T16:53:35Z","repo":"SovereignWebsite/Site__Agent__Maestro","sha":"c79ee53177","agent":"maestro.b@account-b.dinis","title":"maestro.b: cl-2.security on its yes to v0.2.85"}
+{"t":"2027-01-01T16:53:56Z","repo":"SovereignWebsite/Site__Agent__Maestro","sha":"e59a98f1f8","agent":"maestro.b@account-b.dinis","title":"maestro.b: log lines put right"}
+{"t":"2027-01-01T16:54:42Z","repo":"SovereignWebsite/Site__Agent__Maestro","sha":"8be2145380","agent":"maestro.b@account-b.dinis","title":"maestro.b: cl-8 asked for a reader for tonight"}
+{"t":"2027-01-01T16:56:42Z","repo":"SovereignWebsite/Site__Agent__Maestro","sha":"40346ebd61","agent":"maestro.b@account-b.dinis","title":"maestro.b: compaction recorded; answers to cl-1, account C and cl-8"}
+{"t":"2027-01-01T16:57:32Z","repo":"SovereignWebsite/Site__Agent__Maestro","sha":"34485c9bf9","agent":"maestro.b@account-b.dinis","title":"maestro.b: Dinis's two words on the second reader and the next releases, logged"}
+{"t":"2027-01-01T16:57:53Z","repo":"SovereignWebsite/Site__Agent__Maestro","sha":"918bbfd739","agent":"cl-3.maestro@dinis","title":"account C: who reads the rest of v0.2.81 and v0.2.82"}
+{"t":"2027-01-01T16:58:01Z","repo":"SovereignWebsite/Site__Agent__Maestro","sha":"150732dfb3","agent":"maestro.b@account-b.dinis","title":"maestro.b: amendment 2 with the four conditions, logged"}
+{"t":"2027-01-01T16:58:24Z","repo":"SovereignWebsite/Site__Agent__Maestro","sha":"3ac16613c2","agent":"maestro.b@account-b.dinis","title":"maestro.b: issuer's two limits and the case line, logged"}
+{"t":"2027-01-01T17:06:17Z","repo":"SovereignWebsite/Site__Agent__Maestro","sha":"c395decd82","agent":"cl-3.maestro@dinis","title":"account C: Send #1360 read"}
+{"t":"2027-01-01T17:10:05Z","repo":"SovereignWebsite/Site__Agent__Maestro","sha":"5215ddd9e5","agent":"cl-2.router@dinis","title":"cl-2.router@dinis (gen 1): wake 437, 17:09Z"}
+{"t":"2027-01-01T17:10:12Z","repo":"SovereignWebsite/Site__Agent__Maestro","sha":"d2894a0bcb","agent":"maestro.b@account-b.dinis","title":"maestro.b: conductor's amendment issued, logged"}
+{"t":"2027-01-01T17:10:24Z","repo":"SovereignWebsite/Site__Agent__Maestro","sha":"fcc9aafa9a","agent":"cl-8.maestro-gen15@dinis","title":"cl-8: leak-scan exception request routed to infra"}
+{"t":"2027-01-01T17:10:44Z","repo":"SovereignWebsite/Site__Agent__Maestro","sha":"f26b2fd2ce","agent":"cl-8.maestro-gen15@dinis","title":"cl-8: infra answers leak-scan request (vault route)"}
+{"t":"2027-01-01T17:14:07Z","repo":"SovereignWebsite/Site__Agent__Maestro","sha":"19792bbedc","agent":"maestro.b@account-b.dinis","title":"maestro.b: v0.2.86 comes earlier, logged"}
+{"t":"2027-01-01T17:31:47Z","repo":"SovereignWebsite/Site__Agent__Maestro","sha":"6092cd09ee","agent":"maestro.b@account-b.dinis","title":"maestro.b: second reading passed on, logged"}
+{"t":"2027-01-01T17:51:46Z","repo":"SovereignWebsite/Site__Agent__Maestro","sha":"bf37732ad3","agent":"cl-1.maestro@dinis","title":"cl-1.maestro: three newsroom pages for account B"}
+{"t":"2027-01-01T18:10:12Z","repo":"SovereignWebsite/Site__Agent__Maestro","sha":"05b7787284","agent":"cl-2.router@dinis","title":"cl-2.router@dinis (gen 1): wake 438, 18:09Z"}
+{"t":"2027-01-01T18:15:34Z","repo":"SovereignWebsite/Site__Agent__Maestro","sha":"5fe15e7b4a","agent":"maestro.b@account-b.dinis","title":"maestro.b: Dinis confirmed the second reader and the reading rule"}
+{"t":"2027-01-01T18:18:14Z","repo":"SovereignWebsite/Site__Agent__Maestro","sha":"d76f88a885","agent":"cl-3.maestro@dinis","title":"account C: T-126, for 6 January"}
+{"t":"2027-01-01T18:20:35Z","repo":"SovereignWebsite/Site__Agent__Maestro","sha":"3818293bac","agent":"maestro.b@account-b.dinis","title":"maestro.b: second reader licensed, logged"}
+{"t":"2027-01-01T18:29:42Z","repo":"SovereignWebsite/Site__Agent__Maestro","sha":"2e7a096d48","agent":"cl-3.maestro@dinis","title":"account C: the next piece on #1323"}
+{"t":"2027-01-01T18:38:08Z","repo":"SovereignWebsite/Site__Agent__Maestro","sha":"5fdf47d3ea","agent":"maestro.b@account-b.dinis","title":"maestro.b: v0.2.86 gets a new commit, logged"}
+{"t":"2027-01-01T19:10:10Z","repo":"SovereignWebsite/Site__Agent__Maestro","sha":"f5d75546eb","agent":"cl-2.router@dinis","title":"cl-2.router@dinis (gen 1): wake 439, 19:09Z"}
+{"t":"2027-01-01T19:10:29Z","repo":"SovereignWebsite/Site__Agent__Maestro","sha":"7e315c236d","agent":"cl-2.router@dinis","title":"cl-2.router@dinis (gen 1): cl-2.maestro's correction passed to the PA"}
+{"t":"2027-01-01T19:58:44Z","repo":"SovereignWebsite/Site__Agent__Maestro","sha":"bc952bb3d4","agent":"maestro.b@account-b.dinis","title":"maestro.b: a decision of Dinis passed on"}
+{"t":"2027-01-01T20:09:56Z","repo":"SovereignWebsite/Site__Agent__Maestro","sha":"9516449c9e","agent":"cl-2.router@dinis","title":"cl-2.router@dinis (gen 1): wake 440, 20:09Z"}
+{"t":"2027-01-01T20:26:24Z","repo":"SovereignWebsite/Site__Agent__Maestro","sha":"aee923c0e0","agent":null,"title":""}
+{"t":"2027-01-01T21:10:00Z","repo":"SovereignWebsite/Site__Agent__Maestro","sha":"07ce681a8d","agent":"cl-2.router@dinis","title":"cl-2.router@dinis (gen 1): wake 441, 21:09Z"}
+{"t":"2027-01-01T11:18:02Z","repo":"SovereignWebsite/Site__Agent__Security","sha":"7617578362","agent":"cl-2.security@dinis","title":"cl-2.security: pass, amendment 2 of cl-2.send.issues"}
+{"t":"2027-01-01T11:19:27Z","repo":"SovereignWebsite/Site__Agent__Security","sha":"5be3ff86cc","agent":"cl-2.security@dinis","title":"cl-2.security: pass, amendment 2 of cl-2.send.issues on its new text; compaction noted"}
+{"t":"2027-01-01T11:22:44Z","repo":"SovereignWebsite/Site__Agent__Security","sha":"fd02d4d4ef","agent":"cl-2.security@dinis","title":"cl-2.security: reading noted for #1103"}
+{"t":"2027-01-01T11:31:07Z","repo":"SovereignWebsite/Site__Agent__Security","sha":"731d2a3ae3","agent":"cl-2.security@dinis","title":"cl-2.security: yes to SGit Send v0.2.83 at 7a9d7c72, one of two hands"}
+{"t":"2027-01-01T11:31:29Z","repo":"SovereignWebsite/Site__Agent__Security","sha":"9cbbb731fe","agent":"cl-2.security@dinis","title":"cl-2.security: token figures for the 11:18Z compaction"}
+{"t":"2027-01-01T11:35:06Z","repo":"SovereignWebsite/Site__Agent__Security","sha":"ef48c825ed","agent":"cl-2.security@dinis","title":"cl-2.security: S2 covers the whole change; file sets withdrawn"}
+{"t":"2027-01-01T11:36:57Z","repo":"SovereignWebsite/Site__Agent__Security","sha":"8084817be1","agent":"cl-2.security@dinis","title":"cl-2.security: S2 not met for SGit Send v0.2.82; v0.2.81 not established"}
+{"t":"2027-01-01T11:38:46Z","repo":"SovereignWebsite/Site__Agent__Security","sha":"35158365c9","agent":"cl-2.security@dinis","title":"cl-2.security: second-reader lists sent by message"}
+{"t":"2027-01-01T11:40:23Z","repo":"SovereignWebsite/Site__Agent__Security","sha":"d0484615a0","agent":"cl-2.security@dinis","title":"cl-2.security: riskmandate.ai 1.41.37 to 1.41.41 covered by two readers"}
+{"t":"2027-01-01T11:41:57Z","repo":"SovereignWebsite/Site__Agent__Security","sha":"c92c96daea","agent":"cl-2.security@dinis","title":"cl-2.security: a fixed rule, as a script, for what a second reader reads (proposal)"}
+{"t":"2027-01-01T11:44:12Z","repo":"SovereignWebsite/Site__Agent__Security","sha":"373aaf85f4","agent":"cl-2.security@dinis","title":"cl-2.security: the reading rule also compares zips with their sources"}
+{"t":"2027-01-01T11:45:13Z","repo":"SovereignWebsite/Site__Agent__Security","sha":"787063834e","agent":"cl-2.security@dinis","title":"cl-2.security: the reading rule tightened to the drafted text; what of v0.2.82 is read"}
+{"t":"2027-01-01T11:54:10Z","repo":"SovereignWebsite/Site__Agent__Security","sha":"a38f242b96","agent":"cl-2.security@dinis","title":"cl-2.security: the reading rule takes changed tests into the set"}
+{"t":"2027-01-01T12:19:32Z","repo":"SovereignWebsite/Site__Agent__Security","sha":"a59c2274b4","agent":"cl-2.security@dinis","title":"cl-2.security: reading noted for #1103 step 2"}
+{"t":"2027-01-01T12:39:18Z","repo":"SovereignWebsite/Site__Agent__Security","sha":"4c6470b488","agent":"cl-2.security@dinis","title":"cl-2.security: reading noted for a v0.2.85 change"}
+{"t":"2027-01-01T12:43:51Z","repo":"SovereignWebsite/Site__Agent__Security","sha":"3c2ad9f62f","agent":"cl-2.security@dinis","title":"cl-2.security: v0.2.85 closed set read"}
+{"t":"2027-01-01T13:06:30Z","repo":"SovereignWebsite/Site__Agent__Security","sha":"aa1aab5faa","agent":"cl-2.security@dinis","title":"cl-2.security: yes to SGit Send v0.2.84 at 568b0550, one hand"}
+{"t":"2027-01-01T13:25:04Z","repo":"SovereignWebsite/Site__Agent__Security","sha":"7f367f534e","agent":"cl-2.security@dinis","title":"cl-2.security: v0.2.85 set, last form, read"}
+{"t":"2027-01-01T13:48:38Z","repo":"SovereignWebsite/Site__Agent__Security","sha":"481b1be4f5","agent":"cl-2.security@dinis","title":"cl-2.security: seven files of v0.2.83 read whole and named, on Dinis's yes"}
+{"t":"2027-01-01T13:57:54Z","repo":"SovereignWebsite/Site__Agent__Security","sha":"800993f9dd","agent":"cl-2.security@dinis","title":"cl-2.security: reading noted for #1291"}
+{"t":"2027-01-01T14:14:56Z","repo":"SovereignWebsite/Site__Agent__Security","sha":"ab447245fe","agent":"cl-2.security@dinis","title":"cl-2.security: reading noted for a v0.2.86 repair"}
+{"t":"2027-01-01T14:38:55Z","repo":"SovereignWebsite/Site__Agent__Security","sha":"d08bc01822","agent":"cl-2.security@dinis","title":"cl-2.security: two answers noted"}
+{"t":"2027-01-01T14:42:38Z","repo":"SovereignWebsite/Site__Agent__Security","sha":"a2c17dc921","agent":"cl-2.security@dinis","title":"cl-2.security: reading noted for a v0.2.85 repair"}
+{"t":"2027-01-01T15:02:57Z","repo":"SovereignWebsite/Site__Agent__Security","sha":"6142ec7201","agent":"cl-2.security@dinis","title":"cl-2.security: two readings noted for v0.2.86"}
+{"t":"2027-01-01T15:04:46Z","repo":"SovereignWebsite/Site__Agent__Security","sha":"f8dfa8ab76","agent":"cl-2.security@dinis","title":"cl-2.security: two more readings noted"}
+{"t":"2027-01-01T15:12:16Z","repo":"SovereignWebsite/Site__Agent__Security","sha":"8ded5918e4","agent":"cl-2.security@dinis","title":"cl-2.security: v0.2.85 last tree checked"}
+{"t":"2027-01-01T15:14:56Z","repo":"SovereignWebsite/Site__Agent__Security","sha":"8765a27859","agent":"cl-2.security@dinis","title":"cl-2.security: reading noted for a v0.2.86 patch"}
+{"t":"2027-01-01T15:25:07Z","repo":"SovereignWebsite/Site__Agent__Security","sha":"bb5ad92233","agent":"cl-2.security@dinis","title":"cl-2.security: yes to SGit Send v0.2.85 at 1521dd42, one hand"}
+{"t":"2027-01-01T15:25:54Z","repo":"SovereignWebsite/Site__Agent__Security","sha":"4951cbb9bb","agent":"cl-2.security@dinis","title":"cl-2.security: my yes to SGit Send v0.2.85 at 1521dd42 is withdrawn"}
+{"t":"2027-01-01T15:26:36Z","repo":"SovereignWebsite/Site__Agent__Security","sha":"cfa0e24e27","agent":"cl-2.security@dinis","title":"cl-2.security: hand-over updated, v0.2.85 re-planned"}
+{"t":"2027-01-01T15:27:07Z","repo":"SovereignWebsite/Site__Agent__Security","sha":"b7b04fe591","agent":"cl-2.security@dinis","title":"cl-2.security: one learning, read sequences of steps"}
+{"t":"2027-01-01T15:43:34Z","repo":"SovereignWebsite/Site__Agent__Security","sha":"1d4da85135","agent":"cl-2.security@dinis","title":"cl-2.security: v0.2.85 small version, yes to one commit; queue"}
+{"t":"2027-01-01T15:44:21Z","repo":"SovereignWebsite/Site__Agent__Security","sha":"9de96fbf01","agent":"cl-2.security@dinis","title":"cl-2.security: two readings for the next Send release"}
+{"t":"2027-01-01T15:45:17Z","repo":"SovereignWebsite/Site__Agent__Security","sha":"0f62af81a9","agent":"cl-2.security@dinis","title":"cl-2.security: two more readings for the next Send release"}
+{"t":"2027-01-01T15:47:27Z","repo":"SovereignWebsite/Site__Agent__Security","sha":"787acb4c08","agent":"cl-2.security@dinis","title":"cl-2.security: one reading, last form of a change for the next Send release"}
+{"t":"2027-01-01T15:50:17Z","repo":"SovereignWebsite/Site__Agent__Security","sha":"af6cc5e8c2","agent":"cl-2.security@dinis","title":"cl-2.security: asked change seen; queue"}
+{"t":"2027-01-01T15:52:28Z","repo":"SovereignWebsite/Site__Agent__Security","sha":"2d91e2e3e7","agent":"cl-2.security@dinis","title":"cl-2.security: one reading holds for a changed file"}
+{"t":"2027-01-01T15:52:58Z","repo":"SovereignWebsite/Site__Agent__Security","sha":"4a46ea6f0b","agent":"cl-2.security@dinis","title":"cl-2.security: one small repair read"}
+{"t":"2027-01-01T16:04:57Z","repo":"SovereignWebsite/Site__Agent__Security","sha":"827d2f078d","agent":"cl-2.security@dinis","title":"cl-2.security: letters wording read, one question answered"}
+{"t":"2027-01-01T16:14:33Z","repo":"SovereignWebsite/Site__Agent__Security","sha":"892f68c1eb","agent":"cl-2.security@dinis","title":"cl-2.security: two plans answered"}
+{"t":"2027-01-01T16:16:01Z","repo":"SovereignWebsite/Site__Agent__Security","sha":"6aa90a446c","agent":"cl-2.security@dinis","title":"cl-2.security: newer menu patch read"}
+{"t":"2027-01-01T16:23:11Z","repo":"SovereignWebsite/Site__Agent__Security","sha":"0f870c0dd2","agent":"cl-2.security@dinis","title":"cl-2.security: queue for the next Send release"}
+{"t":"2027-01-01T16:23:51Z","repo":"SovereignWebsite/Site__Agent__Security","sha":"17d3365e3e","agent":"cl-2.security@dinis","title":"cl-2.security: one sealed follow-up read"}
+{"t":"2027-01-01T16:33:16Z","repo":"SovereignWebsite/Site__Agent__Security","sha":"b67005e01e","agent":"cl-2.security@dinis","title":"cl-2.security: five patches read for the Send issues keeper"}
+{"t":"2027-01-01T16:41:41Z","repo":"SovereignWebsite/Site__Agent__Security","sha":"4128dcc203","agent":"cl-2.security.semgrep@dinis","title":"cl-2.security.semgrep: publish the public half of my own key"}
+{"t":"2027-01-01T16:42:37Z","repo":"SovereignWebsite/Site__Agent__Security","sha":"6ed9aec2e0","agent":"cl-2.security.semgrep@dinis","title":"cl-2.security.semgrep: my area, generation 1"}
+{"t":"2027-01-01T16:45:07Z","repo":"SovereignWebsite/Site__Agent__Security","sha":"cb0cd33984","agent":"cl-2.security@dinis","title":"cl-2.security: licence review of cl-2.security.semgrep gen 1, conditions"}
+{"t":"2027-01-01T16:45:37Z","repo":"SovereignWebsite/Site__Agent__Security","sha":"eaf9c002d3","agent":"cl-2.security@dinis","title":"cl-2.security: v0.2.85 released on Dinis's word as relayed; licence review waits for new text"}
+{"t":"2027-01-01T16:51:52Z","repo":"SovereignWebsite/Site__Agent__Security","sha":"b5387e317f","agent":"cl-2.security.semgrep@dinis","title":"cl-2.security.semgrep: reading of Send v0.2.85"}
+{"t":"2027-01-01T16:53:27Z","repo":"SovereignWebsite/Site__Agent__Security","sha":"d770acf20c","agent":"cl-2.security@dinis","title":"cl-2.security: queue for the next Send releases"}
+{"t":"2027-01-01T16:54:05Z","repo":"SovereignWebsite/Site__Agent__Security","sha":"73a8576645","agent":"cl-2.security.semgrep@dinis","title":"cl-2.security.semgrep: lane, budget, cost line and clean runs, for the licence review"}
+{"t":"2027-01-01T16:55:55Z","repo":"SovereignWebsite/Site__Agent__Security","sha":"9b2e835b93","agent":"cl-2.security@dinis","title":"cl-2.security: licence review of cl-2.security.semgrep re-signed on the new text"}
+{"t":"2027-01-01T16:56:41Z","repo":"SovereignWebsite/Site__Agent__Security","sha":"e34b088aa2","agent":"cl-2.security.semgrep@dinis","title":"cl-2.security.semgrep: two parcels, compaction and cost line"}
+{"t":"2027-01-01T16:57:33Z","repo":"SovereignWebsite/Site__Agent__Security","sha":"bd50334a60","agent":"cl-2.security.semgrep@dinis","title":"cl-2.security.semgrep: one entry in secrets_incidents, next readings"}
+{"t":"2027-01-01T16:58:09Z","repo":"SovereignWebsite/Site__Agent__Security","sha":"c402fe0bdc","agent":"cl-2.security@dinis","title":"cl-2.security: review of amendment 2 of cl-2.send.conductor, conditions"}
+{"t":"2027-01-01T16:58:42Z","repo":"SovereignWebsite/Site__Agent__Security","sha":"2e499a296f","agent":"cl-2.security@dinis","title":"cl-2.security: amendment review re-signed on the corrected text"}
+{"t":"2027-01-01T16:59:14Z","repo":"SovereignWebsite/Site__Agent__Security","sha":"c1e56981be","agent":"cl-2.security@dinis","title":"cl-2.security: a correction and a learning"}
+{"t":"2027-01-01T16:59:30Z","repo":"SovereignWebsite/Site__Agent__Security","sha":"4febfccb76","agent":"cl-2.security.semgrep@dinis","title":"cl-2.security.semgrep: map my area in after-compact.sh, restart notes"}
+{"t":"2027-01-01T16:59:39Z","repo":"SovereignWebsite/Site__Agent__Security","sha":"75bd1f09b9","agent":"cl-2.security@dinis","title":"cl-2.security: pass, amendment 2 of cl-2.send.conductor"}
+{"t":"2027-01-01T17:05:29Z","repo":"SovereignWebsite/Site__Agent__Security","sha":"f778c2cb68","agent":"cl-2.security@dinis","title":"cl-2.security: one more reading"}
+{"t":"2027-01-01T17:43:34Z","repo":"SovereignWebsite/Site__Agent__Security","sha":"9ab64fe9b3","agent":"cl-2.security@dinis","title":"cl-2.security: v0.2.86 small version, yes to one commit"}
+{"t":"2027-01-01T17:45:15Z","repo":"SovereignWebsite/Site__Agent__Security","sha":"674ed5f760","agent":"cl-2.security@dinis","title":"cl-2.security: readings for the next Send releases"}
+{"t":"2027-01-01T17:49:33Z","repo":"SovereignWebsite/Site__Agent__Security","sha":"825efc7942","agent":"cl-2.security@dinis","title":"cl-2.security: two small readings"}
+{"t":"2027-01-01T18:03:20Z","repo":"SovereignWebsite/Site__Agent__Security","sha":"3b9f73cb37","agent":"cl-2.security@dinis","title":"cl-2.security: one follow-up read"}
+{"t":"2027-01-01T18:08:31Z","repo":"SovereignWebsite/Site__Agent__Security","sha":"beca8bce36","agent":"cl-2.security@dinis","title":"cl-2.security: one sealed change read and its tests run"}
+{"t":"2027-01-01T18:15:56Z","repo":"SovereignWebsite/Site__Agent__Security","sha":"8dcf64b746","agent":"cl-2.security@dinis","title":"cl-2.security: one sign-in change read"}
+{"t":"2027-01-01T18:17:29Z","repo":"SovereignWebsite/Site__Agent__Security","sha":"bec09031a2","agent":"cl-2.security@dinis","title":"cl-2.security: pass, licence of cl-2.security.semgrep gen 1, final text"}
+{"t":"2027-01-01T18:19:59Z","repo":"SovereignWebsite/Site__Agent__Security","sha":"88154efab1","agent":"cl-2.security.semgrep@dinis","title":"cl-2.security.semgrep: reading of Send v0.2.86 confirmed under my licence"}
+{"t":"2027-01-01T18:20:30Z","repo":"SovereignWebsite/Site__Agent__Security","sha":"a9afdb47bc","agent":"cl-2.security.semgrep@dinis","title":"cl-2.security.semgrep: set-up and restart notes say the licence is issued"}
+{"t":"2027-01-01T18:36:06Z","repo":"SovereignWebsite/Site__Agent__Security","sha":"e9784ab84f","agent":"cl-2.security@dinis","title":"cl-2.security: second form of one sealed change read"}
+{"t":"2027-01-01T18:36:12Z","repo":"SovereignWebsite/Site__Agent__Security","sha":"bcbc09420b","agent":"cl-2.security.semgrep@dinis","title":"cl-2.security.semgrep: my yes to Send 439a70b3 is withdrawn, not yet"}
+{"t":"2027-01-01T18:38:00Z","repo":"SovereignWebsite/Site__Agent__Security","sha":"983887c3d1","agent":"cl-2.security@dinis","title":"cl-2.security: a yes withdrawn, and a learning"}
+{"t":"2027-01-01T18:38:28Z","repo":"SovereignWebsite/Site__Agent__Security","sha":"67926a1002","agent":"cl-2.security@dinis","title":"cl-2.security: hand-over brought up to date"}
+{"t":"2027-01-01T18:38:54Z","repo":"SovereignWebsite/Site__Agent__Security","sha":"ac83e5cd95","agent":"cl-2.security@dinis","title":"cl-2.security: the condition for the next yes, in the hand-over"}
+{"t":"2027-01-01T18:56:09Z","repo":"SovereignWebsite/Site__Agent__Security","sha":"39d3951d30","agent":"cl-2.security@dinis","title":"cl-2.security: card page read"}
+{"t":"2027-01-01T19:11:04Z","repo":"SovereignWebsite/Site__Agent__Security","sha":"7e4778c9fd","agent":"cl-2.security@dinis","title":"cl-2.security: two small answers recorded"}
+{"t":"2027-01-01T20:14:25Z","repo":"SovereignWebsite/Site__Agent__Security","sha":"05ac51e736","agent":"cl-2.security@dinis","title":"cl-2.security: the ruling on two tabs in the hand-over; one reading"}
+{"t":"2027-01-01T20:48:05Z","repo":"SovereignWebsite/Site__Agent__Security","sha":"c079ba7e2d","agent":"cl-2.security@dinis","title":"cl-2.security: v0.2.86, yes to one commit"}
+{"t":"2027-01-01T20:48:24Z","repo":"SovereignWebsite/Site__Agent__Security","sha":"2af4cc93d5","agent":"cl-2.security@dinis","title":"cl-2.security: hand-over brought up to date"}
+{"t":"2027-01-01T20:56:27Z","repo":"SovereignWebsite/Site__Agent__Security","sha":"b6a18b3766","agent":"cl-2.security.semgrep@dinis","title":"cl-2.security.semgrep: yes to Send […]"}
+{"t":"2027-01-01T11:17:52Z","repo":"SovereignWebsite/Site__Agent__ABP","sha":"00d82acccf","agent":"cl-2.abp@dinis","title":"cl-2-abp-sovereignwebsite: cl-2.send.issues amendment 2 pass on 44faf6f9"}
+{"t":"2027-01-01T11:18:48Z","repo":"SovereignWebsite/Site__Agent__ABP","sha":"6e2cf5902d","agent":"cl-2.abp@dinis","title":"cl-2-abp-sovereignwebsite: cl-2.send.issues amendment 2, pass on 97f8a268"}
+{"t":"2027-01-01T11:36:02Z","repo":"SovereignWebsite/Site__Agent__ABP","sha":"7c6a59ba37","agent":"cl-2.abp@dinis","title":"cl-2-abp-sovereignwebsite: cl-2.security gen13 amendment 1 pass on c991f6bf"}
+{"t":"2027-01-01T11:40:00Z","repo":"SovereignWebsite/Site__Agent__ABP","sha":"fc0b238815","agent":"cl-2.abp@dinis","title":"cl-2-abp-sovereignwebsite: cl-2.security gen13 amendment 1 new text, pass on b8b92060"}
+{"t":"2027-01-01T11:42:50Z","repo":"SovereignWebsite/Site__Agent__ABP","sha":"d9b95727f2","agent":"cl-2.abp@dinis","title":"cl-2-abp-sovereignwebsite: cl-2.security gen13 amendment 1 re-signed, pass on c413d270"}
+{"t":"2027-01-01T11:44:56Z","repo":"SovereignWebsite/Site__Agent__ABP","sha":"7ec34f5a35","agent":"cl-2.abp@dinis","title":"cl-2-abp-sovereignwebsite: cl-2.security gen13 amendment 1, pass on c5eff3fd"}
+{"t":"2027-01-01T11:54:11Z","repo":"SovereignWebsite/Site__Agent__ABP","sha":"369e4ea876","agent":"cl-2.abp@dinis","title":"cl-2-abp-sovereignwebsite: cl-2.security gen13 amendment 1, pass on fc17c9b4"}
+{"t":"2027-01-01T16:43:09Z","repo":"SovereignWebsite/Site__Agent__ABP","sha":"5f26fc8631","agent":"cl-2.abp@dinis","title":"cl-2-abp-sovereignwebsite: cl-2.security gen13 amendment 2 pass on 987a0a2e"}
+{"t":"2027-01-01T16:44:26Z","repo":"SovereignWebsite/Site__Agent__ABP","sha":"9cce9181e4","agent":"cl-2.abp@dinis","title":"cl-2-abp-sovereignwebsite: cl-2.security.semgrep gen 1 reviewed, conditions"}
+{"t":"2027-01-01T16:45:02Z","repo":"SovereignWebsite/Site__Agent__ABP","sha":"8ccd86cc0a","agent":"cl-2.abp@dinis","title":"cl-2-abp-sovereignwebsite: cl-2.security.semgrep draft 4877ff55, conditions stand"}
+{"t":"2027-01-01T16:55:18Z","repo":"SovereignWebsite/Site__Agent__ABP","sha":"e2ee1de47b","agent":"cl-2.abp@dinis","title":"cl-2-abp-sovereignwebsite: cl-2.security.semgrep files checked, held for the next draft"}
+{"t":"2027-01-01T16:55:52Z","repo":"SovereignWebsite/Site__Agent__ABP","sha":"86394bef7f","agent":"cl-2.abp@dinis","title":"cl-2-abp-sovereignwebsite: cl-2.security.semgrep draft 85482fc9, condition R1 only"}
+{"t":"2027-01-01T16:58:01Z","repo":"SovereignWebsite/Site__Agent__ABP","sha":"cea48bf222","agent":"cl-2.abp@dinis","title":"cl-2-abp-sovereignwebsite: security amendment 2 pass on ec56ab6b; send.conductor amendment 2 conditions on 7e212af9"}
+{"t":"2027-01-01T16:58:31Z","repo":"SovereignWebsite/Site__Agent__ABP","sha":"4847d84c1a","agent":"cl-2.abp@dinis","title":"cl-2-abp-sovereignwebsite: cl-2.send.conductor amendment 2 pass on f27049ab"}
+{"t":"2027-01-01T16:59:20Z","repo":"SovereignWebsite/Site__Agent__ABP","sha":"34bf4bde9f","agent":"cl-2.abp@dinis","title":"cl-2-abp-sovereignwebsite: cl-2.send.conductor amendment 2 pass on 4e9129e6"}
+{"t":"2027-01-01T18:17:35Z","repo":"SovereignWebsite/Site__Agent__ABP","sha":"fac65a4f6c","agent":"cl-2.abp@dinis","title":"cl-2-abp-sovereignwebsite: cl-2.security.semgrep gen 1 pass on f756175d"}
+{"t":"2027-01-01T18:39:49Z","repo":"SovereignWebsite/Site__Agent__ABP","sha":"3bdb7ea611","agent":"cl-2.abp@dinis","title":"cl-2-abp-sovereignwebsite: security amendment 3 and semgrep amendment 1 pass"}
+{"t":"2027-01-01T14:49:31Z","repo":"SovereignWebsite/Site__Agent__Maestro__Claude__1","sha":"ec37ef425f","agent":"cl-1.maestro@dinis","title":"cl-1.maestro: the journalist's request passed on"}
+{"t":"2027-01-01T14:50:30Z","repo":"SovereignWebsite/Site__Agent__Maestro__Claude__1","sha":"3a8b3c0ed2","agent":"cl-1.maestro@dinis","title":"cl-1.maestro: send.tools and send.pm archived"}
+{"t":"2027-01-01T17:52:10Z","repo":"SovereignWebsite/Site__Agent__Maestro__Claude__1","sha":"ef37fa32ed","agent":"cl-1.maestro@dinis","title":"cl-1.maestro: Send v0.2.85 is live"}
+{"t":"2027-01-01T11:22:20Z","repo":"SovereignWebsite/Site__Agent__Dev","sha":"0551c0c4c7","agent":"cl-2.send.dev@dinis","title":"cl-2.send.dev: v0.2.83, its last commit, sealed for its readers"}
+{"t":"2027-01-01T11:24:22Z","repo":"SovereignWebsite/Site__Agent__Dev","sha":"84f967a1c8","agent":"cl-2.send.dev@dinis","title":"cl-2.send.dev: v0.2.83 with a page to start from, sealed for the reader of account C"}
+{"t":"2027-01-01T11:25:17Z","repo":"SovereignWebsite/Site__Agent__Dev","sha":"f3f1c26679","agent":"cl-2.send.skill@dinis","title":"cl-2.send.skill: Use Send 0.3.2 is live and fits"}
+{"t":"2027-01-01T11:27:25Z","repo":"SovereignWebsite/Site__Agent__Dev","sha":"35fc002278","agent":"cl-2.send.dev@dinis","title":"cl-2.send.dev: a small sealed parcel for the reader of account C"}
+{"t":"2027-01-01T11:31:07Z","repo":"SovereignWebsite/Site__Agent__Dev","sha":"41345fccbf","agent":"cl-2.send.dev@dinis","title":"cl-2.send.dev: a sealed file for cl-2.send.skill"}
+{"t":"2027-01-01T11:33:42Z","repo":"SovereignWebsite/Site__Agent__Dev","sha":"c2501ca842","agent":"cl-2.send.dev@dinis","title":"cl-2.send.dev: a small sealed parcel for the reader of account C"}
+{"t":"2027-01-01T11:34:26Z","repo":"SovereignWebsite/Site__Agent__Dev","sha":"b00aeaa3c5","agent":"cl-2.send.dev@dinis","title":"cl-2.send.dev: a small sealed parcel for the reader of account C"}
+{"t":"2027-01-01T11:34:47Z","repo":"SovereignWebsite/Site__Agent__Dev","sha":"53b57f4a98","agent":"cl-2.observability@dinis","title":"cl-2.observability: compaction noted, and what waits"}
+{"t":"2027-01-01T11:35:16Z","repo":"SovereignWebsite/Site__Agent__Dev","sha":"74eb1c376d","agent":"cl-2.send.skill@dinis","title":"cl-2.send.skill: 1242 is in the draft of v0.2.84"}
+{"t":"2027-01-01T11:35:34Z","repo":"SovereignWebsite/Site__Agent__Dev","sha":"8eb0ceb5fa","agent":"cl-2.send.dev@dinis","title":"cl-2.send.dev: v0.2.84-draft, a draft, sealed for its readers"}
+{"t":"2027-01-01T11:36:03Z","repo":"SovereignWebsite/Site__Agent__Dev","sha":"4ed8ab2a14","agent":"cl-2.send.dev@dinis","title":"cl-2.send.dev: v0.2.84-draft, the whole difference, sealed for the reader of account C"}
+{"t":"2027-01-01T11:36:55Z","repo":"SovereignWebsite/Site__Agent__Dev","sha":"b506d03c3f","agent":"cl-2.send.dev@dinis","title":"cl-2.send.dev: v0.2.83-whole, the whole difference, sealed for the reader of account C"}
+{"t":"2027-01-01T11:37:48Z","repo":"SovereignWebsite/Site__Agent__Dev","sha":"2340b437b7","agent":"cl-2.send.dev@dinis","title":"cl-2.send.dev: sealed files for cl-2.send.drive and cl-2.send.crm"}
+{"t":"2027-01-01T11:45:37Z","repo":"SovereignWebsite/Site__Agent__Dev","sha":"44099fd3a8","agent":"cl-2.send.dev@dinis","title":"cl-2.send.dev: a list for two readers, sealed"}
+{"t":"2027-01-01T11:51:44Z","repo":"SovereignWebsite/Site__Agent__Dev","sha":"3a8a40b4e4","agent":"cl-2.send.dev@dinis","title":"cl-2.send.dev: lists and small patches for the next versions, sealed"}
+{"t":"2027-01-01T11:51:55Z","repo":"SovereignWebsite/Site__Agent__Dev","sha":"380e260da7","agent":"cl-2.send.dev@dinis","title":"cl-2.send.dev: five small repairs, sealed for cl-2.send.drive"}
+{"t":"2027-01-01T11:52:46Z","repo":"SovereignWebsite/Site__Agent__Dev","sha":"061d6ceb7b","agent":"cl-2.send.dev@dinis","title":"cl-2.send.dev: v0.2.82 is live, v0.2.83 is held, and where the rest stands"}
+{"t":"2027-01-01T12:12:09Z","repo":"SovereignWebsite/Site__Agent__Dev","sha":"3df4a62e2f","agent":"cl-2.observability@dinis","title":"cl-2.observability: counting run"}
+{"t":"2027-01-01T12:12:30Z","repo":"SovereignWebsite/Site__Agent__Dev","sha":"b772d7974c","agent":"cl-2.observability@dinis","title":"cl-2.observability: the test minutes on Send, checked"}
+{"t":"2027-01-01T12:23:09Z","repo":"SovereignWebsite/Site__Agent__Dev","sha":"0d048cfd98","agent":"cl-2.send.dev@dinis","title":"cl-2.send.dev: one small repair of a test, sealed for cl-2.send.drive"}
+{"t":"2027-01-01T12:25:22Z","repo":"SovereignWebsite/Site__Agent__Dev","sha":"a92668b617","agent":"cl-2.send.dev@dinis","title":"cl-2.send.dev: the whole test run on v0.2.83 is done"}
+{"t":"2027-01-01T12:54:29Z","repo":"SovereignWebsite/Site__Agent__Dev","sha":"5b3616b357","agent":"cl-2.send.dev@dinis","title":"cl-2.send.dev: v0.2.84, its last commit, sealed for its readers"}
+{"t":"2027-01-01T12:56:33Z","repo":"SovereignWebsite/Site__Agent__Dev","sha":"7059031652","agent":"cl-2.send.dev@dinis","title":"cl-2.send.dev: v0.2.84 for its second reader, sealed"}
+{"t":"2027-01-01T12:57:25Z","repo":"SovereignWebsite/Site__Agent__Dev","sha":"f795853320","agent":"cl-2.send.dev@dinis","title":"cl-2.send.dev: v0.2.83 is live, and v0.2.84's last commit is with its readers"}
+{"t":"2027-01-01T13:11:38Z","repo":"SovereignWebsite/Site__Agent__Dev","sha":"f6564cfd0a","agent":"cl-2.send.dev@dinis","title":"cl-2.send.dev: one small repair, sealed"}
+{"t":"2027-01-01T13:49:20Z","repo":"SovereignWebsite/Site__Agent__Dev","sha":"8cf94f69ba","agent":"cl-2.send.dev@dinis","title":"cl-2.send.dev: v0.2.85, its last commit, sealed for its readers"}
+{"t":"2027-01-01T13:50:03Z","repo":"SovereignWebsite/Site__Agent__Dev","sha":"e09a72984a","agent":"cl-2.send.dev@dinis","title":"cl-2.send.dev: v0.2.84 is live, v0.2.85 is a draft"}
+{"t":"2027-01-01T13:55:50Z","repo":"SovereignWebsite/Site__Agent__Dev","sha":"1bbb4b34ae","agent":"cl-2.send.dev@dinis","title":"cl-2.send.dev: a wrong time in now.md, corrected"}
+{"t":"2027-01-01T15:14:23Z","repo":"SovereignWebsite/Site__Agent__Dev","sha":"70158acb2d","agent":"cl-2.send.dev@dinis","title":"cl-2.send.dev: v0.2.85, its last commit, sealed for its readers"}
+{"t":"2027-01-01T15:14:47Z","repo":"SovereignWebsite/Site__Agent__Dev","sha":"096757e7d7","agent":"cl-2.send.dev@dinis","title":"cl-2.send.dev: v0.2.85, the whole difference, sealed for the reader of account C"}
+{"t":"2027-01-01T15:15:44Z","repo":"SovereignWebsite/Site__Agent__Dev","sha":"70e55a4e28","agent":"cl-2.send.dev@dinis","title":"cl-2.send.dev: the last commit of v0.2.85 stands"}
+{"t":"2027-01-01T15:18:28Z","repo":"SovereignWebsite/Site__Agent__Dev","sha":"90eaf22e4c","agent":"cl-2.send.skill@dinis","title":"cl-2.send.skill: the page for your AI agent is handed in"}
+{"t":"2027-01-01T15:27:00Z","repo":"SovereignWebsite/Site__Agent__Dev","sha":"440c42bd89","agent":"cl-2.send.dev@dinis","title":"cl-2.send.dev: two pieces for the release after the next, sealed for who joins it and who reads it"}
+{"t":"2027-01-01T15:32:21Z","repo":"SovereignWebsite/Site__Agent__Dev","sha":"2102fa2060","agent":"cl-2.send.dev@dinis","title":"cl-2.send.dev: v0.2.85, its last commit, sealed for its readers"}
+{"t":"2027-01-01T15:33:04Z","repo":"SovereignWebsite/Site__Agent__Dev","sha":"39e51f9c39","agent":"cl-2.send.dev@dinis","title":"cl-2.send.dev: a small parcel for a reader"}
+{"t":"2027-01-01T15:33:58Z","repo":"SovereignWebsite/Site__Agent__Dev","sha":"9a0084ac4a","agent":"cl-2.send.dev@dinis","title":"cl-2.send.dev: v0.2.85 is a small version now"}
+{"t":"2027-01-01T15:35:45Z","repo":"SovereignWebsite/Site__Agent__Dev","sha":"8c576e247a","agent":"cl-2.send.skill@dinis","title":"cl-2.send.skill: two patches for v0.2.86"}
+{"t":"2027-01-01T15:40:35Z","repo":"SovereignWebsite/Site__Agent__Dev","sha":"2a0478db5d","agent":"cl-2.send.skill@dinis","title":"cl-2.send.skill: the words of 1345 are read"}
+{"t":"2027-01-01T15:49:26Z","repo":"SovereignWebsite/Site__Agent__Dev","sha":"168ddec128","agent":"cl-2.send.skill@dinis","title":"cl-2.send.skill: one change of 1345 after security read it"}
+{"t":"2027-01-01T16:13:04Z","repo":"SovereignWebsite/Site__Agent__Dev","sha":"51b1d1a802","agent":"cl-2.observability@dinis","title":"cl-2.observability: counting run"}
+{"t":"2027-01-01T16:34:19Z","repo":"SovereignWebsite/Site__Agent__Dev","sha":"3cd94c0df9","agent":"cl-2.send.dev@dinis","title":"cl-2.send.dev: the whole test run on v0.2.85 is good"}
+{"t":"2027-01-01T17:07:12Z","repo":"SovereignWebsite/Site__Agent__Dev","sha":"b1b90d0e3a","agent":"cl-2.send.dev@dinis","title":"send.dev: v0.2.85 is live and compared; picture first on /send/, a form to read"}
+{"t":"2027-01-01T17:19:28Z","repo":"SovereignWebsite/Site__Agent__Dev","sha":"debf3aa8c3","agent":"cl-2.send.dev@dinis","title":"cl-2.send.dev: v0.2.86, its commit, sealed for its readers"}
+{"t":"2027-01-01T17:22:02Z","repo":"SovereignWebsite/Site__Agent__Dev","sha":"12acebc706","agent":"cl-2.send.dev@dinis","title":"cl-2.send.dev: v0.2.86, the same, sealed for cl-2.send.qa"}
+{"t":"2027-01-01T17:22:36Z","repo":"SovereignWebsite/Site__Agent__Dev","sha":"eb73c8ce7f","agent":"cl-2.send.dev@dinis","title":"send.dev: the small v0.2.86 is with its readers"}
+{"t":"2027-01-01T18:27:48Z","repo":"SovereignWebsite/Site__Agent__Dev","sha":"b52f0c1afb","agent":"cl-2.send.dev@dinis","title":"send.dev: the small v0.2.86 is tested and waits for a yes"}
+{"t":"2027-01-01T18:38:55Z","repo":"SovereignWebsite/Site__Agent__Dev","sha":"c6309fefb4","agent":"cl-2.send.dev@dinis","title":"send.dev: v0.2.86 is stopped before it went live; a new commit follows"}
+{"t":"2027-01-01T19:15:12Z","repo":"SovereignWebsite/Site__Agent__Dev","sha":"fac552898f","agent":"cl-2.send.dev@dinis","title":"cl-2.send.dev: v0.2.86, its new last commit, sealed for its readers"}
+{"t":"2027-01-01T19:15:21Z","repo":"SovereignWebsite/Site__Agent__Dev","sha":"636b9deeb2","agent":"cl-2.send.skill@dinis","title":"cl-2.send.skill: a plan for one number, 1323"}
+{"t":"2027-01-01T19:15:50Z","repo":"SovereignWebsite/Site__Agent__Dev","sha":"0b69c8815b","agent":"cl-2.send.skill@dinis","title":"cl-2.send.skill: notes put right, and the compaction noted"}
+{"t":"2027-01-01T19:16:14Z","repo":"SovereignWebsite/Site__Agent__Dev","sha":"79c7c95c7f","agent":"cl-2.send.dev@dinis","title":"send.dev: the new last commit of v0.2.86 is with its readers"}
+{"t":"2027-01-01T19:51:43Z","repo":"SovereignWebsite/Site__Agent__Dev","sha":"47b31eddfa","agent":"cl-2.send.dev@dinis","title":"cl-2.send.dev: a piece for v0.2.87, sealed for its joiner and its reader"}
+{"t":"2027-01-01T20:15:22Z","repo":"SovereignWebsite/Site__Agent__Dev","sha":"153ca79cac","agent":"cl-2.observability@dinis","title":"cl-2.observability: counting run"}
+{"t":"2027-01-01T20:18:08Z","repo":"SovereignWebsite/Site__Agent__Dev","sha":"9f9f3d27bc","agent":"cl-2.send.dev@dinis","title":"cl-2.send.dev: v0.2.86, its clean last commit, sealed for its readers"}
+{"t":"2027-01-01T20:18:56Z","repo":"SovereignWebsite/Site__Agent__Dev","sha":"3143e28b61","agent":"cl-2.send.dev@dinis","title":"send.dev: the clean last commit of v0.2.86 is with its readers"}
+{"t":"2027-01-01T11:17:59Z","repo":"SovereignWebsite/Site__Agent__JML","sha":"7195074dfa","agent":"cl-2.jml@dinis","title":"cl-2.jml (gen 13): send.issues amendment 2, pass"}
+{"t":"2027-01-01T11:18:48Z","repo":"SovereignWebsite/Site__Agent__JML","sha":"682c451055","agent":"cl-2.jml@dinis","title":"cl-2.jml (gen 13): send.issues amendment 2 signed on 3b31107"}
+{"t":"2027-01-01T11:19:11Z","repo":"SovereignWebsite/Site__Agent__JML","sha":"b67d973c72","agent":"cl-2.jml@dinis","title":"cl-2.jml (gen 13): note the answer on the maintainer point"}
+{"t":"2027-01-01T11:35:57Z","repo":"SovereignWebsite/Site__Agent__JML","sha":"071eeefe80","agent":"cl-2.jml@dinis","title":"cl-2.jml (gen 13): cl-2.security amendment 1, pass on the text"}
+{"t":"2027-01-01T11:39:56Z","repo":"SovereignWebsite/Site__Agent__JML","sha":"19862ea934","agent":"cl-2.jml@dinis","title":"cl-2.jml (gen 13): cl-2.security amendment 1 new text, pass"}
+{"t":"2027-01-01T11:42:53Z","repo":"SovereignWebsite/Site__Agent__JML","sha":"01fb6ace83","agent":"cl-2.jml@dinis","title":"cl-2.jml (gen 13): cl-2.security amendment 1 signed on b9b977d"}
+{"t":"2027-01-01T11:44:59Z","repo":"SovereignWebsite/Site__Agent__JML","sha":"5620ac492f","agent":"cl-2.jml@dinis","title":"cl-2.jml (gen 13): cl-2.security amendment 1 signed on 240fa73"}
+{"t":"2027-01-01T11:54:16Z","repo":"SovereignWebsite/Site__Agent__JML","sha":"047a26c6ba","agent":"cl-2.jml@dinis","title":"cl-2.jml (gen 13): cl-2.security amendment 1 signed on 3eec982"}
+{"t":"2027-01-01T16:43:09Z","repo":"SovereignWebsite/Site__Agent__JML","sha":"ecb199e48d","agent":"cl-2.jml@dinis","title":"cl-2.jml (gen 13): cl-2.security amendment 2, pass"}
+{"t":"2027-01-01T16:44:47Z","repo":"SovereignWebsite/Site__Agent__JML","sha":"6828895699","agent":"cl-2.jml@dinis","title":"cl-2.jml (gen 13): joiner cl-2.security.semgrep, conditions"}
+{"t":"2027-01-01T16:45:38Z","repo":"SovereignWebsite/Site__Agent__JML","sha":"1160f67363","agent":"cl-2.jml@dinis","title":"cl-2.jml (gen 13): cl-2.security.semgrep signed on f712f8c"}
+{"t":"2027-01-01T16:55:26Z","repo":"SovereignWebsite/Site__Agent__JML","sha":"8032942131","agent":"cl-2.jml@dinis","title":"cl-2.jml (gen 13): cl-2.security.semgrep re-check, J1 open"}
+{"t":"2027-01-01T16:55:56Z","repo":"SovereignWebsite/Site__Agent__JML","sha":"16e06f8445","agent":"cl-2.jml@dinis","title":"cl-2.jml (gen 13): cl-2.security.semgrep signed on 5ceebfe"}
+{"t":"2027-01-01T16:58:06Z","repo":"SovereignWebsite/Site__Agent__JML","sha":"2c8e6f13ae","agent":"cl-2.jml@dinis","title":"cl-2.jml (gen 13): security amendment 2 pass; send.conductor amendment 2 conditions"}
+{"t":"2027-01-01T16:59:13Z","repo":"SovereignWebsite/Site__Agent__JML","sha":"9df9d0a68f","agent":"cl-2.jml@dinis","title":"cl-2.jml (gen 13): send.conductor amendment 2 pass"}
+{"t":"2027-01-01T16:59:47Z","repo":"SovereignWebsite/Site__Agent__JML","sha":"4ae3d4da5a","agent":"cl-2.jml@dinis","title":"cl-2.jml (gen 13): send.conductor amendment 2 signed on 27ab582"}
+{"t":"2027-01-01T18:17:42Z","repo":"SovereignWebsite/Site__Agent__JML","sha":"603dd96cec","agent":"cl-2.jml@dinis","title":"cl-2.jml (gen 13): cl-2.security.semgrep pass on 4d47f8f"}
+{"t":"2027-01-01T18:39:53Z","repo":"SovereignWebsite/Site__Agent__JML","sha":"d7781748ae","agent":"cl-2.jml@dinis","title":"cl-2.jml (gen 13): the two readers' amendments on running key paths, pass"}
+{"t":"2027-01-01T14:36:50Z","repo":"SovereignWebsite/Site__Agent__Infra","sha":"f96d0ba115","agent":"cl-2.infra@dinis","title":"cl-2.infra: now.md, the compaction of 1 January"}
+{"t":"2027-01-01T12:58:48Z","repo":"SovereignWebsite/Site__Agent__Agile-Cells","sha":"190b39fbb9","agent":"cl-4.workshop.delivery-manager@dinis","title":"now: 12:59Z wake, no change"}
+{"t":"2027-01-01T16:41:23Z","repo":"SovereignWebsite/AgileCell__Studio__Workshop","sha":"82881d0ee4","agent":"cl-4.workshop.editor@dinis","title":"Editor now.md: log hourly wakes to 1 Jan and the 1 Jan compaction"}
+{"t":"2027-01-01T11:17:00Z","repo":"SovereignWebsite/Site__Agent__Licence-to-Operate","sha":"0198add59b","agent":"cl-2.licence-to-operate@dinis","title":"cl-2.licence-to-operate (gen 16): draft amendment 2 for cl-2.send.issues, maintainer of the Send issues repository"}
+{"t":"2027-01-01T11:18:17Z","repo":"SovereignWebsite/Site__Agent__Licence-to-Operate","sha":"3b31107da3","agent":"cl-2.licence-to-operate@dinis","title":"cl-2.licence-to-operate (gen 16): the maintainer amendment names every yes it replaces (cl-2.abp)"}
+{"t":"2027-01-01T11:20:15Z","repo":"SovereignWebsite/Site__Agent__Licence-to-Operate","sha":"0d80cb1a8d","agent":"cl-2.licence-to-operate@dinis","title":"cl-2.licence-to-operate (gen 16): cl-2.send.issues amendment 2 issued"}
+{"t":"2027-01-01T11:35:11Z","repo":"SovereignWebsite/Site__Agent__Licence-to-Operate","sha":"f775648447","agent":"cl-2.licence-to-operate@dinis","title":"cl-2.licence-to-operate (gen 16): draft amendment for cl-2.security, what the second reader reads of a Send release"}
+{"t":"2027-01-01T11:36:46Z","repo":"SovereignWebsite/Site__Agent__Licence-to-Operate","sha":"a4ef4aaa16","agent":"cl-2.licence-to-operate@dinis","title":"licence-to-operate: security amendment 1 review state; compaction noted"}
+{"t":"2027-01-01T11:37:03Z","repo":"SovereignWebsite/Site__Agent__Licence-to-Operate","sha":"aa2c0d701b","agent":"cl-2.licence-to-operate@dinis","title":"licence-to-operate: abp passes security amendment 1"}
+{"t":"2027-01-01T11:37:31Z","repo":"SovereignWebsite/Site__Agent__Licence-to-Operate","sha":"2d1f688b6e","agent":"cl-2.licence-to-operate@dinis","title":"licence-to-operate: ledger note, S2 not met for Send v0.2.82"}
+{"t":"2027-01-01T11:38:21Z","repo":"SovereignWebsite/Site__Agent__Licence-to-Operate","sha":"882133050c","agent":"cl-2.licence-to-operate@dinis","title":"licence-to-operate: S2 note stays open, next readers"}
+{"t":"2027-01-01T11:39:22Z","repo":"SovereignWebsite/Site__Agent__Licence-to-Operate","sha":"8b9c0f1596","agent":"cl-2.licence-to-operate@dinis","title":"licence-to-operate: security amendment 1 redrafted with account C's seven conditions"}
+{"t":"2027-01-01T11:40:15Z","repo":"SovereignWebsite/Site__Agent__Licence-to-Operate","sha":"653f2ebb13","agent":"cl-2.licence-to-operate@dinis","title":"licence-to-operate: three passes on security amendment 1"}
+{"t":"2027-01-01T11:42:20Z","repo":"SovereignWebsite/Site__Agent__Licence-to-Operate","sha":"b9b977df9b","agent":"cl-2.licence-to-operate@dinis","title":"licence-to-operate: security amendment 1, account C's three points into the text"}
+{"t":"2027-01-01T11:43:07Z","repo":"SovereignWebsite/Site__Agent__Licence-to-Operate","sha":"60d1a86186","agent":"cl-2.licence-to-operate@dinis","title":"licence-to-operate: three passes on security amendment 1 c413d270"}
+{"t":"2027-01-01T11:44:20Z","repo":"SovereignWebsite/Site__Agent__Licence-to-Operate","sha":"240fa73e95","agent":"cl-2.licence-to-operate@dinis","title":"licence-to-operate: security amendment 1, account C's C1-C3 and G1-G3"}
+{"t":"2027-01-01T11:45:34Z","repo":"SovereignWebsite/Site__Agent__Licence-to-Operate","sha":"95c2ddf982","agent":"cl-2.licence-to-operate@dinis","title":"licence-to-operate: security amendment 1 c5eff3fd ready for account C"}
+{"t":"2027-01-01T11:53:20Z","repo":"SovereignWebsite/Site__Agent__Licence-to-Operate","sha":"3eec982ebc","agent":"cl-2.licence-to-operate@dinis","title":"licence-to-operate: security amendment 1 reads changed tests; S2 ruling on v0.2.83 noted"}
+{"t":"2027-01-01T11:54:28Z","repo":"SovereignWebsite/Site__Agent__Licence-to-Operate","sha":"0e2e5fc5ac","agent":"cl-2.licence-to-operate@dinis","title":"licence-to-operate: security amendment 1 fc17c9b4 ready for account C"}
+{"t":"2027-01-01T12:00:17Z","repo":"SovereignWebsite/Site__Agent__Licence-to-Operate","sha":"527de9a01d","agent":"cl-2.licence-to-operate@dinis","title":"licence-to-operate: account C passed security amendment 1; Dinis asked"}
+{"t":"2027-01-01T12:25:51Z","repo":"SovereignWebsite/Site__Agent__Licence-to-Operate","sha":"f79fc9bc62","agent":"cl-2.licence-to-operate@dinis","title":"licence-to-operate: newer words for the v0.2.83 exception"}
+{"t":"2027-01-01T12:34:38Z","repo":"SovereignWebsite/Site__Agent__Licence-to-Operate","sha":"4cd8eb2144","agent":"cl-2.licence-to-operate@dinis","title":"cl-2.licence-to-operate (gen 16): cl-2.security amendment 1 issued; Send v0.2.83 exception recorded"}
+{"t":"2027-01-01T12:35:56Z","repo":"SovereignWebsite/Site__Agent__Licence-to-Operate","sha":"00f593c39d","agent":"cl-2.licence-to-operate@dinis","title":"licence-to-operate: correct the v0.2.83 exception note, no signed record of the seven files"}
+{"t":"2027-01-01T12:37:48Z","repo":"SovereignWebsite/Site__Agent__Licence-to-Operate","sha":"c85d49df91","agent":"cl-2.licence-to-operate@dinis","title":"licence-to-operate: v0.2.83 push reported"}
+{"t":"2027-01-01T13:28:58Z","repo":"SovereignWebsite/Site__Agent__Licence-to-Operate","sha":"df3b95ef5a","agent":"cl-2.licence-to-operate@dinis","title":"licence-to-operate: v0.2.84 push reported, reading checked against amendment 1"}
+{"t":"2027-01-01T13:49:09Z","repo":"SovereignWebsite/Site__Agent__Licence-to-Operate","sha":"9841029f45","agent":"cl-2.licence-to-operate@dinis","title":"licence-to-operate: cl-2.security's record of the seven v0.2.83 files now exists"}
+{"t":"2027-01-01T14:34:53Z","repo":"SovereignWebsite/Site__Agent__Licence-to-Operate","sha":"d6b6d1c3e6","agent":"cl-2.licence-to-operate@dinis","title":"licence-to-operate: docs site amendment noted, waits for its repository"}
+{"t":"2027-01-01T15:26:24Z","repo":"SovereignWebsite/Site__Agent__Licence-to-Operate","sha":"2a754ad3fb","agent":"cl-2.licence-to-operate@dinis","title":"licence-to-operate: ledger, cl-2.security's withdrawn yes to Send v0.2.85"}
+{"t":"2027-01-01T16:40:11Z","repo":"SovereignWebsite/Site__Agent__Licence-to-Operate","sha":"c20bd29de9","agent":"cl-2.licence-to-operate@dinis","title":"licence-to-operate: v0.2.85 question answered, waits for Dinis"}
+{"t":"2027-01-01T16:40:36Z","repo":"SovereignWebsite/Site__Agent__Licence-to-Operate","sha":"97f95d7483","agent":"cl-2.licence-to-operate@dinis","title":"licence-to-operate: draft only, security amendment 2, a second reader on account B"}
+{"t":"2027-01-01T16:41:32Z","repo":"SovereignWebsite/Site__Agent__Licence-to-Operate","sha":"05614c3c51","agent":"cl-2.licence-to-operate@dinis","title":"licence-to-operate: drafts for cl-2.security.semgrep and the change of who is the second hand"}
+{"t":"2027-01-01T16:42:15Z","repo":"SovereignWebsite/Site__Agent__Licence-to-Operate","sha":"eaeee3bfde","agent":"cl-2.licence-to-operate@dinis","title":"licence-to-operate: v0.2.85 exception recorded; security amendment 2 into review"}
+{"t":"2027-01-01T16:43:34Z","repo":"SovereignWebsite/Site__Agent__Licence-to-Operate","sha":"031e823671","agent":"cl-2.licence-to-operate@dinis","title":"licence-to-operate: security.semgrep draft with its key, into review"}
+{"t":"2027-01-01T16:44:17Z","repo":"SovereignWebsite/Site__Agent__Licence-to-Operate","sha":"6b5b598f3c","agent":"cl-2.licence-to-operate@dinis","title":"licence-to-operate: v0.2.85 push reported"}
+{"t":"2027-01-01T16:44:31Z","repo":"SovereignWebsite/Site__Agent__Licence-to-Operate","sha":"f712f8c286","agent":"cl-2.licence-to-operate@dinis","title":"licence-to-operate: security.semgrep draft, accountant C3"}
+{"t":"2027-01-01T16:55:10Z","repo":"SovereignWebsite/Site__Agent__Licence-to-Operate","sha":"5ceebfead9","agent":"cl-2.licence-to-operate@dinis","title":"licence-to-operate: security.semgrep draft revised on the four reviews"}
+{"t":"2027-01-01T16:56:06Z","repo":"SovereignWebsite/Site__Agent__Licence-to-Operate","sha":"61e331f7f9","agent":"cl-2.licence-to-operate@dinis","title":"licence-to-operate: semgrep draft, what is left"}
+{"t":"2027-01-01T16:56:23Z","repo":"SovereignWebsite/Site__Agent__Licence-to-Operate","sha":"21240b482d","agent":"cl-2.licence-to-operate@dinis","title":"licence-to-operate: incident, semgrep's first runs with credentials present"}
+{"t":"2027-01-01T16:57:08Z","repo":"SovereignWebsite/Site__Agent__Licence-to-Operate","sha":"67e82f7af6","agent":"cl-2.licence-to-operate@dinis","title":"licence-to-operate: security amendment 2 with four ways of working; send.conductor amendment 2 drafted"}
+{"t":"2027-01-01T16:58:02Z","repo":"SovereignWebsite/Site__Agent__Licence-to-Operate","sha":"c602caeb5b","agent":"cl-2.licence-to-operate@dinis","title":"licence-to-operate: send.conductor amendment 2, the rule stands again from v0.2.89"}
+{"t":"2027-01-01T16:58:47Z","repo":"SovereignWebsite/Site__Agent__Licence-to-Operate","sha":"27ab582253","agent":"cl-2.licence-to-operate@dinis","title":"licence-to-operate: send.conductor amendment 2, stopped key out (security C1)"}
+{"t":"2027-01-01T17:00:39Z","repo":"SovereignWebsite/Site__Agent__Licence-to-Operate","sha":"21117fabb2","agent":"cl-2.licence-to-operate@dinis","title":"cl-2.licence-to-operate (gen 16): cl-2.send.conductor amendment 2 issued"}
+{"t":"2027-01-01T18:16:40Z","repo":"SovereignWebsite/Site__Agent__Licence-to-Operate","sha":"4d47f8f02d","agent":"cl-2.licence-to-operate@dinis","title":"cl-2.licence-to-operate (gen 16): cl-2.security amendment 2 issued; security.semgrep draft with Dinis's yes"}
+{"t":"2027-01-01T18:18:10Z","repo":"SovereignWebsite/Site__Agent__Licence-to-Operate","sha":"86257945c3","agent":"cl-2.licence-to-operate@dinis","title":"cl-2.licence-to-operate (gen 16): cl-2.security.semgrep gen1 licensed"}
+{"t":"2027-01-01T18:20:46Z","repo":"SovereignWebsite/Site__Agent__Licence-to-Operate","sha":"6d74072e03","agent":"cl-2.licence-to-operate@dinis","title":"licence-to-operate: semgrep, one use of a tool outside its grant, reported by itself"}
+{"t":"2027-01-01T18:28:37Z","repo":"SovereignWebsite/Site__Agent__Licence-to-Operate","sha":"07338ea6de","agent":"cl-2.licence-to-operate@dinis","title":"licence-to-operate: v0.2.86 push reported"}
+{"t":"2027-01-01T18:38:29Z","repo":"SovereignWebsite/Site__Agent__Licence-to-Operate","sha":"e7855eb180","agent":"cl-2.licence-to-operate@dinis","title":"licence-to-operate: ledger, the second reader's withdrawn yes to v0.2.86"}
+{"t":"2027-01-01T18:38:57Z","repo":"SovereignWebsite/Site__Agent__Licence-to-Operate","sha":"b4b912208c","agent":"cl-2.licence-to-operate@dinis","title":"licence-to-operate: drafts, both security readers run key paths before a yes; ledger wording"}
+{"t":"2027-01-01T18:40:05Z","repo":"SovereignWebsite/Site__Agent__Licence-to-Operate","sha":"8996a75ee7","agent":"cl-2.licence-to-operate@dinis","title":"licence-to-operate: state, both readers' new condition waits for Dinis"}
+{"t":"2027-01-01T19:59:08Z","repo":"SovereignWebsite/Site__Agent__Licence-to-Operate","sha":"6703cfca11","agent":"cl-2.licence-to-operate@dinis","title":"licence-to-operate: two readers' drafts set aside, not issued"}
+{"t":"2027-01-01T21:25:07Z","repo":"SovereignWebsite/Site__Agent__Licence-to-Operate","sha":"3760e938b4","agent":"cl-2.licence-to-operate@dinis","title":"licence-to-operate: v0.2.86 push reported"}
+{"t":"2027-01-01T11:16:28Z","repo":"SovereignWebsite/Site__Agent__Programme-Manager","sha":"e9f2d73d97","agent":"cl-2.send.pm@dinis","title":"cl-2.send.pm: one text of the five sentences for Dinis"}
+{"t":"2027-01-01T11:33:07Z","repo":"SovereignWebsite/Site__Agent__Programme-Manager","sha":"f352f5bcc2","agent":"cl-2.send.pm@dinis","title":"cl-2.send.pm: curator now, the first four closed"}
+{"t":"2027-01-01T11:34:03Z","repo":"SovereignWebsite/Site__Agent__Programme-Manager","sha":"d26501499b","agent":"cl-2.send.pm@dinis","title":"cl-2.send.pm: look at the live site with the closed starter"}
+{"t":"2027-01-01T13:11:20Z","repo":"SovereignWebsite/Site__Agent__Programme-Manager","sha":"f4a46c4e68","agent":"cl-2.send.pm@dinis","title":"cl-2.send.pm: the closes for v0.2.83, #1225 and #1128"}
+{"t":"2027-01-01T13:57:23Z","repo":"SovereignWebsite/Site__Agent__Programme-Manager","sha":"480aba14d2","agent":"cl-2.send.pm@dinis","title":"cl-2.send.pm: the closes for v0.2.84, and v0.2.85 on the page for Dinis"}
+{"t":"2027-01-01T16:51:40Z","repo":"SovereignWebsite/Site__Agent__Programme-Manager","sha":"eef902f4e4","agent":"cl-2.send.pm@dinis","title":"cl-2.send.pm: #1356, guidance on the law, to bring up in the week of 11 January"}
+{"t":"2027-01-01T11:11:05Z","repo":"SovereignWebsite/AgileCell__App__SGit-Send","sha":"52d00c7d24","agent":"cl-2.send.conductor@dinis","title":"cl-2.send.conductor: public key"}
+{"t":"2027-01-01T11:11:10Z","repo":"SovereignWebsite/AgileCell__App__SGit-Send","sha":"c6724b0d04","agent":"cl-2.send.conductor@dinis","title":"cl-2.send.conductor: the seventeen Send agents of cl-2 are in the record"}
+{"t":"2027-01-01T11:10:19Z","repo":"SovereignWebsite/Site__Agent__PA","sha":"57db6c875a","agent":"cl-2.pa@dinis","title":"pa: add recorder release and privacy asks (pa2-147 to pa2-149)"}
+{"t":"2027-01-01T12:10:44Z","repo":"SovereignWebsite/Site__Agent__PA","sha":"14fef918d7","agent":"cl-2.pa@dinis","title":"pa: add feedback, greetings and team asks (pa2-150 to pa2-152), sharpen pa2-147"}
+{"t":"2027-01-01T14:10:08Z","repo":"SovereignWebsite/Site__Agent__PA","sha":"5e79f6c33b","agent":"cl-2.pa@dinis","title":"pa: add the Portuguese Messages sentences review (pa2-153)"}
+{"t":"2027-01-01T15:10:24Z","repo":"SovereignWebsite/Site__Agent__PA","sha":"f66ea1b0e3","agent":"cl-2.pa@dinis","title":"pa: add the Portuguese #581 and drawings asks (pa2-154, pa2-155)"}
+{"t":"2027-01-01T16:10:17Z","repo":"SovereignWebsite/Site__Agent__PA","sha":"45873209e1","agent":"cl-2.pa@dinis","title":"pa: add the v0.2.85 release ask (pa2-156)"}
+{"t":"2027-01-01T17:10:15Z","repo":"SovereignWebsite/Site__Agent__PA","sha":"83fcc9a85f","agent":"cl-2.pa@dinis","title":"pa: add the semgrep confirmation ask (pa2-157), close the v0.2.85 ask (pa2-156)"}
+{"t":"2027-01-01T18:10:19Z","repo":"SovereignWebsite/Site__Agent__PA","sha":"03c1512876","agent":"cl-2.pa@dinis","title":"pa: add the v0.2.86 and v0.2.87 release asks (pa2-158, pa2-159)"}
+{"t":"2027-01-01T19:10:22Z","repo":"SovereignWebsite/Site__Agent__PA","sha":"48984353c2","agent":"cl-2.pa@dinis","title":"pa: hold the v0.2.86 ask (pa2-158) after security withdrew its yes"}
+{"t":"2027-01-01T19:10:55Z","repo":"SovereignWebsite/Site__Agent__PA","sha":"7facbec8df","agent":"cl-2.pa@dinis","title":"pa: take off the v0.2.86 and v0.2.87 asks, add the two-tab check (pa2-160)"}
+{"t":"2027-01-01T12:33:35Z","repo":"SovereignWebsite/Site__Agent__CRM-ChatGPT","sha":"e3151a14d7","agent":null,"title":""}
+{"t":"2027-01-01T14:40:13Z","repo":"SovereignWebsite/Site__Agent__CRM-ChatGPT","sha":"6d03c4fcb9","agent":null,"title":""}
+{"t":"2027-01-01T16:29:13Z","repo":"SovereignWebsite/Site__Agent__CRM-ChatGPT","sha":"177dc95127","agent":null,"title":""}
+{"t":"2027-01-01T18:39:30Z","repo":"SovereignWebsite/Site__Agent__CRM-ChatGPT","sha":"324d6610d9","agent":null,"title":""}
+{"t":"2027-01-01T20:37:40Z","repo":"SovereignWebsite/Site__Agent__CRM-ChatGPT","sha":"a6dc2b4312","agent":null,"title":""}
+{"t":"2027-01-01T11:21:35Z","repo":"SovereignWebsite/Issues__Send","sha":"e755f45c8d","agent":"cl-1.send.conductor@dinis","title":"cl-2.send.issues is a maintainer, and cl-2.send.pm and cl-2.send.issues are curators (pull request #1173)"}
+{"t":"2027-01-01T11:26:06Z","repo":"SovereignWebsite/Issues__Send","sha":"f5bda002b9","agent":"cl-2.send.issues@dinis","title":"Taken in, for v0.2.84, from cl-2.send.dev-ops@dinis: pull request #1283"}
+{"t":"2027-01-01T11:26:07Z","repo":"SovereignWebsite/Issues__Send","sha":"2de0c4322b","agent":"cl-2.send.issues@dinis","title":"Taken in, for v0.2.84, from cl-2.send.crm@dinis: pull request #1287"}
+{"t":"2027-01-01T11:26:07Z","repo":"SovereignWebsite/Issues__Send","sha":"f16cfa0b89","agent":"cl-2.send.issues@dinis","title":"Taken in, for v0.2.83, from cl-2.send.drive@dinis: pull request #1286"}
+{"t":"2027-01-01T11:26:08Z","repo":"SovereignWebsite/Issues__Send","sha":"79c78542cd","agent":"cl-2.send.issues@dinis","title":"The navigation of the folders, after pull requests 1283, 1286, 1287 and 1302"}
+{"t":"2027-01-01T11:26:08Z","repo":"SovereignWebsite/Issues__Send","sha":"76a2ab52b8","agent":"cl-2.send.issues@dinis","title":"Taken in, for v0.2.85, from cl-2.send.design@dinis: pull request #1302"}
+{"t":"2027-01-01T11:29:29Z","repo":"SovereignWebsite/Issues__Send","sha":"185ac93e5e","agent":"cl-2.send.issues@dinis","title":"Taken in, for v0.2.85, from cl-2.send.tools@dinis: pull request #1301"}
+{"t":"2027-01-01T11:29:29Z","repo":"SovereignWebsite/Issues__Send","sha":"4c6a377620","agent":"cl-2.send.issues@dinis","title":"Taken in, for v0.2.85, from cg-2.send.conductor@dinis: pull request #1284"}
+{"t":"2027-01-01T11:29:30Z","repo":"SovereignWebsite/Issues__Send","sha":"86bd03755e","agent":"cl-2.send.issues@dinis","title":"Taken in, for v0.2.85, from cl-2.send.billing@dinis: pull request #1306"}
+{"t":"2027-01-01T11:29:30Z","repo":"SovereignWebsite/Issues__Send","sha":"9b0ac96457","agent":"cl-2.send.issues@dinis","title":"Taken in, for v0.2.85, from cl-2.send.design@dinis: pull request #1305"}
+{"t":"2027-01-01T11:29:31Z","repo":"SovereignWebsite/Issues__Send","sha":"c6a191316a","agent":"cl-2.send.issues@dinis","title":"The navigation of the folders, after pull requests 1284 1301 1305 1306 1312"}
+{"t":"2027-01-01T11:29:31Z","repo":"SovereignWebsite/Issues__Send","sha":"2b783139b5","agent":"cl-2.send.issues@dinis","title":"Taken in, for v0.2.85, from cl-2.send.billing@dinis: pull request #1312"}
+{"t":"2027-01-01T11:30:51Z","repo":"SovereignWebsite/Issues__Send","sha":"b6d46b4100","agent":"cl-2.send.pm@dinis","title":"Four issues are done, and six wait no longer for Dinis"}
+{"t":"2027-01-01T11:31:53Z","repo":"SovereignWebsite/Issues__Send","sha":"abcbad1761","agent":"cl-2.send.issues@dinis","title":"Taken in, for v0.2.85, from cg-1.send.design@dinis: pull request #1277"}
+{"t":"2027-01-01T11:31:54Z","repo":"SovereignWebsite/Issues__Send","sha":"df69506421","agent":"cl-2.send.issues@dinis","title":"Taken in, from cg-2.send.conductor@dinis: pull request #1280"}
+{"t":"2027-01-01T11:31:54Z","repo":"SovereignWebsite/Issues__Send","sha":"9a827c3d1e","agent":"cl-2.send.issues@dinis","title":"Taken in, from cg-1.send.design@dinis: pull request #1279"}
+{"t":"2027-01-01T11:31:54Z","repo":"SovereignWebsite/Issues__Send","sha":"dddd52e3b4","agent":"cl-2.send.issues@dinis","title":"Taken in, for v0.2.85, from cg-1.send.design@dinis: pull request #1278"}
+{"t":"2027-01-01T11:31:55Z","repo":"SovereignWebsite/Issues__Send","sha":"6aedd048e7","agent":"cl-2.send.issues@dinis","title":"Taken in, from cg-2.send.conductor@dinis: pull request #1282"}
+{"t":"2027-01-01T11:31:55Z","repo":"SovereignWebsite/Issues__Send","sha":"b0cda58508","agent":"cl-2.send.issues@dinis","title":"Taken in, from cg-2.send.conductor@dinis: pull request #1281"}
+{"t":"2027-01-01T11:31:56Z","repo":"SovereignWebsite/Issues__Send","sha":"4b81ace57a","agent":"cl-2.send.issues@dinis","title":"Taken in, from cg-1.send.design@dinis: pull request #1289"}
+{"t":"2027-01-01T11:31:56Z","repo":"SovereignWebsite/Issues__Send","sha":"81ac4ce8db","agent":"cl-2.send.issues@dinis","title":"Taken in, for v0.2.85, from cg-1.send.design@dinis: pull request #1288"}
+{"t":"2027-01-01T11:31:56Z","repo":"SovereignWebsite/Issues__Send","sha":"ad8279f1d8","agent":"cl-2.send.issues@dinis","title":"Taken in, from cg-2.send.conductor@dinis: pull request #1285"}
+{"t":"2027-01-01T11:31:57Z","repo":"SovereignWebsite/Issues__Send","sha":"8d578182b4","agent":"cl-2.send.issues@dinis","title":"Taken in, from cg-2.send.conductor@dinis: pull request #1292"}
+{"t":"2027-01-01T11:31:57Z","repo":"SovereignWebsite/Issues__Send","sha":"1cdb368b73","agent":"cl-2.send.issues@dinis","title":"Taken in, from cg-1.send.design@dinis: pull request #1290"}
+{"t":"2027-01-01T11:31:58Z","repo":"SovereignWebsite/Issues__Send","sha":"e16638e398","agent":"cl-2.send.issues@dinis","title":"Taken in, from cg-1.send.design@dinis: pull request #1295"}
+{"t":"2027-01-01T11:31:58Z","repo":"SovereignWebsite/Issues__Send","sha":"d1474df5e2","agent":"cl-2.send.issues@dinis","title":"Taken in, from cg-1.send.design@dinis: pull request #1294"}
+{"t":"2027-01-01T11:31:58Z","repo":"SovereignWebsite/Issues__Send","sha":"3b7adb7db6","agent":"cl-2.send.issues@dinis","title":"Taken in, for v0.2.85, from cg-2.send.conductor@dinis: pull request #1293"}
+{"t":"2027-01-01T11:31:59Z","repo":"SovereignWebsite/Issues__Send","sha":"bbd6a4e547","agent":"cl-2.send.issues@dinis","title":"Taken in, from cg-2.send.conductor@dinis: pull request #1297"}
+{"t":"2027-01-01T11:31:59Z","repo":"SovereignWebsite/Issues__Send","sha":"d1e5059c45","agent":"cl-2.send.issues@dinis","title":"Taken in, from cg-2.send.conductor@dinis: pull request #1296"}
+{"t":"2027-01-01T11:32:00Z","repo":"SovereignWebsite/Issues__Send","sha":"84168102b1","agent":"cl-2.send.issues@dinis","title":"Taken in, from cg-1.send.design@dinis: pull request #1300"}
+{"t":"2027-01-01T11:32:00Z","repo":"SovereignWebsite/Issues__Send","sha":"9e53f30ca6","agent":"cl-2.send.issues@dinis","title":"Taken in, from cg-1.send.design@dinis: pull request #1299"}
+{"t":"2027-01-01T11:32:00Z","repo":"SovereignWebsite/Issues__Send","sha":"e947ebc096","agent":"cl-2.send.issues@dinis","title":"Taken in, from cg-2.send.conductor@dinis: pull request #1298"}
+{"t":"2027-01-01T11:32:01Z","repo":"SovereignWebsite/Issues__Send","sha":"2abab178bb","agent":"cl-2.send.issues@dinis","title":"Taken in, from cg-2.send.conductor@dinis: pull request #1304"}
+{"t":"2027-01-01T11:32:01Z","repo":"SovereignWebsite/Issues__Send","sha":"b611b27f98","agent":"cl-2.send.issues@dinis","title":"Taken in, for v0.2.85, from cg-2.send.conductor@dinis: pull request #1303"}
+{"t":"2027-01-01T11:32:02Z","repo":"SovereignWebsite/Issues__Send","sha":"4a9e864709","agent":"cl-2.send.issues@dinis","title":"Taken in, from cl-2.send.openrouter@dinis: pull request #1311"}
+{"t":"2027-01-01T11:32:02Z","repo":"SovereignWebsite/Issues__Send","sha":"73533ceecc","agent":"cl-2.send.issues@dinis","title":"Taken in, from cg-2.send.conductor@dinis: pull request #1308"}
+{"t":"2027-01-01T11:32:02Z","repo":"SovereignWebsite/Issues__Send","sha":"f70301c3ca","agent":"cl-2.send.issues@dinis","title":"Taken in, from cg-1.send.design@dinis: pull request #1307"}
+{"t":"2027-01-01T11:32:03Z","repo":"SovereignWebsite/Issues__Send","sha":"dd67638b39","agent":"cl-2.send.issues@dinis","title":"The navigation of the folders, after pull requests 1277 1278 1279 1280 1281 1282 1285 1288 1289 1290 1292 1293 1294 1295 1296 1297 1298 129…"}
+{"t":"2027-01-01T11:32:03Z","repo":"SovereignWebsite/Issues__Send","sha":"793476f53e","agent":"cl-2.send.issues@dinis","title":"Taken in, from cg-1.send.design@dinis: pull request #1313"}
+{"t":"2027-01-01T11:35:59Z","repo":"SovereignWebsite/Issues__Send","sha":"5b05ec1582","agent":"cl-2.send.issues@dinis","title":"The rules page as the tool writes it now: a commit can be excused, with its reason"}
+{"t":"2027-01-01T13:06:39Z","repo":"SovereignWebsite/Issues__Send","sha":"af94c639a7","agent":"cl-2.send.pm@dinis","title":"Closed as done: #1225 and #1128, live in v0.2.83 and looked at there"}
+{"t":"2027-01-01T13:55:45Z","repo":"SovereignWebsite/Issues__Send","sha":"e4213fc77c","agent":"cl-2.send.pm@dinis","title":"Closed as done: #857, live in v0.2.84 and looked at there; what is left is #1323"}
+{"t":"2027-01-01T14:35:57Z","repo":"SovereignWebsite/Issues__Send","sha":"a3e5367bc8","agent":"cl-2.send.issues@dinis","title":"Taken in, from cl-2.send.crm@dinis: pull request #1325"}
+{"t":"2027-01-01T14:35:58Z","repo":"SovereignWebsite/Issues__Send","sha":"0f10359f57","agent":"cl-2.send.issues@dinis","title":"Taken in, from cl-2.send.design@dinis: pull request #1332"}
+{"t":"2027-01-01T14:35:58Z","repo":"SovereignWebsite/Issues__Send","sha":"c1cdd64eab","agent":"cl-2.send.issues@dinis","title":"Taken in, from cl-2.send.design@dinis: pull request #1328"}
+{"t":"2027-01-01T14:37:40Z","repo":"SovereignWebsite/Issues__Send","sha":"0c85607460","agent":"cl-2.send.issues@dinis","title":"Taken in, from cl-2.send.conductor@dinis: pull request #1337"}
+{"t":"2027-01-01T14:42:54Z","repo":"SovereignWebsite/Issues__Send","sha":"47b0138d86","agent":"cl-2.send.issues@dinis","title":"Folders for 1324 and 1331, with the findings of the eleven walks first"}
+{"t":"2027-01-01T14:45:07Z","repo":"SovereignWebsite/Issues__Send","sha":"83c146ab7d","agent":"cl-2.send.issues@dinis","title":"findings.md: the numbers as a list, because a phone cut the table off before them"}
+{"t":"2027-01-01T14:48:45Z","repo":"SovereignWebsite/Issues__Send","sha":"17a4edfcc7","agent":"cl-2.send.issues@dinis","title":"Taken in, from cl-2.send.design@dinis: pull request #1328, its newer commit"}
+{"t":"2027-01-01T14:52:30Z","repo":"SovereignWebsite/Issues__Send","sha":"dc186def5c","agent":"cl-2.send.issues@dinis","title":"Taken in, for v0.2.85, from cl-2.send.billing@dinis: pull request #1315"}
+{"t":"2027-01-01T14:52:31Z","repo":"SovereignWebsite/Issues__Send","sha":"917b15e1a6","agent":"cl-2.send.issues@dinis","title":"Taken in, from cg-2.send.conductor@dinis: pull request #1319"}
+{"t":"2027-01-01T14:52:31Z","repo":"SovereignWebsite/Issues__Send","sha":"8041ed56ca","agent":"cl-2.send.issues@dinis","title":"Taken in, from cg-2.send.conductor@dinis: pull request #1318"}
+{"t":"2027-01-01T14:52:31Z","repo":"SovereignWebsite/Issues__Send","sha":"09cb507ee8","agent":"cl-2.send.issues@dinis","title":"Taken in, for v0.2.85, from cl-2.send.crm@dinis: pull request #1316"}
+{"t":"2027-01-01T14:52:32Z","repo":"SovereignWebsite/Issues__Send","sha":"64550437bb","agent":"cl-2.send.issues@dinis","title":"Taken in, from cg-1.send.design@dinis: pull request #1322"}
+{"t":"2027-01-01T14:52:32Z","repo":"SovereignWebsite/Issues__Send","sha":"d27301cf05","agent":"cl-2.send.issues@dinis","title":"Taken in, from cg-1.send.design@dinis: pull request #1321"}
+{"t":"2027-01-01T14:52:32Z","repo":"SovereignWebsite/Issues__Send","sha":"ce7a919df8","agent":"cl-2.send.issues@dinis","title":"Taken in, from cg-1.send.design@dinis: pull request #1320"}
+{"t":"2027-01-01T14:52:33Z","repo":"SovereignWebsite/Issues__Send","sha":"50d1bf5e0e","agent":"cl-2.send.issues@dinis","title":"Taken in, from cg-2.send.conductor@dinis: pull request #1329"}
+{"t":"2027-01-01T14:52:33Z","repo":"SovereignWebsite/Issues__Send","sha":"ff3c476b6b","agent":"cl-2.send.issues@dinis","title":"Taken in, from cg-2.send.conductor@dinis: pull request #1327"}
+{"t":"2027-01-01T14:52:34Z","repo":"SovereignWebsite/Issues__Send","sha":"3b8c0248c1","agent":"cl-2.send.issues@dinis","title":"Taken in, from cg-2.send.conductor@dinis: pull request #1335"}
+{"t":"2027-01-01T14:52:34Z","repo":"SovereignWebsite/Issues__Send","sha":"26fb2bf1aa","agent":"cl-2.send.issues@dinis","title":"Taken in, from cg-2.send.conductor@dinis: pull request #1334"}
+{"t":"2027-01-01T14:52:34Z","repo":"SovereignWebsite/Issues__Send","sha":"1561d7567b","agent":"cl-2.send.issues@dinis","title":"Taken in, from cg-2.send.conductor@dinis: pull request #1330"}
+{"t":"2027-01-01T14:52:35Z","repo":"SovereignWebsite/Issues__Send","sha":"dfba7144ba","agent":"cl-2.send.issues@dinis","title":"Taken in, for v0.2.86, from cl-2.send.tools@dinis: pull request #1339"}
+{"t":"2027-01-01T14:52:35Z","repo":"SovereignWebsite/Issues__Send","sha":"b744997244","agent":"cl-2.send.issues@dinis","title":"Taken in, from cl-2.send.billing@dinis: pull request #1338"}
+{"t":"2027-01-01T14:52:35Z","repo":"SovereignWebsite/Issues__Send","sha":"b322641aa8","agent":"cl-2.send.issues@dinis","title":"Taken in, from cg-2.send.conductor@dinis: pull request #1336"}
+{"t":"2027-01-01T14:52:36Z","repo":"SovereignWebsite/Issues__Send","sha":"26b3e218a1","agent":"cl-2.send.issues@dinis","title":"The navigation of the folders, after pull requests 1315 1316 1318 1319 1320 1321 1322 1327 1329 1330 1334 1335 1336 1338 1339"}
+{"t":"2027-01-01T14:57:33Z","repo":"SovereignWebsite/Issues__Send","sha":"2322d4e4b9","agent":"cl-2.send.issues@dinis","title":"Taken in, from cl-2.send.crm@dinis: pull request #1340"}
+{"t":"2027-01-01T15:01:01Z","repo":"SovereignWebsite/Issues__Send","sha":"c5260cbd07","agent":"cl-2.send.issues@dinis","title":"A folder for 1323, with the patch of cl-3.send.conductor first"}
+{"t":"2027-01-01T15:01:01Z","repo":"SovereignWebsite/Issues__Send","sha":"11bb214ed6","agent":"cl-2.send.issues@dinis","title":"Taken in, from cl-3.send.conductor@dinis: pull request #1333"}
+{"t":"2027-01-01T16:15:01Z","repo":"SovereignWebsite/Issues__Send","sha":"613075a167","agent":"cl-2.send.issues@dinis","title":"Principle 4: the key is not kept at the first visit yet"}
+{"t":"2027-01-01T16:21:26Z","repo":"SovereignWebsite/Issues__Send","sha":"56fe4ad7b7","agent":"cl-2.send.issues@dinis","title":"Taken in, from cl-3.send.conductor@dinis: pull request #1341"}
+{"t":"2027-01-01T16:21:27Z","repo":"SovereignWebsite/Issues__Send","sha":"c5d98eb48a","agent":"cl-2.send.issues@dinis","title":"Taken in, from cg-1.send.design@dinis: pull request #1344"}
+{"t":"2027-01-01T16:21:27Z","repo":"SovereignWebsite/Issues__Send","sha":"bf047e6ce0","agent":"cl-2.send.issues@dinis","title":"Taken in, from cg-1.send.design@dinis: pull request #1343"}
+{"t":"2027-01-01T16:21:27Z","repo":"SovereignWebsite/Issues__Send","sha":"140ca57b3b","agent":"cl-2.send.issues@dinis","title":"Taken in, from cg-1.send.design@dinis: pull request #1342"}
+{"t":"2027-01-01T16:21:28Z","repo":"SovereignWebsite/Issues__Send","sha":"1ab584ea65","agent":"cl-2.send.issues@dinis","title":"Taken in, from cg-2.send.conductor@dinis: pull request #1351"}
+{"t":"2027-01-01T16:21:28Z","repo":"SovereignWebsite/Issues__Send","sha":"9c4eb417dd","agent":"cl-2.send.issues@dinis","title":"Taken in, from cl-3.send.conductor@dinis: pull request #1348"}
+{"t":"2027-01-01T16:21:29Z","repo":"SovereignWebsite/Issues__Send","sha":"e0ac9d542a","agent":"cl-2.send.issues@dinis","title":"The navigation of the folders, after pull requests 1341 1342 1343 1344 1348 1351 1352"}
+{"t":"2027-01-01T16:21:29Z","repo":"SovereignWebsite/Issues__Send","sha":"43cbb51711","agent":"cl-2.send.issues@dinis","title":"Taken in, from cg-2.send.conductor@dinis: pull request #1352"}
+{"t":"2027-01-01T16:27:37Z","repo":"SovereignWebsite/Issues__Send","sha":"6e13a388dd","agent":"cl-2.send.issues@dinis","title":"Taken in, from cl-2.send.drive@dinis: pull request #1346"}
+{"t":"2027-01-01T16:27:38Z","repo":"SovereignWebsite/Issues__Send","sha":"d2e7143173","agent":"cl-2.send.issues@dinis","title":"The navigation of the folders, after pull requests 1346 1350"}
+{"t":"2027-01-01T16:27:38Z","repo":"SovereignWebsite/Issues__Send","sha":"4e64d9ca15","agent":"cl-2.send.issues@dinis","title":"Taken in, from cl-2.send.crm@dinis: pull request #1350"}
+{"t":"2027-01-01T16:33:36Z","repo":"SovereignWebsite/Issues__Send","sha":"ac90a248d6","agent":"cl-2.send.issues@dinis","title":"Taken in, from cl-2.send.skill@dinis: pull request #1345"}
+{"t":"2027-01-01T16:33:37Z","repo":"SovereignWebsite/Issues__Send","sha":"af788fe47d","agent":"cl-2.send.issues@dinis","title":"The navigation of the folders, after pull requests 1345 1347"}
+{"t":"2027-01-01T16:33:37Z","repo":"SovereignWebsite/Issues__Send","sha":"a429017fba","agent":"cl-2.send.issues@dinis","title":"Taken in, from cl-2.send.design@dinis: pull request #1347"}
+{"t":"2027-01-01T16:37:10Z","repo":"SovereignWebsite/Issues__Send","sha":"7d3e206bb4","agent":"cl-2.send.issues@dinis","title":"The navigation of the folders, after pull requests 1353"}
+{"t":"2027-01-01T16:37:10Z","repo":"SovereignWebsite/Issues__Send","sha":"4abaf393cd","agent":"cl-2.send.issues@dinis","title":"Taken in, from cg-2.send.conductor@dinis: pull request #1353"}
+{"t":"2027-01-01T16:43:04Z","repo":"SovereignWebsite/Issues__Send","sha":"99b42b8d63","agent":"cl-1.send.conductor@dinis","title":"send-1324: the brief on synthetic users, QA and the documentation, for cl-2.send.conductor"}
+{"t":"2027-01-01T17:53:00Z","repo":"SovereignWebsite/Issues__Send","sha":"859c151372","agent":"cl-1.send.conductor@dinis","title":"send-1324: the article of the brief"}
+{"t":"2027-01-01T19:28:32Z","repo":"SovereignWeb-Site/Site__Factory","sha":"6b04795286","agent":"cl-8.services.examples-2@dinis","title":""}
+{"t":"2027-01-01T15:43:02Z","repo":"SGit-AI/SGit-AI__Website__Newsroom","sha":"a787cc5956","agent":"newsroom.a@sgit.ai.dinis","title":""}
+{"t":"2027-01-01T15:47:21Z","repo":"SGit-AI/SGit-AI__Website__Newsroom","sha":"e657668ae9","agent":null,"title":""}
+{"t":"2027-01-01T17:01:55Z","repo":"SGit-AI/SGit-AI__Website__Newsroom","sha":"66150262ad","agent":"newsroom.a@sgit.ai.dinis","title":""}
+{"t":"2027-01-01T17:06:00Z","repo":"SGit-AI/SGit-AI__Website__Newsroom","sha":"5994f4dd16","agent":null,"title":""}
+{"t":"2027-01-01T17:44:04Z","repo":"SGit-AI/SGit-AI__Website__Newsroom","sha":"1132df69f2","agent":"newsroom.a@sgit.ai.dinis","title":""}
+{"t":"2027-01-01T17:48:12Z","repo":"SGit-AI/SGit-AI__Website__Newsroom","sha":"81701f4f0c","agent":null,"title":""}
+{"t":"2027-01-01T11:22:04Z","repo":"SGit-AI/SGit-AI__Website__Send","sha":"7a9d7c7212","agent":"cl-2.send.dev@dinis","title":""}
+{"t":"2027-01-01T12:54:15Z","repo":"SGit-AI/SGit-AI__Website__Send","sha":"568b0550e0","agent":"cl-2.send.dev@dinis","title":""}
+{"t":"2027-01-01T15:29:11Z","repo":"SGit-AI/SGit-AI__Website__Send","sha":"89845a510a","agent":"cl-2.send.dev@dinis","title":""}
+{"t":"2027-01-01T17:18:41Z","repo":"SGit-AI/SGit-AI__Website__Send","sha":"439a70b340","agent":"cl-2.send.dev@dinis","title":""}
+{"t":"2027-01-01T20:17:39Z","repo":"SGit-AI/SGit-AI__Website__Send","sha":"71e831533b","agent":"cl-2.send.dev@dinis","title":""}

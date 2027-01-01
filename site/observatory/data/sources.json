@@ -341,9 +341,26 @@
   "members": [
    "cl-8.send.conductor@dinis",
    "cl-1.send.website@dinis",
-   "cl-1.send.pm@dinis"
+   "cl-1.send.pm@dinis",
+   "cl-2.send.conductor@dinis",
+   "cl-2.send.issues@dinis",
+   "cl-2.send.skill@dinis",
+   "cl-2.send.ambassador@dinis",
+   "cl-2.send.pm@dinis",
+   "cl-2.send.crm@dinis",
+   "cl-2.send.tools@dinis",
+   "cl-2.send.openrouter@dinis",
+   "cl-2.send.feedback@dinis",
+   "cl-2.send.dev@dinis",
+   "cl-2.send.dev-ops@dinis",
+   "cl-2.send.drive@dinis",
+   "cl-2.send.llm@dinis",
+   "cl-2.send.persona@dinis",
+   "cl-2.send.billing@dinis",
+   "cl-2.send.qa@dinis",
+   "cl-2.send.design@dinis"
   ],
-  "seen": "2026-12-22T18:46:08Z"
+  "seen": "2027-01-01T11:11:10Z"
  },
  "SovereignWebsite/AgileCell__App__SGit-Send:site/keys/cl-1.send.pm.json": {
   "kind": "key",
@@ -356,6 +373,12 @@
   "id": "cl-1.send.website@dinis",
   "status": "active",
   "seen": "2026-12-22T18:46:08Z"
+ },
+ "SovereignWebsite/AgileCell__App__SGit-Send:site/keys/cl-2.send.conductor.json": {
+  "kind": "key",
+  "id": "cl-2.send.conductor@dinis",
+  "status": "active",
+  "seen": "2027-01-01T11:11:10Z"
  },
  "SovereignWebsite/AgileCell__Assistant__Personal-Assistant:cell.json": {
   "kind": "cell",
@@ -2755,9 +2778,9 @@
   "cell": null,
   "parent": "cl-2.send.conductor@dinis",
   "generation": 1,
-  "updated": "2027-01-01T10:43Z",
+  "updated": "2027-01-01T17:10Z",
   "status": null,
-  "seen": "2027-01-01T11:09:22Z"
+  "seen": "2027-01-01T21:18:35Z"
  },
  "SovereignWebsite/Site__Agent__Conductor:site/factory/dinis-cruz/cl-2/send.conductor/agent.json": {
   "kind": "agent",
@@ -2777,9 +2800,9 @@
   "cell": null,
   "parent": "cl-2.send.conductor@dinis",
   "generation": 1,
-  "updated": "2027-01-01T00:05Z",
+  "updated": "2027-01-01T19:23Z",
   "status": null,
-  "seen": "2027-01-01T11:09:22Z"
+  "seen": "2027-01-01T21:18:35Z"
  },
  "SovereignWebsite/Site__Agent__Conductor:site/factory/dinis-cruz/cl-2/send.design/agent.json": {
   "kind": "agent",
@@ -2788,9 +2811,9 @@
   "cell": null,
   "parent": "cl-2.send.conductor@dinis",
   "generation": 1,
-  "updated": "2027-01-01T08:51Z",
+  "updated": "2027-01-01T19:29Z",
   "status": null,
-  "seen": "2027-01-01T11:09:22Z"
+  "seen": "2027-01-01T21:18:35Z"
  },
  "SovereignWebsite/Site__Agent__Conductor:site/factory/dinis-cruz/cl-2/send.dev-ops/agent.json": {
   "kind": "agent",
@@ -2810,9 +2833,9 @@
   "cell": null,
   "parent": "cl-2.send.conductor@dinis",
   "generation": 1,
-  "updated": "2026-12-31T20:05Z",
+  "updated": "2027-01-01T12:14Z",
   "status": null,
-  "seen": "2026-12-31T20:47:01Z"
+  "seen": "2027-01-01T21:18:35Z"
  },
  "SovereignWebsite/Site__Agent__Conductor:site/factory/dinis-cruz/cl-2/send.feedback/agent.json": {
   "kind": "agent",
@@ -2821,9 +2844,9 @@
   "cell": null,
   "parent": "cl-2.send.conductor@dinis",
   "generation": 1,
-  "updated": "2027-01-01T08:03Z",
+  "updated": "2027-01-01T17:51Z",
   "status": null,
-  "seen": "2027-01-01T11:09:22Z"
+  "seen": "2027-01-01T21:18:35Z"
  },
  "SovereignWebsite/Site__Agent__Conductor:site/factory/dinis-cruz/cl-2/send.issues/agent.json": {
   "kind": "agent",
@@ -2832,9 +2855,9 @@
   "cell": null,
   "parent": "cl-2.send.conductor@dinis",
   "generation": 1,
-  "updated": "2027-01-01T10:43Z",
+  "updated": "2027-01-01T16:56Z",
   "status": null,
-  "seen": "2027-01-01T11:09:22Z"
+  "seen": "2027-01-01T21:18:35Z"
  },
  "SovereignWebsite/Site__Agent__Conductor:site/factory/dinis-cruz/cl-2/send.llm/agent.json": {
   "kind": "agent",
@@ -2865,9 +2888,9 @@
   "cell": null,
   "parent": "cl-2.send.conductor@dinis",
   "generation": 1,
-  "updated": "2027-01-01T11:06Z",
+  "updated": "2027-01-01T21:08Z",
   "status": null,
-  "seen": "2027-01-01T11:09:22Z"
+  "seen": "2027-01-01T21:18:35Z"
  },
  "SovereignWebsite/Site__Agent__Conductor:site/factory/dinis-cruz/cl-2/send.qa/agent.json": {
   "kind": "agent",
@@ -2876,9 +2899,9 @@
   "cell": null,
   "parent": "cl-2.send.conductor@dinis",
   "generation": 1,
-  "updated": "2027-01-01T10:55Z",
+  "updated": "2027-01-01T18:16Z",
   "status": null,
-  "seen": "2027-01-01T11:09:22Z"
+  "seen": "2027-01-01T21:18:35Z"
  },
  "SovereignWebsite/Site__Agent__Conductor:site/factory/dinis-cruz/cl-2/send.tools/agent.json": {
   "kind": "agent",
@@ -2887,9 +2910,9 @@
   "cell": null,
   "parent": "cl-2.send.conductor@dinis",
   "generation": 1,
-  "updated": "2027-01-01T11:05Z",
+  "updated": "2027-01-01T17:05Z",
   "status": null,
-  "seen": "2027-01-01T11:09:22Z"
+  "seen": "2027-01-01T21:18:35Z"
  },
  "SovereignWebsite/Site__Agent__Conductor:site/factory/dinis-cruz/cl-2/services.riskmandate.designer/agent.json": {
   "kind": "agent",
@@ -3239,9 +3262,9 @@
   "cell": null,
   "parent": "cl-8.send.conductor@dinis",
   "generation": 1,
-  "updated": "2026-12-11T10:46Z",
+  "updated": "2027-01-01T18:26Z",
   "status": null,
-  "seen": "2026-12-28T13:18:53Z"
+  "seen": "2027-01-01T21:18:35Z"
  },
  "SovereignWebsite/Site__Agent__Conductor:site/factory/dinis-cruz/cl-8/send/dev/agent.json": {
   "kind": "agent",
@@ -3283,9 +3306,9 @@
   "cell": null,
   "parent": "cl-8.send.conductor@dinis",
   "generation": 1,
-  "updated": "2026-12-11T11:03Z",
+  "updated": "2027-01-01T17:27Z",
   "status": null,
-  "seen": "2026-12-28T13:18:53Z"
+  "seen": "2027-01-01T21:18:35Z"
  },
  "SovereignWebsite/Site__Agent__Conductor:site/factory/dinis-cruz/cl-8/services/agent.json": {
   "kind": "agent",
@@ -9330,7 +9353,7 @@
   "generation": 2,
   "updated": "2026-12-16T09:36Z",
   "status": null,
-  "seen": "2027-01-01T00:50:06Z"
+  "seen": "2027-01-01T17:52:10Z"
  },
  "SovereignWebsite/Site__Agent__Maestro__Claude__1:site/factory/dinis-cruz/cl-1/observability/agent.json": {
   "kind": "agent",
@@ -10195,9 +10218,9 @@
   "cell": null,
   "parent": "cl-2.send.conductor@dinis",
   "generation": 1,
-  "updated": "2027-01-01T10:28Z",
+  "updated": "2027-01-01T16:51Z",
   "status": null,
-  "seen": "2027-01-01T10:44:39Z"
+  "seen": "2027-01-01T16:51:40Z"
  },
  "SovereignWebsite/Site__Agent__Programme-Manager:site/factory/dinis-cruz/cl-3/send-pm/agent.json": {
   "kind": "agent",
@@ -10567,6 +10590,17 @@
   "status": null,
   "seen": "2026-12-28T13:05:57Z"
  },
+ "SovereignWebsite/Site__Agent__Security:site/factory/dinis-cruz/cl-2/security.semgrep/agent.json": {
+  "kind": "agent",
+  "id": "cl-2.security.semgrep@dinis",
+  "role": "Second, independent security reading of what account B publishes, first the releases of Send",
+  "cell": null,
+  "parent": "cl-2.maestro",
+  "generation": 1,
+  "updated": "2027-01-01T20:56Z",
+  "status": null,
+  "seen": "2027-01-01T20:56:27Z"
+ },
  "SovereignWebsite/Site__Agent__Security:site/factory/dinis-cruz/cl-2/security/agent.json": {
   "kind": "agent",
   "id": "cl-2.security@dinis",
@@ -10658,6 +10692,12 @@
   "id": "cl-2.security@dinis",
   "status": "active",
   "seen": "2026-12-28T13:05:57Z"
+ },
+ "SovereignWebsite/Site__Agent__Security:site/keys/cl-2.security.semgrep.json": {
+  "kind": "key",
+  "id": "cl-2.security.semgrep@dinis",
+  "status": "active",
+  "seen": "2027-01-01T20:56:27Z"
  },
  "SovereignWebsite/Site__Agent__Security:site/keys/cl-4.security-1.json": {
   "kind": "key",
