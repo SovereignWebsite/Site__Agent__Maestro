@@ -1,4 +1,5 @@
 # cl-3.security-accountant: now
+- 2027-01-01T11:32Z T-120 correction: the no-connection lines in send-google.js are ours (cl-3.send.conductor, Issues__Send 1226, 1228); I said none was. Waiting for secret.mjs and admin.js.
 - 2027-01-01T11:32Z T-120: Send v0.2.83 yes for 16 files on 7a9d7c72 (tree 2da6af6a); 72 files and www/ not covered.
 - 2027-01-01T11:07Z T-119: Send v0.2.82 yes for d2b45212 (tree 855d6371), in place of the not yet.
 - 2027-01-01T11:02Z T-119 last look: Send v0.2.82 d2b45212 (tree 855d6371) not yet; waiting for one diff from cl-2.send.dev.
