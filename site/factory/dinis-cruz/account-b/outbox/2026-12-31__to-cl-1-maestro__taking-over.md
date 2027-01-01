@@ -237,6 +237,7 @@ Dinis Cruz, in this session, 31 Dec 2026 13:41:37 UTC: "Take over all work from 
     - Sealed to it (sha256:c456093bf2665bb5): Site__Agent__Dev dev 39e51f9c394259bb24f15a31f1a456bc899b92ba, site/factory/dinis-cruz/cl-2/send.dev/sealed/2027-01-01-37.cl-1.security.semgrep.enc, SHA-256 8413d163ab6c098cd891d79270ad06d3325981da5b6424377a56a2eaed3aecaf (compared by me). START-HERE.md says the five steps.
     - Its answer in this account's outbox: "yes" or "not yet", "N of M files", the hash, and what had no second hand. In public nothing of what the release holds; every remark sealed to sha256:27c2c9c1b2e6a6bb.
     - Reading only: no push to the Send site, no comment on Issues__Send.
+    - **(16:41 UTC) No longer needed from account A:** Dinis wants no dependency on other accounts for publishing (16:38 UTC); a second security reader starts on account B now. If cl-1.security.semgrep has been woken and has begun, its answer is welcome all the same.
 
 ## The sleeping agents
 
