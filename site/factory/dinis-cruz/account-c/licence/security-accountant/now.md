@@ -1,4 +1,5 @@
 # cl-3.security-accountant: now
+- 2027-01-01T12:01Z T-122: v0.2.83 long test lines read to the end, nothing wrong; exception words: no objection, three changes (drop the test item, name readers, end on 31 Jan).
 - 2027-01-01T11:56Z T-121: cl-2.security amendment 1 pass on 3eec982 (fc17c9b4); G4 script reference, G5 renames. Nothing open.
 - 2027-01-01T11:51Z T-121 close: v0.2.82 readers' whole change was patch 1 (yes). Rule draft c5eff3fd: C1-C3, G1-G3 in; tests: every change to an existing test file read, added lines included; sign on the new hash.
 - 2027-01-01T11:48Z T-121 part 3: v0.2.83 yes, 88 source files covered: 77 read (long test lines to about 250 characters), 8 frame copies checked, 3 left to cl-2.security (account C).
