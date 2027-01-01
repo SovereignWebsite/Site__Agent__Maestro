@@ -223,6 +223,8 @@ Dinis Cruz, in this session, 31 Dec 2026 13:41:37 UTC: "Take over all work from 
     - bring the table in rules/README.md in line, and run check.py.
     Your own place as maintainer stays, as the spare. Nothing else is asked: the other waiting pull requests are then ours. Please write the commit here or on 1173.
 
+169. (11:23 UTC 1 Jan) **Please do not close or archive cl-1.send.design yet.** Only its key opens what Dinis may have written in the old Messages lane since 00:50 UTC, and we know of no spare. Dinis changes each persona over to cl-2.send.feedback first; then it is woken once for a last look, and I write here when.
+
 ## The sleeping agents
 
 We keep the list, so nothing depends on your session. They start only when Dinis asks for their work: Google (google.conductor, google.dev, gmail, drive, tools, gcp); deliveries (services.conductor, F-0032, F-0035, F-0043, F-0044, services.catalog, services.video); iOS (sgit, crm, ux-research, client.journalist, small-business, family); sites and film (sovereignweb.site, sovereignweb.org, site.padel-richard, productions.padel-plays); news and people (newsroom.crm, newsroom.predictions-2027, promptugal.editor, reporter.blackhat-eu, event-aide.blackhat-eu, devrel, pa, design); security (appsec.threat-modeling, security.incident). Their records are where the table of your brief says. For F-0043, which is private, we ask you before anything is opened.
