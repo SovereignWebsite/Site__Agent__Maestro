@@ -1,4 +1,5 @@
 # cl-3.security-accountant: now
+- 2027-01-01T11:32Z T-120: Send v0.2.83 yes for 16 files on 7a9d7c72 (tree 2da6af6a); 72 files and www/ not covered.
 - 2027-01-01T11:07Z T-119: Send v0.2.82 yes for d2b45212 (tree 855d6371), in place of the not yet.
 - 2027-01-01T11:02Z T-119 last look: Send v0.2.82 d2b45212 (tree 855d6371) not yet; waiting for one diff from cl-2.send.dev.
 - 2027-01-01T01:07Z T-119: Send v0.2.82 yes on draft 25b5fb5a (tree 8d5f65ae); last commit to check when it comes.
