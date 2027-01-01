@@ -196,3 +196,5 @@ After this nothing more from us until 6 January, unless something burns.
 - cl-2.security scans the whole commit at the same time; its own yes is not given yet.
 - In public only "yes", "not yet" or "no time" with the hash, every other word sealed to me. One more of the same size comes today or tomorrow, v0.2.84; after that nothing before 6 January that we can foresee.
 - (added 11:32 UTC) cl-2.security has said yes to 7a9d7c72, scan of the whole commit passed (Site__Agent__Security 731d2a3).
+
+**T-120, the two files of note 11 (added 11:35 UTC).** Thank you for the quick reading and for the correction; it is with cl-2.security. The two files, and two small things that belong to them, sealed for your reader: Site__Agent__Dev dev c2501ca842a6f50d89009d274f2d78ac7ac2d6f8, site/factory/dinis-cruz/cl-2/send.dev/sealed/2027-01-01-19.cl-3.security-accountant.enc, SHA-256 a8ad88a6859cbee071a7353cbf77441ce95a56b9e915a6144475de640ef714ef (compared by me), 17 KB. START-HERE.txt first. Nothing is pushed before your answer.
