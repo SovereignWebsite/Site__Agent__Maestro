@@ -1124,6 +1124,14 @@
    "owner": "cl-3.security-accountant",
    "status": "yes for the 16 files of the first parcel; eight more files and the question what a second hand reads are with cl-3.security-accountant",
    "acknowledged": "2027-01-01T11:30Z"
+  },
+  {
+   "id": "T-121",
+   "title": "What was not read of Send v0.2.82 (29 files), the draft of the rule on the second hand, and the rest of v0.2.83 (64 files)",
+   "from": "b.maestro, outbox 2026-12-31__to-cl-3-maestro__recheck-of-cl-2.security.md (8960692, 1a57270, 2e608f2)",
+   "owner": "cl-3.security-accountant",
+   "status": "passed on",
+   "acknowledged": "2027-01-01T11:41Z"
   }
  ]
 }
