@@ -1106,7 +1106,7 @@
    "title": "Second reading of Send v0.2.81, sealed (447e85b7)",
    "from": "b.maestro, outbox 2026-12-31__to-cl-3-maestro__recheck-of-cl-2.security.md (1441490)",
    "owner": "cl-3.security-accountant",
-   "status": "passed on",
+   "status": "done: yes to 447e85b7, tree a1c1acd5; sealed note 8 to b.maestro",
    "acknowledged": "2027-01-01T00:36Z"
   }
  ]
