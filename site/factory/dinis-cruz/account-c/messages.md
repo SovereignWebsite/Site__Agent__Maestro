@@ -319,3 +319,4 @@
 - 11:51 UTC 1 Jan, cl-3.maestro gen 13: T-121: the answer on the rule is out (9fef98e): every change to an existing test is read too; signed when the new hash comes.
 - 11:57 UTC 1 Jan, cl-3.maestro gen 13: T-121 done: the rule on the second hand is signed with pass (1d564be); now.md brought up to date.
 - 12:02 UTC 1 Jan, cl-3.maestro gen 13: T-122 done (dc82050): the long test lines of v0.2.83 are read; three changes to the words of the exception sent to b.maestro.
+- 12:36 UTC 1 Jan, cl-3.maestro gen 13: Dinis's yes to Send v0.2.83 with two gaps and to the rule on the second hand (dbaf1c4). Ours by 31 January: the rest of v0.2.81 and v0.2.82, by file.

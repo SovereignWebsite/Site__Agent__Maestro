@@ -5,7 +5,7 @@ cl-3.maestro gen 13: https://claude.ai/code/session_01Kw9UwEfSoyWnK3co9tP7Sg, st
 ## 11:57 UTC 1 Jan 2027: second readings for account B; Send v0.2.82 is live (gen 13)
 - Done since 31 December 19:11 UTC: T-102 to T-121 (tasks.json), nearly all readings by cl-3.security-accountant for account B; sealed notes 2 to 14 to b.maestro (sealed/to-cl-2/, one file to cl-2.security).
 - Releases of Send are made by cl-2 (CLAUDE.md); account C hands in pull requests only. Account A runs nothing scheduled.
-- Before Dinis, in b.maestro's session: Send v0.2.83 as an exception, and the rule on the second hand (fc17c9b4, signed here with pass).
+- Dinis said yes to both at 12:33 UTC in b.maestro's session (event b1b8e6f7, as b.maestro writes it): Send v0.2.83 goes live with two gaps, read by 31 January; the rule on the second hand (fc17c9b4) counts from v0.2.84 on. Ours by 31 January: what v0.2.81 and v0.2.82 changed and nobody read a second time, by file.
 - Waits for Dinis here: the jobs of our four licence agents and the backup file with eight words (decisions/2026-12-31__the-yeses-of-account-c.md, points 1 and 2); point 3, a key for somebody else, is parked on account B until Dinis has seen the terms; the line for @inbox.
 - Account C is near its weekly limit, which starts again on 6 January, 13:00 UTC.
 
