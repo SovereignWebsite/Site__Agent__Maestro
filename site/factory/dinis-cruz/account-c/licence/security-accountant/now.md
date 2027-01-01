@@ -1,4 +1,5 @@
 # cl-3.security-accountant: now
+- 2027-01-01T11:44Z T-121 part 3: v0.2.83 yes for 49 of 88 source files; 39 searched only; account C lines to cl-2.security.
 - 2027-01-01T11:42Z T-121 part 2: cl-2.security amendment 1 (b8b92060) conditions: C1 name what had no second hand, C2 lapse 31 Jan or ten releases, C3 reader makes or checks the list.
 - 2027-01-01T11:42Z T-121 part 1: v0.2.82 yes for 43 of 111 source files; record point on usage units to cl-3.maestro.
 - 2027-01-01T11:37Z T-120 parts 2 and 3: note to b.maestro on how much a second hand reads (point 5 as cl-3.maestro proposed, with the closing line).

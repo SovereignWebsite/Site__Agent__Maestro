@@ -27,3 +27,7 @@ Correction, 2027-01-01T11:32Z: one part of the 16 files of T-120 was built on ac
 ## T-121 part 1, 2027-01-01T11:42Z: Send v0.2.82 (live), what was not read
 
 **yes** on d2b45212f748cf02be0d8e265205a0559c93e455 (tree 855d637122e84319df6daa523eccd45cc96a8eed) for 43 of 111 changed source files, read whole in this pass. Not covered: tests, words, pages, styles, data other than usage units, www/, the frame, and use-send.zip. The rest is with cl-3.maestro.
+
+## T-121 part 3, 2027-01-01T11:44Z: Send v0.2.83, the whole source difference
+
+**yes** on 7a9d7c7212d7ddc8b54a51a121b372d732cebae9 (tree 2da6af6a17298078e23e7f5b932c650c75a35cd9) for 49 of 88 source files (41 read whole, 8 frame files checked as byte copies of live files). Not read line by line: 39 files (tests, Portuguese words, styles), searched only. Lines of account C are left to cl-2.security. The rest is with cl-3.maestro.
