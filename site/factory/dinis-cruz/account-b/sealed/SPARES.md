@@ -34,18 +34,16 @@ The file name says what each is for. **Still to do:** the owner of each and sinc
 | notes of the event aide, Black Hat | cl-2.crm.blackhat-eu (from account A) | Site__Agent__CRM 7d786c6, cl-2/blackhat-eu/sealed/491abuv8.b.maestro.enc | 3dc7a5d1... |
 | Black Hat, the first vault (again, held since 8 December) | cl-2.crm.blackhat-eu | Site__Agent__CRM 7d786c6, cl-2/blackhat-eu/sealed/lw6wfak9.b.maestro.enc | 32379c29... |
 
-The two of Messages are not opened
+The two of Messages are not opened, hash compared only. The one of the CRM was opened once to see that it opens, on its maker's ask, not shown and not kept.
 
 The three of Black Hat: on Dinis's word in the agent's session (1 January, 11:08:59 UTC, event 23e395da-2aea-84f6-8550-fea3d391a0ba): "Yes can you seal all keys you have to the maestro". Each was opened once to see that it opens, not shown and not kept. Condition: confidential, never public, drafts only, Dinis sends.
-
-Of the others: , hash compared only. The one of the CRM was opened once to see that it opens, on its maker's ask, not shown and not kept.
 
 ## Promised, not here yet (31 December 2026, 22:25 UTC)
 | Spare | Whose | State |
 |---|---|---|
 | write key of the public vault of RiskMandate | cl-2.rm.vault | no vault made yet; stays closed (its licence, RB2), only hash and fingerprint are compared |
 | key of the private lane | cl-2.rm.evidence | not made yet |
-| write keys that its licence names | cl-2.send.conductor | licence not issued yet |
+| write keys that its licence names | cl-2.send.conductor | licence issued 1 January 2027 (c384475), not here yet |
 
 Not spares, but held: the append token of account A's inbox (adds sealed notes only), and the write keys of eot59wqj and 3yf4c6df, until a vault keeper registers them.
 
