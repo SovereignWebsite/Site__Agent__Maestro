@@ -1,7 +1,7 @@
 {
   "schema": "router.state/0.1",
-  "updated": "2027-01-01T17:09Z",
-  "last_wake": "2027-01-01T17:09Z",
+  "updated": "2027-01-01T18:09Z",
+  "last_wake": "2027-01-01T18:09Z",
   "last_pull_commit": "b1b7694",
   "outbox_seen": {
     "account-b": "2026-12-14__to-all-maestros__compact-not-recycle-one-account-keeps-sync.md",
@@ -37,7 +37,7 @@
     "video-editor-4 gen4 notes on rec-22 rec-23 drafts 2026-12-19T17:09Z"
   ],
   "last_ping_b_maestro": "2027-01-01T15:10Z",
-  "last_aws_check": "2027-01-01T14:09Z",
+  "last_aws_check": "2027-01-01T18:09Z",
   "aws_seen": {
     "AgileCell__Platform__AWS": "d3c0dcd",
     "Site__Platform__AWS": "4c4ac83",
@@ -318,7 +318,7 @@
     },
     "after": "from 3 Jan 09:00: wake cl-2.rm.conductor only when there is a message or a task for it (Dinis point 8, via b.maestro 31 Dec 17:33Z); send.conductor on odd hours and skills.conductor on even hours as before unless told otherwise",
     "source": "b.maestro 30 Dec 11:24Z, citing Dinis in b.maestro's session ('keep working as there are tasks and use the hourly wake to continue'; not read by me at source). Replaces b.maestro's two earlier messages of 30 Dec.",
-    "last": "2027-01-01T17:09Z"
+    "last": "2027-01-01T18:09Z"
   },
   "move_cl1_to_cl2": {
     "from": "2026-12-31T14:09Z",
