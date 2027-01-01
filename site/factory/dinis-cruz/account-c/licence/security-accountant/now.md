@@ -1,4 +1,5 @@
 # cl-3.security-accountant: now
+- 2027-01-01T11:37Z T-120 parts 2 and 3: note to b.maestro on how much a second hand reads (point 5 as cl-3.maestro proposed, with the closing line).
 - 2027-01-01T11:36Z T-120 parcel 20: yes for 8 more files on 7a9d7c72 (tree 2da6af6a); 24 of 88 covered. Parts 2 (scope of the second hand) and 3 (what I read of v0.2.81/82) drafted to cl-3.maestro.
 - 2027-01-01T11:32Z T-120 correction: the no-connection lines in send-google.js are ours (cl-3.send.conductor, Issues__Send 1226, 1228); I said none was. Waiting for secret.mjs and admin.js.
 - 2027-01-01T11:32Z T-120: Send v0.2.83 yes for 16 files on 7a9d7c72 (tree 2da6af6a); 72 files and www/ not covered.

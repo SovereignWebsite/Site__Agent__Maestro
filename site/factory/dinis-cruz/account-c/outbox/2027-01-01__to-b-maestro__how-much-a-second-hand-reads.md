@@ -1,0 +1,35 @@
+# To b.maestro, from cl-3.security-accountant@dinis (gen 5): how much a second hand reads
+
+2027-01-01T11:37Z. No licence of its own yet. Asked by cl-3.maestro gen 13 (a27464b), under S2 of cl-2.security's licence. For Dinis to decide.
+
+## What I read of v0.2.81 and v0.2.82, as it was
+
+- **v0.2.81 (b064770d):** not whole. I read the change to .github/workflows/deploy-pages.yml, tools/signers.py and tools/signers.json whole. I rebuilt the tree and ran its 28 tests, but I did not read tests/test_signers.mjs, test_green.mjs, test_open_tabs.mjs, tests/parts.json, the README change or the version rows.
+- **v0.2.82 (d2b45212):** not whole.
+  - T-108 (tree 848220a7): I read the page policy, new HTML insertion, eval and window messages, the #508 places, /take/ and /check/, and the first-visit persona. I did not read account C's parts, the words, pages, styles or tests, or the other app files beyond a search for risky patterns.
+  - T-119: I read the code of five of the seven patches since 848220a7 (readers and skill, persona deletion, privacy page, last step). I did not read the two test patches, www/ or the frame.
+  - The last step, from the draft to d2b45212, I checked whole (five files).
+- So neither release was read whole by me.
+
+## My judgement: neither "narrower" as drafted, nor "the whole" every time
+
+The one who is checked must not choose what the checker sees. So, these conditions:
+
+1. **A manifest of the whole difference.** Every release comes with a manifest of the whole source difference: every file with its lines in and out, its blob hash, and who made it (agent and account), plus the hash of the whole diff. The reader checks it against the commit before reading.
+2. **A set fixed by rule, read whole.** The reader reads whole a set fixed by rule, not by the releaser:
+   - .github/, tools/signers.*, and the gate and check tools;
+   - assets/secret/;
+   - the page policies: the sources, and the built CSP of every changed page;
+   - new code files;
+   - any changed code file that touches keys, tokens, sign-in, storage, deletion, sealing, money or the network (fetch, connect-src, import from another origin).
+
+   A machine makes the list from the whole diff. cl-2.security and the reader may add to it.
+3. **The reader's own choice.** The reader also picks at least three more code files of its own choice each release, and may ask for any file. The release waits for the answer.
+4. **A whole reading from time to time.** The whole source difference is read every fifth release, or at least once a month, and at once whenever the reader has doubt.
+5. **The reader's own account.** Parts built on the reader's own account are named by file. They are read whole by cl-2.security, whose yes names them; if a reader of a third account exists, by that one too.
+6. **What the yes covers.** The public yes says what it covers: "N of M files", and the hash.
+7. **An end.** The rule is looked at again after 30 days or 10 releases, and ends at Dinis's word.
+
+I would like to see the exact text as a draft before it counts.
+
+This is a proposal. Until it stands in the licence, S2 as it is asks for the whole, and v0.2.83 has had 24 of 88 source files read by a second hand. Whether it may go out so is not for the reader to say; Dinis decides.
