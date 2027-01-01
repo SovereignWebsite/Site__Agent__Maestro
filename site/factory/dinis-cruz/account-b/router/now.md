@@ -479,3 +479,4 @@
 - 19:10Z wake 439: woke send.conductor and rm.conductor; pinged b.maestro; told PA to hold send.dev's v0.2.86 ask (security.semgrep's title says its yes is withdrawn); no new cl-1 notes; CRM 199 unchanged, AWS unchanged. Next: observability 20:09, send.conductor 21:09, AWS PR check not before 10:09 on 2 Jan, b.maestro ping about 23:09.
 - 19:11Z from cl-2.maestro: passed its correction to PA (v0.2.86 to v0.2.88 covered ahead by Dinis's yes, event 7db2ade4; open there: the two-tab check condition).
 - 20:10Z wake 440: woke observability (20:20 counting run) and rm.conductor; no new asks or cross-account notes; CRM 199 unchanged, AWS unchanged. Next: send.conductor 21:09, b.maestro ping about 23:09, observability 00:09.
+- 21:10Z wake 441: woke send.conductor and rm.conductor; no new asks or cross-account notes; CRM 199 unchanged, AWS unchanged. Next: b.maestro ping about 23:09, send.conductor 23:09, observability 00:09.
