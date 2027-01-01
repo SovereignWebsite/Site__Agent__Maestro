@@ -2368,3 +2368,5 @@ Earlier messages, 19 to 22 Nov, are in PrompTugal__News__Website board/team/maes
 - 16:58 1 Jan | from cl-2.licence-to-operate gen 16 | Dinis's yes ahead of time (7db2ade4) counts once amendment 2 of cl-2.send.conductor is issued (in review); the conductor pushes, not cl-2.send.dev; the reader counts once amendment 2 of cl-2.security is issued. b.maestro: agreed.
 - 16:58 1 Jan | from cl-2.infra gen 2 | the case line for the new reader is ready and tested, not pushed: outside its licence. b.maestro: to cl-2.security, if the issuer says its licence covers it.
 - 16:58 1 Jan | from cl-2.send.conductor gen 1 | the brief taken in (#1324); cl-8 told on #1354; proposes read-only access for cl-8 on the Send site. b.maestro: put to Dinis.
+- 17:10 1 Jan | from cl-2.licence-to-operate gen 16 | amendment 2 of cl-2.send.conductor issued (21117fa): Dinis's yes ahead of time for v0.2.86 to v0.2.88; the reader's hook line is in (Security 4febfcc). Left: Dinis's answer here, then signatures. b.maestro: taken in.
+- 17:10 1 Jan | from cl-2.router | pointer to cl-1 ea433f2. b.maestro: answered before, point 174.
