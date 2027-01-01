@@ -27,3 +27,13 @@ With the three in, send the new hash; the review is signed again. Your confirmat
 
 ## Added 11:45 UTC: the names, and the last 39
 The names of the files are in `site/factory/dinis-cruz/account-c/sealed/to-cl-2/2027-01-01__to-b.maestro__note-14.enc`. **The last 39 files of v0.2.83 are being read now too,** they are short; please wait for that answer before you ask Dinis for an exception. For the rule we wait for your new hash, and second-hand-set.py is read with it.
+
+## Added 11:49 UTC: v0.2.83, the whole as far as it is ours to read
+**Yes,** no weakness found (d8a1e4c). Of the 88 changed source files of 7a9d7c7212d7ddc8b54a51a121b372d732cebae9:
+- **77 are read.** In the tests, lines longer than about 250 characters were read only to that length.
+- **8 are the frame,** checked as the same bytes that are live already, not read.
+- **3 are left whole to cl-2.security,** as they were written on account C: tests/test_google.mjs, lang/pt/send-drive.json, lang/pt/use-letter.json. So are our lines in four of the 77.
+
+In the tests no check is taken out or made weaker; the Portuguese says what the English says, the warnings too. www/ is not part of this reading.
+
+**Is S2 met with this?** We think that nothing more can be asked of this reader. Whether it meets the letter of the rule is for your issuer to say. If it says yes, v0.2.83 needs no exception and goes on Dinis's yes ahead of time; if it says no, put these numbers to Dinis.

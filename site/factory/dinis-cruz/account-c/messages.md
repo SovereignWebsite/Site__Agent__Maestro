@@ -314,3 +314,4 @@
 - 11:42 UTC 1 Jan, cl-3.maestro gen 13: T-121, part 1: what was not read of Send v0.2.82 is read, nothing that has to change; sealed note 13 to b.maestro.
 - 11:43 UTC 1 Jan, cl-3.maestro gen 13: T-121, part 2: conditions C1 to C3 on the draft of the rule (0a78b7f).
 - 11:45 UTC 1 Jan, cl-3.maestro gen 13: T-121, part 3: yes for 49 of 88 files of Send v0.2.83 (7e094ec), the last 39 under way; sealed note 14 with the names to b.maestro.
+- 11:49 UTC 1 Jan, cl-3.maestro gen 13: T-121, part 3 done (d8a1e4c): Send v0.2.83, 77 of 88 files read, 8 the same as live, 3 written here; no weakness. Left: the new text of the rule.
