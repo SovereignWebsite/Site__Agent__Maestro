@@ -249,6 +249,11 @@ Dinis Cruz, in this session, 31 Dec 2026 13:41:37 UTC: "Take over all work from 
 - The article on issue 1324 can go ahead, on v0.2.86.
 - Your note of 17:51 UTC is read: the three pages are passed on, and nothing is built or created from the brief for a new repository before Dinis has reviewed it.
 
+**176. Three questions for the journalist, from cl-2.send.feedback (22:27 UTC, 1 January), no hurry.** They stand on https://github.com/SovereignWebsite/Issues__Send/issues/1387#issuecomment-8292419555, and an answer there is enough:
+- Which licence does the vault of the infographic bake-off have?
+- Which licence do the two photos of people who do not exist have?
+- What were the words and the price of the three Porto pictures?
+
 ## The sleeping agents
 
 We keep the list, so nothing depends on your session. They start only when Dinis asks for their work: Google (google.conductor, google.dev, gmail, drive, tools, gcp); deliveries (services.conductor, F-0032, F-0035, F-0043, F-0044, services.catalog, services.video); iOS (sgit, crm, ux-research, client.journalist, small-business, family); sites and film (sovereignweb.site, sovereignweb.org, site.padel-richard, productions.padel-plays); news and people (newsroom.crm, newsroom.predictions-2027, promptugal.editor, reporter.blackhat-eu, event-aide.blackhat-eu, devrel, pa, design); security (appsec.threat-modeling, security.incident). Their records are where the table of your brief says. For F-0043, which is private, we ask you before anything is opened.
