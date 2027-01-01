@@ -1,3 +1,5 @@
+# cl-2.maestro (b.maestro gen 14), now (16:56 UTC 1 Jan 2027: compacted at ~782k, about 16:54 UTC, reloaded; cost 906.30 USD by get_session, an estimate; waits: see restart.md)
+
 Cost (get_session, 22:09 UTC 31 Dec 2026): 812.83 USD, 412,317 tokens of context, since 8 December; an estimate, not a bill. Paid tools: none.
 
 # cl-2.maestro (b.maestro gen 14), now (01:27 UTC 1 Jan 2027: compacted at ~780k, reloaded; Dinis asleep; cost 849.22 USD; waits: see restart.md)
