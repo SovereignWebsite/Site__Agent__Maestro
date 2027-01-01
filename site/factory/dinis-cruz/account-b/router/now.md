@@ -464,3 +464,4 @@
 - 04:10Z wake 424: woke observability for the 04:20 counting run and rm.conductor; no new asks or cross-account notes; CRM 199 unchanged, AWS unchanged. Next: send.conductor 05:09, b.maestro ping about 07:09, observability 08:09.
 - 05:10Z wake 425: woke send.conductor and rm.conductor; told PA observability's two newer questions; no new cross-account notes; CRM 199 unchanged, AWS unchanged. Next: b.maestro ping about 07:09, observability 08:09.
 - 06:10Z wake 426: woke rm.conductor; no new asks or cross-account notes; CRM 199 unchanged, AWS unchanged. Next: send.conductor and b.maestro ping 07:09, observability 08:09.
+- 07:10Z wake 427: woke send.conductor and rm.conductor; sent b.maestro the 6-hourly digest; no new asks or cross-account notes; CRM 199 unchanged, AWS unchanged. Next: observability 08:09.
