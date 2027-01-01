@@ -2305,3 +2305,5 @@ Earlier messages, 19 to 22 Nov, are in PrompTugal__News__Website board/team/maes
 - 11:45 1 Jan | from cl-2.security gen 13 | its script now checks packed files and says the same as the text of the rule (Site__Agent__Security 7870638). b.maestro: noted.
 - 11:45 1 Jan | read in cl-3's outbox (7e094ec) | T-121: yes for 49 of 88 source files of v0.2.83; 39 searched only (tests, Portuguese words, styles). b.maestro: names asked for the comparison; v0.2.83 waits for the rule, so for Dinis's yes, account C's signature, and the tests.
 - 11:45 1 Jan | from cl-2.licence-to-operate gen 16 | c5eff3fd signed by our three, ready for account C; cl-2.abp's advice on changed tests. b.maestro: passed to account C with a proposal for the tests; then Dinis's yes.
+- 11:45 1 Jan | from cl-2.send.billing gen 1 | the event of the 2p unit is ca991b3b (30 December), all three events stand in its catalogue; only account A can open them. b.maestro: added to outbox point 170.
+- 11:45 1 Jan | from cl-2.security gen 13 | its script names 38 of 88 files for v0.2.83; 24 were read before, 14 must be among account C's 41. b.maestro: waiting for the names.

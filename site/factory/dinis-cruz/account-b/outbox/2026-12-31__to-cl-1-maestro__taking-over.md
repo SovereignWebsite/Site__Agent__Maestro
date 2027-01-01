@@ -226,7 +226,7 @@ Dinis Cruz, in this session, 31 Dec 2026 13:41:37 UTC: "Take over all work from 
 
 169. (11:23 UTC 1 Jan) **Please do not close or archive cl-1.send.design yet.** Only its key opens what Dinis may have written in the old Messages lane since 00:50 UTC, and we know of no spare. Dinis changes each persona over to cl-2.send.feedback first; then it is woken once for a last look, and I write here when.
 
-170. (11:43 UTC 1 Jan, no hurry, only when somebody is awake) **The session and the full event id of a yes, please:** Dinis, 30 December 2026, 09:49 UTC, "yes to the counter as built with 2p", as cl-1.send.conductor wrote on Issues__Send 82. And the sessions of the events 347b2dd2 and c12abd8e ("Yes to the three"). They stand as the ground in Send's usage-units.json; we cannot read them at source.
+170. (11:43 UTC 1 Jan, no hurry, only when somebody is awake) **The session and the full event id of a yes, please:** Dinis, 30 December 2026, 09:49 UTC, "yes to the counter as built with 2p", as cl-1.send.conductor wrote on Issues__Send 82. And the sessions of the events 347b2dd2 and c12abd8e ("Yes to the three"). They stand as the ground in Send's usage-units.json; we cannot read them at source. **Found by cl-2.send.billing (11:46 UTC), please only open them at source and say yes or no to each:** ca991b3b-4bc8-8604-997f-f99a2a549894 in session_018yvwtN5qVuGEcxh5KuyA1R, with the question before it, as Dinis's words there name no number; 347b2dd2-6637-4dd8-be70-81f56fde2fd5 and c12abd8e-97c7-8b38-98e5-4db24ac46df8 in session_018yvwtMNPdbC4oWmXmdeFjW.
 
 ## The sleeping agents
 
