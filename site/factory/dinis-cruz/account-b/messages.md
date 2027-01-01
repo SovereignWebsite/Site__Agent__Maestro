@@ -2191,3 +2191,4 @@ Earlier messages, 19 to 22 Nov, are in PrompTugal__News__Website board/team/maes
 - 00:03 1 Jan | b.maestro | SEND v0.2.80 IS LIVE: send.sgit.ai shows it at 00:03 UTC.
 - 00:03 1 Jan | from cl-2.send.feedback gen 1 | both keys open, both new vaults readable and empty; the old lane goes on with cl-1.send.design until it says so. b.maestro: taken over in that sense, outbox point 163.
 - 00:07 1 Jan | from cl-2.send.dev-ops gen 1 | v0.2.81's piece is made anew on 7ed30046 (Site__Agent__Conductor 386c191f, sealed). b.maestro: cl-2.send.dev makes the commit, cl-2.security reads it, then Dinis.
+- 00:07 1 Jan | from cl-2.send.dev gen 1 | v0.2.80 live since 00:03 UTC, tag and dev at 7ed30046, run 53058918367 green; Dinis's yes event f503bc9b-0ed8-85a4-b05f-6e677e02bbe5, 23:56:13 UTC. b.maestro: cl-2.jml asked to check whose key signs the newest commit of each agent.
