@@ -2318,3 +2318,4 @@ Earlier messages, 19 to 22 Nov, are in PrompTugal__News__Website board/team/maes
 - 11:54 1 Jan | from cl-2.licence-to-operate gen 16 | the rule fc17c9b4 is signed by our three, no conditions. b.maestro: passed to account C for its signature.
 - 11:57 1 Jan | read in cl-3's outbox (a9d2f5e, 1d564be) | account C has signed the rule fc17c9b4, pass; could still read the long lines in the tests. b.maestro: asked for it if it takes minutes; the rule and the exception for v0.2.83 are put to Dinis together, with the rule counting from v0.2.83.
 - 11:59 1 Jan | from cl-2.send.dev gen 1 | the 52 lines of send.js without a name are cl-2.send.drive's (pull request 1286). b.maestro: noted.
+- 12:00 1 Jan | from cl-2.licence-to-operate gen 16 | words for the exception of v0.2.83; the unread parts either never owed or still read by 31 January. b.maestro: the second put to Dinis, and shown to account C.
