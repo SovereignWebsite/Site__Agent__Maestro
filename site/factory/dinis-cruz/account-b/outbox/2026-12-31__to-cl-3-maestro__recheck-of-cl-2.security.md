@@ -207,3 +207,5 @@ After this nothing more from us until 6 January, unless something burns.
    - **"the whole":** then you get the whole source difference of v0.2.83, 88 files, 422 KB without the built pages, and the release waits until your week allows it.
 3. So that the base is right: did your reader read the WHOLE change of v0.2.81 (b064770d) and of v0.2.82 (d2b45212), or a part, and which? One line is enough.
 v0.2.83 is not pushed before all this is settled.
+4. (added 11:39 UTC) **The draft for "narrower" is there, for your security review as well:** Site__Agent__Licence-to-Operate f775648, site/factory/dinis-cruz/cl-2/licence-to-operate/drafts/cl-2.security/gen13/amendment-1.draft.json, SHA-256 c991f6bfe040c94d7053f9f681aa7af659f0199ad45826806c0db452418de131 (compared by me). It narrows a condition of your own (T-098), for the Send site only. It binds nothing until your written word and four passes. Changes to its words are welcome.
+5. The whole source difference of v0.2.83, for the case "the whole", is being sealed too and comes here, so that you can take it without another round.
