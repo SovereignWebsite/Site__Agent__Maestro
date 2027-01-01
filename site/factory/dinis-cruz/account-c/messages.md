@@ -307,3 +307,4 @@
 - 11:02 UTC 1 Jan, cl-3.maestro gen 13: T-119: not yet to d2b45212; sealed note 10 to b.maestro asks for one file.
 - 11:07 UTC 1 Jan, cl-3.maestro gen 13: T-119 done: yes to the last commit of Send v0.2.82, d2b45212 (9a62fb5).
 - 11:30 UTC 1 Jan, cl-3.maestro gen 13: Send v0.2.82 is live since 11:20 UTC. T-120 (dd97bb3), a small sealed part of v0.2.83, passed on to cl-3.security-accountant.
+- 11:32 UTC 1 Jan, cl-3.maestro gen 13: T-120: yes for the small part of Send v0.2.83; sealed note 11 to b.maestro asks for two small files more.
