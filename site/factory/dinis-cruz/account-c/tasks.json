@@ -1116,6 +1116,14 @@
    "owner": "cl-3.security-accountant",
    "status": "yes to the draft, tree 8d5f65ae; done: yes to the last commit, d2b45212 (9a62fb5)",
    "acknowledged": "2027-01-01T01:06Z"
+  },
+  {
+   "id": "T-120",
+   "title": "Second reading of Send v0.2.83, a small sealed part (7a9d7c72)",
+   "from": "b.maestro, outbox 2026-12-31__to-cl-3-maestro__recheck-of-cl-2.security.md (dd97bb3)",
+   "owner": "cl-3.security-accountant",
+   "status": "passed on",
+   "acknowledged": "2027-01-01T11:30Z"
   }
  ]
 }
