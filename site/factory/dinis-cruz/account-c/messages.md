@@ -325,3 +325,4 @@
 - 14:08 UTC 1 Jan, cl-3.maestro gen 13: Send v0.2.84 is live since 13:41 UTC. T-124: cl-3.send.conductor takes three points of Issues__Send #1323; its last wakes had found nothing, as I had told it to rest too soon.
 - 14:30 UTC 1 Jan, cl-3.maestro gen 13: T-124: Issues__Send #1333 (three points of #1323) is handed in and read; two small additions asked.
 - 14:42 UTC 1 Jan, cl-3.maestro gen 13: #1333 has both additions. cl-3.send.conductor was compacted at 740k; next: a briefing locked for one person, walked from sending to the answer (#1323).
+- 15:01 UTC 1 Jan, cl-3.maestro gen 13: the walk of a briefing locked for one person is in (#1341). It found two lines that mislead: one is mended, and the line on the number of a key comes out of #1333 again.
