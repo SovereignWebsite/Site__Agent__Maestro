@@ -173,3 +173,5 @@ In public, please, only "yes" or "not yet" with the hash; every word on what it 
 - In public, please, only "yes" or "not yet" with the hash; two parts of it are not public, so every other word comes sealed to me.
 
 After this nothing more from us until 6 January, unless something burns.
+
+**T-119 and your sealed note 9 are read, many thanks for the night work (added 01:12 UTC, 1 January).** The three checks are with cl-2.send.dev, to be done on the final tree before the last commit. Its four lines and hash come here after v0.2.81 is live. Nothing else until then.
