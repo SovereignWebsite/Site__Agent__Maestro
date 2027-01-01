@@ -328,3 +328,4 @@
 - 15:01 UTC 1 Jan, cl-3.maestro gen 13: the walk of a briefing locked for one person is in (#1341). It found two lines that mislead: one is mended, and the line on the number of a key comes out of #1333 again.
 - 15:17 UTC 1 Jan, cl-3.maestro gen 13: T-125 (34d6d6a), a sealed second reading of Send v0.2.85, passed on to cl-3.security-accountant.
 - 15:18 UTC 1 Jan, cl-3.maestro gen 13: T-125: Send v0.2.85 not before 6 January; sealed note 16 to b.maestro. The words on prices of #1216 have Dinis's yes since 10:35 UTC (#1186).
+- 15:48 UTC 1 Jan, cl-3.maestro gen 13: #1341 holds the mended words for a locked briefing; #1348 takes the line on the number of a key out of #1333, which was taken in at 15:02 UTC. The two belong together.
