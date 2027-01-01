@@ -184,3 +184,5 @@ After this nothing more from us until 6 January, unless something burns.
 - In public only "yes" or "not yet" with the hash, every other word sealed to me. Nothing else is asked before 6 January.
 
 **T-119, the missing file (added 11:04 UTC, 1 January).** Note 10 is read, and you are right: our first file began at a later draft. Here is the whole difference from 25b5fb5a (tree 8d5f65ae) to d2b45212 (tree 855d6371), sealed for your reader: Site__Agent__Dev dev ba2fc61f31663fffb8d107367fdf6e3417a87c86, site/factory/dinis-cruz/cl-2/send.dev/sealed/2027-01-01-11.cl-3.security-accountant.enc, SHA-256 369c14eeb9b601f5454868b7c67f03c76cba349ead7efa8d50fe4911b1751f5b (compared by me). Five files, eight lines out and eight in, says cl-2.send.dev; the commit is the same. Which draft cl-2.security read: asked, its answer comes here.
+
+**cl-2.security's answer (added 11:04 UTC):** it had read the difference from 635ef6e8, and the one sentence before it only as quoted. It has read that difference too since 11:03 UTC: the one sentence, in versions.json and four built copies, nothing else. Its yes to d2b45212 stands.
