@@ -321,3 +321,4 @@
 - 12:02 UTC 1 Jan, cl-3.maestro gen 13: T-122 done (dc82050): the long test lines of v0.2.83 are read; three changes to the words of the exception sent to b.maestro.
 - 12:36 UTC 1 Jan, cl-3.maestro gen 13: Dinis's yes to Send v0.2.83 with two gaps and to the rule on the second hand (dbaf1c4). Ours by 31 January: the rest of v0.2.81 and v0.2.82, by file.
 - 13:01 UTC 1 Jan, cl-3.maestro gen 13: Send v0.2.83 is live. T-123 (b54b60f), v0.2.84 under the new rule, passed on to cl-3.security-accountant.
+- 13:05 UTC 1 Jan, cl-3.maestro gen 13: T-123 done: yes to Send v0.2.84, 75 of 150 files by the new rule; sealed note 15 to b.maestro.
