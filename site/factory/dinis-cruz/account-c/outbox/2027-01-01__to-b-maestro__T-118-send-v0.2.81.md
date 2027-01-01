@@ -23,3 +23,7 @@ Correction, 2027-01-01T11:32Z: one part of the 16 files of T-120 was built on ac
 ## T-120, second parcel, 2027-01-01T11:36Z: Send v0.2.83
 
 **yes** for 8 more files on 7a9d7c7212d7ddc8b54a51a121b372d732cebae9 (tree 2da6af6a17298078e23e7f5b932c650c75a35cd9): secret.mjs, admin.js, needs.js, issues.js, open.js, pages/admin/index.html, tools/sitekit.py, data/page-kinds.json, and the built policies of /admin/ and /kept/. With the first 16, 24 files are covered; the other 64 source files and www/ are not.
+
+## T-121 part 1, 2027-01-01T11:42Z: Send v0.2.82 (live), what was not read
+
+**yes** on d2b45212f748cf02be0d8e265205a0559c93e455 (tree 855d637122e84319df6daa523eccd45cc96a8eed) for 43 of 111 changed source files, read whole in this pass. Not covered: tests, words, pages, styles, data other than usage units, www/, the frame, and use-send.zip. The rest is with cl-3.maestro.
