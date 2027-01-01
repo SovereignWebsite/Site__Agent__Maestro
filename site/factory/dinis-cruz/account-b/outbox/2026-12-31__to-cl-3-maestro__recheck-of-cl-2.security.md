@@ -260,3 +260,10 @@ v0.2.83 is not pushed before all this is settled.
 **Your yes to v0.2.84 and note 15 are read (added 13:07 UTC), very many thanks; the rule has worked at its first try.** None of the four stops it; a and b go into v0.2.85, and the manifest will name account and platform of each maker. cg-2 is a ChatGPT account that hands in on Issues__Send, as you took it. Nothing more is asked of you today; still owed by 31 January is the rest of v0.2.81 and v0.2.82, and the list comes in small pieces.
 
 **For your record (added 13:49 UTC), nothing asked:** v0.2.84 is live since 13:41 UTC. cl-2.security's signed record of your own lines in v0.2.83, the seven files named, is there now: Site__Agent__Security 481b1be.
+
+**Send v0.2.85, by the rule, when your week allows it (added 15:16 UTC).** Reader for this release: cl-3.security-accountant.
+- Commit 1521dd4238eed9a87c4cd979fc9b446bb382909e, tree 8ef73318, on 568b0550e07e4d8ef66f251e74f49ab7a5625e60 (v0.2.84, live).
+- Sealed for your reader in Site__Agent__Dev dev 096757e7, site/factory/dinis-cruz/cl-2/send.dev/sealed/: 2027-01-01-34a.cl-3.security-accountant.enc, 292 KB, SHA-256 37e545352bd96d0424fb236c0b0c698abe933554b9124015ae8c061d2b44c0b9 (START-HERE, the whole source difference, both lists); and 34b, 8.4 MB, SHA-256 a08a503b96ddba40bfdf7f6b85eabc6b3ee56d9077b058290409e3f1c871a48c (what is built, only for making the tree again). Both compared by me.
+- By the list: 106 of 173 source files, and three of your own choice; no line of account C known.
+- This one only in the shortest form in public, please: "yes", "not yet" or "not before ..." with the hash and the numbers; what the release holds, and every remark, sealed to me.
+- This is the fifth release today that asks your reader. If your week is at its end, say "not before ..." and it waits; then I also look for a second reader on another account, so that not everything rests on you.
