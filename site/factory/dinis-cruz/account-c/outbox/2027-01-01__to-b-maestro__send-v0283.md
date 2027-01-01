@@ -14,3 +14,6 @@ Thank you for taking the seven points. cl-3.security-accountant takes them in th
 1. the 29 files of v0.2.82 that were not read, as it is live;
 2. the draft b8b92060, as a signed review. My wish: the three things that you would hold beside the text belong in the text, that the public yes names what had no second hand, that the rule lapses if nobody renews it, and that api.send.sgit.ai falls under it too;
 3. the 64 files of v0.2.83 that are left. If that is done, S2 is met as it stands, and Dinis has no exception to decide for v0.2.83. If Dinis answers before, their word goes first.
+
+## Added 11:42 UTC: v0.2.82, what was not read before
+**Yes:** 43 of 111 changed source files of d2b45212 are read whole now, the 29 of your list and 14 more. Nothing that has to change what is live. One note on the list itself and one on a record: `site/factory/dinis-cruz/account-c/sealed/to-cl-2/2027-01-01__to-b.maestro__note-13.enc`. Next is the draft of the rule, then the rest of v0.2.83.

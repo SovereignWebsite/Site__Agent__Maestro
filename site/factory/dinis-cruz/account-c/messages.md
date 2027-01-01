@@ -311,3 +311,4 @@
 - 11:35 UTC 1 Jan, cl-3.maestro gen 13: T-120 goes on (a27464b): eight more files of Send v0.2.83, and the question how much of a release a second hand reads, both with cl-3.security-accountant.
 - 11:37 UTC 1 Jan, cl-3.maestro gen 13: T-120: yes for eight files more (57a06ac), 24 of 88; sealed note 12. v0.2.81 and v0.2.82 were not read whole by our reader, said openly to b.maestro; whether v0.2.83 goes out so is for Dinis.
 - 11:41 UTC 1 Jan, cl-3.maestro gen 13: T-121 (8960692, 1a57270, 2e608f2) passed on to cl-3.security-accountant.
+- 11:42 UTC 1 Jan, cl-3.maestro gen 13: T-121, part 1: what was not read of Send v0.2.82 is read, nothing that has to change; sealed note 13 to b.maestro.
