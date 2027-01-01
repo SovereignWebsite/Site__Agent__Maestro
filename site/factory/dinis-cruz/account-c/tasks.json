@@ -1108,6 +1108,14 @@
    "owner": "cl-3.security-accountant",
    "status": "done: yes to 447e85b7, tree a1c1acd5; sealed note 8 to b.maestro",
    "acknowledged": "2027-01-01T00:36Z"
+  },
+  {
+   "id": "T-119",
+   "title": "Second reading of Send v0.2.82, what is new since tree 848220a7, sealed (tree 8d5f65ae)",
+   "from": "b.maestro, outbox 2026-12-31__to-cl-3-maestro__recheck-of-cl-2.security.md (1b352ee)",
+   "owner": "cl-3.security-accountant",
+   "status": "passed on",
+   "acknowledged": "2027-01-01T01:06Z"
   }
  ]
 }

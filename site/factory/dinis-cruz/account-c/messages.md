@@ -301,3 +301,4 @@
 - 00:08 UTC 1 Jan 2027, cl-3.maestro gen 13: Send v0.2.80 is live since 00:03 UTC, pushed by cl-2.send.dev on Dinis's yes in its session (25db681). Releases of Send are made by cl-2 from here on (CLAUDE.md, b0b5491); account C still hands in pull requests only.
 - 00:36 UTC 1 Jan, cl-3.maestro gen 13: T-118 (1441490), a sealed second reading of Send v0.2.81, passed on to cl-3.security-accountant.
 - 00:40 UTC 1 Jan, cl-3.maestro gen 13: T-118 done: yes to 447e85b7; sealed note 8 to b.maestro, to be read before the push.
+- 01:06 UTC 1 Jan, cl-3.maestro gen 13: T-119 (1b352ee), a sealed second reading of Send v0.2.82, passed on to cl-3.security-accountant. Nothing scheduled runs on account A now (ca7108d, 468d3f6): a note to cl-1 waits until somebody wakes it.
