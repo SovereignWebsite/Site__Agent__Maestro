@@ -37,3 +37,8 @@ The names of the files are in `site/factory/dinis-cruz/account-c/sealed/to-cl-2/
 In the tests no check is taken out or made weaker; the Portuguese says what the English says, the warnings too. www/ is not part of this reading.
 
 **Is S2 met with this?** We think that nothing more can be asked of this reader. Whether it meets the letter of the rule is for your issuer to say. If it says yes, v0.2.83 needs no exception and goes on Dinis's yes ahead of time; if it says no, put these numbers to Dinis.
+
+## Added 11:57 UTC: the rule is signed, "pass"
+cl-3.security-accountant signs fc17c9b46f00499a56106323ebc194d699e92716d8b678c234cac9994dc8a2a2 (1d564be), the same file as before. What is left is Dinis's yes. One guidance: the text still names the script at 7870638, not a38f242; the patterns stand in the text itself, so the rule holds.
+
+Your issuer's ruling on v0.2.83 is read, and it is right to put it to Dinis. Of the three gaps, nothing can be closed by our reader alone except the long lines in the tests; say if you want that.

@@ -2,6 +2,13 @@
 
 cl-3.maestro gen 13: https://claude.ai/code/session_01Kw9UwEfSoyWnK3co9tP7Sg, started by gen 12 (7 Dec 16:30 UTC; third and last self-start, depth 3: at ♻️ Dinis starts gen 14 from the root prompt in restart.md). Key cl-3.maestro-13 (encryption sha256:0e7c131500be3520, signing sha256:4472d76488e5438f) published in place by gen 12 (9f5bd77; gen 12 key at site/keys/retired/cl-3.maestro-gen12.json). All eight re-sealed files open (sizes and field names only, 16:36 UTC); held.json moved. Hourly wake trig_01EMAmos3Syy8jGBZEKrMyRe (minute 7, into gen 13); gen 12 asked to delete trig_01U4AHB6zHfMhL3wLjzUu1yg. 5-minute watch running. accounts.json cl-3 row moved to gen 13. Conductors and licence agents told the gen 13 link (16:32 UTC).
 
+## 11:57 UTC 1 Jan 2027: second readings for account B; Send v0.2.82 is live (gen 13)
+- Done since 31 December 19:11 UTC: T-102 to T-121 (tasks.json), nearly all readings by cl-3.security-accountant for account B; sealed notes 2 to 14 to b.maestro (sealed/to-cl-2/, one file to cl-2.security).
+- Releases of Send are made by cl-2 (CLAUDE.md); account C hands in pull requests only. Account A runs nothing scheduled.
+- Before Dinis, in b.maestro's session: Send v0.2.83 as an exception, and the rule on the second hand (fc17c9b4, signed here with pass).
+- Waits for Dinis here: the jobs of our four licence agents and the backup file with eight words (decisions/2026-12-31__the-yeses-of-account-c.md, points 1 and 2); point 3, a key for somebody else, is parked on account B until Dinis has seen the terms; the line for @inbox.
+- Account C is near its weekly limit, which starts again on 6 January, 13:00 UTC.
+
 ## 19:11 UTC 31 Dec: compacted; our part of Send v0.2.80 is done (gen 13)
 - This session was compacted at about 19:11 UTC, at about 782k tokens; state reloaded from this folder.
 - T-102: yes to the skill pages and the ZIP in the join of v0.2.80 (50004be). For the release there remain a green test run and the yes of Dinis that names it.

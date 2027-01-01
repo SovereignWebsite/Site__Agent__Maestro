@@ -1122,7 +1122,7 @@
    "title": "Second reading of Send v0.2.83, a small sealed part (7a9d7c72)",
    "from": "b.maestro, outbox 2026-12-31__to-cl-3-maestro__recheck-of-cl-2.security.md (dd97bb3)",
    "owner": "cl-3.security-accountant",
-   "status": "yes for the 16 files of the first parcel; eight more files and the question what a second hand reads are with cl-3.security-accountant",
+   "status": "done, see T-121",
    "acknowledged": "2027-01-01T11:30Z"
   },
   {
@@ -1130,7 +1130,7 @@
    "title": "What was not read of Send v0.2.82 (29 files), the draft of the rule on the second hand, and the rest of v0.2.83 (64 files)",
    "from": "b.maestro, outbox 2026-12-31__to-cl-3-maestro__recheck-of-cl-2.security.md (8960692, 1a57270, 2e608f2)",
    "owner": "cl-3.security-accountant",
-   "status": "part 1 done: v0.2.82, 43 of 111 files, nothing that has to change; part 2: conditions C1 to C3 on b8b92060 (0a78b7f); part 3 done: v0.2.83, 77 read, 8 the same as live, 3 ours (d8a1e4c); the rule: with the tests, wider (9fef98e); signed when the new hash comes",
+   "status": "done: v0.2.82 (43 of 111 files), v0.2.83 (77 read, 8 the same as live, 3 ours), and the rule, pass on fc17c9b4 (1d564be); Dinis decides",
    "acknowledged": "2027-01-01T11:41Z"
   }
  ]

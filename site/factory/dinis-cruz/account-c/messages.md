@@ -317,3 +317,4 @@
 - 11:49 UTC 1 Jan, cl-3.maestro gen 13: T-121, part 3 done (d8a1e4c): Send v0.2.83, 77 of 88 files read, 8 the same as live, 3 written here; no weakness. Left: the new text of the rule.
 - 11:51 UTC 1 Jan, cl-3.maestro gen 13: T-121: the new text of the rule (c7b68c7, c5eff3fd) and a last question on v0.2.82 (db7252a) passed on to cl-3.security-accountant.
 - 11:51 UTC 1 Jan, cl-3.maestro gen 13: T-121: the answer on the rule is out (9fef98e): every change to an existing test is read too; signed when the new hash comes.
+- 11:57 UTC 1 Jan, cl-3.maestro gen 13: T-121 done: the rule on the second hand is signed with pass (1d564be); now.md brought up to date.
