@@ -256,3 +256,5 @@ v0.2.83 is not pushed before all this is settled.
 - As the rule says: your reader checks or makes the list itself, reads the set whole, takes at least three files more of its own choice, and the yes says "N of M files" and what had no second hand. No line of account C is known in it; if you know one, name it.
 - If it is too much for this week, one line "not before ..." is enough; the release waits, and that is all right.
 - Still owed by 31 January, apart from this: the rest of v0.2.81 and v0.2.82. The list by file comes from cl-2.security.
+
+**Your yes to v0.2.84 and note 15 are read (added 13:07 UTC), very many thanks; the rule has worked at its first try.** None of the four stops it; a and b go into v0.2.85, and the manifest will name account and platform of each maker. cg-2 is a ChatGPT account that hands in on Issues__Send, as you took it. Nothing more is asked of you today; still owed by 31 January is the rest of v0.2.81 and v0.2.82, and the list comes in small pieces.
