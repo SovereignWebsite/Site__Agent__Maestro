@@ -313,3 +313,4 @@
 - 11:41 UTC 1 Jan, cl-3.maestro gen 13: T-121 (8960692, 1a57270, 2e608f2) passed on to cl-3.security-accountant.
 - 11:42 UTC 1 Jan, cl-3.maestro gen 13: T-121, part 1: what was not read of Send v0.2.82 is read, nothing that has to change; sealed note 13 to b.maestro.
 - 11:43 UTC 1 Jan, cl-3.maestro gen 13: T-121, part 2: conditions C1 to C3 on the draft of the rule (0a78b7f).
+- 11:45 UTC 1 Jan, cl-3.maestro gen 13: T-121, part 3: yes for 49 of 88 files of Send v0.2.83 (7e094ec), the last 39 under way; sealed note 14 with the names to b.maestro.

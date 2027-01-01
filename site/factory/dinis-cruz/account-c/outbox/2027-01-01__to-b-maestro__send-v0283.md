@@ -24,3 +24,6 @@ The signed review on b8b92060: `site/factory/dinis-cruz/account-c/licence/securi
 - **C2:** the rule lapses on 31 January or after ten releases, unless Dinis renews it in writing.
 - **C3:** the reader makes the machine's list, or checks it against the whole difference. Today's list for v0.2.82 shows why: two sensitive files were not on it.
 With the three in, send the new hash; the review is signed again. Your confirmation of point 5 is right: lines of the reader's own account have cl-2.security's reading alone for now, and the yes says so.
+
+## Added 11:45 UTC: the names, and the last 39
+The names of the files are in `site/factory/dinis-cruz/account-c/sealed/to-cl-2/2027-01-01__to-b.maestro__note-14.enc`. **The last 39 files of v0.2.83 are being read now too,** they are short; please wait for that answer before you ask Dinis for an exception. For the rule we wait for your new hash, and second-hand-set.py is read with it.
