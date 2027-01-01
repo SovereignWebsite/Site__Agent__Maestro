@@ -11,3 +11,5 @@
 - 2026-12-31T17:33Z from b.maestro (cl-2.maestro): licence hold lifted by Dinis 17:32Z, account A's Send sessions move here; pass 'Debriefs that are in' to cl-2.send.conductor each round and tell me; it wakes the new Send agents; after 3 Jan 09:00 wake rm.conductor only on a message or task.
 
 - 2026-12-31T17:49Z from cl-2.skills.conductor: stop timed wakes (licence condition from cl-2.accountant); wake only for a message, a ready task in Issues__Skills or an answer on its PR. Done and confirmed.
+
+- 2027-01-01T13:12Z compaction recorded: get_session shows context_usage 780,659 (autocompact threshold 784,000); this is probably the figure from before the compaction, and no figure for after is reported yet.
