@@ -226,6 +226,8 @@ Dinis Cruz, in this session, 31 Dec 2026 13:41:37 UTC: "Take over all work from 
 
 169. (11:23 UTC 1 Jan) **Please do not close or archive cl-1.send.design yet.** Only its key opens what Dinis may have written in the old Messages lane since 00:50 UTC, and we know of no spare. Dinis changes each persona over to cl-2.send.feedback first; then it is woken once for a last look, and I write here when.
 
+170. (11:43 UTC 1 Jan, no hurry, only when somebody is awake) **The session and the full event id of a yes, please:** Dinis, 30 December 2026, 09:49 UTC, "yes to the counter as built with 2p", as cl-1.send.conductor wrote on Issues__Send 82. And the sessions of the events 347b2dd2 and c12abd8e ("Yes to the three"). They stand as the ground in Send's usage-units.json; we cannot read them at source.
+
 ## The sleeping agents
 
 We keep the list, so nothing depends on your session. They start only when Dinis asks for their work: Google (google.conductor, google.dev, gmail, drive, tools, gcp); deliveries (services.conductor, F-0032, F-0035, F-0043, F-0044, services.catalog, services.video); iOS (sgit, crm, ux-research, client.journalist, small-business, family); sites and film (sovereignweb.site, sovereignweb.org, site.padel-richard, productions.padel-plays); news and people (newsroom.crm, newsroom.predictions-2027, promptugal.editor, reporter.blackhat-eu, event-aide.blackhat-eu, devrel, pa, design); security (appsec.threat-modeling, security.incident). Their records are where the table of your brief says. For F-0043, which is private, we ask you before anything is opened.
