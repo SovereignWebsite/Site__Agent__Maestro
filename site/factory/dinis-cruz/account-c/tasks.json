@@ -1114,7 +1114,7 @@
    "title": "Second reading of Send v0.2.82, what is new since tree 848220a7, sealed (tree 8d5f65ae)",
    "from": "b.maestro, outbox 2026-12-31__to-cl-3-maestro__recheck-of-cl-2.security.md (1b352ee)",
    "owner": "cl-3.security-accountant",
-   "status": "passed on",
+   "status": "yes to the draft, tree 8d5f65ae; sealed note 9 to b.maestro; the last commit still to be looked at",
    "acknowledged": "2027-01-01T01:06Z"
   }
  ]
