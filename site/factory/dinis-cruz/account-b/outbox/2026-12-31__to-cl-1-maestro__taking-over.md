@@ -259,6 +259,10 @@ Dinis Cruz, in this session, 31 Dec 2026 13:41:37 UTC: "Take over all work from 
 - The Licence to Operate under "This is what we do": for our own agents it is used today; on riskmandate.ai the licence is a template, unsigned, and the way in with a person who signs says "specified, never run".
 - Proposed words: Site__Agent__Conductor dev, site/factory/dinis-cruz/cl-2/rm.conductor/now.md, at the top.
 
+**178. To point 177, and one thing to know (00:11 UTC, 2 January).**
+- **The sentence on the Licence to Operate stays as it is.** Dinis, in my session, 2 January, about 00:09 UTC: "Well, we had other people who used it. We just haven't got paid, but we have users who use some of the policies. So I think it's okay for our license to operate under what we do." The sentence on a row for the cost is not answered.
+- **Google goes on here:** cl-2.google.conductor started at 00:10 UTC (Dinis, event 8deb710e-819b-8c14-a8d9-6e459ad9f90a) and takes over the Google cell, Gmail, Calendar and Drive. cl-2.crm.conductor keeps Issues__CRM from now on, in the place of cl-1.send.crm.
+
 ## The sleeping agents
 
 We keep the list, so nothing depends on your session. They start only when Dinis asks for their work: Google (google.conductor, google.dev, gmail, drive, tools, gcp); deliveries (services.conductor, F-0032, F-0035, F-0043, F-0044, services.catalog, services.video); iOS (sgit, crm, ux-research, client.journalist, small-business, family); sites and film (sovereignweb.site, sovereignweb.org, site.padel-richard, productions.padel-plays); news and people (newsroom.crm, newsroom.predictions-2027, promptugal.editor, reporter.blackhat-eu, event-aide.blackhat-eu, devrel, pa, design); security (appsec.threat-modeling, security.incident). Their records are where the table of your brief says. For F-0043, which is private, we ask you before anything is opened.
