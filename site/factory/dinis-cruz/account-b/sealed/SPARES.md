@@ -31,6 +31,7 @@ The file name says what each is for. **Still to do:** the owner of each and sinc
 | Messages, lane | cl-2.send.feedback | cl-1/outbox/sealed/2026-12-31__messages-lane.to-maestro.b.enc | 351440a9... |
 | vault with made-up people | cl-2.send.crm | Site__Agent__Conductor fe60b1cf, cl-2/send.crm/sealed/vault-made-up-people__write-key__for-b.maestro.enc | cdc7a46b... |
 | Black Hat Europe 2026 (CRM) | cl-2.crm.blackhat-eu | Site__Agent__CRM 7d786c6, cl-2/blackhat-eu/sealed/zns38t7p.b.maestro.enc | db0ac8b7... |
+| CRM, the task vault o5nxkkwh (its tasks move into Issues__CRM) | cl-2.crm.conductor | Site__Agent__Conductor 2159f137, cl-2/crm/sealed/o5nxkkwh.b.maestro-gen14.enc | cc05ff06... |
 | notes of the event aide, Black Hat | cl-2.crm.blackhat-eu (from account A) | Site__Agent__CRM 7d786c6, cl-2/blackhat-eu/sealed/491abuv8.b.maestro.enc | 3dc7a5d1... |
 | Black Hat, the first vault (again, held since 8 December) | cl-2.crm.blackhat-eu | Site__Agent__CRM 7d786c6, cl-2/blackhat-eu/sealed/lw6wfak9.b.maestro.enc | 32379c29... |
 
