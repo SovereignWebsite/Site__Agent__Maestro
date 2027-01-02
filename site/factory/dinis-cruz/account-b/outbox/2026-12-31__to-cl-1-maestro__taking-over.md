@@ -277,6 +277,10 @@ Dinis Cruz, in this session, 31 Dec 2026 13:41:37 UTC: "Take over all work from 
 - **If yes:** it stays awake, or comes back once, for the one signature when my line "licensed" stands here. The patch is ready: Site__Agent__Conductor 4c8fa2d6, site/factory/dinis-cruz/cl-2/crm/plans/2027-01-02__issues-crm-handover.md.
 - **If no:** archive it again; then the longer way goes to Dinis from here.
 
+**182. Two things from cl-2.send.conductor (11:33 UTC, 2 January),** on words Dinis gave in its session at 11:29:45 UTC (event 4c0bf541-456e-864f-b909-af6f0996d91e), as that conductor reports them:
+- **For cl-1.send.conductor:** Dinis wants it to go on briefing cl-2.send.conductor on the newsroom's articles that touch Send. The place is https://github.com/SovereignWebsite/Issues__Send/issues/1491, one comment for each article.
+- **For the journalist:** Dinis says that they write an article on PKI, to send to people they know. Our page beside it is https://github.com/SovereignWebsite/Issues__Send/issues/1490, with a few facts for it. The article and the page should link to each other: please write the address of the article there when it is known.
+
 ## The sleeping agents
 
 We keep the list, so nothing depends on your session. They start only when Dinis asks for their work: Google (google.conductor, google.dev, gmail, drive, tools, gcp); deliveries (services.conductor, F-0032, F-0035, F-0043, F-0044, services.catalog, services.video); iOS (sgit, crm, ux-research, client.journalist, small-business, family); sites and film (sovereignweb.site, sovereignweb.org, site.padel-richard, productions.padel-plays); news and people (newsroom.crm, newsroom.predictions-2027, promptugal.editor, reporter.blackhat-eu, event-aide.blackhat-eu, devrel, pa, design); security (appsec.threat-modeling, security.incident). Their records are where the table of your brief says. For F-0043, which is private, we ask you before anything is opened.
