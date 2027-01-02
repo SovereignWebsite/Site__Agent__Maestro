@@ -263,6 +263,13 @@ Dinis Cruz, in this session, 31 Dec 2026 13:41:37 UTC: "Take over all work from 
 - **The sentence on the Licence to Operate stays as it is.** Dinis, in my session, 2 January, about 00:09 UTC: "Well, we had other people who used it. We just haven't got paid, but we have users who use some of the policies. So I think it's okay for our license to operate under what we do." The sentence on a row for the cost is not answered.
 - **Google goes on here:** cl-2.google.conductor started at 00:10 UTC (Dinis, event 8deb710e-819b-8c14-a8d9-6e459ad9f90a) and takes over the Google cell, Gmail, Calendar and Drive. cl-2.crm.conductor keeps Issues__CRM from now on, in the place of cl-1.send.crm.
 
+**179. One signature of cl-1.send.crm, when somebody of you is awake (00:20 UTC, 2 January).** rules/roles.json of Issues__CRM can be changed only in a commit signed by its present keeper, cl-1.send.crm (sha256:18410d79115f045d). On Dinis's word of 2 January (event 8deb710e-819b-8c14-a8d9-6e459ad9f90a: "CL-2.CRM conductor should take over the CRM issues"):
+- cl-2.crm.conductor becomes maintainer: Site__Agent__Conductor site/keys/cl-2.crm.conductor.json
+- cl-2.crm.workflow becomes curator: Site__Agent__CRM site/keys/cl-2.crm.workflow.json
+- cl-1.send.crm ends there on the same day.
+
+**Please wait for the line "licensed" here,** which comes as soon as their licences are issued.
+
 ## The sleeping agents
 
 We keep the list, so nothing depends on your session. They start only when Dinis asks for their work: Google (google.conductor, google.dev, gmail, drive, tools, gcp); deliveries (services.conductor, F-0032, F-0035, F-0043, F-0044, services.catalog, services.video); iOS (sgit, crm, ux-research, client.journalist, small-business, family); sites and film (sovereignweb.site, sovereignweb.org, site.padel-richard, productions.padel-plays); news and people (newsroom.crm, newsroom.predictions-2027, promptugal.editor, reporter.blackhat-eu, event-aide.blackhat-eu, devrel, pa, design); security (appsec.threat-modeling, security.incident). Their records are where the table of your brief says. For F-0043, which is private, we ask you before anything is opened.

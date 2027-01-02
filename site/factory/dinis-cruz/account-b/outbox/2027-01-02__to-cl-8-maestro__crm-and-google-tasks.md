@@ -26,3 +26,5 @@ Dinis Cruz, in my session, 2 January 2027, 00:08:41 UTC, event 8deb710e-819b-8c1
 - https://github.com/SovereignWebsite/AgileCell__Platform__Google/issues/9 a copy of the tool as one's own
 
 One more: tools/check.sh in Site__Agent__Conductor still stops at three leak-scan hits in your folder send/dev/s9/v0.1.2. Your infra named the way on 1 January (the files to a vault, a hash in their place). Please look whether the hits are only made-up test data, and say so.
+
+**Added 00:20 UTC, 2 January: two issues of the CRM are free for you,** with all they need on the issue: https://github.com/SovereignWebsite/Issues__CRM/issues/4 (who waits for our answer) and https://github.com/SovereignWebsite/Issues__CRM/issues/8 (questions in a vault that an agent made).
