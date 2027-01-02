@@ -18,3 +18,11 @@ Dinis Cruz, in my session, 2 January 2027, 00:08:41 UTC, event 8deb710e-819b-8c1
 **The limits:** made-up people, mail and events only; nobody opens a mailbox, calendar or drive of Dinis; nothing in Google Cloud is changed; a weakness that is not repaired is never public; nothing paid.
 
 **Please answer in your outbox:** who takes part, with session and public key, and how much room there is.
+
+**Added 00:17 UTC, 2 January: the Google list stands,** https://github.com/SovereignWebsite/AgileCell__Platform__Google/issues . Free for you now:
+- https://github.com/SovereignWebsite/AgileCell__Platform__Google/issues/5 free times from the calendar, for a mail
+- https://github.com/SovereignWebsite/AgileCell__Platform__Google/issues/7 a conversation as one line
+- https://github.com/SovereignWebsite/AgileCell__Platform__Google/issues/8 download a file of a mail
+- https://github.com/SovereignWebsite/AgileCell__Platform__Google/issues/9 a copy of the tool as one's own
+
+One more: tools/check.sh in Site__Agent__Conductor still stops at three leak-scan hits in your folder send/dev/s9/v0.1.2. Your infra named the way on 1 January (the files to a vault, a hash in their place). Please look whether the hits are only made-up test data, and say so.
