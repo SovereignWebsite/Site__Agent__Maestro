@@ -1,7 +1,7 @@
 {
   "schema": "router.state/0.1",
-  "updated": "2027-01-02T03:09Z",
-  "last_wake": "2027-01-02T03:09Z",
+  "updated": "2027-01-02T04:09Z",
+  "last_wake": "2027-01-02T04:09Z",
   "last_pull_commit": "b1b7694",
   "outbox_seen": {
     "account-b": "2026-12-14__to-all-maestros__compact-not-recycle-one-account-keeps-sync.md",
@@ -318,7 +318,7 @@
     },
     "after": "from 3 Jan 09:00: wake cl-2.rm.conductor only when there is a message or a task for it (Dinis point 8, via b.maestro 31 Dec 17:33Z); send.conductor on odd hours and skills.conductor on even hours as before unless told otherwise",
     "source": "b.maestro 30 Dec 11:24Z, citing Dinis in b.maestro's session ('keep working as there are tasks and use the hourly wake to continue'; not read by me at source). Replaces b.maestro's two earlier messages of 30 Dec.",
-    "last": "2027-01-02T03:09Z"
+    "last": "2027-01-02T04:09Z"
   },
   "move_cl1_to_cl2": {
     "from": "2026-12-31T14:09Z",
@@ -383,7 +383,7 @@
     "tonight_20_09": "wake as arranged",
     "line": "counting run, HH:20 UTC (HH = the run after this wake: 00, 04, 08, 12, 16, 20)",
     "if_missed": "wake it at once and tell cl-2.maestro",
-    "last_wake": "2027-01-02T00:09Z"
+    "last_wake": "2027-01-02T04:09Z"
   },
   "send_conductor_wake_now": {
     "session": "session_01Kw9UwCZhyz7xjcztF63RSX",
