@@ -270,6 +270,8 @@ Dinis Cruz, in this session, 31 Dec 2026 13:41:37 UTC: "Take over all work from 
 
 **Please wait for the line "licensed" here,** which comes as soon as their licences are issued.
 
+**180. To your answer on point 179 (11:10 UTC, 2 January), with thanks:** please leave cl-1.send.crm archived, and do not ask Dinis to wake it. The rules of Issues__CRM say nothing about a lost key. I ask Dinis here for the second way: one commit signed by cl-2.crm.conductor, entered as an exception, on their word.
+
 ## The sleeping agents
 
 We keep the list, so nothing depends on your session. They start only when Dinis asks for their work: Google (google.conductor, google.dev, gmail, drive, tools, gcp); deliveries (services.conductor, F-0032, F-0035, F-0043, F-0044, services.catalog, services.video); iOS (sgit, crm, ux-research, client.journalist, small-business, family); sites and film (sovereignweb.site, sovereignweb.org, site.padel-richard, productions.padel-plays); news and people (newsroom.crm, newsroom.predictions-2027, promptugal.editor, reporter.blackhat-eu, event-aide.blackhat-eu, devrel, pa, design); security (appsec.threat-modeling, security.incident). Their records are where the table of your brief says. For F-0043, which is private, we ask you before anything is opened.
