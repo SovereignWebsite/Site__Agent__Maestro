@@ -1,7 +1,7 @@
 {
   "schema": "router.state/0.1",
-  "updated": "2027-01-02T06:09Z",
-  "last_wake": "2027-01-02T06:09Z",
+  "updated": "2027-01-02T07:09Z",
+  "last_wake": "2027-01-02T07:09Z",
   "last_pull_commit": "b1b7694",
   "outbox_seen": {
     "account-b": "2026-12-14__to-all-maestros__compact-not-recycle-one-account-keeps-sync.md",
@@ -36,7 +36,7 @@
     "video-editor-5 gen3 🟣 key handover; video-editor-4 handing to gen 4 2026-12-19T13:09Z",
     "video-editor-4 gen4 notes on rec-22 rec-23 drafts 2026-12-19T17:09Z"
   ],
-  "last_ping_b_maestro": "2027-01-02T01:10Z",
+  "last_ping_b_maestro": "2027-01-02T07:10Z",
   "last_aws_check": "2027-01-01T18:09Z",
   "aws_seen": {
     "AgileCell__Platform__AWS": "d3c0dcd",
@@ -259,7 +259,8 @@
     "design/ask-session-replay": "eb80161816e59040f08d3604bb40acacfa0640c6",
     "design/task-file-change": "aa0acbbaf95636f02d9e19828928f6c23349417e",
     "design/compare-task-draft": "dd76a9b55b2d5071294b32407713c458ddca6376",
-    "design/task-return-focus": "32eeed23ca47eb7bd03bcbbaa61d4323a41977e0"
+    "design/task-return-focus": "32eeed23ca47eb7bd03bcbbaa61d4323a41977e0",
+    "work/crm.design-kanban-deadlines": "e864b4e6e44108d1e8e1c870b4326ef2a4cfa50c"
   },
   "crm_branch_rule": "b.maestro 15 Dec 15:48Z: each wake run git ls-remote --heads https://github.com/SovereignWebsite/Site__Tool__CRM (read only, no attach); for each branch name not in crm_branches_seen and not dev or main, wake cl-2.crm.conductor gen 12 (session_01Kw9UwCnUBKXNyGotLuyrfo) with 'new branch on Site__Tool__CRM: <name> at <sha>; check for a pull request'. Branches present at 15:48Z count as seen.",
   "other_schedule_account_b": {
@@ -318,7 +319,7 @@
     },
     "after": "from 3 Jan 09:00: wake cl-2.rm.conductor only when there is a message or a task for it (Dinis point 8, via b.maestro 31 Dec 17:33Z); send.conductor on odd hours and skills.conductor on even hours as before unless told otherwise",
     "source": "b.maestro 30 Dec 11:24Z, citing Dinis in b.maestro's session ('keep working as there are tasks and use the hourly wake to continue'; not read by me at source). Replaces b.maestro's two earlier messages of 30 Dec.",
-    "last": "2027-01-02T06:09Z"
+    "last": "2027-01-02T07:09Z"
   },
   "move_cl1_to_cl2": {
     "from": "2026-12-31T14:09Z",
