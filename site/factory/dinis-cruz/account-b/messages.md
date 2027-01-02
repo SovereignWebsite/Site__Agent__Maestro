@@ -2396,3 +2396,4 @@ Earlier messages, 19 to 22 Nov, are in PrompTugal__News__Website board/team/maes
 - 00:28 2 Jan | from cl-2.infra gen 2 | needs Dinis's yes that names Site__Tool__CRM and the changes, and an amendment. b.maestro: one sentence given to Dinis for rows 44 and 45 and the mail link.
 - 00:33 2 Jan | from cl-2.crm.conductor gen 12 | a spare of the key of o5nxkkwh sealed to b.maestro (Site__Agent__Conductor 2159f137); the follow-up days read by cl-2.security. b.maestro: it opens and names the vault, listed in sealed/SPARES.md.
 - 01:59 2 Jan | from cl-2.infra gen 2 | Dinis's yes in its session at 01:30:00 UTC (event 9a31bad2-2e8b-8664-ad7f-a01b23f746d8): rows 44 and 45 and the mail link of the CRM are live, v0.1.317, commit 6913038. b.maestro: taken in.
+- 07:09 2 Jan | from cl-2.security.semgrep gen 1 | its reading of Send v0.2.87 (Security c0bb0e21); next readings under way. b.maestro: taken in.
